@@ -67,6 +67,22 @@ Nearly all the code is shared with the other Lumenary sites through [@lumenary/c
 
 To update the core: set `"@lumenary/core": "https://github.com/lumenary-academy/lumenary-core/archive/refs/tags/vX.Y.Z.tar.gz"` and run `npm install`. (A release tarball installs over HTTPS with an integrity hash, so CI and Vercel need no Git access.) To work on the core and this site together, point it at a checkout instead (`"file:../lumenary-core"`, after `npm install` in the core): `next.config.ts` then lets Turbopack read the linked package (`turbopackAdditionalRoots`).
 
+## Mobile apps
+
+Lumenary Lingua is also an iOS app and an Android app ([Capacitor](https://capacitorjs.com) 8, app id `academy.lumenary.lingua`, in `ios/` and `android/`). Each carries the whole site and works fully offline: no account, no network, nothing sent anywhere.
+
+```bash
+npm run build          # the static export, out/
+npm run mobile:sync    # out/ → mobile/www (with the app shell) → ios/ and android/
+npx cap open ios       # Xcode (macOS); or: npx cap open android (Android Studio, JDK 21)
+```
+
+- **The website is unchanged.** `scripts/mobile-web.mjs` copies `out/` to `mobile/www` and adds two files from `mobile/shell/` to every page: `app.css` pads the pages for the notch, the status bar and the home indicator (the pages ask for `viewport-fit=cover`), and `app.js` opens other sites (Lumenary Scientia and Prep, the source code) in the system browser, sets the status bar to the page's theme, and reads `<Say>` phrases aloud with the device's own text-to-speech, since Android's WebView has no speech synthesis. Outside the apps `app.js` does nothing.
+- **Addresses work as on the web.** Capacitor's own server answers every address without a file extension with the root `index.html` (a single-page app's routing). The apps instead serve `/en/spanish/` from `en/spanish/index.html` and an unknown page from `404.html`: `ios/App/App/AppViewController.swift` and `android/app/src/main/java/academy/lumenary/lingua/StaticExportWebViewClient.java`. The root still picks a language.
+- **Speech:** `LinguaSpeechPlugin` (Swift and Java) reads a phrase with the system voices; the button appears only when the device has a voice for the language, as on the web.
+- **Icons and splash screens:** `mobile/assets/`, drawn from `public/favicon.svg` (the star on navy, without the rounded corners, which iOS and Android add themselves; the sources are in `mobile/assets/svg/`), made into every size by `npm run mobile:icons` ([@capacitor/assets](https://github.com/ionic-team/capacitor-assets)).
+- **CI** (`.github/workflows/mobile.yml`): every pull request builds the static export, a debug APK and an unsigned iOS simulator app, and uploads them. The release jobs (TestFlight, and a signed Android App Bundle) run on pushes to `main` and manual runs once their secrets are set: `APPLE_TEAM_ID`, `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_KEY_P8_BASE64`; `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`.
+
 ## Translations needing native review
 
 Every non-English interface string is an unreviewed machine draft. Most come from the main Lumenary repository's catalogues. These were written for this site and have had no review at all; please check them in `src/i18n/messages/{es,ar,hi,sw,zh-Hans}.json`:
