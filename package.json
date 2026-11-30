@@ -14,9 +14,19 @@
     "start": "node scripts/serve-static.mjs out 4173",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "mobile:web": "node scripts/mobile-web.mjs",
+    "mobile:sync": "npm run mobile:web && cap sync",
+    "mobile:icons": "npx -y @capacitor/assets@4.0.0 generate --assetPath mobile/assets --iosProject ios/App --androidProject android"
   },
   "dependencies": {
+    "@capacitor/android": "8.6.2",
+    "@capacitor/app": "8.1.2",
+    "@capacitor/browser": "8.0.5",
+    "@capacitor/core": "8.6.2",
+    "@capacitor/ios": "8.6.2",
+    "@capacitor/splash-screen": "8.0.2",
+    "@capacitor/status-bar": "8.0.4",
     "@lumenary/core": "https://github.com/lumenary-academy/lumenary-core/archive/refs/tags/v0.1.1.tar.gz",
     "@mdx-js/mdx": "3.1.1",
     "gray-matter": "4.0.3",
@@ -31,6 +41,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
+    "@capacitor/cli": "8.6.2",
     "@tailwindcss/postcss": "4.3.3",
     "@types/node": "22.20.5",
     "@types/react": "19.3.0",

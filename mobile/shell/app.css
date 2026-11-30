@@ -1,0 +1,48 @@
+/*
+ * Safe areas in the iOS and Android apps (scripts/mobile-web.mjs adds this to the copy of the site in
+ * mobile/www; the website never loads it). Every page asks for viewport-fit=cover, so it is drawn under
+ * the status bar, the notch and the home indicator, and pads itself here by env(safe-area-inset-*),
+ * which is 0 wherever there is nothing to avoid. Not in a cascade layer, so it wins over the site's
+ * layered styles.
+ */
+
+/* The sticky header reaches up under the status bar, in its own colour. */
+body > header.sticky {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* Pages without the header (the language picker at /, the 404 page). */
+body:not(:has(> header)) {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* The footer clears the home indicator. */
+body {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Landscape: keep text out of the notch. */
+.container-page {
+  padding-left: calc(1rem + env(safe-area-inset-left, 0px));
+  padding-right: calc(1rem + env(safe-area-inset-right, 0px));
+}
+@media (min-width: 640px) {
+  .container-page {
+    padding-left: calc(1.5rem + env(safe-area-inset-left, 0px));
+    padding-right: calc(1.5rem + env(safe-area-inset-right, 0px));
+  }
+}
+
+/* What sticks below the header, and anchors, move down with it. */
+html {
+  scroll-padding-top: calc(5.5rem + env(safe-area-inset-top, 0px));
+}
+.sticky.top-\[4\.5rem\] {
+  top: calc(4.5rem + env(safe-area-inset-top, 0px));
+}
+.sticky.top-24 {
+  top: calc(6rem + env(safe-area-inset-top, 0px));
+}
+.scroll-mt-24 {
+  scroll-margin-top: calc(6rem + env(safe-area-inset-top, 0px));
+}

@@ -3,3 +3,7 @@
 @import "tailwindcss";
 @import "@lumenary/core/styles.css";
 @source "../../node_modules/@lumenary/core/src";
+/* The mobile apps (ios/, android/, mobile/) are not part of the site. */
+@source not "../../ios";
+@source not "../../android";
+@source not "../../mobile";
