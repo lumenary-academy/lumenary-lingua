@@ -10,6 +10,8 @@ class AppViewController: CAPBridgeViewController {
 
     override func capacitorDidLoad() {
         bridge?.registerPluginInstance(LinguaSpeechPlugin())
+        // Swipe from the edge to go back (or forward), as in Safari: the app has no back button.
+        webView?.allowsBackForwardNavigationGestures = true
     }
 }
 
