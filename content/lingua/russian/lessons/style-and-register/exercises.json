@@ -1,0 +1,258 @@
+{
+  "lesson": "style-and-register",
+  "exercises": [
+    {
+      "id": "ru-style-which-style-article",
+      "type": "choice",
+      "prompt": "Which functional style is this? «В статье рассматривается влияние температуры на скорость реакции.»",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look at the verb: a passive in -ся, with nobody doing anything.",
+        "Where do you meet «статья», «влияние» and «скорость реакции»?"
+      ],
+      "options": [
+        { "id": "a", "label": "научный стиль", "correct": true, "feedback": "Yes: a term, verbal nouns and the passive «рассматривается» are the marks of the scientific style." },
+        { "id": "b", "label": "разговорный стиль", "correct": false, "feedback": "Not yet: in conversation you would hear «В статье пишут, как температура влияет на реакцию», with a vague «they» and a verb." },
+        { "id": "c", "label": "художественный стиль", "correct": false, "feedback": "Not yet: there is no image, rhythm or character here, only a topic and a passive verb." },
+        { "id": "d", "label": "официально-деловой стиль", "correct": false, "feedback": "Almost: it is bookish, but an official text gives rules or decisions («в соответствии с…»). Describing research is the scientific style." }
+      ],
+      "solution": "**научный стиль.** «Рассматривается» is a passive in -ся, «влияние» is a verbal noun, and «скорость реакции» is a term: three marks of the scientific style."
+    },
+    {
+      "id": "ru-style-cure-proverka",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Cure the канцелярит with one verb: «Инспектор **осуществляет проверку** документов» → «Инспектор ___ документы.»",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Which verb is hiding in the noun «проверка»?",
+        "The inspector does this regularly, now: imperfective, present tense, third person."
+      ],
+      "answers": [
+        "проверяет",
+        "Инспектор проверяет документы"
+      ],
+      "feedback": [
+        { "match": "проверит", "message": "Almost: «проверит» is the perfective, so it means «will check». For what he does now, use the imperfective: «проверяет»." },
+        { "match": "проверяет документов", "message": "Almost: the verb takes a direct object, so «документы» goes into the accusative, not the genitive that «проверку» needed. Type only «проверяет»." }
+      ],
+      "solution": "**Инспектор проверяет документы.** The empty verb «осуществлять» + the verbal noun «проверку» collapse into one verb, «проверять». The genitive «документов» becomes a plain accusative object."
+    },
+    {
+      "id": "ru-style-cure-pomogat",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Cure the канцелярит with one verb: «Волонтёры **оказывают помощь** пожилым соседям» → «Волонтёры ___ пожилым соседям.»",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "«Помощь» hides the verb «помогать».",
+        "The volunteers are «они»: imperfective present, third person plural."
+      ],
+      "answers": [
+        "помогают",
+        "Волонтёры помогают пожилым соседям",
+        "Волонтеры помогают пожилым соседям"
+      ],
+      "feedback": [
+        { "match": "помогают пожилых соседей", "message": "Almost: «помогать» takes the dative, as «оказывать помощь» did: «помогают пожилым соседям». Type only «помогают»." },
+        { "match": "помогает", "message": "Almost: «волонтёры» is plural, so the verb is «помогают»." },
+        { "match": "помогут", "message": "Almost: «помогут» is the perfective future (they will help). For what they do regularly, use the imperfective present «помогают»." }
+      ],
+      "solution": "**Волонтёры помогают пожилым соседям.** «Оказывать помощь» + dative is канцелярит for «помогать» + dative. The case of «соседям» stays the same."
+    },
+    {
+      "id": "ru-style-who-decided",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Rewrite with «мы» as the subject, so that someone owns the decision: «Было принято решение перенести встречу.»",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The verbal noun «решение» hides a verb: «решить».",
+        "The decision was made once and is done: perfective past, plural."
+      ],
+      "answers": [
+        "Мы решили перенести встречу",
+        "Мы решили встречу перенести",
+        "Мы приняли решение перенести встречу",
+        "Встречу мы решили перенести"
+      ],
+      "feedback": [
+        { "match": "Мы решали перенести встречу", "message": "Almost: «решали» is imperfective, a process of deciding. The decision was taken once and is done: «Мы решили перенести встречу»." },
+        { "match": "Мы решили переносить встречу", "message": "Almost: one meeting is moved once, so the infinitive is perfective too: «перенести встречу»." },
+        { "match": "Мы решили перенести встреча", "message": "Almost: «перенести» takes the accusative: «встречу»." }
+      ],
+      "solution": "**Мы решили перенести встречу.** The passive with no agent («было принято решение») hides who acted. With «мы» as the subject, the verbal noun turns back into a verb, perfective because the decision is a single completed act."
+    },
+    {
+      "id": "ru-style-lunch-adult",
+      "type": "choice",
+      "prompt": "An adult tells a colleague what she did at lunchtime. Which sentence sounds most natural?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One verb is said to children and guests rather than about yourself.",
+        "Naming the meal is the most natural choice of all."
+      ],
+      "options": [
+        { "id": "a", "label": "Я пообедала в столовой.", "correct": true, "feedback": "Yes: naming the meal («пообедать») is neutral and natural." },
+        { "id": "b", "label": "Я покушала в столовой.", "correct": false, "feedback": "Not yet: grammatically fine, but «кушать» about yourself sounds childish or affected to many speakers. Name the meal: «пообедала»." },
+        { "id": "c", "label": "Я вкусила пищу в столовой.", "correct": false, "feedback": "Not yet: «вкушать» is bookish and old, so in a canteen it sounds like a joke." },
+        { "id": "d", "label": "Я питалась в столовой.", "correct": false, "feedback": "Not yet: «питаться» is official and describes a habit («Студенты питаются в столовой»), not one lunch." }
+      ],
+      "solution": "**Я пообедала в столовой.** «Есть» and the meal verbs («завтракать, обедать, ужинать») are neutral; «кушать» is for children and guests; «вкушать» is bookish; «питаться» is official and habitual."
+    },
+    {
+      "id": "ru-style-greeting-stranger",
+      "type": "choice",
+      "prompt": "You are writing a first, formal email to Ирина Сергеевна Волкова, whom you have never met. Which greeting is best?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A formal letter uses the first name and the patronymic.",
+        "Which adjective opens formal letters?"
+      ],
+      "options": [
+        { "id": "a", "label": "Уважаемая Ирина Сергеевна!", "correct": true, "feedback": "Yes: «уважаемая» + first name and patronymic, with the traditional exclamation mark." },
+        { "id": "b", "label": "Дорогая Ира!", "correct": false, "feedback": "Not yet: «Ира» is the short name of friends and family, and «дорогая» is for people you are close to." },
+        { "id": "c", "label": "Привет, Ирина!", "correct": false, "feedback": "Not yet: «привет» is conversational, for friends and people you say «ты» to." },
+        { "id": "d", "label": "Уважаемая госпожа Волкова Ирина Сергеевна!", "correct": false, "feedback": "Almost: it is respectful but heavy. In letters, «уважаемая» + first name and patronymic is enough." }
+      ],
+      "solution": "**Уважаемая Ирина Сергеевна!** The first name and patronymic carry the respect; the exclamation mark is the traditional punctuation, and the letter then starts on a new line with a capital."
+    },
+    {
+      "id": "ru-style-sign-off",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Type the standard formal sign-off that goes before your name, the Russian for \"Yours sincerely\".",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Two words: a preposition and the noun «уважение».",
+        "«С» takes the instrumental here."
+      ],
+      "answers": [
+        "С уважением",
+        "С уважением,"
+      ],
+      "feedback": [
+        { "match": "С уважение", "message": "Almost: «с» meaning \"with\" takes the instrumental: «с уважением»." },
+        { "match": "С наилучшими пожеланиями", "message": "That exists (\"With best wishes\") and is warmer. The standard formal sign-off is «С уважением»." }
+      ],
+      "solution": "**С уважением,** followed by your name on the next line, with no full stop after the name."
+    },
+    {
+      "id": "ru-style-vy-to-a-team",
+      "type": "choice",
+      "prompt": "You are thanking the whole team of a library in a letter. Which is right?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The capital in «Вы» is a courtesy to one reader.",
+        "How many readers are there?"
+      ],
+      "options": [
+        { "id": "a", "label": "Уважаемые коллеги! Благодарю вас за помощь.", "correct": true, "feedback": "Yes: to several people, «вы» is a plain plural and takes no capital." },
+        { "id": "b", "label": "Уважаемые коллеги! Благодарю Вас за помощь.", "correct": false, "feedback": "Almost: the capital «Вы» is for one reader. To a whole team, write «вас»." },
+        { "id": "c", "label": "Уважаемые коллеги! Благодарю тебя за помощь.", "correct": false, "feedback": "Not yet: «тебя» is one person you are close to; a team is «вы», and here «вас»." }
+      ],
+      "solution": "**Уважаемые коллеги! Благодарю вас за помощь.** «Вы» with a capital is a mark of respect to a single reader in a letter; to a group it is simply the plural «вы»."
+    },
+    {
+      "id": "ru-style-stress-zvonit",
+      "type": "choice",
+      "prompt": "You are on the radio. Which stress is the dictionaries' norm in «Он вам ___ завтра»?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This is the most famous stress in Russian usage debates.",
+        "The norm keeps the stress on the ending throughout: звоню́, звони́шь…"
+      ],
+      "options": [
+        { "id": "a", "label": "позвони́т", "correct": true, "feedback": "Yes: the norm is звони́т, позвони́т, with the stress on the ending." },
+        { "id": "b", "label": "позво́нит", "correct": false, "feedback": "Not yet: you will hear it often in casual speech, but many listeners notice it. On the radio, say позвони́т." },
+        { "id": "c", "label": "Both are equally standard.", "correct": false, "feedback": "Not yet: dictionaries give only позвони́т. The other stress is widespread in speech but is not the norm." }
+      ],
+      "solution": "**позвони́т.** The verb keeps its stress on the ending: звоню́, звони́шь, звони́т. The stress on the stem is common in casual speech, and it has become a social signal, so in formal speech use the norm."
+    },
+    {
+      "id": "ru-style-application-dative",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "An application begins with the addressee. Write \"To the director of the library\" (директор библиотеки) as the first line.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The addressee goes into the case of \"to whom\".",
+        "Only «директор» changes; «библиотеки» is already a genitive."
+      ],
+      "answers": [
+        "Директору библиотеки"
+      ],
+      "feedback": [
+        { "match": "Директор библиотеки", "message": "Almost: the addressee of an application is in the dative: «Директору библиотеки»." },
+        { "match": "Директора библиотеки", "message": "Almost: that is the genitive. The addressee takes the dative («кому?»): «Директору библиотеки»." },
+        { "match": "К директору библиотеки", "message": "Almost: no preposition is needed in the header; the dative alone says \"to\": «Директору библиотеки»." }
+      ],
+      "solution": "**Директору библиотеки.** The header of an «заявление» puts the addressee in the dative and the sender after «от» in the genitive: «Директору библиотеки Ивановой И. П. от Сары Браун»."
+    },
+    {
+      "id": "ru-style-conversational-marks",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these are typical of the conversational style? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Think of a message to a neighbour.",
+        "Two of the options belong on notices and in reports."
+      ],
+      "options": [
+        { "id": "a", "label": "Ellipsis: «Ты куда? — На дачу.»", "correct": true, "feedback": "Yes: speech leaves out what the situation makes clear." },
+        { "id": "b", "label": "Particles such as «ну, же, вот»", "correct": true, "feedback": "Yes: particles carry the speaker's attitude, and speech is full of them." },
+        { "id": "c", "label": "The vague \"they\": «меняют трубу»", "correct": true, "feedback": "Yes: the third person plural without a subject is everywhere in speech." },
+        { "id": "d", "label": "Chains of genitives: «повышения уровня качества обслуживания»", "correct": false, "feedback": "Not yet: chains of genitives belong to official writing, and outside it they are канцелярит." },
+        { "id": "e", "label": "Commands in the infinitive: «Не прислоняться»", "correct": false, "feedback": "Not yet: the infinitive command is the voice of signs and notices. A neighbour would say «Не прислоняйся»." }
+      ],
+      "solution": "**Ellipsis, particles and the vague \"they\"** mark the conversational style. Genitive chains and infinitive commands belong to the official style."
+    },
+    {
+      "id": "ru-style-shkaf-joke",
+      "type": "choice",
+      "prompt": "In «Вишнёвый сад» (1904), Gaev begins a speech: «Дорогой, многоуважаемый шкаф!» What makes it funny?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Where do you usually find the word «многоуважаемый»?",
+        "Who, or what, is being addressed?"
+      ],
+      "options": [
+        { "id": "a", "label": "The solemn style of an anniversary speech is addressed to a piece of furniture.", "correct": true, "feedback": "Yes: the joke is the clash of registers, high words spent on a bookcase." },
+        { "id": "b", "label": "It contains a grammatical mistake.", "correct": false, "feedback": "Not yet: the grammar is perfect. The joke lies in the register." },
+        { "id": "c", "label": "«Шкаф» is a rude word.", "correct": false, "feedback": "Not yet: «шкаф» is a neutral word for a cupboard or a bookcase." },
+        { "id": "d", "label": "It is a regional dialect form.", "correct": false, "feedback": "Not yet: every word is standard. The comedy is style aimed at the wrong object." }
+      ],
+      "solution": "**A clash of registers.** «Многоуважаемый» belongs to jubilees and official letters; «шкаф» to the furniture shop. The phrase is still quoted for solemn words wasted on nothing."
+    },
+    {
+      "id": "ru-style-ochi-meaning",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What does the poetic word «очи» mean? Answer in English.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Its neutral equivalent is «глаза».",
+        "You see with them."
+      ],
+      "answers": [
+        "eyes",
+        "the eyes"
+      ],
+      "solution": "**Eyes.** «Очи» is the old, poetic word for «глаза». It survives in poetry and songs, and in the bookish adverb «воочию», \"with one's own eyes\"."
+    }
+  ]
+}
