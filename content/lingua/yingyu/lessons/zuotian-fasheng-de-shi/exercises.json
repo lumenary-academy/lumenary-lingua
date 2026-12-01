@@ -1,0 +1,471 @@
+{
+  "lesson": "zuotian-fasheng-de-shi",
+  "exercises": [
+    {
+      "id": "went-yesterday",
+      "type": "choice",
+      "prompt": "选出正确的一句：**我昨天去看电影了。**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "句子里有 *yesterday*，动词还要不要变？",
+        "*go* 是不规则动词，它的过去式不加 -ed。"
+      ],
+      "solution": "**I went to the cinema yesterday.** 事情发生在过去，英语的动词本身就要变成过去式：*go → went*。中文靠“昨天”就够了，英语有了 *yesterday* 动词也照样要变。*was go* 是把 *was* 当成了过去的标记；*goed* 是把不规则动词当成了规则动词。",
+      "options": [
+        {
+          "id": "a",
+          "label": "I go to the cinema yesterday.",
+          "correct": false,
+          "feedback": "还差一点：有 *yesterday* 也不够，动词要变成过去式 *went*。"
+        },
+        {
+          "id": "b",
+          "label": "I went to the cinema yesterday.",
+          "correct": true,
+          "feedback": "对！*go* 的过去式是 *went*。"
+        },
+        {
+          "id": "c",
+          "label": "I was go to the cinema yesterday.",
+          "correct": false,
+          "feedback": "还差一点：一般过去时不用 *was* 加原形，只要把动词变成过去式：*went*。"
+        },
+        {
+          "id": "d",
+          "label": "I goed to the cinema yesterday.",
+          "correct": false,
+          "feedback": "还差一点：*go* 是不规则动词，过去式是 *went*，不是 *goed*。"
+        }
+      ]
+    },
+    {
+      "id": "past-of-buy",
+      "type": "text",
+      "lang": "en",
+      "prompt": "写出 **buy**（买）的过去式。",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*buy* 是不规则动词，和 *think → thought* 是一组。",
+        "它以 *-ought* 结尾。"
+      ],
+      "solution": "**bought** /bɔːt/。*buy → bought*，*bring → brought*，*think → thought*，这几个动词的过去式都以 *-ought* 结尾，*gh* 不发音。",
+      "answers": [
+        "bought"
+      ],
+      "feedback": [
+        {
+          "match": "buyed",
+          "message": "还差一点：*buy* 是不规则动词，过去式是 *bought*。"
+        },
+        {
+          "match": "brought",
+          "message": "差不多了：*brought* 是 *bring*（带来）的过去式。*buy* 的过去式是 *bought*，没有 r。"
+        },
+        {
+          "match": "boughted",
+          "message": "还差一点：*bought* 本身就是过去式，不用再加 -ed。"
+        }
+      ]
+    },
+    {
+      "id": "tired-yesterday",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**我昨天很累。**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "形容词 *tired* 前面要有 be 动词。",
+        "主语是 *I*，过去时的 be 用哪个？"
+      ],
+      "solution": "**I was tired yesterday.** 中文形容词可以直接作谓语（“我很累”），英语要用 be 动词；说的是昨天，所以用过去式 *was*。“很”在这里只是让句子听起来完整，不一定要译成 *very*；说 *I was very tired yesterday* 也对。",
+      "answers": [
+        "I was tired yesterday",
+        "Yesterday I was tired",
+        "Yesterday, I was tired",
+        "I was very tired yesterday",
+        "Yesterday I was very tired",
+        "Yesterday, I was very tired",
+        "I felt tired yesterday",
+        "I felt very tired yesterday"
+      ],
+      "feedback": [
+        {
+          "match": "I tired yesterday",
+          "message": "还差一点：形容词前面要有 be 动词，过去时用 *was*：*I was tired yesterday.*"
+        },
+        {
+          "match": "I very tired yesterday",
+          "message": "还差一点：形容词前面要有 be 动词，过去时用 *was*：*I was very tired yesterday.*"
+        },
+        {
+          "match": "I am tired yesterday",
+          "message": "还差一点：*yesterday* 是过去，*am* 要换成 *was*。"
+        },
+        {
+          "match": "I was tire yesterday",
+          "message": "差不多了：形容词是 *tired*，别丢了词尾的 d。"
+        }
+      ]
+    },
+    {
+      "id": "ed-sound",
+      "type": "choice",
+      "prompt": "哪个词的 *-ed* 要读成 /ɪd/，也就是比原形多一个音节？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*-ed* 只有在 t 或 d 后面才多一个音节。",
+        "看看原形最后一个音是不是 t 或 d。"
+      ],
+      "solution": "**wanted** /ˈwɒntɪd/：*want* 以 t 结尾，所以 *-ed* 读 /ɪd/，多一个音节。*worked* /wɜːkt/ 和 *watched* /wɒtʃt/ 的 *-ed* 读 /t/，*played* /pleɪd/ 读 /d/，它们都只有一个音节。",
+      "options": [
+        {
+          "id": "a",
+          "label": "worked",
+          "correct": false,
+          "feedback": "还差一点：*work* 以 k 结尾，*-ed* 读 /t/，*worked* 只有一个音节。"
+        },
+        {
+          "id": "b",
+          "label": "played",
+          "correct": false,
+          "feedback": "还差一点：*play* 以元音结尾，*-ed* 读 /d/，*played* 只有一个音节。"
+        },
+        {
+          "id": "c",
+          "label": "wanted",
+          "correct": true,
+          "feedback": "对！*want* 以 t 结尾，*wanted* 读 /ˈwɒntɪd/，两个音节。"
+        },
+        {
+          "id": "d",
+          "label": "watched",
+          "correct": false,
+          "feedback": "还差一点：*watch* 以 ch 结尾，*-ed* 读 /t/，*watched* 只有一个音节。"
+        }
+      ]
+    },
+    {
+      "id": "its-raining",
+      "type": "choice",
+      "prompt": "你看着窗外，对朋友说：**“下雨了！”** 英语怎么说最自然？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "雨是什么时候在下？过去，还是现在？",
+        "这里的“了”表示情况变了，不表示过去。"
+      ],
+      "solution": "**It's raining!** 这里的“了”表示情况发生了变化：刚才没下，现在下起来了。雨**现在**正在下，所以英语用现在进行时（下一课会细讲）。*It rained* 说的是过去下过雨，现在不一定在下。",
+      "options": [
+        {
+          "id": "a",
+          "label": "It rained!",
+          "correct": false,
+          "feedback": "还差一点：*It rained* 是过去下过雨。你看到的雨现在正在下。"
+        },
+        {
+          "id": "b",
+          "label": "It's raining!",
+          "correct": true,
+          "feedback": "对！“了”在这里表示变化，雨是现在在下。"
+        },
+        {
+          "id": "c",
+          "label": "It was rain!",
+          "correct": false,
+          "feedback": "还差一点：*rain* 在这里是动词，不能放在 *was* 后面；而且雨是现在在下，不是过去。"
+        }
+      ]
+    },
+    {
+      "id": "didnt-go-to-work",
+      "type": "text",
+      "lang": "en",
+      "prompt": "改成否定句：**I went to work yesterday.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "过去时的否定要请帮手 *didn't*。",
+        "*didn't* 后面的动词回到原形。"
+      ],
+      "solution": "**I didn't go to work yesterday.**（或 *I did not go to work yesterday.*）*didn't* 已经表示了过去，所以 *went* 要变回原形 *go*。这和中文有点像：“我去了”变成否定时说“我没去”，“了”也去掉了。",
+      "answers": [
+        "I didn't go to work yesterday",
+        "I did not go to work yesterday",
+        "Yesterday I didn't go to work",
+        "Yesterday, I didn't go to work",
+        "Yesterday I did not go to work",
+        "Yesterday, I did not go to work"
+      ],
+      "feedback": [
+        {
+          "match": "I didn't went to work yesterday",
+          "message": "还差一点：*didn't* 已经表示过去，后面用原形：*I didn't go to work yesterday.*"
+        },
+        {
+          "match": "I did not went to work yesterday",
+          "message": "还差一点：*did not* 已经表示过去，后面用原形：*I did not go to work yesterday.*"
+        },
+        {
+          "match": "I not went to work yesterday",
+          "message": "还差一点：英语的否定要请帮手 *didn't*：*I didn't go to work yesterday.*"
+        },
+        {
+          "match": "I don't go to work yesterday",
+          "message": "差不多了：说的是昨天，帮手要用过去式 *didn't*：*I didn't go to work yesterday.*"
+        }
+      ]
+    },
+    {
+      "id": "where-did-you-go",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**你昨天去哪儿了？**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "英语把疑问词 *where* 放在句首。",
+        "顺序是：疑问词 + *did* + 主语 + 动词原形 + 其他。"
+      ],
+      "solution": "**Where did you go yesterday?** 中文的“哪儿”留在原处，英语要把 *where* 提到句首，后面接帮手 *did*，再接主语 *you* 和原形 *go*。不说 *Where you went yesterday?*，也不说 *Where did you went?*",
+      "answers": [
+        "Where did you go yesterday",
+        "Yesterday, where did you go",
+        "Yesterday where did you go",
+        "Where did you go to yesterday"
+      ],
+      "feedback": [
+        {
+          "match": "Where you went yesterday",
+          "message": "还差一点：英语的疑问句要请帮手 *did*，放在主语前面：*Where did you go yesterday?*"
+        },
+        {
+          "match": "Where did you went yesterday",
+          "message": "差不多了：*did* 已经表示过去，后面用原形 *go*：*Where did you go yesterday?*"
+        },
+        {
+          "match": "You went where yesterday",
+          "message": "差不多了：这样问在口语里表示惊讶，比如没听清或不相信。一般的问题说 *Where did you go yesterday?*"
+        }
+      ]
+    },
+    {
+      "id": "three-days-ago",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**三天前**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "表示“……前”的词放在时间段的后面。",
+        "这个词是 *a-* 开头的三个字母。"
+      ],
+      "solution": "**three days ago** —— *ago* 放在时间段后面，和中文“前”的位置一样：*two weeks ago*（两周前），*a long time ago*（很久以前）。*before* 要接一个时间点，比如 *before Monday*（周一之前），不能直接说 *before three days*。",
+      "answers": [
+        "three days ago",
+        "3 days ago"
+      ],
+      "feedback": [
+        {
+          "match": "before three days",
+          "message": "还差一点：表示“从现在往前数三天”，英语用 *ago*，放在后面：*three days ago*。"
+        },
+        {
+          "match": "ago three days",
+          "message": "差不多了：*ago* 要放在时间段后面：*three days ago*。"
+        },
+        {
+          "match": "three days before",
+          "message": "差不多了：*three days before* 是“在那之前三天”，用于讲故事里的某个过去时刻。从现在往前数，说 *three days ago*。"
+        }
+      ]
+    },
+    {
+      "id": "last-night",
+      "type": "choice",
+      "prompt": "“**昨晚**我看了一场足球比赛。”里的“昨晚”怎么说？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“上周”是 *last week*，“昨晚”也用同一个词。",
+        "前面不加 *the*，也不加介词。"
+      ],
+      "solution": "**last night** → *I watched a football match last night.* 英语可以说 *yesterday morning*、*yesterday afternoon*、*yesterday evening*，但“昨晚”一般说 *last night*。和 *last week* 一样，前面不加 *the*，也不加 *in* 或 *on*。",
+      "options": [
+        {
+          "id": "a",
+          "label": "yesterday night",
+          "correct": false,
+          "feedback": "还差一点：英语一般不说 *yesterday night*，“昨晚”是 *last night*。"
+        },
+        {
+          "id": "b",
+          "label": "last night",
+          "correct": true,
+          "feedback": "对！*last night* 就是“昨晚”。"
+        },
+        {
+          "id": "c",
+          "label": "the last night",
+          "correct": false,
+          "feedback": "还差一点：*the last night* 是“最后一晚”，比如旅行的最后一晚。“昨晚”不加 *the*。"
+        },
+        {
+          "id": "d",
+          "label": "in last night",
+          "correct": false,
+          "feedback": "还差一点：*last night* 前面不加介词。"
+        }
+      ]
+    },
+    {
+      "id": "short-answer-did",
+      "type": "choice",
+      "prompt": "朋友问：*Did you see the new film?* 你看了，怎么简短回答？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "简短回答用问句里的那个帮手。",
+        "问句用的是 *did*。"
+      ],
+      "solution": "**Yes, I did.** 简短回答重复问句里的帮手：用 *did* 问，就用 *did* 答。否定回答是 *No, I didn't.* 只说 *Yes* 也行，但加上 *I did* 更完整、更自然。",
+      "options": [
+        {
+          "id": "a",
+          "label": "Yes, I did.",
+          "correct": true,
+          "feedback": "对！用 *did* 问，就用 *did* 答。"
+        },
+        {
+          "id": "b",
+          "label": "Yes, I saw.",
+          "correct": false,
+          "feedback": "还差一点：简短回答不重复主要动词，而是重复帮手：*Yes, I did.*"
+        },
+        {
+          "id": "c",
+          "label": "Yes, I was.",
+          "correct": false,
+          "feedback": "还差一点：*was* 回答的是 *Were you…?* 这里问句用的是 *did*。"
+        },
+        {
+          "id": "d",
+          "label": "Yes, I see.",
+          "correct": false,
+          "feedback": "还差一点：*I see* 意思是“我明白了”。简短回答要说 *Yes, I did.*"
+        }
+      ]
+    },
+    {
+      "id": "was-born",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填一个词：**I ______ born in 2003.**（我 2003 年出生。）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "英语的“出生”是 *be born*。",
+        "出生是过去的事，主语是 *I*。"
+      ],
+      "solution": "**was** → *I was born in 2003.* “出生”在英语里是 *be born*，说过去就用 *was born*（主语是复数或 *you* 时用 *were born*）。不说 *I born*，也不说 *I am born*。",
+      "answers": [
+        "was",
+        "I was born in 2003"
+      ],
+      "feedback": [
+        {
+          "match": "am",
+          "message": "还差一点：出生是过去的事，要用过去式 *was*。"
+        },
+        {
+          "match": "were",
+          "message": "差不多了：*were* 用于 *you*、*we*、*they*。主语是 *I*，用 *was*。"
+        },
+        {
+          "match": "is",
+          "message": "还差一点：主语是 *I*，而且出生是过去的事：*I was born*。"
+        }
+      ]
+    },
+    {
+      "id": "le-not-past",
+      "type": "choice",
+      "prompt": "下面哪句中文里的“了”说的**不是**过去的事？",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“了”表示完成或变化，不表示时间。",
+        "找一句说的是将来的事。"
+      ],
+      "solution": "**你吃了饭再走吧。** 这里的“了”表示“吃饭”这件事要先完成，但吃饭和走都还没发生，是将来的事。英语可以说 *Have something to eat before you go.* 另外两句说的都是过去：*I bought a book yesterday.* *He went to Shanghai last year.* 所以“了”不能当作过去时的标志。",
+      "options": [
+        {
+          "id": "a",
+          "label": "我昨天买了一本书。",
+          "correct": false,
+          "feedback": "还差一点：这句说的是昨天，是过去：*I bought a book yesterday.*"
+        },
+        {
+          "id": "b",
+          "label": "他去年去了上海。",
+          "correct": false,
+          "feedback": "还差一点：这句说的是去年，是过去：*He went to Shanghai last year.*"
+        },
+        {
+          "id": "c",
+          "label": "你吃了饭再走吧。",
+          "correct": true,
+          "feedback": "对！“了”表示先完成吃饭，但这件事还没发生，是将来。"
+        }
+      ]
+    },
+    {
+      "id": "didnt-call-me",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**他昨天没给我打电话。**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“没……”在过去时里用 *didn't* + 原形。",
+        "“给……打电话”可以用一个动词 *call*，后面直接接人。"
+      ],
+      "solution": "**He didn't call me yesterday.** “没”对应 *didn't*，后面用原形 *call*。“给我打电话”在英语里就是 *call me*，不需要“给”（*to*）。英国英语也常说 *phone me* 或 *ring me*，都对。",
+      "answers": [
+        "He didn't call me yesterday",
+        "He did not call me yesterday",
+        "Yesterday he didn't call me",
+        "Yesterday, he didn't call me",
+        "Yesterday he did not call me",
+        "Yesterday, he did not call me",
+        "He didn't phone me yesterday",
+        "He did not phone me yesterday",
+        "He didn't ring me yesterday",
+        "He did not ring me yesterday",
+        "He didn't give me a call yesterday",
+        "He didn't telephone me yesterday"
+      ],
+      "feedback": [
+        {
+          "match": "He didn't called me yesterday",
+          "message": "差不多了：*didn't* 后面用原形：*He didn't call me yesterday.*"
+        },
+        {
+          "match": "He no call me yesterday",
+          "message": "还差一点：英语的否定要请帮手 *didn't*：*He didn't call me yesterday.*"
+        },
+        {
+          "match": "He didn't call to me yesterday",
+          "message": "差不多了：*call* 后面直接接人，不加 *to*：*He didn't call me yesterday.*"
+        },
+        {
+          "match": "She didn't call me yesterday",
+          "message": "差不多了：句子说的是“他”，男性用 *he*：*He didn't call me yesterday.*"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "lesson": "zhengzai-fasheng",
+  "exercises": [
+    {
+      "id": "look-its-snowing",
+      "type": "choice",
+      "prompt": "选出正确的一句：**快看！下雪了！**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "雪是现在正在下吗？",
+        "此刻正在发生的事，用 *be* + *-ing*。"
+      ],
+      "solution": "**Look! It's snowing!** 雪此刻正在下，所以用现在进行时：*is* + *snowing*。*It snows* 说的是习惯或常态，比如 *It snows a lot in Harbin*（哈尔滨经常下雪）。进行时少不了 *be*，也少不了 *-ing*。",
+      "options": [
+        { "id": "a", "label": "Look! It snows!", "correct": false, "feedback": "还差一点：*It snows* 说的是常态。雪正在下，用 *It's snowing*。" },
+        { "id": "b", "label": "Look! It's snowing!", "correct": true, "feedback": "对！此刻正在发生，用现在进行时。" },
+        { "id": "c", "label": "Look! It snowing!", "correct": false, "feedback": "还差一点：进行时要有 *be*：*It's snowing*。" },
+        { "id": "d", "label": "Look! It is snow!", "correct": false, "feedback": "还差一点：*be* 后面的动词要带 *-ing*：*It is snowing*。" }
+      ]
+    },
+    {
+      "id": "im-cooking",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**我正在做饭。**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "进行时是 *am/is/are* + 动词的 *-ing* 形式。",
+        "“做饭”可以用 *cook* 一个词。"
+      ],
+      "solution": "**I'm cooking.**（或 *I am cooking.*）也可以说 *I'm cooking dinner* 或 *I'm making dinner*。中文的“正在”可以省，英语的 *-ing* 一定要有，*be* 也一定要有。",
+      "answers": [
+        "I'm cooking",
+        "I am cooking",
+        "I'm cooking now",
+        "I am cooking now",
+        "I'm cooking right now",
+        "I am cooking right now",
+        "I'm cooking at the moment",
+        "I am cooking at the moment",
+        "I'm cooking dinner",
+        "I am cooking dinner",
+        "I'm cooking lunch",
+        "I am cooking lunch",
+        "I'm making dinner",
+        "I am making dinner",
+        "I'm making lunch",
+        "I am making lunch",
+        "I'm cooking a meal",
+        "I am cooking a meal",
+        "I'm making a meal",
+        "I am making a meal"
+      ],
+      "feedback": [
+        { "match": "I cooking", "message": "还差一点：进行时要有 *be*：*I'm cooking.*" },
+        { "match": "I am cook", "message": "还差一点：*be* 后面的动词要带 *-ing*：*I am cooking.*" },
+        { "match": "I cook", "message": "差不多了：*I cook* 说的是习惯（我平时做饭）。正在做，说 *I'm cooking.*" },
+        { "match": "I'm doing dinner", "message": "差不多了：“做饭”英语一般说 *cook* 或 *make dinner*：*I'm cooking.*" }
+      ]
+    },
+    {
+      "id": "what-do-you-do",
+      "type": "choice",
+      "prompt": "聚会上，刚认识的人问你：*What do you do?* 他想知道什么？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "这是一般现在时，说的是习惯和常态。",
+        "问此刻在做什么，要用进行时。"
+      ],
+      "solution": "**你是做什么工作的？** *What do you do?* 用一般现在时，问的是常态，也就是职业。可以回答 *I'm a nurse* 或 *I'm a student*。问“你现在在干什么”，要说 *What are you doing?*",
+      "options": [
+        { "id": "a", "label": "你是做什么工作的？", "correct": true, "feedback": "对！*What do you do?* 问的是职业。" },
+        { "id": "b", "label": "你现在在干什么？", "correct": false, "feedback": "还差一点：问此刻在做什么，要用进行时 *What are you doing?*" },
+        { "id": "c", "label": "你会做什么？", "correct": false, "feedback": "还差一点：问能力要用 *can*：*What can you do?*" }
+      ]
+    },
+    {
+      "id": "i-know-the-answer",
+      "type": "text",
+      "lang": "en",
+      "prompt": "改正这句话：**✗ I'm knowing the answer.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*know* 表示动作还是状态？",
+        "状态动词一般不用进行时。"
+      ],
+      "solution": "**I know the answer.** *know* 是状态动词，一般不用进行时。好在中文也一样，不说“我在知道”。同类的还有 *understand, want, need, like, believe*。",
+      "answers": ["I know the answer"],
+      "feedback": [
+        { "match": "I am knowing the answer", "message": "还差一点：*know* 是状态动词，不用进行时：*I know the answer.*" },
+        { "match": "I knowing the answer", "message": "还差一点：*know* 不用 *-ing* 形式：*I know the answer.*" },
+        { "match": "I knew the answer", "message": "差不多了：*I knew* 是过去“当时知道”。改正原句只要去掉进行时：*I know the answer.*" },
+        { "match": "I am know the answer", "message": "还差一点：去掉 *am*，用一般现在时：*I know the answer.*" }
+      ]
+    },
+    {
+      "id": "door-is-open",
+      "type": "choice",
+      "prompt": "“**门开着。**”英语怎么说？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "门在动吗？还是只是处于“开”的状态？",
+        "*open* 也可以是形容词。"
+      ],
+      "solution": "**The door is open.** “门开着”说的是一种状态，英语用 *be* + 形容词 *open*。*The door is opening* 是“门正在打开”，门在动。“着”不等于英语的进行时，要看说的是动作还是状态。",
+      "options": [
+        { "id": "a", "label": "The door is open.", "correct": true, "feedback": "对！状态用 *be* + 形容词。" },
+        { "id": "b", "label": "The door is opening.", "correct": false, "feedback": "还差一点：*is opening* 是“正在打开”，门在动。“门开着”是状态：*The door is open.*" },
+        { "id": "c", "label": "The door opens.", "correct": false, "feedback": "还差一点：*The door opens* 说的是习惯或规律，比如“门每天八点开”。" },
+        { "id": "d", "label": "The door is opened.", "correct": false, "feedback": "还差一点：*is opened* 是被动，强调“被打开”这个动作。描述状态，说 *The door is open.*" }
+      ]
+    },
+    {
+      "id": "was-taking-a-shower",
+      "type": "text",
+      "lang": "en",
+      "prompt": "用 *take* 的正确形式填空：**When you called, I ______ a shower.**（你打电话来的时候，我正在洗澡。）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "洗澡是长动作，在电话打来的时候已经在进行了。",
+        "过去进行时是 *was/were* + *-ing*。主语是 *I*。"
+      ],
+      "solution": "**was taking** → *When you called, I was taking a shower.* 洗澡是正在进行的长动作，用过去进行时；打电话是突然发生的短动作，用一般过去时。英国英语也常说 *I was having a shower*。",
+      "answers": ["was taking", "I was taking a shower", "When you called, I was taking a shower", "When you called I was taking a shower"],
+      "feedback": [
+        { "match": "took", "message": "差不多了：*I took a shower* 是“我（接着）洗了澡”。电话打来时澡已经在洗了，用 *was taking*。" },
+        { "match": "were taking", "message": "差不多了：主语是 *I*，用 *was*：*was taking*。" },
+        { "match": "am taking", "message": "还差一点：这是过去的事，用 *was taking*。" },
+        { "match": "was take", "message": "还差一点：*was* 后面的动词要带 *-ing*：*was taking*。" },
+        { "match": "was having", "message": "差不多了：*was having a shower* 是很自然的英国说法！不过题目要求用 *take*：*was taking*。" }
+      ]
+    },
+    {
+      "id": "looking-for-keys",
+      "type": "choice",
+      "prompt": "“**我在找我的钥匙。**”英语怎么说？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“找”是过程，“找到”是结果。",
+        "*find* 是“找到”。"
+      ],
+      "solution": "**I'm looking for my keys.** 中文的“找”和“找到”只差一个字，英语却是两个词：过程是 *look for*，结果是 *find*。正在进行的是过程，所以用 *looking for*。找着了，再说 *I found them!*",
+      "options": [
+        { "id": "a", "label": "I'm looking for my keys.", "correct": true, "feedback": "对！过程用 *look for*。" },
+        { "id": "b", "label": "I'm finding my keys.", "correct": false, "feedback": "还差一点：*find* 是“找到”，是结果。过程是 *look for*。" },
+        { "id": "c", "label": "I look for my keys.", "correct": false, "feedback": "还差一点：这是一般现在时，说的是习惯。正在找，用 *I'm looking for*。" },
+        { "id": "d", "label": "I'm looking my keys.", "correct": false, "feedback": "还差一点：“找”是 *look for*，*for* 不能少。" }
+      ]
+    },
+    {
+      "id": "is-she-working",
+      "type": "text",
+      "lang": "en",
+      "prompt": "改成一般疑问句：**She is working today.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "进行时的疑问句不用 *do*。",
+        "把 *is* 放到主语前面。"
+      ],
+      "solution": "**Is she working today?** 进行时本来就有 *be*，提问时把 *be* 移到主语前面就行，不用 *do* 或 *does*。回答：*Yes, she is.* / *No, she isn't.*",
+      "answers": ["Is she working today"],
+      "feedback": [
+        { "match": "Does she working today", "message": "还差一点：进行时提问不用 *does*，把 *is* 提前：*Is she working today?*" },
+        { "match": "Does she work today", "message": "差不多了：这是一般现在时的问法。原句是进行时，提问说 *Is she working today?*" },
+        { "match": "She is working today?", "message": "差不多了：口语里用升调这样问也行，表示有点意外。标准的疑问句是 *Is she working today?*" },
+        { "match": "Is she work today", "message": "还差一点：*working* 的 *-ing* 不能丢：*Is she working today?*" }
+      ]
+    },
+    {
+      "id": "stative-or-not",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "下面哪几句是**正确**的？（可以选多个）",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*need* 和“有”意思的 *have* 是状态动词。",
+        "*have lunch*（吃午饭）和 *think about*（考虑）是动作。"
+      ],
+      "solution": "正确的是 **I need a pen**、**We're having lunch** 和 **I'm thinking about it**。*need* 是状态动词，不说 *I'm needing*。*have* 表示“吃、喝”时是动作，可以用进行时；表示“有”时是状态，所以不说 *She's having a car*。*think* 表示“考虑”时是动作，可以用进行时；表示“认为”时是状态：*I think so.*",
+      "options": [
+        { "id": "a", "label": "I need a pen.", "correct": true, "feedback": "对：*need* 是状态动词，用一般现在时。" },
+        { "id": "b", "label": "I'm needing a pen.", "correct": false, "feedback": "这句不对：*need* 是状态动词，不用进行时。" },
+        { "id": "c", "label": "We're having lunch.", "correct": true, "feedback": "对：*have lunch* 是“吃午饭”，是动作。" },
+        { "id": "d", "label": "She's having a car.", "correct": false, "feedback": "这句不对：表示“有”的 *have* 是状态，说 *She has a car*。" },
+        { "id": "e", "label": "I'm thinking about it.", "correct": true, "feedback": "对：*think about* 是“考虑”，是动作。" }
+      ]
+    },
+    {
+      "id": "wearing-a-blue-coat",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**他穿着一件蓝色的外套。**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“穿着”这里可以用进行时。",
+        "“穿着”用 *wear*，不用 *dress*。"
+      ],
+      "solution": "**He's wearing a blue coat.** 说一个人现在身上穿的东西，英语用 *wear* 的进行时。*a blue jacket* 也行（*jacket* 是较短的外套）。*dress* 是“给……穿衣服”或“穿衣打扮”，不能直接接衣服。也可以说 *He has a blue coat on*。",
+      "answers": [
+        "He's wearing a blue coat",
+        "He is wearing a blue coat",
+        "He's wearing a blue jacket",
+        "He is wearing a blue jacket",
+        "He has a blue coat on",
+        "He has a blue jacket on",
+        "He's got a blue coat on",
+        "He has got a blue coat on",
+        "He's got a blue jacket on",
+        "He has on a blue coat",
+        "He has on a blue jacket"
+      ],
+      "feedback": [
+        { "match": "He wears a blue coat", "message": "差不多了：*He wears* 说的是习惯（他平时穿）。说现在的样子，用 *He's wearing a blue coat.*" },
+        { "match": "He is wear a blue coat", "message": "还差一点：*be* 后面要用 *-ing*：*He is wearing a blue coat.*" },
+        { "match": "He is dressing a blue coat", "message": "还差一点：“穿着”用 *wear*：*He is wearing a blue coat.*" },
+        { "match": "She is wearing a blue coat", "message": "差不多了：句子说的是“他”，用 *he*：*He is wearing a blue coat.*" },
+        { "match": "He's wearing blue coat", "message": "差不多了：一件外套前要加 *a*：*He's wearing a blue coat.*" }
+      ]
+    },
+    {
+      "id": "while-i-was-walking",
+      "type": "choice",
+      "prompt": "选出最自然的填法：**While I ______ home, it started to rain.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*while* 后面一般接正在进行的长动作。",
+        "说的是过去，主语是 *I*。"
+      ],
+      "solution": "**was walking** → *While I was walking home, it started to rain.*（我走路回家的路上，开始下雨了。）走路回家是过去正在进行的长动作，用过去进行时；开始下雨是突然发生的，用一般过去时。",
+      "options": [
+        { "id": "a", "label": "was walking", "correct": true, "feedback": "对！过去正在进行的长动作用 *was walking*。" },
+        { "id": "b", "label": "am walking", "correct": false, "feedback": "还差一点：后半句 *started* 是过去，前半句也要用过去：*was walking*。" },
+        { "id": "c", "label": "were walking", "correct": false, "feedback": "还差一点：主语是 *I*，用 *was*：*was walking*。" },
+        { "id": "d", "label": "walk", "correct": false, "feedback": "还差一点：这是过去正在进行的动作，用 *was walking*。" }
+      ]
+    },
+    {
+      "id": "what-were-you-doing",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**昨天晚上八点你在做什么？**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "问的是过去某一刻正在进行的事。",
+        "疑问词 + *were* + 主语 + *-ing*。“昨天晚上”可以用 *last night*。"
+      ],
+      "solution": "**What were you doing at eight last night?** 问过去某一刻正在进行的事，用过去进行时。英语的时间顺序一般是从小到大：先说“八点”，再说“昨晚”。*at 8 o'clock last night* 也对。",
+      "answers": [
+        "What were you doing at eight last night",
+        "What were you doing at 8 last night",
+        "What were you doing at eight o'clock last night",
+        "What were you doing at 8 o'clock last night",
+        "What were you doing at 8pm last night",
+        "What were you doing at 8 pm last night",
+        "What were you doing at 8 p.m. last night",
+        "What were you doing last night at eight",
+        "What were you doing last night at 8",
+        "What were you doing last night at eight o'clock",
+        "What were you doing last night at 8 o'clock",
+        "What were you doing at eight yesterday evening",
+        "What were you doing at 8 yesterday evening",
+        "At eight last night, what were you doing",
+        "At 8 last night, what were you doing",
+        "At eight o'clock last night, what were you doing"
+      ],
+      "feedback": [
+        { "match": "What did you do at eight last night", "message": "差不多了：*What did you do* 问的是“做了什么”。问那一刻正在做什么，用 *What were you doing…?*" },
+        { "match": "What you were doing at eight last night", "message": "还差一点：疑问句要把 *were* 放到 *you* 前面：*What were you doing at eight last night?*" },
+        { "match": "What was you doing at eight last night", "message": "差不多了：*you* 后面用 *were*：*What were you doing…?*" },
+        { "match": "What were you doing at eight yesterday night", "message": "差不多了：“昨晚”一般说 *last night*：*What were you doing at eight last night?*" }
+      ]
+    },
+    {
+      "id": "thin-thing",
+      "type": "choice",
+      "prompt": "哪个词以 /ŋ/（普通话“英”的韵尾 ng）结尾？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "拼写里的 *ng* 一般读 /ŋ/。",
+        "*thin* 和 *thing* 只差一个 g。"
+      ],
+      "solution": "**thing** /θɪŋ/（东西）。*thin* /θɪn/（瘦）、*win* /wɪn/（赢）、*sin* /sɪn/（罪）都以 /n/ 结尾。说 -n 和 -ng 不分的方言的人，要特别练这几对词：舌尖抵住上齿龈是 /n/，舌根抬起是 /ŋ/。",
+      "options": [
+        { "id": "a", "label": "thin", "correct": false, "feedback": "还差一点：*thin* 以 /n/ 结尾，舌尖抵住上齿龈。" },
+        { "id": "b", "label": "thing", "correct": true, "feedback": "对！*thing* 以 /ŋ/ 结尾。" },
+        { "id": "c", "label": "win", "correct": false, "feedback": "还差一点：*win* 以 /n/ 结尾。它的 /ŋ/ 搭档是 *wing*（翅膀）。" },
+        { "id": "d", "label": "sin", "correct": false, "feedback": "还差一点：*sin* 以 /n/ 结尾。它的 /ŋ/ 搭档是 *sing*（唱歌）。" }
+      ]
+    }
+  ]
+}

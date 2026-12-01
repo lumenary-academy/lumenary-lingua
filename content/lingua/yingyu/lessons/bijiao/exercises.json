@@ -1,0 +1,461 @@
+{
+  "lesson": "bijiao",
+  "exercises": [
+    {
+      "id": "taller-than-me",
+      "type": "choice",
+      "prompt": "选出正确的一句：**我哥哥比我高。**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*tall* 只有一个音节，比较级怎么变？",
+        "比较级只标一次：要么 *-er*，要么 *more*。"
+      ],
+      "solution": "**My brother is taller than me.** *tall* 是单音节词，比较级加 *-er*。不能再加 *more*（*more taller*），也不能用 *more tall*。“比”对应 *than*，但形容词也一定要变成比较级。",
+      "options": [
+        {
+          "id": "a",
+          "label": "My brother is taller than me.",
+          "correct": true,
+          "feedback": "对！单音节词加 *-er*，再接 *than*。"
+        },
+        {
+          "id": "b",
+          "label": "My brother is more tall than me.",
+          "correct": false,
+          "feedback": "还差一点：单音节词用 *-er*：*taller*。"
+        },
+        {
+          "id": "c",
+          "label": "My brother is more taller than me.",
+          "correct": false,
+          "feedback": "还差一点：*taller* 已经是比较级了，不用再加 *more*。"
+        },
+        {
+          "id": "d",
+          "label": "My brother is tall than me.",
+          "correct": false,
+          "feedback": "还差一点：有了 *than*，形容词也要变成比较级：*taller*。"
+        }
+      ]
+    },
+    {
+      "id": "comparative-of-good",
+      "type": "text",
+      "lang": "en",
+      "prompt": "写出 **good** 的比较级（更好）。",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*good* 是不规则的。",
+        "最高级是 *the best*，比较级也以 *b* 开头。"
+      ],
+      "solution": "**better**。*good → better → the best* 是不规则变化，要单独记。中文说“更好”，英语一个 *better* 就包含了“更”，不说 *more better*。",
+      "answers": [
+        "better"
+      ],
+      "feedback": [
+        {
+          "match": "gooder",
+          "message": "还差一点：*good* 是不规则的，比较级是 *better*。"
+        },
+        {
+          "match": "more good",
+          "message": "还差一点：*good* 的比较级是一个词：*better*。"
+        },
+        {
+          "match": "more better",
+          "message": "差不多了：*better* 本身就是“更好”，不用再加 *more*。"
+        },
+        {
+          "match": "best",
+          "message": "差不多了：*best* 是最高级“最好”。比较级“更好”是 *better*。"
+        }
+      ]
+    },
+    {
+      "id": "colder-than-yesterday",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**今天比昨天冷。**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "句子要有 *be* 动词。",
+        "*cold* 的比较级是 *colder*，后面接 *than*。"
+      ],
+      "solution": "**Today is colder than yesterday.** 也可以说 *It's colder today than yesterday.* 英语的词序是：主语 + *be* + 比较级 + *than* + 比较对象。中文的“冷”可以直接作谓语，英语要有 *is*。",
+      "answers": [
+        "Today is colder than yesterday",
+        "Today's colder than yesterday",
+        "It's colder today than yesterday",
+        "It is colder today than yesterday",
+        "It's colder today than it was yesterday",
+        "It is colder today than it was yesterday",
+        "Today is colder than yesterday was",
+        "Today it's colder than yesterday",
+        "Today it is colder than yesterday",
+        "Today, it's colder than yesterday"
+      ],
+      "feedback": [
+        {
+          "match": "Today is more cold than yesterday",
+          "message": "差不多了：单音节词用 *-er*：*colder*。"
+        },
+        {
+          "match": "Today is cold than yesterday",
+          "message": "还差一点：有 *than* 就要用比较级：*Today is colder than yesterday.*"
+        },
+        {
+          "match": "Today colder than yesterday",
+          "message": "还差一点：句子要有 *be* 动词：*Today is colder than yesterday.*"
+        },
+        {
+          "match": "Today is more colder than yesterday",
+          "message": "差不多了：*colder* 已经是比较级，去掉 *more*。"
+        },
+        {
+          "match": "Today is colder than yesterday is",
+          "message": "差不多了：昨天已经过去了，要说 *than yesterday was*，或者干脆只说 *than yesterday*。"
+        }
+      ]
+    },
+    {
+      "id": "much-taller",
+      "type": "choice",
+      "prompt": "“**他比我高多了。**”英语怎么说？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "比较级前面不能用 *very*。",
+        "表示“……多了”“……得多”，用哪个词？"
+      ],
+      "solution": "**He's much taller than me.** 比较级前面用 *much*、*a lot* 或 *far* 表示“……得多”。不说 *very taller*：就像中文不说“他比我很高”。",
+      "options": [
+        {
+          "id": "a",
+          "label": "He's much taller than me.",
+          "correct": true,
+          "feedback": "对！“……多了”用 *much*。"
+        },
+        {
+          "id": "b",
+          "label": "He's very taller than me.",
+          "correct": false,
+          "feedback": "还差一点：比较级前面不用 *very*，用 *much*。"
+        },
+        {
+          "id": "c",
+          "label": "He's more taller than me.",
+          "correct": false,
+          "feedback": "还差一点：*taller* 已经是比较级，前面用 *much* 表示“多了”。"
+        },
+        {
+          "id": "d",
+          "label": "He's many taller than me.",
+          "correct": false,
+          "feedback": "还差一点：*many* 用在可数名词前，比如 *many books*。比较级前用 *much*。"
+        }
+      ]
+    },
+    {
+      "id": "most-expensive",
+      "type": "text",
+      "lang": "en",
+      "prompt": "用 *expensive* 的正确形式填空：**This is ______ restaurant in town.**（这是城里最贵的餐馆。）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*expensive* 有三个音节，最高级用 *most*。",
+        "最高级前面一般加 *the*。"
+      ],
+      "solution": "**the most expensive** → *This is the most expensive restaurant in town.* 两个音节以上的形容词，最高级在前面加 *most*，再加 *the*。不说 *the expensivest*。",
+      "answers": [
+        "the most expensive",
+        "This is the most expensive restaurant in town"
+      ],
+      "feedback": [
+        {
+          "match": "most expensive",
+          "message": "差不多了：最高级前面要加 *the*：*the most expensive*。"
+        },
+        {
+          "match": "the expensivest",
+          "message": "还差一点：长词不加 *-est*，前面加 *most*：*the most expensive*。"
+        },
+        {
+          "match": "the more expensive",
+          "message": "差不多了：*more* 是比较级“更”。“最”用 *most*：*the most expensive*。"
+        },
+        {
+          "match": "the most expensivest",
+          "message": "差不多了：最高级只标一次：*the most expensive*。"
+        }
+      ]
+    },
+    {
+      "id": "not-as-tall-as",
+      "type": "choice",
+      "prompt": "“**我没有我姐姐高。**”英语怎么说？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“A 没有 B 高”对应英语的 *not as…as*。",
+        "*as…as* 中间用形容词原级。"
+      ],
+      "solution": "**I'm not as tall as my sister.** “A 没有 B……”和英语的 *not as…as* 结构很像，可以对应着记。*as…as* 中间用原级 *tall*，不用 *taller*。也可以说 *My sister is taller than me.*",
+      "options": [
+        {
+          "id": "a",
+          "label": "I'm not as tall as my sister.",
+          "correct": true,
+          "feedback": "对！“没有……高”就是 *not as tall as*。"
+        },
+        {
+          "id": "b",
+          "label": "I'm not tall than my sister.",
+          "correct": false,
+          "feedback": "还差一点：*than* 要和比较级一起用。这里用 *not as tall as*。"
+        },
+        {
+          "id": "c",
+          "label": "I don't have my sister tall.",
+          "correct": false,
+          "feedback": "还差一点：这里的“没有”不是“拥有”的意思，不能用 *have*。说 *not as tall as*。"
+        },
+        {
+          "id": "d",
+          "label": "I'm not taller as my sister.",
+          "correct": false,
+          "feedback": "还差一点：*as…as* 中间用原级：*not as tall as*。"
+        }
+      ]
+    },
+    {
+      "id": "cheaper-and-cheaper",
+      "type": "text",
+      "lang": "en",
+      "prompt": "用 *cheap* 填空，表示“越来越便宜”：**Phones are getting ______.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“越来越”是把比较级重复一遍，中间用 *and*。",
+        "*cheap* 是单音节词，比较级加 *-er*。"
+      ],
+      "solution": "**cheaper and cheaper** → *Phones are getting cheaper and cheaper.*（手机越来越便宜了。）单音节词说 *-er and -er*；长词才说 *more and more* + 原级，比如 *more and more expensive*。",
+      "answers": [
+        "cheaper and cheaper",
+        "Phones are getting cheaper and cheaper"
+      ],
+      "feedback": [
+        {
+          "match": "more and more cheap",
+          "message": "差不多了：单音节词用 *-er and -er*：*cheaper and cheaper*。"
+        },
+        {
+          "match": "more and more cheaper",
+          "message": "差不多了：把比较级重复一遍就行：*cheaper and cheaper*。"
+        },
+        {
+          "match": "cheaper",
+          "message": "差不多了：*cheaper* 只是“更便宜”。“越来越便宜”要重复：*cheaper and cheaper*。"
+        },
+        {
+          "match": "cheap and cheap",
+          "message": "还差一点：要用比较级：*cheaper and cheaper*。"
+        }
+      ]
+    },
+    {
+      "id": "the-more-the-better",
+      "type": "text",
+      "lang": "en",
+      "prompt": "补全句子（你练得越多，说得就越好）：**The more you practise, ______ you speak.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“越……越……”用两个 *the* + 比较级。",
+        "*well* 的比较级和 *good* 一样。"
+      ],
+      "solution": "**the better** → *The more you practise, the better you speak.* “越……越……”的两半都用 *the* + 比较级。这里修饰动词 *speak*，是 *well* 的比较级 *better*（和 *good* 的比较级相同）。*practise* 是英国拼法，美国写作 *practice*。",
+      "answers": [
+        "the better",
+        "The more you practise, the better you speak",
+        "The more you practice, the better you speak"
+      ],
+      "feedback": [
+        {
+          "match": "better",
+          "message": "差不多了：“越……越……”的后半也要 *the*：*the better*。"
+        },
+        {
+          "match": "the more better",
+          "message": "差不多了：*better* 已经是比较级，去掉 *more*：*the better*。"
+        },
+        {
+          "match": "the more good",
+          "message": "还差一点：*good* 和 *well* 的比较级是 *better*：*the better*。"
+        },
+        {
+          "match": "the best",
+          "message": "差不多了：*best* 是最高级。“越……越……”用比较级：*the better*。"
+        }
+      ]
+    },
+    {
+      "id": "one-of-the-best",
+      "type": "choice",
+      "prompt": "选出正确的一句：**她是我们班最好的学生之一。**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“之一”是从一群人里挑出一个。",
+        "那一群人是单数还是复数？"
+      ],
+      "solution": "**She's one of the best students in our class.** *one of* 后面接“一群”，所以名词用复数 *students*。中文名词没有复数形式，所以这个 *-s* 很容易漏掉。",
+      "options": [
+        {
+          "id": "a",
+          "label": "She's one of the best students in our class.",
+          "correct": true,
+          "feedback": "对！*one of the* + 最高级 + 复数名词。"
+        },
+        {
+          "id": "b",
+          "label": "She's one of the best student in our class.",
+          "correct": false,
+          "feedback": "还差一点：“之一”说的是一群里的一个，名词要用复数：*students*。"
+        },
+        {
+          "id": "c",
+          "label": "She's one of best students in our class.",
+          "correct": false,
+          "feedback": "还差一点：最高级前面要加 *the*：*one of the best students*。"
+        },
+        {
+          "id": "d",
+          "label": "She's one of the better students in our class.",
+          "correct": false,
+          "feedback": "还差一点：“最好的”用最高级 *best*。*better* 是“更好的”。"
+        }
+      ]
+    },
+    {
+      "id": "weak-than",
+      "type": "choice",
+      "prompt": "在 *She's taller than me.* 这句话里，*than* 一般读成什么样？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*than* 在句子里一般不重读。",
+        "开头是带声的 th，元音弱化成 schwa。"
+      ],
+      "solution": "**/ðən/**：开头是带声的 /ð/（舌尖放在上下齿之间，声带振动），元音弱化成轻轻的 /ə/。/zæn/ 和 /dæn/ 是常见的替代音，开头的 th 没发出来，元音也太重了。",
+      "options": [
+        {
+          "id": "a",
+          "label": "/ðən/",
+          "correct": true,
+          "feedback": "对！带声的 th，加一个轻轻的 schwa。"
+        },
+        {
+          "id": "b",
+          "label": "/zæn/",
+          "correct": false,
+          "feedback": "还差一点：开头不是 z，舌尖要放在上下齿之间：/ð/。在句子里元音也会弱化成 /ə/。"
+        },
+        {
+          "id": "c",
+          "label": "/dæn/",
+          "correct": false,
+          "feedback": "还差一点：开头不是 d，舌尖要放在上下齿之间：/ð/。在句子里元音也会弱化成 /ə/。"
+        }
+      ]
+    },
+    {
+      "id": "better-than-that-one",
+      "type": "text",
+      "lang": "en",
+      "prompt": "在商店里比较两件外套。译成英语：**这件比那件好。**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“这件”“那件”可以说 *this one*、*that one*。",
+        "*good* 的比较级是 *better*。"
+      ],
+      "solution": "**This one is better than that one.** 英语用 *one* 代替前面说过的名词，相当于中文的量词“件”。也可以简单地说 *This is better than that.* 不说 *more better*，也别丢了 *than*。",
+      "answers": [
+        "This one is better than that one",
+        "This one's better than that one",
+        "This is better than that",
+        "This is better than that one",
+        "This one is better than that",
+        "This coat is better than that one",
+        "This coat is better than that coat",
+        "This jacket is better than that one"
+      ],
+      "feedback": [
+        {
+          "match": "This one is more better than that one",
+          "message": "差不多了：*better* 已经是“更好”，去掉 *more*。"
+        },
+        {
+          "match": "This one is better that one",
+          "message": "差不多了：“比”要用 *than*：*This one is better than that one.*"
+        },
+        {
+          "match": "This one is good than that one",
+          "message": "还差一点：有 *than* 就要用比较级：*better*。"
+        },
+        {
+          "match": "This one better than that one",
+          "message": "还差一点：句子要有 *be* 动词：*This one is better than that one.*"
+        }
+      ]
+    },
+    {
+      "id": "the-same-as",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**我的手机和你的一样。**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“和……一样”是 *the same as*。",
+        "“你的”是 *yours*，一个词就够了。"
+      ],
+      "solution": "**My phone is the same as yours.** *same* 前面一定有 *the*，后面用 *as*。“你的（手机）”用 *yours*，不用再说一遍 *phone*。也可以说 *I have the same phone as you.*",
+      "answers": [
+        "My phone is the same as yours",
+        "My phone's the same as yours",
+        "My phone is the same as your phone",
+        "My phone's the same as your phone",
+        "I have the same phone as you",
+        "I've got the same phone as you",
+        "I have got the same phone as you"
+      ],
+      "feedback": [
+        {
+          "match": "My phone is same as yours",
+          "message": "差不多了：*same* 前面要有 *the*：*the same as yours*。"
+        },
+        {
+          "match": "My phone is the same like yours",
+          "message": "差不多了：*the same* 后面用 *as*：*the same as yours*。"
+        },
+        {
+          "match": "My phone is as same as yours",
+          "message": "差不多了：说“一样”用 *the same as*：*My phone is the same as yours.*"
+        },
+        {
+          "match": "My phone is the same as you",
+          "message": "差不多了：比的是手机，不是人：*the same as yours*（你的）。"
+        },
+        {
+          "match": "My phone and your phone is same",
+          "message": "还差一点：试试 *My phone is the same as yours.*"
+        }
+      ]
+    }
+  ]
+}
