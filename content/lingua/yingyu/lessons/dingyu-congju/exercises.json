@@ -1,0 +1,470 @@
+{
+  "lesson": "dingyu-congju",
+  "exercises": [
+    {
+      "id": "woman-who-lives-next-door",
+      "type": "choice",
+      "prompt": "选出正确的关系词：**The woman ______ lives next door is a nurse.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*woman* 是人。",
+        "*whose* 表示“……的”，*where* 表示地点。"
+      ],
+      "solution": "**who** → *The woman who lives next door is a nurse.*（住在隔壁的女士是护士。）*who* 指人；*that* 也可以，但不在选项里。*which* 指物，*whose* 表示所属，*where* 指地点。",
+      "options": [
+        {
+          "id": "a",
+          "label": "who",
+          "correct": true,
+          "feedback": "对！指人用 *who*。"
+        },
+        {
+          "id": "b",
+          "label": "which",
+          "correct": false,
+          "feedback": "还差一点：*which* 指物。*woman* 是人，用 *who*。"
+        },
+        {
+          "id": "c",
+          "label": "whose",
+          "correct": false,
+          "feedback": "还差一点：*whose* 后面要接名词，表示“……的”。"
+        },
+        {
+          "id": "d",
+          "label": "where",
+          "correct": false,
+          "feedback": "还差一点：*where* 指地点。"
+        }
+      ]
+    },
+    {
+      "id": "book-i-bought-yesterday",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语（只译这个短语）：**我昨天买的书**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "中心词“书”放在最前面，配上 *the*。",
+        "后面接从句：谁 + 做了什么 + 什么时候。"
+      ],
+      "solution": "**the book I bought yesterday** 也可以加关系词：*the book that I bought yesterday*、*the book which I bought yesterday*。中心词提前，修饰的内容放在后面；*that/which* 是从句的宾语，所以可以省略。",
+      "answers": [
+        "the book I bought yesterday",
+        "the book that I bought yesterday",
+        "the book which I bought yesterday"
+      ],
+      "feedback": [
+        {
+          "match": "the book that I bought it yesterday",
+          "message": "差不多了：*that* 已经取代了 *it*，去掉 *it*：*the book that I bought yesterday*。"
+        },
+        {
+          "match": "I bought yesterday the book",
+          "message": "还差一点：中心词“书”要放在最前面：*the book I bought yesterday*。"
+        },
+        {
+          "match": "yesterday I bought book",
+          "message": "还差一点：这是一个句子，不是短语。中心词提前：*the book I bought yesterday*。"
+        }
+      ]
+    },
+    {
+      "id": "friend-who-works-at-a-bank",
+      "type": "text",
+      "lang": "en",
+      "prompt": "用关系词把两句合成一句：**I have a friend. She works at a bank.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "朋友是人，用 *who* 或 *that*。",
+        "关系词取代了 *she*。"
+      ],
+      "solution": "**I have a friend who works at a bank.**（*that* 也对。）关系词 *who* 取代了 *she*，所以 *she* 要去掉。这里 *who* 是从句的主语，不能省略。",
+      "answers": [
+        "I have a friend who works at a bank",
+        "I have a friend that works at a bank",
+        "I have a friend who works in a bank",
+        "I have a friend that works in a bank"
+      ],
+      "feedback": [
+        {
+          "match": "I have a friend who she works at a bank",
+          "message": "差不多了：*who* 已经取代了 *she*，去掉 *she*。"
+        },
+        {
+          "match": "I have a friend works at a bank",
+          "message": "还差一点：*who* 是从句的主语，不能省：*a friend who works at a bank*。"
+        },
+        {
+          "match": "I have a friend which works at a bank",
+          "message": "差不多了：指人用 *who* 或 *that*，不用 *which*。"
+        },
+        {
+          "match": "I have a friend who work at a bank",
+          "message": "差不多了：*who* 指的是 *a friend*，单数，动词要加 *-s*：*works*。"
+        }
+      ]
+    },
+    {
+      "id": "book-told-you-about",
+      "type": "choice",
+      "prompt": "哪一句是正确的？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "关系词已经取代了一个代词。",
+        "从句里不能再出现 *it*。"
+      ],
+      "solution": "**This is the book that I told you about.** *that* 取代了 *it*，所以从句末尾不能再有 *it*。也可以说 *This is the book I told you about.*",
+      "options": [
+        {
+          "id": "a",
+          "label": "This is the book that I told you about it.",
+          "correct": false,
+          "feedback": "还差一点：*that* 就是那个 *it*，不能说两遍。"
+        },
+        {
+          "id": "b",
+          "label": "This is the book that I told you about.",
+          "correct": true,
+          "feedback": "对！关系词取代了代词，介词留在最后。"
+        },
+        {
+          "id": "c",
+          "label": "This is the I told you about book.",
+          "correct": false,
+          "feedback": "还差一点：这是中文的语序。英语把从句放在名词后面。"
+        }
+      ]
+    },
+    {
+      "id": "girl-whose-parents",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填一个词：**I met a girl ______ parents are both doctors.**（我认识了一个父母都是医生的女孩。）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“她的父母”：表示所属。",
+        "这个关系词后面紧跟名词。"
+      ],
+      "solution": "**whose** → *I met a girl whose parents are both doctors.* *whose* 取代了 *her*，表示“……的”。别和 *who's*（= *who is*）混淆。",
+      "answers": [
+        "whose",
+        "I met a girl whose parents are both doctors"
+      ],
+      "feedback": [
+        {
+          "match": "who's",
+          "message": "差不多了：*who's* 是 *who is*。表示“她的”，用 *whose*。"
+        },
+        {
+          "match": "who",
+          "message": "还差一点：“她的父母”表示所属，用 *whose*。"
+        },
+        {
+          "match": "who her",
+          "message": "还差一点：*who her* 要合成一个词：*whose*。"
+        }
+      ]
+    },
+    {
+      "id": "two-verbs",
+      "type": "choice",
+      "prompt": "“我妈妈上周买的那本书很有意思。”选出正确的英语。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "句子的主语是“书”，不是“妈妈”。",
+        "一句话只能有一个主句谓语动词，从句要挂在名词后面。"
+      ],
+      "solution": "**The book my mother bought last week is very interesting.** 中心词 *the book* 放在最前面，从句 *my mother bought last week* 挂在后面，主句的动词 *is* 最后出现。第二个选项一句话里有两个谓语（*bought* 和 *is*），英语不成立。",
+      "options": [
+        {
+          "id": "a",
+          "label": "The book my mother bought last week is very interesting.",
+          "correct": true,
+          "feedback": "对！中心词提前，从句在后。"
+        },
+        {
+          "id": "b",
+          "label": "My mother bought the book last week is very interesting.",
+          "correct": false,
+          "feedback": "还差一点：这里有两个谓语动词 *bought* 和 *is*。把 *the book* 提前：*The book my mother bought…*"
+        },
+        {
+          "id": "c",
+          "label": "My mother last week bought book is very interesting.",
+          "correct": false,
+          "feedback": "还差一点：这是照着中文语序排的。先说 *The book*，再接从句。"
+        }
+      ]
+    },
+    {
+      "id": "many-people-want",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**有很多人想学中文。**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "最简单的说法：直接用 *Many people* 作主语。",
+        "如果用 *There are*，后面要接 *who*。"
+      ],
+      "solution": "**Many people want to learn Chinese.** 也可以说 *There are many people who want to learn Chinese.* 逐字翻译成 *There are many people want…* 会让一句话里有两个谓语动词。",
+      "answers": [
+        "Many people want to learn Chinese",
+        "A lot of people want to learn Chinese",
+        "Lots of people want to learn Chinese",
+        "There are many people who want to learn Chinese",
+        "There are many people that want to learn Chinese",
+        "There are a lot of people who want to learn Chinese",
+        "There are a lot of people that want to learn Chinese",
+        "There are lots of people who want to learn Chinese",
+        "There are lots of people that want to learn Chinese"
+      ],
+      "feedback": [
+        {
+          "match": "There are many people want to learn Chinese",
+          "message": "还差一点：*are* 和 *want* 两个谓语挤在一起了。说 *Many people want to learn Chinese* 或 *There are many people who want to learn Chinese.*"
+        },
+        {
+          "match": "There have many people want to learn Chinese",
+          "message": "还差一点：“有”不是 *have*，而且要加 *who*：*There are many people who want to learn Chinese.*"
+        },
+        {
+          "match": "Many people want learn Chinese",
+          "message": "差不多了：*want* 后面要加 *to*：*want to learn*。"
+        }
+      ]
+    },
+    {
+      "id": "only-one-brother",
+      "type": "choice",
+      "prompt": "哪一句说明说话人**只有一个**哥哥？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "逗号表示补充信息。",
+        "没有逗号的从句说明“是哪一个”。"
+      ],
+      "solution": "**My brother, who lives in Shenzhen, is a doctor.** 有逗号，是非限制性从句，只是补充信息：我哥哥（只有一个）住在深圳。没有逗号的那句是限制性从句，说明“住在深圳的那个哥哥”，暗示还有别的哥哥。",
+      "options": [
+        {
+          "id": "a",
+          "label": "My brother, who lives in Shenzhen, is a doctor.",
+          "correct": true,
+          "feedback": "对！逗号表示补充信息，说话人只有一个哥哥。"
+        },
+        {
+          "id": "b",
+          "label": "My brother who lives in Shenzhen is a doctor.",
+          "correct": false,
+          "feedback": "还差一点：没有逗号，意思是“住在深圳的那个哥哥”，说明不止一个。"
+        },
+        {
+          "id": "c",
+          "label": "两句意思一样。",
+          "correct": false,
+          "feedback": "还差一点：一个逗号就改变了意思。"
+        }
+      ]
+    },
+    {
+      "id": "hangzhou-which",
+      "type": "choice",
+      "prompt": "选出正确的关系词：**Hangzhou, ______ is famous for West Lake, is not far from Shanghai.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "有逗号：非限制性从句。",
+        "非限制性从句不能用哪个词？"
+      ],
+      "solution": "**which** → *Hangzhou, which is famous for West Lake, is not far from Shanghai.* 城市是物，有逗号的非限制性从句只能用 *which*，不能用 *that*。*where* 后面要接完整的主谓结构，如 *where my aunt lives*。",
+      "options": [
+        {
+          "id": "a",
+          "label": "which",
+          "correct": true,
+          "feedback": "对！非限制性从句，指物用 *which*。"
+        },
+        {
+          "id": "b",
+          "label": "that",
+          "correct": false,
+          "feedback": "还差一点：有逗号的非限制性从句不能用 *that*。"
+        },
+        {
+          "id": "c",
+          "label": "who",
+          "correct": false,
+          "feedback": "还差一点：*who* 指人，杭州是城市。"
+        },
+        {
+          "id": "d",
+          "label": "where",
+          "correct": false,
+          "feedback": "还差一点：*where* 后面要有主语和动词（*where my aunt lives*）。这里 *is* 前面缺的是主语，用 *which*。"
+        }
+      ]
+    },
+    {
+      "id": "leave-out-that",
+      "type": "text",
+      "lang": "en",
+      "prompt": "哪个词可以去掉而不改变意思？写出这个词：**The film that we watched last night was boring.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "看关系词后面紧跟的是什么。",
+        "如果紧跟一个新的主语，关系词可以省略。"
+      ],
+      "solution": "**that** → *The film we watched last night was boring.* *that* 后面紧跟新的主语 *we*，说明 *that* 是从句的宾语，可以省略。省略以后，就和中文“我们昨晚看的电影”只差中心词的位置了。",
+      "answers": [
+        "that"
+      ],
+      "feedback": [
+        {
+          "match": "we",
+          "message": "还差一点：*we* 是从句的主语，不能去掉。"
+        },
+        {
+          "match": "the",
+          "message": "还差一点：*the film* 是特指，冠词不能去掉。"
+        },
+        {
+          "match": "was",
+          "message": "还差一点：*was* 是整句的谓语动词，不能去掉。"
+        }
+      ]
+    },
+    {
+      "id": "man-standing-at-the-door",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**站在门口的那个人是我叔叔。**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "中心词 *the man* 放在最前面。",
+        "可以用 *-ing* 短语，也可以用 *who is…*。"
+      ],
+      "solution": "**The man standing at the door is my uncle.** 也可以说 *The man who is standing at the door is my uncle.* *-ing* 短语是缩短了的定语从句，放在名词后面。（*uncle* 包括中文的叔叔、伯伯、舅舅、姑父、姨父。）",
+      "answers": [
+        "The man standing at the door is my uncle",
+        "The man standing by the door is my uncle",
+        "The man standing in the doorway is my uncle",
+        "The man who is standing at the door is my uncle",
+        "The man who is standing by the door is my uncle",
+        "The man who is standing in the doorway is my uncle",
+        "The man who's standing at the door is my uncle",
+        "The man who's standing by the door is my uncle",
+        "The man who's standing in the doorway is my uncle",
+        "The man that is standing at the door is my uncle",
+        "The man that is standing by the door is my uncle",
+        "The man that is standing in the doorway is my uncle",
+        "The person standing at the door is my uncle",
+        "The person standing by the door is my uncle",
+        "The person standing in the doorway is my uncle",
+        "The person who is standing at the door is my uncle",
+        "The person who is standing by the door is my uncle",
+        "The person who is standing in the doorway is my uncle",
+        "The person who's standing at the door is my uncle",
+        "The person who's standing by the door is my uncle",
+        "The person who's standing in the doorway is my uncle",
+        "The person that is standing at the door is my uncle",
+        "The person that is standing by the door is my uncle",
+        "The person that is standing in the doorway is my uncle"
+      ],
+      "feedback": [
+        {
+          "match": "The man who standing at the door is my uncle",
+          "message": "差不多了：用 *who* 就要有 *is*：*who is standing*；或者去掉 *who*：*The man standing at the door*。"
+        },
+        {
+          "match": "Standing at the door the man is my uncle",
+          "message": "还差一点：中心词放在最前面：*The man standing at the door is my uncle.*"
+        },
+        {
+          "match": "The man stands at the door is my uncle",
+          "message": "还差一点：*stands* 和 *is* 成了两个谓语。用 *standing* 或 *who is standing*。"
+        }
+      ]
+    },
+    {
+      "id": "which-surprised-everyone",
+      "type": "choice",
+      "prompt": "“他考过了，这让大家都很意外。”选出正确的英语。",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“这”指的是前面整件事。",
+        "只有一个关系词能指代整个句子。"
+      ],
+      "solution": "**He passed the exam, which surprised everyone.** 非限制性的 *which* 可以指代前面整件事，相当于中文的“这”。*that* 和 *what* 不能这样用；用逗号直接连接两个完整的句子（*…, it surprised everyone*）在英语里也不行。",
+      "options": [
+        {
+          "id": "a",
+          "label": "He passed the exam, which surprised everyone.",
+          "correct": true,
+          "feedback": "对！*which* 指代整件事。"
+        },
+        {
+          "id": "b",
+          "label": "He passed the exam, that surprised everyone.",
+          "correct": false,
+          "feedback": "还差一点：逗号后面的非限制性从句不能用 *that*。"
+        },
+        {
+          "id": "c",
+          "label": "He passed the exam, what surprised everyone.",
+          "correct": false,
+          "feedback": "还差一点：*what* 不能指代前面的句子。用 *which*。"
+        },
+        {
+          "id": "d",
+          "label": "He passed the exam, it surprised everyone.",
+          "correct": false,
+          "feedback": "还差一点：中文可以用逗号连接两个句子，英语不行。用 *which*，或者分成两句。"
+        }
+      ]
+    },
+    {
+      "id": "city-where-i-was-born",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语（只译这个短语）：**我出生的城市**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“出生”是 *was born*。",
+        "可以用 *where*，也可以把介词 *in* 放在最后，但不能两个都用。"
+      ],
+      "solution": "**the city where I was born** 也可以说 *the city I was born in*，正式的说法是 *the city in which I was born*。*where* 本身就有 *in which* 的意思，所以 ✗ *the city where I was born in*。",
+      "answers": [
+        "the city where I was born",
+        "the city I was born in",
+        "the city that I was born in",
+        "the city which I was born in",
+        "the city in which I was born"
+      ],
+      "feedback": [
+        {
+          "match": "the city where I was born in",
+          "message": "差不多了：*where* 和 *in* 只能留一个：*the city where I was born* 或 *the city I was born in*。"
+        },
+        {
+          "match": "the city I was born",
+          "message": "差不多了：省略了关系词，介词就要留在最后：*the city I was born in*。"
+        },
+        {
+          "match": "the city where I born",
+          "message": "差不多了：“出生”是被动形式 *was born*：*the city where I was born*。"
+        }
+      ]
+    }
+  ]
+}
