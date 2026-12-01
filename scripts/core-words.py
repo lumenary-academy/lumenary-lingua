@@ -96,6 +96,8 @@ REGIONS = {
     "France": "FR", "Quebec": "CA", "Belgium": "BE", "Switzerland": "CH", "Austria": "AT", "Germany": "DE",
     "Taiwan": "TW", "Mainland-China": "CN", "Egypt": "EG",
 }
+# The regions a word of each language may be marked with (a "UK" tag on a Spanish word is about its English gloss).
+LANG_REGIONS = {"es": {"ES", "419", "MX", "AR"}, "pt": {"BR", "PT"}, "fr": {"FR", "CA", "BE", "CH"}, "de": {"DE", "AT", "CH"}, "en": {"GB", "US", "CA", "AU", "IE", "IN"}, "zh": {"TW", "CN"}, "ar": {"EG"}}
 # Spanish feminine nouns with a stressed first a- take "el" (el agua): a short, hand-checked list.
 ES_EL_FEMININE = set("agua águila alma arma área aula ala ave hacha hada habla hambre asma ancla alba arca haba ama arpa acta asa alza aura ánima ansia hampa haya álgebra águila".split())
 
@@ -964,7 +966,7 @@ def write_course(course, info, lang, R, kept, excl_hashes, zh_t2s):
             entry["ro"] = rec["py"]
         if lang in ("ar", "hi") and rec.get("ro"):
             entry["ro"] = rec["ro"]
-        region = [REGIONS[t] for t in g["tags"] if t in REGIONS]
+        region = [REGIONS[t] for t in sorted(g["tags"]) if t in REGIONS and REGIONS[t] in LANG_REGIONS.get(lang, ())]
         if region:
             entry["g"] = region[0]
         main = g["rec"]
