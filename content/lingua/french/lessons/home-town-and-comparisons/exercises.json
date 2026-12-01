@@ -1,0 +1,463 @@
+{
+  "lesson": "home-town-and-comparisons",
+  "exercises": [
+    {
+      "id": "fen-kitchen-bigger-than-living-room",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate: **The kitchen is bigger than the living room.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Plus* + adjective + *que*.",
+        "*La cuisine* is feminine: the adjective agrees with it."
+      ],
+      "answers": [
+        "La cuisine est plus grande que le salon"
+      ],
+      "feedback": [
+        {
+          "match": "La cuisine est plus grand que le salon",
+          "message": "Almost: the adjective agrees with *la cuisine*: *plus grande*."
+        },
+        {
+          "match": "La cuisine est plus grande que la salon",
+          "message": "Almost: *salon* is masculine: *le salon*."
+        },
+        {
+          "match": "La cuisine est plus grande comme le salon",
+          "message": "Almost: \"than\" is *que*, not *comme*: *plus grande que le salon*."
+        },
+        {
+          "match": "La cuisine est plus grande de le salon",
+          "message": "Almost: \"than\" is *que*: *plus grande que le salon*."
+        }
+      ],
+      "solution": "**La cuisine est plus grande que le salon.** French has a single pattern, *plus* + adjective + *que*, where English has *bigger* or *more spacious*. The adjective agrees with the subject: *grande*."
+    },
+    {
+      "id": "fen-as-quiet-as-the-village",
+      "type": "choice",
+      "prompt": "How do you say **This area is as quiet as the village**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "With an adjective, \"as … as\" is one word before it and one after.",
+        "*Autant* goes with nouns and verbs, not adjectives."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ce quartier est aussi calme que le village.",
+          "correct": true,
+          "feedback": "Yes: *aussi* + adjective + *que*."
+        },
+        {
+          "id": "b",
+          "label": "Ce quartier est autant calme que le village.",
+          "correct": false,
+          "feedback": "Not yet: *autant* goes with verbs (*il travaille autant*) and, with *de*, nouns. With an adjective, use *aussi*."
+        },
+        {
+          "id": "c",
+          "label": "Ce quartier est aussi calme comme le village.",
+          "correct": false,
+          "feedback": "Not yet: the second \"as\" is *que*, not *comme*."
+        },
+        {
+          "id": "d",
+          "label": "Ce quartier est si calme que le village.",
+          "correct": false,
+          "feedback": "Not yet: *si… que* is used in the negative (*pas si calme que*). In the affirmative: *aussi calme que*."
+        }
+      ],
+      "solution": "**Ce quartier est aussi calme que le village.** With adjectives and adverbs: *aussi… que*. With nouns: *autant de… que*; with verbs: *autant que*. *Si* replaces *aussi* only in the negative: *Ce n'est pas si calme que ça*."
+    },
+    {
+      "id": "fen-as-many-bedrooms",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete with two words: *Cet appartement a ___ chambres que l'autre.* (This flat has **as many** bedrooms as the other one.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Before a noun, \"as many\" is not *aussi*.",
+        "Like *beaucoup de* and *plus de*, it is followed by *de*."
+      ],
+      "answers": [
+        "autant de"
+      ],
+      "feedback": [
+        {
+          "match": "aussi de",
+          "message": "Almost: *aussi* goes with adjectives. Before a noun: *autant de*."
+        },
+        {
+          "match": "autant des",
+          "message": "Almost: after a word of quantity, *de* stays *de*, even before a plural: *autant de chambres*."
+        },
+        {
+          "match": "aussi",
+          "message": "Not quite: *aussi* goes with adjectives (*aussi grand*). Before a noun, use *autant de*."
+        },
+        {
+          "match": "autant",
+          "message": "Almost: before a noun you need *de* too: *autant de chambres*."
+        }
+      ],
+      "solution": "**autant de** (*Cet appartement a autant de chambres que l'autre*). With nouns: *plus de, moins de, autant de* + noun + *que*. Like other words of quantity, they take plain *de*."
+    },
+    {
+      "id": "fen-better-bread-meilleur",
+      "type": "choice",
+      "prompt": "Complete: *Le pain de cette boulangerie est ___ que l'autre.* (better)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Here \"better\" describes a noun, *le pain*: you need an adjective.",
+        "The comparative of *bon* is irregular."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "meilleur",
+          "correct": true,
+          "feedback": "Yes: *meilleur* is the comparative of the adjective *bon*."
+        },
+        {
+          "id": "b",
+          "label": "plus bon",
+          "correct": false,
+          "feedback": "Not yet: *bon* has its own comparative: *meilleur*."
+        },
+        {
+          "id": "c",
+          "label": "mieux",
+          "correct": false,
+          "feedback": "Not yet: *mieux* is the adverb (better, from *bien*), used with verbs. *Le pain* is a noun: *meilleur*."
+        },
+        {
+          "id": "d",
+          "label": "plus meilleur",
+          "correct": false,
+          "feedback": "Not yet: *meilleur* already means \"more good\", so no *plus*."
+        }
+      ],
+      "solution": "**meilleur.** *Bon* → *meilleur* (adjective, agrees: *meilleure, meilleurs, meilleures*); *bien* → *mieux* (adverb, with verbs). Never *plus bon* or *plus bien*."
+    },
+    {
+      "id": "fen-lea-sings-better",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate: **Léa sings better than me.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Better\" here describes how she sings, a verb: adverb or adjective?",
+        "After *que*, use a stressed pronoun."
+      ],
+      "answers": [
+        "Léa chante mieux que moi"
+      ],
+      "feedback": [
+        {
+          "match": "Léa chante meilleur que moi",
+          "message": "Almost: \"better\" describes the verb *chante*, so it's the adverb *mieux*."
+        },
+        {
+          "match": "Léa chante plus bien que moi",
+          "message": "Almost: *bien* has its own comparative: *mieux*."
+        },
+        {
+          "match": "Léa chante mieux que je",
+          "message": "Almost: after *que*, use the stressed pronoun: *que moi*."
+        },
+        {
+          "match": "Léa chante mieux de moi",
+          "message": "Almost: \"than\" is *que*: *mieux que moi*."
+        }
+      ],
+      "solution": "**Léa chante mieux que moi.** *Mieux* is the comparative of *bien* and goes with verbs; *meilleur* goes with nouns. After *que*, French uses *moi, toi, lui, elle, nous, vous, eux, elles*."
+    },
+    {
+      "id": "fen-most-populous-city-in-quebec",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate: **Montréal is the most populous city in Québec.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Peuplé* follows the noun, so the article appears twice: *la ville la plus…*",
+        "After a superlative, \"in\" is usually *de*; *de + le Québec* contracts."
+      ],
+      "answers": [
+        "Montréal est la ville la plus peuplée du Québec",
+        "Montréal est la ville la plus peuplée au Québec"
+      ],
+      "feedback": [
+        {
+          "match": "Montréal est la plus peuplée ville du Québec",
+          "message": "Almost: *peuplé* comes after the noun, and so does its superlative: *la ville la plus peuplée*."
+        },
+        {
+          "match": "Montréal est la ville plus peuplée du Québec",
+          "message": "Almost: repeat the article before *plus*: *la ville la plus peuplée*."
+        },
+        {
+          "match": "Montréal est la ville la plus peuplée dans le Québec",
+          "message": "Almost: after a superlative, \"in\" is *de*: *du Québec*."
+        },
+        {
+          "match": "Montréal est la ville la plus peuplée de le Québec",
+          "message": "Almost: *de + le* always contracts to *du*: *du Québec*."
+        },
+        {
+          "match": "Montréal est la ville la plus peuplé du Québec",
+          "message": "Almost: *peuplé* agrees with *la ville*: *peuplée*."
+        }
+      ],
+      "solution": "**Montréal est la ville la plus peuplée du Québec.** An adjective that follows the noun keeps its place in the superlative, and the article is repeated: *la ville la plus peuplée*. \"In\" after a superlative is *de* (*du Québec, du monde*); *au Québec* is also heard."
+    },
+    {
+      "id": "fen-most-beautiful-city-positions",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these are correct French for **the most beautiful city**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Beau* is one of the adjectives that normally come before the noun.",
+        "An adjective that goes after the noun needs the article repeated before *plus*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "la plus belle ville",
+          "correct": true,
+          "feedback": "Yes: *belle* goes before the noun, and so does its superlative."
+        },
+        {
+          "id": "b",
+          "label": "la ville la plus belle",
+          "correct": true,
+          "feedback": "Yes: this is correct too, with the article repeated; it puts a little more weight on the adjective."
+        },
+        {
+          "id": "c",
+          "label": "la ville plus belle",
+          "correct": false,
+          "feedback": "Not yet: without the second *la*, this isn't a superlative. Say *la ville la plus belle*."
+        },
+        {
+          "id": "d",
+          "label": "la plus ville belle",
+          "correct": false,
+          "feedback": "Not yet: *plus* must sit next to its adjective: *la plus belle ville*."
+        }
+      ],
+      "solution": "Both **la plus belle ville** and **la ville la plus belle** are correct. Adjectives that come before the noun (*beau, grand, petit, bon…*) usually keep that position in the superlative; any adjective can also follow the noun, with the article repeated: *la ville la plus belle*."
+    },
+    {
+      "id": "fen-ce-cet-cette-choices",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these demonstratives are correct? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Cet* is used before a masculine noun starting with a vowel or a mute *h*.",
+        "*Hameau* has an aspirated *h*: no elision, no liaison (*le hameau*)."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "cet appartement",
+          "correct": true,
+          "feedback": "Yes: masculine, starting with a vowel: *cet*."
+        },
+        {
+          "id": "b",
+          "label": "cet hôtel",
+          "correct": true,
+          "feedback": "Yes: *hôtel* has a mute *h* (*l'hôtel*), so *cet*."
+        },
+        {
+          "id": "c",
+          "label": "ce hameau",
+          "correct": true,
+          "feedback": "Yes: *hameau* has an aspirated *h* (*le hameau*), so *ce* stays."
+        },
+        {
+          "id": "d",
+          "label": "cette immeuble",
+          "correct": false,
+          "feedback": "Not yet: *immeuble* is masculine: *cet immeuble*."
+        },
+        {
+          "id": "e",
+          "label": "ce ami",
+          "correct": false,
+          "feedback": "Not yet: before a vowel, *ce* becomes *cet*: *cet ami*."
+        },
+        {
+          "id": "f",
+          "label": "cet maison",
+          "correct": false,
+          "feedback": "Not yet: *maison* is feminine: *cette maison*."
+        }
+      ],
+      "solution": "Correct: **cet appartement, cet hôtel, ce hameau.** *Ce* (masculine), *cet* (masculine before a vowel or mute *h*), *cette* (feminine), *ces* (plural). An aspirated *h*, as in *hameau*, keeps *ce*."
+    },
+    {
+      "id": "fen-which-room-this-one",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "*Quelle chambre préfères-tu ?* Answer with a pronoun: **This one.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The pronoun agrees with *la chambre*, which is feminine.",
+        "Add *-ci* for \"this one (here)\"."
+      ],
+      "answers": [
+        "Celle-ci",
+        "Je préfère celle-ci"
+      ],
+      "feedback": [
+        {
+          "match": "Celui-ci",
+          "message": "Almost: *chambre* is feminine, so the pronoun is *celle*: *Celle-ci*."
+        },
+        {
+          "match": "Celle-là",
+          "message": "That's \"that one (there)\". For \"this one\": *Celle-ci*."
+        },
+        {
+          "match": "Celle",
+          "message": "Almost: *celle* never stands alone. Add *-ci*: *Celle-ci*."
+        },
+        {
+          "match": "Cette",
+          "message": "Not quite: *cette* needs a noun after it (*cette chambre*). On its own: *Celle-ci*."
+        },
+        {
+          "match": "Celle ci",
+          "message": "Almost: join them with a hyphen: *Celle-ci*."
+        }
+      ],
+      "solution": "**Celle-ci.** *Celui* (m), *celle* (f), *ceux* (m pl), *celles* (f pl) replace a noun and agree with it; they always need *-ci, -là* or *de*: *celle-ci, celle de ma sœur*."
+    },
+    {
+      "id": "fen-more-than-two-million",
+      "type": "choice",
+      "prompt": "How do you say **Paris has more than two million inhabitants**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Before a number, \"more than\" isn't *plus que*.",
+        "It's the same little word as before a noun: *plus … bruit*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Paris compte plus de deux millions d'habitants.",
+          "correct": true,
+          "feedback": "Yes: before a number, \"more than\" is *plus de*."
+        },
+        {
+          "id": "b",
+          "label": "Paris compte plus que deux millions d'habitants.",
+          "correct": false,
+          "feedback": "Not yet: before a number, \"more than\" is *plus de*, not *plus que*."
+        },
+        {
+          "id": "c",
+          "label": "Paris compte plus deux millions d'habitants.",
+          "correct": false,
+          "feedback": "Not yet: you need *de* between *plus* and the number: *plus de deux millions*."
+        },
+        {
+          "id": "d",
+          "label": "Paris compte plus de deux millions des habitants.",
+          "correct": false,
+          "feedback": "Not yet: after *millions*, use plain *de*: *deux millions d'habitants*."
+        }
+      ],
+      "solution": "**Paris compte plus de deux millions d'habitants.** Before a number, \"more than\" and \"less than\" are *plus de* and *moins de*: *plus de deux millions, moins de mille euros*. *Million* is a noun, so it takes *de* too: *deux millions d'habitants*."
+    },
+    {
+      "id": "fen-four-and-a-half-montreal",
+      "type": "choice",
+      "prompt": "A listing in Montréal offers **un 4 ½**. What is it?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Québec counts every room, kitchen included.",
+        "The half is the one room nobody lives in."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "A flat with a kitchen, a living room and two bedrooms, plus a bathroom",
+          "correct": true,
+          "feedback": "Yes: four rooms, kitchen included, and the bathroom counts as the half."
+        },
+        {
+          "id": "b",
+          "label": "A flat with four bedrooms and a small study",
+          "correct": false,
+          "feedback": "Not yet: Québec counts the kitchen and the living room too. A 4 ½ has two bedrooms."
+        },
+        {
+          "id": "c",
+          "label": "A flat on the fourth floor",
+          "correct": false,
+          "feedback": "Not yet: the number counts rooms, not floors."
+        },
+        {
+          "id": "d",
+          "label": "A flat with four main rooms, not counting the kitchen",
+          "correct": false,
+          "feedback": "Not yet: that's closer to the French way of counting (*un quatre-pièces*). In Québec, the kitchen counts."
+        }
+      ],
+      "solution": "**Kitchen, living room, two bedrooms, plus the bathroom as the half.** Québec counts every room, kitchen included, and the bathroom as half a room; France counts only the main rooms (*un T2* = living room + bedroom)."
+    },
+    {
+      "id": "fen-worse-than-before",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate: **It's worse than before.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"Worse\" has a one-word form in French.",
+        "*Que* + *avant*: watch the vowel."
+      ],
+      "answers": [
+        "C'est pire qu'avant",
+        "C'est encore pire qu'avant",
+        "C'est plus mauvais qu'avant"
+      ],
+      "feedback": [
+        {
+          "match": "C'est plus pire qu'avant",
+          "message": "Almost: *pire* already means \"more bad\", so no *plus*: *C'est pire qu'avant*."
+        },
+        {
+          "match": "C'est pire que avant",
+          "message": "Almost: *que* becomes *qu'* before a vowel: *qu'avant*."
+        },
+        {
+          "match": "C'est pire avant",
+          "message": "Almost: you need *que* (than): *C'est pire qu'avant*."
+        },
+        {
+          "match": "C'est moins bon qu'avant",
+          "message": "That's good French, but it means \"not as good as before\". For \"worse\": *C'est pire qu'avant*."
+        }
+      ],
+      "solution": "**C'est pire qu'avant.** *Pire* is the usual comparative of *mauvais* for things getting worse (*plus mauvais* also exists). *Que* elides before a vowel: *qu'avant, qu'elle, qu'à Lyon*."
+    }
+  ]
+}

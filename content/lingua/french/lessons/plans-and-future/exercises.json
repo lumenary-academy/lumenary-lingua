@@ -1,0 +1,516 @@
+{
+  "lesson": "plans-and-future",
+  "exercises": [
+    {
+      "id": "fen-going-to-leave-tomorrow",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate with the futur proche (*aller* + infinitive): **I'm going to leave tomorrow.** (*partir*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Put *aller* in the present for *je*, then add the infinitive.",
+        "No *à* between the two verbs."
+      ],
+      "answers": [
+        "Je vais partir demain",
+        "Demain, je vais partir",
+        "Demain je vais partir"
+      ],
+      "feedback": [
+        {
+          "match": "Je vais à partir demain",
+          "message": "Almost: there is no *à* between *aller* and the infinitive: *Je vais partir demain*."
+        },
+        {
+          "match": "Je va partir demain",
+          "message": "Almost: *aller* with *je* is *vais*: *Je vais partir demain*."
+        },
+        {
+          "match": "Je partirai demain",
+          "message": "That's good French, but it's the futur simple (\"I'll leave\"). Here use *aller* + infinitive: *Je vais partir demain*."
+        },
+        {
+          "match": "Je pars demain",
+          "message": "That's good French for \"I'm leaving tomorrow\", but here use *aller* + infinitive: *Je vais partir demain*."
+        }
+      ],
+      "solution": "**Je vais partir demain.** The futur proche is *aller* in the present (*je vais, tu vas, il va…*) + an infinitive, with nothing in between, just like English \"going to\" + verb."
+    },
+    {
+      "id": "fen-next-year-in-liege",
+      "type": "choice",
+      "prompt": "Complete: *L'année prochaine, je ___ étudiante à Liège.* (Next year, I'll be a student in Liège.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You need the futur simple of *être*.",
+        "*Être* has an irregular future stem that starts with *s*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "serai",
+          "correct": true,
+          "feedback": "Yes. *Être* has the stem *ser-*, plus the ending *-ai* for *je*: *je serai*."
+        },
+        {
+          "id": "b",
+          "label": "suis",
+          "correct": false,
+          "feedback": "Not yet: *je suis* is the present. *L'année prochaine* calls for the future: *je serai*."
+        },
+        {
+          "id": "c",
+          "label": "êtrai",
+          "correct": false,
+          "feedback": "Not yet: *être* doesn't build its future on the infinitive. Its stem is *ser-*: *je serai*."
+        },
+        {
+          "id": "d",
+          "label": "étais",
+          "correct": false,
+          "feedback": "Not yet: *j'étais* is the imparfait (I was). For \"I'll be\", use the stem *ser-*: *je serai*."
+        }
+      ],
+      "solution": "**Je serai.** *Être* is irregular in the future: stem *ser-* + the usual endings (*je serai, tu seras, il sera, nous serons, vous serez, ils seront*)."
+    },
+    {
+      "id": "fen-twenty-next-year",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate with the futur simple: **Next year, I'll be twenty.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In French you don't *are* an age: which verb gives your age?",
+        "Its future stem is *aur-*."
+      ],
+      "answers": [
+        "L'année prochaine, j'aurai vingt ans",
+        "L'année prochaine j'aurai vingt ans",
+        "L'année prochaine, j'aurai 20 ans",
+        "L'année prochaine j'aurai 20 ans",
+        "L'an prochain, j'aurai vingt ans",
+        "L'an prochain j'aurai vingt ans",
+        "L'an prochain, j'aurai 20 ans",
+        "L'an prochain j'aurai 20 ans",
+        "J'aurai vingt ans l'année prochaine",
+        "J'aurai 20 ans l'année prochaine",
+        "J'aurai vingt ans l'an prochain",
+        "J'aurai 20 ans l'an prochain"
+      ],
+      "feedback": [
+        {
+          "match": "L'année prochaine, je serai vingt ans",
+          "message": "Almost: age takes *avoir*, not *être*. The future of *avoir* is *j'aurai*: *J'aurai vingt ans*."
+        },
+        {
+          "match": "L'année prochaine, j'aurai vingt",
+          "message": "Almost: French always adds *ans*: *j'aurai vingt ans*."
+        },
+        {
+          "match": "L'année prochaine, j'avoirai vingt ans",
+          "message": "Almost: *avoir* has an irregular stem in the future: *aur-*, so *j'aurai*."
+        },
+        {
+          "match": "L'année prochaine, je vais avoir vingt ans",
+          "message": "That's good French too, but it's the futur proche. Here use the futur simple: *j'aurai vingt ans*."
+        }
+      ],
+      "solution": "**L'année prochaine, j'aurai vingt ans.** Age is something you *have* in French (*j'ai vingt ans*), and the future of *avoir* has the stem *aur-*. Don't forget the word *ans*."
+    },
+    {
+      "id": "fen-well-formed-future-stems",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these futur simple forms are correct? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Check each irregular stem against the table: *fer-, ir-, viendr-, devr-, pourr-, verr-*.",
+        "Two of the six are built on a stem that doesn't exist."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "je ferai (faire)",
+          "correct": true,
+          "feedback": "Yes: *faire* has the stem *fer-*."
+        },
+        {
+          "id": "b",
+          "label": "nous irons (aller)",
+          "correct": true,
+          "feedback": "Yes: *aller* has the short stem *ir-*."
+        },
+        {
+          "id": "c",
+          "label": "tu pouvras (pouvoir)",
+          "correct": false,
+          "feedback": "Not yet: the stem of *pouvoir* is *pourr-*, with two r's: *tu pourras*."
+        },
+        {
+          "id": "d",
+          "label": "elle viendra (venir)",
+          "correct": true,
+          "feedback": "Yes: *venir* has the stem *viendr-*."
+        },
+        {
+          "id": "e",
+          "label": "vous voirez (voir)",
+          "correct": false,
+          "feedback": "Not yet: the stem of *voir* is *verr-*: *vous verrez*."
+        },
+        {
+          "id": "f",
+          "label": "ils devront (devoir)",
+          "correct": true,
+          "feedback": "Yes: *devoir* has the stem *devr-*."
+        }
+      ],
+      "solution": "Correct: **je ferai, nous irons, elle viendra, ils devront**. The other two use stems that don't exist: *pouvoir* → *pourr-* (*tu pourras*), *voir* → *verr-* (*vous verrez*). The endings never change; only the stem does."
+    },
+    {
+      "id": "fen-when-i-arrive-ill-call",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate, speaking to a friend and using the futur simple in **both** halves: **When I arrive, I'll call you.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "English has the present after *when*; French doesn't, when the action is in the future.",
+        "*Appeler* doubles its *l* in the future; or use *téléphoner à*."
+      ],
+      "answers": [
+        "Quand j'arriverai, je t'appellerai",
+        "Quand j'arriverai je t'appellerai",
+        "Lorsque j'arriverai, je t'appellerai",
+        "Lorsque j'arriverai je t'appellerai",
+        "Je t'appellerai quand j'arriverai",
+        "Je t'appellerai lorsque j'arriverai",
+        "Quand j'arriverai, je te téléphonerai",
+        "Quand j'arriverai je te téléphonerai",
+        "Lorsque j'arriverai, je te téléphonerai",
+        "Lorsque j'arriverai je te téléphonerai",
+        "Je te téléphonerai quand j'arriverai",
+        "Je te téléphonerai lorsque j'arriverai"
+      ],
+      "feedback": [
+        {
+          "match": "Quand j'arrive, je t'appellerai",
+          "message": "Almost: after *quand*, French uses the future when the arriving is in the future: *Quand j'arriverai, je t'appellerai*."
+        },
+        {
+          "match": "Quand j'arriverai, je t'appelerai",
+          "message": "Almost: *appeler* doubles its *l* in the future, as in *j'appelle*: *je t'appellerai*."
+        },
+        {
+          "match": "Quand je arriverai, je t'appellerai",
+          "message": "Almost: *je* becomes *j'* before a vowel: *j'arriverai*."
+        },
+        {
+          "match": "Quand j'arrive, je t'appelle",
+          "message": "That's how many people say it, both verbs in the present. Here, practise the futur simple in both halves: *Quand j'arriverai, je t'appellerai*."
+        }
+      ],
+      "solution": "**Quand j'arriverai, je t'appellerai.** When the action after *quand* (or *lorsque, dès que*) is in the future, French puts it in the future, unlike English \"when I arrive\". *Appeler* keeps its double *l*: *j'appellerai*."
+    },
+    {
+      "id": "fen-if-fine-to-the-lake",
+      "type": "choice",
+      "prompt": "Which sentence means **If the weather's fine tomorrow, we'll go to the lake**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Si* (if) is not *quand*: which tense follows it?",
+        "Check the elision too: *si* + *il*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "S'il fait beau demain, nous irons au lac.",
+          "correct": true,
+          "feedback": "Yes: present after *si*, future in the other half, and *si il* becomes *s'il*."
+        },
+        {
+          "id": "b",
+          "label": "S'il fera beau demain, nous irons au lac.",
+          "correct": false,
+          "feedback": "Not yet: after *si* meaning \"if\", French never uses the future. Use the present: *S'il fait beau*."
+        },
+        {
+          "id": "c",
+          "label": "Si il fait beau demain, nous irons au lac.",
+          "correct": false,
+          "feedback": "Not yet: *si* becomes *s'* before *il* and *ils*: *S'il fait beau*."
+        },
+        {
+          "id": "d",
+          "label": "S'il fait beau demain, nous allons à le lac.",
+          "correct": false,
+          "feedback": "Not yet: *à + le* always becomes *au*: *au lac*."
+        }
+      ],
+      "solution": "**S'il fait beau demain, nous irons au lac.** After *si* (if), use the present, as in English; the result can be in the future. Unlike *quand*, *si* never takes the future. And *si* + *il* is always *s'il*."
+    },
+    {
+      "id": "fen-brr-i-feel-cold",
+      "type": "choice",
+      "prompt": "You come in from the snow in Québec, shivering. How do you say **I'm cold!**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "In French you don't *are* cold: you *have* it.",
+        "The weather takes *faire*; a person feeling cold takes another verb."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "J'ai froid !",
+          "correct": true,
+          "feedback": "Yes: a person feeling cold *has* cold: *j'ai froid*."
+        },
+        {
+          "id": "b",
+          "label": "Je suis froid !",
+          "correct": false,
+          "feedback": "Not yet: *je suis froid / froide* describes a person's manner (cold, distant). For the feeling, say *j'ai froid*."
+        },
+        {
+          "id": "c",
+          "label": "Il fait froid !",
+          "correct": false,
+          "feedback": "Not yet: that's true, but it describes the weather. For how *you* feel, say *j'ai froid*."
+        },
+        {
+          "id": "d",
+          "label": "Je fais froid !",
+          "correct": false,
+          "feedback": "Not yet: *faire* with cold is only for the weather, with *il*: *il fait froid*. You feel cold: *j'ai froid*."
+        }
+      ],
+      "solution": "**J'ai froid !** French keeps three \"colds\" apart: *il fait froid* (the weather), *j'ai froid* (how I feel), *la soupe est froide* (a thing). In Québec, informally, you might hear *Il fait frette !*"
+    },
+    {
+      "id": "fen-it-will-rain-tomorrow",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate with the futur simple: **It will rain tomorrow.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The verb is *pleuvoir*, always with *il*.",
+        "Its future stem is irregular: *pleuvr-*."
+      ],
+      "answers": [
+        "Il pleuvra demain",
+        "Demain, il pleuvra",
+        "Demain il pleuvra"
+      ],
+      "feedback": [
+        {
+          "match": "Il pleuvoira demain",
+          "message": "Almost: the future stem of *pleuvoir* is *pleuvr-*: *il pleuvra*."
+        },
+        {
+          "match": "Il pleut demain",
+          "message": "Not quite: *il pleut* is the present. The future is *il pleuvra*."
+        },
+        {
+          "match": "Il va pleuvoir demain",
+          "message": "That's good French too, but it's the futur proche. Here use the futur simple: *Il pleuvra demain*."
+        },
+        {
+          "match": "Il fera pleuvoir demain",
+          "message": "Not quite: rain has a verb of its own, *pleuvoir*, with no *faire*: *Il pleuvra demain*."
+        }
+      ],
+      "solution": "**Il pleuvra demain.** *Pleuvoir* has the future stem *pleuvr-* and is used only with impersonal *il*. *Il va pleuvoir* (futur proche) is just as common in speech."
+    },
+    {
+      "id": "fen-leaving-in-three-days",
+      "type": "choice",
+      "prompt": "How do you say **I'm leaving in three days' time**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One preposition counts forward from now; another says how long something takes.",
+        "*Il y a* looks back, not forward."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Je pars dans trois jours.",
+          "correct": true,
+          "feedback": "Yes: *dans* + a length of time counts forward from now."
+        },
+        {
+          "id": "b",
+          "label": "Je pars en trois jours.",
+          "correct": false,
+          "feedback": "Not yet: *en trois jours* is how long something takes (*J'ai lu le livre en trois jours*). For \"three days from now\", use *dans*."
+        },
+        {
+          "id": "c",
+          "label": "Je pars il y a trois jours.",
+          "correct": false,
+          "feedback": "Not yet: *il y a trois jours* means \"three days ago\", and goes with a past tense."
+        },
+        {
+          "id": "d",
+          "label": "Je pars pour trois jours.",
+          "correct": false,
+          "feedback": "Not yet: that's good French, but it means \"I'm going away for three days\"."
+        }
+      ],
+      "solution": "**Je pars dans trois jours.** *Dans* + a length of time = \"in … time\", counting from now. *En* + a length of time = how long it takes. *Il y a* + a length of time = \"ago\"."
+    },
+    {
+      "id": "fen-hugo-future-verbs",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "In Hugo's lines, which of these words are in the **futur simple**? Choose all that apply.\n\n*Demain, dès l'aube, à l'heure où blanchit la campagne, / Je partirai. Vois-tu, je sais que tu m'attends. / J'irai par la forêt, j'irai par la montagne. / Je ne puis demeurer loin de toi plus longtemps.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Look for an *r* just before the ending.",
+        "One of them is built on the irregular stem of *aller*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "partirai",
+          "correct": true,
+          "feedback": "Yes: *partir* + *-ai*."
+        },
+        {
+          "id": "b",
+          "label": "irai",
+          "correct": true,
+          "feedback": "Yes: the irregular stem *ir-* (from *aller*) + *-ai*."
+        },
+        {
+          "id": "c",
+          "label": "attends",
+          "correct": false,
+          "feedback": "Not yet: *tu m'attends* is the present of *attendre* (you are waiting for me)."
+        },
+        {
+          "id": "d",
+          "label": "blanchit",
+          "correct": false,
+          "feedback": "Not yet: *blanchit* is the present of *blanchir*, like *finit*."
+        },
+        {
+          "id": "e",
+          "label": "puis",
+          "correct": false,
+          "feedback": "Not yet: *je puis* is an old present of *pouvoir*, the same as *je peux*."
+        },
+        {
+          "id": "f",
+          "label": "demeurer",
+          "correct": false,
+          "feedback": "Not yet: *demeurer* (to stay) is an infinitive, after *je ne puis*."
+        }
+      ],
+      "solution": "The futures are **partirai** and **irai**: an *r* before the ending *-ai*. *Blanchit, attends* and *puis* are presents (*puis* is an old form of *peux*), and *demeurer* is an infinitive."
+    },
+    {
+      "id": "fen-train-just-left",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate with *venir de*: **The train has just left.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Venir* in the present, for *il*, then *de* + infinitive.",
+        "English needs \"just\"; French doesn't."
+      ],
+      "answers": [
+        "Le train vient de partir",
+        "Le train vient juste de partir",
+        "Le train vient tout juste de partir"
+      ],
+      "feedback": [
+        {
+          "match": "Le train vient de parti",
+          "message": "Almost: after *venir de*, use the infinitive: *partir*."
+        },
+        {
+          "match": "Le train va partir",
+          "message": "Not quite: that's \"the train is going to leave\". For what has just happened, use *venir de*: *Le train vient de partir*."
+        },
+        {
+          "match": "Le train est juste parti",
+          "message": "You'll hear that, but the everyday way is *venir de* + infinitive: *Le train vient de partir*."
+        }
+      ],
+      "solution": "**Le train vient de partir.** *Venir de* + infinitive is the mirror image of the futur proche: *il va partir* (he's going to leave), *il vient de partir* (he's just left)."
+    },
+    {
+      "id": "fen-in-spring-au-printemps",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "How do you say **in spring**? (Two words.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Three seasons take *en*. Spring is the exception.",
+        "It's the preposition you use before masculine countries starting with a consonant, as in *… Canada*."
+      ],
+      "answers": [
+        "au printemps"
+      ],
+      "feedback": [
+        {
+          "match": "en printemps",
+          "message": "Almost: *en été, en automne, en hiver*, but spring is the odd one out: *au printemps*."
+        },
+        {
+          "match": "à le printemps",
+          "message": "Almost: *à + le* always becomes *au*: *au printemps*."
+        },
+        {
+          "match": "dans le printemps",
+          "message": "Not quite: the usual phrase is *au printemps*."
+        }
+      ],
+      "solution": "**Au printemps.** The other three seasons begin with a vowel sound and take *en*: *en été, en automne, en hiver*. *Printemps* begins with a consonant, so it takes *au*, as *au Canada* does."
+    },
+    {
+      "id": "fen-future-of-acheter",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete with the futur simple of *acheter*: *Demain, j'___ les billets.* (Type only the verb, without *j'*.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Start from the infinitive and add the ending for *je*.",
+        "*Acheter* takes a grave accent in *j'achète*, and keeps it in every person of the future."
+      ],
+      "answers": [
+        "achèterai",
+        "j'achèterai",
+        "Demain, j'achèterai les billets",
+        "Demain j'achèterai les billets"
+      ],
+      "feedback": [
+        {
+          "match": "achetrai",
+          "message": "Almost: keep the whole infinitive, with its *e*: *achèterai* (it is often swallowed in speech, but it is written)."
+        },
+        {
+          "match": "achèterais",
+          "message": "Almost: *-ais* is the ending of another tense. The future for *je* ends in *-ai*: *achèterai*."
+        },
+        {
+          "match": "achète",
+          "message": "Not quite: that's the present. The future adds *-rai*: *achèterai*."
+        }
+      ],
+      "solution": "**achèterai** (*Demain, j'achèterai les billets*). Verbs like *acheter* keep the accent of *j'achète* in every person of the future: *j'achèterai, tu achèteras, nous achèterons*. In speech the middle *e* almost disappears: \"achèt'rai\"."
+    }
+  ]
+}
