@@ -1,0 +1,468 @@
+{
+  "lesson": "portugues-hablado",
+  "exercises": [
+    {
+      "id": "ptes-hablado-forma-plena",
+      "type": "text",
+      "lang": "pt-BR",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "Escribe en forma plena, como en un texto cuidado, esta pregunta del habla brasileña:\n\n*Cê tá pronto pra sair?*",
+      "answers": [
+        "Você está pronto para sair",
+        "Você está pronta para sair",
+        "Está pronto para sair",
+        "Está pronta para sair"
+      ],
+      "feedback": [
+        {
+          "match": "Você tá pronto para sair",
+          "message": "Casi: *tá* también es una forma reducida; la plena es *está*."
+        },
+        {
+          "match": "Você está pronto pra sair",
+          "message": "Casi: *pra* es la forma hablada de *para*."
+        },
+        {
+          "match": "Cê está pronto para sair",
+          "message": "Casi: *cê* es la forma hablada de *você*."
+        }
+      ],
+      "hints": [
+        "Hay tres formas reducidas: una de un pronombre, una de un verbo y una de una preposición.",
+        "*cê* → *você*, *tá* → *está*, *pra* → *para*."
+      ],
+      "solution": "**Você está pronto (o pronta) para sair?** *Cê*, *tá* y *pra* son las formas normales de la conversación brasileña; en un texto cuidado se escriben *você*, *está* y *para*."
+    },
+    {
+      "id": "ptes-hablado-cade",
+      "type": "choice",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "Tu amiga de Belo Horizonte pregunta, buscando por toda la casa: *Cadê o meu celular?* ¿Qué pregunta?",
+      "options": [
+        {
+          "id": "a",
+          "label": "¿Dónde está mi celular?",
+          "correct": true,
+          "feedback": "¡Eso es! *Cadê?* (de *que é de?*) pregunta dónde está algo o alguien."
+        },
+        {
+          "id": "b",
+          "label": "¿De quién es este celular?",
+          "correct": false,
+          "feedback": "Todavía no: eso sería *De quem é este celular?*."
+        },
+        {
+          "id": "c",
+          "label": "¿Qué le pasa a mi celular?",
+          "correct": false,
+          "feedback": "Todavía no: eso sería *O que é que o meu celular tem?*. *Cadê* pregunta por el lugar."
+        },
+        {
+          "id": "d",
+          "label": "¿Cuándo me devuelves el celular?",
+          "correct": false,
+          "feedback": "Todavía no: *cadê* no pregunta por el tiempo, sino por el lugar."
+        }
+      ],
+      "hints": [
+        "Está buscando por toda la casa.",
+        "*Cadê* viene de *que é de?*, «¿qué es de…?»."
+      ],
+      "solution": "*Cadê?* es una forma brasileña e informal de preguntar **dónde está** algo o alguien: *Cadê o meu celular?* = «¿Dónde está mi celular?». En registro neutro: *Onde está o meu celular?*"
+    },
+    {
+      "id": "ptes-hablado-pronto",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Al final de una reunión en Oporto, alguien dice: *Pronto, então fica combinado.* ¿Qué significa *pronto* aquí?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bueno, ya está.",
+          "correct": true,
+          "feedback": "¡Muy bien! En Portugal, *pronto* es una muletilla muy común para cerrar un asunto."
+        },
+        {
+          "id": "b",
+          "label": "Enseguida, dentro de poco.",
+          "correct": false,
+          "feedback": "Todavía no: es el sentido del español «pronto». En portugués, «dentro de poco» es *daqui a pouco* o *em breve*."
+        },
+        {
+          "id": "c",
+          "label": "Temprano.",
+          "correct": false,
+          "feedback": "Todavía no: «temprano» es *cedo*."
+        },
+        {
+          "id": "d",
+          "label": "Listo, preparado.",
+          "correct": false,
+          "feedback": "Casi: *pronto* como adjetivo significa «listo» (*O jantar está pronto*), pero aquí, al principio de la frase, es una muletilla."
+        }
+      ],
+      "hints": [
+        "Está al principio de la frase y cierra lo que se ha hablado.",
+        "Es una de las muletillas más típicas del portugués europeo."
+      ],
+      "solution": "*Pronto*, en el habla de Portugal, es una muletilla que equivale a **«bueno, ya está, en fin»**: cierra un tema o resume. Como adjetivo, en los dos países, significa «listo». Nunca equivale al «pronto» español de «dentro de poco»."
+    },
+    {
+      "id": "ptes-hablado-fixe-giro",
+      "type": "choice",
+      "multiple": true,
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Estás en Lisboa con amigos. Marca **todas** las palabras que usarías, en registro informal, para decir que algo es bonito o genial.",
+      "options": [
+        {
+          "id": "a",
+          "label": "fixe",
+          "correct": true,
+          "feedback": "¡Sí! *Que fixe!* = ¡Qué guay!, ¡qué chévere!"
+        },
+        {
+          "id": "b",
+          "label": "giro",
+          "correct": true,
+          "feedback": "¡Sí! *Que giro!* = ¡Qué bonito!, ¡qué mono!"
+        },
+        {
+          "id": "c",
+          "label": "legal",
+          "correct": false,
+          "feedback": "Casi: *legal* es el «genial» de Brasil; en Portugal significa sobre todo «conforme a la ley»."
+        },
+        {
+          "id": "d",
+          "label": "pá",
+          "correct": false,
+          "feedback": "Todavía no: *pá* es un vocativo y una muletilla («hombre», «tío»), no un adjetivo."
+        },
+        {
+          "id": "e",
+          "label": "pronto",
+          "correct": false,
+          "feedback": "Todavía no: *pronto* es «listo» o una muletilla («bueno, ya está»)."
+        }
+      ],
+      "hints": [
+        "Busca adjetivos, no muletillas.",
+        "Una de las opciones es el «genial» de Brasil, no el de Portugal."
+      ],
+      "solution": "En Portugal, **fixe** (genial) y **giro** (bonito, mono) son los adjetivos informales de aprobación. *Legal* cumple esa función en Brasil; *pá* y *pronto* son muletillas."
+    },
+    {
+      "id": "ptes-hablado-responder-verbo",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Responde que **sí**, como lo haría un hablante de Portugal, repitiendo el verbo:\n\n*Gostas de bacalhau?*",
+      "answers": [
+        "Gosto",
+        "Gosto, sim",
+        "Gosto sim",
+        "Sim, gosto",
+        "Gosto muito",
+        "Sim, gosto muito",
+        "Gosto, gosto"
+      ],
+      "feedback": [
+        {
+          "match": "Sim",
+          "message": "Casi: *Sim* es correcto, pero lo natural es repetir el verbo: *Gosto*."
+        },
+        {
+          "match": "Gostas",
+          "message": "Casi: responde en primera persona: *Gosto*."
+        },
+        {
+          "match": "Gosto de",
+          "message": "Casi: basta con el verbo: *Gosto*. Si quieres completar, *Gosto de bacalhau*."
+        },
+        {
+          "match": "Me gusta",
+          "message": "Todavía no: en portugués la persona que gusta es el sujeto: *(Eu) gosto*."
+        }
+      ],
+      "hints": [
+        "La pregunta usa *gostas* (tú). ¿Cómo es *gostar* con *eu*?",
+        "En portugués se contesta con el verbo conjugado, no solo con «sí»."
+      ],
+      "solution": "**Gosto.** (o *Gosto, sim*, *Sim, gosto*). El portugués responde a las preguntas de sí o no repitiendo el verbo en la persona que corresponde. Para negar: *Não, não gosto.*"
+    },
+    {
+      "id": "ptes-hablado-cafezinho",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "Escribe el diminutivo de *café*, el que se ofrece en cualquier casa brasileña.",
+      "answers": [
+        "cafezinho",
+        "um cafezinho",
+        "o cafezinho"
+      ],
+      "feedback": [
+        {
+          "match": "cafeinho",
+          "message": "Casi: tras vocal tónica se usa *-zinho*: *cafezinho*."
+        },
+        {
+          "match": "cafecinho",
+          "message": "Casi: suena como el «cafecito» español, pero el sufijo portugués es *-zinho*: *cafezinho*."
+        },
+        {
+          "match": "cafésinho",
+          "message": "Casi: el sufijo es *-zinho*, con *z*, y la tilde desaparece: *cafezinho*."
+        }
+      ],
+      "hints": [
+        "*Café* termina en vocal tónica.",
+        "Tras vocal tónica, el sufijo es *-zinho*; la tilde de *café* ya no hace falta."
+      ],
+      "solution": "**cafezinho**. Tras vocal tónica, nasal, diptongo o consonante, el diminutivo se forma con *-zinho* (*café* → *cafezinho*, *mãe* → *mãezinha*, *flor* → *florzinha*). La tilde desaparece porque la sílaba tónica pasa a ser *-zi-*."
+    },
+    {
+      "id": "ptes-hablado-paezinhos",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "En una panadería pides varios panecillos. Escribe el **plural** del diminutivo de *pão*, en la forma que recomienda la norma.",
+      "answers": [
+        "pãezinhos",
+        "os pãezinhos"
+      ],
+      "feedback": [
+        {
+          "match": "pãozinhos",
+          "message": "Casi: el plural de *-zinho* se forma desde el plural de la base: *pães* → *pãezinhos*."
+        },
+        {
+          "match": "pãesinhos",
+          "message": "Casi: el sufijo es *-zinhos*, con *z*: *pãezinhos*."
+        },
+        {
+          "match": "pãezinho",
+          "message": "Casi: falta la *-s* del plural: *pãezinhos*."
+        }
+      ],
+      "hints": [
+        "Primero, el plural de *pão*.",
+        "Quita la *-s* de ese plural y añade *-zinhos*."
+      ],
+      "solution": "**pãezinhos**. El plural de los diminutivos en *-zinho* parte del plural de la palabra base, sin su *-s*: *pão* → *pães* → *pãezinhos*; *papel* → *papéis* → *papeizinhos*; *flor* → *flores* → *florezinhas*. En la conversación también se oye *pãozinhos*, pero la forma de la norma es *pãezinhos*."
+    },
+    {
+      "id": "ptes-hablado-minutinho",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "La recepcionista de una clínica en Salvador te dice: *Só um minutinho, já te atendo.* ¿Qué expresa aquí el diminutivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cortesía: suaviza la espera.",
+          "correct": true,
+          "feedback": "¡Eso es! *Um minutinho* no mide el tiempo: hace la espera más amable."
+        },
+        {
+          "id": "b",
+          "label": "Que la espera durará exactamente unos segundos.",
+          "correct": false,
+          "feedback": "Todavía no: el diminutivo no es una medida; puede ser un minuto o cinco."
+        },
+        {
+          "id": "c",
+          "label": "Desprecio por tu consulta.",
+          "correct": false,
+          "feedback": "Todavía no: el diminutivo puede ser despectivo (*um empreguinho*), pero aquí acompaña una fórmula de cortesía."
+        },
+        {
+          "id": "d",
+          "label": "Que te habla como a un niño.",
+          "correct": false,
+          "feedback": "Todavía no: en portugués los diminutivos de cortesía son normales entre adultos."
+        }
+      ],
+      "hints": [
+        "Piensa en el «un momentito» de muchos países hispanohablantes.",
+        "¿El diminutivo describe el tamaño del minuto o la actitud de quien habla?"
+      ],
+      "solution": "Es un diminutivo de **cortesía**: suaviza la petición de esperar, como «un momentito». En portugués, *um minutinho*, *um cafezinho* u *obrigadinho* son normales entre adultos y hacen la conversación más cálida."
+    },
+    {
+      "id": "ptes-hablado-palavrao",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "En el fútbol, alguien comenta: *O jogador disse um palavrão ao árbitro.* ¿Qué hizo el jugador?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Le dijo una palabrota al árbitro.",
+          "correct": true,
+          "feedback": "¡Muy bien! *Palavrão* es un aumentativo lexicalizado: la palabrota."
+        },
+        {
+          "id": "b",
+          "label": "Le dijo al árbitro una palabra muy larga.",
+          "correct": false,
+          "feedback": "Todavía no: *palavrão* ya no significa «palabra grande», sino «palabrota»."
+        },
+        {
+          "id": "c",
+          "label": "Le dio su palabra de honor al árbitro.",
+          "correct": false,
+          "feedback": "Todavía no: «dar su palabra» es *dar a sua palavra*."
+        },
+        {
+          "id": "d",
+          "label": "Le dio un discurso al árbitro.",
+          "correct": false,
+          "feedback": "Todavía no: un discurso es *um discurso*; *palavrão* es mucho más breve y menos educado."
+        }
+      ],
+      "hints": [
+        "Es un aumentativo que se ha convertido en otra palabra, como *portão* o *cartão*.",
+        "Al árbitro no le gustó nada."
+      ],
+      "solution": "**Palavrão** es «palabrota». Como *portão* (portón) o *cartão* (tarjeta), es un aumentativo que se ha lexicalizado: ya no agranda nada, sino que nombra otra cosa."
+    },
+    {
+      "id": "ptes-hablado-desculpe",
+      "type": "choice",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "En el metro de Lisboa, alguien te roza al pasar y dice algo que suena [dʃˈkulp]. ¿Qué palabra dijo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "desculpe",
+          "correct": true,
+          "feedback": "¡Exacto! Las dos *e* átonas desaparecen y queda el esqueleto: d-sh-cul-p."
+        },
+        {
+          "id": "b",
+          "label": "de culpa",
+          "correct": false,
+          "feedback": "Todavía no: *de culpa* terminaría en vocal, [ɐ], que no se reduce del todo."
+        },
+        {
+          "id": "c",
+          "label": "escolha",
+          "correct": false,
+          "feedback": "Todavía no: *escolha* tiene la *lh* [ʎ] y una vocal tónica *o*."
+        },
+        {
+          "id": "d",
+          "label": "descobre",
+          "correct": false,
+          "feedback": "Casi: empieza igual, pero *descobre* tiene la *o* abierta tónica [ɔ] y una *r*."
+        }
+      ],
+      "hints": [
+        "En el portugués europeo rápido, la *e* átona desaparece.",
+        "Reconstruye el esqueleto: *d*, *sh*, *cul*, *p*… y piensa en la situación."
+      ],
+      "solution": "Dijo **desculpe** (perdón), que en pronunciación cuidada es [dɨʃˈkulpɨ]. En el habla rápida de Portugal, las *e* átonas caen y la *s* final de sílaba suena [ʃ]. La estrategia: agárrate a la sílaba tónica (*cul*) y reconstruye el resto con el contexto."
+    },
+    {
+      "id": "ptes-hablado-marcadores-portugal",
+      "type": "choice",
+      "multiple": true,
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "Marca **todos** los marcadores típicos del habla de **Portugal**.",
+      "options": [
+        {
+          "id": "a",
+          "label": "pá",
+          "correct": true,
+          "feedback": "¡Sí! Vocativo y muletilla del portugués europeo: *Ó pá, vens ou não?*"
+        },
+        {
+          "id": "b",
+          "label": "se calhar",
+          "correct": true,
+          "feedback": "¡Sí! «Quizás, a lo mejor», muy frecuente en Portugal."
+        },
+        {
+          "id": "c",
+          "label": "pronto",
+          "correct": true,
+          "feedback": "¡Sí! Como muletilla («bueno, ya está») es típica de Portugal."
+        },
+        {
+          "id": "d",
+          "label": "né?",
+          "correct": false,
+          "feedback": "Todavía no: *né?* es la coletilla brasileña; en Portugal se dice *não é?*."
+        },
+        {
+          "id": "e",
+          "label": "cadê?",
+          "correct": false,
+          "feedback": "Todavía no: *cadê?* es brasileño e informal."
+        },
+        {
+          "id": "f",
+          "label": "valeu",
+          "correct": false,
+          "feedback": "Todavía no: *valeu* (gracias, vale) es típicamente brasileño."
+        }
+      ],
+      "hints": [
+        "Tres son de Portugal y tres de Brasil.",
+        "Recuerda las dos conversaciones: ¿qué decía Tiago y qué decía Rafa?"
+      ],
+      "solution": "Son de Portugal **pá**, **se calhar** y **pronto** (como muletilla). *Né?*, *cadê?* y *valeu* son marcas del habla brasileña. Reconocerlas te ayuda a situar a quien habla y a elegir las tuyas con coherencia."
+    },
+    {
+      "id": "ptes-hablado-mensaje-brasil",
+      "type": "text",
+      "lang": "pt-BR",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "Escribe este mensaje como lo mandaría un brasileño a un amigo, con *cadê* y la forma hablada de *estou*:\n\n«¿Dónde está la llave? Ya estoy llegando.»",
+      "answers": [
+        "Cadê a chave? Já tô chegando",
+        "Cadê a chave? Tô chegando",
+        "Cadê a chave? Tô chegando já",
+        "Cadê a chave? Já tô chegando aí",
+        "Cadê a chave. Já tô chegando",
+        "Cadê a chave, já tô chegando",
+        "Cadê a chave. Tô chegando",
+        "Cadê a chave, tô chegando"
+      ],
+      "feedback": [
+        {
+          "match": "Cadê a chave? Já estou chegando",
+          "message": "Casi: en un mensaje informal, *estou* se reduce a *tô*."
+        },
+        {
+          "match": "Onde está a chave? Já tô chegando",
+          "message": "Casi: es correcto, pero el ejercicio pide *cadê*: *Cadê a chave?*"
+        },
+        {
+          "match": "Cadê está a chave? Já tô chegando",
+          "message": "Casi: *cadê* ya incluye el verbo («¿dónde está?»): *Cadê a chave?*"
+        },
+        {
+          "match": "Cadê a chave? Já tô a chegar",
+          "message": "Casi: *estar a* + infinitivo es de Portugal; en Brasil, *tô chegando*."
+        }
+      ],
+      "hints": [
+        "*Cadê* ya significa «¿dónde está?»: no necesita verbo.",
+        "*Estou* → *tô*, y en Brasil la acción en curso va con gerundio."
+      ],
+      "solution": "**Cadê a chave? Já tô chegando.** *Cadê* sustituye a *onde está*, y *tô chegando* es la forma hablada brasileña de *estou chegando*. En Portugal el mismo mensaje sería algo como *Onde está a chave? Já estou a chegar.*"
+    }
+  ]
+}

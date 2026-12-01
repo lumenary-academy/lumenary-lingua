@@ -1,0 +1,270 @@
+{
+  "lesson": "machado-y-eca",
+  "exercises": [
+    {
+      "id": "ptes-machado-autores",
+      "type": "choice",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "¿Qué serie de datos es **correcta**?",
+      "options": [
+        { "id": "a", "label": "Machado de Assis · Río de Janeiro · *Dom Casmurro*", "correct": true, "feedback": "¡Eso es! Machado nació y murió en Río, y publicó *Dom Casmurro* en 1899." },
+        { "id": "b", "label": "Eça de Queirós · Río de Janeiro · *Os Maias*", "correct": false, "feedback": "Casi: *Os Maias* es de Eça, pero Eça nació en Póvoa de Varzim, en el norte de Portugal." },
+        { "id": "c", "label": "Machado de Assis · Póvoa de Varzim · *Memórias Póstumas de Brás Cubas*", "correct": false, "feedback": "Casi: *Brás Cubas* es de Machado, pero Machado era de Río de Janeiro." },
+        { "id": "d", "label": "Eça de Queirós · Lisboa · *Dom Casmurro*", "correct": false, "feedback": "Todavía no: *Dom Casmurro* es de Machado de Assis." }
+      ],
+      "hints": [
+        "Uno de los dos autores nunca salió de su ciudad natal; el otro vivió casi treinta años como cónsul en el extranjero.",
+        "Capitu y Bento Santiago son personajes de una novela brasileña."
+      ],
+      "solution": "**Machado de Assis** (Río de Janeiro, 1839–1908) escribió *Memórias Póstumas de Brás Cubas* y *Dom Casmurro*. **Eça de Queirós** (Póvoa de Varzim, 1845 – París, 1900) escribió *O Primo Basílio*, *A Relíquia* y *Os Maias*."
+    },
+    {
+      "id": "ptes-machado-partira",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "En una novela del siglo XIX lees: *Quando chegou à estação, o comboio já partira.* ¿Qué significa *partira*?",
+      "options": [
+        { "id": "a", "label": "había partido", "correct": true, "feedback": "¡Muy bien! Es el pluscuamperfecto simple: *partira* = *tinha partido*." },
+        { "id": "b", "label": "partiera (subjuntivo)", "correct": false, "feedback": "Todavía no: es la trampa clásica. La forma en *-ra* del portugués es un pluscuamperfecto de indicativo, no un subjuntivo." },
+        { "id": "c", "label": "partiría", "correct": false, "feedback": "Todavía no: «partiría» es *partiria*." },
+        { "id": "d", "label": "partirá", "correct": false, "feedback": "Todavía no: «partirá» es *partirá*, con la tónica al final; *partira* lleva la tónica en *-ti-*." }
+      ],
+      "hints": [
+        "Hay dos hechos pasados: ¿cuál ocurrió primero?",
+        "*partira* = *tinha partido*."
+      ],
+      "solution": "*Partira* es el **pluscuamperfecto simple**: «había partido». El tren se fue antes de que él llegara. En la conversación de hoy se diría *o comboio já tinha partido* (Portugal) o *o trem já tinha partido* (Brasil)."
+    },
+    {
+      "id": "ptes-machado-dissera",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Reescribe la frase con el pluscuamperfecto **compuesto**, como se diría hoy:\n\n*Ele já dissera tudo.*",
+      "answers": [
+        "Ele já tinha dito tudo",
+        "Ele já havia dito tudo",
+        "Já tinha dito tudo",
+        "Já havia dito tudo"
+      ],
+      "feedback": [
+        { "match": "Ele já tinha dizido tudo", "message": "Casi: el participio de *dizer* es irregular: *dito*." },
+        { "match": "Ele já tem dito tudo", "message": "Todavía no: *tem dito* es otro tiempo (algo repetido hasta ahora). Hace falta el imperfecto de *ter*: *tinha dito*." },
+        { "match": "Ele já disse tudo", "message": "Casi: *disse* es el perfeito simple. Para «había dicho», *tinha dito*." }
+      ],
+      "hints": [
+        "*dissera* = «había dicho».",
+        "Imperfecto de *ter* (o de *haver*) + participio de *dizer*."
+      ],
+      "solution": "**Ele já tinha dito tudo** (o, más formal, *Ele já havia dito tudo*). El pluscuamperfecto simple *dissera* es literario; en la lengua corriente se usa el compuesto con *ter* + participio. Ojo con el participio irregular: *dito*."
+    },
+    {
+      "id": "ptes-machado-dir-se-ia",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "¿Cómo se traduce *Dir-se-ia que o comendador falava do relógio*?",
+      "options": [
+        { "id": "a", "label": "Se diría que el comendador hablaba del reloj.", "correct": true, "feedback": "¡Exacto! *Dir-se-ia* es *diria* + *se*, con el pronombre en medio: mesoclisis." },
+        { "id": "b", "label": "Se dice que el comendador hablaba del reloj.", "correct": false, "feedback": "Casi: el pronombre está bien, pero el verbo es condicional (*diria*), no presente." },
+        { "id": "c", "label": "Le dirían al comendador que hablara del reloj.", "correct": false, "feedback": "Todavía no: *se* no es aquí un complemento («le»), sino el *se* impersonal." },
+        { "id": "d", "label": "Se dirá que el comendador hablaba del reloj.", "correct": false, "feedback": "Casi: el futuro sería *dir-se-á*; la terminación *-ia* es de condicional." }
+      ],
+      "hints": [
+        "Quita el pronombre y une los dos trozos del verbo.",
+        "*dir-…-ia* → *diria*."
+      ],
+      "solution": "*Dir-se-ia* = *diria* + *se*: **«se diría»**. En la mesoclisis, el pronombre se coloca entre la raíz del futuro o del condicional y su terminación. Para leerla, basta con sacarlo y unir el verbo."
+    },
+    {
+      "id": "ptes-machado-sin-mesoclisis",
+      "type": "text",
+      "lang": "pt-BR",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "Reescribe sin mesoclisis, con el pronombre delante del verbo, como se haría en Brasil:\n\n*Dir-te-ei a verdade.*",
+      "answers": [
+        "Te direi a verdade",
+        "Eu te direi a verdade",
+        "Vou te dizer a verdade",
+        "Eu vou te dizer a verdade",
+        "Vou dizer a verdade para você",
+        "Eu vou dizer a verdade para você"
+      ],
+      "feedback": [
+        { "match": "Direi-te a verdade", "message": "Casi: con el futuro, el pronombre nunca va detrás del verbo entero. O *dir-te-ei* (mesoclisis) o, en Brasil, *te direi*." },
+        { "match": "Vou-te dizer a verdade", "message": "Casi: es la forma de Portugal. En Brasil, el pronombre va sin guion: *Vou te dizer*." }
+      ],
+      "hints": [
+        "*Dir-te-ei* = *direi* + *te*.",
+        "En Brasil, el pronombre va antes del verbo y sin guion."
+      ],
+      "solution": "**Te direi a verdade** (o, más coloquial, *Vou te dizer a verdade*). *Dir-te-ei* es *direi* («diré») con el pronombre *te* en medio. En el registro formal de Portugal se mantiene la mesoclisis; en Brasil se pone el pronombre delante, y en la conversación se prefiere *ir* + infinitivo."
+    },
+    {
+      "id": "ptes-machado-ressaca",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "En *Dom Casmurro*, Bento llama a los de Capitu *olhos de ressaca*. ¿Qué imagen sugiere?",
+      "options": [
+        { "id": "a", "label": "Ojos que arrastran hacia dentro, como la ola que se retira de la playa.", "correct": true, "feedback": "¡Muy bien! Bento piensa en el mar: la resaca que se lleva todo hacia dentro." },
+        { "id": "b", "label": "Ojos cansados después de una noche de fiesta.", "correct": false, "feedback": "Casi: *ressaca* también significa eso, como «resaca» en español, pero aquí la imagen es la del mar." },
+        { "id": "c", "label": "Ojos tranquilos, como un mar en calma.", "correct": false, "feedback": "Todavía no: la resaca no es calma, sino una fuerza que arrastra." },
+        { "id": "d", "label": "Ojos llorosos, llenos de agua salada.", "correct": false, "feedback": "Todavía no: la imagen no habla de lágrimas, sino de la fuerza del agua que se retira." }
+      ],
+      "hints": [
+        "*Ressaca* tiene dos acepciones, como en español. ¿Cuál encaja con el amor de Bento?",
+        "Piensa en el mar."
+      ],
+      "solution": "Los **olhos de ressaca** son ojos que atraen y arrastran, como la ola que se retira de la playa en los días de resaca. La imagen dice tanto de la fascinación de Bento como de su miedo, que acabará en sospecha."
+    },
+    {
+      "id": "ptes-machado-dedicatoria",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "¿Dónde está la ironía de la dedicatoria de *Memórias Póstumas de Brás Cubas*?",
+      "options": [
+        { "id": "a", "label": "Un muerto dedica su libro, con una fórmula afectuosa, al gusano que se comió su cadáver.", "correct": true, "feedback": "¡Exacto! La solemnidad de la dedicatoria choca con su destinatario." },
+        { "id": "b", "label": "El autor dedica el libro a su amada, que lo abandonó.", "correct": false, "feedback": "Todavía no: el destinatario es el *verme*, el gusano." },
+        { "id": "c", "label": "El libro se dedica al lector, al que luego insulta.", "correct": false, "feedback": "Todavía no: el narrador habla mucho con el lector, pero la dedicatoria es para otro." },
+        { "id": "d", "label": "No hay ironía: es una dedicatoria tradicional.", "correct": false, "feedback": "Todavía no: la forma es tradicional, pero no el destinatario ni quien la firma." }
+      ],
+      "hints": [
+        "¿Quién firma la dedicatoria? ¿Está vivo?",
+        "*verme* = gusano; *saudosa lembrança* = recuerdo nostálgico."
+      ],
+      "solution": "Quien dedica es Brás Cubas, que ya está muerto, y lo hace *como saudosa lembrança* (como recuerdo nostálgico) **al gusano que royó su cadáver**. El contraste entre la fórmula afectuosa y su destinatario anuncia el tono de todo el libro: humor negro, distancia y un narrador que ya no tiene nada que perder."
+    },
+    {
+      "id": "ptes-machado-epigrafe-traduccion",
+      "type": "text",
+      "lang": "es",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "Traduce al español la segunda mitad de la epígrafe de *A Relíquia* (1887):\n\n*o manto diáfano da fantasia*",
+      "answers": [
+        "el manto diáfano de la fantasía",
+        "el diáfano manto de la fantasía",
+        "el manto transparente de la fantasía",
+        "el transparente manto de la fantasía"
+      ],
+      "feedback": [
+        { "match": "el manto diáfano de la fantasia", "message": "Casi: en español, *fantasía* lleva tilde en la *i*." },
+        { "match": "el manto diáfano da fantasía", "message": "Casi: *da* es la contracción portuguesa de *de* + *a*; en español, «de la»." },
+        { "match": "la manta diáfana de la fantasía", "message": "Casi: *manto* es «manto» (una prenda que cubre), no «manta»." }
+      ],
+      "hints": [
+        "*diáfano* existe en español y significa «transparente».",
+        "*da* = de + a."
+      ],
+      "solution": "**El manto diáfano de la fantasía.** La epígrafe completa dice que, sobre la desnudez fuerte de la verdad, va el manto diáfano de la fantasía: la ficción cubre la verdad, pero deja verla. Fíjate en la contracción *da* (de + a), que el español no hace."
+    },
+    {
+      "id": "ptes-machado-grafia-farmacia",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "Moderniza la grafía de esta frase escrita a la manera del siglo XIX:\n\n*A pharmacia d'elle fica perto do theatro.*",
+      "answers": [
+        "A farmácia dele fica perto do teatro"
+      ],
+      "feedback": [
+        { "match": "A farmácia d'ele fica perto do teatro", "message": "Casi: hoy *de* + *ele* se escribe junto y sin apóstrofo: *dele*." },
+        { "match": "A farmacia dele fica perto do teatro", "message": "Casi: *farmácia* lleva hoy tilde en la *a* tónica." },
+        { "match": "A farmácia delle fica perto do teatro", "message": "Casi: la doble *l* también desapareció: *dele*." },
+        { "match": "A farmácia dele fica perto do theatro", "message": "Casi: la *th* griega también se simplificó: *teatro*." }
+      ],
+      "hints": [
+        "*ph* → *f*, *th* → *t*, y las consonantes dobles se simplifican.",
+        "*d'elle* es la contracción de *de* + *elle*; hoy se escribe en una sola palabra."
+      ],
+      "solution": "**A farmácia dele fica perto do teatro.** Las reformas del siglo XX sustituyeron *ph* por *f* y *th* por *t*, simplificaron las consonantes dobles (*elle* → *ele*), unieron contracciones como *d'elle* → *dele* y añadieron tildes (*farmácia*). La pronunciación no cambió."
+    },
+    {
+      "id": "ptes-machado-grafia-cousas",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Moderniza la grafía de este título de capítulo de *Brás Cubas*, tal como apareció en 1881:\n\n*Do trapezio e outras cousas*",
+      "answers": [
+        "Do trapézio e outras coisas"
+      ],
+      "feedback": [
+        { "match": "Do trapezio e outras coisas", "message": "Casi: *coisas* está bien; ahora falta la tilde de *trapézio*." },
+        { "match": "Do trapézio e outras cousas", "message": "Casi: *trapézio* está bien; *cousas* es la forma antigua de *coisas*." },
+        { "match": "Do trapecio e outras coisas", "message": "Casi: es la forma española. En portugués, *trapézio*." }
+      ],
+      "hints": [
+        "Hay dos cambios: una tilde que falta y una forma antigua.",
+        "*cousa* es la forma antigua de una palabra muy frecuente hoy."
+      ],
+      "solution": "**Do trapézio e outras coisas.** La edición de 1881 ponía muchas menos tildes que la ortografía actual (*trapezio* → *trapézio*), y *cousa* es la forma antigua de *coisa*, como *dous* lo es de *dois*. En Portugal todavía se oye *cousa* en algunas zonas rurales y en estilo deliberadamente arcaico."
+    },
+    {
+      "id": "ptes-machado-rasgos",
+      "type": "choice",
+      "multiple": true,
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "Marca **todos** los rasgos de la prosa del siglo XIX que aparecen en esta frase:\n\n*Herdara-o do pai, e mostrar-to-ia, se pudesse.*",
+      "options": [
+        { "id": "a", "label": "Pluscuamperfecto simple", "correct": true, "feedback": "¡Sí! *Herdara* = *tinha herdado*." },
+        { "id": "b", "label": "Enclisis (pronombre detrás del verbo)", "correct": true, "feedback": "¡Sí! *Herdara-o*: el pronombre *o* va detrás, unido con guion." },
+        { "id": "c", "label": "Mesoclisis (pronombre dentro del verbo)", "correct": true, "feedback": "¡Sí! *mostrar-to-ia* = *mostraria* + *to* (te + o)." },
+        { "id": "d", "label": "Infinitivo personal", "correct": false, "feedback": "Todavía no: *mostrar-* aquí no es un infinitivo, sino la raíz del condicional *mostraria*." },
+        { "id": "e", "label": "Futuro de subjuntivo", "correct": false, "feedback": "Todavía no: *pudesse* es imperfecto de subjuntivo («si pudiera»), no futuro." }
+      ],
+      "hints": [
+        "Mira los guiones: ¿dónde está cada pronombre?",
+        "*herdara* acaba en *-ra*; *pudesse* acaba en *-sse*."
+      ],
+      "solution": "La frase reúne **pluscuamperfecto simple** (*herdara*), **enclisis** (*herdara-o*) y **mesoclisis** (*mostrar-to-ia*, «te lo mostraría»). *Se pudesse* es un imperfecto de subjuntivo corriente, y no hay infinitivo personal."
+    },
+    {
+      "id": "ptes-machado-voce",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "¿De qué forma de tratamiento procede *você*?",
+      "options": [
+        { "id": "a", "label": "De *Vossa Mercê*, a través de *vossemecê* y *vosmecê*.", "correct": true, "feedback": "¡Eso es! Igual que «usted» viene de «vuestra merced»." },
+        { "id": "b", "label": "Directamente del latín *vos*.", "correct": false, "feedback": "Todavía no: del latín *vos* vienen *vós* y *vos*, no *você*." },
+        { "id": "c", "label": "De *Vossa Excelência*.", "correct": false, "feedback": "Casi: es otra fórmula de respeto, que sigue viva (*V. Ex.ª*), pero no dio *você*." },
+        { "id": "d", "label": "Del español «usted».", "correct": false, "feedback": "Todavía no: son formas paralelas, cada una con su historia; ninguna viene de la otra." }
+      ],
+      "hints": [
+        "En las novelas del siglo XIX aparece una forma intermedia en boca de criados y gente del campo.",
+        "Piensa en la historia de «usted» en español."
+      ],
+      "solution": "*Você* procede de **Vossa Mercê** («vuestra merced»), que se fue desgastando: *Vossa Mercê* → *vossemecê* → *vosmecê* → *você*. Es la misma evolución que llevó, en español, de «vuestra merced» a «usted»."
+    },
+    {
+      "id": "ptes-machado-epigrafe-romance",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Traduce al portugués: **el epígrafe de la novela**",
+      "answers": [
+        "a epígrafe do romance"
+      ],
+      "feedback": [
+        { "match": "o epígrafe do romance", "message": "Casi: en portugués *epígrafe* es femenino: *a epígrafe*." },
+        { "match": "a epígrafe da novela", "message": "Casi: la novela como género es *o romance*; *novela* es la telenovela (Brasil) o la novela corta (Portugal)." },
+        { "match": "o epígrafe da novela", "message": "Todavía no: dos trampas a la vez. *Epígrafe* es femenino, y «novela» se dice *romance*." }
+      ],
+      "hints": [
+        "Hay dos trampas: un cambio de género y un falso amigo.",
+        "«Novela» → *romance*; y recuerda la contracción *de* + *o*."
+      ],
+      "solution": "**a epígrafe do romance.** *Epígrafe* es femenino en portugués (en español es masculino), y la novela como género es *o romance*, de ahí *do* (de + o)."
+    }
+  ]
+}
