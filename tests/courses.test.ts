@@ -15,6 +15,7 @@ import { SECTION_KINDS } from "@lumenary/core/lesson/client";
 import { makeLessonComponents } from "@lumenary/core/lesson";
 import { LOCALES, makeT } from "@lumenary/core/i18n";
 import { RESERVED_PATHS } from "@/lib/site";
+import { PAIRS } from "@/lib/pairs";
 import { dirs, exists, fm, json } from "./helpers";
 
 /** The MDX components a Lingua lesson may use. Not <Narrator> (Lingua has no cat guides) nor <TopicLink> (Lumenary Math's). */
@@ -48,8 +49,8 @@ function brokenSiteLinks(markdown: string): string[] {
   return [...markdown.matchAll(/\]\((\/[^)#\s]*)(?:#[^)\s]*)?\)/g)].map((m) => (m[1]!.endsWith("/") ? m[1]! : `${m[1]}/`)).filter((to) => !pages.has(to));
 }
 
-it("there are at least the first two courses: Spanish taught in English and English taught in Spanish", () => {
-  expect(courseDirs).toEqual(expect.arrayContaining(["spanish", "ingles"]));
+it("there are at least the first three courses: Spanish taught in English, English taught in Spanish and English taught in English", () => {
+  expect(courseDirs).toEqual(expect.arrayContaining(["spanish", "ingles", "english"]));
 });
 
 it("the allowed components are exactly what Lingua's lesson pages render", () => {
@@ -73,8 +74,15 @@ describe.each(courseDirs)("course %s", (dir) => {
   it("is a Lingua course from A1 to C2, naming the language it teaches", () => {
     expect(course.division).toBe("lingua");
     expect(course.learn, "course.json names the language learned (learn)").toMatch(/^[a-z]{2,3}(-[A-Za-z0-9]+)*$/);
-    expect(course.learn!.split("-")[0], "a course teaches another language than the one it is taught in").not.toBe(course.locale.split("-")[0]);
     expect(course.levels.map((l) => l.short)).toEqual(CEFR);
+  });
+
+  it("is one of the planned language pairs (src/lib/pairs.ts)", () => {
+    // A course is usually taught in another language than it teaches; English taught in English is the
+    // one planned exception, for learners who already read a little English.
+    const learn = course.learn!.split("-")[0]!;
+    const via = course.locale.split("-")[0]!;
+    expect(PAIRS.some((p) => p.learn === learn && p.via.includes(via)), `${learn} taught in ${via}`).toBe(true);
   });
 
   it("links only to pages that exist in its description", () => {

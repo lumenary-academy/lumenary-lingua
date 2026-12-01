@@ -8,10 +8,12 @@ describe("routing", () => {
   it("puts each course in its teaching locale only", () => {
     expect(href("es", "spanish")).toBe("/en/spanish/");
     expect(href("en", "ingles")).toBe("/es/ingles/");
+    expect(href("es", "english")).toBe("/en/english/");
     // Every localised landing page links each course to its one published home.
     for (const locale of ["en", "es", "ar", "hi", "sw", "zh-Hans"] as const) {
       expect(href(locale, "ingles")).toBe("/es/ingles/");
       expect(href(locale, "spanish")).toBe("/en/spanish/");
+      expect(href(locale, "english")).toBe("/en/english/");
     }
     expect(href("ar", "ingles/quien-eres")).toBe("/es/ingles/quien-eres/");
     expect(href("hi", "about")).toBe("/hi/about/");
@@ -21,6 +23,8 @@ describe("routing", () => {
     expect(routing.switchHref("es", "ingles/quien-eres/")).toBe("/es/ingles/quien-eres/");
     expect(routing.switchHref("sw", "ingles/quien-eres/")).toBe("/sw/");
     expect(routing.switchHref("ar", "about/")).toBe("/ar/about/");
+    expect(routing.switchHref("en", "english/sounds-and-greetings/")).toBe("/en/english/sounds-and-greetings/");
+    expect(routing.switchHref("es", "english/sounds-and-greetings/")).toBe("/es/");
   });
 });
 
@@ -35,6 +39,7 @@ describe("the sitemap", () => {
   it("never lists a course page outside its teaching locale", () => {
     expect(urls).toContain("https://lingua.lumenary.academy/es/ingles/");
     expect(urls).toContain("https://lingua.lumenary.academy/en/spanish/sounds-and-greetings/");
+    expect(urls).toContain("https://lingua.lumenary.academy/en/english/sounds-and-greetings/");
     expect(urls.some((u) => /\/(?!es\/)[a-zA-Z-]+\/ingles\//.test(u.replace("https://lingua.lumenary.academy", "")))).toBe(false);
   });
 });
