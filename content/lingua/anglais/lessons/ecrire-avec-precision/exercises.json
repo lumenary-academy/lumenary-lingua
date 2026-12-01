@@ -1,0 +1,454 @@
+{
+  "lesson": "ecrire-avec-precision",
+  "exercises": [
+    {
+      "id": "an-ecrire-avec-precision-its",
+      "type": "choice",
+      "prompt": "Complétez : *The company changed ___ logo last year.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ici, il faut un possessif : « son logo ».",
+        "*it's* veut toujours dire *it is* ou *it has*."
+      ],
+      "solution": "***its*** Le possessif de *it* s’écrit sans apostrophe, comme *his* ou *hers*. *It's* est la contraction de *it is* ou *it has* : *It's late*, *It's been a long day*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*its*",
+          "correct": true,
+          "feedback": "Exactement ! Le possessif, sans apostrophe."
+        },
+        {
+          "id": "b",
+          "label": "*it's*",
+          "correct": false,
+          "feedback": "Pas encore : *it's* veut dire *it is* ou *it has*. *The company changed it is logo* n’a pas de sens."
+        },
+        {
+          "id": "c",
+          "label": "*its'*",
+          "correct": false,
+          "feedback": "Pas encore : *its'* n’existe pas. Le possessif s’écrit *its*."
+        },
+        {
+          "id": "d",
+          "label": "*it*",
+          "correct": false,
+          "feedback": "Pas encore : il faut un possessif : *its logo*."
+        }
+      ]
+    },
+    {
+      "id": "an-ecrire-avec-precision-in-order-to",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Allégez la phrase : *We met in order to discuss the budget.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*in order to* a un équivalent d’un seul mot.",
+        "Gardez tout le reste."
+      ],
+      "solution": "***We met to discuss the budget.*** *In order to* se réduit presque toujours à *to*, sans rien perdre du sens. On le garde seulement quand *to* seul pourrait prêter à confusion, ou devant une négation (*in order not to*).",
+      "answers": [
+        "We met to discuss the budget"
+      ],
+      "feedback": [
+        {
+          "match": "We met for discuss the budget",
+          "message": "Pas encore : le but s’exprime avec *to* + verbe, jamais *for* + verbe : *We met to discuss the budget*."
+        },
+        {
+          "match": "We met for discussing the budget",
+          "message": "Presque : on dit *to discuss* pour exprimer le but : *We met to discuss the budget*."
+        },
+        {
+          "match": "We met in order to discuss the budget",
+          "message": "Presque : c’est la phrase de départ. Remplacez *in order to* par *to*."
+        }
+      ]
+    },
+    {
+      "id": "an-ecrire-avec-precision-because",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Allégez la phrase : *We left early due to the fact that it was raining.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*due to the fact that* : cinq mots pour une seule conjonction.",
+        "Laquelle ? Celle de la cause."
+      ],
+      "solution": "***We left early because it was raining.*** *Due to the fact that* se réduit à *because*. On peut aussi écrire *as* ou *since*, ou encore *We left early because of the rain*.",
+      "answers": [
+        "We left early because it was raining",
+        "We left early as it was raining",
+        "We left early since it was raining",
+        "We left early because of the rain"
+      ],
+      "feedback": [
+        {
+          "match": "We left early due to it was raining",
+          "message": "Pas encore : *due to* se construit avec un nom (*due to the rain*). Le plus simple : *because it was raining*."
+        },
+        {
+          "match": "We left early because of it was raining",
+          "message": "Presque : *because of* + nom (*because of the rain*), *because* + phrase (*because it was raining*)."
+        },
+        {
+          "match": "We left early because that it was raining",
+          "message": "Presque : *because* s’emploie seul, sans *that* : *because it was raining*."
+        }
+      ]
+    },
+    {
+      "id": "an-ecrire-avec-precision-comma-splice",
+      "type": "choice",
+      "prompt": "Quelle phrase est correctement ponctuée en anglais ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Deux phrases complètes ne se relient pas par une simple virgule.",
+        "*however* n’est pas une conjonction."
+      ],
+      "solution": "***It was late, so we went home.*** La conjonction *so* relie légitimement les deux propositions. *It was late, we went home* est un *comma splice* ; *however* est un adverbe et demande un point ou un point-virgule avant lui (*It was late; however, …*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*It was late, so we went home.*",
+          "correct": true,
+          "feedback": "Exactement ! La conjonction *so* relie les deux phrases."
+        },
+        {
+          "id": "b",
+          "label": "*It was late, we went home.*",
+          "correct": false,
+          "feedback": "Pas encore : c’est un *comma splice*, deux phrases complètes reliées par une simple virgule. Ajoutez *so*, ou mettez un point-virgule."
+        },
+        {
+          "id": "c",
+          "label": "*It was late, however we went home.*",
+          "correct": false,
+          "feedback": "Pas encore : *however* est un adverbe, pas une conjonction. Il faudrait *It was late; however, we went home*, et le sens (« pourtant ») ne convient pas ici."
+        },
+        {
+          "id": "d",
+          "label": "*It was late so, we went home.*",
+          "correct": false,
+          "feedback": "Presque : la virgule se place avant *so*, pas après : *It was late, so we went home*."
+        }
+      ]
+    },
+    {
+      "id": "an-ecrire-avec-precision-fewer",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Dans un écrit soigné, complétez (« Il y a moins d’étudiants cette année ») : *There are ___ students this year.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*students* est un dénombrable pluriel.",
+        "*less* va avec les indénombrables (*less traffic*)."
+      ],
+      "solution": "***fewer*** *Fewer* s’emploie devant un nom dénombrable au pluriel (*fewer students*, *fewer cars*), *less* devant un indénombrable (*less money*, *less traffic*). *Less students* s’entend beaucoup à l’oral, mais un écrit soigné l’évite.",
+      "answers": [
+        "fewer"
+      ],
+      "feedback": [
+        {
+          "match": "less",
+          "message": "Presque : très courant à l’oral, mais devant un pluriel dénombrable, l’écrit soigné préfère *fewer* : *fewer students*."
+        },
+        {
+          "match": "least",
+          "message": "Pas encore : *least* est un superlatif (« le moins »). Ici, on compare : *fewer students*."
+        },
+        {
+          "match": "fewest",
+          "message": "Presque : *fewest* est le superlatif. Ici, il faut le comparatif : *fewer*."
+        }
+      ]
+    },
+    {
+      "id": "an-ecrire-avec-precision-dangling",
+      "type": "choice",
+      "prompt": "Laquelle de ces phrases contient un participe mal rattaché (*dangling modifier*) ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le participe en tête de phrase se rattache au sujet de la principale.",
+        "Qui fait l’action du participe, dans chaque phrase ?"
+      ],
+      "solution": "***Driving to Abidjan, the road was very busy.*** Le participe *driving* se rattache au sujet *the road* : c’est la route qui conduirait ! Correction : *Driving to Abidjan, we found the road very busy*, ou *As we were driving to Abidjan, the road was very busy*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Driving to Abidjan, the road was very busy.*",
+          "correct": true,
+          "feedback": "Exactement ! La route ne conduit pas : il manque le vrai sujet."
+        },
+        {
+          "id": "b",
+          "label": "*Driving to Abidjan, we found the road very busy.*",
+          "correct": false,
+          "feedback": "Pas encore : *driving* se rattache à *we*, qui conduit bien. La phrase est correcte."
+        },
+        {
+          "id": "c",
+          "label": "*While we were driving to Abidjan, the road was very busy.*",
+          "correct": false,
+          "feedback": "Pas encore : la subordonnée a son propre sujet (*we*). Rien n’est mal rattaché."
+        },
+        {
+          "id": "d",
+          "label": "*Exhausted after the drive, Kofi went straight to bed.*",
+          "correct": false,
+          "feedback": "Pas encore : *exhausted* se rattache à *Kofi*, qui est bien épuisé. La phrase est correcte."
+        }
+      ]
+    },
+    {
+      "id": "an-ecrire-avec-precision-well-known",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez par un adjectif composé : **un écrivain bien connu** devient *a ___ writer*. Écrivez l’adjectif.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« bien » se dit *well*, « connu » *known*.",
+        "Devant le nom, l’adjectif composé prend un trait d’union."
+      ],
+      "solution": "***well-known*** Devant le nom, l’adjectif composé prend un trait d’union : *a well-known writer*. Après le verbe, on l’écrit le plus souvent sans trait d’union : *The writer is well known*.",
+      "answers": [
+        "well-known",
+        "a well-known writer"
+      ],
+      "feedback": [
+        {
+          "match": "well known",
+          "message": "Presque : devant le nom, l’adjectif composé prend un trait d’union : *a well-known writer*."
+        },
+        {
+          "match": "wellknown",
+          "message": "Presque : les deux mots restent séparés par un trait d’union : *well-known*."
+        },
+        {
+          "match": "good-known",
+          "message": "Pas encore : « bien » se dit ici *well* (adverbe), pas *good* : *well-known*."
+        },
+        {
+          "match": "famous",
+          "message": "Presque : *a famous writer* est correct, mais la consigne demande l’adjectif composé : *well-known*."
+        }
+      ]
+    },
+    {
+      "id": "an-ecrire-avec-precision-only",
+      "type": "choice",
+      "prompt": "Vous voulez écrire, sans ambiguïté : **Je ne mange du poisson que le vendredi.** Quelle phrase choisissez-vous ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "À l’écrit, *only* se place juste devant ce qu’il limite.",
+        "Qu’est-ce qui est limité : le poisson, ou le jour ?"
+      ],
+      "solution": "***I eat fish only on Fridays.*** *Only* se place juste devant ce qu’il limite, ici *on Fridays*. *I eat only fish on Fridays* voudrait dire « le vendredi, je ne mange que du poisson ». À l’oral, *I only eat fish on Fridays* est courant, et l’accent tranche.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I eat fish only on Fridays.*",
+          "correct": true,
+          "feedback": "Exactement ! *only* porte sur *on Fridays*."
+        },
+        {
+          "id": "b",
+          "label": "*I eat only fish on Fridays.*",
+          "correct": false,
+          "feedback": "Pas encore : ici, *only* porte sur *fish* : « le vendredi, je ne mange que du poisson »."
+        },
+        {
+          "id": "c",
+          "label": "*Only I eat fish on Fridays.*",
+          "correct": false,
+          "feedback": "Pas encore : *only I* veut dire « je suis le seul à manger du poisson le vendredi »."
+        },
+        {
+          "id": "d",
+          "label": "*I only eat fish on Fridays.*",
+          "correct": false,
+          "feedback": "Presque : courant à l’oral, mais ambigu à l’écrit. Placez *only* juste devant *on Fridays*."
+        }
+      ]
+    },
+    {
+      "id": "an-ecrire-avec-precision-affect",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complétez avec *affect* ou *effect* : *The new rule will ___ everyone.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Après *will*, il faut un verbe.",
+        "*affect* est le verbe, *effect* le nom."
+      ],
+      "solution": "***affect*** Après *will*, il faut un verbe : *affect*, « toucher, influer sur ». *Effect* est le nom : *The new rule will have an effect on everyone*.",
+      "answers": [
+        "affect"
+      ],
+      "feedback": [
+        {
+          "match": "effect",
+          "message": "Presque : *effect* est le nom (« l’effet »). Après *will*, il faut le verbe : *affect*."
+        },
+        {
+          "match": "affects",
+          "message": "Presque : après le modal *will*, la base verbale, sans *-s* : *affect*."
+        },
+        {
+          "match": "afect",
+          "message": "Presque : *affect* s’écrit avec deux *f*."
+        }
+      ]
+    },
+    {
+      "id": "an-ecrire-avec-precision-quotes-us",
+      "type": "choice",
+      "prompt": "Vous écrivez pour un journal américain. Quelle ponctuation est conforme à l’usage des États-Unis ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’usage américain place toujours le point final d’un côté précis des guillemets.",
+        "Les guillemets sont doubles aux États-Unis."
+      ],
+      "solution": "***He called it “a disaster.”*** Aux États-Unis, le point et la virgule se placent toujours à l’intérieur des guillemets, qui sont doubles. L’usage britannique, *He called it ‘a disaster’.*, place le point selon le sens ; aucun des deux n’est fautif dans son pays.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*He called it “a disaster.”*",
+          "correct": true,
+          "feedback": "Exactement ! Guillemets doubles, point à l’intérieur."
+        },
+        {
+          "id": "b",
+          "label": "*He called it ‘a disaster’.*",
+          "correct": false,
+          "feedback": "Presque : c’est l’usage britannique, correct au Royaume-Uni. Le journal américain met des guillemets doubles et le point à l’intérieur."
+        },
+        {
+          "id": "c",
+          "label": "*He called it « a disaster ».*",
+          "correct": false,
+          "feedback": "Pas encore : les guillemets « » et leurs espaces sont français. En anglais : “…” ou ‘…’."
+        },
+        {
+          "id": "d",
+          "label": "*He called it \"a disaster\" .*",
+          "correct": false,
+          "feedback": "Pas encore : l’anglais ne met jamais d’espace avant le point, et l’usage américain le place à l’intérieur des guillemets."
+        }
+      ]
+    },
+    {
+      "id": "an-ecrire-avec-precision-ie",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complétez avec l’abréviation latine qui veut dire « c’est-à-dire » : *We visited the capital of Senegal, ___ Dakar.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Il n’y a qu’une capitale : on précise, on ne donne pas un exemple.",
+        "*id est*, en latin."
+      ],
+      "solution": "***i.e.*** (*id est*, « c’est-à-dire ») précise ce qu’on vient de dire : il n’y a qu’une capitale. *E.g.* (*exempli gratia*, « par exemple ») introduirait des exemples parmi d’autres : *West African capitals, e.g. Dakar and Accra*.",
+      "answers": [
+        "i.e.",
+        "ie",
+        "i. e.",
+        "i.e.,"
+      ],
+      "feedback": [
+        {
+          "match": "e.g.",
+          "message": "Presque : *e.g.* veut dire « par exemple ». Ici, il n’y a qu’une capitale : on précise avec *i.e.*"
+        },
+        {
+          "match": "eg",
+          "message": "Presque : *e.g.* veut dire « par exemple ». Ici, il n’y a qu’une capitale : on précise avec *i.e.*"
+        },
+        {
+          "match": "c.-à-d.",
+          "message": "Presque : c’est l’abréviation française. En anglais : *i.e.*"
+        }
+      ]
+    },
+    {
+      "id": "an-ecrire-avec-precision-principle",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez la fin de la phrase : **C’est une question de principe.** devient *It's a matter of ___.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Attention aux deux mots qui se prononcent pareil.",
+        "Le « principe » se termine en *-ple*."
+      ],
+      "solution": "***principle*** *Principle* (« un principe ») et *principal* (« principal », ou « chef d’établissement ») se prononcent de la même façon, mais ne s’écrivent pas pareil. *It's a matter of principle*.",
+      "answers": [
+        "principle"
+      ],
+      "feedback": [
+        {
+          "match": "principal",
+          "message": "Presque : *principal* veut dire « principal » ou « chef d’établissement ». Le principe s’écrit *principle*."
+        },
+        {
+          "match": "principe",
+          "message": "Presque : c’est l’orthographe française. En anglais : *principle*."
+        },
+        {
+          "match": "principles",
+          "message": "Presque : *a matter of principle* s’emploie au singulier."
+        }
+      ]
+    },
+    {
+      "id": "an-ecrire-avec-precision-oxford-comma",
+      "type": "choice",
+      "prompt": "*I'd like to thank my parents, Aminata and Kofi.* Le lecteur peut croire qu’Aminata et Kofi sont vos parents. Quelle version, avec la virgule de série, montre qu’il s’agit de quatre personnes ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "La virgule de série se place avant le dernier *and* d’une énumération.",
+        "Une seule virgule de plus suffit."
+      ],
+      "solution": "***I'd like to thank my parents, Aminata, and Kofi.*** La virgule avant *and* fait de la phrase une énumération de trois éléments (mes parents, Aminata, Kofi). On peut aussi réordonner : *Aminata, Kofi and my parents*. Les guides de style divergent sur la virgule de série, mais tous l’acceptent quand elle lève une ambiguïté.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I'd like to thank my parents, Aminata, and Kofi.*",
+          "correct": true,
+          "feedback": "Exactement ! La virgule de série sépare clairement les trois éléments."
+        },
+        {
+          "id": "b",
+          "label": "*I'd like to thank my parents Aminata and Kofi.*",
+          "correct": false,
+          "feedback": "Pas encore : sans virgule, Aminata et Kofi sont encore plus clairement vos parents."
+        },
+        {
+          "id": "c",
+          "label": "*I'd like to thank my parents, Aminata and, Kofi.*",
+          "correct": false,
+          "feedback": "Pas encore : la virgule de série se place avant *and*, pas après."
+        },
+        {
+          "id": "d",
+          "label": "*I'd like to thank my parents; Aminata and Kofi.*",
+          "correct": false,
+          "feedback": "Pas encore : le point-virgule ne s’emploie pas ainsi, et l’ambiguïté demeure."
+        }
+      ]
+    }
+  ]
+}

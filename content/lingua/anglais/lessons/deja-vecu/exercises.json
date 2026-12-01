@@ -1,0 +1,515 @@
+{
+  "lesson": "deja-vecu",
+  "exercises": [
+    {
+      "id": "an-deja-vecu-saw-yesterday",
+      "type": "choice",
+      "prompt": "Traduisez : **J’ai vu Lina hier.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le moment est-il précisé ? Est-il terminé ?",
+        "*Yesterday* est un moment fini : quel temps demande-t-il ?"
+      ],
+      "solution": "***I saw Lina yesterday.*** *Yesterday* est un moment terminé : on emploie le *past simple*. Le passé composé français se traduit ici par un prétérit, pas par un *present perfect*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I have seen Lina yesterday.*",
+          "correct": false,
+          "feedback": "Pas encore : c’est le calque du passé composé. Avec *yesterday*, moment terminé, l’anglais demande le *past simple* : *I saw*."
+        },
+        {
+          "id": "b",
+          "label": "*I saw Lina yesterday.*",
+          "correct": true,
+          "feedback": "Exactement ! Un moment terminé, donc un *past simple*."
+        },
+        {
+          "id": "c",
+          "label": "*I have saw Lina yesterday.*",
+          "correct": false,
+          "feedback": "Pas encore : *saw* est le prétérit, pas le participe. Et de toute façon, avec *yesterday*, il faut le *past simple* seul : *I saw*."
+        },
+        {
+          "id": "d",
+          "label": "*I was seeing Lina yesterday.*",
+          "correct": false,
+          "feedback": "Pas encore : la forme en *-ing* décrit une action en cours à un moment donné. Ici, c’est un fait simple et terminé : *I saw*."
+        }
+      ]
+    },
+    {
+      "id": "an-deja-vecu-already-seen",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **J’ai déjà vu ce film.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Aucun moment n’est donné : c’est une expérience.",
+        "*have* + *already* + participe passé de *see*."
+      ],
+      "solution": "***I've already seen this film.*** Aucun moment précis n’est donné : on emploie le *present perfect*, avec *already* entre *have* et le participe *seen*. On dit aussi *that film*, *this movie* (américain) ou *I've seen this film already*. En anglais américain familier, *I already saw this movie* s’entend aussi.",
+      "answers": [
+        "I've already seen this film",
+        "I have already seen this film",
+        "I've already seen that film",
+        "I have already seen that film",
+        "I've already seen this movie",
+        "I have already seen this movie",
+        "I've already seen that movie",
+        "I have already seen that movie",
+        "I've seen this film already",
+        "I have seen this film already",
+        "I've seen that film already",
+        "I have seen that film already",
+        "I've seen this movie already",
+        "I've seen that movie already",
+        "I already saw this movie",
+        "I already saw that movie",
+        "I already saw this film",
+        "I already saw that film"
+      ],
+      "feedback": [
+        {
+          "match": "I have already saw this film",
+          "message": "Presque : après *have*, il faut le participe passé *seen*, pas le prétérit *saw*."
+        },
+        {
+          "match": "I've already saw this film",
+          "message": "Presque : après *have*, il faut le participe passé *seen*, pas le prétérit *saw*."
+        },
+        {
+          "match": "I have already see this film",
+          "message": "Presque : après *have*, il faut le participe passé *seen*."
+        },
+        {
+          "match": "I am already seen this film",
+          "message": "Pas encore : l’auxiliaire est toujours *have* : *I've already seen this film*."
+        }
+      ]
+    },
+    {
+      "id": "an-deja-vecu-for-three-years",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **J’habite à Genève depuis trois ans.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’action a commencé dans le passé et continue : quel temps anglais ?",
+        "« Trois ans » est une durée : *for* ou *since* ?"
+      ],
+      "solution": "***I've lived in Geneva for three years.*** L’action dure encore, donc *present perfect* ; « trois ans » est une durée, donc *for*. On peut aussi dire *I've been living in Geneva for three years*, qui insiste sur la continuité.",
+      "answers": [
+        "I've lived in Geneva for three years",
+        "I have lived in Geneva for three years",
+        "I've been living in Geneva for three years",
+        "I have been living in Geneva for three years",
+        "I've lived in Geneva for 3 years",
+        "I have lived in Geneva for 3 years",
+        "I've been living in Geneva for 3 years",
+        "I have been living in Geneva for 3 years"
+      ],
+      "feedback": [
+        {
+          "match": "I live in Geneva since three years",
+          "message": "Pas encore : c’est le calque de « depuis ». Il faut le *present perfect* et *for* devant une durée : *I've lived in Geneva for three years*."
+        },
+        {
+          "match": "I have lived in Geneva since three years",
+          "message": "Presque : le temps est bon, mais « trois ans » est une durée : *for three years*. *Since* se met devant un point de départ (*since 2023*)."
+        },
+        {
+          "match": "I've lived in Geneva since three years",
+          "message": "Presque : le temps est bon, mais « trois ans » est une durée : *for three years*."
+        },
+        {
+          "match": "I live in Geneva for three years",
+          "message": "Presque : *for* est juste, mais une action qui continue demande le *present perfect* : *I've lived*."
+        },
+        {
+          "match": "I am living in Geneva since three years",
+          "message": "Pas encore : il faut *I've been living* (*present perfect* en *-ing*) et *for* devant une durée."
+        }
+      ]
+    },
+    {
+      "id": "an-deja-vecu-since-march",
+      "type": "choice",
+      "prompt": "Complétez : *I've worked here ___ March.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*March* est-il une durée ou un point de départ ?"
+      ],
+      "solution": "***since*** : *March* (mars) est un point de départ. *For* se met devant une durée (*for six months*), et *ago* se place après une durée, avec le *past simple* (*I started six months ago*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*for*",
+          "correct": false,
+          "feedback": "Pas encore : *for* se met devant une durée (*for six months*). *March* est un point de départ."
+        },
+        {
+          "id": "b",
+          "label": "*since*",
+          "correct": true,
+          "feedback": "Exactement ! *Since* + point de départ : *since March*."
+        },
+        {
+          "id": "c",
+          "label": "*during*",
+          "correct": false,
+          "feedback": "Pas encore : *during* signifie « pendant » un événement (*during the meeting*). Il ne mesure pas une durée qui continue."
+        },
+        {
+          "id": "d",
+          "label": "*ago*",
+          "correct": false,
+          "feedback": "Pas encore : *ago* (« il y a ») se place après une durée et va avec le *past simple* : *six months ago*."
+        }
+      ]
+    },
+    {
+      "id": "an-deja-vecu-for-which",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Devant quelles expressions met-on ***for*** ? (Plusieurs réponses.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*For* + durée ; *since* + point de départ.",
+        "Demandez-vous : « pendant combien de temps ? » ou « à partir de quand ? »"
+      ],
+      "solution": "*For* se met devant une durée : ***two weeks***, ***a long time***, ***ages***. *Monday*, *2020* et *I was ten* sont des points de départ : ils prennent *since*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*two weeks*",
+          "correct": true,
+          "feedback": "Oui : une durée, donc *for two weeks*."
+        },
+        {
+          "id": "b",
+          "label": "*Monday*",
+          "correct": false,
+          "feedback": "Pas encore : *Monday* est un point de départ : *since Monday*."
+        },
+        {
+          "id": "c",
+          "label": "*a long time*",
+          "correct": true,
+          "feedback": "Oui : *for a long time*, « depuis longtemps »."
+        },
+        {
+          "id": "d",
+          "label": "*2020*",
+          "correct": false,
+          "feedback": "Pas encore : une année est un point de départ : *since 2020*."
+        },
+        {
+          "id": "e",
+          "label": "*ages*",
+          "correct": true,
+          "feedback": "Oui : *for ages*, « depuis une éternité », familier."
+        },
+        {
+          "id": "f",
+          "label": "*I was ten*",
+          "correct": false,
+          "feedback": "Pas encore : *since I was ten*, « depuis mes dix ans » : un point de départ."
+        }
+      ]
+    },
+    {
+      "id": "an-deja-vecu-been-gone",
+      "type": "choice",
+      "prompt": "Kofi n’est pas au bureau aujourd’hui : il est à Accra en ce moment. *Kofi isn't here. He has ___ to Accra.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Kofi est-il revenu ou est-il encore là-bas ?"
+      ],
+      "solution": "***gone*** : *He has gone to Accra*, il est parti et il y est encore. *He has been to Accra* voudrait dire qu’il y est déjà allé et qu’il en est revenu.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*been*",
+          "correct": false,
+          "feedback": "Pas encore : *has been to* veut dire « y est déjà allé (et revenu) ». Kofi est encore à Accra."
+        },
+        {
+          "id": "b",
+          "label": "*gone*",
+          "correct": true,
+          "feedback": "Exactement ! *Has gone*, il est parti et n’est pas encore revenu."
+        },
+        {
+          "id": "c",
+          "label": "*went*",
+          "correct": false,
+          "feedback": "Pas encore : *went* est le prétérit. Après *has*, il faut un participe passé."
+        }
+      ]
+    },
+    {
+      "id": "an-deja-vecu-ever-snow",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Posez la question en anglais : **Avez-vous déjà vu de la neige ?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "C’est une question sur une expérience de la vie.",
+        "*Have you ever* + participe passé de *see*."
+      ],
+      "solution": "***Have you ever seen snow?*** *Ever* sert à demander si une expérience a eu lieu, sans dire quand. On peut ajouter *before* à la fin. En anglais américain, *Did you ever see snow?* s’entend aussi.",
+      "answers": [
+        "Have you ever seen snow",
+        "Have you ever seen snow before",
+        "Have you seen snow before",
+        "Did you ever see snow",
+        "Have you ever seen the snow"
+      ],
+      "feedback": [
+        {
+          "match": "Do you have ever seen snow",
+          "message": "Pas encore : au *present perfect*, *have* fait la question tout seul, sans *do* : *Have you ever seen snow?*"
+        },
+        {
+          "match": "Have you already seen snow",
+          "message": "Presque : *already* suppose qu’on attendait la chose. Pour une expérience de la vie, dites *Have you ever seen snow?*"
+        },
+        {
+          "match": "Have you ever saw snow",
+          "message": "Presque : après *have*, il faut le participe *seen*."
+        },
+        {
+          "match": "Did you already see snow",
+          "message": "Presque : pour une expérience, la question naturelle est *Have you ever seen snow?*"
+        }
+      ]
+    },
+    {
+      "id": "an-deja-vecu-just-arrived",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Je viens d’arriver.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "« Venir de » + infinitif correspond à *have just* + participe passé."
+      ],
+      "solution": "***I've just arrived.*** « Venir de » se traduit par *have just* + participe passé. En anglais américain, on entend aussi *I just arrived* ou *I just got here*. Ne traduisez pas « venir » par *come* : *I come from arriving* n’a pas de sens.",
+      "answers": [
+        "I've just arrived",
+        "I have just arrived",
+        "I just arrived",
+        "I've just got here",
+        "I have just got here",
+        "I just got here",
+        "I've just gotten here"
+      ],
+      "feedback": [
+        {
+          "match": "I come from arriving",
+          "message": "Pas encore : « venir de » ne se traduit pas mot à mot. On dit *I've just arrived*."
+        },
+        {
+          "match": "I come to arrive",
+          "message": "Pas encore : *I come to arrive* ne veut rien dire. « Venir de » = *have just* : *I've just arrived*."
+        },
+        {
+          "match": "I've just arrive",
+          "message": "Presque : il faut le participe passé : *arrived*."
+        },
+        {
+          "match": "I am just arrived",
+          "message": "Presque : l’auxiliaire est *have*, jamais *be* : *I've just arrived*."
+        }
+      ]
+    },
+    {
+      "id": "an-deja-vecu-not-yet",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complétez avec un seul mot (= Je n’ai pas encore fini mes devoirs) : *I haven't finished my homework ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le mot se place à la fin d’une phrase négative ou d’une question.",
+        "Il commence par *y*."
+      ],
+      "solution": "***yet*** : *I haven't finished my homework yet.* « Pas encore » = *not… yet*, avec *yet* en fin de phrase. On peut aussi dire *I still haven't finished my homework*, mais *still* se place avant *haven't*.",
+      "answers": [
+        "yet",
+        "I haven't finished my homework yet",
+        "I have not finished my homework yet"
+      ],
+      "feedback": [
+        {
+          "match": "already",
+          "message": "Pas encore : *already* s’emploie dans une phrase affirmative (*I've already finished*). Pour « pas encore », il faut *yet*."
+        },
+        {
+          "match": "still",
+          "message": "Presque : *still* existe, mais il se place avant le verbe : *I still haven't finished*. En fin de phrase, c’est *yet*."
+        },
+        {
+          "match": "again",
+          "message": "Pas encore : *again* veut dire « de nouveau ». « Pas encore » se dit *not… yet*."
+        }
+      ]
+    },
+    {
+      "id": "an-deja-vecu-how-long",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Posez la question en anglais : **Depuis combien de temps apprenez-vous l’anglais ?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Depuis combien de temps ? » = *How long…?*",
+        "L’apprentissage continue : *present perfect*, de préférence en *-ing*."
+      ],
+      "solution": "***How long have you been learning English?*** « Depuis combien de temps » = *How long*, suivi du *present perfect* (ici en *-ing*, car l’activité continue). *How long have you learned English?* ou *How long have you studied English?* sont aussi corrects.",
+      "answers": [
+        "How long have you been learning English",
+        "How long have you learned English",
+        "How long have you learnt English",
+        "How long have you been studying English",
+        "How long have you studied English"
+      ],
+      "feedback": [
+        {
+          "match": "Since when do you learn English",
+          "message": "Pas encore : *Since when…?* exprime souvent la surprise, et le présent ne va pas ici. Dites *How long have you been learning English?*"
+        },
+        {
+          "match": "Since how long do you learn English",
+          "message": "Pas encore : c’est le calque de « depuis combien de temps ». En anglais : *How long have you been learning English?*"
+        },
+        {
+          "match": "How long do you learn English",
+          "message": "Presque : *How long* est juste, mais il faut le *present perfect* : *How long have you been learning English?*"
+        },
+        {
+          "match": "How long are you learning English",
+          "message": "Presque : il faut le *present perfect* en *-ing* : *How long have you been learning English?*"
+        }
+      ]
+    },
+    {
+      "id": "an-deja-vecu-ago",
+      "type": "choice",
+      "prompt": "Traduisez : **Je suis arrivé il y a deux ans.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Il y a » situe un moment terminé.",
+        "*Ago* se place après la durée et va avec le *past simple*."
+      ],
+      "solution": "***I arrived two years ago.*** « Il y a » = *ago*, placé après la durée, avec le *past simple*. Ne confondez pas avec « depuis » : *I've been here for two years*, « je suis ici depuis deux ans ».",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I have arrived two years ago.*",
+          "correct": false,
+          "feedback": "Pas encore : *ago* situe un moment terminé, qui demande le *past simple* : *I arrived*."
+        },
+        {
+          "id": "b",
+          "label": "*I arrived since two years.*",
+          "correct": false,
+          "feedback": "Pas encore : *since* ne traduit pas « il y a ». On dit *two years ago*."
+        },
+        {
+          "id": "c",
+          "label": "*I arrived two years ago.*",
+          "correct": true,
+          "feedback": "Exactement ! *Ago* après la durée, avec le *past simple*."
+        },
+        {
+          "id": "d",
+          "label": "*I arrived there are two years.*",
+          "correct": false,
+          "feedback": "Pas encore : « il y a » ne se traduit pas ici par *there are*. Le mot juste est *ago* : *two years ago*."
+        }
+      ]
+    },
+    {
+      "id": "an-deja-vecu-when-did",
+      "type": "choice",
+      "prompt": "Complétez : *When ___ your new job?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Une question en *When…?* demande un moment précis."
+      ],
+      "solution": "***did you start*** : une question en *When…?* demande un moment terminé, donc le *past simple*. *When have you started…?* est une erreur fréquente, calquée sur « quand as-tu commencé ? ».",
+      "options": [
+        {
+          "id": "a",
+          "label": "*have you started*",
+          "correct": false,
+          "feedback": "Pas encore : *When…?* demande un moment précis, donc le *past simple* : *When did you start?*"
+        },
+        {
+          "id": "b",
+          "label": "*did you start*",
+          "correct": true,
+          "feedback": "Exactement ! *When* + *past simple*."
+        },
+        {
+          "id": "c",
+          "label": "*did you started*",
+          "correct": false,
+          "feedback": "Presque : après *did*, le verbe reste à la base : *did you start*."
+        }
+      ]
+    },
+    {
+      "id": "an-deja-vecu-first-time",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **C’est la première fois que je mange du foufou.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Après *the first time*, l’anglais emploie le *present perfect*.",
+        "*This is the first time I've…*"
+      ],
+      "solution": "***This is the first time I've eaten fufu.*** Le français met un présent (« je mange »), l’anglais un *present perfect* (*I've eaten*) : l’expérience vient de s’ajouter à toute votre vie. On dit aussi *It's the first time…* ; le plat s’écrit *fufu* en anglais.",
+      "answers": [
+        "This is the first time I've eaten fufu",
+        "This is the first time I have eaten fufu",
+        "It's the first time I've eaten fufu",
+        "It's the first time I have eaten fufu",
+        "It is the first time I've eaten fufu",
+        "It is the first time I have eaten fufu",
+        "This is the first time I've had fufu",
+        "It's the first time I've had fufu",
+        "This is the first time I've eaten foufou",
+        "It's the first time I've eaten foufou",
+        "This is the first time I've tried fufu",
+        "It's the first time I've tried fufu"
+      ],
+      "feedback": [
+        {
+          "match": "It's the first time I eat fufu",
+          "message": "Presque : après *the first time*, l’anglais emploie le *present perfect* : *It's the first time I've eaten fufu*."
+        },
+        {
+          "match": "This is the first time I eat fufu",
+          "message": "Presque : après *the first time*, l’anglais emploie le *present perfect* : *This is the first time I've eaten fufu*."
+        },
+        {
+          "match": "It's the first time I am eating fufu",
+          "message": "Presque : on attend ici le *present perfect* : *It's the first time I've eaten fufu*."
+        }
+      ]
+    }
+  ]
+}

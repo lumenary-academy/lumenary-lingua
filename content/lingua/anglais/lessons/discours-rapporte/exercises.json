@@ -1,0 +1,471 @@
+{
+  "lesson": "discours-rapporte",
+  "exercises": [
+    {
+      "id": "an-discours-rapporte-told-me",
+      "type": "choice",
+      "prompt": "Complétez : *She ___ me she was hungry.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le verbe est suivi directement de la personne (*me*)."
+      ],
+      "solution": "***told*** : *tell* est toujours suivi de la personne à qui l’on parle. *She said me* ne se dit pas ; on dirait *She said she was hungry* ou *She said to me…*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*told*",
+          "correct": true,
+          "feedback": "Exactement ! *tell* + personne."
+        },
+        {
+          "id": "b",
+          "label": "*said*",
+          "correct": false,
+          "feedback": "Pas encore : *say* n’est jamais suivi directement de la personne. *She said she was hungry* ou *She told me…*"
+        },
+        {
+          "id": "c",
+          "label": "*spoke*",
+          "correct": false,
+          "feedback": "Pas encore : *speak* (parler) n’introduit pas des paroles rapportées."
+        },
+        {
+          "id": "d",
+          "label": "*explained*",
+          "correct": false,
+          "feedback": "Pas encore : *explain* n’est jamais suivi directement de la personne non plus."
+        }
+      ]
+    },
+    {
+      "id": "an-discours-rapporte-said",
+      "type": "choice",
+      "prompt": "Complétez : *He ___ that he was tired.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Aucune personne ne suit le verbe."
+      ],
+      "solution": "***said*** : sans personne après le verbe, on emploie *say*. *He told that…* est impossible : *tell* demande la personne (*He told me that…*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*said*",
+          "correct": true,
+          "feedback": "Exactement ! *say* + ce qu’on dit."
+        },
+        {
+          "id": "b",
+          "label": "*told*",
+          "correct": false,
+          "feedback": "Pas encore : *tell* demande la personne : *He told me that he was tired*."
+        },
+        {
+          "id": "c",
+          "label": "*told to*",
+          "correct": false,
+          "feedback": "Pas encore : *told to* introduirait un ordre, et il manquerait la personne."
+        }
+      ]
+    },
+    {
+      "id": "an-discours-rapporte-would-call",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Mia vous a dit hier : *“I'll call you.”* Rapportez ses paroles en commençant par ***Mia said…***",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le verbe introducteur est au passé : *will* recule en *would*.",
+        "*you* devient *me*, puisque c’est vous qui rapportez."
+      ],
+      "solution": "***Mia said she would call me.*** *Will* devient *would*, *I* devient *she*, *you* devient *me*. *That* est facultatif. Si l’appel est encore à venir, *Mia said she'll call me* se dit aussi.",
+      "answers": [
+        "Mia said she would call me",
+        "Mia said she'd call me",
+        "Mia said that she would call me",
+        "Mia said that she'd call me",
+        "Mia said she will call me",
+        "Mia said she'll call me",
+        "Mia said that she will call me",
+        "Mia said that she'll call me"
+      ],
+      "feedback": [
+        {
+          "match": "Mia said me she would call me",
+          "message": "Presque : *say* ne prend pas la personne. Dites *Mia said she would call me* (ou *Mia told me…*)."
+        },
+        {
+          "match": "Mia told she would call me",
+          "message": "Presque : *tell* demande la personne. Avec *said* : *Mia said she would call me*."
+        },
+        {
+          "match": "Mia said I would call you",
+          "message": "Presque : les pronoms changent : c’est elle qui appellera, et vous qui rapportez : *she would call me*."
+        },
+        {
+          "match": "Mia said she would call you",
+          "message": "Presque : c’est vous qui rapportez ; *you* devient *me* : *she would call me*."
+        }
+      ]
+    },
+    {
+      "id": "an-discours-rapporte-where-i-lived",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Elle m’a demandé où j’habitais.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Dans une question rapportée : sujet, puis verbe. Pas de *did*.",
+        "*She asked me where I…*"
+      ],
+      "solution": "***She asked me where I lived.*** Dans une question rapportée, l’ordre est celui d’une affirmation (*I lived*), sans inversion et sans *do*. On dit aussi *She asked where I lived*.",
+      "answers": [
+        "She asked me where I lived",
+        "She asked where I lived",
+        "She asked me where I was living",
+        "She asked where I was living",
+        "She asked me where I live",
+        "She asked where I live"
+      ],
+      "feedback": [
+        {
+          "match": "She asked me where did I live",
+          "message": "Presque : pas d’inversion ni de *did* dans une question rapportée : *She asked me where I lived*."
+        },
+        {
+          "match": "She asked me where I did live",
+          "message": "Presque : pas de *did* : *She asked me where I lived*."
+        },
+        {
+          "match": "She asked me where do I live",
+          "message": "Presque : pas d’inversion, et le verbe recule au passé : *where I lived*."
+        },
+        {
+          "match": "She demanded me where I lived",
+          "message": "Pas encore : *demand* veut dire « exiger ». « Demander » se dit *ask* : *She asked me where I lived*."
+        }
+      ]
+    },
+    {
+      "id": "an-discours-rapporte-station-is",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Demandez poliment à un passant, en commençant par ***Do you know…*** : **Savez-vous où est la gare ?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Après *Do you know*, l’ordre redevient celui d’une affirmation.",
+        "Le verbe *is* va à la fin."
+      ],
+      "solution": "***Do you know where the station is?*** Dans une question indirecte, pas d’inversion : *where the station is*, et non *where is the station*. On peut commencer par *Excuse me*.",
+      "answers": [
+        "Do you know where the station is",
+        "Excuse me, do you know where the station is",
+        "Excuse me do you know where the station is",
+        "Do you know where the train station is",
+        "Excuse me, do you know where the train station is",
+        "Do you know where the railway station is",
+        "Do you know where the railroad station is"
+      ],
+      "feedback": [
+        {
+          "match": "Do you know where is the station",
+          "message": "Presque : dans une question indirecte, pas d’inversion : *Do you know where the station is?*"
+        },
+        {
+          "match": "Excuse me, do you know where is the station",
+          "message": "Presque : pas d’inversion après *Do you know* : *where the station is*."
+        },
+        {
+          "match": "Do you know where the station",
+          "message": "Presque : il manque le verbe *is* à la fin : *where the station is*."
+        }
+      ]
+    },
+    {
+      "id": "an-discours-rapporte-if-coming",
+      "type": "choice",
+      "prompt": "Votre amie vous a demandé : *“Are you coming?”* Rapportez : *She asked ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Une question fermée : « si ».",
+        "Pas d’inversion."
+      ],
+      "solution": "***if I was coming*** : une question fermée rapportée commence par *if* (ou *whether*), suivie de l’ordre affirmatif. Le temps recule : *are* devient *was*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*if I was coming*",
+          "correct": true,
+          "feedback": "Exactement ! *if* + sujet + verbe."
+        },
+        {
+          "id": "b",
+          "label": "*if was I coming*",
+          "correct": false,
+          "feedback": "Presque : pas d’inversion après *if* : *if I was coming*."
+        },
+        {
+          "id": "c",
+          "label": "*that I was coming*",
+          "correct": false,
+          "feedback": "Pas encore : *that* rapporte une affirmation. Pour une question fermée : *if* ou *whether*."
+        },
+        {
+          "id": "d",
+          "label": "*was I coming*",
+          "correct": false,
+          "feedback": "Pas encore : il faut *if* et l’ordre affirmatif : *if I was coming*."
+        }
+      ]
+    },
+    {
+      "id": "an-discours-rapporte-told-to-leave",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Il m’a dit de partir.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Un ordre rapporté : *tell* + personne + *to* + verbe."
+      ],
+      "solution": "***He told me to leave.*** Pour rapporter un ordre : *tell* + personne + *to* + base verbale. *He said me to leave* est un calque fréquent.",
+      "answers": [
+        "He told me to leave",
+        "He told me to go",
+        "He told me to go away",
+        "He told me to get out"
+      ],
+      "feedback": [
+        {
+          "match": "He said me to leave",
+          "message": "Presque : *say* ne prend pas la personne. Pour un ordre : *He told me to leave*."
+        },
+        {
+          "match": "He told me leave",
+          "message": "Presque : il manque *to* : *He told me to leave*."
+        },
+        {
+          "match": "He said to me to leave",
+          "message": "Presque : pour un ordre, on emploie *tell* : *He told me to leave*."
+        },
+        {
+          "match": "He told me that I leave",
+          "message": "Presque : pour un ordre, *tell* + personne + *to* : *He told me to leave*."
+        }
+      ]
+    },
+    {
+      "id": "an-discours-rapporte-not-to-smoke",
+      "type": "choice",
+      "prompt": "Traduisez : **Elle m’a demandé de ne pas fumer.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La négation se place devant *to*."
+      ],
+      "solution": "***She asked me not to smoke.*** Un ordre ou une demande négative se rapporte avec *not to* + base verbale.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*She asked me not to smoke.*",
+          "correct": true,
+          "feedback": "Exactement ! *ask* + personne + *not to*."
+        },
+        {
+          "id": "b",
+          "label": "*She asked me don't smoke.*",
+          "correct": false,
+          "feedback": "Pas encore : dans le discours rapporté, l’impératif *don't* devient *not to*."
+        },
+        {
+          "id": "c",
+          "label": "*She demanded me not to smoke.*",
+          "correct": false,
+          "feedback": "Pas encore : *demand* veut dire « exiger » et ne se construit pas ainsi. « Demander » : *ask*."
+        },
+        {
+          "id": "d",
+          "label": "*She asked me to don't smoke.*",
+          "correct": false,
+          "feedback": "Presque : après *to*, pas de *don't*. Dites *not to smoke*."
+        }
+      ]
+    },
+    {
+      "id": "an-discours-rapporte-explain",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Demandez en anglais : **Tu peux m’expliquer ce mot ?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Explain* n’est jamais suivi directement de la personne.",
+        "On explique quelque chose *to* quelqu’un."
+      ],
+      "solution": "***Can you explain this word to me?*** On explique quelque chose **à** quelqu’un : *explain* + chose + *to* + personne. *Can you explain me this word?* est un calque très fréquent.",
+      "answers": [
+        "Can you explain this word to me",
+        "Could you explain this word to me",
+        "Can you explain this word for me",
+        "Could you explain this word for me",
+        "Can you explain what this word means",
+        "Could you explain what this word means",
+        "Can you explain to me what this word means",
+        "Can you explain that word to me",
+        "Could you explain that word to me"
+      ],
+      "feedback": [
+        {
+          "match": "Can you explain me this word",
+          "message": "Presque : *explain* ne prend pas la personne directement. Dites *Can you explain this word to me?*"
+        },
+        {
+          "match": "Could you explain me this word",
+          "message": "Presque : *explain* ne prend pas la personne directement. Dites *Could you explain this word to me?*"
+        },
+        {
+          "match": "Can you explain to me this word",
+          "message": "Presque : on l’entend, mais l’ordre naturel est *Can you explain this word to me?*"
+        }
+      ]
+    },
+    {
+      "id": "an-discours-rapporte-suggest",
+      "type": "choice",
+      "prompt": "Traduisez : **Il m’a suggéré d’y aller.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Suggest* n’est jamais suivi de la personne + *to*.",
+        "On suggère *that* quelqu’un fasse quelque chose."
+      ],
+      "solution": "***He suggested that I go.*** (ou *that I should go*, ou *He suggested going*). *Suggest* ne se construit pas avec la personne + *to* : *He suggested me to go* est un calque.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*He suggested that I go.*",
+          "correct": true,
+          "feedback": "Exactement ! *suggest that* + sujet + verbe."
+        },
+        {
+          "id": "b",
+          "label": "*He suggested me to go.*",
+          "correct": false,
+          "feedback": "Pas encore : *suggest* ne prend pas la personne + *to*. Dites *He suggested that I go*."
+        },
+        {
+          "id": "c",
+          "label": "*He suggested to me to go.*",
+          "correct": false,
+          "feedback": "Pas encore : cette construction ne se dit pas. *He suggested that I go* ou *He suggested going*."
+        }
+      ]
+    },
+    {
+      "id": "an-discours-rapporte-next-day",
+      "type": "choice",
+      "prompt": "La semaine dernière, Sam a dit : *“I'll come tomorrow.”* Aujourd’hui, vous rapportez : *Sam said he would come ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Demain », vu depuis aujourd’hui, ne désigne plus le même jour.",
+        "« Le lendemain »."
+      ],
+      "solution": "***the next day*** (ou *the following day*) : « le lendemain ». Le *tomorrow* de Sam est passé depuis longtemps.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*the next day*",
+          "correct": true,
+          "feedback": "Exactement ! *the next day* = le lendemain."
+        },
+        {
+          "id": "b",
+          "label": "*tomorrow*",
+          "correct": false,
+          "feedback": "Pas encore : vu d’aujourd’hui, *tomorrow* désignerait demain, pas le lendemain du jour où Sam a parlé."
+        },
+        {
+          "id": "c",
+          "label": "*yesterday*",
+          "correct": false,
+          "feedback": "Pas encore : *yesterday* = hier."
+        }
+      ]
+    },
+    {
+      "id": "an-discours-rapporte-asked-for",
+      "type": "choice",
+      "prompt": "Traduisez : **Il a demandé l’addition.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "« Demander quelque chose » : *ask for* + la chose."
+      ],
+      "solution": "***He asked for the bill.*** « Demander quelque chose » se dit *ask for*. *He demanded the bill* voudrait dire qu’il l’a exigée. Aux États-Unis : *He asked for the check*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*He asked for the bill.*",
+          "correct": true,
+          "feedback": "Exactement ! *ask for* + chose."
+        },
+        {
+          "id": "b",
+          "label": "*He demanded the bill.*",
+          "correct": false,
+          "feedback": "Pas encore : *demand* veut dire « exiger » : un ton bien plus agressif."
+        },
+        {
+          "id": "c",
+          "label": "*He asked the bill.*",
+          "correct": false,
+          "feedback": "Presque : *ask the bill* voudrait dire « interroger l’addition ». Il faut *ask for*."
+        },
+        {
+          "id": "d",
+          "label": "*He asked to the bill.*",
+          "correct": false,
+          "feedback": "Pas encore : la préposition est *for* : *ask for the bill*."
+        }
+      ]
+    },
+    {
+      "id": "an-discours-rapporte-still-true",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Kafui vous a dit hier : *“I live in Lomé.”* Elle y habite toujours. Quelles phrases sont correctes ? (Plusieurs réponses.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "La concordance des temps est-elle obligatoire si c’est encore vrai ?"
+      ],
+      "solution": "***She said she lived in Lomé.*** et ***She said she lives in Lomé.*** sont correctes toutes les deux. Quand ce qui a été dit est encore vrai, la concordance est facultative. *She said me…* est impossible.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*She said she lived in Lomé.*",
+          "correct": true,
+          "feedback": "Oui : avec la concordance des temps."
+        },
+        {
+          "id": "b",
+          "label": "*She said she lives in Lomé.*",
+          "correct": true,
+          "feedback": "Oui : c’est encore vrai, on peut garder le présent."
+        },
+        {
+          "id": "c",
+          "label": "*She said me she lives in Lomé.*",
+          "correct": false,
+          "feedback": "Pas encore : *say* ne prend pas la personne. *She told me she lives in Lomé*."
+        }
+      ]
+    }
+  ]
+}
