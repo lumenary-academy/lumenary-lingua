@@ -1,0 +1,415 @@
+{
+  "lesson": "nafy",
+  "exercises": [
+    {
+      "id": "fa-nafy-jamais-cafe",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم إلى الفرنسية: **لا يشرب القهوة أبدًا.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "«أبدًا» هي القطعة الثانية من النفي: *jamais*.",
+        "وبعد النفي تصير *du* «من»: *de*."
+      ],
+      "solution": "**Il ne boit jamais de café.** *ne … jamais* تحيط بالفعل، و*du café* تصير *de café* بعد النفي.",
+      "answers": [
+        "Il ne boit jamais de café"
+      ],
+      "feedback": [
+        {
+          "match": "Il ne boit jamais du café",
+          "message": "قريب جدًا: بعد النفي تصير *du* «de»: *Il ne boit jamais de café.*"
+        },
+        {
+          "match": "Il ne boit pas jamais de café",
+          "message": "قريب: *jamais* تحلّ محلّ *pas*، ولا تجتمعان: *Il ne boit jamais de café.*"
+        },
+        {
+          "match": "Il boit jamais de café",
+          "message": "قريب: هكذا يقولها كثيرون في الحديث، لكن في الكتابة لا بدّ من *ne*: *Il ne boit jamais de café.*"
+        }
+      ]
+    },
+    {
+      "id": "fa-nafy-n-habite-plus",
+      "type": "choice",
+      "prompt": "كانت سلمى تسكن في تونس، ثم انتقلت إلى ليون. كيف تقول: «لم تعد تسكن في تونس»؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "«لم يعد» تعني أن شيئًا كان ثم توقّف.",
+        "إحدى أخوات *pas* معناها «لم يعد»."
+      ],
+      "solution": "**Elle n'habite plus à Tunis.** *ne … plus* لما كان ثم توقّف. أما *ne … pas* فنفي بسيط لا يقول إنها سكنت هناك من قبل، و*ne … jamais* تعني أنها لم تسكن هناك قطّ.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Elle n'habite plus à Tunis.*",
+          "correct": true,
+          "feedback": "أحسنت! *ne … plus*: كانت، ثم لم تعد."
+        },
+        {
+          "id": "b",
+          "label": "*Elle n'habite pas à Tunis.*",
+          "correct": false,
+          "feedback": "قريب: الجملة صحيحة، لكنها لا تقول إنها كانت تسكن هناك. «لم تعد» هي *ne … plus*."
+        },
+        {
+          "id": "c",
+          "label": "*Elle n'habite jamais à Tunis.*",
+          "correct": false,
+          "feedback": "ليس بعد: *jamais* «أبدًا»، وسلمى سكنت في تونس من قبل. قل *Elle n'habite plus à Tunis.*"
+        }
+      ]
+    },
+    {
+      "id": "fa-nafy-rien-vu",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **لم أرَ شيئًا.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«لم أرَ» بـ*passé composé*: *j'ai vu*، والنفي يحيط بالفعل المساعد.",
+        "*rien* تقف حيث تقف *pas*: قبل اسم المفعول."
+      ],
+      "solution": "**Je n'ai rien vu.** في *passé composé* يحيط النفي بالفعل المساعد: *n'ai rien*، ثم اسم المفعول *vu*.",
+      "answers": [
+        "Je n'ai rien vu"
+      ],
+      "feedback": [
+        {
+          "match": "Je n'ai vu rien",
+          "message": "قريب: *rien* تأتي قبل اسم المفعول، مثل *pas*: *Je n'ai rien vu.*"
+        },
+        {
+          "match": "Je n'ai pas rien vu",
+          "message": "قريب: *rien* تحلّ محلّ *pas*، ولا تجتمعان: *Je n'ai rien vu.*"
+        }
+      ]
+    },
+    {
+      "id": "fa-nafy-personne-vu",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **لم أرَ أحدًا.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«أحدًا» مع النفي: *personne*.",
+        "*personne* من الكلمات الثلاث التي تأتي **بعد** اسم المفعول."
+      ],
+      "solution": "**Je n'ai vu personne.** بخلاف *rien*، تأتي *personne* بعد اسم المفعول: *n'ai vu personne*.",
+      "answers": [
+        "Je n'ai vu personne"
+      ],
+      "feedback": [
+        {
+          "match": "Je n'ai personne vu",
+          "message": "قريب: *personne* تأتي بعد اسم المفعول، بخلاف *rien*: *Je n'ai vu personne.*"
+        },
+        {
+          "match": "Je n'ai pas vu personne",
+          "message": "قريب: *personne* تحلّ محلّ *pas*، ولا تجتمعان: *Je n'ai vu personne.*"
+        },
+        {
+          "match": "Je n'ai vu quelqu'un",
+          "message": "قريب: *quelqu'un* «أحدٌ ما» للإثبات. مع النفي: *personne*."
+        }
+      ]
+    },
+    {
+      "id": "fa-nafy-personne-sujet",
+      "type": "choice",
+      "prompt": "تكتب في تقرير: «لم يأتِ أحد إلى الاجتماع». أيّ جملة صحيحة في الكتابة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*personne* هنا فاعل في أول الجملة.",
+        "حين تكون *personne* فاعلًا، تبقى *ne* وتسقط *pas*."
+      ],
+      "solution": "**Personne n'est venu à la réunion.** حين تكون *personne* فاعلًا فبعدها *ne* وحدها. و*pas* هنا نفي ثانٍ زائد. أما *Personne est venu* من غير *ne* فتُسمع في الحديث، لكنها لا تُكتب في تقرير.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Personne n'est venu à la réunion.*",
+          "correct": true,
+          "feedback": "أحسنت! *Personne* فاعل، و*ne* وحدها بعده."
+        },
+        {
+          "id": "b",
+          "label": "*Personne n'est pas venu à la réunion.*",
+          "correct": false,
+          "feedback": "ليس بعد: *personne* نفي بنفسها، فلا تُضاف *pas*: *Personne n'est venu.*"
+        },
+        {
+          "id": "c",
+          "label": "*Personne est venu à la réunion.*",
+          "correct": false,
+          "feedback": "قريب: هكذا قد تُسمع في الحديث، لكن في الكتابة لا بدّ من *ne*: *Personne n'est venu.*"
+        }
+      ]
+    },
+    {
+      "id": "fa-nafy-ne-que",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **ما معي إلا عشرة يوروهات.** (استعمل الفعل *avoir*.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«ما … إلا» تقابلها في الفرنسية *ne … que*.",
+        "*ne* قبل الفعل، و*que* قبل الشيء المحصور: *dix euros*."
+      ],
+      "solution": "**Je n'ai que dix euros.** *ne … que* = «ما … إلا»، ومعناها «فقط». ويصحّ أيضًا *J'ai seulement dix euros.*",
+      "answers": [
+        "Je n'ai que dix euros",
+        "Je n'ai que 10 euros",
+        "J'ai seulement dix euros",
+        "J'ai seulement 10 euros",
+        "Je n'ai que dix euros sur moi",
+        "Je n'ai que 10 euros sur moi"
+      ],
+      "feedback": [
+        {
+          "match": "Je n'ai pas que dix euros",
+          "message": "ليس بعد: *ne … pas que* تعني «ليس عندي عشرة فقط، بل أكثر». للحصر احذف *pas*: *Je n'ai que dix euros.*"
+        },
+        {
+          "match": "Je n'ai pas dix euros",
+          "message": "ليس بعد: هذه «ليس معي عشرة يوروهات». للحصر استعمل *ne … que*: *Je n'ai que dix euros.*"
+        },
+        {
+          "match": "J'ai que dix euros",
+          "message": "قريب: هكذا تُقال في الحديث، لكن في الكتابة لا بدّ من *ne*: *Je n'ai que dix euros.*"
+        }
+      ]
+    },
+    {
+      "id": "fa-nafy-si-faim",
+      "type": "choice",
+      "prompt": "تسألك صديقتك: *Tu n'as pas faim ?* وأنت جائع جدًا. بماذا تجيب؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "السؤال منفي، وأنت تريد أن تنقض النفي.",
+        "في العربية نقول «بلى». وفي الفرنسية؟"
+      ],
+      "solution": "**Si, j'ai très faim !** *si* هي «بلى»: تنقض السؤال المنفي. أما *Oui* فتُربك السامع بعد سؤال منفي، و*Non* تعني أنك لست جائعًا.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Si, j'ai très faim !*",
+          "correct": true,
+          "feedback": "أحسنت! *si* «بلى» بعد السؤال المنفي."
+        },
+        {
+          "id": "b",
+          "label": "*Oui, j'ai très faim !*",
+          "correct": false,
+          "feedback": "قريب: يُفهم قصدك من بقية الجملة، لكن الجواب الصحيح عن سؤال منفي هو *Si*."
+        },
+        {
+          "id": "c",
+          "label": "*Non, j'ai très faim !*",
+          "correct": false,
+          "feedback": "ليس بعد: *Non* توافق النفي (لا، لستُ جائعًا)، ثم تناقضها بقية الجملة. قل *Si !*"
+        }
+      ]
+    },
+    {
+      "id": "fa-nafy-pas-de-pain",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **ليس عندنا خبز.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "«عندنا» بالفرنسية *nous avons* أو، في الحديث، *on a*.",
+        "بعد النفي تصير *du pain* «de pain»."
+      ],
+      "solution": "**Nous n'avons pas de pain.** ويصحّ *On n'a pas de pain* (وانتبه إلى *n'* بعد *on*)، و*Il n'y a pas de pain* (لا يوجد خبز).",
+      "answers": [
+        "Nous n'avons pas de pain",
+        "On n'a pas de pain",
+        "Il n'y a pas de pain",
+        "Nous n'avons plus de pain",
+        "On n'a plus de pain",
+        "Il n'y a plus de pain"
+      ],
+      "feedback": [
+        {
+          "match": "Nous n'avons pas du pain",
+          "message": "قريب جدًا: بعد النفي تصير *du* «de»: *Nous n'avons pas de pain.*"
+        },
+        {
+          "match": "On a pas de pain",
+          "message": "قريب جدًا: تُنطق هكذا، لكن النون الأولى هي *n'* النفي: *On n'a pas de pain.*"
+        },
+        {
+          "match": "On n'a pas du pain",
+          "message": "قريب: *n'* في مكانها، لكن بعد النفي *de pain* لا *du pain*."
+        }
+      ]
+    },
+    {
+      "id": "fa-nafy-ne-pas-fumer",
+      "type": "choice",
+      "prompt": "لافتة في محطة القطار. أيّ صيغة صحيحة لـ«يُرجى عدم التدخين»؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "النفي هنا لمصدر (*fumer*) لا لفعل مصرَّف.",
+        "مع المصدر تأتي القطعتان معًا قبله."
+      ],
+      "solution": "**Merci de ne pas fumer.** حين يُنفى المصدر، تأتي *ne pas* معًا قبله: *de ne pas fumer*، *de ne rien dire*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Merci de ne pas fumer.*",
+          "correct": true,
+          "feedback": "أحسنت! *ne pas* معًا قبل المصدر."
+        },
+        {
+          "id": "b",
+          "label": "*Merci de ne fumer pas.*",
+          "correct": false,
+          "feedback": "قريب: هذا مكانهما مع الفعل المصرَّف. مع المصدر تأتيان معًا قبله: *de ne pas fumer*."
+        },
+        {
+          "id": "c",
+          "label": "*Merci de pas fumer.*",
+          "correct": false,
+          "feedback": "ليس بعد: على لافتة رسمية لا تسقط *ne*: *Merci de ne pas fumer.*"
+        }
+      ]
+    },
+    {
+      "id": "fa-nafy-ni-ni",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **لا أشرب الشاي ولا القهوة.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«لا … ولا» بالفرنسية *ne … ni … ni*.",
+        "بعد *ni* تسقط *du* عادةً: *ni thé ni café*."
+      ],
+      "solution": "**Je ne bois ni thé ni café.** *ne* قبل الفعل، و*ni* قبل كل واحد من الشيئين، ولا تأتي *pas*. ويصحّ *Je ne bois ni le thé ni le café* إن قصدت الشاي والقهوة عمومًا.",
+      "answers": [
+        "Je ne bois ni thé ni café",
+        "Je ne bois ni le thé ni le café"
+      ],
+      "feedback": [
+        {
+          "match": "Je ne bois pas ni thé ni café",
+          "message": "قريب: *ni … ni* تحلّ محلّ *pas*: *Je ne bois ni thé ni café.*"
+        },
+        {
+          "match": "Je ne bois pas thé ni café",
+          "message": "قريب: ضع *ni* قبل كل واحد من الشيئين، واحذف *pas*: *Je ne bois ni thé ni café.*"
+        },
+        {
+          "match": "Je ne bois pas de thé et de café",
+          "message": "يُفهم المقصود، لكن «لا … ولا» في الفرنسية *ne … ni … ni*: *Je ne bois ni thé ni café.*"
+        }
+      ]
+    },
+    {
+      "id": "fa-nafy-moi-non-plus",
+      "type": "choice",
+      "prompt": "يقول لك زميلك: *Je n'aime pas le froid.* وأنت أيضًا لا تحب البرد. بماذا توافقه؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الجملة التي توافقها منفية.",
+        "للموافقة على النفي تقول العربية «ولا أنا»."
+      ],
+      "solution": "**Moi non plus.** للموافقة على جملة منفية تقول *Moi non plus* («ولا أنا»). أما *Moi aussi* فللموافقة على جملة مثبتة، و*Moi si* للمخالفة: «أما أنا فأحبّه».",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Moi non plus.*",
+          "correct": true,
+          "feedback": "أحسنت! «ولا أنا»."
+        },
+        {
+          "id": "b",
+          "label": "*Moi aussi.*",
+          "correct": false,
+          "feedback": "قريب: *Moi aussi* توافق جملة مثبتة (*J'aime le thé. — Moi aussi.*). بعد جملة منفية: *Moi non plus.*"
+        },
+        {
+          "id": "c",
+          "label": "*Moi si.*",
+          "correct": false,
+          "feedback": "ليس بعد: *Moi si* تعني «أما أنا فأحبّه»، أي إنك تخالفه."
+        }
+      ]
+    },
+    {
+      "id": "fa-nafy-on-n-a",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "سمعت صديقك يقول /ɔ̃naʁjɛ̃kɔ̃pʁi/ ومعناها «لم نفهم شيئًا». أكمل كتابتها: **On ______ rien compris.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "في الجملة *rien*، فهي منفية، والنفي في الكتابة من قطعتين.",
+        "ضع *il* مكان *on*: هل تقول *il a rien* أم *il n'a rien*؟"
+      ],
+      "solution": "**n'a**: *On n'a rien compris.* النون التي تسمعها هي *n'* النفي، وهي لا تُميَّز في النطق من وصل *on a*. والحيلة: *il n'a rien compris* ← *on n'a rien compris*.",
+      "answers": [
+        "n'a",
+        "On n'a rien compris"
+      ],
+      "feedback": [
+        {
+          "match": "a",
+          "message": "قريب جدًا: هكذا تُسمع، لكن في الجملة *rien*، فلا بدّ من *n'*: *On n'a rien compris.*"
+        },
+        {
+          "match": "On a rien compris",
+          "message": "قريب جدًا: هكذا تُسمع، لكن في الكتابة النفي من قطعتين: *On n'a rien compris.*"
+        },
+        {
+          "match": "n'a pas",
+          "message": "قريب: *rien* تحلّ محلّ *pas*، فلا تجتمعان: *On n'a rien compris.*"
+        }
+      ]
+    },
+    {
+      "id": "fa-nafy-courriel",
+      "type": "choice",
+      "prompt": "تكتب بريدًا إلكترونيًا إلى مديرتك لتعتذر عن اجتماع الغد. أيّ جملة تختار؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "رسالة إلى المديرة كتابة رسمية.",
+        "في الكتابة الرسمية يبقى *ne*."
+      ],
+      "solution": "**Je ne pourrai pas venir à la réunion demain.** في الكتابة، وخاصة الرسمية، يبقى النفي من قطعتين. أما *Je pourrai pas* و*Chais pas si je peux* فمن الحديث غير الرسمي.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Je ne pourrai pas venir à la réunion demain.*",
+          "correct": true,
+          "feedback": "أحسنت! نفي كامل، يليق برسالة رسمية."
+        },
+        {
+          "id": "b",
+          "label": "*Je pourrai pas venir à la réunion demain.*",
+          "correct": false,
+          "feedback": "قريب: هكذا تُقال في الحديث، لكن في رسالة إلى المديرة اكتب *ne*: *Je ne pourrai pas venir.*"
+        },
+        {
+          "id": "c",
+          "label": "*Chais pas si je peux venir demain.*",
+          "correct": false,
+          "feedback": "ليس بعد: *chais pas* كتابة للنطق السريع، لرسائل الأصدقاء وحدها. وفي رسالة إلى المديرة: *Je ne pourrai pas venir.*"
+        }
+      ]
+    }
+  ]
+}
