@@ -1,0 +1,246 @@
+{
+  "lesson": "jumal-mawsula",
+  "exercises": [
+    {
+      "id": "ij-who-lives-next-door",
+      "type": "choice",
+      "prompt": "اختر: *The woman ______ lives next door is a doctor.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هل نتكلم عن إنسان أم عن شيء؟",
+        "الإنجليزية لا تسأل عن الجنس، بل عن الإنسان وغير الإنسان."
+      ],
+      "solution": "**who**: للناس، رجالًا ونساءً، مفردًا وجمعًا. ويصح *that* أيضًا: *The woman that lives next door*. أما *which* فللأشياء، و*whose* للملكية.",
+      "options": [
+        { "id": "a", "label": "*who*", "correct": true, "feedback": "أحسنت! *who* للناس." },
+        { "id": "b", "label": "*which*", "correct": false, "feedback": "ليس بعد: *which* للأشياء والحيوانات، والجارة إنسان." },
+        { "id": "c", "label": "*whose*", "correct": false, "feedback": "ليس بعد: *whose* للملكية (الذي … له)، ولا ملكية هنا." }
+      ]
+    },
+    {
+      "id": "ij-bus-which",
+      "type": "choice",
+      "prompt": "اختر: *The bus ______ goes to the airport leaves at six.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الحافلة شيء لا إنسان.",
+        "ليست مكانًا نذهب إليه ولا زمانًا."
+      ],
+      "solution": "**which**: للأشياء. ويصح *that* أيضًا: *The bus that goes to the airport*. أما *who* فللناس، و*where* للمكان.",
+      "options": [
+        { "id": "a", "label": "*who*", "correct": false, "feedback": "ليس بعد: *who* للناس وحدهم، والحافلة ليست إنسانًا." },
+        { "id": "b", "label": "*which*", "correct": true, "feedback": "أحسنت! *which* للأشياء (ويصح *that*)." },
+        { "id": "c", "label": "*where*", "correct": false, "feedback": "ليس بعد: *where* للمكان: *the station where the bus stops*. والحافلة هنا هي التي تذهب." }
+      ]
+    },
+    {
+      "id": "ij-book-i-read",
+      "type": "text",
+      "lang": "en",
+      "prompt": "صحّح الجملة: **The book that I read it was great.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "في الجملة كلمة زائدة تقابل الهاء في «قرأتُه».",
+        "الإنجليزية لا تعيد الضمير العائد بعد الاسم الموصول."
+      ],
+      "solution": "**The book that I read was great.** احذف *it*: الاسم الموصول *that* يعود على الكتاب، فلا حاجة إلى ضمير آخر. ويصح *The book I read was great* و*The book which I read was great*.",
+      "answers": ["The book that I read was great", "The book I read was great", "The book which I read was great"],
+      "feedback": [
+        { "match": "The book that I read it was great", "message": "قريب: الجملة لم تتغير. احذف *it*، فهي تقابل الهاء في «قرأتُه» ولا مكان لها في الإنجليزية." },
+        { "match": "The book that I read it is great", "message": "قريب: احذف *it*: *The book that I read was great*." }
+      ]
+    },
+    {
+      "id": "ij-friend-in-dubai",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **لي صديق يسكن في دبي.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«لي صديق»: *I have a friend*.",
+        "بعد النكرة تحتاج الإنجليزية إلى اسم موصول، مع أن العربية لا تضعه."
+      ],
+      "solution": "**I have a friend who lives in Dubai.** في العربية تأتي «يسكن» صفة للنكرة مباشرة، أما الإنجليزية فتحتاج إلى *who* (أو *that*). ويصح *I've got a friend who lives in Dubai*.",
+      "answers": [
+        "I have a friend who lives in Dubai",
+        "I have a friend that lives in Dubai",
+        "I've got a friend who lives in Dubai",
+        "I've got a friend that lives in Dubai",
+        "I have got a friend who lives in Dubai",
+        "I have got a friend that lives in Dubai",
+        "I have a friend living in Dubai"
+      ],
+      "feedback": [
+        { "match": "I have a friend lives in Dubai", "message": "قريب: تنقصها *who* بعد *a friend*: *I have a friend who lives in Dubai*." },
+        { "match": "I have a friend who live in Dubai", "message": "قريب: الصديق مفرد غائب، فالفعل *lives*." },
+        { "match": "I have a friend which lives in Dubai", "message": "قريب: *which* للأشياء. للناس: *who*." }
+      ]
+    },
+    {
+      "id": "ij-whose-father",
+      "type": "choice",
+      "prompt": "لي صديق أبوه طيار. أكمل: *I have a friend ______ father is a pilot.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«أبوه»: الأب للصديق. هذه ملكية.",
+        "كلمة واحدة تجمع «الذي» و«ـه»."
+      ],
+      "solution": "**whose**: للملكية، وتجمع «الذي» والضمير «ـه» في كلمة واحدة: *a friend whose father is a pilot*. أما *who's* فاختصار *who is*، وتُنطق مثلها.",
+      "options": [
+        { "id": "a", "label": "*whose*", "correct": true, "feedback": "أحسنت! *whose* = الذي … له." },
+        { "id": "b", "label": "*who*", "correct": false, "feedback": "قريب: *who father* لا تصح. للملكية نحتاج *whose*." },
+        { "id": "c", "label": "*who's*", "correct": false, "feedback": "قريب في النطق: *who's* = *who is*، وتُنطق مثل *whose*، لكن المقصود هنا الملكية: *whose*." }
+      ]
+    },
+    {
+      "id": "ij-cafe-where-we-met",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **هذا المقهى الذي التقينا فيه.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "للمكان: *where*.",
+        "ولا تُعِد «فيه» في آخر الجملة."
+      ],
+      "solution": "**This is the café where we met.** *where* تقوم مقام «الذي … فيه»، فلا يُضاف *in it*. ويصح أيضًا *This is the café we met in*، بحرف الجر في الآخر. وتُكتب *café* أو *cafe*.",
+      "answers": [
+        "This is the café where we met",
+        "This is the cafe where we met",
+        "This is the café we met in",
+        "This is the cafe we met in",
+        "This is the café that we met in",
+        "This is the cafe that we met in",
+        "This is the café which we met in",
+        "This is the cafe which we met in",
+        "This is the café in which we met",
+        "This is the cafe in which we met"
+      ],
+      "feedback": [
+        { "match": "This is the café where we met in it", "message": "قريب: *where* تكفي، فاحذف *in it*: *This is the café where we met*." },
+        { "match": "This is the cafe where we met in it", "message": "قريب: *where* تكفي، فاحذف *in it*: *This is the cafe where we met*." },
+        { "match": "This is the café where we met in", "message": "قريب: مع *where* لا حاجة إلى *in*. إما *where we met* وإما *we met in*." },
+        { "match": "This is the cafe where we met in", "message": "قريب: مع *where* لا حاجة إلى *in*. إما *where we met* وإما *we met in*." }
+      ]
+    },
+    {
+      "id": "ij-one-sister",
+      "type": "choice",
+      "prompt": "ماذا تخبرنا الفاصلتان في هذه الجملة؟ *My sister, who lives in Rabat, is a nurse.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الفاصلتان تجعلان الجملة الموصولة معلومة إضافية.",
+        "لو كان للمتكلم أكثر من أخت، هل يحتاج إلى *who lives in Rabat* ليحدّد أيّهن يقصد؟"
+      ],
+      "solution": "**للمتكلم أخت واحدة.** الجملة بين الفاصلتين غير محدِّدة: تضيف معلومة عن أخت معروفة أصلًا. ولو حذفنا الفاصلتين (*My sister who lives in Rabat is a nurse*) لفهمنا أن له أكثر من أخت، وأنه يقصد التي في الرباط.",
+      "options": [
+        { "id": "a", "label": "للمتكلم أخت واحدة، وسكنها في الرباط معلومة إضافية.", "correct": true, "feedback": "أحسنت! الفاصلتان = معلومة إضافية عن شيء معروف." },
+        { "id": "b", "label": "للمتكلم أكثر من أخت، ويقصد التي في الرباط.", "correct": false, "feedback": "ليس بعد: هذا معنى الجملة **بلا** فواصل. الفاصلتان تجعلان المعلومة إضافية." },
+        { "id": "c", "label": "لا فرق بين الجملة بالفواصل وبغيرها.", "correct": false, "feedback": "ليس بعد: الفاصلتان تغيّران المعنى في الجمل الموصولة." }
+      ]
+    },
+    {
+      "id": "ij-marrakech-which",
+      "type": "choice",
+      "prompt": "أيّ الجمل صحيحة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "مراكش مدينة واحدة معروفة، فالجملة الموصولة معلومة إضافية.",
+        "أيّ اسم موصول لا يأتي بعد الفاصلة؟"
+      ],
+      "solution": "**Marrakech, which is famous for its markets, attracts many visitors.** مراكش معروفة، فالجملة الموصولة غير محدِّدة: بين فاصلتين، بـ*which* لا *that*.",
+      "options": [
+        { "id": "a", "label": "*Marrakech, which is famous for its markets, attracts many visitors.*", "correct": true, "feedback": "أحسنت! فاصلتان و*which*." },
+        { "id": "b", "label": "*Marrakech, that is famous for its markets, attracts many visitors.*", "correct": false, "feedback": "قريب: بعد الفاصلة لا يأتي *that*. قل *which*." },
+        { "id": "c", "label": "*Marrakech which is famous for its markets attracts many visitors.*", "correct": false, "feedback": "قريب: مراكش مدينة واحدة، فلا نحدّد أيّ مراكش نقصد. ضع الجملة الموصولة بين فاصلتين." }
+      ]
+    },
+    {
+      "id": "ij-people-we-met",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أعد كتابة الجملة بحذف الاسم الموصول: **The people who we met were very kind.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "بعد *who* فاعل جديد (*we*)، فيجوز الحذف.",
+        "احذف كلمة واحدة فقط."
+      ],
+      "solution": "**The people we met were very kind.** يجوز حذف *who* لأنه مفعول به هنا، وبعده فاعل جديد (*we*).",
+      "answers": ["The people we met were very kind"],
+      "feedback": [
+        { "match": "The people we met them were very kind", "message": "قريب: احذف *them* أيضًا، فالإنجليزية لا تعيد الضمير: *The people we met were very kind*." },
+        { "match": "The people who we met were very kind", "message": "قريب: الجملة لم تتغير. احذف *who*." }
+      ]
+    },
+    {
+      "id": "ij-can-remove-that",
+      "type": "choice",
+      "prompt": "في أيّ جملة يجوز حذف *that*؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "يجوز الحذف إذا جاء بعد *that* فاعل جديد.",
+        "هل جاء بعد *that* اسم أو ضمير، أم فعل مباشرة؟"
+      ],
+      "solution": "**The film that we watched was long.** بعد *that* فاعل جديد (*we*)، فيجوز الحذف: *The film we watched was long*. أما في *The film that won the prize* فـ*that* هو الفاعل، ولو حذفناه لاختل المعنى.",
+      "options": [
+        { "id": "a", "label": "*The film that we watched was long.*", "correct": true, "feedback": "أحسنت! بعد *that* فاعل جديد (*we*)، فيجوز الحذف." },
+        { "id": "b", "label": "*The film that won the prize was long.*", "correct": false, "feedback": "ليس بعد: *that* هنا هو الفاعل (الفيلم الذي فاز)، فلا يُحذف." },
+        { "id": "c", "label": "*The man that called you is waiting.*", "correct": false, "feedback": "ليس بعد: *that* هنا هو الفاعل (الرجل الذي اتصل)، فلا يُحذف." }
+      ]
+    },
+    {
+      "id": "ij-city-i-come-from",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم بحرف الجر في آخر الجملة: **هذه المدينة التي أنا منها.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«أنا من…»: *I come from…* أو *I'm from…*",
+        "حرف الجر *from* يذهب إلى آخر الجملة، ولا تُعِد «ها»."
+      ],
+      "solution": "**This is the city I come from.** ويصح *This is the city I'm from* و*This is the city that I come from*. وفي الأسلوب الرسمي جدًا: *This is the city from which I come*.",
+      "answers": [
+        "This is the city I come from",
+        "This is the city that I come from",
+        "This is the city which I come from",
+        "This is the city I'm from",
+        "This is the city that I'm from",
+        "This is the city I am from",
+        "This is the city from which I come",
+        "This is the city where I come from"
+      ],
+      "feedback": [
+        { "match": "This is the city I come from it", "message": "قريب: احذف *it*: *This is the city I come from*." },
+        { "match": "This is the city that I come from it", "message": "قريب: احذف *it*: *This is the city that I come from*." },
+        { "match": "This is the city I come", "message": "قريب: تنقصها *from* في الآخر: *This is the city I come from*." }
+      ]
+    },
+    {
+      "id": "ij-which-annoyed",
+      "type": "choice",
+      "prompt": "وصل متأخرًا ساعتين، وهو ما أزعج الجميع. أكمل: *He arrived two hours late, ______ annoyed everyone.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الاسم الموصول يعود على الجملة كلها، لا على اسم واحد.",
+        "بعد الفاصلة لا يأتي *that*."
+      ],
+      "solution": "**which**: في الجملة غير المحدِّدة تعود *which* على الجملة السابقة كلها، كما تفعل «وهو ما» أو «مما» في العربية.",
+      "options": [
+        { "id": "a", "label": "*which*", "correct": true, "feedback": "أحسنت! *which* تعود على الجملة كلها." },
+        { "id": "b", "label": "*what*", "correct": false, "feedback": "ليس بعد: *what* لا تعود على شيء سابق. قل *which*." },
+        { "id": "c", "label": "*that*", "correct": false, "feedback": "ليس بعد: بعد الفاصلة لا يأتي *that*." }
+      ]
+    }
+  ]
+}
