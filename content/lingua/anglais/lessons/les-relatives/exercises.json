@@ -1,0 +1,460 @@
+{
+  "lesson": "les-relatives",
+  "exercises": [
+    {
+      "id": "an-les-relatives-bus-which",
+      "type": "choice",
+      "prompt": "Complétez (= le bus qui va à l’aéroport) : *the bus ___ goes to the airport*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Un bus est-il une personne ou une chose ?"
+      ],
+      "solution": "***which*** (ou *that*) : un bus est une chose. « Qui » ne se traduit par *who* que pour une personne.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*which*",
+          "correct": true,
+          "feedback": "Exactement ! Une chose : *which* (ou *that*)."
+        },
+        {
+          "id": "b",
+          "label": "*who*",
+          "correct": false,
+          "feedback": "Pas encore : *who* reprend une personne. Pour un bus : *which* ou *that*."
+        },
+        {
+          "id": "c",
+          "label": "*whose*",
+          "correct": false,
+          "feedback": "Pas encore : *whose* exprime la possession (« dont le… »)."
+        },
+        {
+          "id": "d",
+          "label": "*what*",
+          "correct": false,
+          "feedback": "Pas encore : *what* ne reprend pas un nom ; il veut dire « ce que »."
+        }
+      ]
+    },
+    {
+      "id": "an-les-relatives-nurse-who",
+      "type": "choice",
+      "prompt": "Complétez (= l’infirmière qui m’a aidé) : *the nurse ___ helped me*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Une personne, et le pronom est sujet (il est suivi du verbe)."
+      ],
+      "solution": "***who*** (ou *that*) : une personne, sujet du verbe *helped*. *Whom* ne s’emploie que pour un complément, et dans un style soutenu.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*who*",
+          "correct": true,
+          "feedback": "Exactement ! Une personne, sujet : *who*."
+        },
+        {
+          "id": "b",
+          "label": "*which*",
+          "correct": false,
+          "feedback": "Pas encore : *which* reprend une chose. Pour une personne : *who* ou *that*."
+        },
+        {
+          "id": "c",
+          "label": "*whom*",
+          "correct": false,
+          "feedback": "Presque : *whom* est un complément (soutenu). Ici, le pronom est sujet : *who*."
+        },
+        {
+          "id": "d",
+          "label": "*what*",
+          "correct": false,
+          "feedback": "Pas encore : *what* ne reprend pas un nom."
+        }
+      ]
+    },
+    {
+      "id": "an-les-relatives-book-i-bought",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **le livre que j’ai acheté**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le pronom est complément (il est suivi de *I*) : on peut l’omettre."
+      ],
+      "solution": "***the book I bought*** : le pronom complément s’omet très souvent. *the book that I bought* et *the book which I bought* sont corrects aussi.",
+      "answers": [
+        "the book I bought",
+        "the book that I bought",
+        "the book which I bought",
+        "the book I've bought",
+        "the book that I've bought"
+      ],
+      "feedback": [
+        {
+          "match": "the book who I bought",
+          "message": "Presque : un livre est une chose : *that*, *which*, ou rien : *the book I bought*."
+        },
+        {
+          "match": "the book what I bought",
+          "message": "Presque : *what* ne reprend pas un nom. Dites *the book I bought*."
+        },
+        {
+          "match": "the book I bought it",
+          "message": "Presque : le pronom *it* est en trop : *the book I bought*."
+        }
+      ]
+    },
+    {
+      "id": "an-les-relatives-spoke-to",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais courant : **la personne à qui j’ai parlé**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En anglais courant, la préposition part à la fin.",
+        "Le pronom peut disparaître."
+      ],
+      "solution": "***the person I spoke to*** : la préposition se place à la fin et le pronom s’omet. Version soutenue : *the person to whom I spoke*. On dit aussi *the person I talked to*.",
+      "answers": [
+        "the person I spoke to",
+        "the person I talked to",
+        "the person who I spoke to",
+        "the person that I spoke to",
+        "the person who I talked to",
+        "the person that I talked to",
+        "the person to whom I spoke",
+        "the person to whom I talked",
+        "the person I was talking to",
+        "the person I was speaking to",
+        "the person whom I spoke to"
+      ],
+      "feedback": [
+        {
+          "match": "the person to who I spoke",
+          "message": "Presque : après une préposition, il faut *whom* : *to whom I spoke*. Plus courant : *the person I spoke to*."
+        },
+        {
+          "match": "the person who I spoke",
+          "message": "Presque : il manque la préposition *to*, placée à la fin : *the person I spoke to*."
+        },
+        {
+          "match": "the person to which I spoke",
+          "message": "Presque : *which* reprend une chose. Pour une personne : *the person I spoke to*."
+        },
+        {
+          "match": "the person to that I spoke",
+          "message": "Presque : jamais de préposition devant *that*. Dites *the person I spoke to*."
+        }
+      ]
+    },
+    {
+      "id": "an-les-relatives-whose-car",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **l’homme dont la voiture a été volée**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Dont » + un nom possédé = *whose*.",
+        "*Whose* est suivi directement du nom, sans article."
+      ],
+      "solution": "***the man whose car was stolen*** : « dont » de possession se dit *whose* + nom, sans article. Attention à l’orthographe : *whose*, et non *who's* (= *who is*).",
+      "answers": [
+        "the man whose car was stolen",
+        "the man whose car has been stolen",
+        "the man whose car got stolen"
+      ],
+      "feedback": [
+        {
+          "match": "the man who his car was stolen",
+          "message": "Presque : « dont la voiture » se dit *whose car* : *the man whose car was stolen*."
+        },
+        {
+          "match": "the man whose the car was stolen",
+          "message": "Presque : pas d’article après *whose* : *whose car*."
+        },
+        {
+          "match": "the man who's car was stolen",
+          "message": "Presque : *who's* = *who is*. Le possessif s’écrit *whose*."
+        },
+        {
+          "match": "the man of whom the car was stolen",
+          "message": "Pas encore : c’est un calque de « dont ». Dites *the man whose car was stolen*."
+        }
+      ]
+    },
+    {
+      "id": "an-les-relatives-told-you-about",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais courant : **le film dont je t’ai parlé**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Parler de quelque chose à quelqu’un » = *tell someone about something*.",
+        "La préposition *about* part à la fin."
+      ],
+      "solution": "***the film I told you about*** : « dont » contient le « de » de « parler de », qui devient *about* à la fin. On dit aussi *the movie I told you about* (américain) ou *the film I was telling you about*.",
+      "answers": [
+        "the film I told you about",
+        "the movie I told you about",
+        "the film that I told you about",
+        "the film which I told you about",
+        "the movie that I told you about",
+        "the film I talked to you about",
+        "the movie I talked to you about",
+        "the film I was telling you about",
+        "the movie I was telling you about",
+        "the film I mentioned to you",
+        "the film I mentioned"
+      ],
+      "feedback": [
+        {
+          "match": "the film of which I talked to you",
+          "message": "Pas encore : c’est un calque de « dont ». En anglais courant : *the film I told you about*."
+        },
+        {
+          "match": "the film whose I told you",
+          "message": "Pas encore : *whose* exprime la possession. Ici : *the film I told you about*."
+        },
+        {
+          "match": "the film I told you",
+          "message": "Presque : il manque *about* à la fin : *the film I told you about*."
+        },
+        {
+          "match": "the film I spoke you about",
+          "message": "Presque : *speak* demande *to* devant la personne. Dites *the film I told you about*."
+        }
+      ]
+    },
+    {
+      "id": "an-les-relatives-what-i-need",
+      "type": "choice",
+      "prompt": "Traduisez : **Ce dont j’ai besoin, c’est de repos.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Ce que », « ce dont » sans antécédent : *what*.",
+        "« Avoir besoin de » = *need*, sans préposition."
+      ],
+      "solution": "***What I need is rest.*** « Ce dont » = *what* (la chose que). *Need* se construit sans préposition. Le « c’est » de la mise en relief ne se traduit pas par *it is*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*What I need is rest.*",
+          "correct": true,
+          "feedback": "Exactement ! *What* = ce que, ce dont."
+        },
+        {
+          "id": "b",
+          "label": "*That what I need is rest.*",
+          "correct": false,
+          "feedback": "Pas encore : *what* suffit ; *that what* est un calque de « ce que »."
+        },
+        {
+          "id": "c",
+          "label": "*Which I need is rest.*",
+          "correct": false,
+          "feedback": "Pas encore : *which* reprend un nom ou une phrase précédente. En tête de phrase : *What*."
+        },
+        {
+          "id": "d",
+          "label": "*What I need, it is rest.*",
+          "correct": false,
+          "feedback": "Presque : le « c’est » ne se traduit pas ici. Dites *What I need is rest*."
+        }
+      ]
+    },
+    {
+      "id": "an-les-relatives-which-annoyed",
+      "type": "choice",
+      "prompt": "Complétez (= ce qui a agacé tout le monde) : *He arrived late, ___ annoyed everyone.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le pronom reprend toute la proposition précédente."
+      ],
+      "solution": "***which*** : pour reprendre toute une proposition (« ce qui »), l’anglais emploie *which*, après une virgule. *What* ne peut pas reprendre ce qui précède.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*which*",
+          "correct": true,
+          "feedback": "Exactement ! *which* reprend toute la phrase."
+        },
+        {
+          "id": "b",
+          "label": "*what*",
+          "correct": false,
+          "feedback": "Pas encore : *what* ne reprend rien de ce qui précède. Ici, « ce qui » = *which*."
+        },
+        {
+          "id": "c",
+          "label": "*that*",
+          "correct": false,
+          "feedback": "Pas encore : après une virgule, jamais *that*."
+        },
+        {
+          "id": "d",
+          "label": "*who*",
+          "correct": false,
+          "feedback": "Pas encore : *who* reprend une personne, pas une situation."
+        }
+      ]
+    },
+    {
+      "id": "an-les-relatives-day-we-met",
+      "type": "choice",
+      "prompt": "Traduisez : **le jour où nous nous sommes rencontrés**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Où » désigne ici un moment, pas un lieu."
+      ],
+      "solution": "***the day we met*** (ou *the day when we met*). Pour le temps, l’anglais emploie *when* ou rien du tout ; *where* est réservé au lieu.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*the day we met*",
+          "correct": true,
+          "feedback": "Exactement ! *when* peut même disparaître."
+        },
+        {
+          "id": "b",
+          "label": "*the day where we met*",
+          "correct": false,
+          "feedback": "Pas encore : *where* désigne un lieu. Pour un moment : *the day (when) we met*."
+        },
+        {
+          "id": "c",
+          "label": "*the day which we met*",
+          "correct": false,
+          "feedback": "Pas encore : il faudrait *on which* (très soutenu). Plus simple : *the day we met*."
+        },
+        {
+          "id": "d",
+          "label": "*the day that we met us*",
+          "correct": false,
+          "feedback": "Pas encore : « nous nous sommes rencontrés » se dit simplement *we met*."
+        }
+      ]
+    },
+    {
+      "id": "an-les-relatives-commas",
+      "type": "choice",
+      "prompt": "Complétez : *My sister, ___ lives in Rome, is a nurse.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Remarquez les virgules : c’est une relative explicative.",
+        "Entre virgules, un pronom est interdit."
+      ],
+      "solution": "***who*** : dans une relative explicative (entre virgules), on emploie *who* ou *which*, jamais *that*, et le pronom ne peut pas disparaître.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*who*",
+          "correct": true,
+          "feedback": "Exactement ! Entre virgules : *who* pour une personne."
+        },
+        {
+          "id": "b",
+          "label": "*that*",
+          "correct": false,
+          "feedback": "Pas encore : entre virgules, *that* est impossible."
+        },
+        {
+          "id": "c",
+          "label": "*which*",
+          "correct": false,
+          "feedback": "Pas encore : *which* reprend une chose. Votre sœur : *who*."
+        },
+        {
+          "id": "d",
+          "label": "rien",
+          "correct": false,
+          "feedback": "Pas encore : dans une explicative, le pronom ne peut pas disparaître."
+        }
+      ]
+    },
+    {
+      "id": "an-les-relatives-all-i-know",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **C’est tout ce que je sais.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Tout ce que » = *all* ou *everything*, jamais *all what*."
+      ],
+      "solution": "***That's all I know.*** « Tout ce que » se dit *all (that)* ou *everything (that)*. *All what* est un calque fréquent.",
+      "answers": [
+        "That's all I know",
+        "That is all I know",
+        "That's all that I know",
+        "That's everything I know",
+        "That is everything I know",
+        "It's all I know",
+        "That's all I know about it"
+      ],
+      "feedback": [
+        {
+          "match": "That's all what I know",
+          "message": "Presque : « tout ce que » = *all* (sans *what*) : *That's all I know*."
+        },
+        {
+          "match": "It's all what I know",
+          "message": "Presque : pas de *what* après *all* : *That's all I know*."
+        },
+        {
+          "match": "That's everything what I know",
+          "message": "Presque : pas de *what* après *everything* : *That's everything I know*."
+        }
+      ]
+    },
+    {
+      "id": "an-les-relatives-including",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Il a trois enfants, dont deux filles.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Ce « dont » veut dire « parmi lesquels ».",
+        "Le plus simple : *including*."
+      ],
+      "solution": "***He has three children, including two girls.*** Ce « dont » se traduit par *including* (« y compris »), ou, plus soutenu, *two of whom are girls*.",
+      "answers": [
+        "He has three children, including two girls",
+        "He has three children including two girls",
+        "He has three children, two of whom are girls",
+        "He has three children, two of them girls",
+        "He's got three children, including two girls",
+        "He has got three children, including two girls",
+        "He has three kids, including two girls",
+        "He has 3 children, including 2 girls",
+        "He has three children, two of whom are daughters",
+        "He has three children, including two daughters"
+      ],
+      "feedback": [
+        {
+          "match": "He has three children, of which two girls",
+          "message": "Presque : c’est un calque de « dont ». Dites *including two girls*, ou *two of whom are girls*."
+        },
+        {
+          "match": "He has three children, whose two girls",
+          "message": "Pas encore : *whose* exprime la possession. Ici : *including two girls*."
+        },
+        {
+          "match": "He has three children, which two girls",
+          "message": "Pas encore : dites *including two girls*."
+        }
+      ]
+    }
+  ]
+}

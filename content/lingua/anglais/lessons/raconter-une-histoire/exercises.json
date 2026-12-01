@@ -1,0 +1,442 @@
+{
+  "lesson": "raconter-une-histoire",
+  "exercises": [
+    {
+      "id": "an-raconter-une-histoire-had-left",
+      "type": "choice",
+      "prompt": "Le train est parti **avant** votre arrivée. Complétez : *When I arrived at the station, the train ___.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "L’action du train est antérieure à votre arrivée.",
+        "Le « passé du passé » se forme avec *had*."
+      ],
+      "solution": "***had left*** : le *past perfect* situe le départ du train avant votre arrivée, comme le plus-que-parfait « était parti ». *The train left* voudrait dire qu’il est parti au moment où vous arriviez.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*had left*",
+          "correct": true,
+          "feedback": "Exactement ! Le *past perfect* : il était déjà parti."
+        },
+        {
+          "id": "b",
+          "label": "*left*",
+          "correct": false,
+          "feedback": "Pas encore : *when I arrived, the train left* voudrait dire « quand je suis arrivé, le train est parti » (après moi)."
+        },
+        {
+          "id": "c",
+          "label": "*has left*",
+          "correct": false,
+          "feedback": "Pas encore : *has left* est un *present perfect*, relié au présent. Dans un récit au passé, il faut *had left*."
+        },
+        {
+          "id": "d",
+          "label": "*was leaving*",
+          "correct": false,
+          "feedback": "Presque : cela voudrait dire que le train était en train de partir, sous vos yeux. Ici, il était déjà parti : *had left*."
+        }
+      ]
+    },
+    {
+      "id": "an-raconter-une-histoire-never-seen",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Dans un récit, traduisez : **Je n’avais jamais vu de neige.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Plus-que-parfait = *past perfect* : *had* + participe.",
+        "« Ne… jamais » = *never*, placé entre *had* et le participe."
+      ],
+      "solution": "***I had never seen snow.*** Le plus-que-parfait se traduit par le *past perfect*. On ajoute souvent *before* : *I had never seen snow before.*",
+      "answers": [
+        "I had never seen snow",
+        "I'd never seen snow",
+        "I had never seen snow before",
+        "I'd never seen snow before",
+        "I had never seen the snow",
+        "I'd never seen the snow before"
+      ],
+      "feedback": [
+        {
+          "match": "I have never seen snow",
+          "message": "Presque : c’est « je n’ai jamais vu ». Pour « je n’avais jamais vu », dans un récit : *I had never seen snow*."
+        },
+        {
+          "match": "I had never saw snow",
+          "message": "Presque : après *had*, le participe passé : *seen*."
+        },
+        {
+          "match": "I hadn't never seen snow",
+          "message": "Presque : une seule négation en anglais : *I had never seen snow*."
+        }
+      ]
+    },
+    {
+      "id": "an-raconter-une-histoire-had-been-waiting",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **J’attendais depuis une heure quand il est arrivé.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Depuis » + imparfait, dans un récit : *had been* + *-ing*.",
+        "« Une heure » est une durée : *for*."
+      ],
+      "solution": "***I had been waiting for an hour when he arrived.*** Dans un récit au passé, « depuis » + imparfait devient *past perfect continuous* + *for* (durée) ou *since* (point de départ).",
+      "answers": [
+        "I had been waiting for an hour when he arrived",
+        "I'd been waiting for an hour when he arrived",
+        "I had been waiting for one hour when he arrived",
+        "I'd been waiting for one hour when he arrived",
+        "I had been waiting an hour when he arrived",
+        "I'd been waiting an hour when he arrived",
+        "I had been waiting for an hour when he came",
+        "I'd been waiting for an hour when he came",
+        "I had been waiting for an hour when he got there",
+        "I'd been waiting for an hour when he got there"
+      ],
+      "feedback": [
+        {
+          "match": "I was waiting since an hour when he arrived",
+          "message": "Pas encore : c’est le calque de « depuis » + imparfait. Il faut *I had been waiting for an hour*."
+        },
+        {
+          "match": "I had been waiting since an hour when he arrived",
+          "message": "Presque : le temps est bon, mais « une heure » est une durée : *for an hour*."
+        },
+        {
+          "match": "I was waiting for an hour when he arrived",
+          "message": "Presque : pour une durée qui mène jusqu’à un moment du passé, l’anglais préfère *I had been waiting*."
+        },
+        {
+          "match": "I have been waiting for an hour when he arrived",
+          "message": "Presque : dans un récit au passé, *have* recule en *had* : *I had been waiting*."
+        }
+      ]
+    },
+    {
+      "id": "an-raconter-une-histoire-eventually-meaning",
+      "type": "choice",
+      "prompt": "*The taxi took a long time, but it eventually arrived.* Que veut dire ***eventually*** ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "C’est un faux ami.",
+        "Le taxi est arrivé… après une longue attente."
+      ],
+      "solution": "**Finalement, au bout du compte.** *It eventually arrived* : « il a fini par arriver ». *Eventually* ne veut jamais dire « éventuellement » (*possibly*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "éventuellement, peut-être",
+          "correct": false,
+          "feedback": "Pas encore : c’est le piège du faux ami. « Éventuellement » se dit *possibly*."
+        },
+        {
+          "id": "b",
+          "label": "finalement, au bout du compte",
+          "correct": true,
+          "feedback": "Exactement ! Le taxi a fini par arriver."
+        },
+        {
+          "id": "c",
+          "label": "immédiatement",
+          "correct": false,
+          "feedback": "Pas encore : au contraire, le taxi a mis longtemps."
+        }
+      ]
+    },
+    {
+      "id": "an-raconter-une-histoire-possibly",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Je pourrais éventuellement venir demain.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "« Éventuellement » n’est pas *eventually*.",
+        "Pensez à *possibly*, ou au modal *might*."
+      ],
+      "solution": "***I could possibly come tomorrow.*** « Éventuellement » se traduit par *possibly*, *maybe* ou un modal comme *might*. *Eventually* voudrait dire « finalement ».",
+      "answers": [
+        "I could possibly come tomorrow",
+        "I might come tomorrow",
+        "I could maybe come tomorrow",
+        "Maybe I could come tomorrow",
+        "I may be able to come tomorrow",
+        "I might be able to come tomorrow",
+        "I could perhaps come tomorrow",
+        "Perhaps I could come tomorrow",
+        "I may come tomorrow",
+        "I could come tomorrow if necessary",
+        "If necessary, I could come tomorrow",
+        "I could come tomorrow if need be"
+      ],
+      "feedback": [
+        {
+          "match": "I could eventually come tomorrow",
+          "message": "Pas encore : *eventually* est un faux ami (« finalement »). Dites *I could possibly come tomorrow*."
+        },
+        {
+          "match": "I could eventualy come tomorrow",
+          "message": "Pas encore : *eventually* veut dire « finalement ». Dites *I could possibly come tomorrow*."
+        },
+        {
+          "match": "I can possibly come tomorrow",
+          "message": "Presque : le conditionnel « pourrais » se dit *could* : *I could possibly come tomorrow*."
+        }
+      ]
+    },
+    {
+      "id": "an-raconter-une-histoire-at-first",
+      "type": "choice",
+      "prompt": "Complétez : *___ I hated the city, but now I love it.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’expression annonce un changement : « au début… mais ensuite »."
+      ],
+      "solution": "***At first*** : « au début », avec l’idée que les choses ont changé ensuite. *First* ouvrirait une liste d’étapes ; *at last* exprime le soulagement.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*At first*",
+          "correct": true,
+          "feedback": "Exactement ! *At first* : au début (et puis ça a changé)."
+        },
+        {
+          "id": "b",
+          "label": "*First*",
+          "correct": false,
+          "feedback": "Presque : *first* ouvre une liste d’étapes (« d’abord… ensuite »). Pour un changement : *At first*."
+        },
+        {
+          "id": "c",
+          "label": "*At last*",
+          "correct": false,
+          "feedback": "Pas encore : *at last* veut dire « enfin ! », avec soulagement."
+        },
+        {
+          "id": "d",
+          "label": "*Eventually*",
+          "correct": false,
+          "feedback": "Pas encore : *eventually* veut dire « finalement » ; il ne peut pas ouvrir ce contraste."
+        }
+      ]
+    },
+    {
+      "id": "an-raconter-une-histoire-at-last",
+      "type": "choice",
+      "prompt": "Vous attendez le bus depuis trois heures. Il apparaît enfin. Que dites-vous ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "C’est un « enfin ! » de soulagement."
+      ],
+      "solution": "***At last! The bus is here!*** *At last* exprime le soulagement après une longue attente. *Finally!* convient aussi à l’oral. *Lastly* sert seulement à introduire le dernier point d’une liste.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*At last! The bus is here!*",
+          "correct": true,
+          "feedback": "Exactement ! *At last* : enfin, avec soulagement."
+        },
+        {
+          "id": "b",
+          "label": "*Lastly! The bus is here!*",
+          "correct": false,
+          "feedback": "Pas encore : *lastly* introduit le dernier point d’une énumération."
+        },
+        {
+          "id": "c",
+          "label": "*At first! The bus is here!*",
+          "correct": false,
+          "feedback": "Pas encore : *at first* veut dire « au début »."
+        },
+        {
+          "id": "d",
+          "label": "*Eventually! The bus is here!*",
+          "correct": false,
+          "feedback": "Presque : *eventually* raconte (« il a fini par arriver »), mais ne s’emploie pas seul comme exclamation."
+        }
+      ]
+    },
+    {
+      "id": "an-raconter-une-histoire-id",
+      "type": "choice",
+      "prompt": "Dans *I'd forgotten my keys*, que représente ***'d*** ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Regardez le mot qui suit : *forgotten* est un participe passé."
+      ],
+      "solution": "***had*** : *I'd forgotten* = *I had forgotten*, un *past perfect*. Un participe passé après *'d* signale *had* ; une base verbale (*I'd like*) signale *would*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*had*",
+          "correct": true,
+          "feedback": "Exactement ! *'d* + participe passé = *had*."
+        },
+        {
+          "id": "b",
+          "label": "*would*",
+          "correct": false,
+          "feedback": "Pas encore : *would* est suivi d’une base verbale (*I'd like*). Ici, *forgotten* est un participe : c’est *had*."
+        },
+        {
+          "id": "c",
+          "label": "*did*",
+          "correct": false,
+          "feedback": "Pas encore : *did* ne se contracte pas en *'d* de cette façon."
+        }
+      ]
+    },
+    {
+      "id": "an-raconter-une-histoire-never-seen-sea",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complétez avec *never* et le verbe *see* au *past perfect* : *Before that trip, she ___ the sea.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*had* + *never* + participe passé.",
+        "Le participe de *see* est *seen*."
+      ],
+      "solution": "***had never seen*** : *Before that trip, she had never seen the sea.* « Avant ce voyage, elle n’avait jamais vu la mer. »",
+      "answers": [
+        "had never seen",
+        "'d never seen",
+        "Before that trip, she had never seen the sea",
+        "Before that trip she had never seen the sea",
+        "Before that trip, she'd never seen the sea"
+      ],
+      "feedback": [
+        {
+          "match": "has never seen",
+          "message": "Presque : dans un récit au passé, *has* recule en *had* : *had never seen*."
+        },
+        {
+          "match": "had never saw",
+          "message": "Presque : après *had*, le participe : *seen*."
+        },
+        {
+          "match": "never had seen",
+          "message": "Presque : *never* se place entre *had* et le participe : *had never seen*."
+        },
+        {
+          "match": "never saw",
+          "message": "Presque : on l’entend à l’oral, mais pour une expérience antérieure dans un récit, le *past perfect* est plus clair : *had never seen*."
+        }
+      ]
+    },
+    {
+      "id": "an-raconter-une-histoire-by-the-time",
+      "type": "choice",
+      "prompt": "Complétez : *By the time the doctor arrived, the baby ___ born.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*By the time* signale que l’autre action a eu lieu avant."
+      ],
+      "solution": "***had already been*** : *By the time…* (« le temps que », « quand ») annonce une action déjà terminée avant : *past perfect*. « Quand le médecin est arrivé, le bébé était déjà né. »",
+      "options": [
+        {
+          "id": "a",
+          "label": "*had already been*",
+          "correct": true,
+          "feedback": "Exactement ! Le bébé était né avant l’arrivée du médecin."
+        },
+        {
+          "id": "b",
+          "label": "*has already been*",
+          "correct": false,
+          "feedback": "Pas encore : dans un récit au passé, le *present perfect* recule en *past perfect* : *had already been*."
+        },
+        {
+          "id": "c",
+          "label": "*was already being*",
+          "correct": false,
+          "feedback": "Pas encore : la naissance n’était pas en cours, elle était terminée : *had already been born*."
+        }
+      ]
+    },
+    {
+      "id": "an-raconter-une-histoire-kigali",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Dans un récit, traduisez : **Ils habitaient à Kigali depuis 2015.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "« Depuis » + imparfait dans un récit : *past perfect*.",
+        "« 2015 » est un point de départ : *since*."
+      ],
+      "solution": "***They had lived in Kigali since 2015.*** Ou *They had been living in Kigali since 2015*. Dans un récit au passé, « depuis » + imparfait se traduit par un *past perfect*, avec *since* devant un point de départ.",
+      "answers": [
+        "They had lived in Kigali since 2015",
+        "They'd lived in Kigali since 2015",
+        "They had been living in Kigali since 2015",
+        "They'd been living in Kigali since 2015"
+      ],
+      "feedback": [
+        {
+          "match": "They lived in Kigali since 2015",
+          "message": "Presque : avec *since*, dans un récit, il faut le *past perfect* : *They had lived in Kigali since 2015*."
+        },
+        {
+          "match": "They were living in Kigali since 2015",
+          "message": "Presque : « depuis » + imparfait devient *had been living* : *They had been living in Kigali since 2015*."
+        },
+        {
+          "match": "They had lived in Kigali for 2015",
+          "message": "Presque : 2015 est un point de départ : *since 2015*."
+        },
+        {
+          "match": "They have lived in Kigali since 2015",
+          "message": "Presque : c’est correct au présent (« ils habitent à Kigali depuis 2015 »). Dans un récit au passé : *They had lived*."
+        }
+      ]
+    },
+    {
+      "id": "an-raconter-une-histoire-said",
+      "type": "choice",
+      "prompt": "Dans un récit en anglais, quel verbe introduit le plus souvent une réplique, de façon neutre ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’anglais ne cherche pas à varier ce verbe."
+      ],
+      "solution": "***said*** : *“Just come back one day,” she said.* L’anglais répète *said* sans gêne, là où le français varie (« répliqua-t-elle », « s’exclama-t-il »). *Told* demande un complément de personne (*she told him*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*said*",
+          "correct": true,
+          "feedback": "Exactement ! *said* est le verbe neutre du dialogue."
+        },
+        {
+          "id": "b",
+          "label": "*told*",
+          "correct": false,
+          "feedback": "Presque : *told* demande un complément de personne : *she told him*. Seul, après une réplique, on dit *said*."
+        },
+        {
+          "id": "c",
+          "label": "*spoke*",
+          "correct": false,
+          "feedback": "Pas encore : *spoke* veut dire « parla », sans introduire de paroles précises."
+        },
+        {
+          "id": "d",
+          "label": "*declared*",
+          "correct": false,
+          "feedback": "Pas encore : *declared* existe, mais il est solennel. Le verbe neutre est *said*."
+        }
+      ]
+    }
+  ]
+}

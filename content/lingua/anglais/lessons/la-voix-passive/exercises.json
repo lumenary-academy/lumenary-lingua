@@ -1,0 +1,458 @@
+{
+  "lesson": "la-voix-passive",
+  "exercises": [
+    {
+      "id": "an-la-voix-passive-spoken",
+      "type": "choice",
+      "prompt": "Sur la vitrine d’une boutique : **Ici, on parle anglais.** Complétez : *English ___ here.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "L’anglais ne parle pas : il est parlé.",
+        "Passif : *be* + participe passé."
+      ],
+      "solution": "***is spoken*** : *English is spoken here.* Le « on » français devient un passif : *be* + participe passé (*spoken*). *English is speaking* voudrait dire que la langue elle-même parle !",
+      "options": [
+        {
+          "id": "a",
+          "label": "*is spoken*",
+          "correct": true,
+          "feedback": "Exactement ! *be* + participe passé."
+        },
+        {
+          "id": "b",
+          "label": "*is speaking*",
+          "correct": false,
+          "feedback": "Pas encore : *is speaking* est actif : « l’anglais est en train de parler »."
+        },
+        {
+          "id": "c",
+          "label": "*speaks*",
+          "correct": false,
+          "feedback": "Pas encore : *English speaks here* ferait de la langue le sujet qui parle."
+        },
+        {
+          "id": "d",
+          "label": "*is speak*",
+          "correct": false,
+          "feedback": "Presque : après *is*, il faut le participe passé : *spoken*."
+        }
+      ]
+    },
+    {
+      "id": "an-la-voix-passive-bike-stolen",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **On m’a volé mon vélo.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’auteur est inconnu : un passif, ou *someone*.",
+        "*steal*, *stole*, *stolen*."
+      ],
+      "solution": "***My bike was stolen.*** Le « on » d’un auteur inconnu devient un passif, sans *by*. On dit aussi *My bike has been stolen* (on le constate maintenant) ou *Someone stole my bike*.",
+      "answers": [
+        "My bike was stolen",
+        "My bike has been stolen",
+        "My bike's been stolen",
+        "Someone stole my bike",
+        "Somebody stole my bike",
+        "Someone has stolen my bike",
+        "Someone's stolen my bike",
+        "My bicycle was stolen",
+        "My bicycle has been stolen",
+        "Someone stole my bicycle"
+      ],
+      "feedback": [
+        {
+          "match": "One stole my bike",
+          "message": "Pas encore : *one* ne traduit pas ce « on ». Dites *My bike was stolen* ou *Someone stole my bike*."
+        },
+        {
+          "match": "They stole me my bike",
+          "message": "Presque : *steal* ne prend pas de complément de personne de cette façon. Dites *My bike was stolen*."
+        },
+        {
+          "match": "My bike was stolen by someone",
+          "message": "Presque : quand l’auteur est inconnu, on omet *by someone* : *My bike was stolen*."
+        },
+        {
+          "match": "My bike was stealed",
+          "message": "Presque : *steal* est irrégulier : *stolen*."
+        }
+      ]
+    },
+    {
+      "id": "an-la-voix-passive-was-given",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais, avec *I* comme sujet : **On m’a donné un livre.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En anglais, la personne peut être le sujet du passif.",
+        "*give*, *gave*, *given*."
+      ],
+      "solution": "***I was given a book.*** Avec *give*, la personne qui reçoit peut devenir le sujet du passif, ce qui est impossible en français. *A book was given to me* existe aussi, mais sonne plus lourd.",
+      "answers": [
+        "I was given a book",
+        "I've been given a book",
+        "I have been given a book",
+        "I got given a book"
+      ],
+      "feedback": [
+        {
+          "match": "It was given me a book",
+          "message": "Pas encore : en anglais, c’est la personne qui devient sujet : *I was given a book*."
+        },
+        {
+          "match": "One gave me a book",
+          "message": "Presque : *one* ne traduit pas ce « on ». La consigne demande *I* comme sujet : *I was given a book*."
+        },
+        {
+          "match": "I was gave a book",
+          "message": "Presque : après *was*, le participe passé : *given*."
+        },
+        {
+          "match": "Someone gave me a book",
+          "message": "Presque : c’est correct ! Mais la consigne demande *I* comme sujet : *I was given a book*."
+        }
+      ]
+    },
+    {
+      "id": "an-la-voix-passive-told-to-wait",
+      "type": "choice",
+      "prompt": "Traduisez : **On m’a dit de patienter.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La personne devient le sujet : *I was…*",
+        "« Dire de faire » se dit *tell someone to do*."
+      ],
+      "solution": "***I was told to wait.*** *Tell* + personne + *to* devient au passif *I was told to…*. *Say* ne prend pas de complément de personne et ne s’emploie pas ainsi.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I was told to wait.*",
+          "correct": true,
+          "feedback": "Exactement ! La personne comme sujet du passif."
+        },
+        {
+          "id": "b",
+          "label": "*It was told me to wait.*",
+          "correct": false,
+          "feedback": "Pas encore : c’est un calque. La personne devient sujet : *I was told to wait*."
+        },
+        {
+          "id": "c",
+          "label": "*One told me to wait.*",
+          "correct": false,
+          "feedback": "Pas encore : *one* ne traduit pas ce « on »."
+        },
+        {
+          "id": "d",
+          "label": "*I was said to wait.*",
+          "correct": false,
+          "feedback": "Presque : *say* ne s’emploie pas avec une personne ainsi. Il faut *tell* : *I was told to wait*."
+        }
+      ]
+    },
+    {
+      "id": "an-la-voix-passive-car-repaired",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Je fais réparer ma voiture.** (en ce moment, au garage)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Faire faire » = *have* + objet + participe passé.",
+        "En ce moment : *I'm having…*"
+      ],
+      "solution": "***I'm having my car repaired.*** « Faire faire » se dit *have* (ou *get*) + objet + participe passé. On dit aussi *I'm getting my car fixed*. Attention à l’ordre : l’objet avant le participe.",
+      "answers": [
+        "I'm having my car repaired",
+        "I am having my car repaired",
+        "I'm getting my car repaired",
+        "I am getting my car repaired",
+        "I'm getting my car fixed",
+        "I am getting my car fixed",
+        "I'm having my car fixed",
+        "I am having my car fixed"
+      ],
+      "feedback": [
+        {
+          "match": "I make repair my car",
+          "message": "Pas encore : « faire réparer » ne se traduit pas avec *make*. Dites *I'm having my car repaired*."
+        },
+        {
+          "match": "I'm making my car repaired",
+          "message": "Presque : avec un professionnel, on emploie *have* ou *get* : *I'm having my car repaired*."
+        },
+        {
+          "match": "I'm having repaired my car",
+          "message": "Presque : l’objet se place avant le participe : *I'm having my car repaired*."
+        },
+        {
+          "match": "I'm repairing my car",
+          "message": "Presque : cela veut dire que vous la réparez vous-même. Pour « faire réparer » : *I'm having my car repaired*."
+        }
+      ]
+    },
+    {
+      "id": "an-la-voix-passive-hair-cut",
+      "type": "choice",
+      "prompt": "Traduisez : **Elle s’est fait couper les cheveux.** (chez le coiffeur)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*have* + objet + participe passé.",
+        "Le participe de *cut* est *cut*."
+      ],
+      "solution": "***She had her hair cut.*** *Have* + objet (*her hair*) + participe (*cut*). *She had cut her hair* est un *past perfect* : « elle s’était coupé les cheveux » (elle-même).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*She had her hair cut.*",
+          "correct": true,
+          "feedback": "Exactement ! Quelqu’un d’autre les lui a coupés."
+        },
+        {
+          "id": "b",
+          "label": "*She had cut her hair.*",
+          "correct": false,
+          "feedback": "Pas encore : c’est un *past perfect* : « elle s’était coupé les cheveux » elle-même. L’ordre change tout."
+        },
+        {
+          "id": "c",
+          "label": "*She made cut her hair.*",
+          "correct": false,
+          "feedback": "Pas encore : « se faire couper » ne se dit pas avec *make*."
+        },
+        {
+          "id": "d",
+          "label": "*She cut herself the hair.*",
+          "correct": false,
+          "feedback": "Pas encore : c’est un calque du pronominal. Dites *She had her hair cut*."
+        }
+      ]
+    },
+    {
+      "id": "an-la-voix-passive-being-built",
+      "type": "choice",
+      "prompt": "Complétez (= on est en train de construire une école) : *A new school ___ in our street.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Une action en cours, au passif : *be* + *being* + participe."
+      ],
+      "solution": "***is being built*** : le passif du présent en *-ing* se forme avec *is being* + participe passé. *Is building* voudrait dire que l’école construit quelque chose.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*is being built*",
+          "correct": true,
+          "feedback": "Exactement ! Passif en cours : *is being built*."
+        },
+        {
+          "id": "b",
+          "label": "*is building*",
+          "correct": false,
+          "feedback": "Pas encore : *is building* est actif : l’école construirait quelque chose."
+        },
+        {
+          "id": "c",
+          "label": "*was built*",
+          "correct": false,
+          "feedback": "Pas encore : *was built* dit que la construction est terminée, dans le passé."
+        },
+        {
+          "id": "d",
+          "label": "*is built*",
+          "correct": false,
+          "feedback": "Presque : *is built* décrit un fait général. Pour une action en cours : *is being built*."
+        }
+      ]
+    },
+    {
+      "id": "an-la-voix-passive-people-say",
+      "type": "choice",
+      "prompt": "Traduisez : **On dit que ce restaurant est excellent.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ce « on » désigne les gens en général."
+      ],
+      "solution": "***People say this restaurant is excellent.*** Le « on » des gens en général se traduit par *people* ou *they*. *One says* est très soutenu et sonne étrange ici ; *It says* veut dire « c’est écrit » (dans un journal, sur un panneau).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*People say this restaurant is excellent.*",
+          "correct": true,
+          "feedback": "Exactement ! *people* = les gens, « on »."
+        },
+        {
+          "id": "b",
+          "label": "*One says this restaurant is excellent.*",
+          "correct": false,
+          "feedback": "Presque : *one* existe, mais il est très soutenu et rare. Dites *People say* ou *They say*."
+        },
+        {
+          "id": "c",
+          "label": "*It says this restaurant is excellent.*",
+          "correct": false,
+          "feedback": "Pas encore : *It says* veut dire « il est écrit » (dans un journal, sur une affiche)."
+        },
+        {
+          "id": "d",
+          "label": "*Says this restaurant is excellent.*",
+          "correct": false,
+          "feedback": "Pas encore : une phrase anglaise a besoin d’un sujet."
+        }
+      ]
+    },
+    {
+      "id": "an-la-voix-passive-you-never-know",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **On ne sait jamais.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ce « on » désigne tout le monde, y compris vous.",
+        "L’anglais emploie *you* dans ce sens."
+      ],
+      "solution": "***You never know.*** Le « on » qui inclut tout le monde, vous compris, se dit *you*. *One never knows* existe, mais il est très soutenu.",
+      "answers": [
+        "You never know",
+        "You never can tell",
+        "You can never tell",
+        "One never knows",
+        "You never know!"
+      ],
+      "feedback": [
+        {
+          "match": "We never know",
+          "message": "Presque : *we* veut dire « nous » (un groupe précis). Pour « on » en général : *You never know*."
+        },
+        {
+          "match": "One doesn't know never",
+          "message": "Pas encore : une seule négation, et *you* plutôt que *one* : *You never know*."
+        },
+        {
+          "match": "You don't never know",
+          "message": "Presque : une seule négation en anglais : *You never know*."
+        }
+      ]
+    },
+    {
+      "id": "an-la-voix-passive-sells-well",
+      "type": "choice",
+      "prompt": "Traduisez : **Ce livre se vend très bien.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Quelques verbes anglais ont un sens passif à l’actif, sans pronom."
+      ],
+      "solution": "***This book sells very well.*** *Sell* peut s’employer à l’actif avec un sens passif, sans pronom. *Sells itself* voudrait dire « se vend tout seul », sans effort de vente.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*This book sells very well.*",
+          "correct": true,
+          "feedback": "Exactement ! *sells*, sans pronom."
+        },
+        {
+          "id": "b",
+          "label": "*This book sells itself very well.*",
+          "correct": false,
+          "feedback": "Pas encore : *sells itself* veut dire « se vend tout seul », sans qu’on ait besoin de le promouvoir."
+        },
+        {
+          "id": "c",
+          "label": "*This book is selling itself very well.*",
+          "correct": false,
+          "feedback": "Pas encore : pas de pronom réfléchi ici. *This book sells very well* (ou *is selling very well*)."
+        },
+        {
+          "id": "d",
+          "label": "*This book sells very good.*",
+          "correct": false,
+          "feedback": "Presque : pour qualifier un verbe, il faut l’adverbe *well*, pas l’adjectif *good*."
+        }
+      ]
+    },
+    {
+      "id": "an-la-voix-passive-published",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Les résultats seront publiés lundi.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Futur du passif : *will be* + participe passé."
+      ],
+      "solution": "***The results will be published on Monday.*** Le futur du passif se forme avec *will be* + participe. En anglais américain, *on* est souvent omis devant les jours : *Monday*.",
+      "answers": [
+        "The results will be published on Monday",
+        "The results will be published Monday",
+        "The results are going to be published on Monday",
+        "The results are going to be published Monday",
+        "The results will be released on Monday",
+        "The results will be announced on Monday",
+        "The results will be out on Monday"
+      ],
+      "feedback": [
+        {
+          "match": "The results will publish on Monday",
+          "message": "Presque : sans *be*, la phrase est active. Il faut *will be published*."
+        },
+        {
+          "match": "The results will been published on Monday",
+          "message": "Presque : après *will*, la base : *will be published*."
+        },
+        {
+          "match": "The results will be publish on Monday",
+          "message": "Presque : il faut le participe passé : *published*."
+        }
+      ]
+    },
+    {
+      "id": "an-la-voix-passive-said-to-be",
+      "type": "choice",
+      "prompt": "Dans un journal : **Le château serait hanté.** (information non confirmée) Comment le dit-on en anglais ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "L’anglais n’emploie pas le conditionnel pour une information non confirmée.",
+        "Pensez à *is said to*."
+      ],
+      "solution": "***The castle is said to be haunted.*** Le conditionnel « journalistique » du français n’existe pas en anglais. On emploie *is said to*, *is believed to*, *is thought to*, ou *reportedly*. *The castle would be haunted* voudrait dire « le château serait hanté (si…) », une hypothèse.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The castle is said to be haunted.*",
+          "correct": true,
+          "feedback": "Exactement ! *is said to be* : « on dit qu’il est »."
+        },
+        {
+          "id": "b",
+          "label": "*The castle would be haunted.*",
+          "correct": false,
+          "feedback": "Pas encore : *would* exprime une hypothèse. Pour une information non confirmée : *is said to be*."
+        },
+        {
+          "id": "c",
+          "label": "*The castle will be haunted.*",
+          "correct": false,
+          "feedback": "Pas encore : *will* parle de l’avenir."
+        },
+        {
+          "id": "d",
+          "label": "*One says the castle haunted.*",
+          "correct": false,
+          "feedback": "Pas encore : il manque le verbe, et *one* ne convient pas ici."
+        }
+      ]
+    }
+  ]
+}
