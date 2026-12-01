@@ -1,0 +1,284 @@
+{
+  "lesson": "katakana-and-this-and-that",
+  "exercises": [
+    {
+      "id": "ja-kata-tsu",
+      "type": "choice",
+      "prompt": "Which katakana is *tsu*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Two of these differ only in the direction of their long stroke.",
+        "*Tsu* has its short strokes along the top, and its long stroke falls from the top right."
+      ],
+      "options": [
+        { "id": "a", "label": "ツ", "correct": true, "feedback": "Yes: ツ is *tsu*; its long stroke falls downwards from the top right." },
+        { "id": "b", "label": "シ", "correct": false, "feedback": "Not yet: シ is *shi*. Its short strokes are on the left, and its long stroke sweeps up from the bottom." },
+        { "id": "c", "label": "ソ", "correct": false, "feedback": "Not yet: ソ is *so*, with only one short stroke." },
+        { "id": "d", "label": "ン", "correct": false, "feedback": "Not yet: ン is *n*, with one short stroke and a long stroke sweeping up." }
+      ],
+      "solution": "**ツ** is *tsu*. Compare シ *shi*: ツ's short strokes stand along the top and its long stroke falls **down**; シ's short strokes sit on the left and its long stroke sweeps **up**. ソ *so* and ン *n* follow the same rule with one short stroke."
+    },
+    {
+      "id": "ja-kata-n",
+      "type": "choice",
+      "prompt": "Which katakana is *n*, as at the end of パン *pan* (bread)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It has one short stroke and one long stroke.",
+        "Its long stroke sweeps **up**, like that of シ."
+      ],
+      "options": [
+        { "id": "a", "label": "ン", "correct": true, "feedback": "Yes: ン is *n*. Its long stroke sweeps up from the bottom left." },
+        { "id": "b", "label": "ソ", "correct": false, "feedback": "Not yet: ソ is *so*. Its long stroke falls down from the top right." },
+        { "id": "c", "label": "ツ", "correct": false, "feedback": "Not yet: ツ is *tsu*, with two short strokes." },
+        { "id": "d", "label": "リ", "correct": false, "feedback": "Not yet: リ is *ri*, two strokes standing side by side." }
+      ],
+      "solution": "**ン** is *n*. ン and ソ look alike, but ン's short stroke lies flatter on the left and its long stroke sweeps **up**, while both strokes of ソ come **down** from the top. Writing them in the right direction is the surest way to tell them apart."
+    },
+    {
+      "id": "ja-kata-cake",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What is ケーキ *kēki*? Answer in English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Say it aloud: ケ *ke*, a long ー, then キ *ki*.",
+        "It is something sweet, often eaten on a birthday."
+      ],
+      "answers": [
+        "cake",
+        "a cake",
+        "cakes",
+        "the cake"
+      ],
+      "feedback": [
+        { "match": "key", "message": "Not yet: a key is かぎ *kagi*. Say ケーキ aloud: *kē-ki*." },
+        { "match": "cookie", "message": "Close in sound, but a cookie is クッキー *kukkī*. ケーキ *kēki* is a cake." }
+      ],
+      "solution": "**Cake.** The English long *a* of \"cake\" becomes ケー *kē*, with ー stretching the vowel, and the final *k*, which cannot end a Japanese beat, gains a vowel: キ *ki*."
+    },
+    {
+      "id": "ja-kata-camera",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Write *kamera* (camera) in katakana.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Three kana: *ka*, *me*, *ra*.",
+        "カ, メ, and ラ from the R row."
+      ],
+      "answers": [
+        "カメラ"
+      ],
+      "feedback": [
+        { "match": "かめら", "message": "Right sounds, but in hiragana. Loanwords are written in katakana: カメラ." },
+        { "match": "kamera", "message": "Right word, but this one asks for katakana: カ *ka* + メ *me* + ラ *ra*." }
+      ],
+      "solution": "**カメラ**: カ *ka*, メ *me*, ラ *ra*. English *camera* has no long vowel, so there is no ー, and its *r* becomes the Japanese R row."
+    },
+    {
+      "id": "ja-kata-coffee",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Write *kōhī* (coffee) in katakana.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Both vowels are long.",
+        "In katakana a long vowel is written with the bar ー: コー and ヒー."
+      ],
+      "answers": [
+        "コーヒー"
+      ],
+      "feedback": [
+        { "match": "コヒ", "message": "Almost: both vowels are long. Add ー after each: コーヒー." },
+        { "match": "コーヒ", "message": "Almost: the *ī* at the end is long too: コーヒー." },
+        { "match": "コヒー", "message": "Almost: the *ō* is long too: コーヒー." },
+        { "match": "こーひー", "message": "Right sounds, but in hiragana. Loanwords are written in katakana: コーヒー." },
+        { "match": "コウヒイ", "message": "Almost: katakana writes long vowels with the bar ー, not with an extra vowel: コーヒー." }
+      ],
+      "solution": "**コーヒー** *kōhī*: コ *ko* + ー, ヒ *hi* + ー. Four beats in all, because each ー takes a beat. Hiragana would lengthen a vowel with an extra kana; katakana uses the bar."
+    },
+    {
+      "id": "ja-kata-konbini",
+      "type": "choice",
+      "prompt": "What is a コンビニ *konbini*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is a word made in Japan from a longer English phrase, clipped to its first beats.",
+        "*Konbi…* is from *conven(ience)*, and you can buy a snack there at midnight."
+      ],
+      "options": [
+        { "id": "a", "label": "a convenience store", "correct": true, "feedback": "Yes: コンビニ is clipped from コンビニエンスストア, a convenience store." },
+        { "id": "b", "label": "a combination", "correct": false, "feedback": "Not yet: a combination is コンビネーション *konbinēshon*." },
+        { "id": "c", "label": "a personal computer", "correct": false, "feedback": "Not yet: that is パソコン *pasokon*, another clipped word." },
+        { "id": "d", "label": "a smartphone", "correct": false, "feedback": "Not yet: that is スマホ *sumaho*." }
+      ],
+      "solution": "**A convenience store.** Japanese often clips long loanwords to their first beats: コンビニエンスストア becomes コンビニ, パーソナルコンピューター becomes パソコン, and スマートフォン becomes スマホ."
+    },
+    {
+      "id": "ja-kata-light-right",
+      "type": "choice",
+      "prompt": "Why are English *light* and *right* both written ライト *raito* in Japanese?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Think about the sounds Japanese has.",
+        "The Japanese R row covers ground that English splits in two."
+      ],
+      "options": [
+        { "id": "a", "label": "Japanese has one sound where English has both *l* and *r*", "correct": true, "feedback": "Yes: both become the R row, so the two words sound the same, and context tells them apart." },
+        { "id": "b", "label": "Japanese always drops the *l* of English words", "correct": false, "feedback": "Not yet: the *l* is not dropped. It becomes the R row, as in ミルク *miruku* (milk)." },
+        { "id": "c", "label": "ライト is a spelling mistake that has become normal", "correct": false, "feedback": "Not yet: it is the regular result of how Japanese hears English sounds." }
+      ],
+      "solution": "**Japanese has one sound for both.** Loanwords are borrowed by their sound, and the Japanese R row, a light tap of the tongue, stands for both English *l* and *r*: ライト *raito* is \"light\" and \"right\", and レモン *remon* is \"lemon\"."
+    },
+    {
+      "id": "ja-kata-ti",
+      "type": "choice",
+      "prompt": "Which katakana spelling gives the foreign sound *ti*, as in the English word *party*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The old kana チ is *chi*, not *ti*.",
+        "Modern katakana adds a small vowel to テ *te*."
+      ],
+      "options": [
+        { "id": "a", "label": "ティ", "correct": true, "feedback": "Yes: テ with a small ィ gives *ti*: パーティー." },
+        { "id": "b", "label": "チ", "correct": false, "feedback": "Not yet: チ is *chi*, as in チーズ *chīzu* (cheese)." },
+        { "id": "c", "label": "テイ", "correct": false, "feedback": "Not yet: with a full-sized イ these are two beats, *te-i*." },
+        { "id": "d", "label": "タイ", "correct": false, "feedback": "Not yet: タイ is *tai*, as in ネクタイ *nekutai* (necktie)." }
+      ],
+      "solution": "**ティ** *ti*: テ *te* plus a small ィ. Modern katakana builds several sounds for foreign words this way: ディ *di*, ファ *fa*, フェ *fe*, ウェ *we*, シェ *she*, チェ *che*."
+    },
+    {
+      "id": "ja-kata-sore",
+      "type": "choice",
+      "prompt": "Your friend is holding a small box, and you want to ask what it is. Which word do you use for *that*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The box is near your friend, the listener.",
+        "*Ko-* is near the speaker, *so-* near the listener, *a-* away from both."
+      ],
+      "options": [
+        { "id": "a", "label": "それ *sore*", "correct": true, "feedback": "Yes: それはなんですか, \"what is that (near you)?\"" },
+        { "id": "b", "label": "これ *kore*", "correct": false, "feedback": "Not yet: これ is for something near you, the speaker. The box is in your friend's hands." },
+        { "id": "c", "label": "あれ *are*", "correct": false, "feedback": "Not yet: あれ is for something away from both of you." },
+        { "id": "d", "label": "どれ *dore*", "correct": false, "feedback": "Not yet: どれ asks \"which one?\"" }
+      ],
+      "solution": "**それ** *sore*: それはなんですか *Sore wa nan desu ka*. Your friend, holding the box, will answer with これ: これは…です. The pointing word depends on where the thing is for each speaker."
+    },
+    {
+      "id": "ja-kata-kono",
+      "type": "choice",
+      "prompt": "How do you say *this pen*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A noun follows, so you need the form that goes before nouns.",
+        "これ, それ, あれ stand alone; this set ends in の."
+      ],
+      "options": [
+        { "id": "a", "label": "このペン *kono pen*", "correct": true, "feedback": "Yes: この goes straight before a noun." },
+        { "id": "b", "label": "これペン *kore pen*", "correct": false, "feedback": "Not yet: これ stands alone (これはペンです). Before a noun, use この." },
+        { "id": "c", "label": "これのペン *kore no pen*", "correct": false, "feedback": "Not yet: これ cannot take の here. Before a noun, use この." },
+        { "id": "d", "label": "ここペン *koko pen*", "correct": false, "feedback": "Not yet: ここ means \"here\", a place." }
+      ],
+      "solution": "**このペン** *kono pen*. Before a noun: この, その, あの, どの. On their own: これ, それ, あれ, どれ. So *this is a pen* is これはペンです, and *this pen is mine* is このペンはわたしのです."
+    },
+    {
+      "id": "ja-kata-what-is-this",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Point at something in your hand and ask: *What is this?* Type kana or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"This\" (alone, near you) is これ *kore*.",
+        "\"What\" before です is なん *nan*; end with か."
+      ],
+      "answers": [
+        "これはなんですか",
+        "kore wa nan desu ka"
+      ],
+      "feedback": [
+        { "match": "これはなにですか", "message": "Almost: before です, \"what\" is なん: これはなんですか." },
+        { "match": "kore wa nani desu ka", "message": "Almost: before *desu*, \"what\" is *nan*: *kore wa nan desu ka*." },
+        { "match": "これはなんです", "message": "Almost: add か at the end to make it a question." },
+        { "match": "kore wa nan desu", "message": "Almost: add *ka* at the end to make it a question." },
+        { "match": "それはなんですか", "message": "A good question, but それ is for something near the listener. For something in your own hand, use これ." },
+        { "match": "sore wa nan desu ka", "message": "A good question, but *sore* is for something near the listener. For something in your own hand, use *kore*." }
+      ],
+      "solution": "**これはなんですか。** *Kore wa nan desu ka.* これ for a thing near you, は (said *wa*) for the topic, なん for \"what\" before です, and か for the question."
+    },
+    {
+      "id": "ja-kata-toilet",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "In a café, ask where the toilet is. \"Toilet\" is トイレ *toire*. Type kana or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Make トイレ the topic with は.",
+        "\"Where\" is どこ *doko*: …はどこですか."
+      ],
+      "answers": [
+        "トイレはどこですか",
+        "すみません、トイレはどこですか",
+        "すみませんトイレはどこですか",
+        "すみません,トイレはどこですか",
+        "すみません, トイレはどこですか",
+        "toire wa doko desu ka",
+        "sumimasen, toire wa doko desu ka",
+        "sumimasen toire wa doko desu ka"
+      ],
+      "feedback": [
+        { "match": "トイレはどれですか", "message": "Almost: どれ asks \"which one\". For a place, ask どこ: トイレはどこですか." },
+        { "match": "toire wa dore desu ka", "message": "Almost: *dore* asks \"which one\". For a place, ask *doko*: *toire wa doko desu ka*." },
+        { "match": "トイレわどこですか", "message": "Almost: the particle is said *wa* but written は: トイレはどこですか." }
+      ],
+      "solution": "**トイレはどこですか。** *Toire wa doko desu ka.* Starting with すみません *sumimasen* (excuse me) makes it even more polite. The answer may be ここです, そこです or, most often, あそこです, \"over there\"."
+    },
+    {
+      "id": "ja-kata-mine",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Someone holds up an umbrella and asks: これはだれのかさですか (Whose umbrella is this?). It is yours. Answer: *It's mine.* Type kana or romaji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"My umbrella\" is わたしのかさ.",
+        "When the noun is clear, の can stand without it."
+      ],
+      "answers": [
+        "わたしのです",
+        "わたしのかさです",
+        "それはわたしのです",
+        "それはわたしのかさです",
+        "はい、わたしのです",
+        "はいわたしのです",
+        "はい,わたしのです",
+        "はい, わたしのです",
+        "watashi no desu",
+        "watashi no kasa desu",
+        "sore wa watashi no desu",
+        "sore wa watashi no kasa desu",
+        "hai, watashi no desu",
+        "hai watashi no desu"
+      ],
+      "feedback": [
+        { "match": "これはわたしのです", "message": "Almost: the umbrella is in the other person's hand, so for you it is それ: それはわたしのです, or simply わたしのです." },
+        { "match": "kore wa watashi no desu", "message": "Almost: the umbrella is in the other person's hand, so for you it is *sore*: *sore wa watashi no desu*, or simply *watashi no desu*." },
+        { "match": "わたしです", "message": "Almost: わたしです means \"it's me\". Add の for \"mine\": わたしのです." },
+        { "match": "watashi desu", "message": "Almost: *watashi desu* means \"it's me\". Add *no* for \"mine\": *watashi no desu*." }
+      ],
+      "solution": "**わたしのです。** *Watashi no desu.* \"It's mine\": the noun かさ is clear, so の stands without it. わたしのかさです says the same at full length. If you add the pointing word, it is それ, because the umbrella is near the other person."
+    }
+  ]
+}

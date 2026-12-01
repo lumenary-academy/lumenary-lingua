@@ -1,0 +1,366 @@
+{
+  "lesson": "first-kanji-and-numbers",
+  "exercises": [
+    {
+      "id": "ja-num-five",
+      "type": "choice",
+      "prompt": "Which kanji is *five*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is read ご *go*.",
+        "It has four strokes: a bar on top, a longer bar at the bottom, and a frame between them."
+      ],
+      "options": [
+        { "id": "a", "label": "五", "correct": true, "feedback": "Yes: 五 (ご, *go*) is five." },
+        { "id": "b", "label": "四", "correct": false, "feedback": "Not yet: 四 (よん or し) is four; it is drawn as a box." },
+        { "id": "c", "label": "六", "correct": false, "feedback": "Not yet: 六 (ろく, *roku*) is six." },
+        { "id": "d", "label": "九", "correct": false, "feedback": "Not yet: 九 (きゅう or く) is nine." }
+      ],
+      "solution": "**五** (ご, *go*) is five. Only one, two and three show their number as strokes (一, 二, 三); from four on, each number has a shape of its own: 四 五 六 七 八 九 十."
+    },
+    {
+      "id": "ja-num-800",
+      "type": "choice",
+      "prompt": "How is 八百 (800) read?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "はち shrinks before ひゃく.",
+        "The shrunken はち becomes a small っ, and ひ becomes ぴ."
+      ],
+      "options": [
+        { "id": "a", "label": "はっぴゃく *happyaku*", "correct": true, "feedback": "Yes: はち + ひゃく becomes はっぴゃく." },
+        { "id": "b", "label": "はちひゃく *hachihyaku*", "correct": false, "feedback": "Not yet: the two sounds blend. はち shrinks to はっ, and ひゃく becomes ぴゃく." },
+        { "id": "c", "label": "はちびゃく *hachibyaku*", "correct": false, "feedback": "Not yet: びゃく comes after さん (さんびゃく). After はち it is はっぴゃく." },
+        { "id": "d", "label": "はっせん *hassen*", "correct": false, "feedback": "Not yet: はっせん is 八千, 8,000." }
+      ],
+      "solution": "**はっぴゃく** *happyaku*. Three hundreds change their sound: 三百 さんびゃく, 六百 ろっぴゃく and 八百 はっぴゃく. The thousands do something similar: 三千 さんぜん and 八千 はっせん."
+    },
+    {
+      "id": "ja-num-600",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "How do you say 600? Type kanji, kana or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Six is ろく, a hundred ひゃく.",
+        "ろく shrinks to a small っ, and ひゃく becomes ぴゃく."
+      ],
+      "answers": [
+        "六百",
+        "ろっぴゃく",
+        "600",
+        "roppyaku"
+      ],
+      "feedback": [
+        { "match": "ろくひゃく", "message": "Almost: the sounds blend. ろく + ひゃく becomes ろっぴゃく." },
+        { "match": "rokuhyaku", "message": "Almost: the sounds blend. *roku* + *hyaku* becomes *roppyaku*." },
+        { "match": "ろっひゃく", "message": "Almost: after the small っ, ひ becomes ぴ: ろっぴゃく." }
+      ],
+      "solution": "**六百** (ろっぴゃく, *roppyaku*). ろく shrinks to ろっ before ひゃく, and ひ becomes ぴ. The same happens with 八百 はっぴゃく; 三百 instead becomes さんびゃく."
+    },
+    {
+      "id": "ja-num-3000",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "How do you say 3,000? Type kanji, kana or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A thousand is せん.",
+        "After さん, the next sound gains its dots."
+      ],
+      "answers": [
+        "三千",
+        "さんぜん",
+        "3000",
+        "sanzen"
+      ],
+      "feedback": [
+        { "match": "さんせん", "message": "Almost: after さん, せ gains its dots: さんぜん." },
+        { "match": "sansen", "message": "Almost: after *san*, the *s* becomes *z*: *sanzen*." }
+      ],
+      "solution": "**三千** (さんぜん, *sanzen*). After さん, せん becomes ぜん, just as ひゃく becomes びゃく in 三百 さんびゃく. 8,000 also changes: 八千 はっせん."
+    },
+    {
+      "id": "ja-num-man",
+      "type": "choice",
+      "prompt": "How do you say 10,000 in Japanese?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Japanese has its own word for ten thousand.",
+        "Unlike 百 and 千, it always takes a number before it."
+      ],
+      "options": [
+        { "id": "a", "label": "いちまん *ichiman*", "correct": true, "feedback": "Yes: 一万, one ten-thousand." },
+        { "id": "b", "label": "じゅうせん *jūsen*", "correct": false, "feedback": "Not yet: Japanese does not say \"ten thousands\". It has a word for 10,000: 万." },
+        { "id": "c", "label": "まん *man*", "correct": false, "feedback": "Almost: 万 needs いち before it: いちまん." },
+        { "id": "d", "label": "せんせん *sensen*", "correct": false, "feedback": "Not yet: Japanese has a word of its own for 10,000: 万." }
+      ],
+      "solution": "**いちまん** (一万, *ichiman*). Japanese groups big numbers by ten thousands: 十万 じゅうまん is 100,000, and 百万 ひゃくまん is a million. Unlike 百 and 千, 万 never stands alone: always いちまん."
+    },
+    {
+      "id": "ja-num-how-much",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "In a shop, point at something near you and ask: *How much is this?* Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"How much\" is いくら *ikura*.",
+        "これは … ですか."
+      ],
+      "answers": [
+        "これはいくらですか",
+        "これ、いくらですか",
+        "これいくらですか",
+        "これ,いくらですか",
+        "これ, いくらですか",
+        "すみません、これはいくらですか",
+        "すみませんこれはいくらですか",
+        "すみません,これはいくらですか",
+        "すみません, これはいくらですか",
+        "kore wa ikura desu ka",
+        "kore, ikura desu ka",
+        "kore ikura desu ka",
+        "sumimasen, kore wa ikura desu ka",
+        "sumimasen kore wa ikura desu ka"
+      ],
+      "feedback": [
+        { "match": "これはなんですか", "message": "Not yet: that asks \"what is this?\". For the price, use いくら: これはいくらですか." },
+        { "match": "kore wa nan desu ka", "message": "Not yet: that asks \"what is this?\". For the price, use *ikura*: *kore wa ikura desu ka*." },
+        { "match": "それはいくらですか", "message": "A good question, but それ is for something near the listener. For something near you, use これ." },
+        { "match": "sore wa ikura desu ka", "message": "A good question, but *sore* is for something near the listener. For something near you, use *kore*." }
+      ],
+      "solution": "**これはいくらですか。** *Kore wa ikura desu ka.* In a shop you will also hear the shorter これ、いくらですか. The answer comes as a number + 円: 三百円です (さんびゃくえんです)."
+    },
+    {
+      "id": "ja-num-450-yen",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "A price tag says 450円. Say the price. Type kanji, kana or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Four hundred is よんひゃく, fifty ごじゅう.",
+        "円 is read えん, after the number."
+      ],
+      "answers": [
+        "四百五十円",
+        "よんひゃくごじゅうえん",
+        "四百五十円です",
+        "よんひゃくごじゅうえんです",
+        "450円",
+        "450えん",
+        "450円です",
+        "yonhyaku gojū en",
+        "yonhyaku gojû en",
+        "yonhyaku gojuu en",
+        "yonhyaku gojūen",
+        "yonhyaku gojûen",
+        "yonhyaku gojuuen",
+        "yonhyaku gojū en desu",
+        "yonhyaku gojû en desu",
+        "yonhyaku gojuu en desu",
+        "yonhyaku gojūen desu",
+        "yonhyaku gojûen desu",
+        "yonhyaku gojuuen desu"
+      ],
+      "feedback": [
+        { "match": "しひゃくごじゅうえん", "message": "Almost: in numbers, four is よん: よんひゃくごじゅうえん." },
+        { "match": "shihyaku gojū en", "message": "Almost: in numbers, four is *yon*: *yonhyaku gojū en*." },
+        { "match": "shihyaku gojû en", "message": "Almost: in numbers, four is *yon*: *yonhyaku gojū en*." },
+        { "match": "shihyaku gojuu en", "message": "Almost: in numbers, four is *yon*: *yonhyaku gojū en*." },
+        { "match": "よんびゃくごじゅうえん", "message": "Almost: only さん makes ひゃく into びゃく. 400 is よんひゃく." },
+        { "match": "yonbyaku gojū en", "message": "Almost: only *san* makes *hyaku* into *byaku*. 400 is *yonhyaku*." },
+        { "match": "yonbyaku gojû en", "message": "Almost: only *san* makes *hyaku* into *byaku*. 400 is *yonhyaku*." },
+        { "match": "yonbyaku gojuu en", "message": "Almost: only *san* makes *hyaku* into *byaku*. 400 is *yonhyaku*." }
+      ],
+      "solution": "**四百五十円** (よんひゃくごじゅうえん, *yonhyaku gojū en*). Build it like a sum: 四百 400 + 五十 50, then 円. Four is よん here, not し, and よんひゃく keeps its plain ひ."
+    },
+    {
+      "id": "ja-num-yoji",
+      "type": "choice",
+      "prompt": "How is 四時 (four o'clock) read?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is one of the hours with a reading of its own.",
+        "It uses neither よん nor し in full."
+      ],
+      "options": [
+        { "id": "a", "label": "よじ *yoji*", "correct": true, "feedback": "Yes: four o'clock is よじ." },
+        { "id": "b", "label": "よんじ *yonji*", "correct": false, "feedback": "Not yet: with 時, four is short: よじ." },
+        { "id": "c", "label": "しじ *shiji*", "correct": false, "feedback": "Not yet: し is avoided here; four o'clock is よじ." },
+        { "id": "d", "label": "よっじ *yojji*", "correct": false, "feedback": "Not yet: there is no small っ in it: よじ." }
+      ],
+      "solution": "**よじ** *yoji*. Three hours need care: 四時 よじ, 七時 しちじ and 九時 くじ. The others are regular: いちじ, にじ, さんじ, ごじ, ろくじ, はちじ, じゅうじ."
+    },
+    {
+      "id": "ja-num-ippun",
+      "type": "choice",
+      "prompt": "How is 一分 (one minute) read?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "After 1, 3, 4, 6, 8 and 10, 分 is read with *p*.",
+        "いち shrinks to a small っ."
+      ],
+      "options": [
+        { "id": "a", "label": "いっぷん *ippun*", "correct": true, "feedback": "Yes: いち + ふん becomes いっぷん." },
+        { "id": "b", "label": "いちふん *ichifun*", "correct": false, "feedback": "Not yet: the sounds blend. いち shrinks to いっ, and ふん becomes ぷん." },
+        { "id": "c", "label": "いちぷん *ichipun*", "correct": false, "feedback": "Almost: ふん does become ぷん, but いち shrinks too: いっぷん." },
+        { "id": "d", "label": "ひとふん *hitofun*", "correct": false, "feedback": "Not yet: minutes are counted with the Chinese-derived numbers: いっぷん." }
+      ],
+      "solution": "**いっぷん** *ippun*. 分 is read ぷん after 1, 3, 4, 6, 8 and 10 (いっぷん, さんぷん, よんぷん, ろっぷん, はっぷん, じゅっぷん) and ふん after 2, 5, 7 and 9 (にふん, ごふん, ななふん, きゅうふん)."
+    },
+    {
+      "id": "ja-num-what-time",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Ask a stranger what time it is now. Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Now\" is 今 (いま), \"what time\" 何時 (なんじ).",
+        "End with ですか."
+      ],
+      "answers": [
+        "今何時ですか",
+        "いまなんじですか",
+        "今なんじですか",
+        "いま何時ですか",
+        "今、何時ですか",
+        "今,何時ですか",
+        "今, 何時ですか",
+        "いま、なんじですか",
+        "いま,なんじですか",
+        "いま, なんじですか",
+        "今、なんじですか",
+        "今,なんじですか",
+        "今, なんじですか",
+        "いま、何時ですか",
+        "いま,何時ですか",
+        "いま, 何時ですか",
+        "すみません、今何時ですか",
+        "すみません今何時ですか",
+        "すみません,今何時ですか",
+        "すみません, 今何時ですか",
+        "すみません、いまなんじですか",
+        "すみませんいまなんじですか",
+        "すみません,いまなんじですか",
+        "すみません, いまなんじですか",
+        "すみません、今なんじですか",
+        "すみません今なんじですか",
+        "すみません,今なんじですか",
+        "すみません, 今なんじですか",
+        "すみません、いま何時ですか",
+        "すみませんいま何時ですか",
+        "すみません,いま何時ですか",
+        "すみません, いま何時ですか",
+        "何時ですか",
+        "なんじですか",
+        "ima nanji desu ka",
+        "ima, nanji desu ka",
+        "sumimasen, ima nanji desu ka",
+        "sumimasen ima nanji desu ka",
+        "nanji desu ka"
+      ],
+      "feedback": [
+        { "match": "いまなにじですか", "message": "Almost: before 時, 何 is read なん: 何時 (なんじ)." },
+        { "match": "ima nani ji desu ka", "message": "Almost: before *ji*, \"what\" is *nan*: *nanji*." },
+        { "match": "今何時", "message": "Almost: add ですか to make a polite question." },
+        { "match": "いまなんじ", "message": "Almost: add ですか to make a polite question." },
+        { "match": "今なんじ", "message": "Almost: add ですか to make a polite question." },
+        { "match": "いま何時", "message": "Almost: add ですか to make a polite question." }
+      ],
+      "solution": "**今何時ですか。** (いまなんじですか, *Ima nanji desu ka.*) Begin with すみません to a stranger. 何 is なん before 時, so \"what time\" is 何時 なんじ."
+    },
+    {
+      "id": "ja-num-half-seven",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Someone asks you the time. Answer: *It's half past seven.* Type kana, kanji or romaji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Seven o'clock is 七時 (しちじ).",
+        "\"Half past\" is 半 (はん), right after the hour."
+      ],
+      "answers": [
+        "七時半です",
+        "しちじはんです",
+        "七時はんです",
+        "しちじ半です",
+        "ななじはんです",
+        "ななじ半です",
+        "七時半",
+        "しちじはん",
+        "七時はん",
+        "しちじ半",
+        "ごご七時半です",
+        "ごごしちじはんです",
+        "ごご七時はんです",
+        "ごごしちじ半です",
+        "七時三十分です",
+        "しちじさんじゅっぷんです",
+        "七時さんじゅっぷんです",
+        "しちじ三十分です",
+        "しちじさんじっぷんです",
+        "七時さんじっぷんです",
+        "shichiji han desu",
+        "nanaji han desu",
+        "shichiji han",
+        "gogo shichiji han desu",
+        "shichiji sanjuppun desu",
+        "shichiji sanjippun desu"
+      ],
+      "feedback": [
+        { "match": "半七時です", "message": "Almost: 半 comes after the hour: 七時半です." },
+        { "match": "はんしちじです", "message": "Almost: 半 comes after the hour: 七時半です." },
+        { "match": "半しちじです", "message": "Almost: 半 comes after the hour: 七時半です." },
+        { "match": "はん七時です", "message": "Almost: 半 comes after the hour: 七時半です." }
+      ],
+      "solution": "**七時半です。** (しちじはんです, *Shichiji han desu.*) 半 comes after the hour; 七時三十分です (しちじさんじゅっぷんです), \"seven thirty\", is right too. Seven o'clock is usually しちじ, but you will also hear ななじ, which cannot be confused with いちじ (one o'clock)."
+    },
+    {
+      "id": "ja-num-april",
+      "type": "choice",
+      "prompt": "How do you say *April* (四月)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Months are a number + 月 (がつ).",
+        "Three months use the older readings of 4, 7 and 9."
+      ],
+      "options": [
+        { "id": "a", "label": "しがつ *shigatsu*", "correct": true, "feedback": "Yes: April is しがつ, with the older reading of four." },
+        { "id": "b", "label": "よんがつ *yongatsu*", "correct": false, "feedback": "Not yet: よん is the usual four, but the month uses し: しがつ." },
+        { "id": "c", "label": "よがつ *yogatsu*", "correct": false, "feedback": "Not yet: よ is the four of よじ (four o'clock). April is しがつ." },
+        { "id": "d", "label": "しげつ *shigetsu*", "correct": false, "feedback": "Not yet: the names of the months use the reading がつ: しがつ." }
+      ],
+      "solution": "**しがつ** *shigatsu*. Months are number + 月 (がつ), and three use the older readings: 四月 しがつ, 七月 しちがつ and 九月 くがつ."
+    },
+    {
+      "id": "ja-num-tsuitachi",
+      "type": "choice",
+      "prompt": "A letter is dated 五月一日. How is the date read?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The first ten days of a month have native readings.",
+        "The first day has a name of its own, from an old word for the new moon."
+      ],
+      "options": [
+        { "id": "a", "label": "ごがつついたち *gogatsu tsuitachi*", "correct": true, "feedback": "Yes: the first of the month is ついたち, so this is 1 May." },
+        { "id": "b", "label": "ごがついちにち *gogatsu ichinichi*", "correct": false, "feedback": "Not yet: いちにち means \"one (whole) day\". As a date, 一日 is ついたち." },
+        { "id": "c", "label": "ごがつひとひ *gogatsu hitohi*", "correct": false, "feedback": "Not yet: the first day of a month is ついたち." },
+        { "id": "d", "label": "ごがついつか *gogatsu itsuka*", "correct": false, "feedback": "Not yet: いつか is the fifth day of a month, 五日. The first is ついたち." }
+      ],
+      "solution": "**ごがつついたち** *gogatsu tsuitachi*, 1 May. The first ten days are ついたち, ふつか, みっか, よっか, いつか, むいか, なのか, ようか, ここのか, とおか; then 十一日 じゅういちにち, with 十四日 じゅうよっか, 二十日 はつか and 二十四日 にじゅうよっか as the exceptions."
+    }
+  ]
+}
