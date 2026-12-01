@@ -76,7 +76,7 @@ Nearly all the code is shared with the other Lumenary sites through [@lumenary/c
 
 - **Design and chrome**: `@lumenary/core/styles.css`, `/katex` and `/fonts` in the layout; `SiteHeader` (wordmark "Lumenary Lingua", Courses, About, language menu, theme switch) and `SiteFooter` from `/site`.
 - **Languages**: the locales, their metadata and the shared interface strings from `/i18n`; Lingua is served in eleven of them (`src/lib/locales.ts`, passed to `createI18n({ served })` and to the routing), and `src/lib/site.ts` lays Lingua's own strings over the shared ones with `createI18n`.
-- **Courses**: `createCourseLoader` reads `content/lingua`; `CourseOverview` and `CourseLessonPage` render a course and its lessons with the shared lesson components, `<Say>` and the exercise engine (`cats: false`: Lingua has no cat guides).
+- **Courses**: `createCourseLoader` reads `content/lingua`; `CourseOverview` and `CourseLessonPage` render a course and its lessons with the shared lesson components, `<Say>` and the exercise engine (`cats: false`: Lingua has no cat guides; `modes: false`: no human, formal or computational badges, which mean nothing in a language course).
 - **Routing**: `createRouting` maps each course to its teaching locale; the layout passes the same description to the header's language menu.
 - **Progress and achievements**: `ProgressSettings`, `AchievementList` and `AchievementNotice` from `/achievements`, with Lingua's own list (`src/lib/achievements.ts`) and catalogue (`achievementCatalogue` from `/achievements/catalogue`). The course pages record lessons opened and exercises solved.
 
@@ -116,7 +116,7 @@ Every non-English interface string is an unreviewed machine draft. Most come fro
 - `lingua.sameOwner.title`, `lingua.sameOwner.disclosure`, `lingua.sameOwner.prep`, `lingua.sameOwner.games`, `lingua.sameOwner.tax`, `lingua.sameOwner.footer` ("Lumenary Academy" stays untranslated, and so do the project names, which are not in the catalogues: "Lumenary Prep", "Peace Cat Games", "Gideon Tax"; keep Prep's price, "$50", as it is)
 - `nav.progress`, `nav.short.progress`, `achievements.titles.*`, `achievements.descriptions.*` (added on 1 December 2026, with the achievements)
 - `lingua.privacy`, the footer's link to the privacy page (added on 1 December 2026; the page itself is in English only)
-- in @lumenary/core: `footer.openSource`, `footer.sourceCode`, `footer.codeLicence`, `footer.contentLicence`; `achievements.*` (added in 0.2.0); `progress.*` (copied in 0.2.0 from Lumenary Scientia's own unreviewed drafts)
+- in @lumenary/core: `footer.openSource`, `footer.sourceCode`, `footer.codeLicence`, `footer.contentLicence`; `achievements.*` (added in 0.2.0); `progress.*` (copied in 0.2.0 from Lumenary Scientia's own unreviewed drafts); `blocks.reflectionNoteLesson` (added in 0.3.1: the note inside an optional reflection, "not part of the lesson" where Lumenary Math's said "not part of the mathematics")
 
 **French, Portuguese, Bengali, Russian and Indonesian** (added on 1 December 2026, with @lumenary/core 0.3.0): every string in `src/i18n/messages/{fr,pt,bn,ru,id}.json`, and every shared string in @lumenary/core's catalogues for the same five, is a new machine draft that no one has reviewed. So is @lumenary/core's `language.draftNote` (the language menu's note) in every locale. The catalogues have no plural syntax, so each string with a number is built to read correctly for any number. Please check these first:
 

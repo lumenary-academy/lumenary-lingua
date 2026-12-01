@@ -91,6 +91,17 @@ jobs:
           name: mobile-www
           path: mobile/www
       - run: npx cap sync ios
+      # GitHub's release downloads of Capacitor's xcframeworks fail now and then on macOS runners
+      # ("failed downloading … Capacitor.xcframework.zip"); retry the package resolution before building.
+      - name: Resolve Swift packages (with retries)
+        run: |
+          for i in 1 2 3 4; do
+            xcodebuild -project ios/App/App.xcodeproj -scheme App -resolvePackageDependencies \
+              -derivedDataPath ios/DerivedData && exit 0
+            echo "::warning::Swift package resolution failed (attempt $i); retrying"
+            sleep $((i * 20))
+          done
+          exit 1
       - name: Build (unsigned, for the simulator)
         run: |
           xcodebuild -version
