@@ -1,0 +1,377 @@
+{
+  "lesson": "comparing-things",
+  "exercises": [
+    {
+      "id": "ce-compare-metro-cheaper",
+      "type": "choice",
+      "prompt": "Which sentence means **The metro is cheaper than a taxi**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The pattern is A 比 B + describing word.",
+        "A 比 sentence has no 很."
+      ],
+      "options": [
+        { "id": "a", "label": "地铁比出租车便宜。", "correct": true, "feedback": "Yes: A 比 B + describing word." },
+        { "id": "b", "label": "地铁比出租车很便宜。", "correct": false, "feedback": "Not yet: a 比 sentence takes no 很." },
+        { "id": "c", "label": "出租车比地铁便宜。", "correct": false, "feedback": "Not yet: this says the taxi is cheaper. The cheaper thing comes first." },
+        { "id": "d", "label": "地铁便宜比出租车。", "correct": false, "feedback": "Not yet: 比 + B comes before the describing word." }
+      ],
+      "solution": "**地铁比出租车便宜。** *Dìtiě bǐ chūzūchē piányi.* A 比 B + describing word, with no 很. To say \"much cheaper\", add 多了 or 得多 at the end."
+    },
+    {
+      "id": "ce-compare-three-years",
+      "type": "choice",
+      "prompt": "Which sentence means **She is three years older than me**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With people's ages, \"older\" is 大.",
+        "The exact amount goes after the describing word."
+      ],
+      "options": [
+        { "id": "a", "label": "她比我大三岁。", "correct": true, "feedback": "Yes: A 比 B + 大 + amount." },
+        { "id": "b", "label": "她比我三岁大。", "correct": false, "feedback": "Not yet: the amount comes after 大, not before it." },
+        { "id": "c", "label": "她三岁比我大。", "correct": false, "feedback": "Not yet: this reads as \"she, aged three, is older than me\"." },
+        { "id": "d", "label": "她比我很大三岁。", "correct": false, "feedback": "Not yet: no 很 in a 比 sentence." }
+      ],
+      "solution": "**她比我大三岁。** *Tā bǐ wǒ dà sān suì.* The amount follows the describing word: 大三岁, 贵十块, 高五厘米. With people, 大 and 小 compare ages."
+    },
+    {
+      "id": "ce-compare-not-as-fast",
+      "type": "choice",
+      "prompt": "Which sentence means **The bus isn't as fast as the metro**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Not as … as\" uses 没有.",
+        "A 没有 B (那么) + describing word."
+      ],
+      "options": [
+        { "id": "a", "label": "公交车没有地铁那么快。", "correct": true, "feedback": "Yes: A 没有 B 那么 + describing word." },
+        { "id": "b", "label": "公交车比地铁不快。", "correct": false, "feedback": "Not yet: 不 can't go inside a 比 sentence like this. Use 没有." },
+        { "id": "c", "label": "公交车没有比地铁快。", "correct": false, "feedback": "Not yet: drop 比: 公交车没有地铁快." },
+        { "id": "d", "label": "公交车不是地铁快。", "correct": false, "feedback": "Not yet: 是 doesn't belong here." }
+      ],
+      "solution": "**公交车没有地铁那么快。** *Gōngjiāochē méiyǒu dìtiě nàme kuài.* 没有 is the usual negative of a comparison. 那么 (so) is optional."
+    },
+    {
+      "id": "ce-compare-younger",
+      "type": "choice",
+      "prompt": "Your friend says 我比他小。(*Wǒ bǐ tā xiǎo.*) What does she mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "小 means small, but with people…",
+        "大 and 小 compare ages."
+      ],
+      "options": [
+        { "id": "a", "label": "I'm younger than him.", "correct": true, "feedback": "Yes: with people, 小 is about age." },
+        { "id": "b", "label": "I'm shorter than him.", "correct": false, "feedback": "Not usually: height is 矮 *ǎi*. 小 with people means younger." },
+        { "id": "c", "label": "I'm older than him.", "correct": false, "feedback": "Not yet: older would be 大." }
+      ],
+      "solution": "**I'm younger than him.** With people, 大 (big) and 小 (small) compare ages: 我比他大两岁 = I'm two years older than him. Height is 高 (tall) and 矮 (short)."
+    },
+    {
+      "id": "ce-compare-same-phone",
+      "type": "choice",
+      "prompt": "Which sentence means **My phone is the same as yours**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"The same\" is 一样.",
+        "A 跟 B 一样."
+      ],
+      "options": [
+        { "id": "a", "label": "我的手机跟你的一样。", "correct": true, "feedback": "Yes: A 跟 B 一样." },
+        { "id": "b", "label": "我的手机一样你的。", "correct": false, "feedback": "Not yet: you need 跟 (or 和) before B: 跟你的一样." },
+        { "id": "c", "label": "我的手机比你的一样。", "correct": false, "feedback": "Not yet: 比 is for differences. For sameness, use 跟…一样." }
+      ],
+      "solution": "**我的手机跟你的一样。** *Wǒ de shǒujī gēn nǐ de yíyàng.* 你的 (yours) stands for 你的手机. Add a describing word to say in what way: 跟你的一样新 (as new as yours)."
+    },
+    {
+      "id": "ce-compare-colder-colder",
+      "type": "choice",
+      "prompt": "Which sentence means **It's getting colder and colder**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"More and more\" is one fixed expression.",
+        "越来越 + describing word, often with 了 at the end."
+      ],
+      "options": [
+        { "id": "a", "label": "天气越来越冷了。", "correct": true, "feedback": "Yes: 越来越 + 冷 + 了 for the change." },
+        { "id": "b", "label": "天气冷越来越了。", "correct": false, "feedback": "Not yet: 越来越 goes before the describing word." },
+        { "id": "c", "label": "天气更冷更冷。", "correct": false, "feedback": "Not yet: Chinese doesn't repeat 更. Use 越来越." },
+        { "id": "d", "label": "天气比冷了。", "correct": false, "feedback": "Not yet: 比 needs two things to compare." }
+      ],
+      "solution": "**天气越来越冷了。** *Tiānqì yuèláiyuè lěng le.* 越来越 + describing word describes a steady change; the final 了 marks it as a new situation."
+    },
+    {
+      "id": "ce-compare-like-best",
+      "type": "choice",
+      "prompt": "Which sentence means **I like summer best**? (夏天 *xiàtiān* = summer)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"Most, best\" is 最.",
+        "最 goes right before the verb or describing word."
+      ],
+      "options": [
+        { "id": "a", "label": "我最喜欢夏天。", "correct": true, "feedback": "Yes: 最 before the verb 喜欢." },
+        { "id": "b", "label": "我喜欢夏天最。", "correct": false, "feedback": "Not yet: 最 can't go at the end; put it before 喜欢." },
+        { "id": "c", "label": "最我喜欢夏天。", "correct": false, "feedback": "Not yet: 最 goes after the subject, before the verb." }
+      ],
+      "solution": "**我最喜欢夏天。** *Wǒ zuì xǐhuan xiàtiān.* 最 always comes right before the verb or describing word it strengthens: 最好, 最贵, 最喜欢."
+    },
+    {
+      "id": "ce-compare-colder-today",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Say: **Today is colder than yesterday.** Type characters or pinyin.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Today = 今天, yesterday = 昨天, cold = 冷.",
+        "A 比 B + describing word, without 很."
+      ],
+      "answers": [
+        "今天比昨天冷",
+        "今天比昨天冷。",
+        "今天比昨天冷？",
+        "今天比昨天冷！",
+        "jīntiān bǐ zuótiān lěng",
+        "jīn tiān bǐ zuó tiān lěng",
+        "jin1tian1 bi3 zuo2tian1 leng3",
+        "jin1 tian1 bi3 zuo2 tian1 leng3",
+        "今天比昨天更冷",
+        "今天比昨天更冷。",
+        "今天比昨天更冷？",
+        "今天比昨天更冷！",
+        "jīntiān bǐ zuótiān gèng lěng",
+        "jīn tiān bǐ zuó tiān gèng lěng",
+        "jin1tian1 bi3 zuo2tian1 geng4 leng3",
+        "jin1 tian1 bi3 zuo2 tian1 geng4 leng3",
+        "今天比昨天还冷",
+        "今天比昨天还冷。",
+        "今天比昨天还冷？",
+        "今天比昨天还冷！",
+        "jīntiān bǐ zuótiān hái lěng",
+        "jīn tiān bǐ zuó tiān hái lěng",
+        "jin1tian1 bi3 zuo2tian1 hai2 leng3",
+        "jin1 tian1 bi3 zuo2 tian1 hai2 leng3"
+      ],
+      "feedback": [
+        { "match": "今天比昨天很冷", "message": "Almost: no 很 in a 比 sentence. Just 今天比昨天冷 (or 更冷, \"even colder\")." },
+        { "match": "今天比昨天很冷。", "message": "Almost: no 很 in a 比 sentence. Just 今天比昨天冷 (or 更冷, \"even colder\")." },
+        { "match": "今天比昨天很冷？", "message": "Almost: no 很 in a 比 sentence. Just 今天比昨天冷 (or 更冷, \"even colder\")." },
+        { "match": "今天比昨天很冷！", "message": "Almost: no 很 in a 比 sentence. Just 今天比昨天冷 (or 更冷, \"even colder\")." },
+        { "match": "昨天比今天冷", "message": "Almost: that says yesterday was colder. The colder day comes first: 今天比昨天冷." },
+        { "match": "昨天比今天冷。", "message": "Almost: that says yesterday was colder. The colder day comes first: 今天比昨天冷." },
+        { "match": "昨天比今天冷？", "message": "Almost: that says yesterday was colder. The colder day comes first: 今天比昨天冷." },
+        { "match": "昨天比今天冷！", "message": "Almost: that says yesterday was colder. The colder day comes first: 今天比昨天冷." }
+      ],
+      "solution": "**今天比昨天冷。** *Jīntiān bǐ zuótiān lěng.* If yesterday was already cold, 今天比昨天更冷 (or 还冷) says \"even colder\"."
+    },
+    {
+      "id": "ce-compare-bit-more",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "In a shop, say: **This one is a bit more expensive than that one.** Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This one = 这个 *zhège*; that one = 那个 *nàge*; expensive = 贵.",
+        "\"A bit\" goes after the describing word: 贵一点儿."
+      ],
+      "answers": [
+        "这个比那个贵一点儿",
+        "这个比那个贵一点儿。",
+        "这个比那个贵一点儿？",
+        "这个比那个贵一点儿！",
+        "zhège bǐ nàge guì yìdiǎnr",
+        "zhè ge bǐ nà ge guì yì diǎnr",
+        "zhe4ge bi3 na4ge gui4 yi4dian3r",
+        "zhe4ge bi3 na4ge gui4 yi4dianr3",
+        "zhe4 ge bi3 na4 ge gui4 yi4 dian3r",
+        "zhe4 ge bi3 na4 ge gui4 yi4 dianr3",
+        "zhe4ge5 bi3 na4ge5 gui4 yi4dian3r",
+        "zhe4ge5 bi3 na4ge5 gui4 yi4dianr3",
+        "zhe4 ge5 bi3 na4 ge5 gui4 yi4 dian3r",
+        "zhe4 ge5 bi3 na4 ge5 gui4 yi4 dianr3",
+        "zhège bǐ nàge guì yīdiǎnr",
+        "zhè ge bǐ nà ge guì yī diǎnr",
+        "zhe4ge bi3 na4ge gui4 yi1dian3r",
+        "zhe4ge bi3 na4ge gui4 yi1dianr3",
+        "zhe4 ge bi3 na4 ge gui4 yi1 dian3r",
+        "zhe4 ge bi3 na4 ge gui4 yi1 dianr3",
+        "zhe4ge5 bi3 na4ge5 gui4 yi1dian3r",
+        "zhe4ge5 bi3 na4ge5 gui4 yi1dianr3",
+        "zhe4 ge5 bi3 na4 ge5 gui4 yi1 dian3r",
+        "zhe4 ge5 bi3 na4 ge5 gui4 yi1 dianr3",
+        "这个比那个贵一点",
+        "这个比那个贵一点。",
+        "这个比那个贵一点？",
+        "这个比那个贵一点！",
+        "zhège bǐ nàge guì yìdiǎn",
+        "zhè ge bǐ nà ge guì yì diǎn",
+        "zhe4ge bi3 na4ge gui4 yi4dian3",
+        "zhe4 ge bi3 na4 ge gui4 yi4 dian3",
+        "zhe4ge5 bi3 na4ge5 gui4 yi4dian3",
+        "zhe4 ge5 bi3 na4 ge5 gui4 yi4 dian3",
+        "zhège bǐ nàge guì yīdiǎn",
+        "zhè ge bǐ nà ge guì yī diǎn",
+        "zhe4ge bi3 na4ge gui4 yi1dian3",
+        "zhe4 ge bi3 na4 ge gui4 yi1 dian3",
+        "zhe4ge5 bi3 na4ge5 gui4 yi1dian3",
+        "zhe4 ge5 bi3 na4 ge5 gui4 yi1 dian3"
+      ],
+      "feedback": [
+        { "match": "这个比那个一点儿贵", "message": "Almost: in a comparison, 一点儿 goes after the describing word: 贵一点儿." },
+        { "match": "这个比那个一点儿贵。", "message": "Almost: in a comparison, 一点儿 goes after the describing word: 贵一点儿." },
+        { "match": "这个比那个一点儿贵？", "message": "Almost: in a comparison, 一点儿 goes after the describing word: 贵一点儿." },
+        { "match": "这个比那个一点儿贵！", "message": "Almost: in a comparison, 一点儿 goes after the describing word: 贵一点儿." },
+        { "match": "这个比那个有点儿贵", "message": "Almost: 有点儿 goes before a describing word for something slightly unwelcome (有点儿贵, a bit pricey). In a comparison, use 贵一点儿." },
+        { "match": "这个比那个有点儿贵。", "message": "Almost: 有点儿 goes before a describing word for something slightly unwelcome (有点儿贵, a bit pricey). In a comparison, use 贵一点儿." },
+        { "match": "这个比那个有点儿贵？", "message": "Almost: 有点儿 goes before a describing word for something slightly unwelcome (有点儿贵, a bit pricey). In a comparison, use 贵一点儿." },
+        { "match": "这个比那个有点儿贵！", "message": "Almost: 有点儿 goes before a describing word for something slightly unwelcome (有点儿贵, a bit pricey). In a comparison, use 贵一点儿." }
+      ],
+      "solution": "**这个比那个贵一点儿。** *Zhège bǐ nàge guì yìdiǎnr.* The amount follows the describing word. In the south and in Taiwan, 一点 without 儿 is common."
+    },
+    {
+      "id": "ce-compare-as-tall",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Say: **I'm as tall as you.** Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A 跟 B 一样 + describing word.",
+        "Tall = 高 *gāo*."
+      ],
+      "answers": [
+        "我跟你一样高",
+        "我跟你一样高。",
+        "我跟你一样高？",
+        "我跟你一样高！",
+        "wǒ gēn nǐ yíyàng gāo",
+        "wǒ gēn nǐ yí yàng gāo",
+        "wo3 gen1 ni3 yi2yang4 gao1",
+        "wo3 gen1 ni3 yi2 yang4 gao1",
+        "wǒ gēn nǐ yīyàng gāo",
+        "wǒ gēn nǐ yī yàng gāo",
+        "wo3 gen1 ni3 yi1yang4 gao1",
+        "wo3 gen1 ni3 yi1 yang4 gao1",
+        "我和你一样高",
+        "我和你一样高。",
+        "我和你一样高？",
+        "我和你一样高！",
+        "wǒ hé nǐ yíyàng gāo",
+        "wǒ hé nǐ yí yàng gāo",
+        "wo3 he2 ni3 yi2yang4 gao1",
+        "wo3 he2 ni3 yi2 yang4 gao1",
+        "wǒ hé nǐ yīyàng gāo",
+        "wǒ hé nǐ yī yàng gāo",
+        "wo3 he2 ni3 yi1yang4 gao1",
+        "wo3 he2 ni3 yi1 yang4 gao1"
+      ],
+      "feedback": [
+        { "match": "我跟你一样很高", "message": "Almost: no 很 here. 我跟你一样高." },
+        { "match": "我跟你一样很高。", "message": "Almost: no 很 here. 我跟你一样高." },
+        { "match": "我跟你一样很高？", "message": "Almost: no 很 here. 我跟你一样高." },
+        { "match": "我跟你一样很高！", "message": "Almost: no 很 here. 我跟你一样高." },
+        { "match": "我一样高跟你", "message": "Almost: the order is A 跟 B 一样 + describing word: 我跟你一样高." },
+        { "match": "我一样高跟你。", "message": "Almost: the order is A 跟 B 一样 + describing word: 我跟你一样高." },
+        { "match": "我一样高跟你？", "message": "Almost: the order is A 跟 B 一样 + describing word: 我跟你一样高." },
+        { "match": "我一样高跟你！", "message": "Almost: the order is A 跟 B 一样 + describing word: 我跟你一样高." }
+      ],
+      "solution": "**我跟你一样高。** *Wǒ gēn nǐ yíyàng gāo.* 和 can replace 跟. Remember the sandhi: 一 before the fourth tone of 样 is *yí*."
+    },
+    {
+      "id": "ce-compare-better-better",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Encourage a friend: **Your Chinese is getting better and better!** Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Your Chinese = 你的中文.",
+        "越来越 + 好, and 了 at the end for the change."
+      ],
+      "answers": [
+        "你的中文越来越好了",
+        "你的中文越来越好了。",
+        "你的中文越来越好了？",
+        "你的中文越来越好了！",
+        "nǐ de Zhōngwén yuèláiyuè hǎo le",
+        "nǐ de zhōng wén yuè lái yuè hǎo le",
+        "ni3 de zhong1wen2 yue4lai2yue4 hao3 le",
+        "ni3 de zhong1 wen2 yue4 lai2 yue4 hao3 le",
+        "ni3 de5 zhong1wen2 yue4lai2yue4 hao3 le5",
+        "ni3 de5 zhong1 wen2 yue4 lai2 yue4 hao3 le5",
+        "你的中文越来越好",
+        "你的中文越来越好。",
+        "你的中文越来越好？",
+        "你的中文越来越好！",
+        "nǐ de Zhōngwén yuèláiyuè hǎo",
+        "nǐ de zhōng wén yuè lái yuè hǎo",
+        "ni3 de zhong1wen2 yue4lai2yue4 hao3",
+        "ni3 de zhong1 wen2 yue4 lai2 yue4 hao3",
+        "ni3 de5 zhong1wen2 yue4lai2yue4 hao3",
+        "ni3 de5 zhong1 wen2 yue4 lai2 yue4 hao3",
+        "你的汉语越来越好了",
+        "你的汉语越来越好了。",
+        "你的汉语越来越好了？",
+        "你的汉语越来越好了！",
+        "nǐ de Hànyǔ yuèláiyuè hǎo le",
+        "nǐ de hàn yǔ yuè lái yuè hǎo le",
+        "ni3 de han4yu3 yue4lai2yue4 hao3 le",
+        "ni3 de han4 yu3 yue4 lai2 yue4 hao3 le",
+        "ni3 de5 han4yu3 yue4lai2yue4 hao3 le5",
+        "ni3 de5 han4 yu3 yue4 lai2 yue4 hao3 le5",
+        "你中文越来越好了",
+        "你中文越来越好了。",
+        "你中文越来越好了？",
+        "你中文越来越好了！",
+        "nǐ Zhōngwén yuèláiyuè hǎo le",
+        "nǐ zhōng wén yuè lái yuè hǎo le",
+        "ni3 zhong1wen2 yue4lai2yue4 hao3 le",
+        "ni3 zhong1 wen2 yue4 lai2 yue4 hao3 le",
+        "ni3 zhong1wen2 yue4lai2yue4 hao3 le5",
+        "ni3 zhong1 wen2 yue4 lai2 yue4 hao3 le5"
+      ],
+      "feedback": [
+        { "match": "你的中文更好更好了", "message": "Almost: Chinese doesn't repeat 更. Use 越来越: 你的中文越来越好了." },
+        { "match": "你的中文更好更好了。", "message": "Almost: Chinese doesn't repeat 更. Use 越来越: 你的中文越来越好了." },
+        { "match": "你的中文更好更好了？", "message": "Almost: Chinese doesn't repeat 更. Use 越来越: 你的中文越来越好了." },
+        { "match": "你的中文更好更好了！", "message": "Almost: Chinese doesn't repeat 更. Use 越来越: 你的中文越来越好了." }
+      ],
+      "solution": "**你的中文越来越好了！** *Nǐ de Zhōngwén yuèláiyuè hǎo le!* A very common compliment. The modest reply is 哪里哪里 *nǎlǐ nǎlǐ* (oh, not at all), or simply 谢谢！"
+    },
+    {
+      "id": "ce-compare-not-as-busy",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate into English: 我没有你这么忙。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A 没有 B 这么 + describing word = A is not as … as B.",
+        "忙 = busy."
+      ],
+      "answers": [
+        "I'm not as busy as you",
+        "I am not as busy as you",
+        "I'm not as busy as you are",
+        "I am not as busy as you are",
+        "I'm not so busy as you",
+        "I am not so busy as you",
+        "I'm less busy than you",
+        "I am less busy than you",
+        "I'm less busy than you are",
+        "I am less busy than you are"
+      ],
+      "solution": "**I'm not as busy as you (are).** A 没有 B 这么/那么 + describing word. 这么 is used when B is near or present (you, here); 那么 for things further away."
+    }
+  ]
+}

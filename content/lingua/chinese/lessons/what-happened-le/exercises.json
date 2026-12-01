@@ -1,0 +1,393 @@
+{
+  "lesson": "what-happened-le",
+  "exercises": [
+    {
+      "id": "ce-le-three-books",
+      "type": "choice",
+      "prompt": "Which sentence means **I bought three books**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The object has a number, 三本 (three).",
+        "With a numbered object, 了 goes straight after the verb."
+      ],
+      "options": [
+        { "id": "a", "label": "我买了三本书。*Wǒ mǎi le sān běn shū.*", "correct": true, "feedback": "Yes: verb + 了 + numbered object, a completed event." },
+        { "id": "b", "label": "我了买三本书。*Wǒ le mǎi sān běn shū.*", "correct": false, "feedback": "Not yet: 了 comes after the verb, never before it." },
+        { "id": "c", "label": "我买三了本书。*Wǒ mǎi sān le běn shū.*", "correct": false, "feedback": "Not yet: 了 can't split the number from its measure word. Put it right after 买." },
+        { "id": "d", "label": "我没买了三本书。*Wǒ méi mǎi le sān běn shū.*", "correct": false, "feedback": "Not yet: 没 means \"didn't\", and it never takes 了." }
+      ],
+      "solution": "**我买了三本书。** 了 right after the verb presents the buying as a completed whole. It is most natural when the object has a number or a description, as 三本书 does."
+    },
+    {
+      "id": "ce-le-didnt-go",
+      "type": "choice",
+      "prompt": "How do you say **I didn't go yesterday**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Something that did not happen is negated with 没.",
+        "Nothing was completed, so is there anything for 了 to mark?"
+      ],
+      "options": [
+        { "id": "a", "label": "我昨天没去了。", "correct": false, "feedback": "Not yet: after 没 there is no 了." },
+        { "id": "b", "label": "我昨天没去。", "correct": true, "feedback": "Yes: 没 + verb, and no 了." },
+        { "id": "c", "label": "我昨天不去。", "correct": false, "feedback": "Not yet: 不 is for \"don't\" and \"won't\". For something that didn't happen, use 没." },
+        { "id": "d", "label": "我昨天不去了。", "correct": false, "feedback": "Not yet: 不去了 means \"not going any more\", a change of plan." }
+      ],
+      "solution": "**我昨天没去。** *Wǒ zuótiān méi qù.* 没 (or 没有) + verb says that an action did not happen, and it drops 了, because nothing was completed."
+    },
+    {
+      "id": "ce-le-not-going-any-more",
+      "type": "choice",
+      "prompt": "Your friend texts: 我不去了。(*Wǒ bú qù le.*) What does she mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "了 at the end of a sentence marks a new situation.",
+        "What was the situation before?"
+      ],
+      "options": [
+        { "id": "a", "label": "I didn't go.", "correct": false, "feedback": "Not yet: \"I didn't go\" is 我没去." },
+        { "id": "b", "label": "I'm not going any more (I've changed my plan).", "correct": true, "feedback": "Yes: 了 at the end announces a change: she was going, now she isn't." },
+        { "id": "c", "label": "I never go.", "correct": false, "feedback": "Not yet: that would be 我从来不去 or simply 我不去, with no 了." },
+        { "id": "d", "label": "I've already gone.", "correct": false, "feedback": "Not yet: that would be 我已经去了, with no 不." }
+      ],
+      "solution": "**I'm not going any more.** Sentence-final 了 marks a change from the earlier situation. 我不去 (I'm not going) + 了 (that's new) = she had planned to go and has changed her mind."
+    },
+    {
+      "id": "ce-le-habit",
+      "type": "choice",
+      "prompt": "Which is the natural way to say **I used to drink coffee every day**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A habit is not a single completed event.",
+        "以前 (before, in the past) already tells the time."
+      ],
+      "options": [
+        { "id": "a", "label": "我以前每天喝了咖啡。", "correct": false, "feedback": "Not yet: a habit is not a completed event, so 了 does not belong after the verb." },
+        { "id": "b", "label": "我以前每天喝咖啡。", "correct": true, "feedback": "Yes: the time word does the work; a habit in the past needs no 了." },
+        { "id": "c", "label": "我以前每天没喝咖啡。", "correct": false, "feedback": "Not yet: 没 would say you *didn't* drink coffee." },
+        { "id": "d", "label": "我了以前每天喝咖啡。", "correct": false, "feedback": "Not yet: 了 never comes straight after the subject." }
+      ],
+      "solution": "**我以前每天喝咖啡。** *Wǒ yǐqián měi tiān hē kāfēi.* Habits, descriptions and states in the past take no 了. 以前 (in the past) and 每天 (every day) say everything needed."
+    },
+    {
+      "id": "ce-le-raining",
+      "type": "choice",
+      "prompt": "You look out of the window and say 下雨了！(*Xià yǔ le!*). What are you telling people?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "下雨 = to rain.",
+        "了 at the end of a sentence marks a new situation."
+      ],
+      "options": [
+        { "id": "a", "label": "It rained yesterday.", "correct": false, "feedback": "Not yet: there's no time word, and the 了 announces something new now." },
+        { "id": "b", "label": "It has started to rain; it's raining now.", "correct": true, "feedback": "Yes: it wasn't raining before; now it is." },
+        { "id": "c", "label": "It will rain tomorrow.", "correct": false, "feedback": "Not yet: that would be 明天下雨, or 明天会下雨 (a later lesson)." },
+        { "id": "d", "label": "It isn't raining any more.", "correct": false, "feedback": "Not yet: that would need a negative: 不下雨了." }
+      ],
+      "solution": "**It has started raining.** 下雨了 reports a change: rain, where there was none. English often uses *now* for this 了: \"It's raining now\"."
+    },
+    {
+      "id": "ce-le-not-yet",
+      "type": "choice",
+      "prompt": "A friend asks 你吃饭了吗？(Have you eaten?). You haven't eaten yet but plan to. What do you say?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Not yet\" is 还没, often with 呢.",
+        "No 了 after 没."
+      ],
+      "options": [
+        { "id": "a", "label": "吃了。*Chī le.*", "correct": false, "feedback": "Not yet: that means \"Yes, I have.\"" },
+        { "id": "b", "label": "还没呢。*Hái méi ne.*", "correct": true, "feedback": "Yes: \"not yet\", with the gentle 呢." },
+        { "id": "c", "label": "不吃了。*Bù chī le.*", "correct": false, "feedback": "Not yet: 不吃了 means \"I won't eat (any more)\", a change of plan." },
+        { "id": "d", "label": "没吃了。*Méi chī le.*", "correct": false, "feedback": "Not yet: 没 doesn't take 了. 没吃 alone would be \"No, I haven't\"." }
+      ],
+      "solution": "**还没呢。** *Hái méi ne.* \"Not yet.\" The full sentence is 我还没吃饭呢. Compare 没吃 (I haven't eaten: a plain no) and 不吃了 (I'm not going to eat after all)."
+    },
+    {
+      "id": "ce-le-future",
+      "type": "choice",
+      "prompt": "What does 明天下了课，我去找你。mean?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "明天 = tomorrow; 下课 = to finish class; 找 = to come and see someone.",
+        "Here 了 marks the first action as finished before the second begins."
+      ],
+      "options": [
+        { "id": "a", "label": "Yesterday, after class, I came to find you.", "correct": false, "feedback": "Not yet: 明天 is tomorrow. 了 does not make the sentence past." },
+        { "id": "b", "label": "Tomorrow, once class is over, I'll come and find you.", "correct": true, "feedback": "Yes: 了 marks the class as finished before you come; the whole thing is in the future." },
+        { "id": "c", "label": "Tomorrow there is no class, so I'll find you.", "correct": false, "feedback": "Not yet: there's no negative. 下课 means to finish class." }
+      ],
+      "solution": "**Tomorrow, after class is over, I'll come and find you.** 了 marks the completion of 下课 before the next action. It is about the future, which shows that 了 is not a past tense."
+    },
+    {
+      "id": "ce-le-didnt-buy",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Someone asks if you bought the bread. Say **I didn't buy (it).** Type characters or pinyin.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"Buy\" is 买 *mǎi*.",
+        "Use 没 (or 没有), and no 了."
+      ],
+      "answers": [
+        "我没买",
+        "我没买。",
+        "我没买？",
+        "我没买！",
+        "wǒ méi mǎi",
+        "wǒméimǎi",
+        "wo3 mei2 mai3",
+        "wo3mei2mai3",
+        "我没有买",
+        "我没有买。",
+        "我没有买？",
+        "我没有买！",
+        "wǒ méiyǒu mǎi",
+        "wǒ méi yǒu mǎi",
+        "wǒméiyǒumǎi",
+        "wo3 mei2you3 mai3",
+        "wo3 mei2 you3 mai3",
+        "wo3mei2you3mai3",
+        "没买",
+        "没买。",
+        "没买？",
+        "没买！",
+        "méi mǎi",
+        "méimǎi",
+        "mei2 mai3",
+        "mei2mai3"
+      ],
+      "feedback": [
+        { "match": "我没买了", "message": "Almost: after 没 there is no 了. Just 我没买." },
+        { "match": "我没买了。", "message": "Almost: after 没 there is no 了. Just 我没买." },
+        { "match": "我没买了？", "message": "Almost: after 没 there is no 了. Just 我没买." },
+        { "match": "我没买了！", "message": "Almost: after 没 there is no 了. Just 我没买." },
+        { "match": "我不买", "message": "Almost: 我不买 means \"I won't buy (it)\". For something that didn't happen, use 没." },
+        { "match": "我不买。", "message": "Almost: 我不买 means \"I won't buy (it)\". For something that didn't happen, use 没." },
+        { "match": "我不买？", "message": "Almost: 我不买 means \"I won't buy (it)\". For something that didn't happen, use 没." },
+        { "match": "我不买！", "message": "Almost: 我不买 means \"I won't buy (it)\". For something that didn't happen, use 没." },
+        { "match": "wǒ bù mǎi", "message": "Almost: *wǒ bù mǎi* means \"I won't buy (it)\". For something that didn't happen, use *méi*." },
+        { "match": "wǒbùmǎi", "message": "Almost: *wǒ bù mǎi* means \"I won't buy (it)\". For something that didn't happen, use *méi*." },
+        { "match": "wo3 bu4 mai3", "message": "Almost: *wǒ bù mǎi* means \"I won't buy (it)\". For something that didn't happen, use *méi*." },
+        { "match": "wo3bu4mai3", "message": "Almost: *wǒ bù mǎi* means \"I won't buy (it)\". For something that didn't happen, use *méi*." }
+      ],
+      "solution": "**我没买。** *Wǒ méi mǎi.* 没 (or 没有) + verb, with no 了. The object can be left out when it is obvious; in a short answer even 我 can go: 没买."
+    },
+    {
+      "id": "ce-le-already-home",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Say: **He has already gone home.** Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Already\" is 已经 *yǐjīng*, before the verb; \"to go home\" is 回家 *huí jiā*.",
+        "End the sentence with 了."
+      ],
+      "answers": [
+        "他已经回家了",
+        "他已经回家了。",
+        "他已经回家了？",
+        "他已经回家了！",
+        "tā yǐjīng huí jiā le",
+        "tā yǐ jīng huí jiā le",
+        "ta1 yi3jing1 hui2 jia1 le",
+        "ta1 yi3 jing1 hui2 jia1 le",
+        "ta1 yi3jing1 hui2 jia1 le5",
+        "ta1 yi3 jing1 hui2 jia1 le5",
+        "tā yǐjīng huíjiā le",
+        "ta1 yi3jing1 hui2jia1 le",
+        "ta1 yi3jing1 hui2jia1 le5",
+        "她已经回家了",
+        "她已经回家了。",
+        "她已经回家了？",
+        "她已经回家了！"
+      ],
+      "feedback": [
+        { "match": "他回家已经了", "message": "Almost: 已经 goes before the verb: 他已经回家了." },
+        { "match": "他回家已经了。", "message": "Almost: 已经 goes before the verb: 他已经回家了." },
+        { "match": "他回家已经了？", "message": "Almost: 已经 goes before the verb: 他已经回家了." },
+        { "match": "他回家已经了！", "message": "Almost: 已经 goes before the verb: 他已经回家了." },
+        { "match": "他已经回家", "message": "Almost: 已经 usually comes with 了 at the end: 他已经回家了." },
+        { "match": "他已经回家。", "message": "Almost: 已经 usually comes with 了 at the end: 他已经回家了." },
+        { "match": "他已经回家？", "message": "Almost: 已经 usually comes with 了 at the end: 他已经回家了." },
+        { "match": "他已经回家！", "message": "Almost: 已经 usually comes with 了 at the end: 他已经回家了." }
+      ],
+      "solution": "**他已经回家了。** *Tā yǐjīng huí jiā le.* 已经 (already) sits before the verb, and 了 at the end marks the new situation: he is no longer here."
+    },
+    {
+      "id": "ce-le-havent-eaten",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Say: **I haven't eaten yet.** Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Not yet\" is 还没 *hái méi* before the verb.",
+        "\"To eat (a meal)\" is 吃饭 *chī fàn*; you may add 呢 at the end, but never 了."
+      ],
+      "answers": [
+        "我还没吃饭呢",
+        "我还没吃饭呢。",
+        "我还没吃饭呢？",
+        "我还没吃饭呢！",
+        "wǒ hái méi chī fàn ne",
+        "wo3 hai2 mei2 chi1 fan4 ne",
+        "wo3 hai2 mei2 chi1 fan4 ne5",
+        "我还没吃饭",
+        "我还没吃饭。",
+        "我还没吃饭？",
+        "我还没吃饭！",
+        "wǒ hái méi chī fàn",
+        "wo3 hai2 mei2 chi1 fan4",
+        "我还没吃呢",
+        "我还没吃呢。",
+        "我还没吃呢？",
+        "我还没吃呢！",
+        "wǒ hái méi chī ne",
+        "wo3 hai2 mei2 chi1 ne",
+        "wo3 hai2 mei2 chi1 ne5",
+        "我还没吃",
+        "我还没吃。",
+        "我还没吃？",
+        "我还没吃！",
+        "wǒ hái méi chī",
+        "wo3 hai2 mei2 chi1",
+        "我还没有吃饭呢",
+        "我还没有吃饭呢。",
+        "我还没有吃饭呢？",
+        "我还没有吃饭呢！",
+        "wǒ hái méiyǒu chī fàn ne",
+        "wǒ hái méi yǒu chī fàn ne",
+        "wo3 hai2 mei2you3 chi1 fan4 ne",
+        "wo3 hai2 mei2 you3 chi1 fan4 ne",
+        "wo3 hai2 mei2you3 chi1 fan4 ne5",
+        "wo3 hai2 mei2 you3 chi1 fan4 ne5",
+        "我还没有吃饭",
+        "我还没有吃饭。",
+        "我还没有吃饭？",
+        "我还没有吃饭！",
+        "wǒ hái méiyǒu chī fàn",
+        "wǒ hái méi yǒu chī fàn",
+        "wo3 hai2 mei2you3 chi1 fan4",
+        "wo3 hai2 mei2 you3 chi1 fan4"
+      ],
+      "feedback": [
+        { "match": "我还没吃饭了", "message": "Almost: 还没 never takes 了. End with 呢 instead, or with nothing: 我还没吃饭呢." },
+        { "match": "我还没吃饭了。", "message": "Almost: 还没 never takes 了. End with 呢 instead, or with nothing: 我还没吃饭呢." },
+        { "match": "我还没吃饭了？", "message": "Almost: 还没 never takes 了. End with 呢 instead, or with nothing: 我还没吃饭呢." },
+        { "match": "我还没吃饭了！", "message": "Almost: 还没 never takes 了. End with 呢 instead, or with nothing: 我还没吃饭呢." },
+        { "match": "我没吃饭还", "message": "Almost: 还 goes before 没: 我还没吃饭." },
+        { "match": "我没吃饭还。", "message": "Almost: 还 goes before 没: 我还没吃饭." },
+        { "match": "我没吃饭还？", "message": "Almost: 还 goes before 没: 我还没吃饭." },
+        { "match": "我没吃饭还！", "message": "Almost: 还 goes before 没: 我还没吃饭." }
+      ],
+      "solution": "**我还没吃饭呢。** *Wǒ hái méi chī fàn ne.* 还没 + verb = not yet; the 呢 is optional and makes it sound natural and gentle. No 了, since the eating hasn't happened."
+    },
+    {
+      "id": "ce-le-watched-film",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Say: **We watched a film.** Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"A film\" is 一个电影 *yí gè diànyǐng* (or 一部电影 *yí bù diànyǐng*).",
+        "With a numbered object, 了 goes right after the verb 看."
+      ],
+      "answers": [
+        "我们看了一个电影",
+        "我们看了一个电影。",
+        "我们看了一个电影？",
+        "我们看了一个电影！",
+        "wǒmen kàn le yí gè diànyǐng",
+        "wǒ men kàn le yí gè diàn yǐng",
+        "wo3men kan4 le yi2 ge4 dian4ying3",
+        "wo3 men kan4 le yi2 ge4 dian4 ying3",
+        "wo3men5 kan4 le5 yi2 ge4 dian4ying3",
+        "wo3 men5 kan4 le5 yi2 ge4 dian4 ying3",
+        "wǒmen kàn le yí ge diànyǐng",
+        "wǒ men kàn le yí ge diàn yǐng",
+        "wo3men kan4 le yi2 ge dian4ying3",
+        "wo3 men kan4 le yi2 ge dian4 ying3",
+        "wo3men5 kan4 le5 yi2 ge5 dian4ying3",
+        "wo3 men5 kan4 le5 yi2 ge5 dian4 ying3",
+        "wǒmen kàn le yī gè diànyǐng",
+        "wǒ men kàn le yī gè diàn yǐng",
+        "wo3men kan4 le yi1 ge4 dian4ying3",
+        "wo3 men kan4 le yi1 ge4 dian4 ying3",
+        "wo3men5 kan4 le5 yi1 ge4 dian4ying3",
+        "wo3 men5 kan4 le5 yi1 ge4 dian4 ying3",
+        "我们看了一部电影",
+        "我们看了一部电影。",
+        "我们看了一部电影？",
+        "我们看了一部电影！",
+        "wǒmen kàn le yí bù diànyǐng",
+        "wǒ men kàn le yí bù diàn yǐng",
+        "wo3men kan4 le yi2 bu4 dian4ying3",
+        "wo3 men kan4 le yi2 bu4 dian4 ying3",
+        "wo3men5 kan4 le5 yi2 bu4 dian4ying3",
+        "wo3 men5 kan4 le5 yi2 bu4 dian4 ying3",
+        "我们看电影了",
+        "我们看电影了。",
+        "我们看电影了？",
+        "我们看电影了！",
+        "wǒmen kàn diànyǐng le",
+        "wǒ men kàn diàn yǐng le",
+        "wo3men kan4 dian4ying3 le",
+        "wo3 men kan4 dian4 ying3 le",
+        "wo3men5 kan4 dian4ying3 le5",
+        "wo3 men5 kan4 dian4 ying3 le5"
+      ],
+      "feedback": [
+        { "match": "我们看一个电影了了", "message": "Almost: one 了 is enough. With a numbered object, put it after the verb: 我们看了一个电影." },
+        { "match": "我们看一个电影了了。", "message": "Almost: one 了 is enough. With a numbered object, put it after the verb: 我们看了一个电影." },
+        { "match": "我们看一个电影了了？", "message": "Almost: one 了 is enough. With a numbered object, put it after the verb: 我们看了一个电影." },
+        { "match": "我们看一个电影了了！", "message": "Almost: one 了 is enough. With a numbered object, put it after the verb: 我们看了一个电影." },
+        { "match": "我们了看一个电影", "message": "Almost: 了 comes after the verb: 我们看了一个电影." },
+        { "match": "我们了看一个电影。", "message": "Almost: 了 comes after the verb: 我们看了一个电影." },
+        { "match": "我们了看一个电影？", "message": "Almost: 了 comes after the verb: 我们看了一个电影." },
+        { "match": "我们了看一个电影！", "message": "Almost: 了 comes after the verb: 我们看了一个电影." }
+      ],
+      "solution": "**我们看了一个电影。** *Wǒmen kàn le yí gè diànyǐng.* With a numbered object, 了 follows the verb. 部 *bù* is the proper measure word for films and is very common; 个 is fine in speech. With a bare object, put 了 at the end instead: 我们看电影了."
+    },
+    {
+      "id": "ce-le-ten-oclock",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate into English: 十点了！(*Shí diǎn le!*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "十点 = ten o'clock.",
+        "了 at the end says that a new situation has arrived: time has moved on."
+      ],
+      "answers": [
+        "It's ten o'clock",
+        "It is ten o'clock",
+        "It's ten o'clock already",
+        "It's already ten o'clock",
+        "It is already ten o'clock",
+        "It's ten o'clock now",
+        "It's now ten o'clock",
+        "It is now ten o'clock",
+        "It's 10 o'clock",
+        "It's already 10 o'clock",
+        "It's ten",
+        "It's already ten",
+        "It's 10",
+        "It's ten already",
+        "It's 10 already"
+      ],
+      "solution": "**It's (already) ten o'clock!** There is no verb at all: 十点 + change-of-state 了 = \"it has become ten o'clock\". Times, ages and dates often work this way: 我二十岁了 (I'm twenty now)."
+    }
+  ]
+}
