@@ -64,7 +64,8 @@ describe("the speakers", () => {
     const sources = fs.readdirSync(`${ROOT}/src`, { recursive: true, encoding: "utf8" }).filter((f) => /\.tsx?$/.test(f));
     const using = (re: RegExp) => sources.filter((f) => re.test(fs.readFileSync(`${ROOT}/src/${f}`, "utf8"))).sort();
     expect(using(/speakers\.json/)).toEqual(["lib/speakers.ts"]);
-    expect(using(/@\/lib\/speakers"/)).toEqual(["lib/picker.ts"]);
+    // The picker orders the site's lists; pairs.ts orders the build queue (docs only, never shown).
+    expect(using(/@\/lib\/speakers"/)).toEqual(["lib/pairs.ts", "lib/picker.ts"]);
   });
 });
 
