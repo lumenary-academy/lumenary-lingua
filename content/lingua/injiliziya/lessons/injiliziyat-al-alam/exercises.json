@@ -1,0 +1,405 @@
+{
+  "lesson": "injiliziyat-al-alam",
+  "exercises": [
+    {
+      "id": "ij-lift-elevator",
+      "type": "choice",
+      "prompt": "في فندق بنيويورك تسأل عن المصعد. أيّ كلمة يستعملها الأمريكيون عادةً؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*lift* هي الكلمة البريطانية.",
+        "الكلمة الأمريكية أطول، وتبدأ بـ*e*."
+      ],
+      "solution": "**elevator.** في الولايات المتحدة *elevator*، وفي بريطانيا *lift*. وكلتاهما مفهومة في الغالب في البلدين.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*elevator*",
+          "correct": true,
+          "feedback": "أحسنت! *elevator* هي الكلمة الأمريكية."
+        },
+        {
+          "id": "b",
+          "label": "*lift*",
+          "correct": false,
+          "feedback": "قريب: *lift* صحيحة في بريطانيا، لكن الأمريكيين يقولون *elevator*."
+        },
+        {
+          "id": "c",
+          "label": "*escalator*",
+          "correct": false,
+          "feedback": "ليس بعد: *escalator* هو الدرج الكهربائي المتحرك، لا المصعد."
+        }
+      ]
+    },
+    {
+      "id": "ij-chips-trap",
+      "type": "choice",
+      "prompt": "في مطعم بلندن طلبت *fish and chips*. ماذا ستجد مع السمك؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*chips* تعني شيئين مختلفين في بريطانيا وأمريكا.",
+        "رقائق البطاطس في بريطانيا اسمها *crisps*."
+      ],
+      "solution": "**أصابع البطاطس المقلية.** في بريطانيا *chips* هي ما يسميه الأمريكيون *fries*. أما رقائق البطاطس في الأكياس فاسمها في بريطانيا *crisps*، وفي أمريكا *chips*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "أصابع البطاطس المقلية",
+          "correct": true,
+          "feedback": "أحسنت! *chips* البريطانية = *fries* الأمريكية."
+        },
+        {
+          "id": "b",
+          "label": "رقائق البطاطس من كيس",
+          "correct": false,
+          "feedback": "ليس بعد: هذا معناها في أمريكا. في بريطانيا الرقائق اسمها *crisps*."
+        },
+        {
+          "id": "c",
+          "label": "شرائح من الخبز المحمّص",
+          "correct": false,
+          "feedback": "ليس بعد: *chips* لا علاقة لها بالخبز."
+        }
+      ]
+    },
+    {
+      "id": "ij-spelling-us",
+      "type": "text",
+      "lang": "en-US",
+      "prompt": "اكتب الجملة بالإملاء الأمريكي: ***My favourite colour is grey.***",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "في الإملاء الأمريكي تصير *-our* إلى *-or*.",
+        "و*grey* تُكتب في أمريكا *gray*."
+      ],
+      "solution": "**My favorite color is gray.** ثلاث كلمات تغيّرت: *favourite* ← *favorite*، و*colour* ← *color*، و*grey* ← *gray*. وكلا الإملاءين صحيح في بلده.",
+      "answers": [
+        "My favorite color is gray"
+      ],
+      "feedback": [
+        {
+          "match": "My favorite color is grey",
+          "message": "قريب جدًا: بقيت *grey* بإملائها البريطاني. في أمريكا تُكتب *gray*."
+        },
+        {
+          "match": "My favourite color is gray",
+          "message": "قريب: بقيت *favourite* بإملائها البريطاني. في أمريكا *favorite*."
+        },
+        {
+          "match": "My favorite colour is gray",
+          "message": "قريب: بقيت *colour* بإملائها البريطاني. في أمريكا *color*."
+        }
+      ]
+    },
+    {
+      "id": "ij-spelling-uk",
+      "type": "text",
+      "lang": "en-GB",
+      "prompt": "اكتب الجملة بالإملاء البريطاني الشائع: ***We traveled to the city center.***",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "في الإملاء البريطاني يتضاعف *l* في *travelled*.",
+        "و*-er* في آخر *center* تصير *-re*."
+      ],
+      "solution": "**We travelled to the city centre.** في بريطانيا يتضاعف *l* (*travelled*)، وتُكتب *centre* بـ*-re*.",
+      "answers": [
+        "We travelled to the city centre"
+      ],
+      "feedback": [
+        {
+          "match": "We traveled to the city centre",
+          "message": "قريب: *centre* صحيحة الآن، لكن *travelled* تُكتب في بريطانيا بحرفَي *l*."
+        },
+        {
+          "match": "We travelled to the city center",
+          "message": "قريب: *travelled* صحيحة الآن، لكن *center* تُكتب في بريطانيا *centre*."
+        }
+      ]
+    },
+    {
+      "id": "ij-first-floor",
+      "type": "choice",
+      "prompt": "قال لك موظف في شيكاغو: *The office is on the first floor.* أين المكتب غالبًا؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "في أمريكا يبدأ عدّ الطوابق من الأرض.",
+        "في بريطانيا، كما في أكثر البلاد العربية، يُسمّى الطابق الأرضي *ground floor*."
+      ],
+      "solution": "**في الطابق الأرضي.** في الولايات المتحدة *first floor* هو الطابق الذي على مستوى الشارع. أما في بريطانيا فهو الطابق الذي فوق *the ground floor*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "في الطابق الأرضي",
+          "correct": true,
+          "feedback": "أحسنت! في أمريكا *first floor* = الطابق الأرضي."
+        },
+        {
+          "id": "b",
+          "label": "في الطابق الأول فوق الأرضي",
+          "correct": false,
+          "feedback": "قريب: هذا معناها في بريطانيا. في شيكاغو يكون *first floor* على مستوى الشارع."
+        },
+        {
+          "id": "c",
+          "label": "تحت الأرض",
+          "correct": false,
+          "feedback": "ليس بعد: الطابق تحت الأرض اسمه *basement*."
+        }
+      ]
+    },
+    {
+      "id": "ij-prepone",
+      "type": "choice",
+      "prompt": "كتبت لك زميلة من بنغالور: *Can we prepone the meeting to 10?* ماذا تطلب؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*postpone* = يؤجّل. فما عكسها؟",
+        "*pre-* = قبل."
+      ],
+      "solution": "**أن نقدّم موعد الاجتماع إلى العاشرة.** *prepone* كلمة من الإنجليزية الهندية، وهي عكس *postpone*. وفي بلدان أخرى يُقال *bring the meeting forward*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "أن نقدّم موعد الاجتماع",
+          "correct": true,
+          "feedback": "أحسنت! *prepone* = قدّم الموعد، وهي هندية الأصل."
+        },
+        {
+          "id": "b",
+          "label": "أن نؤجّل الاجتماع",
+          "correct": false,
+          "feedback": "ليس بعد: التأجيل *postpone*. أما *prepone* فعكسها."
+        },
+        {
+          "id": "c",
+          "label": "أن نلغي الاجتماع",
+          "correct": false,
+          "feedback": "ليس بعد: الإلغاء *cancel*."
+        }
+      ]
+    },
+    {
+      "id": "ij-bring-forward",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أعد كتابة الجملة لقارئ بريطاني أو أمريكي، بفعل مركّب بدل *prepone*: ***Can we prepone the meeting to 10?***",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الفعل المركّب *bring … forward*.",
+        "*Can we bring the meeting…*"
+      ],
+      "solution": "**Can we bring the meeting forward to 10?** ويصحّ *Can we bring forward the meeting to 10?* و*Can we move the meeting up to 10?* (وهذه أشيع في أمريكا).",
+      "answers": [
+        "Can we bring the meeting forward to 10",
+        "Can we bring forward the meeting to 10",
+        "Could we bring the meeting forward to 10",
+        "Could we bring forward the meeting to 10",
+        "Can we move the meeting up to 10",
+        "Could we move the meeting up to 10",
+        "Can we move the meeting forward to 10",
+        "Could we move the meeting forward to 10"
+      ],
+      "feedback": [
+        {
+          "match": "Can we bring the meeting before to 10",
+          "message": "قريب: الفعل المركّب *bring forward*: *Can we bring the meeting forward to 10?*"
+        },
+        {
+          "match": "Can we postpone the meeting to 10",
+          "message": "ليس بعد: *postpone* تأجيل، والمطلوب التقديم: *bring forward*."
+        }
+      ]
+    },
+    {
+      "id": "ij-algebra-origin",
+      "type": "choice",
+      "prompt": "من أين جاءت الكلمة الإنجليزية *algorithm*؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "عالم رياضيات عاش في بغداد في القرن التاسع.",
+        "صاحب كتاب في «الجبر والمقابلة»."
+      ],
+      "solution": "**من اسم الخوارزمي.** تحوّل اسمه في اللاتينية إلى *Algoritmi*، ومنه جاءت *algorithm*. وجاءت *algebra* من «الجبر» في عنوان كتابه.",
+      "options": [
+        {
+          "id": "a",
+          "label": "من اسم الخوارزمي",
+          "correct": true,
+          "feedback": "أحسنت! اسم العالم نفسه صار كلمة."
+        },
+        {
+          "id": "b",
+          "label": "من الكلمة العربية «الجبر»",
+          "correct": false,
+          "feedback": "قريب: من «الجبر» جاءت *algebra*. أما *algorithm* فمن اسم الخوارزمي."
+        },
+        {
+          "id": "c",
+          "label": "من الكلمة اليونانية للعدد",
+          "correct": false,
+          "feedback": "ليس بعد: الكلمة اليونانية للعدد أعطت *arithmetic*. أما *algorithm* فعربية الأصل."
+        }
+      ]
+    },
+    {
+      "id": "ij-arabic-loans",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "أيّ هذه الكلمات الإنجليزية عربية الأصل؟ اختر كل ما ينطبق.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "فكّر في «قطن» و«سكّر» و«زرافة».",
+        "كلمة واحدة هنا ليست عربية: هي يونانية."
+      ],
+      "solution": "**cotton** (قطن) و**sugar** (سكّر) و**giraffe** (زرافة) عربية الأصل. أما *telephone* فمركّبة من كلمتين يونانيتين.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*cotton*",
+          "correct": true,
+          "feedback": "صحيح: من «قُطن»."
+        },
+        {
+          "id": "b",
+          "label": "*sugar*",
+          "correct": true,
+          "feedback": "صحيح: من «سُكَّر»."
+        },
+        {
+          "id": "c",
+          "label": "*giraffe*",
+          "correct": true,
+          "feedback": "صحيح: من «زرافة»."
+        },
+        {
+          "id": "d",
+          "label": "*telephone*",
+          "correct": false,
+          "feedback": "ليس بعد: *telephone* من اليونانية: *tele* (بعيد) و*phone* (صوت)."
+        }
+      ]
+    },
+    {
+      "id": "ij-puncture",
+      "type": "text",
+      "lang": "en",
+      "prompt": "تقول بالعربية «سآخذ السيارة إلى البنشر». كيف تقولها لصديق بريطاني؟ أكمل: ***I'm going to get my ___ fixed.***",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«البنشر» محلّ إصلاح الإطارات.",
+        "الإطار في بريطانيا *tyre*، وفي أمريكا *tire*."
+      ],
+      "solution": "**tyre** (أو *tire* بالإملاء الأمريكي): *I'm going to get my tyre fixed.* أما *puncture* فهي الثقب نفسه، لا المحل.",
+      "answers": [
+        "tyre",
+        "tire",
+        "tyres",
+        "tires",
+        "I'm going to get my tyre fixed",
+        "I'm going to get my tire fixed"
+      ],
+      "feedback": [
+        {
+          "match": "puncture",
+          "message": "قريب: *puncture* هي الثقب في الإطار. والمطلوب إصلاحه هو الإطار: *tyre*."
+        },
+        {
+          "match": "wheel",
+          "message": "قريب: يُفهم المعنى، لكن الثقب يكون في الإطار المطاطي: *tyre* (أو *tire*)."
+        }
+      ]
+    },
+    {
+      "id": "ij-consistent-spelling",
+      "type": "choice",
+      "prompt": "أيّ الجمل مكتوبة بمعيار إملائي واحد؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "ابحث في كل جملة عن *-ise/-ize* و*-our/-or* و*-re/-er*.",
+        "جملة واحدة فقط لا تخلط بين المعيارين."
+      ],
+      "solution": "**I realised that the colour of the centre had changed.** كلها بريطانية: *realised*، *colour*، *centre*. أما الجملتان الأخريان فتخلطان بين الإملاءين.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I realised that the colour of the centre had changed.*",
+          "correct": true,
+          "feedback": "أحسنت! معيار بريطاني واحد من أول الجملة إلى آخرها."
+        },
+        {
+          "id": "b",
+          "label": "*I realized that the colour of the center had changed.*",
+          "correct": false,
+          "feedback": "قريب: *realized* و*center* أمريكيتان، و*colour* بريطانية."
+        },
+        {
+          "id": "c",
+          "label": "*I realised that the color of the centre had changed.*",
+          "correct": false,
+          "feedback": "قريب: *realised* و*centre* بريطانيتان، و*color* أمريكية."
+        }
+      ]
+    },
+    {
+      "id": "ij-ask-again",
+      "type": "text",
+      "lang": "en",
+      "prompt": "في اجتماع دولي لم تفهم لكنة زميل. اطلب منه بلطف أن يعيد كلامه، وابدأ بـ*Sorry*.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Sorry, could you…*",
+        "«تقول ذلك مرة أخرى» = *say that again*."
+      ],
+      "solution": "**Sorry, could you say that again?** ويصحّ *Sorry, could you repeat that, please?* و*Sorry, can you say that again?* وطلب الإعادة بأدب أمر عادي تمامًا في المحادثات الدولية.",
+      "answers": [
+        "Sorry, could you say that again",
+        "Sorry, could you say that again, please",
+        "Sorry, could you say that again please",
+        "Sorry, can you say that again",
+        "Sorry, can you say that again, please",
+        "Sorry, could you repeat that",
+        "Sorry, could you repeat that, please",
+        "Sorry, could you repeat that please",
+        "Sorry, can you repeat that",
+        "Sorry, can you repeat that, please",
+        "Sorry, would you mind repeating that",
+        "Sorry, could you say it again",
+        "Sorry, could you repeat it",
+        "Sorry could you say that again",
+        "Sorry could you say that again please",
+        "Sorry can you say that again",
+        "Sorry can you say that again please",
+        "Sorry could you repeat that",
+        "Sorry could you repeat that please",
+        "Sorry can you repeat that",
+        "Sorry can you repeat that please",
+        "Sorry would you mind repeating that",
+        "Sorry could you say it again",
+        "Sorry could you repeat it"
+      ],
+      "feedback": [
+        {
+          "match": "Sorry, repeat",
+          "message": "قريب: الأمر المباشر يبدو جافًا. أضف *could you*: *Sorry, could you repeat that?*"
+        },
+        {
+          "match": "Sorry, can you to repeat that",
+          "message": "قريب جدًا: لا *to* بعد *can*: *can you repeat that?*"
+        }
+      ]
+    }
+  ]
+}

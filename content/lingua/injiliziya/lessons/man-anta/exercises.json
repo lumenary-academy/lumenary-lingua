@@ -1,0 +1,246 @@
+{
+  "lesson": "man-anta",
+  "exercises": [
+    {
+      "id": "ij-ana-talib",
+      "type": "choice",
+      "prompt": "أيّ ترجمة صحيحة لـ**أنا طالب**؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الجملة العربية اسمية بلا فعل. هل تقبل الإنجليزية ذلك؟",
+        "تحتاج الجملة الإنجليزية إلى فعل، وإلى ما يقوم مقام التنوين قبل *student*."
+      ],
+      "solution": "**I am a student.** فيها الفعل *am*، لأن الإنجليزية لا تعرف جملة بلا فعل، وفيها *a* لأن «طالب» نكرة تدل على مهنة. ويصحّ أيضًا *I'm a student*.",
+      "options": [
+        { "id": "a", "label": "*I am a student.*", "correct": true, "feedback": "أحسنت! الفعل *am* وأداة التنكير *a* كلاهما موجود." },
+        { "id": "b", "label": "*I student.*", "correct": false, "feedback": "ليس بعد: ينقصها الفعل *am*، وتنقصها *a*." },
+        { "id": "c", "label": "*I am student.*", "correct": false, "feedback": "قريب: الفعل موجود، لكن تنقصها *a* قبل المهنة: *I am a student*." },
+        { "id": "d", "label": "*I a student.*", "correct": false, "feedback": "قريب: *a* موجودة، لكن ينقصها الفعل *am*." }
+      ]
+    },
+    {
+      "id": "ij-hiya-tabiba",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم إلى الإنجليزية: **هي طبيبة.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الضمير «هي» للمرأة: *she*. ثم الفعل المناسب له.",
+        "مع *she* يُستعمل *is*، ثم *a* قبل المهنة."
+      ],
+      "solution": "**She is a doctor.** أو *She's a doctor*. ولا يتغير *doctor* بين المذكر والمؤنث.",
+      "answers": ["She is a doctor", "She's a doctor"],
+      "feedback": [
+        { "match": "She doctor", "message": "قريب: ينقصها الفعل *is* وأداة التنكير *a*: *She is a doctor*." },
+        { "match": "She is doctor", "message": "قريب جدًا: تنقصها *a* قبل المهنة: *She is a doctor*." },
+        { "match": "She's doctor", "message": "قريب جدًا: تنقصها *a* قبل المهنة: *She's a doctor*." },
+        { "match": "She a doctor", "message": "قريب: ينقصها الفعل *is*: *She is a doctor*." },
+        { "match": "She are a doctor", "message": "قريب: مع *she* يُستعمل *is*، لا *are*." }
+      ]
+    },
+    {
+      "id": "ij-nahnu-min-misr",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **نحن من مصر.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "«نحن» هي *we*، والفعل معها *are*.",
+        "«من» هنا *from*، واسم البلد *Egypt*."
+      ],
+      "solution": "**We are from Egypt.** أو *We're from Egypt*. ولاحظ أن *Egypt* تبدأ بحرف كبير.",
+      "answers": ["We are from Egypt", "We're from Egypt", "We are Egyptian", "We're Egyptian", "We are Egyptians", "We're Egyptians"],
+      "feedback": [
+        { "match": "We from Egypt", "message": "قريب: ينقصها الفعل *are*: *We are from Egypt*." },
+        { "match": "We is from Egypt", "message": "قريب: مع *we* يُستعمل *are*: *We are from Egypt*." },
+        { "match": "We are from the Egypt", "message": "قريب جدًا: لا أداة قبل *Egypt*: *We are from Egypt*." }
+      ]
+    },
+    {
+      "id": "ij-damir-at-tawila",
+      "type": "choice",
+      "prompt": "*The table is new.* ثم: *___ is big.* أيّ ضمير يناسب «الطاولة»؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هل للأشياء جنس في الإنجليزية؟",
+        "ضمير واحد لكل شيء وحيوان."
+      ],
+      "solution": "**It**: *It is big.* الأشياء في الإنجليزية بلا جنس، فيُشار إليها كلها بـ*it*، مع أن «الطاولة» مؤنثة في العربية.",
+      "options": [
+        { "id": "a", "label": "*It*", "correct": true, "feedback": "صحيح! *it* لكل شيء." },
+        { "id": "b", "label": "*She*", "correct": false, "feedback": "ليس بعد: «الطاولة» مؤنثة في العربية، لكن *she* في الإنجليزية للمرأة فقط." },
+        { "id": "c", "label": "*He*", "correct": false, "feedback": "ليس بعد: *he* للرجل فقط. للأشياء *it*." },
+        { "id": "d", "label": "*They*", "correct": false, "feedback": "ليس بعد: *they* للجمع، وهي طاولة واحدة." }
+      ]
+    },
+    {
+      "id": "ij-an-engineer",
+      "type": "choice",
+      "prompt": "أكمل: *She is ___ engineer.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "بأيّ صوت تبدأ *engineer*؟",
+        "قبل صوت العلة تُستعمل الأداة التي تنتهي بـ*n*."
+      ],
+      "solution": "**an**: *She is an engineer.* تبدأ *engineer* بصوت علة، فتأتي قبلها *an*. ومثلها *an accountant* و*an artist*.",
+      "options": [
+        { "id": "a", "label": "*an*", "correct": true, "feedback": "أحسنت! *an* قبل صوت العلة." },
+        { "id": "b", "label": "*a*", "correct": false, "feedback": "ليس بعد: *a* قبل الصوت الساكن. *engineer* تبدأ بصوت علة: *an engineer*." },
+        { "id": "c", "label": "لا شيء", "correct": false, "feedback": "ليس بعد: مع المهنة المفردة لا بدّ من *a* أو *an*." }
+      ]
+    },
+    {
+      "id": "ij-an-accountant",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اكتب الكلمة الناقصة: **I'm ___ accountant.** (أنا محاسب.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "تنقص أداة التنكير.",
+        "*accountant* تبدأ بصوت علة."
+      ],
+      "solution": "**an**: *I'm an accountant.* قبل صوت العلة تُستعمل *an*، وقبل الصوت الساكن *a*.",
+      "answers": ["an", "I'm an accountant", "I am an accountant"],
+      "feedback": [
+        { "match": "a", "message": "قريب: *accountant* تبدأ بصوت علة، فتأتي قبلها *an*." },
+        { "match": "the", "message": "ليس بعد: مع المهنة تُستعمل أداة التنكير: *an accountant*." }
+      ]
+    },
+    {
+      "id": "ij-sual-al-urdun",
+      "type": "text",
+      "lang": "en",
+      "prompt": "حوّل الجملة إلى سؤال: **You are from Jordan.** (هل أنت من الأردن؟)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ليس في الإنجليزية «هل». ماذا تفعل بالفعل؟",
+        "قدّم *are* على *you*."
+      ],
+      "solution": "**Are you from Jordan?** في السؤال يتقدم الفعل *are* على الفاعل *you*. والجواب: *Yes, I am* أو *No, I'm not*.",
+      "answers": ["Are you from Jordan"],
+      "feedback": [
+        { "match": "You are from Jordan", "message": "قريب: قد يُفهم سؤالًا في الحديث إذا رفعت صوتك في آخره، لكن السؤال المعتاد يقدّم الفعل: *Are you from Jordan?*" },
+        { "match": "Is you from Jordan", "message": "قريب: مع *you* يُستعمل *are*: *Are you from Jordan?*" },
+        { "match": "Are you from the Jordan", "message": "قريب جدًا: لا أداة قبل *Jordan*: *Are you from Jordan?*" }
+      ]
+    },
+    {
+      "id": "ij-ijaba-qasira",
+      "type": "choice",
+      "prompt": "سألك أحدهم: *Are you a student?* وأنت طالب فعلًا. ما الإجابة القصيرة الصحيحة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الإجابة القصيرة: *Yes* + الضمير + الفعل.",
+        "في آخر الجملة الموجبة لا تُستعمل الصيغة المختصرة."
+      ],
+      "solution": "**Yes, I am.** في الإجابة القصيرة الموجبة تُكتب الصيغة كاملة، فلا يُقال *Yes, I'm*. أما في النفي فالمختصرة عادية: *No, I'm not*.",
+      "options": [
+        { "id": "a", "label": "*Yes, I am.*", "correct": true, "feedback": "أحسنت! هذه هي الإجابة القصيرة." },
+        { "id": "b", "label": "*Yes, I'm.*", "correct": false, "feedback": "ليس بعد: لا تُختصر *I am* في آخر الجملة الموجبة: *Yes, I am*." },
+        { "id": "c", "label": "*Yes, am I.*", "correct": false, "feedback": "ليس بعد: هذا ترتيب السؤال. في الإجابة: *Yes, I am*." },
+        { "id": "d", "label": "*Yes, I student.*", "correct": false, "feedback": "ليس بعد: الإجابة القصيرة تكتفي بالضمير والفعل: *Yes, I am*." }
+      ]
+    },
+    {
+      "id": "ij-nafy-teacher",
+      "type": "text",
+      "lang": "en",
+      "prompt": "انفِ الجملة: **He is a teacher.** (ليس معلّمًا.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "تأتي *not* بعد الفعل *is*.",
+        "يمكنك أن تختصر *is not* إلى *isn't*."
+      ],
+      "solution": "**He is not a teacher.** أو *He isn't a teacher* أو *He's not a teacher*. تأتي *not* بعد *is*، وتبقى *a* قبل المهنة.",
+      "answers": ["He is not a teacher", "He isn't a teacher", "He's not a teacher"],
+      "feedback": [
+        { "match": "He not a teacher", "message": "قريب: ينقصها الفعل *is*: *He is not a teacher*." },
+        { "match": "He isn't teacher", "message": "قريب جدًا: تبقى *a* قبل المهنة: *He isn't a teacher*." },
+        { "match": "He is not teacher", "message": "قريب جدًا: تبقى *a* قبل المهنة: *He is not a teacher*." },
+        { "match": "He don't a teacher", "message": "ليس بعد: مع *to be* يكفي *not* بعد الفعل: *He isn't a teacher*." }
+      ]
+    },
+    {
+      "id": "ij-arab-arabic",
+      "type": "choice",
+      "prompt": "أكمل: *I speak ___.* (أتكلم العربية.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ثلاث كلمات تُترجم «عربي». أيّها للغة؟",
+        "*Arab* للناس، و*Arabian* لشبه الجزيرة."
+      ],
+      "solution": "**Arabic**: *I speak Arabic.* فـ*Arabic* للغة والخط والأرقام، و*Arab* للناس والبلاد (*I'm Arab*)، و*Arabian* لشبه الجزيرة العربية وبعض الأسماء الثابتة.",
+      "options": [
+        { "id": "a", "label": "*Arabic*", "correct": true, "feedback": "أحسنت! *Arabic* اسم اللغة." },
+        { "id": "b", "label": "*Arab*", "correct": false, "feedback": "ليس بعد: *Arab* للناس: *I'm Arab*. أما اللغة فـ*Arabic*." },
+        { "id": "c", "label": "*Arabian*", "correct": false, "feedback": "ليس بعد: *Arabian* لشبه الجزيرة العربية، مثل *the Arabian Peninsula*." }
+      ]
+    },
+    {
+      "id": "ij-ashur-bil-bard",
+      "type": "choice",
+      "prompt": "في يوم شتوي تقول لصديقك: «أشعر بالبرد». ماذا تقول بالإنجليزية؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الإحساس بالبرد يُعبَّر عنه بـ*to be* مع صفة.",
+        "*have a cold* معناها شيء آخر تمامًا."
+      ],
+      "solution": "**I'm cold.** الإحساس بالبرد والحر والجوع يُعبَّر عنه بـ*to be* مع صفة: *I'm cold*، *I'm hot*، *I'm hungry*. أما *I have a cold* فمعناها «عندي زكام».",
+      "options": [
+        { "id": "a", "label": "*I'm cold.*", "correct": true, "feedback": "أحسنت! *to be* مع الصفة *cold*." },
+        { "id": "b", "label": "*I have a cold.*", "correct": false, "feedback": "ليس بعد: *I have a cold* معناها «عندي زكام»." },
+        { "id": "c", "label": "*I have cold.*", "correct": false, "feedback": "ليس بعد: للإحساس بالبرد يُستعمل *to be*: *I'm cold*." }
+      ]
+    },
+    {
+      "id": "ij-huma-taliban",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **هما طالبان.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "ليس في الإنجليزية مثنى: أيّ ضمير تستعمل لاثنين؟",
+        "ومع الجمع لا تُستعمل *a*، ويُضاف *s* إلى الاسم."
+      ],
+      "solution": "**They are students.** أو *They're students*. الإنجليزية بلا مثنى، فـ«هما» = *they*، و«طالبان» جمع عادي *students* بلا *a*. ويصحّ أيضًا *They are both students* (كلاهما طالب).",
+      "answers": ["They are students", "They're students", "They are both students", "They're both students"],
+      "feedback": [
+        { "match": "They are a students", "message": "قريب: مع الجمع لا تُستعمل *a*: *They are students*." },
+        { "match": "They are student", "message": "قريب: الاسم بعد *they* جمع: *students*." },
+        { "match": "They are two students", "message": "قريب: الجملة مفهومة، لكن الإنجليزية لا تحتاج هنا إلى ذكر العدد: *They are students*، أو *They are both students*." },
+        { "match": "They students", "message": "قريب: ينقصها الفعل *are*: *They are students*." }
+      ]
+    },
+    {
+      "id": "ij-al-jaw-harr",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **الجو حار اليوم.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "تحتاج الإنجليزية إلى فاعل حتى في الحديث عن الجو.",
+        "ابدأ بـ*It…*"
+      ],
+      "solution": "**It is hot today.** أو *It's hot today*. تحتاج الإنجليزية إلى الفاعل *it* حين تتحدث عن الجو والوقت. ويصحّ أيضًا *The weather is hot today*.",
+      "answers": ["It is hot today", "It's hot today", "Today it is hot", "Today it's hot", "Today, it is hot", "Today, it's hot", "The weather is hot today", "It's very hot today", "It is very hot today"],
+      "feedback": [
+        { "match": "Is hot today", "message": "قريب: ينقصها الفاعل *it*: *It is hot today*." },
+        { "match": "It hot today", "message": "قريب: ينقصها الفعل *is*: *It is hot today*." },
+        { "match": "The weather hot today", "message": "قريب: ينقصها الفعل *is*: *The weather is hot today*." }
+      ]
+    }
+  ]
+}

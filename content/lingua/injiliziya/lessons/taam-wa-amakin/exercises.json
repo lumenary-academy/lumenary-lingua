@@ -1,0 +1,241 @@
+{
+  "lesson": "taam-wa-amakin",
+  "exercises": [
+    {
+      "id": "ij-uhibbu-al-qahwa",
+      "type": "choice",
+      "prompt": "تريد أن تقول إنك تحب القهوة عمومًا، أيّ قهوة. كيف تقولها؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هل تقصد قهوة بعينها يعرفها السامع، أم القهوة كلها؟",
+        "في الكلام العام تضع العربية «ال»، أما الإنجليزية فلا تضع أداة مع غير المعدود."
+      ],
+      "solution": "**I like coffee.** الكلام هنا عام، فلا أداة قبل *coffee*. أما *I like the coffee* فمعناها أنك تحب قهوة محددة، كقهوة هذا المقهى، و*a coffee* فنجان واحد من القهوة.",
+      "options": [
+        { "id": "a", "label": "*I like coffee.*", "correct": true, "feedback": "أحسنت! القهوة عمومًا بلا أداة." },
+        { "id": "b", "label": "*I like the coffee.*", "correct": false, "feedback": "قريب: الجملة صحيحة إن قصدت قهوة بعينها، كقهوة هذا المقهى. أما للقهوة عمومًا فقل *I like coffee*." },
+        { "id": "c", "label": "*I like a coffee.*", "correct": false, "feedback": "ليس بعد: *a coffee* فنجان واحد من القهوة، لا القهوة عمومًا." }
+      ]
+    },
+    {
+      "id": "ij-al-hayat-jamila",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم إلى الإنجليزية: **الحياة جميلة.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "هل تتكلم عن حياة بعينها، أم عن الحياة عمومًا؟",
+        "الكلمة الإنجليزية للحياة هي *life*، والفعل *is* لا بدّ منه."
+      ],
+      "solution": "**Life is beautiful.** في العربية نقول «الحياة» بـ«ال» لأن الكلام عام، أما الإنجليزية فلا تضع أداة في الكلام العام عن غير المعدود. ويصحّ أيضًا *Life is good* بمعنى قريب.",
+      "answers": ["Life is beautiful", "Life's beautiful"],
+      "feedback": [
+        { "match": "The life is beautiful", "message": "قريب جدًا: احذف *the*. في الكلام العام تقول الإنجليزية *Life is beautiful*، بلا أداة." },
+        { "match": "Life beautiful", "message": "قريب: ينقصها الفعل *is*: *Life is beautiful*." },
+        { "match": "The life beautiful", "message": "ليس بعد: احذف *the* وأضف *is*: *Life is beautiful*." }
+      ]
+    },
+    {
+      "id": "ij-a-aw-an-egg",
+      "type": "choice",
+      "prompt": "أكمل: *I'd like ___ egg, please.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "بماذا تبدأ كلمة *egg*: بصوت ساكن أم بصوت علة؟",
+        "*an* قبل صوت العلة."
+      ],
+      "solution": "**an egg.** تبدأ *egg* بصوت علة، فتأتي قبلها *an*. ومثلها *an apple* و*an orange*. أما *the* فتعني بيضة معروفة لكما، وهنا تطلب أيّ بيضة.",
+      "options": [
+        { "id": "a", "label": "*a*", "correct": false, "feedback": "ليس بعد: *a* قبل الصوت الساكن، و*egg* تبدأ بصوت علة." },
+        { "id": "b", "label": "*an*", "correct": true, "feedback": "أحسنت! *an egg*." },
+        { "id": "c", "label": "*the*", "correct": false, "feedback": "ليس بعد: *the* لبيضة يعرفها السامع بعينها. هنا تطلب بيضة ما." }
+      ]
+    },
+    {
+      "id": "ij-a-university",
+      "type": "choice",
+      "prompt": "أكمل: *Leicester has ___ university and ___ old market.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "اختر بحسب الصوت الأول لا الحرف الأول.",
+        "كيف تُنطق *university*؟ تبدأ بصوت يشبه الياء /j/."
+      ],
+      "solution": "**a university … an old market.** تبدأ *university* بحرف علة لكن بصوت ساكن /j/ (كالياء في «يوم»)، فتأخذ *a*. وتبدأ *old* بصوت علة، فتأخذ *an*. القاعدة إذن بحسب الصوت لا بحسب الحرف.",
+      "options": [
+        { "id": "a", "label": "*a … an*", "correct": true, "feedback": "أحسنت! *a university* لأنها تبدأ بصوت /j/، و*an old market*." },
+        { "id": "b", "label": "*an … an*", "correct": false, "feedback": "قريب: *university* تُكتب بحرف علة لكنها تبدأ بصوت /j/، فتأخذ *a*." },
+        { "id": "c", "label": "*a … a*", "correct": false, "feedback": "قريب: *a university* صحيحة، لكن *old* تبدأ بصوت علة، فتقول *an old market*." }
+      ]
+    },
+    {
+      "id": "ij-there-are-banks",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل بكلمة واحدة: **There ___ two banks near the station.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هل *two banks* مفرد أم جمع؟",
+        "مع الجمع: *there are*."
+      ],
+      "solution": "**are**، فتصير الجملة *There are two banks near the station.* مع المفرد وغير المعدود نقول *there is*، ومع الجمع *there are*.",
+      "answers": ["are", "There are two banks near the station"],
+      "feedback": [
+        { "match": "is", "message": "ليس بعد: *two banks* جمع، فنقول *There are*." },
+        { "match": "have", "message": "ليس بعد: لقول «يوجد» تستعمل الإنجليزية *there are* مع الجمع، لا *have*." }
+      ]
+    },
+    {
+      "id": "ij-masjid-qurb-al-mahatta",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **يوجد مسجد قرب المحطة.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ابدأ بـ*There is…*",
+        "«مسجد» نكرة، فتحتاج إلى *a*. و«المحطة» معروفة، فتحتاج إلى *the*."
+      ],
+      "solution": "**There is a mosque near the station.** ويصحّ *There's a mosque near the station*. لاحظ الأداتين: *a mosque* (مسجد ما، نكرة) و*the station* (المحطة المعروفة).",
+      "answers": [
+        "There is a mosque near the station",
+        "There's a mosque near the station",
+        "There is a mosque close to the station",
+        "There's a mosque close to the station",
+        "There is a mosque near the train station",
+        "There's a mosque near the train station"
+      ],
+      "feedback": [
+        { "match": "Is a mosque near the station", "message": "قريب: ابدأ بـ*There*: *There is a mosque near the station*." },
+        { "match": "There is mosque near the station", "message": "قريب جدًا: ينقصها *a* قبل *mosque*، لأنه مسجد ما." },
+        { "match": "There is a mosque near station", "message": "قريب جدًا: ينقصها *the* قبل *station*، لأنها المحطة المعروفة." },
+        { "match": "Near the station is a mosque", "message": "قريب: هذا ترتيب الجملة العربية. ابدأ بـ*There is*: *There is a mosque near the station*." }
+      ]
+    },
+    {
+      "id": "ij-advice",
+      "type": "choice",
+      "prompt": "أيّ الجمل صحيحة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "هل *advice* معدودة في الإنجليزية؟",
+        "«نصائح» جمع في العربية، لكن *advice* لا تأخذ *s* ولا *an*."
+      ],
+      "solution": "**Can you give me some advice?** كلمة *advice* غير معدودة، فلا تأخذ *an* ولا *s*. ولنصيحة واحدة: *a piece of advice*.",
+      "options": [
+        { "id": "a", "label": "*Can you give me some advice?*", "correct": true, "feedback": "أحسنت! *advice* غير معدودة، فنقول *some advice*." },
+        { "id": "b", "label": "*Can you give me an advice?*", "correct": false, "feedback": "ليس بعد: *advice* غير معدودة، فلا تأخذ *an*. قل *some advice* أو *a piece of advice*." },
+        { "id": "c", "label": "*Can you give me some advices?*", "correct": false, "feedback": "قريب: «نصائح» جمع في العربية، لكن *advice* لا جمع لها في الإنجليزية: *some advice*." }
+      ]
+    },
+    {
+      "id": "ij-any-bread",
+      "type": "choice",
+      "prompt": "أكمل: *Sorry, we don't have ___ bread today.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الجملة منفية.",
+        "في النفي والسؤال نستعمل عادةً *any*."
+      ],
+      "solution": "**any**: *Sorry, we don't have any bread today.* في النفي والسؤال نستعمل *any*، وفي الإثبات *some*. و*bread* غير معدودة، فلا تأخذ *a*.",
+      "options": [
+        { "id": "a", "label": "*some*", "correct": false, "feedback": "ليس بعد: *some* للإثبات. الجملة منفية، فنقول *any*." },
+        { "id": "b", "label": "*any*", "correct": true, "feedback": "أحسنت! في النفي: *any*." },
+        { "id": "c", "label": "*a*", "correct": false, "feedback": "ليس بعد: *bread* غير معدودة، فلا تأخذ *a*. لرغيف واحد قل *a loaf of bread*." }
+      ]
+    },
+    {
+      "id": "ij-how-much-rice",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل بكلمة واحدة: **How ___ rice do we need for the guests?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "هل *rice* معدود أم غير معدود؟",
+        "*how many* للمعدود، و*how …* لغير المعدود."
+      ],
+      "solution": "**much**: *How much rice do we need?* الأرز غير معدود، فنقول *how much*. أما مع المعدود فنقول *how many*: *How many eggs do we need?*",
+      "answers": ["much", "How much rice do we need for the guests"],
+      "feedback": [
+        { "match": "many", "message": "قريب: *how many* للمعدود، و*rice* غير معدود، فنقول *how much*." }
+      ]
+    },
+    {
+      "id": "ij-the-book",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل بأداة: **I bought a book and a pen. ___ book is very interesting.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ذكرت الكتاب قبل قليل. هل يعرف السامع الآن أيّ كتاب تقصد؟",
+        "المرة الأولى *a book*، والمرة الثانية…"
+      ],
+      "solution": "**The**: *The book is very interesting.* في المرة الأولى قلت *a book* لأن السامع لا يعرفه، وفي المرة الثانية صار معروفًا لكما، فتقول *the book*.",
+      "answers": ["The", "The book is very interesting"],
+      "feedback": [
+        { "match": "A", "message": "قريب: *a book* للمرة الأولى. الآن يعرف السامع أيّ كتاب، فنقول *The book*." },
+        { "match": "This", "message": "قريب: *This book* مفهومة، لكن المطلوب أداة. الكتاب معروف الآن، فنقول *The book*." }
+      ]
+    },
+    {
+      "id": "ij-could-i-have",
+      "type": "text",
+      "lang": "en",
+      "prompt": "تطلب شايًا في مقهى بأدب. أكمل بكلمة واحدة: **___ I have a tea, please?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "هذا سؤال مهذب يطلب شيئًا.",
+        "رأيت هذه العبارة في الحوار: حمزة طلب بها الدجاج."
+      ],
+      "solution": "**Could**: *Could I have a tea, please?* وهذه أكثر الصيغ تهذيبًا وشيوعًا. ويصحّ أيضًا *Can I have…?* (أقل رسمية) و*May I have…?* (أكثر رسمية). أما *Give me a tea* فتبدو جافة في الإنجليزية.",
+      "answers": ["Could", "Can", "May", "Could I have a tea, please", "Could I have a tea please", "Can I have a tea, please", "Can I have a tea please"],
+      "feedback": [
+        { "match": "Give", "message": "ليس بعد: الجملة هنا سؤال مهذب، فتبدأ بـ*Could*: *Could I have a tea, please?*" },
+        { "match": "Do", "message": "ليس بعد: للطلب المهذب نقول *Could I have…?*" }
+      ]
+    },
+    {
+      "id": "ij-between",
+      "type": "choice",
+      "prompt": "على يمين المقهى مصرف، وعلى يساره صيدلية. أكمل: *The café is ___ the bank and the pharmacy.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "المقهى في الوسط.",
+        "الكلمة تأتي مع *and* بين شيئين."
+      ],
+      "solution": "**between**: *The café is between the bank and the pharmacy.* و*next to* لشيء واحد بجانبه، و*opposite* للجهة المقابلة من الشارع.",
+      "options": [
+        { "id": "a", "label": "*next to*", "correct": false, "feedback": "قريب: المقهى بجانب كل منهما، لكن مع شيئين تقول *between … and …*." },
+        { "id": "b", "label": "*between*", "correct": true, "feedback": "أحسنت! *between the bank and the pharmacy*." },
+        { "id": "c", "label": "*opposite*", "correct": false, "feedback": "ليس بعد: *opposite* للجهة المقابلة من الشارع." }
+      ]
+    },
+    {
+      "id": "ij-does-it-contain-pork",
+      "type": "choice",
+      "prompt": "تريد أن تعرف إن كان في الطبق لحم خنزير. ماذا تسأل؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "السؤال في المضارع البسيط مع *it* يبدأ بـ*Does*.",
+        "بعد *does* يأتي الفعل في صيغته المجردة، بلا *s*."
+      ],
+      "solution": "**Does it contain pork?** في السؤال نستعمل *does* مع *it*، ويأتي الفعل بعدها بلا *s*: *contain*. ويصحّ أيضًا سؤال أقصر: *Is there pork in this?*",
+      "options": [
+        { "id": "a", "label": "*Does it contain pork?*", "correct": true, "feedback": "أحسنت! *Does* + الصيغة المجردة *contain*." },
+        { "id": "b", "label": "*Is it contain pork?*", "correct": false, "feedback": "ليس بعد: *contain* فعل عادي، فالسؤال يبدأ بـ*Does*، لا بـ*Is*." },
+        { "id": "c", "label": "*Does it contains pork?*", "correct": false, "feedback": "قريب جدًا: بعد *does* يأتي الفعل بلا *s*: *Does it contain pork?*" }
+      ]
+    }
+  ]
+}

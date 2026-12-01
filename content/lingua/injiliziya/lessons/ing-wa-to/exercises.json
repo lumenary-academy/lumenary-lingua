@@ -1,0 +1,233 @@
+{
+  "lesson": "ing-wa-to",
+  "exercises": [
+    {
+      "id": "ij-enjoy-cooking",
+      "type": "choice",
+      "prompt": "أيّ جملة صحيحة؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*enjoy* من الأفعال التي يتبعها نمط واحد فقط.",
+        "قارن بـ*avoid* و*finish*."
+      ],
+      "solution": "**I enjoy cooking for my friends.** الفعل *enjoy* يتبعه *-ing* دائمًا، مثل *avoid* و*finish* و*mind*.",
+      "options": [
+        { "id": "a", "label": "*I enjoy to cook for my friends.*", "correct": false, "feedback": "قريب: لكن *enjoy* لا يتبعه المصدر بـ*to*. قل *I enjoy cooking*." },
+        { "id": "b", "label": "*I enjoy cooking for my friends.*", "correct": true, "feedback": "أحسنت! *enjoy* + *-ing*." },
+        { "id": "c", "label": "*I enjoy cook for my friends.*", "correct": false, "feedback": "ليس بعد: بعد *enjoy* تأتي صيغة *-ing*: *cooking*." }
+      ]
+    },
+    {
+      "id": "ij-want-you-to-come",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **أريد أن تأتي إلى حفل زفافي.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "لا تترجم «أن» بـ*that*.",
+        "البنية: *want* + المفعول به (*you*) + المصدر بـ*to*."
+      ],
+      "solution": "**I want you to come to my wedding.** الإنجليزية تجعل الشخص الآخر مفعولًا به، ثم المصدر بـ*to*. ويصحّ بأدب أكثر: *I'd like you to come to my wedding*.",
+      "answers": [
+        "I want you to come to my wedding",
+        "I'd like you to come to my wedding",
+        "I would like you to come to my wedding",
+        "I want you to come to my wedding party",
+        "I want you to come to my wedding celebration"
+      ],
+      "feedback": [
+        { "match": "I want that you come to my wedding", "message": "قريب من العربية، لكن الإنجليزية لا تقول *want that*. قل *I want you to come to my wedding*." },
+        { "match": "I want you come to my wedding", "message": "قريب جدًا: تنقصها *to*: *I want you to come*." },
+        { "match": "I want for you to come to my wedding", "message": "قريب: تُسمع في بعض اللهجات الأمريكية، لكن الصيغة المعيارية *I want you to come*." }
+      ]
+    },
+    {
+      "id": "ij-asked-him-to-wait",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **طلبتُ منه أن ينتظر.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الفعل *ask* في الماضي: *asked*.",
+        "*ask* + المفعول به + المصدر بـ*to*."
+      ],
+      "solution": "**I asked him to wait.** لا تحتاج إلى «من» ولا إلى *that*: *ask someone to do something*.",
+      "answers": ["I asked him to wait"],
+      "feedback": [
+        { "match": "I asked from him to wait", "message": "قريب: «طلب منه» = *asked him*، بلا *from*." },
+        { "match": "I asked him that he waits", "message": "قريب من العربية، لكن الإنجليزية تقول *I asked him to wait*." },
+        { "match": "I asked him to waiting", "message": "قريب: بعد *to* هنا الصيغة المجردة: *to wait*." }
+      ]
+    },
+    {
+      "id": "ij-stop-meaning",
+      "type": "choice",
+      "prompt": "*On the way home, I stopped to buy some bread.* ماذا حدث؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*stop* + المصدر بـ*to* = توقف **لكي** يفعل شيئًا.",
+        "*stop* + *-ing* = ترك عادة."
+      ],
+      "solution": "**توقف في الطريق لكي يشتري خبزًا.** أما *I stopped buying bread* فتعني أنه لم يعد يشتري الخبز.",
+      "options": [
+        { "id": "a", "label": "لم يعد يشتري الخبز.", "correct": false, "feedback": "ليس بعد: هذا معنى *stopped buying bread*. أما *stopped to buy* فتعني توقف لكي يشتري." },
+        { "id": "b", "label": "توقف في الطريق لكي يشتري خبزًا.", "correct": true, "feedback": "صحيح! *to buy* هنا للغاية." },
+        { "id": "c", "label": "نسي أن يشتري الخبز.", "correct": false, "feedback": "ليس بعد: النسيان *forgot to buy*." }
+      ]
+    },
+    {
+      "id": "ij-remember-to-lock",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل بالصيغة الصحيحة لـ*lock*: **Remember ______ the door when you leave.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "هل هي ذكرى من الماضي، أم مهمة في المستقبل؟",
+        "للمهمة: *remember* + المصدر بـ*to*."
+      ],
+      "solution": "**to lock** ← *Remember to lock the door when you leave.* مهمة لم تُنجز بعد. أما *I remember locking the door* فذكرى: أتذكّر أني أقفلته.",
+      "answers": ["to lock", "Remember to lock the door when you leave"],
+      "feedback": [
+        { "match": "locking", "message": "قريب: *remember locking* لذكرى من الماضي. للمهمة قل *to lock*." },
+        { "match": "lock", "message": "قريب جدًا: تنقصها *to*: *Remember to lock the door*." }
+      ]
+    },
+    {
+      "id": "ij-forget-meeting",
+      "type": "choice",
+      "prompt": "تتذكّر يوم لقائك الأول بصديقك المقرّب. أيّ جملة تعبّر عن ذلك؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "اللقاء حدث فعلًا في الماضي.",
+        "*forget* + *-ing* لذكرى؛ *forget* + *to* لمهمة لم تُنجز."
+      ],
+      "solution": "**I'll never forget meeting him.** صيغة *-ing* تنظر إلى ماضٍ حدث فعلًا. أما *I forgot to meet him* فتعني أنك نسيت الموعد فلم تلقه.",
+      "options": [
+        { "id": "a", "label": "*I'll never forget meeting him.*", "correct": true, "feedback": "أحسنت! ذكرى من الماضي: *forget* + *-ing*." },
+        { "id": "b", "label": "*I'll never forget to meet him.*", "correct": false, "feedback": "قريب: هذه تعني أنك لن تنسى موعدًا قادمًا معه، لا ذكرى لقاء مضى." },
+        { "id": "c", "label": "*I forgot to meet him.*", "correct": false, "feedback": "ليس بعد: هذه تعني أن اللقاء لم يحدث لأنك نسيته." }
+      ]
+    },
+    {
+      "id": "ij-look-forward-seeing",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل آخر الرسالة بالصيغة الصحيحة لـ*see*: **I look forward to ______ you next week.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "جرّب أن تضع اسمًا بعد *to*: *I look forward to the meeting*. هل تصحّ؟",
+        "إذا كانت *to* حرف جر، فبعدها *-ing*."
+      ],
+      "solution": "**seeing** ← *I look forward to seeing you next week.* *to* في *look forward to* حرف جر، فيأتي بعدها *-ing*.",
+      "answers": ["seeing", "I look forward to seeing you next week"],
+      "feedback": [
+        { "match": "see", "message": "قريب جدًا، وهو خطأ يقع فيه كثيرون: *to* هنا حرف جر، فقل *seeing*." },
+        { "match": "seeing you", "message": "صحيح المعنى! لكن املأ الفراغ بكلمة واحدة: *seeing*." }
+      ]
+    },
+    {
+      "id": "ij-came-to-study",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **جئتُ إلى بريطانيا لأدرس الطب.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الغاية بفعل: *to* + الصيغة المجردة.",
+        "«بريطانيا» = *the UK* أو *Britain*، و«الطب» = *medicine*."
+      ],
+      "solution": "**I came to the UK to study medicine.** الغاية بفعل تأتي بـ*to*. ويصحّ *Britain* و*Great Britain*، و*in order to study* أكثر رسمية.",
+      "answers": [
+        "I came to the UK to study medicine",
+        "I came to Britain to study medicine",
+        "I came to Great Britain to study medicine",
+        "I came to the UK in order to study medicine",
+        "I came to Britain in order to study medicine",
+        "I came to the United Kingdom to study medicine",
+        "I came to the United Kingdom in order to study medicine"
+      ],
+      "feedback": [
+        { "match": "I came to the UK for study medicine", "message": "قريب: مع الفعل تُستعمل *to*، لا *for*: *to study medicine*." },
+        { "match": "I came to the UK for to study medicine", "message": "قريب: لا تجمع *for* و*to*؛ قل *to study medicine*." },
+        { "match": "I came to UK to study medicine", "message": "قريب جدًا: يُقال *the UK* بأداة التعريف." }
+      ]
+    },
+    {
+      "id": "ij-made-me-laugh",
+      "type": "choice",
+      "prompt": "أيّ جملة صحيحة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "بعد *make* + مفعول به تأتي الصيغة المجردة.",
+        "لا *to* ولا *-ing*."
+      ],
+      "solution": "**His story made me laugh.** بعد *make* و*let* + مفعول به تأتي الصيغة المجردة بلا *to*.",
+      "options": [
+        { "id": "a", "label": "*His story made me to laugh.*", "correct": false, "feedback": "قريب: لا تأتي *to* بعد *made me*." },
+        { "id": "b", "label": "*His story made me laughing.*", "correct": false, "feedback": "ليس بعد: بعد *made me* الصيغة المجردة *laugh*." },
+        { "id": "c", "label": "*His story made me laugh.*", "correct": true, "feedback": "أحسنت! *make* + مفعول به + الصيغة المجردة." }
+      ]
+    },
+    {
+      "id": "ij-interested-in",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **أنا مهتم بتعلّم التركية.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«مهتم بـ» = *interested in*.",
+        "بعد حرف الجر *in* يأتي *-ing*."
+      ],
+      "solution": "**I'm interested in learning Turkish.** بعد حرف الجر يأتي الفعل بصيغة *-ing*. وأسماء اللغات تبدأ بحرف كبير: *Turkish*.",
+      "answers": ["I'm interested in learning Turkish", "I am interested in learning Turkish", "I'm interested in studying Turkish", "I am interested in studying Turkish"],
+      "feedback": [
+        { "match": "I'm interested in learn Turkish", "message": "قريب: بعد *in* تأتي صيغة *-ing*: *learning*." },
+        { "match": "I'm interested to learn Turkish", "message": "قريب: *interested in learning* هي الصيغة المعتادة لهذا المعنى." },
+        { "match": "I'm interesting in learning Turkish", "message": "قريب: *interesting* = مثير للاهتمام. للشخص المهتم قل *interested*." }
+      ]
+    },
+    {
+      "id": "ij-suggested-taking",
+      "type": "choice",
+      "prompt": "أيّ جملة صحيحة؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*suggest* لا يتبعه المصدر بـ*to*.",
+        "ولا يُقال *suggest someone to do*."
+      ],
+      "solution": "**She suggested taking the train.** يتبع *suggest* صيغة *-ing*، أو *that* وجملة: *She suggested that we take the train*. أما *suggested us to take* فخطأ شائع جدًا.",
+      "options": [
+        { "id": "a", "label": "*She suggested us to take the train.*", "correct": false, "feedback": "قريب، وهو خطأ شائع جدًا: *suggest* لا يأخذ مفعولًا به + *to*. قل *She suggested taking the train*." },
+        { "id": "b", "label": "*She suggested taking the train.*", "correct": true, "feedback": "أحسنت! *suggest* + *-ing*." },
+        { "id": "c", "label": "*She suggested to take the train.*", "correct": false, "feedback": "قريب: *suggest* يتبعه *-ing* أو *that* وجملة، لا المصدر بـ*to*." }
+      ]
+    },
+    {
+      "id": "ij-do-you-mind",
+      "type": "choice",
+      "prompt": "سألك جارك في القطار: *Do you mind if I open the window?* ولا مانع عندك. ماذا تقول؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "السؤال: «هل تمانع؟»",
+        "إذا لم تكن تمانع، فالجواب نفي."
+      ],
+      "solution": "**No, not at all. Go ahead.** السؤال عن الممانعة، فالموافقة تكون بالنفي. أما *Yes, I do* فتعني «نعم، أمانع».",
+      "options": [
+        { "id": "a", "label": "*Yes, I do. Go ahead.*", "correct": false, "feedback": "ليس بعد: *Yes, I do* تعني «نعم، أمانع»، ثم *Go ahead* تعني «تفضّل»، فيرتبك السامع." },
+        { "id": "b", "label": "*No, not at all. Go ahead.*", "correct": true, "feedback": "أحسنت! «لا، لا أمانع أبدًا. تفضّل.»" },
+        { "id": "c", "label": "*Yes, please.*", "correct": false, "feedback": "قريب من قصدك، وقد يفهمها بعض الناس موافقة، لكنها جواب مربك عن سؤال يبدأ بـ«هل تمانع؟». الأوضح *No, not at all*." }
+      ]
+    }
+  ]
+}

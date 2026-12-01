@@ -1,0 +1,215 @@
+{
+  "lesson": "khitaba",
+  "exercises": [
+    {
+      "id": "ij-four-score",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*Four score and seven years ago…* كم سنة تعني *four score and seven*؟ اكتب العدد بالأرقام أو بالكلمات الإنجليزية.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*a score* = عشرون.",
+        "أربعة في عشرين، ثم أضف سبعة."
+      ],
+      "solution": "**87**: *four score* = 4 × 20 = 80، ثم *and seven* = 87. ومن 1863 إلى الوراء 87 سنة نصل إلى 1776، سنة إعلان الاستقلال الأمريكي.",
+      "answers": ["87", "eighty-seven", "eighty seven"],
+      "feedback": [
+        {"match": "47", "message": "قريب: *score* عشرون لا عشرة. أربعة في عشرين ثمانون، وسبعة: 87."},
+        {"match": "27", "message": "ليس بعد: *four score* = أربعة في عشرين = 80. ثم أضف سبعة: 87."},
+        {"match": "11", "message": "ليس بعد: *four score* ليست أربعة وحسب؛ *score* = عشرون. فالمجموع 87."}
+      ]
+    },
+    {
+      "id": "ij-tricolon",
+      "type": "choice",
+      "prompt": "أيّ هذه الجمل مبنية على **التثليث** (*tricolon*)؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "التثليث: ثلاثة عناصر متوازية البناء.",
+        "عُدّ العناصر المتشابهة في كل جملة."
+      ],
+      "solution": "**government of the people, by the people, for the people**: ثلاث عبارات متوازية، يتغيّر فيها حرف الجر وحده. وهو من أشهر الأمثلة على التثليث في الإنجليزية.",
+      "options": [
+        {"id": "a", "label": "*government of the people, by the people, for the people*", "correct": true, "feedback": "أحسنت! ثلاث عبارات متوازية: *of*، *by*، *for*."},
+        {"id": "b", "label": "*What, to the American slave, is your 4th of July?*", "correct": false, "feedback": "ليس بعد: هذا استفهام بلاغي، لا تثليث."},
+        {"id": "c", "label": "*Ask not what your country can do for you — ask what you can do for your country.*", "correct": false, "feedback": "ليس بعد: هذا عكس وتبديل (*chiasmus*): الكلمات نفسها بترتيب معكوس."}
+      ]
+    },
+    {
+      "id": "ij-chiasmus",
+      "type": "choice",
+      "prompt": "ما اسم الأسلوب في جملة كينيدي: *Ask not what your country can do for you — ask what you can do for your country*؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "انظر إلى *your country* و*you* في الشطرين.",
+        "في البلاغة العربية مثاله المشهور «كلام الملوك ملوك الكلام»."
+      ],
+      "solution": "**العكس والتبديل** (*chiasmus*): الكلمات نفسها تعود في الشطر الثاني بترتيب معكوس (*your country … you* ثم *you … your country*)، كما في «كلام الملوك ملوك الكلام».",
+      "options": [
+        {"id": "a", "label": "التثليث (*tricolon*)", "correct": false, "feedback": "ليس بعد: هنا شطران لا ثلاثة، والصنعة في عكس الترتيب."},
+        {"id": "b", "label": "العكس والتبديل (*chiasmus*)", "correct": true, "feedback": "أحسنت! الترتيب ينعكس في الشطر الثاني."},
+        {"id": "c", "label": "السجع", "correct": false, "feedback": "ليس بعد: لا توافق هنا في أواخر الكلمات. الصنعة في عكس الترتيب."}
+      ]
+    },
+    {
+      "id": "ij-say-did",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل مقابلة لنكولن: *The world will little note, nor long remember what we say here, but it can never forget what they ______ here.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "المقابلة بين القول والفعل.",
+        "الفعل في الماضي، لأن الجنود قاتلوا وماتوا قبل الخطبة."
+      ],
+      "solution": "**did**: *what we say here* مقابل *what they did here*. القول (الحاضر، نحن) مقابل الفعل (الماضي، هم). وهذه مقابلة بالمعنى البلاغي العربي: معنيان متقابلان في تركيبين متوازيين.",
+      "answers": ["did"],
+      "feedback": [
+        {"match": "do", "message": "قريب: الجنود فعلوا ذلك في الماضي، فالفعل *did*."},
+        {"match": "done", "message": "قريب: بلا *have* نحتاج إلى الماضي البسيط: *did*."},
+        {"match": "said", "message": "ليس بعد: المقابلة بين القول والفعل، فالكلمة *did* لا *said*."}
+      ]
+    },
+    {
+      "id": "ij-people",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل خاتمة خطبة غيتيسبرغ: *government of the people, by the people, for the ______, shall not perish from the earth.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "التثليث يكرّر الكلمة نفسها ثلاث مرات.",
+        "«الشعب»."
+      ],
+      "solution": "**people**: *of the people, by the people, for the people*. الكلمة تتكرر، وحرف الجر وحده يتغيّر، فيسمع السامع الإيقاع قبل أن يفكر في المعنى.",
+      "answers": ["people", "the people"],
+      "feedback": [
+        {"match": "peoples", "message": "قريب: *people* هنا بمعنى «الشعب»، بلا *-s*."},
+        {"match": "nation", "message": "قريب في المعنى، لكن التثليث يكرّر الكلمة نفسها: *people*."}
+      ]
+    },
+    {
+      "id": "ij-signpost",
+      "type": "choice",
+      "prompt": "انتهيت من نقطتك الأولى، وتريد أن تخبر السامعين أنك تنتقل إلى الثانية. أيّ عبارة تناسب؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "تبحث عن «علامة طريق» واضحة.",
+        "السامع لا يستطيع أن يعود إلى الصفحة السابقة كالقارئ."
+      ],
+      "solution": "**That brings me to my second point.** علامة طريق واضحة تخبر السامع أين وصل الكلام. ومثلها *Let me turn now to…* و*Second…*",
+      "options": [
+        {"id": "a", "label": "*That brings me to my second point.*", "correct": true, "feedback": "أحسنت! علامة طريق واضحة."},
+        {"id": "b", "label": "*That's all.*", "correct": false, "feedback": "ليس بعد: هذه توحي بأن الخطبة انتهت، لا بأنك تنتقل."},
+        {"id": "c", "label": "*And, and, so…*", "correct": false, "feedback": "ليس بعد: هذا تردد، لا علامة طريق. قل *That brings me to my second point*."}
+      ]
+    },
+    {
+      "id": "ij-saj",
+      "type": "choice",
+      "prompt": "تكتب خطبة إنجليزية جادة لحفل رسمي، وتريد أن يكون لها إيقاع. ما النصيحة الأنسب؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "أداة جميلة في العربية قد تبدو مضحكة في الإنجليزية الجادة.",
+        "الإيقاع يأتي أيضًا من البناء المتشابه للجمل."
+      ],
+      "solution": "**اعتمد على التوازي والتثليث والتكرار في أول الجمل، لا على القافية.** السجع من أجمل أدوات النثر العربي، لكن الخطبة الإنجليزية الجادة التي تتقافى جملها تبدو للسامع شعرًا هزليًا.",
+      "options": [
+        {"id": "a", "label": "اجعل أواخر الجمل متقافية، كالسجع العربي.", "correct": false, "feedback": "ليس بعد: القافية في الخطبة الإنجليزية الجادة تبدو هزلية. الإيقاع يأتي من التوازي."},
+        {"id": "b", "label": "اعتمد على التوازي والتثليث والتكرار في أول الجمل.", "correct": true, "feedback": "أحسنت! هذه أدوات الإيقاع في الخطابة الإنجليزية."},
+        {"id": "c", "label": "أطل الجمل قدر الإمكان لتبدو مهيبة.", "correct": false, "feedback": "ليس بعد: الجمل الطويلة تُتعب السامع. حتى لنكولن كتب أغلب جمله قصيرة."}
+      ]
+    },
+    {
+      "id": "ij-stress-she",
+      "type": "choice",
+      "prompt": "قال أحدهم وهو ينبر الكلمة الكبيرة: *I didn't say SHE took the money.* ماذا يقصد؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الكلمة المنبورة هي موضع الاعتراض.",
+        "إن لم تكن «هي»، فمن؟"
+      ],
+      "solution": "**قال إن أحدًا أخذ المال، لكن ليس هي.** النبر على *she* يجعلها موضع النفي: الاتهام موجود، والمتّهمة غيرها. والجملة نفسها تتغير معانيها كلما انتقل النبر من كلمة إلى أخرى.",
+      "options": [
+        {"id": "a", "label": "لم يقل شيئًا أبدًا.", "correct": false, "feedback": "ليس بعد: لهذا المعنى يُنبر *say* أو *didn't*."},
+        {"id": "b", "label": "قال إن أحدًا أخذ المال، لكن ليس هي.", "correct": true, "feedback": "أحسنت! النبر على *she* ينفي أنها هي."},
+        {"id": "c", "label": "قال إنها أخذت شيئًا غير المال.", "correct": false, "feedback": "ليس بعد: لهذا المعنى يُنبر *money*."}
+      ]
+    },
+    {
+      "id": "ij-hallow",
+      "type": "choice",
+      "prompt": "في *we can not consecrate — we can not hallow — this ground*، ما معنى *hallow*؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "هي قريبة من *consecrate* في الجملة نفسها.",
+        "منها *holy* (مقدّس)."
+      ],
+      "solution": "**يقدّس، يجعل الشيء مباركًا.** يذكر لنكولن ثلاثة أفعال متقاربة (*dedicate*، *consecrate*، *hallow*) تتصاعد في قوتها، ليقول إن الحاضرين أصغر من أن يقدّسوا أرضًا قدّسها الذين ماتوا فيها.",
+      "options": [
+        {"id": "a", "label": "يحفر", "correct": false, "feedback": "ليس بعد: يحفر *dig*. أما *hallow* فمن *holy*: يقدّس."},
+        {"id": "b", "label": "يقدّس، يجعله مباركًا", "correct": true, "feedback": "صحيح! وهو أقوى الأفعال الثلاثة في تثليث لنكولن."},
+        {"id": "c", "label": "يترك فارغًا", "correct": false, "feedback": "ليس بعد: قد تذكّرك *hollow* (أجوف)، لكن *hallow* من *holy*: يقدّس."}
+      ]
+    },
+    {
+      "id": "ij-opening",
+      "type": "choice",
+      "prompt": "تفتتح كلمتك في مؤتمر في تورنتو. أيّ افتتاحية أقرب إلى ذوق السامعين هناك؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "اكسب الدقيقة الأولى بقصة أو سؤال أو حقيقة مفاجئة.",
+        "التحية والشكر يكفيهما سطر."
+      ],
+      "solution": "**Twelve years ago, I arrived in this city with one suitcase and forty words of English.** قصة قصيرة تشدّ السامعين، ثم يأتي الشكر في جملة. أما التحيات الطويلة بالأسماء والألقاب فتُفقدك انتباههم قبل أن تبدأ.",
+      "options": [
+        {"id": "a", "label": "*Twelve years ago, I arrived in this city with one suitcase and forty words of English.*", "correct": true, "feedback": "أحسنت! قصة قصيرة تشدّ الانتباه من الجملة الأولى."},
+        {"id": "b", "label": "*I would like to thank the honourable chairman, the esteemed board, the distinguished speakers, the respected guests…*", "correct": false, "feedback": "ليس بعد: هذا التمهيد الطويل مألوف في الخطب العربية، لكنه يُتعب السامع الإنجليزي. اشكرهم بجملة واحدة."},
+        {"id": "c", "label": "*Today I will read my paper.*", "correct": false, "feedback": "ليس بعد: جملة صحيحة، لكنها لا تشدّ أحدًا، وتوحي بأنك ستقرأ الورقة بدل أن تخاطبهم."}
+      ]
+    },
+    {
+      "id": "ij-in-vain",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*that these dead shall not have died in ______* (أي «ألّا يكون موت هؤلاء عبثًا»). أكمل الكلمة.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*in …* = عبثًا، بلا فائدة.",
+        "كلمة من أربعة حروف، تبدأ بـ*v*."
+      ],
+      "solution": "**vain**: *in vain* = عبثًا، بلا فائدة. ومنها في الحديث اليومي: *All our efforts were in vain* (ذهبت جهودنا سدى).",
+      "answers": ["vain", "in vain"],
+      "feedback": [
+        {"match": "vein", "message": "قريب جدًا في النطق: *vein* تعني «الوريد». أما «عبثًا» فـ*in vain*."},
+        {"match": "vane", "message": "قريب جدًا في النطق: *vane* ريشة دوّارة تُظهر اتجاه الريح. أما «عبثًا» فـ*in vain*."}
+      ]
+    },
+    {
+      "id": "ij-callback",
+      "type": "choice",
+      "prompt": "في كلمة الدكتورة نادية، لماذا تعود في آخر جملة إلى قصة *a cuppa*؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "أين ظهرت هذه القصة أول مرة؟",
+        "في الدرس اسم لهذه الخاتمة: *a callback*."
+      ],
+      "solution": "**لتعيد الخطبة إلى بدايتها، فتُغلق الدائرة وتبقى الصورة في الذاكرة.** هذه الخاتمة (*a callback*) من أقوى أدوات الخطابة: يسمع الحاضرون الصورة الأولى وقد تغيّر معناها، فقد صار الخريجون يعرفون ما لم تعرفه هي في يومها الأول.",
+      "options": [
+        {"id": "a", "label": "لأنها نسيت أنها رَوَت القصة في البداية.", "correct": false, "feedback": "ليس بعد: العودة مقصودة، وهي من صنعة الخاتمة."},
+        {"id": "b", "label": "لتعيد الخطبة إلى بدايتها، فتبقى الصورة في الذاكرة.", "correct": true, "feedback": "أحسنت! هذه خاتمة *callback*."},
+        {"id": "c", "label": "لتدعو الحاضرين إلى شرب الشاي بعد الحفل.", "correct": false, "feedback": "قريب طريف، لكن الغرض بلاغي: العودة إلى صورة البداية بمعنى جديد."}
+      ]
+    }
+  ]
+}

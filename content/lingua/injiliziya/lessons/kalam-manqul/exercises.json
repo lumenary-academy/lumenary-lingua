@@ -1,0 +1,239 @@
+{
+  "lesson": "kalam-manqul",
+  "exercises": [
+    {
+      "id": "ij-told-me-the-news",
+      "type": "choice",
+      "prompt": "اختر: *She ______ me the news.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "بعد الفعل جاء الشخص (*me*) مباشرة.",
+        "أيّ الفعلين يأتي بعده الشخص بلا حرف جر؟"
+      ],
+      "solution": "**told**: *tell* يأتي بعده الشخص مباشرة: *She told me the news.* أما *say* فلا يأتي بعده الشخص إلا مع *to*: *She said something to me.*",
+      "options": [
+        { "id": "a", "label": "*told*", "correct": true, "feedback": "أحسنت! *tell someone something*." },
+        { "id": "b", "label": "*said*", "correct": false, "feedback": "قريب: *said* لا يأتي بعده الشخص مباشرة. قل *told me*، أو *said to me*." },
+        { "id": "c", "label": "*says*", "correct": false, "feedback": "ليس بعد: *says* لا يأتي بعده الشخص مباشرة، ثم إن الكلام في الماضي." }
+      ]
+    },
+    {
+      "id": "ij-he-said-hungry",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل بكلمة واحدة: **He ______ that he was hungry.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "لا يوجد شخص بعد الفعل.",
+        "أيّ الفعلين يأتي بعده الكلام مباشرة؟"
+      ],
+      "solution": "**said** ← *He said that he was hungry.* لو أردت *told* لاحتجت إلى الشخص: *He told me that he was hungry.*",
+      "answers": ["said"],
+      "feedback": [
+        { "match": "told", "message": "قريب: بعد *told* لا بدّ من الشخص (*told me*). وهنا لا شخص، فالجواب *said*." },
+        { "match": "say", "message": "قريب: الكلام في الماضي (*was hungry*)، فالفعل *said*." },
+        { "match": "sayed", "message": "قريب: ماضي *say* غير منتظم: *said*." }
+      ]
+    },
+    {
+      "id": "ij-she-was-tired",
+      "type": "choice",
+      "prompt": "قالت: *\"I'm tired.\"* كيف تنقل كلامها؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*say* أم *tell*؟ وهل بعد الفعل شخص؟",
+        "الزمن يرجع خطوة إلى الوراء: *am* تصير *was*."
+      ],
+      "solution": "**She said she was tired.** *said* بلا شخص بعدها، و*am* رجعت إلى *was*. ويصح *She told me she was tired*.",
+      "options": [
+        { "id": "a", "label": "*She said she was tired.*", "correct": true, "feedback": "أحسنت! *said* + الزمن خطوة إلى الوراء." },
+        { "id": "b", "label": "*She said me she was tired.*", "correct": false, "feedback": "ليس بعد: لا يأتي الشخص بعد *said* مباشرة. قل *She told me* أو *She said*." },
+        { "id": "c", "label": "*She told she was tired.*", "correct": false, "feedback": "ليس بعد: بعد *told* لا بدّ من الشخص: *She told me she was tired*." }
+      ]
+    },
+    {
+      "id": "ij-layla-will-call",
+      "type": "text",
+      "lang": "en",
+      "prompt": "قالت لك ليلى الأسبوع الماضي: *\"I'll call you.\"* انقل كلامها بجملة تبدأ بـ*Layla…*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*will* ترجع خطوة إلى الوراء فتصير…",
+        "والضمير *you* يصير *me*، لأنك أنت من ينقل."
+      ],
+      "solution": "**Layla said she would call me.** *will* صارت *would*، و*you* صارت *me*. ويصح *Layla said she'd call me* و*Layla told me she would call me*.",
+      "answers": [
+        "Layla said she would call me",
+        "Layla said that she would call me",
+        "Layla said she'd call me",
+        "Layla said that she'd call me",
+        "Layla told me she would call me",
+        "Layla told me that she would call me",
+        "Layla told me she'd call me",
+        "Layla told me that she'd call me"
+      ],
+      "feedback": [
+        { "match": "Layla said she will call me", "message": "قريب: في النقل بعد *said* يرجع *will* إلى *would*: *Layla said she would call me*." },
+        { "match": "Layla said me she would call me", "message": "قريب: لا يأتي الشخص بعد *said*. قل *Layla told me she would call me*." },
+        { "match": "Layla said she would call you", "message": "قريب: أنت الآن من يتكلم، فـ*you* تصير *me*: *she would call me*." }
+      ]
+    },
+    {
+      "id": "ij-where-i-lived",
+      "type": "choice",
+      "prompt": "سألك: *\"Where do you live?\"* كيف تنقل سؤاله؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "السؤال المنقول بترتيب الجملة الخبرية: الفاعل ثم الفعل.",
+        "هل يبقى *do* أو *did*؟"
+      ],
+      "solution": "**He asked me where I lived.** في السؤال المنقول يأتي الفاعل (*I*) قبل الفعل (*lived*)، ولا يبقى *do*، ولا علامة استفهام.",
+      "options": [
+        { "id": "a", "label": "*He asked me where I lived.*", "correct": true, "feedback": "أحسنت! ترتيب الخبر، بلا *do*." },
+        { "id": "b", "label": "*He asked me where did I live.*", "correct": false, "feedback": "قريب: هذا ترتيب السؤال المباشر. في النقل: *where I lived*." },
+        { "id": "c", "label": "*He asked me where do I live?*", "correct": false, "feedback": "ليس بعد: لا *do* في السؤال المنقول، ولا علامة استفهام: *He asked me where I lived.*" }
+      ]
+    },
+    {
+      "id": "ij-where-the-station-is",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اجعل السؤال أكثر تهذيبًا بالبدء بـ*Can you tell me…*: **Where is the station?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "بعد *Can you tell me* يأتي سؤال منقول.",
+        "والسؤال المنقول بترتيب الخبر: *the station* قبل *is*."
+      ],
+      "solution": "**Can you tell me where the station is?** بعد *Can you tell me* يأتي الفاعل (*the station*) قبل الفعل (*is*). ويصح *Could you tell me…* وهي أكثر تهذيبًا.",
+      "answers": ["Can you tell me where the station is", "Could you tell me where the station is"],
+      "feedback": [
+        { "match": "Can you tell me where is the station", "message": "قريب جدًا: بعد *Can you tell me* يأتي ترتيب الخبر: *where the station is*." },
+        { "match": "Could you tell me where is the station", "message": "قريب جدًا: بعد *Could you tell me* يأتي ترتيب الخبر: *where the station is*." }
+      ]
+    },
+    {
+      "id": "ij-if-i-was-ready",
+      "type": "choice",
+      "prompt": "سألتك: *\"Are you ready?\"* كيف تنقل سؤالها؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "أسئلة «هل» تُنقل بكلمة تقابل «إن كان».",
+        "*if* أو *whether*، ثم ترتيب الخبر."
+      ],
+      "solution": "**She asked if I was ready.** أسئلة «هل» تُنقل بـ*if* أو *whether*، ثم ترتيب الخبر: *I was ready*.",
+      "options": [
+        { "id": "a", "label": "*She asked if I was ready.*", "correct": true, "feedback": "أحسنت! *if* + ترتيب الخبر." },
+        { "id": "b", "label": "*She asked that I was ready.*", "correct": false, "feedback": "ليس بعد: *that* للخبر المنقول، لا للسؤال. أسئلة «هل» تُنقل بـ*if* أو *whether*." },
+        { "id": "c", "label": "*She asked me am I ready.*", "correct": false, "feedback": "ليس بعد: هذا ترتيب السؤال المباشر وزمنه. قل *She asked if I was ready*." }
+      ]
+    },
+    {
+      "id": "ij-wait-there",
+      "type": "text",
+      "lang": "en",
+      "prompt": "قالت لك الممرضة: *\"Please wait here.\"* انقل طلبها بجملة تبدأ بـ*The nurse asked me…*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الطلب يُنقل بـ*ask someone to*.",
+        "*to* + الصيغة المجردة، و*here* تصير غالبًا *there*."
+      ],
+      "solution": "**The nurse asked me to wait there.** الطلب: *ask* + الشخص + *to* + الفعل. و*here* تصير *there* إن نقلته من مكان آخر، وتبقى *here* إن كنت ما زلت في المكان نفسه.",
+      "answers": ["The nurse asked me to wait there", "The nurse asked me to wait here", "The nurse told me to wait there", "The nurse told me to wait here"],
+      "feedback": [
+        { "match": "The nurse asked me that I wait there", "message": "قريب: هذه ترجمة «طلبت مني أن أنتظر». بالإنجليزية: *asked me to wait*." },
+        { "match": "The nurse asked me wait there", "message": "قريب: تنقصها *to*: *asked me to wait there*." },
+        { "match": "The nurse asked me to waiting there", "message": "قريب: بعد *to* تأتي الصيغة المجردة: *to wait*." }
+      ]
+    },
+    {
+      "id": "ij-not-to-be-late",
+      "type": "choice",
+      "prompt": "قال لك أبوك: *\"Don't be late!\"* كيف تنقل كلامه؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الأمر المنفي يُنقل بـ*tell someone not to*.",
+        "أين تأتي *not*؟"
+      ],
+      "solution": "**My father told me not to be late.** الأمر المنفي: *tell* + الشخص + *not to* + الفعل.",
+      "options": [
+        { "id": "a", "label": "*My father told me not to be late.*", "correct": true, "feedback": "أحسنت! *told me not to*." },
+        { "id": "b", "label": "*My father told me don't be late.*", "correct": false, "feedback": "قريب: هذا خليط بين الكلام المباشر والمنقول. في النقل: *not to be late*." },
+        { "id": "c", "label": "*My father said me not to be late.*", "correct": false, "feedback": "ليس بعد: لا يأتي الشخص بعد *said* مباشرة. قل *told me not to be late*." }
+      ]
+    },
+    {
+      "id": "ij-the-next-day",
+      "type": "text",
+      "lang": "en",
+      "prompt": "قال أحمد يوم الإثنين: *\"I'll finish it tomorrow.\"* وأنت تنقل كلامه يوم الجمعة: **Ahmed said he would finish it ______.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "يوم الجمعة، هل ما زالت *tomorrow* تعني الثلاثاء؟",
+        "«في اليوم التالي»."
+      ],
+      "solution": "**the next day** أو **the following day**. يوم الجمعة لم تعد *tomorrow* تعني الثلاثاء، فتقول «في اليوم التالي». ولو نقلت كلامه يوم الإثنين نفسه لبقيت *tomorrow*.",
+      "answers": ["the next day", "the following day", "the day after"],
+      "feedback": [
+        { "match": "tomorrow", "message": "قريب: يوم الجمعة صارت *tomorrow* تعني السبت. قل *the next day*." },
+        { "match": "next day", "message": "قريب جدًا: تنقصها *the*: *the next day*." }
+      ]
+    },
+    {
+      "id": "ij-nutq-said",
+      "type": "choice",
+      "prompt": "كيف تُنطق *said*؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "كتابتها لا تدل على نطقها.",
+        "على وزن *bed* و*red*."
+      ],
+      "solution": "**/sed/**، على وزن *bed*. وكذلك *says* تُنطق /sez/. أما *say* فتُنطق /seɪ/.",
+      "options": [
+        { "id": "a", "label": "/sed/", "correct": true, "feedback": "أحسنت! /sed/، على وزن *bed*." },
+        { "id": "b", "label": "/seɪd/", "correct": false, "feedback": "ليس بعد: هذا ما توحي به الكتابة، لكن *said* تُنطق /sed/." },
+        { "id": "c", "label": "/siːd/", "correct": false, "feedback": "ليس بعد: /siːd/ نطق كلمة *seed* (بذرة)." }
+      ]
+    },
+    {
+      "id": "ij-qala-li-mashghul",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **قال لي إنه مشغول.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«قال لي»: *told me* أو *said to me*، لا *said me*.",
+        "والزمن يرجع خطوة: *is* تصير *was*."
+      ],
+      "solution": "**He told me that he was busy.** ويصح *He told me he was busy* و*He said he was busy*. وإذا كان ما زال مشغولًا لحظة كلامك، فـ*He told me he's busy* صحيحة أيضًا.",
+      "answers": [
+        "He told me that he was busy",
+        "He told me he was busy",
+        "He said that he was busy",
+        "He said he was busy",
+        "He said to me that he was busy",
+        "He said to me he was busy",
+        "He told me that he is busy",
+        "He told me he is busy",
+        "He told me he's busy",
+        "He told me that he's busy"
+      ],
+      "feedback": [
+        { "match": "He said me that he was busy", "message": "قريب: «قال لي» = *told me* أو *said to me*: *He told me that he was busy*." },
+        { "match": "He said me he was busy", "message": "قريب: «قال لي» = *told me* أو *said to me*: *He told me he was busy*." },
+        { "match": "He told that he was busy", "message": "قريب: بعد *told* لا بدّ من الشخص: *He told me that he was busy*." }
+      ]
+    }
+  ]
+}

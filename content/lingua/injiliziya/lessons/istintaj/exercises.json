@@ -1,0 +1,236 @@
+{
+  "lesson": "istintaj",
+  "exercises": [
+    {
+      "id": "ij-lights-on",
+      "type": "choice",
+      "prompt": "الأنوار مضاءة في بيت جيرانك، وسيارتهم أمام الباب. ماذا تستنتج؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الدليل قوي: أنت شبه متأكد.",
+        "أقوى درجات اليقين في الاستنتاج: *must be*."
+      ],
+      "solution": "**They must be at home.** الدليل قوي، فنستعمل *must be*. و*might be* لاحتمال ضعيف، و*can't be* لشبه استحالة.",
+      "options": [
+        { "id": "a", "label": "*They must be at home.*", "correct": true, "feedback": "أحسنت! دليلان قويان، فاليقين كبير." },
+        { "id": "b", "label": "*They can't be at home.*", "correct": false, "feedback": "ليس بعد: *can't be* تعني أنك شبه متأكد أنهم **ليسوا** في البيت، والأدلة تقول العكس." },
+        { "id": "c", "label": "*They must to be at home.*", "correct": false, "feedback": "قريب: لا تأتي *to* بعد *must*: *They must be at home*." }
+      ]
+    },
+    {
+      "id": "ij-cant-be-hassan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل: رأيت رجلًا يشبه حسن في السوق، لكن حسن مسافر إلى الخرطوم هذا الأسبوع. **That ______ Hassan.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "أنت شبه متأكد أنه **ليس** حسن.",
+        "عكس *must be* في الاستنتاج ليس *mustn't be*."
+      ],
+      "solution": "**can't be** ← *That can't be Hassan.* ويصحّ *couldn't be*. أما *mustn't be* فنهي في الإنجليزية البريطانية، لا استنتاج.",
+      "answers": ["can't be", "cannot be", "couldn't be", "That can't be Hassan", "That cannot be Hassan", "That couldn't be Hassan"],
+      "feedback": [
+        { "match": "mustn't be", "message": "قريب: في بريطانيا عكس *must be* في الاستنتاج هو *can't be*. وفي أمريكا تُسمع *must not be*، لكن *can't be* صحيحة في كل مكان." },
+        { "match": "isn't", "message": "قريب: *That isn't Hassan* خبر أكيد. للاستنتاج من الدليل قل *can't be*." }
+      ]
+    },
+    {
+      "id": "ij-must-have-rained",
+      "type": "text",
+      "lang": "en",
+      "prompt": "الشارع مبتلّ والسماء صافية الآن. ترجم: **لا بدّ أنها أمطرت.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "استنتاج عن الماضي: *must have* + التصريف الثالث.",
+        "التصريف الثالث من *rain* هو *rained*."
+      ],
+      "solution": "**It must have rained.** للاستنتاج عن حدث مضى نضيف *have* والتصريف الثالث. وفي الحديث: *It must've rained*.",
+      "answers": ["It must have rained", "It must've rained", "It must have been raining", "It must've been raining"],
+      "feedback": [
+        { "match": "It must rained", "message": "قريب: تنقصها *have*: *It must have rained*." },
+        { "match": "It must to have rained", "message": "قريب: لا تأتي *to* بعد *must*: *It must have rained*." },
+        { "match": "It must be rained", "message": "قريب: للماضي قل *must have rained*، لا *must be rained*." }
+      ]
+    },
+    {
+      "id": "ij-might-have-missed",
+      "type": "choice",
+      "prompt": "تأخرت ريم عن الموعد نصف ساعة ولا تجيب على الهاتف. لا تعرف السبب. ماذا تقول؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "لا دليل قويًا: مجرد احتمال.",
+        "الاحتمال عن الماضي: *might have* أو *may have* + التصريف الثالث."
+      ],
+      "solution": "**She might have missed the bus.** احتمال واحد من احتمالات كثيرة، عن الماضي. *must have* تعني يقينًا لا دليل عليه هنا.",
+      "options": [
+        { "id": "a", "label": "*She must have missed the bus.*", "correct": false, "feedback": "قريب: *must have* لليقين، وأنت لا تعرف السبب. قل *might have*." },
+        { "id": "b", "label": "*She might have missed the bus.*", "correct": true, "feedback": "أحسنت! احتمال عن الماضي." },
+        { "id": "c", "label": "*She might missed the bus.*", "correct": false, "feedback": "قريب: تنقصها *have*: *might have missed*." }
+      ]
+    },
+    {
+      "id": "ij-cant-have-finished",
+      "type": "text",
+      "lang": "en",
+      "prompt": "بدأ زميلك عملًا يحتاج إلى يوم كامل، وبعد عشر دقائق قال إنه أنهاه. ترجم دهشتك: **من المستحيل أنه أنهاه بهذه السرعة!** (ابدأ بـ*He*، واستعمل *already*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "شبه استحالة عن الماضي: *can't have* + التصريف الثالث.",
+        "*He can't have … already!*"
+      ],
+      "solution": "**He can't have finished it already!** ويصحّ *couldn't have* و*cannot have*، ومن غير *it*.",
+      "answers": [
+        "He can't have finished it already",
+        "He can't have finished already",
+        "He cannot have finished it already",
+        "He cannot have finished already",
+        "He couldn't have finished it already",
+        "He couldn't have finished already",
+        "He can't have already finished it",
+        "He can't have already finished"
+      ],
+      "feedback": [
+        { "match": "He can't finished it already", "message": "قريب: تنقصها *have*: *He can't have finished it already*." },
+        { "match": "He mustn't have finished it already", "message": "قريب: للاستحالة يُستعمل *can't have*، لا *mustn't have*." },
+        { "match": "He can't have finish it already", "message": "قريب جدًا: بعد *have* التصريف الثالث *finished*." }
+      ]
+    },
+    {
+      "id": "ij-must-meaning",
+      "type": "choice",
+      "prompt": "ما معنى *must* في الجملة: *You've been travelling for fourteen hours. You must be exhausted.*؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هل يأمر المتكلم صاحبه بأن يتعب؟",
+        "*must* لها معنيان: الإلزام والاستنتاج."
+      ],
+      "solution": "**الاستنتاج:** «لا بدّ أنك منهك.» المتكلم يستنتج من الدليل (أربع عشرة ساعة سفر)، ولا يأمر بشيء. وهي عبارة ودّية شائعة جدًا.",
+      "options": [
+        { "id": "a", "label": "يجب عليك أن تتعب.", "correct": false, "feedback": "ليس بعد: لا أحد يأمر غيره بالتعب! هنا *must* للاستنتاج." },
+        { "id": "b", "label": "لا بدّ أنك منهك.", "correct": true, "feedback": "صحيح! *must* هنا للاستنتاج." },
+        { "id": "c", "label": "ربما تكون منهكًا.", "correct": false, "feedback": "قريب: لكن *must* أقوى من «ربما»؛ المتكلم شبه متأكد." }
+      ]
+    },
+    {
+      "id": "ij-mustnt-vs-cant",
+      "type": "choice",
+      "prompt": "أيّ جملة **استنتاج** (لا نهي)؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "في بريطانيا، *mustn't* للنهي.",
+        "عكس *must* في الاستنتاج هو *can't*."
+      ],
+      "solution": "**She can't be serious.** استنتاج: «من المستحيل أنها جادّة». أما *You mustn't park here* فنهي: «لا تقف هنا». و*You must park here* إلزام.",
+      "options": [
+        { "id": "a", "label": "*You mustn't park here.*", "correct": false, "feedback": "ليس بعد: هذا نهي: ممنوع الوقوف هنا." },
+        { "id": "b", "label": "*She can't be serious.*", "correct": true, "feedback": "أحسنت! استنتاج منفي: لا يمكن أن تكون جادّة." },
+        { "id": "c", "label": "*You must park here.*", "correct": false, "feedback": "ليس بعد: هذا إلزام: يجب أن تقف هنا." }
+      ]
+    },
+    {
+      "id": "ij-probably-position",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ضع *probably* في مكانها الصحيح وأعد كتابة الجملة: **He went home.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "يأتي *probably* قبل الفعل الرئيسي.",
+        "*He … went home.*"
+      ],
+      "solution": "**He probably went home.** يأتي *probably* قبل الفعل الرئيسي، وبعد *be* (*He's probably at home*). ويصحّ أيضًا في أول الجملة: *Probably he went home*، لكنه أقل شيوعًا.",
+      "answers": ["He probably went home", "Probably he went home", "Probably, he went home"],
+      "feedback": [
+        { "match": "He went probably home", "message": "قريب: لا يفصل *probably* بين الفعل ومكمّله. قل *He probably went home*." },
+        { "match": "He went home probably", "message": "قريب: يُسمع في الحديث، لكن الموضع المعتاد قبل الفعل: *He probably went home*." }
+      ]
+    },
+    {
+      "id": "ij-maybe-may-be",
+      "type": "choice",
+      "prompt": "أيّ جملة مكتوبة صحيحة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*maybe* ظرف من كلمة واحدة، و*may be* فعل ناقص و*be*.",
+        "في الجملة الثانية والثالثة: هل هناك فعل؟"
+      ],
+      "solution": "**He may be ill.** *may be* هنا فعل ناقص + *be*. ويصحّ أيضًا *Maybe he's ill*. أما *He maybe ill* فينقصها فعل.",
+      "options": [
+        { "id": "a", "label": "*He maybe ill.*", "correct": false, "feedback": "ليس بعد: *maybe* ظرف، والجملة تحتاج إلى فعل: *He may be ill* أو *Maybe he's ill*." },
+        { "id": "b", "label": "*He may be ill.*", "correct": true, "feedback": "أحسنت! فعل ناقص و*be*." },
+        { "id": "c", "label": "*May be he is ill.*", "correct": false, "feedback": "قريب: في أول الجملة تُكتب كلمة واحدة: *Maybe he is ill*." }
+      ]
+    },
+    {
+      "id": "ij-bound-to",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **لا بدّ أن تمطر في عطلة نهاية الأسبوع.** (استعمل *bound to*، وابدأ بـ*It's*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*be bound to* + الصيغة المجردة، لليقين بالمستقبل.",
+        "«عطلة نهاية الأسبوع» = *the weekend*، أو *this weekend*."
+      ],
+      "solution": "**It's bound to rain at the weekend.** ويقول الأمريكيون غالبًا *on the weekend*، ويصحّ *this weekend* في الحالتين.",
+      "answers": [
+        "It's bound to rain at the weekend",
+        "It's bound to rain on the weekend",
+        "It's bound to rain this weekend",
+        "It is bound to rain at the weekend",
+        "It is bound to rain on the weekend",
+        "It is bound to rain this weekend",
+        "It's bound to rain over the weekend",
+        "It is bound to rain over the weekend"
+      ],
+      "feedback": [
+        { "match": "It's bound to raining at the weekend", "message": "قريب: بعد *bound to* الصيغة المجردة *rain*." },
+        { "match": "It's bound rain at the weekend", "message": "قريب جدًا: تنقصها *to*: *bound to rain*." }
+      ]
+    },
+    {
+      "id": "ij-lughz-tamr",
+      "type": "choice",
+      "prompt": "في قصة «لغز علبة التمر»، لماذا قالت مريم *It can't have been Sara*؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "أين كانت سارة طوال اليوم؟",
+        "*can't have* = شبه استحالة عن الماضي."
+      ],
+      "solution": "**لأن سارة كانت في صحار طوال اليوم**، فمن المستحيل تقريبًا أن تكون أخذت العلبة من المكتب في مسقط.",
+      "options": [
+        { "id": "a", "label": "لأن سارة لا تحب التمر.", "correct": false, "feedback": "ليس بعد: القصة لا تذكر ذلك. ابحث عن مكان سارة." },
+        { "id": "b", "label": "لأن سارة كانت في صحار طوال اليوم.", "correct": true, "feedback": "صحيح! غيابها دليل على أنها لم تأخذ العلبة." },
+        { "id": "c", "label": "لأن سارة اعترفت بأنها لم تأخذها.", "correct": false, "feedback": "ليس بعد: لو اعترفت لما احتاجت مريم إلى استنتاج." }
+      ]
+    },
+    {
+      "id": "ij-must-have-been-sleeping",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اتصلتَ بأختك ليلًا فلم تُجب. ترجم: **لا بدّ أنها كانت نائمة.** (استعمل *sleep*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "لحدث كان مستمرًا في الماضي: *must have been* + *-ing*.",
+        "*She must have been …*"
+      ],
+      "solution": "**She must have been sleeping.** للاستنتاج عن حدث مستمر في الماضي: *must have been* + *-ing*. ويصحّ أيضًا *She must have been asleep* (*asleep* صفة).",
+      "answers": ["She must have been sleeping", "She must've been sleeping", "She must have been asleep", "She must've been asleep"],
+      "feedback": [
+        { "match": "She must be sleeping", "message": "قريب: هذا عن الآن. للماضي قل *She must have been sleeping*." },
+        { "match": "She must have slept", "message": "قريب: هذه صحيحة نحويًا، لكنها تعني أنها نامت (ليلتها). لما كانت تفعله لحظة الاتصال قل *must have been sleeping*." },
+        { "match": "She must was sleeping", "message": "قريب: بعد *must* تأتي الصيغة المجردة: *must have been sleeping*." }
+      ]
+    }
+  ]
+}

@@ -7,3 +7,19 @@
 @source not "../../ios";
 @source not "../../android";
 @source not "../../mobile";
+
+/*
+ * English inside Arabic (a course taught in a right-to-left language). A phrase marked with its
+ * language (<Say lang="en">) and the answer box of an English exercise are left-to-right islands,
+ * so "How are you?" keeps its question mark at its end instead of jumping to its start; emphasised
+ * text (*Good night!* in an exercise, whose Markdown cannot carry a lang) takes the direction of its
+ * first letter. Left-to-right pages are unaffected.
+ */
+[dir="rtl"] span[lang]:not([lang|="ar"]) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+[dir="rtl"] :is(em, strong),
+[dir="rtl"] input[lang]:not([lang|="ar"]) {
+  unicode-bidi: plaintext;
+}

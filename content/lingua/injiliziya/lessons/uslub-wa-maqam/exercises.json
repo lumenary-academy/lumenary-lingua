@@ -1,0 +1,215 @@
+{
+  "lesson": "uslub-wa-maqam",
+  "exercises": [
+    {
+      "id": "ij-barid-muhayid",
+      "type": "choice",
+      "prompt": "تكتب بريدًا مهنيًا عاديًا إلى زميل في قسم آخر: لن تحضر اجتماع الغد، وتقترح يوم الخميس. أيّ صيغة تناسب هذا المقام؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "المقام هنا محايد: لا صديق حميم، ولا إعلان رسمي.",
+        "ابحث عن صيغة مهذبة واضحة، بلا اختصارات الرسائل النصية ولا فخامة زائدة."
+      ],
+      "solution": "**Unfortunately, I won't be able to attend tomorrow's meeting. Would Thursday suit you?** هذه هي الصيغة المهنية المعتادة: مهذبة وواضحة وقصيرة. الصيغة النصية تناسب صديقًا، والصيغة المفخّمة تبدو متكلّفة بين زميلين.",
+      "options": [
+        {"id": "a", "label": "*can't make tmrw, sorry!! thurs instead?*", "correct": false, "feedback": "ليس بعد: هذه رسالة نصية إلى صديق. في بريد العمل تبدو مستعجلة وغير لائقة."},
+        {"id": "b", "label": "*Unfortunately, I won't be able to attend tomorrow's meeting. Would Thursday suit you?*", "correct": true, "feedback": "أحسنت! صيغة مهنية محايدة: مهذبة من غير تكلّف."},
+        {"id": "c", "label": "*It is with profound regret that I must inform you that my attendance shall prove impossible.*", "correct": false, "feedback": "ليس بعد: هذه فخامة لا يطلبها المقام، وقد تبدو ساخرة بين زميلين."}
+      ]
+    },
+    {
+      "id": "ij-purchase",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اكتب النظير اللاتيني الرسمي للفعل الجرماني *buy*، كما يُستعمل في العقود والإعلانات: *Tickets may be ______ online.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "كلمة تبدأ بـ*pur-*.",
+        "تجدها في عبارات مثل *proof of …* (إثبات الشراء)."
+      ],
+      "solution": "**purchased**: *Tickets may be purchased online.* و*purchase* هي النظير الرسمي لـ*buy*، وتكثر في لغة المتاجر والعقود. وفي الحديث العادي يُقال *You can buy tickets online*.",
+      "answers": ["purchased", "Tickets may be purchased online"],
+      "feedback": [
+        {"match": "purchase", "message": "قريب جدًا: بعد *may be* يأتي التصريف الثالث: *purchased*."},
+        {"match": "bought", "message": "قريب: *bought* صحيحة المعنى، لكنها الكلمة الجرمانية اليومية. المطلوب نظيرها الرسمي: *purchased*."},
+        {"match": "acquired", "message": "قريب: *acquire* رسمية، لكنها تعني «يقتني، يحصل على» عمومًا. نظير *buy* المعتاد هو *purchase*."}
+      ]
+    },
+    {
+      "id": "ij-commence",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أعد كتابة الجملة بالفعل اليومي بدل *commence*: *The lesson will commence at nine.* ← *The lesson will ______ at nine.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*commence* فعل لاتيني فخم معناه «يبدأ».",
+        "له فعلان جرمانيان شائعان، كلاهما صحيح هنا."
+      ],
+      "solution": "**start** أو **begin**: *The lesson will start at nine.* كلاهما أبسط وأقرب إلى الإنجليزية اليومية، و*commence* تُترك للمقامات الرسمية جدًا.",
+      "answers": ["start", "begin", "The lesson will start at nine", "The lesson will begin at nine"],
+      "feedback": [
+        {"match": "starts", "message": "قريب: بعد *will* تأتي الصيغة المجردة بلا *-s*: *will start*."},
+        {"match": "commence", "message": "ليس بعد: هذه هي الكلمة الرسمية نفسها. المطلوب نظيرها اليومي: *start* أو *begin*."}
+      ]
+    },
+    {
+      "id": "ij-not-bad-at-all",
+      "type": "choice",
+      "prompt": "قدّمت عرضًا في العمل، فقالت لك مديرتك البريطانية: *Not bad at all.* ماذا تقصد على الأرجح؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "تذكّر التهوين: قول أقل مما تعني.",
+        "النفي هنا ينفي الضدّ: «ليس سيئًا أبدًا»."
+      ],
+      "solution": "**أعجبها العرض.** *Not bad at all* من التهوين البريطاني، ومعناها في الغالب «جيد جدًا». ونفي الضدّ (*litotes*) يثبت الشيء بنفي نقيضه، كما تقول العربية «ليس بالقليل».",
+      "options": [
+        {"id": "a", "label": "أعجبها العرض فعلًا.", "correct": true, "feedback": "صحيح! هذا مدح بأسلوب التهوين."},
+        {"id": "b", "label": "العرض مقبول لا أكثر.", "correct": false, "feedback": "ليس بعد: هذا فهم الكلمات على ظاهرها. في التهوين البريطاني *Not bad at all* مدح واضح."},
+        {"id": "c", "label": "لم يعجبها العرض، لكنها مهذبة.", "correct": false, "feedback": "ليس بعد: لو لم يعجبها لقالت مثلًا *That's an interesting approach*. أما *Not bad at all* فمدح."}
+      ]
+    },
+    {
+      "id": "ij-greatest-respect",
+      "type": "choice",
+      "prompt": "في اجتماع، يبدأ زميل بريطاني كلامه بعد اقتراحك بقوله: *With the greatest respect…* ماذا تتوقع أن يأتي بعدها؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "العبارة تمهيد مهذب لشيء غير مريح.",
+        "كلما زاد الاحترام المعلن، كان الاعتراض أقوى."
+      ],
+      "solution": "**اعتراض قوي على اقتراحك.** *With the greatest respect* (أو *With all due respect*) تمهيد مهذب لعدم الموافقة، وكثيرًا ما يعني «أظنك مخطئًا تمامًا».",
+      "options": [
+        {"id": "a", "label": "مدح كبير لاقتراحك.", "correct": false, "feedback": "ليس بعد: الاحترام المعلن هنا تمهيد لاعتراض، لا لمدح."},
+        {"id": "b", "label": "اعتراض قوي على اقتراحك.", "correct": true, "feedback": "أحسنت! هذه العبارة تسبق عادةً عدم الموافقة."},
+        {"id": "c", "label": "سؤال عن تفاصيل الاقتراح.", "correct": false, "feedback": "ليس بعد: لو أراد السؤال لقال *Could you say a bit more about…?*"}
+      ]
+    },
+    {
+      "id": "ij-quite-good-uk",
+      "type": "choice",
+      "prompt": "كتب لك مشرفك في لندن عن تقريرك: *It's quite good.* ما المعنى الأرجح في الإنجليزية البريطانية؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "معنى *quite* يختلف بين بريطانيا والولايات المتحدة.",
+        "في بريطانيا تخفّف *quite* الصفة العادية ولا تقوّيها."
+      ],
+      "solution": "**جيد إلى حدّ ما، ويمكن تحسينه.** في الإنجليزية البريطانية تعني *quite good* غالبًا «لا بأس به»، وفي الأمريكية تميل إلى «جيد جدًا». ومع الصفات القصوى (*quite impossible*) تعني «تمامًا» في الاثنتين.",
+      "options": [
+        {"id": "a", "label": "ممتاز، لا يحتاج إلى شيء.", "correct": false, "feedback": "ليس بعد: هذا أقرب إلى المعنى الأمريكي. في بريطانيا تخفّف *quite* المدح."},
+        {"id": "b", "label": "جيد إلى حدّ ما، ويمكن تحسينه.", "correct": true, "feedback": "صحيح! *quite good* البريطانية مدح فاتر."},
+        {"id": "c", "label": "سيئ جدًا.", "correct": false, "feedback": "ليس بعد: *quite good* ليست ذمًّا، لكنها ليست مدحًا كبيرًا أيضًا."}
+      ]
+    },
+    {
+      "id": "ij-because",
+      "type": "text",
+      "lang": "en",
+      "prompt": "بالإنجليزية الواضحة، اكتب كلمة واحدة بدل العبارة *due to the fact that*: *The flight was delayed ______ the weather was bad.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "العبارة الطويلة تعني «بسبب أنّ».",
+        "أداة الربط المعروفة للسبب، وفيها سبعة حروف."
+      ],
+      "solution": "**because**: *The flight was delayed because the weather was bad.* ويصحّ أيضًا *as* و*since*. والعبارة الطويلة *due to the fact that* لا تضيف شيئًا إلا الطول.",
+      "answers": ["because", "as", "since", "The flight was delayed because the weather was bad", "The flight was delayed as the weather was bad", "The flight was delayed since the weather was bad"],
+      "feedback": [
+        {"match": "because of", "message": "قريب: *because of* يأتي بعدها اسم (*because of the weather*). وهنا بعدها جملة كاملة، فيكفي *because*."},
+        {"match": "due to", "message": "قريب: *due to* يأتي بعدها اسم، لا جملة. قل *because*."}
+      ]
+    },
+    {
+      "id": "ij-now",
+      "type": "text",
+      "lang": "en",
+      "prompt": "احذف الحشو: اكتب كلمة واحدة بمعنى *at this point in time*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "العبارة تعني «في هذه اللحظة من الزمن».",
+        "كلمة من ثلاثة حروف."
+      ],
+      "solution": "**now**. وتصحّ أيضًا *currently* أو *at present*، وإن كانت *now* أقصرها وأوضحها.",
+      "answers": ["now", "currently", "at present", "presently", "at the moment"],
+      "feedback": [
+        {"match": "nowadays", "message": "قريب: *nowadays* تعني «في هذه الأيام» عمومًا. أما اللحظة الحاضرة فـ*now*."},
+        {"match": "today", "message": "قريب: *today* تعني «اليوم». والمقصود هنا «الآن»: *now*."}
+      ]
+    },
+    {
+      "id": "ij-talatuf-ikhfaa",
+      "type": "choice",
+      "prompt": "أيّ هذه العبارات تلطيف **يخفي** الحقيقة أكثر مما يرفق بالسامع؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "اسأل عن كل عبارة: ما الذي تقوله؟ وما الذي تخفيه؟",
+        "إحداها من لغة البيانات العسكرية."
+      ],
+      "solution": "**collateral damage**. تجعل هذه العبارة موت المدنيين أو أذاهم مصطلحًا تقنيًا باردًا. أما *pass away* فرفق بأهل الميت، و*between jobs* لطف بمن فقد عمله.",
+      "options": [
+        {"id": "a", "label": "*pass away*", "correct": false, "feedback": "ليس بعد: *pass away* رفق بالسامع في حديث الموت، لا إخفاء."},
+        {"id": "b", "label": "*between jobs*", "correct": false, "feedback": "ليس بعد: *between jobs* تلطيف لطيف لمن يبحث عن عمل."},
+        {"id": "c", "label": "*collateral damage*", "correct": true, "feedback": "أحسنت! هذه العبارة تخفي أذى المدنيين خلف مصطلح بارد."}
+      ]
+    },
+    {
+      "id": "ij-plain-english-sign",
+      "type": "choice",
+      "prompt": "أيّ صيغة هي إعادة كتابة الإعلان التالي بالإنجليزية الواضحة؟ *Prior to the commencement of the examination, candidates are required to ensure that mobile telephones are switched off.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "ابحث عن جملة قصيرة تخاطب القارئ بـ*you*، بكلمات يومية.",
+        "*prior to* = *before*، و*commencement* = *start*."
+      ],
+      "solution": "**Please switch off your phone before the exam starts.** جملة قصيرة، تخاطب القارئ مباشرة، بكلمات يومية، ولا تفقد شيئًا من المعنى.",
+      "options": [
+        {"id": "a", "label": "*Please switch off your phone before the exam starts.*", "correct": true, "feedback": "أحسنت! قصيرة وواضحة وتخاطب القارئ."},
+        {"id": "b", "label": "*Before commencement, candidates must ensure telephones are off.*", "correct": false, "feedback": "قريب: أقصر من الأصل، لكنها ما زالت متكلّفة (*commencement*، *ensure*) ولا تخاطب القارئ."},
+        {"id": "c", "label": "*Phones off!!*", "correct": false, "feedback": "ليس بعد: قصيرة، لكنها في مقام الرسائل النصية، وتبدو جافة في إعلان رسمي."}
+      ]
+    },
+    {
+      "id": "ij-brevity-wit",
+      "type": "text",
+      "lang": "en",
+      "prompt": "قال العرب «خير الكلام ما قلّ ودلّ». وفي مسرحية *Hamlet* لشكسبير جملة صارت مثلًا في المعنى نفسه: *Brevity is the soul of ______.* أكمل الكلمة الناقصة.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الكلمة تعني «الذكاء وحضور البديهة».",
+        "تبدأ بـ*w* وفيها ثلاثة حروف."
+      ],
+      "solution": "**wit**: *Brevity is the soul of wit* («الإيجاز روح الفطنة»). يقولها بولونيوس في المسرحية، والمفارقة أنه هو نفسه ثرثار لا يكفّ عن الإطالة.",
+      "answers": ["wit", "Brevity is the soul of wit"],
+      "feedback": [
+        {"match": "wisdom", "message": "قريب في المعنى، لكن كلمة شكسبير أقصر: *wit*."},
+        {"match": "speech", "message": "ليس بعد: الكلمة تعني «الفطنة، حضور البديهة»: *wit*."}
+      ]
+    },
+    {
+      "id": "ij-rafd-muhadhdhab",
+      "type": "choice",
+      "prompt": "طلب منك زميل أن تتولّى مشروعًا إضافيًا لا وقت لديك له. أيّ ردّ يرفض بوضوح ولطف معًا؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الردّ المطلوب لا يترك الزميل حائرًا بين «نعم» و«ربما».",
+        "الرفض المهذب في الإنجليزية يجمع الاعتذار والشكر والسبب أحيانًا."
+      ],
+      "solution": "**I'm afraid I won't be able to take it on this month, but thank you for thinking of me.** رفض واضح، مخفّف بـ*I'm afraid* ومختوم بالشكر. أما *Maybe, we'll see* فتترك الزميل ينتظر، و*No.* وحدها جافة.",
+      "options": [
+        {"id": "a", "label": "*No.*", "correct": false, "feedback": "ليس بعد: واضحة، لكنها جافة جدًا بين الزملاء."},
+        {"id": "b", "label": "*Maybe, we'll see.*", "correct": false, "feedback": "ليس بعد: لطيفة، لكنها غامضة؛ قد يفهمها الزميل موافقة مؤجّلة."},
+        {"id": "c", "label": "*I'm afraid I won't be able to take it on this month, but thank you for thinking of me.*", "correct": true, "feedback": "أحسنت! رفض واضح ولطيف في آن واحد."}
+      ]
+    }
+  ]
+}

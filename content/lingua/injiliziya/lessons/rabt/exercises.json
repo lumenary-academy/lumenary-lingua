@@ -1,0 +1,387 @@
+{
+  "lesson": "rabt",
+  "exercises": [
+    {
+      "id": "ij-although-but",
+      "type": "choice",
+      "prompt": "أيّ جملة صحيحة؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "في العربية نقول «رغم أن… إلا أن…»، فكم أداة تحتاج الإنجليزية؟",
+        "أداة واحدة تكفي: *although* أو *but*."
+      ],
+      "solution": "**Although the hotel was expensive, we stayed there.** أداة واحدة تكفي في الإنجليزية. ويصحّ أيضًا *The hotel was expensive, but we stayed there*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Although the hotel was expensive, but we stayed there.*",
+          "correct": false,
+          "feedback": "قريب من العربية، لكن الإنجليزية لا تجمع *although* و*but*. احذف إحداهما."
+        },
+        {
+          "id": "b",
+          "label": "*Although the hotel was expensive, we stayed there.*",
+          "correct": true,
+          "feedback": "أحسنت! أداة واحدة تكفي."
+        },
+        {
+          "id": "c",
+          "label": "*Despite the hotel was expensive, we stayed there.*",
+          "correct": false,
+          "feedback": "ليس بعد: بعد *despite* يأتي اسم لا جملة: *Despite the price, we stayed there*."
+        }
+      ]
+    },
+    {
+      "id": "ij-despite-rain",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل الجملة بأداة من كلمة واحدة (بمعنى «رغم»): **______ the rain, the match started on time.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "بعد الفراغ اسم (*the rain*)، لا جملة.",
+        "حرف الجر الذي يعني «رغم» ويتبعه اسم."
+      ],
+      "solution": "**Despite** ← *Despite the rain, the match started on time.* ويصحّ *In spite of the rain* بثلاث كلمات. أما *Although* فيتبعها جملة: *Although it was raining…*",
+      "answers": [
+        "Despite",
+        "Despite the rain, the match started on time"
+      ],
+      "feedback": [
+        {
+          "match": "Although",
+          "message": "قريب: *although* يتبعها جملة (فاعل وفعل). قبل اسم مثل *the rain* قل *Despite*."
+        },
+        {
+          "match": "Despite of",
+          "message": "قريب جدًا: *despite* وحدها، بلا *of*. أو *in spite of* بثلاث كلمات."
+        },
+        {
+          "match": "In spite",
+          "message": "قريب: تنقصها *of*: *In spite of the rain*. أو بكلمة واحدة: *Despite*."
+        },
+        {
+          "match": "In spite of",
+          "message": "صحيح المعنى! لكن المطلوب كلمة واحدة: *Despite*."
+        }
+      ]
+    },
+    {
+      "id": "ij-however-punctuation",
+      "type": "choice",
+      "prompt": "أيّ جملة مكتوبة بعلامات الترقيم الصحيحة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*however* تربط جملتين منفصلتين.",
+        "قبلها نقطة أو فاصلة منقوطة، وبعدها فاصلة."
+      ],
+      "solution": "**The plan was expensive. However, it worked.** *however* تبدأ جملة جديدة وبعدها فاصلة، أو تأتي بعد فاصلة منقوطة: *The plan was expensive; however, it worked.*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The plan was expensive, however it worked.*",
+          "correct": false,
+          "feedback": "قريب: الفاصلة وحدها لا تكفي قبل *however*. ضع نقطة أو فاصلة منقوطة، وفاصلة بعدها."
+        },
+        {
+          "id": "b",
+          "label": "*The plan was expensive. However, it worked.*",
+          "correct": true,
+          "feedback": "أحسنت! جملة جديدة، وفاصلة بعد *However*."
+        },
+        {
+          "id": "c",
+          "label": "*However the plan was expensive, it worked.*",
+          "correct": false,
+          "feedback": "ليس بعد: هنا تحتاج إلى *Although*: *Although the plan was expensive, it worked.*"
+        }
+      ]
+    },
+    {
+      "id": "ij-because-of",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل: **The flight was delayed ______ the fog.** (بمعنى «بسبب»)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "بعد الفراغ اسم، لا جملة.",
+        "*because* + جملة، و*because …* + اسم."
+      ],
+      "solution": "**because of** ← *The flight was delayed because of the fog.* ويصحّ *due to the fog* (أكثر رسمية). أما *because* وحدها فيتبعها جملة: *because it was foggy*.",
+      "answers": [
+        "because of",
+        "due to",
+        "owing to",
+        "The flight was delayed because of the fog",
+        "The flight was delayed due to the fog"
+      ],
+      "feedback": [
+        {
+          "match": "because",
+          "message": "قريب جدًا: قبل الاسم قل *because of*."
+        },
+        {
+          "match": "for",
+          "message": "ليس بعد: «بسبب» قبل اسم تكون *because of* أو *due to*."
+        }
+      ]
+    },
+    {
+      "id": "ij-because-so",
+      "type": "choice",
+      "prompt": "أيّ جملة صحيحة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "هل تحتاج الإنجليزية إلى ما يقابل الفاء في «لأني كنت متعبًا فنمت»؟",
+        "*because* و*so* لا تجتمعان."
+      ],
+      "solution": "**I was tired, so I went to bed early.** ويصحّ *Because I was tired, I went to bed early*. أما الجمع بين *because* و*so* فنقلٌ للفاء العربية.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Because I was tired, so I went to bed early.*",
+          "correct": false,
+          "feedback": "قريب: *so* هنا تقابل الفاء العربية، والإنجليزية لا تحتاج إليها. احذف إحدى الأداتين."
+        },
+        {
+          "id": "b",
+          "label": "*I was tired, so I went to bed early.*",
+          "correct": true,
+          "feedback": "أحسنت! أداة واحدة للنتيجة."
+        },
+        {
+          "id": "c",
+          "label": "*I was tired, because I went to bed early.*",
+          "correct": false,
+          "feedback": "ليس بعد: هذه تقلب المعنى: كأن النوم المبكر سبب التعب."
+        }
+      ]
+    },
+    {
+      "id": "ij-rewrite-although",
+      "type": "text",
+      "lang": "en",
+      "prompt": "صحّح الجملة: **Although she studied hard, but she failed the exam.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "احذف أداة من الأداتين.",
+        "إن أبقيت *Although* فضع فاصلة بعد الجملة الأولى."
+      ],
+      "solution": "**Although she studied hard, she failed the exam.** أو *She studied hard, but she failed the exam.* و*Even though* أقوى: *Even though she studied hard, she failed the exam.* والفاصلة بعد الجملة التي تبدأ بـ*Although* هي المعتادة في الكتابة.",
+      "answers": [
+        "Although she studied hard, she failed the exam",
+        "Although she studied hard she failed the exam",
+        "She studied hard, but she failed the exam",
+        "She studied hard but she failed the exam",
+        "She studied hard, but failed the exam",
+        "She studied hard but failed the exam",
+        "Even though she studied hard, she failed the exam",
+        "Though she studied hard, she failed the exam",
+        "She failed the exam although she studied hard",
+        "She failed the exam, although she studied hard",
+        "She failed the exam even though she studied hard",
+        "Even though she studied hard she failed the exam"
+      ],
+      "feedback": [
+        {
+          "match": "Although she studied hard, but she failed the exam",
+          "message": "ليس بعد: هذه هي الجملة الأصلية. احذف *but* أو *Although*."
+        }
+      ]
+    },
+    {
+      "id": "ij-whereas",
+      "type": "choice",
+      "prompt": "تريد أن توازن بين أخوين. أيّ أداة تملأ الفراغ؟ *Karim loves football, ______ his brother prefers chess.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "المقصود: «في حين أن».",
+        "أداة تقابل بين أمرين، وتأتي في وسط الجملة."
+      ],
+      "solution": "**whereas** ← *Karim loves football, whereas his brother prefers chess.* و*while* بالمعنى نفسه وأقل رسمية. أما *despite* فيتبعها اسم، و*therefore* للنتيجة.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*whereas*",
+          "correct": true,
+          "feedback": "أحسنت! موازنة بين أمرين."
+        },
+        {
+          "id": "b",
+          "label": "*therefore*",
+          "correct": false,
+          "feedback": "ليس بعد: *therefore* للنتيجة («لذلك»)، ولا نتيجة هنا."
+        },
+        {
+          "id": "c",
+          "label": "*despite*",
+          "correct": false,
+          "feedback": "ليس بعد: *despite* يتبعها اسم، وهنا جملة كاملة."
+        }
+      ]
+    },
+    {
+      "id": "ij-comma-splice",
+      "type": "choice",
+      "prompt": "أيّ جملة **ليست** صحيحة في الكتابة الإنجليزية المعيارية؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "ابحث عن جملتين كاملتين لا يفصل بينهما إلا فاصلة.",
+        "هذا ما يسمى *comma splice*."
+      ],
+      "solution": "**The meeting was long, everyone was tired.** جملتان كاملتان بينهما فاصلة وحدها. والحلول: نقطة، أو فاصلة منقوطة، أو أداة ربط مثل *so*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The meeting was long, everyone was tired.*",
+          "correct": true,
+          "feedback": "صحيح ما اخترت: هذه هي الجملة الخاطئة، لأن الفاصلة وحدها لا تصل جملتين كاملتين."
+        },
+        {
+          "id": "b",
+          "label": "*The meeting was long; everyone was tired.*",
+          "correct": false,
+          "feedback": "ليس بعد: الفاصلة المنقوطة تصل جملتين كاملتين وصلًا صحيحًا."
+        },
+        {
+          "id": "c",
+          "label": "*The meeting was long, so everyone was tired.*",
+          "correct": false,
+          "feedback": "ليس بعد: أداة الربط *so* بعد الفاصلة تجعل الجملة صحيحة."
+        }
+      ]
+    },
+    {
+      "id": "ij-as-a-result",
+      "type": "text",
+      "lang": "en",
+      "prompt": "صل الجملتين بعبارة من ثلاث كلمات بمعنى «ونتيجةً لذلك»: **Prices rose sharply. ______, sales fell.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "عبارة رسمية تبدأ بـ*As*.",
+        "*As a …*"
+      ],
+      "solution": "**As a result** ← *Prices rose sharply. As a result, sales fell.* وبكلمة واحدة: *Consequently* أو *Therefore*.",
+      "answers": [
+        "As a result",
+        "Prices rose sharply. As a result, sales fell"
+      ],
+      "feedback": [
+        {
+          "match": "As result",
+          "message": "قريب جدًا: تنقصها *a*: *As a result*."
+        },
+        {
+          "match": "Therefore",
+          "message": "صحيح المعنى! لكن المطلوب عبارة من ثلاث كلمات: *As a result*."
+        },
+        {
+          "match": "Consequently",
+          "message": "صحيح المعنى! لكن المطلوب عبارة من ثلاث كلمات: *As a result*."
+        }
+      ]
+    },
+    {
+      "id": "ij-on-the-other-hand",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل: **On the one hand, the job pays well. ______, the hours are very long.** (بمعنى «ومن ناحية أخرى»)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "العبارة تكمل *On the one hand*.",
+        "حرف الجر *on*، لا *in*."
+      ],
+      "solution": "**On the other hand** ← *On the one hand, the job pays well. On the other hand, the hours are very long.*",
+      "answers": [
+        "On the other hand",
+        "On the other hand, the hours are very long"
+      ],
+      "feedback": [
+        {
+          "match": "In the other hand",
+          "message": "قريب جدًا: حرف الجر *on*: *On the other hand*."
+        },
+        {
+          "match": "On other hand",
+          "message": "قريب: تنقصها *the*: *On the other hand*."
+        },
+        {
+          "match": "However",
+          "message": "صحيح المعنى تقريبًا! لكن بعد *On the one hand* يُنتظر *On the other hand*."
+        }
+      ]
+    },
+    {
+      "id": "ij-split-sentence",
+      "type": "choice",
+      "prompt": "أيّ صياغة أقرب إلى أسلوب الكتابة الإنجليزية الواضحة؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "عُد كلمات *and* في كل صياغة.",
+        "الأفضل: جمل قصيرة، وأدوات تشرح العلاقة."
+      ],
+      "solution": "**The city has grown rapidly. As a result, traffic has become very heavy.** جملتان واضحتان، وأداة تبيّن أن الثانية نتيجة للأولى، بدل سلسلة من *and*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The city has grown and many buildings were built and the traffic became heavy and people are tired.*",
+          "correct": false,
+          "feedback": "ليس بعد: سلسلة من *and* تخفي العلاقة بين الأفكار. قسّمها إلى جمل."
+        },
+        {
+          "id": "b",
+          "label": "*The city has grown rapidly. As a result, traffic has become very heavy.*",
+          "correct": true,
+          "feedback": "أحسنت! جمل واضحة، وأداة تشرح العلاقة."
+        },
+        {
+          "id": "c",
+          "label": "*The city has grown rapidly, traffic has become very heavy, people are tired.*",
+          "correct": false,
+          "feedback": "ليس بعد: جمل كاملة بينها فواصل وحدها؛ هذا ما يسمى *comma splice*."
+        }
+      ]
+    },
+    {
+      "id": "ij-even-though",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **مع أنها كانت متعبة، أنهت التقرير.** (ابدأ بـ*Even though*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Even though* + جملة كاملة، ثم فاصلة.",
+        "«أنهت» = *finished*، و«التقرير» = *the report*."
+      ],
+      "solution": "**Even though she was tired, she finished the report.** لا تضف *but* في الجملة الثانية. وبمعنى قريب: *Despite being tired, she finished the report*. والمعتاد في الكتابة فاصلة بعد الجملة الأولى.",
+      "answers": [
+        "Even though she was tired, she finished the report",
+        "Even though she was tired, she completed the report",
+        "Even though she felt tired, she finished the report",
+        "Even though she was exhausted, she finished the report",
+        "Even though she was tired she finished the report"
+      ],
+      "feedback": [
+        {
+          "match": "Even though she was tired, but she finished the report",
+          "message": "قريب: احذف *but*؛ *Even though* وحدها تكفي."
+        },
+        {
+          "match": "Even though tired, she finished the report",
+          "message": "قريب: بعد *Even though* جملة كاملة بفاعل وفعل: *she was tired*."
+        }
+      ]
+    }
+  ]
+}
