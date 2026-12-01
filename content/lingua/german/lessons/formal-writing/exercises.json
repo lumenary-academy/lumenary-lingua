@@ -1,0 +1,448 @@
+{
+  "lesson": "formal-writing",
+  "exercises": [
+    {
+      "id": "den-fw-unknown-reader-salutation",
+      "type": "choice",
+      "prompt": "You are writing to a company's customer service and don't know who will read your letter. Which salutation do you use?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The reader is a stranger, and could be anyone.",
+        "Watch the adjective ending: *Damen und Herren* is plural."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Sehr geehrte Damen und Herren,",
+          "correct": true,
+          "feedback": "Yes. The standard salutation when you don't know the reader, with *geehrte* for the plural and a comma at the end."
+        },
+        {
+          "id": "b",
+          "label": "Liebe Damen und Herren,",
+          "correct": false,
+          "feedback": "Not yet: *Liebe* is for people you know. To strangers or an office, write *Sehr geehrte Damen und Herren,*."
+        },
+        {
+          "id": "c",
+          "label": "Sehr geehrter Damen und Herren,",
+          "correct": false,
+          "feedback": "Not yet: *geehrter* is the ending for one man (*Sehr geehrter Herr Keller*). With the plural *Damen und Herren*: *geehrte*."
+        },
+        {
+          "id": "d",
+          "label": "Hallo zusammen,",
+          "correct": false,
+          "feedback": "Not yet: *Hallo zusammen* is for a group you know, such as colleagues. A first letter to a company needs *Sehr geehrte Damen und Herren,*."
+        }
+      ],
+      "solution": "When the reader is unknown, write ***Sehr geehrte Damen und Herren,***: *geehrte* because *Damen und Herren* is plural, and a comma, after which the text goes on in lower case."
+    },
+    {
+      "id": "den-fw-sehr-geehrter-herr",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Fill the gap with one word: *Sehr ___ Herr Keller,*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The participle *geehrt* (honoured) takes an adjective ending.",
+        "No article, a masculine noun in the nominative: the ending shows the gender."
+      ],
+      "answers": [
+        "geehrter"
+      ],
+      "feedback": [
+        {
+          "match": "geehrte",
+          "message": "Almost: *geehrte* is for a woman (*Sehr geehrte Frau Keller*) or the plural. For a man: *geehrter*."
+        },
+        {
+          "match": "geehrten",
+          "message": "Almost: with no article, the adjective shows the masculine nominative itself: *geehrter*."
+        },
+        {
+          "match": "lieber",
+          "message": "*Lieber Herr Keller* is right for someone you know well. The prompt starts with *Sehr*, the formal salutation: *Sehr geehrter Herr Keller,*."
+        }
+      ],
+      "solution": "*Geehrt* takes the strong adjective ending, since there's no article: ***Sehr geehrter Herr Keller,*** but *Sehr geehrte Frau Keller,* and *Sehr geehrte Damen und Herren,*. These are the adjective endings of B1 at work."
+    },
+    {
+      "id": "den-fw-lower-case-after-salutation",
+      "type": "choice",
+      "prompt": "After *Sehr geehrte Frau Huber,* which first line is correctly written?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The comma after the salutation means the sentence goes on.",
+        "Which words are capitalised whatever their position? Nouns, and *Sie* and *Ihr* when they mean \"you\", \"your\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "vielen Dank für Ihre Nachricht.",
+          "correct": true,
+          "feedback": "Yes. Lower-case *vielen* after the comma, capital *Dank* (a noun) and capital *Ihre* (your)."
+        },
+        {
+          "id": "b",
+          "label": "Vielen Dank für Ihre Nachricht.",
+          "correct": false,
+          "feedback": "Not yet: you'll see this often, but after the salutation's comma the text continues in lower case: *vielen Dank …*."
+        },
+        {
+          "id": "c",
+          "label": "vielen Dank für ihre Nachricht.",
+          "correct": false,
+          "feedback": "Not yet: *ihre* in lower case means \"her\" or \"their\". Addressing the reader: *Ihre*."
+        },
+        {
+          "id": "d",
+          "label": "vielen dank für Ihre Nachricht.",
+          "correct": false,
+          "feedback": "Not yet: *Dank* is a noun, so it keeps its capital: *vielen Dank*."
+        }
+      ],
+      "solution": "The salutation ends with a comma, so the first word goes on in lower case, unless it is a noun or a form of *Sie*: *Sehr geehrte Frau Huber, **vielen** Dank für **Ihre** Nachricht.*"
+    },
+    {
+      "id": "den-fw-mit-freundlichen-gruessen",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write the standard closing formula of a formal letter (three words), exactly as it stands above your name.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"With friendly greetings\".",
+        "English puts a comma after the closing. Does German?"
+      ],
+      "answers": [
+        "Mit freundlichen Grüßen",
+        "Mit freundlichen Grüssen"
+      ],
+      "feedback": [
+        {
+          "match": "Mit freundlichen Grüßen,",
+          "message": "Almost: German closings take no comma: *Mit freundlichen Grüßen*, then your name on its own line."
+        },
+        {
+          "match": "Mit freundlichen Grüssen,",
+          "message": "Almost: German closings take no comma: *Mit freundlichen Grüssen*, then your name on its own line."
+        },
+        {
+          "match": "MfG",
+          "message": "Almost: the abbreviation looks careless in a letter. Write it out: *Mit freundlichen Grüßen*."
+        },
+        {
+          "match": "Mit freundliche Grüßen",
+          "message": "Almost: after *mit* (dative plural), the adjective takes *-en*: *Mit freundlichen Grüßen*."
+        },
+        {
+          "match": "Mit freundliche Grüssen",
+          "message": "Almost: after *mit* (dative plural), the adjective takes *-en*: *Mit freundlichen Grüssen*."
+        }
+      ],
+      "solution": "***Mit freundlichen Grüßen***, with no comma, then the name. *Mit* takes the dative, so *freundlichen Grüßen* (dative plural, with *-n* on the noun). Swiss spelling: *Mit freundlichen Grüssen*."
+    },
+    {
+      "id": "den-fw-freundliche-gruesse-basel",
+      "type": "text",
+      "lang": "de",
+      "prompt": "A company in Basel ends its emails with the short closing that is very common in Switzerland. Write it, two words, in Swiss spelling.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Friendly greetings\", without *mit*: so the nominative or accusative plural.",
+        "Swiss Standard German writes no ß."
+      ],
+      "answers": [
+        "Freundliche Grüsse"
+      ],
+      "feedback": [
+        {
+          "match": "Freundliche Grüße",
+          "message": "Almost: that is the spelling of Germany and Austria, where this closing is also used. Swiss spelling writes *ss*: *Freundliche Grüsse*."
+        },
+        {
+          "match": "Freundlichen Grüssen",
+          "message": "Almost: without *mit*, there is no dative: *Freundliche Grüsse*."
+        },
+        {
+          "match": "Mit freundlichen Grüssen",
+          "message": "That is correct in Switzerland too, but it is three words. The short Swiss favourite: *Freundliche Grüsse*."
+        }
+      ],
+      "solution": "***Freundliche Grüsse*** is the usual short closing in Swiss emails and letters; Swiss Standard German writes *ss* for *ß*. Without *mit*, the phrase is plural nominative/accusative: *-e* on the adjective, no *-n* on *Grüsse*."
+    },
+    {
+      "id": "den-fw-ihnen-capital",
+      "type": "choice",
+      "prompt": "Which sentence is correctly written in a formal letter thanking the reader?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Which pronouns mean \"you\" and \"your\" in the formal address?",
+        "Those forms always have a capital, wherever they stand."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ich danke Ihnen für Ihre Geduld.",
+          "correct": true,
+          "feedback": "Yes. *Ihnen* (you, dative) and *Ihre* (your) are capitalised because they address the reader."
+        },
+        {
+          "id": "b",
+          "label": "Ich danke ihnen für ihre Geduld.",
+          "correct": false,
+          "feedback": "Not yet: in lower case, this thanks \"them\" for \"their\" patience. For the reader: *Ihnen*, *Ihre*."
+        },
+        {
+          "id": "c",
+          "label": "Ich danke Ihnen für ihre Geduld.",
+          "correct": false,
+          "feedback": "Not yet: *ihre* in lower case means \"her\" or \"their\". The reader's patience is *Ihre Geduld*."
+        },
+        {
+          "id": "d",
+          "label": "Ich danke Sie für Ihre Geduld.",
+          "correct": false,
+          "feedback": "Not yet: *danken* takes the dative: *Ich danke Ihnen*."
+        }
+      ],
+      "solution": "*Sie, Ihnen, Ihr, Ihre* are always capitalised when they mean \"you\", \"your\": *Ich danke **Ihnen** für **Ihre** Geduld.* In lower case they mean \"they\", \"them\", \"her\", \"their\", and the sentence thanks someone else."
+    },
+    {
+      "id": "den-fw-koennten-sie-formular",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Make this request polite with the Konjunktiv II of *können*: *Schicken Sie mir das Formular.* Start with *Könnten Sie* and keep the verb *schicken*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Könnten* comes first, *Sie* second, and *schicken* goes to the end as an infinitive.",
+        "You may add *bitte*."
+      ],
+      "answers": [
+        "Könnten Sie mir das Formular schicken",
+        "Könnten Sie mir bitte das Formular schicken",
+        "Könnten Sie mir das Formular bitte schicken"
+      ],
+      "feedback": [
+        {
+          "match": "Können Sie mir das Formular schicken",
+          "message": "Almost: *können* is the indicative, polite enough among colleagues. The Konjunktiv II is softer: *Könnten Sie mir das Formular schicken?*"
+        },
+        {
+          "match": "Könnten Sie schicken mir das Formular",
+          "message": "Almost: after a modal, the infinitive goes to the end: *Könnten Sie mir das Formular schicken?*"
+        },
+        {
+          "match": "Könnten Sie mich das Formular schicken",
+          "message": "Almost: you send something **to** someone, so the dative: *mir*."
+        }
+      ],
+      "solution": "*Könnten* + *Sie* + objects + infinitive at the end: ***Könnten Sie mir das Formular schicken?*** The Konjunktiv II turns an order into a polite question. For more distance: *Ich wäre Ihnen dankbar, wenn Sie mir das Formular schicken könnten.*"
+    },
+    {
+      "id": "den-fw-bezueglich-ihrer-anfrage",
+      "type": "choice",
+      "prompt": "Complete the formal opening: *___ Ihrer Anfrage vom 3. März teile ich Ihnen mit, dass die Wohnung noch frei ist.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Ihrer Anfrage* is a genitive.",
+        "Which of these means \"regarding\" and takes the genitive?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Bezüglich",
+          "correct": true,
+          "feedback": "Yes. *Bezüglich* (regarding) takes the genitive: *Bezüglich Ihrer Anfrage*."
+        },
+        {
+          "id": "b",
+          "label": "In Bezug auf",
+          "correct": false,
+          "feedback": "Not yet with this case: *in Bezug auf* means the same but takes the accusative, *In Bezug auf Ihre Anfrage*. With *Ihrer Anfrage*: *Bezüglich*."
+        },
+        {
+          "id": "c",
+          "label": "Über",
+          "correct": false,
+          "feedback": "Not yet: *über* takes the accusative or dative, and *Über Ihre Anfrage teile ich Ihnen mit* doesn't work as an opening. Use *Bezüglich*."
+        },
+        {
+          "id": "d",
+          "label": "Laut",
+          "correct": false,
+          "feedback": "Not yet: *laut* means \"according to\", for a source: you aren't quoting the enquiry. Use *Bezüglich*."
+        }
+      ],
+      "solution": "***Bezüglich*** and *hinsichtlich* (regarding) take the genitive: *Bezüglich Ihrer Anfrage …*. *In Bezug auf* takes the accusative: *In Bezug auf Ihre Anfrage …*. Both are formal; in an email, *Vielen Dank für Ihre Anfrage* is a friendlier start."
+    },
+    {
+      "id": "den-fw-im-anhang-lebenslauf",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in formal German, starting with *Im Anhang*: **Please find my CV attached.** (*CV*: *der Lebenslauf*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"In the attachment you will find …\": the verb *finden* comes second, then *Sie*.",
+        "*Der Lebenslauf* is the object: masculine accusative."
+      ],
+      "answers": [
+        "Im Anhang finden Sie meinen Lebenslauf",
+        "Im Anhang sende ich Ihnen meinen Lebenslauf"
+      ],
+      "feedback": [
+        {
+          "match": "Im Anhang finden Sie mein Lebenslauf",
+          "message": "Almost: *Lebenslauf* is masculine and the object, so the accusative: *meinen Lebenslauf*."
+        },
+        {
+          "match": "Im Anhang Sie finden meinen Lebenslauf",
+          "message": "Almost: *Im Anhang* fills position 1, so the verb comes next: *Im Anhang finden Sie …*."
+        }
+      ],
+      "solution": "*Im Anhang* fills position 1, the verb comes second, then the subject: ***Im Anhang finden Sie meinen Lebenslauf.*** *Lebenslauf* is masculine, so the accusative is *meinen*. For a paper letter, *Anbei* or *In der Anlage* work the same way. And in a letter, *Sie* addressing the reader always has a capital."
+    },
+    {
+      "id": "den-fw-zur-verfuegung",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Fill the gap with one word: *Für Rückfragen stehe ich Ihnen gern zur ___.* (I'm happy to answer any questions.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*zur* = *zu der*: a feminine noun follows.",
+        "The noun means \"disposal\", \"availability\"."
+      ],
+      "answers": [
+        "Verfügung"
+      ],
+      "feedback": [
+        {
+          "match": "Verfugung",
+          "message": "Almost: there is an umlaut: *Verfügung*."
+        },
+        {
+          "match": "Verfügungen",
+          "message": "Almost: the set phrase uses the singular: *zur Verfügung stehen*."
+        }
+      ],
+      "solution": "*Zur **Verfügung** stehen* means \"to be available\": *Für Rückfragen stehe ich Ihnen gern zur Verfügung.* It is one of the commonest last lines of a formal letter, together with *Ich freue mich auf Ihre Antwort.*"
+    },
+    {
+      "id": "den-fw-neutral-form-students",
+      "type": "choice",
+      "prompt": "Which of these is a **neutral** form for \"students\", one that marks no gender at all?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look for a form that has neither a masculine nor a feminine ending.",
+        "It is a participle used as a noun, from *studieren*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "die Studierenden",
+          "correct": true,
+          "feedback": "Yes. *Studierende* is a participle used as a noun, \"those who study\": it marks no gender."
+        },
+        {
+          "id": "b",
+          "label": "die Studentinnen und Studenten",
+          "correct": false,
+          "feedback": "Not yet: this is a pair form. It names both women and men, so it marks gender rather than avoiding it."
+        },
+        {
+          "id": "c",
+          "label": "die Student*innen",
+          "correct": false,
+          "feedback": "Not yet: this is the gender star, which marks genders inside one word. The neutral form is *die Studierenden*."
+        },
+        {
+          "id": "d",
+          "label": "die Studenten",
+          "correct": false,
+          "feedback": "Not yet: this is the generic masculine, traditionally meant to include everyone but masculine in form. The neutral form is *die Studierenden*."
+        }
+      ],
+      "solution": "Gender-fair German has several strategies: pair forms (*Studentinnen und Studenten*), neutral forms (***die Studierenden***, *die Lehrkräfte*), and signs inside the word (*Student\\*innen, Student:innen*). The spelling council has said those signs are not part of the official rules; pair forms and neutral forms are correct under any rules."
+    },
+    {
+      "id": "den-fw-du-capital-letters",
+      "type": "choice",
+      "prompt": "In a letter or email to a friend, which spelling of \"you\" is correct according to the official rules since 2006?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The rule for *Sie* is strict. The rule for *du* in letters is more relaxed.",
+        "The 2006 revision of the spelling reform gave writers a choice."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Both du and Du (and likewise dich or Dich, dein or Dein)",
+          "correct": true,
+          "feedback": "Yes. Since 2006, *du* and its forms may be written with a capital or a small letter in letters and emails."
+        },
+        {
+          "id": "b",
+          "label": "Only Du, always with a capital",
+          "correct": false,
+          "feedback": "Not yet: the capital is allowed and many people like it, but since 2006 the small letter is correct too."
+        },
+        {
+          "id": "c",
+          "label": "Only du, never with a capital",
+          "correct": false,
+          "feedback": "Not yet: the 1996 reform required the small letter, but the 2006 revision allowed the capital again in letters."
+        },
+        {
+          "id": "d",
+          "label": "The same as Sie: always a capital, everywhere",
+          "correct": false,
+          "feedback": "Not yet: *Sie, Ihnen, Ihr* always take a capital. For *du* in letters, you may choose."
+        }
+      ],
+      "solution": "*Sie, Ihnen, Ihr* are always capitalised when they mean \"you\". *Du, dich, dir, dein, ihr, euch, euer* may be written either way in letters and emails: *Wie geht es dir?* and *Wie geht es Dir?* are both correct since 2006."
+    },
+    {
+      "id": "den-fw-nach-erhalt",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Nominal style: rewrite *nachdem wir Ihre Zahlung erhalten haben* as *nach ___ Ihrer Zahlung*. Write the missing noun (one word).",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "You need the noun that belongs to the verb *erhalten* (to receive).",
+        "It is masculine and has no ending: the verb's stem."
+      ],
+      "answers": [
+        "Erhalt",
+        "dem Erhalt"
+      ],
+      "feedback": [
+        {
+          "match": "Erhaltung",
+          "message": "Almost: *Erhaltung* means \"preservation\" (keeping something in good condition). Receiving is *der Erhalt*: *nach Erhalt Ihrer Zahlung*."
+        },
+        {
+          "match": "Erhalten",
+          "message": "Almost: *das Erhalten* is possible but clumsy. The usual noun is *der Erhalt*: *nach Erhalt Ihrer Zahlung*."
+        },
+        {
+          "match": "Erhaltens",
+          "message": "Almost: the noun is simply *Erhalt*, and *nach* takes the dative: *nach Erhalt Ihrer Zahlung*."
+        }
+      ],
+      "solution": "Nominal style turns the verb into a noun and its object into a genitive: *nachdem wir Ihre Zahlung erhalten haben* → *nach **Erhalt** Ihrer Zahlung*. The article is usually dropped in this set phrase (*nach dem Erhalt* is also correct). Use such phrases sparingly."
+    }
+  ]
+}

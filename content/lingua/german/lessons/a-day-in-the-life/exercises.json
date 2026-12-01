@@ -1,0 +1,446 @@
+{
+  "lesson": "a-day-in-the-life",
+  "exercises": [
+    {
+      "id": "den-bekommen-means-get",
+      "type": "choice",
+      "prompt": "What does *Ich bekomme heute ein Paket.* mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Bekommen* looks like an English verb, but it is a false friend.",
+        "Think of what usually happens to a parcel."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "I'm getting a parcel today.",
+          "correct": true,
+          "feedback": "Yes. *Bekommen* means \"to get, to receive\"."
+        },
+        {
+          "id": "b",
+          "label": "I'm becoming a parcel today.",
+          "correct": false,
+          "feedback": "Not yet: *bekommen* is not \"become\". \"To become\" is *werden*."
+        },
+        {
+          "id": "c",
+          "label": "I'm sending a parcel today.",
+          "correct": false,
+          "feedback": "Not yet: sending is *schicken*. *Bekommen* is the other end: receiving."
+        },
+        {
+          "id": "d",
+          "label": "I'm coming for a parcel today.",
+          "correct": false,
+          "feedback": "Not yet: *bekommen* contains *kommen*, but the prefix *be-* changes the meaning to \"get, receive\"."
+        }
+      ],
+      "solution": "**I'm getting a parcel today.** *Bekommen* = to get, to receive: *Ich bekomme viele E-Mails.* \"To become\" is *werden*. Like every verb with *be-*, *bekommen* never separates and stresses the stem: be-KOM-men."
+    },
+    {
+      "id": "den-i-get-up-at-seven",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **I get up at seven.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Aufstehen* is separable: the verb goes second, the prefix to the end.",
+        "\"At seven\" is *um sieben* (or *um sieben Uhr*)."
+      ],
+      "answers": [
+        "Ich stehe um sieben auf",
+        "Ich stehe um sieben Uhr auf",
+        "Um sieben stehe ich auf",
+        "Um sieben Uhr stehe ich auf"
+      ],
+      "feedback": [
+        {
+          "match": "Ich aufstehe um sieben",
+          "message": "Almost: in a main clause, *aufstehen* splits: *Ich stehe um sieben auf.*"
+        },
+        {
+          "match": "Ich aufstehe um sieben Uhr",
+          "message": "Almost: in a main clause, *aufstehen* splits: *Ich stehe um sieben Uhr auf.*"
+        },
+        {
+          "match": "Ich stehe auf um sieben",
+          "message": "Almost: the prefix goes to the very end of the sentence: *Ich stehe um sieben auf.*"
+        },
+        {
+          "match": "Um sieben ich stehe auf",
+          "message": "Almost: after *Um sieben*, the verb comes next: *Um sieben stehe ich auf.*"
+        }
+      ],
+      "solution": "**Ich stehe um sieben auf** or **Um sieben stehe ich auf.** The verb part *stehe* is second; the prefix *auf* closes the sentence. Only in the infinitive is it one word: *aufstehen*."
+    },
+    {
+      "id": "den-the-train-arrives-at-ten",
+      "type": "choice",
+      "prompt": "Which sentence says **The train arrives at ten.**? (*ankommen*: to arrive)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Ankommen* is separable.",
+        "Verb second, prefix at the very end."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Der Zug kommt um zehn an.",
+          "correct": true,
+          "feedback": "Yes: *kommt* second, *an* at the end."
+        },
+        {
+          "id": "b",
+          "label": "Der Zug ankommt um zehn.",
+          "correct": false,
+          "feedback": "Not yet: in a main clause the prefix separates: *kommt … an*."
+        },
+        {
+          "id": "c",
+          "label": "Der Zug kommt an um zehn.",
+          "correct": false,
+          "feedback": "Almost: the prefix goes to the very end, after *um zehn*."
+        },
+        {
+          "id": "d",
+          "label": "Um zehn der Zug kommt an.",
+          "correct": false,
+          "feedback": "Not yet: after *Um zehn* the verb must come second: *Um zehn kommt der Zug an.*"
+        }
+      ],
+      "solution": "**Der Zug kommt um zehn an.** (Or *Um zehn kommt der Zug an.*) Separable verbs form a bracket: the verb in second place, the prefix at the end, everything else in between."
+    },
+    {
+      "id": "den-sie-faehrt-mit-dem-bus",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Type the right form of *fahren* (one word): *Sie ___ mit dem Bus zur Arbeit.* (She goes to work by bus.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With *sie* (she), the ending is *-t*.",
+        "*Fahren* changes its vowel with *du* and *er, sie, es*."
+      ],
+      "answers": [
+        "fährt"
+      ],
+      "feedback": [
+        {
+          "match": "fährst",
+          "message": "Almost: *fährst* is the *du* form. With *sie* (she): *fährt*."
+        },
+        {
+          "match": "fahren",
+          "message": "Not yet: *fahren* would be \"they go\". With *sie* meaning \"she\", the verb is *fährt*."
+        },
+        {
+          "match": "fahre",
+          "message": "Not yet: *fahre* goes with *ich*. With *sie* (she): *fährt*."
+        }
+      ],
+      "solution": "**Sie fährt mit dem Bus zur Arbeit.** *Fahren* changes *a* to *ä* with *du* (*fährst*) and *er, sie, es* (*fährt*); *ihr fahrt* keeps the plain *a*. *Schlafen* works the same way: *er schläft*."
+    },
+    {
+      "id": "den-was-isst-du",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Type the right form of *essen* (one word): *Was ___ du zum Frühstück?* (What do you have for breakfast?)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Essen* changes *e* to *i* with *du*.",
+        "The stem already ends in an *s* sound, so *du* only adds *-t*."
+      ],
+      "answers": [
+        "isst"
+      ],
+      "feedback": [
+        {
+          "match": "esst",
+          "message": "Almost: *esst* is the *ihr* form. With *du*, the vowel changes: *isst*."
+        },
+        {
+          "match": "isst du",
+          "message": "Just the verb, please: *isst*."
+        },
+        {
+          "match": "ist",
+          "message": "Almost: *ist* is from *sein* (he is). \"You eat\" is *du isst*, with a double *s*."
+        },
+        {
+          "match": "issst",
+          "message": "Almost: two *s*, then *t*: *isst*."
+        }
+      ],
+      "solution": "**Was isst du zum Frühstück?** *Essen*: *ich esse, du isst, er isst, wir essen, ihr esst, sie essen*. *Du isst* and *er isst* are the same, and *isst* (eats) differs from *ist* (is) only by one *s*."
+    },
+    {
+      "id": "den-er-liest-gern",
+      "type": "choice",
+      "prompt": "Complete: *Er ___ gern Krimis.* (He likes reading crime novels; *lesen*.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Lesen* changes *e* to *ie* with *du* and *er, sie, es*.",
+        "The stem ends in an *s* sound, so the ending is just *-t*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "liest",
+          "correct": true,
+          "feedback": "Yes: *e* becomes *ie*, plus *-t*."
+        },
+        {
+          "id": "b",
+          "label": "lest",
+          "correct": false,
+          "feedback": "Not yet: *lest* is the *ihr* form. With *er*: *liest*."
+        },
+        {
+          "id": "c",
+          "label": "liesst",
+          "correct": false,
+          "feedback": "Not yet: the *s* is not doubled: *liest*."
+        },
+        {
+          "id": "d",
+          "label": "lesen",
+          "correct": false,
+          "feedback": "Not yet: *lesen* goes with *wir, sie, Sie*. With *er*: *liest*."
+        }
+      ],
+      "solution": "**Er liest gern Krimis.** *Lesen* and *sehen* change *e* to *ie*: *du liest, er liest*; *du siehst, er sieht*. *Gern* after the verb means he likes doing it."
+    },
+    {
+      "id": "den-which-verb-is-separable",
+      "type": "choice",
+      "prompt": "Which of these verbs is **separable**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Eight prefixes never separate: *be-, ver-, er-, ge-, ent-, zer-, emp-, miss-*.",
+        "Separable prefixes are often little words of their own, like *an* or *auf*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "anrufen (to phone)",
+          "correct": true,
+          "feedback": "Yes: *Ich rufe dich an.* The prefix *an* separates."
+        },
+        {
+          "id": "b",
+          "label": "verstehen (to understand)",
+          "correct": false,
+          "feedback": "Not yet: *ver-* never separates: *Ich verstehe das.*"
+        },
+        {
+          "id": "c",
+          "label": "besuchen (to visit)",
+          "correct": false,
+          "feedback": "Not yet: *be-* never separates: *Wir besuchen Oma.*"
+        },
+        {
+          "id": "d",
+          "label": "bekommen (to get)",
+          "correct": false,
+          "feedback": "Not yet: *be-* never separates: *Ich bekomme ein Paket.*"
+        }
+      ],
+      "solution": "**anrufen.** Separable prefixes such as *an, auf, ein, mit, ab, fern* are stressed and go to the end of a main clause: *Ich rufe meine Mutter an.* Inseparable *be-, ver-, er-, ge-, ent-, zer-, emp-, miss-* stay on the verb and are never stressed."
+    },
+    {
+      "id": "den-morgens-trinke-ich-kaffee",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German, starting with *Morgens*: **In the mornings I drink coffee.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Morgens* is the first element. What comes second?",
+        "The subject *ich* follows the verb."
+      ],
+      "answers": [
+        "Morgens trinke ich Kaffee",
+        "Morgens trinke ich einen Kaffee"
+      ],
+      "feedback": [
+        {
+          "match": "Morgens ich trinke Kaffee",
+          "message": "Almost: after *Morgens*, the verb comes next, then *ich*: *Morgens trinke ich Kaffee.*"
+        },
+        {
+          "match": "Morgens trinkt ich Kaffee",
+          "message": "Almost: with *ich*, the ending is *-e*: *trinke*."
+        },
+        {
+          "match": "Am Morgens trinke ich Kaffee",
+          "message": "Almost: *morgens* (in the mornings) stands alone, without *am*. *Am Morgen* would be \"in the morning\", once."
+        }
+      ],
+      "solution": "**Morgens trinke ich Kaffee.** The verb is always the second element; when a time comes first, the subject follows the verb. *Morgens* (with *-s*, written small inside a sentence) means \"in the mornings, every morning\". *Morgens trinke ich einen Kaffee* (a coffee) is right too."
+    },
+    {
+      "id": "den-er-weiss-das-nicht",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Type the right form of *wissen* (one word): *Er ___ das nicht.* (He doesn't know that.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Wissen* is irregular in the singular.",
+        "*Ich* and *er* share the same form, with no ending."
+      ],
+      "answers": [
+        "weiß",
+        "weiss"
+      ],
+      "feedback": [
+        {
+          "match": "weißt",
+          "message": "Almost: *weißt* is the *du* form. *Er weiß*, with no ending, like *ich weiß*."
+        },
+        {
+          "match": "weisst",
+          "message": "Almost: *weisst* is the *du* form. *Er weiss*, with no ending, like *ich weiss*."
+        },
+        {
+          "match": "wisst",
+          "message": "Not yet: *wisst* goes with *ihr*. With *er*: *weiß*."
+        },
+        {
+          "match": "weist",
+          "message": "Almost: *weist* is a different verb (*weisen*, to point). \"He knows\" is *er weiß* (or *weiss*)."
+        }
+      ],
+      "solution": "**Er weiß das nicht.** *Wissen*: *ich weiß, du weißt, er/sie/es weiß, wir wissen, ihr wisst, sie wissen*. *Ich* and *er* have no ending, as with the modal verbs you will meet in A2. Swiss spelling: *er weiss*."
+    },
+    {
+      "id": "den-selten-means-rarely",
+      "type": "choice",
+      "prompt": "Katarzyna writes: *Ich sehe selten fern.* How often does she watch TV?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The scale runs *immer, meistens, oft, manchmal, selten, nie*.",
+        "*Selten* is near the bottom, but not at the very bottom."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Rarely",
+          "correct": true,
+          "feedback": "Yes: *selten* means rarely, seldom."
+        },
+        {
+          "id": "b",
+          "label": "Sometimes",
+          "correct": false,
+          "feedback": "Not yet: \"sometimes\" is *manchmal*."
+        },
+        {
+          "id": "c",
+          "label": "Usually",
+          "correct": false,
+          "feedback": "Not yet: \"usually\" is *meistens*."
+        },
+        {
+          "id": "d",
+          "label": "Never",
+          "correct": false,
+          "feedback": "Not yet: \"never\" is *nie*. *Selten* is a little more than never."
+        }
+      ],
+      "solution": "**Rarely.** *Immer* (always), *meistens* (usually), *oft* (often), *manchmal* (sometimes), *selten* (rarely), *nie* (never). They usually stand right after the verb: *Ich sehe selten fern.*"
+    },
+    {
+      "id": "den-i-prefer-tea",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German, with *lieber*: **I prefer tea.** (Literally: \"I drink rather tea.\")",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Start with *Ich trinke*.",
+        "*Lieber* (rather) goes right after the verb, like *gern*."
+      ],
+      "answers": [
+        "Ich trinke lieber Tee",
+        "Lieber trinke ich Tee",
+        "Ich mag lieber Tee",
+        "Ich trinke lieber einen Tee"
+      ],
+      "feedback": [
+        {
+          "match": "Ich trinke gerner Tee",
+          "message": "Almost: *gern* has its own word for \"more gladly\": *lieber*. *Ich trinke lieber Tee.*"
+        },
+        {
+          "match": "Ich lieber trinke Tee",
+          "message": "Almost: the verb must be second: *Ich trinke lieber Tee.*"
+        },
+        {
+          "match": "Ich trinke Tee lieber",
+          "message": "Almost: *lieber* normally goes right after the verb: *Ich trinke lieber Tee.*"
+        }
+      ],
+      "solution": "**Ich trinke lieber Tee.** *Gern* after a verb means you like doing it (*Ich trinke gern Tee*); *lieber* means you prefer it; *nicht gern* that you don't like it. *Ich mag lieber Tee* is common too. *Ich trinke lieber einen Tee* (I'd rather have a cup of tea) is right too."
+    },
+    {
+      "id": "den-snack-words-by-region",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these are words for a **snack between meals**, somewhere in the German-speaking world? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Four of them are regional words: Bavarian, Austrian and two Swiss.",
+        "One is the end of the working day, and one is a main meal."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Brotzeit",
+          "correct": true,
+          "feedback": "Yes: in Bavaria, a snack or light meal, often bread with cold cuts."
+        },
+        {
+          "id": "b",
+          "label": "Jause",
+          "correct": true,
+          "feedback": "Yes: the Austrian word for a snack, morning or afternoon."
+        },
+        {
+          "id": "c",
+          "label": "Znüni",
+          "correct": true,
+          "feedback": "Yes: the Swiss mid-morning snack, \"at nine\"."
+        },
+        {
+          "id": "d",
+          "label": "Zvieri",
+          "correct": true,
+          "feedback": "Yes: the Swiss afternoon snack, \"at four\"."
+        },
+        {
+          "id": "e",
+          "label": "Feierabend",
+          "correct": false,
+          "feedback": "Not this one: *Feierabend* is the end of the working day and the free time after it."
+        },
+        {
+          "id": "f",
+          "label": "Mittagessen",
+          "correct": false,
+          "feedback": "Not this one: *Mittagessen* is lunch, a main meal."
+        }
+      ],
+      "solution": "**Brotzeit** (Bavaria), **Jause** (Austria), **Znüni** and **Zvieri** (Switzerland) all name a snack between meals; each is the ordinary word where it is used. *Feierabend* is the end of the working day, and *Mittagessen* is lunch."
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "lesson": "family-gender-and-plurals",
+  "exercises": [
+    {
+      "id": "den-article-for-maedchen",
+      "type": "choice",
+      "prompt": "Choose the article: *___ Mädchen heißt Lea.* (The girl is called Lea.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look at the end of the word, not at the person.",
+        "Every noun ending in *-chen* has the same gender."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Das",
+          "correct": true,
+          "feedback": "Yes. *-chen* makes every noun neuter: *das Mädchen*."
+        },
+        {
+          "id": "b",
+          "label": "Die",
+          "correct": false,
+          "feedback": "Not yet: a girl is female, but the word *Mädchen* ends in *-chen*, and *-chen* nouns are always neuter."
+        },
+        {
+          "id": "c",
+          "label": "Der",
+          "correct": false,
+          "feedback": "Not yet: *der* is masculine. *-chen* nouns are neuter: *das Mädchen*."
+        },
+        {
+          "id": "d",
+          "label": "Den",
+          "correct": false,
+          "feedback": "Not yet: *den* is a masculine form after verbs like *haben*. *Mädchen* is neuter: *das*."
+        }
+      ],
+      "solution": "**Das Mädchen.** The ending *-chen* (and *-lein*) makes a noun neuter, whatever it names: *das Mädchen*, *das Brötchen*, *das Bübchen*. Grammatical gender belongs to the word. When you talk about Lea, *sie* (she) is fine: *Sie ist zehn.*"
+    },
+    {
+      "id": "den-which-noun-is-feminine",
+      "type": "choice",
+      "prompt": "Which of these nouns is **feminine** (*die*)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Some endings always give *die*.",
+        "Look for *-ung*, *-heit*, *-keit*, *-schaft*, *-ion* or *-tät*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Wohnung (flat)",
+          "correct": true,
+          "feedback": "Yes: every noun in *-ung* is feminine: *die Wohnung*."
+        },
+        {
+          "id": "b",
+          "label": "Brötchen (bread roll)",
+          "correct": false,
+          "feedback": "Not yet: *-chen* nouns are neuter: *das Brötchen*."
+        },
+        {
+          "id": "c",
+          "label": "Montag (Monday)",
+          "correct": false,
+          "feedback": "Not yet: days of the week are masculine: *der Montag*."
+        },
+        {
+          "id": "d",
+          "label": "Kind (child)",
+          "correct": false,
+          "feedback": "Not yet: *Kind* is neuter, *das Kind*, for a boy or a girl."
+        }
+      ],
+      "solution": "**die Wohnung.** The endings *-ung, -heit, -keit, -schaft, -ion, -tät* always give *die*; *-chen* and *-lein* always give *das*; days, months and seasons are *der*. For other nouns, learn the article with the word."
+    },
+    {
+      "id": "den-gender-of-familienfoto",
+      "type": "choice",
+      "prompt": "*Die Familie* + *das Foto* = *Familienfoto*. Which article does the compound take?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In a compound noun, one part is the main word: which thing is it?",
+        "A *Familienfoto* is a kind of photo."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "das Familienfoto",
+          "correct": true,
+          "feedback": "Yes: the last part, *das Foto*, gives the gender."
+        },
+        {
+          "id": "b",
+          "label": "die Familienfoto",
+          "correct": false,
+          "feedback": "Not yet: *die Familie* is the first part. The last part decides: *das Foto*, so *das Familienfoto*."
+        },
+        {
+          "id": "c",
+          "label": "der Familienfoto",
+          "correct": false,
+          "feedback": "Not yet: neither part is masculine. The last part, *das Foto*, decides."
+        }
+      ],
+      "solution": "**das Familienfoto.** A compound takes the gender and the main meaning of its **last** part: *das Haus + die Tür = die Haustür*; *die Familie + das Foto = das Familienfoto*. Read it from the end: a photo of the family."
+    },
+    {
+      "id": "den-i-have-a-brother",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **I have a brother.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"I have\" is *ich habe*; *Bruder* is masculine.",
+        "After *haben*, masculine *ein* changes."
+      ],
+      "answers": [
+        "Ich habe einen Bruder"
+      ],
+      "feedback": [
+        {
+          "match": "Ich habe ein Bruder",
+          "message": "Almost: after *haben*, masculine *ein* becomes *einen*: *Ich habe einen Bruder.*"
+        },
+        {
+          "match": "Ich habe eine Bruder",
+          "message": "Almost: *Bruder* is masculine, and after *haben* masculine *ein* becomes *einen*."
+        },
+        {
+          "match": "Ich hab einen Bruder",
+          "message": "You will hear *hab* in relaxed speech. In writing, keep the *-e*: *Ich habe einen Bruder.*"
+        },
+        {
+          "match": "Ich hat einen Bruder",
+          "message": "Almost: *hat* goes with *er, sie, es*. With *ich*: *habe*."
+        }
+      ],
+      "solution": "**Ich habe einen Bruder.** The brother is what you *have*, the object of the verb, and German marks a masculine object: *ein → einen*. Feminine and neuter don't change: *Ich habe eine Schwester. Ich habe ein Kind.* Lesson 6 covers this case, the accusative."
+    },
+    {
+      "id": "den-du-hast-zwei-schwestern",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Type the right form of *haben* (one word): *Du ___ zwei Schwestern, oder?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With *du*, the ending is *-st*.",
+        "*Haben* drops its *b* in the *du* and *er* forms."
+      ],
+      "answers": [
+        "hast"
+      ],
+      "feedback": [
+        {
+          "match": "habst",
+          "message": "Almost: *haben* drops the *b* here: *du hast*."
+        },
+        {
+          "match": "hat",
+          "message": "Almost: *hat* goes with *er, sie, es*. With *du*: *hast*."
+        },
+        {
+          "match": "habt",
+          "message": "Not yet: *habt* goes with *ihr*. With *du*: *hast*."
+        },
+        {
+          "match": "haben",
+          "message": "Not yet: *haben* goes with *wir, sie, Sie*. With *du*: *hast*."
+        }
+      ],
+      "solution": "**Du hast zwei Schwestern, oder?** *Haben*: *ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben*. Only *hast* and *hat* lose the *b*."
+    },
+    {
+      "id": "den-plural-of-das-kind",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write the plural of *das Kind*, with its article.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Every plural takes the same article, whatever the gender.",
+        "Many short neuter nouns form the plural with *-er*."
+      ],
+      "answers": [
+        "die Kinder"
+      ],
+      "feedback": [
+        {
+          "match": "das Kinder",
+          "message": "Almost: in the plural, the article is always *die*: *die Kinder*."
+        },
+        {
+          "match": "die Kinds",
+          "message": "Almost: *-s* is for loanwords like *die Fotos*. *Kind* takes *-er*: *die Kinder*."
+        },
+        {
+          "match": "die Kinde",
+          "message": "Almost: *Kind* takes *-er*: *die Kinder*."
+        },
+        {
+          "match": "die Kindern",
+          "message": "Almost: *Kindern* is a special form after words like *mit* (the dative, in A2). The plain plural is *die Kinder*."
+        },
+        {
+          "match": "Kinder",
+          "message": "Almost: add the article. Every plural takes *die*: *die Kinder*."
+        }
+      ],
+      "solution": "**die Kinder.** The plural article is always *die*. *Kind* takes *-er*, like *das Bild → die Bilder*; with an umlaut where possible, *das Haus → die Häuser*. Learn each noun as a set: *das Kind, die Kinder*."
+    },
+    {
+      "id": "den-plural-of-die-mutter",
+      "type": "choice",
+      "prompt": "What is the plural of *die Mutter* (mother)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Several family words form the plural with an umlaut alone.",
+        "Think of *der Vater → die Väter*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "die Mütter",
+          "correct": true,
+          "feedback": "Yes: umlaut only, like *die Väter*, *die Töchter*, *die Brüder*."
+        },
+        {
+          "id": "b",
+          "label": "die Muttern",
+          "correct": false,
+          "feedback": "Not yet, but a nice try: *die Muttern* exists, as the plural of *die Mutter* meaning a nut, the kind that goes on a bolt."
+        },
+        {
+          "id": "c",
+          "label": "die Mutters",
+          "correct": false,
+          "feedback": "Not yet: German plurals in *-s* are mostly loanwords (*die Fotos*)."
+        },
+        {
+          "id": "d",
+          "label": "die Mutteren",
+          "correct": false,
+          "feedback": "Not yet: no such form. *Mutter* takes an umlaut only: *die Mütter*."
+        }
+      ],
+      "solution": "**die Mütter.** Some nouns in *-er* make the plural with an umlaut and no ending: *der Vater → die Väter*, *die Mutter → die Mütter*, *die Tochter → die Töchter*, *der Bruder → die Brüder*. (In a workshop, *die Mutter* is also a nut for a bolt, and its plural is *die Muttern*.)"
+    },
+    {
+      "id": "den-her-brother",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Anna shows a photo. Write in German: **her brother** (two words).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The owner (Anna) chooses between *sein* and *ihr*.",
+        "The noun chooses the ending: *Bruder* is masculine."
+      ],
+      "answers": [
+        "ihr Bruder"
+      ],
+      "feedback": [
+        {
+          "match": "sein Bruder",
+          "message": "Not yet: *sein* is \"his\". The owner is Anna, so: *ihr Bruder*."
+        },
+        {
+          "match": "ihre Bruder",
+          "message": "Almost: the ending follows the noun, not Anna. *Bruder* is masculine, so no *-e*: *ihr Bruder*."
+        },
+        {
+          "match": "ihren Bruder",
+          "message": "Almost: *ihren* is the form after verbs like *haben* (the accusative). On its own: *ihr Bruder*."
+        },
+        {
+          "match": "seine Bruder",
+          "message": "Not yet: the owner is Anna, so *ihr*, and masculine *Bruder* takes no ending: *ihr Bruder*."
+        }
+      ],
+      "solution": "**ihr Bruder.** Two choices, two jobs: the owner picks the word (Anna → *ihr*, Paul → *sein*), and the noun picks the ending (masculine and neuter none, feminine and plural *-e*). So: *Anna und ihr Bruder*, *Anna und ihre Schwester*, *Paul und sein Bruder*."
+    },
+    {
+      "id": "den-pauls-sister",
+      "type": "choice",
+      "prompt": "Paul shows a photo: *Das ist ___ Schwester.* (That's his sister.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The owner is Paul: *sein* or *ihr*?",
+        "*Schwester* is feminine: does it add an ending?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "seine",
+          "correct": true,
+          "feedback": "Yes: *sein* for Paul, plus *-e* for feminine *Schwester*."
+        },
+        {
+          "id": "b",
+          "label": "sein",
+          "correct": false,
+          "feedback": "Almost: the word is right, but feminine *Schwester* needs *-e*: *seine Schwester*."
+        },
+        {
+          "id": "c",
+          "label": "ihre",
+          "correct": false,
+          "feedback": "Not yet: *ihre* is \"her\" or \"their\". Paul is the owner: *seine*."
+        },
+        {
+          "id": "d",
+          "label": "seinen",
+          "correct": false,
+          "feedback": "Not yet: *seinen* is a masculine form after verbs like *haben*. Here: *seine Schwester*."
+        }
+      ],
+      "solution": "**Das ist seine Schwester.** Paul → *sein*; *Schwester* is feminine → *-e*. Compare *Das ist sein Bruder* (masculine, no ending) and *Das sind seine Eltern* (plural, *-e*)."
+    },
+    {
+      "id": "den-no-siblings",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **I don't have any brothers or sisters.** (Use *Geschwister*.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "German says \"I have no siblings\", with *kein* before the noun.",
+        "*Geschwister* is plural: which form of *kein* goes with plurals?"
+      ],
+      "answers": [
+        "Ich habe keine Geschwister"
+      ],
+      "feedback": [
+        {
+          "match": "Ich habe nicht Geschwister",
+          "message": "Almost: before a noun, German uses *kein*, not *nicht*: *Ich habe keine Geschwister.*"
+        },
+        {
+          "match": "Ich habe kein Geschwister",
+          "message": "Almost: *Geschwister* is plural, and *kein* adds *-e* in the plural: *keine Geschwister*."
+        },
+        {
+          "match": "Ich habe keinen Geschwister",
+          "message": "Almost: *keinen* is for a masculine singular noun. *Geschwister* is plural: *keine Geschwister*."
+        },
+        {
+          "match": "Ich habe keine Geschwistern",
+          "message": "Almost: the plural is *Geschwister*, with no *-n* here: *Ich habe keine Geschwister.*"
+        }
+      ],
+      "solution": "**Ich habe keine Geschwister.** *Kein* means \"no\", \"not a\" or \"not any\" before a noun, and takes the same endings as *ein*: *kein Bruder*, *keine Schwester*, *kein Kind*, *keine Geschwister*; after *haben*, masculine *keinen Bruder*."
+    },
+    {
+      "id": "den-my-sister-is-funny",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **My sister is funny.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Schwester* is feminine: what does *mein* add?",
+        "After *sein*, an adjective has no ending. \"Funny\" is *lustig*."
+      ],
+      "answers": [
+        "Meine Schwester ist lustig"
+      ],
+      "feedback": [
+        {
+          "match": "Mein Schwester ist lustig",
+          "message": "Almost: *Schwester* is feminine, so *mein* takes *-e*: *Meine Schwester*."
+        },
+        {
+          "match": "Meine Schwester ist lustige",
+          "message": "Almost: after *sein*, the adjective takes no ending: *ist lustig*."
+        },
+        {
+          "match": "Meine Schwester ist komisch",
+          "message": "*Komisch* means \"funny\" in the sense of \"strange, odd\". For someone who makes you laugh, say *lustig*."
+        },
+        {
+          "match": "Meine Schwester sind lustig",
+          "message": "Almost: one sister is singular: *ist*, not *sind*."
+        }
+      ],
+      "solution": "**Meine Schwester ist lustig.** Feminine *Schwester* gives *meine*; after *sein*, the adjective stays bare: *lustig*, whatever the gender or number (*Meine Brüder sind lustig*). Careful with *komisch*: it usually means \"strange\"."
+    },
+    {
+      "id": "den-which-nouns-are-neuter",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these nouns are **neuter** (*das*)? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Remember the ending that always gives *das*.",
+        "One family word is neuter for a boy or a girl."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Kind",
+          "correct": true,
+          "feedback": "Yes: *das Kind*, for any child."
+        },
+        {
+          "id": "b",
+          "label": "Brötchen",
+          "correct": true,
+          "feedback": "Yes: *-chen* gives *das Brötchen*."
+        },
+        {
+          "id": "c",
+          "label": "Familienfoto",
+          "correct": true,
+          "feedback": "Yes: the last part, *das Foto*, gives the gender."
+        },
+        {
+          "id": "d",
+          "label": "Freiheit",
+          "correct": false,
+          "feedback": "Not this one: *-heit* gives *die Freiheit*."
+        },
+        {
+          "id": "e",
+          "label": "Mittwoch",
+          "correct": false,
+          "feedback": "Not this one: days are masculine: *der Mittwoch*."
+        },
+        {
+          "id": "f",
+          "label": "Tochter",
+          "correct": false,
+          "feedback": "Not this one: *die Tochter*, feminine, like *die Mutter*."
+        }
+      ],
+      "solution": "**das Kind, das Brötchen, das Familienfoto.** *-chen* and *-lein* always give *das*; a compound takes the gender of its last part; *Kind* is simply neuter. *Freiheit* is feminine (*-heit*), *Mittwoch* masculine (a day), *Tochter* feminine."
+    },
+    {
+      "id": "den-grimm-das-buebchen",
+      "type": "choice",
+      "prompt": "The Grimms' tale begins: *… das Bübchen hieß Hänsel und das Mädchen Grethel.* Why is it ***das*** *Bübchen*, though Hänsel is a boy?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Bübchen* means \"little boy\". Look at its ending.",
+        "The same ending makes *Mädchen* neuter."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Because nouns ending in -chen are always neuter",
+          "correct": true,
+          "feedback": "Yes: *-chen* (\"little\") makes the noun neuter, boy or girl."
+        },
+        {
+          "id": "b",
+          "label": "Because Hänsel is a child, and das Kind is neuter",
+          "correct": false,
+          "feedback": "Not yet: *Kind* is neuter too, but here the reason is the ending *-chen*. *Der Bube* (boy) is masculine; *das Bübchen* is neuter."
+        },
+        {
+          "id": "c",
+          "label": "Because the text is from 1857, when the rules were different",
+          "correct": false,
+          "feedback": "Not yet: the rule is the same today: *das Bübchen*, *das Mädchen*, *das Brötchen*."
+        },
+        {
+          "id": "d",
+          "label": "Because Bübchen is plural",
+          "correct": false,
+          "feedback": "Not yet: it is one little boy. The plural article would be *die*."
+        }
+      ],
+      "solution": "**Because of *-chen*.** The ending *-chen* (or *-lein*) means \"little\" and makes every noun neuter: *der Bube → das Bübchen*, *die Magd* (an old word for a young woman) *→ das Mädchen*. That is why both children in the tale are *das*."
+    }
+  ]
+}

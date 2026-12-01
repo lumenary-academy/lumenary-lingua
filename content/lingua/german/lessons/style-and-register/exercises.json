@@ -1,0 +1,470 @@
+{
+  "lesson": "style-and-register",
+  "exercises": [
+    {
+      "id": "den-sr-erhalten-tax-office",
+      "type": "choice",
+      "prompt": "You are writing to a tax office: *Ihr Schreiben vom 3. März habe ich ___.* Which participle fits the register best?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Three verbs for \"to get\" sit at three points on the scale of registers.",
+        "Which one would the office itself use in its letters?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "erhalten",
+          "correct": true,
+          "feedback": "Yes. *Erhalten* is the formal verb for receiving letters, payments and decisions, at home in a letter to an office."
+        },
+        {
+          "id": "b",
+          "label": "bekommen",
+          "correct": false,
+          "feedback": "Not yet: *bekommen* is correct and neutral, and nobody would mind it, but the question asks for the best fit in a formal letter."
+        },
+        {
+          "id": "c",
+          "label": "gekriegt",
+          "correct": false,
+          "feedback": "Not yet: *kriegen* is colloquial: fine among friends, out of place in a letter to an office."
+        }
+      ],
+      "solution": "***erhalten***. *Kriegen* (colloquial), *bekommen* (neutral) and *erhalten* (formal) all mean \"to get, to receive\". *Ihr Schreiben vom 3. März habe ich erhalten* keeps the whole letter in one register. *Bekommen* would not be a mistake, only a step lower."
+    },
+    {
+      "id": "den-sr-email-drift-graz",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "You are proofreading an email to a university office in Graz. Which phrases are **out of register** and should be changed? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look for short forms, colloquial words and a colloquial case.",
+        "A polite Konjunktiv II and a standard closing belong in a formal email."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "ich hab meine Bestätigung noch nicht gekriegt",
+          "correct": true,
+          "feedback": "Yes: *hab* and *gekriegt* are colloquial. Write *ich habe meine Bestätigung noch nicht erhalten*."
+        },
+        {
+          "id": "b",
+          "label": "Könnten Sie mir die Bestätigung bitte noch einmal schicken?",
+          "correct": false,
+          "feedback": "Not yet: this is just right. *Könnten Sie* and *bitte* make a polite, standard request."
+        },
+        {
+          "id": "c",
+          "label": "Das wär echt super.",
+          "correct": true,
+          "feedback": "Yes: *wär* and *echt super* belong to conversation. If you want to add something: *Dafür wäre ich Ihnen sehr dankbar.*"
+        },
+        {
+          "id": "d",
+          "label": "wegen dem Fehler im System",
+          "correct": true,
+          "feedback": "Yes: *wegen dem* is common in speech, but formal writing keeps the genitive: *wegen des Fehlers im System*."
+        },
+        {
+          "id": "e",
+          "label": "Mit freundlichen Grüßen",
+          "correct": false,
+          "feedback": "Not yet: this is the standard closing of a formal email. The trouble is that the rest of the email doesn't match it."
+        }
+      ],
+      "solution": "Change ***ich hab … gekriegt***, ***Das wär echt super*** and ***wegen dem Fehler***. The request with *Könnten Sie* and the closing *Mit freundlichen Grüßen* are formal and stay. The fault in such an email is **drift**: it starts in conversation and ends in ceremony. Keep one register from the first line to the last."
+    },
+    {
+      "id": "den-sr-als-geplant-nachfeld",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Put the words in order, with the comparison **after** the participle (Ausklammerung): *wir / gewartet / länger / haben / als geplant*. Start with *Wir* and write the whole sentence.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The finite verb comes second; the participle closes the bracket.",
+        "*als geplant* can stand after the bracket, in the Nachfeld."
+      ],
+      "answers": [
+        "Wir haben länger gewartet als geplant"
+      ],
+      "feedback": [
+        {
+          "match": "Wir haben länger als geplant gewartet",
+          "message": "That is correct German too, but the task asks for the comparison after the participle: *Wir haben länger gewartet als geplant.* This order is also the more usual one."
+        },
+        {
+          "match": "Wir haben gewartet länger als geplant",
+          "message": "Not yet: only the *als*-phrase goes after the bracket; *länger* stays in the Mittelfeld: *Wir haben länger gewartet als geplant.*"
+        },
+        {
+          "match": "Wir länger haben gewartet als geplant",
+          "message": "Not yet: in a main clause the finite verb comes second: *Wir haben länger gewartet als geplant.*"
+        }
+      ],
+      "solution": "***Wir haben länger gewartet als geplant.*** Comparisons with *als* and *wie* are the commonest guests in the Nachfeld; putting them after the participle keeps the bracket short. *Wir haben länger als geplant gewartet* is also correct, just a little heavier."
+    },
+    {
+      "id": "den-sr-ihn-ihr-pronouns",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Replace **both** objects with pronouns: *Ich habe meiner Schwester den Schlüssel gegeben.* Write the whole sentence.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*der Schlüssel*: masculine, accusative. *die Schwester*: feminine, dative.",
+        "Two noun objects: dative first. Two pronouns: the other way round."
+      ],
+      "answers": [
+        "Ich habe ihn ihr gegeben"
+      ],
+      "feedback": [
+        {
+          "match": "Ich habe ihr ihn gegeben",
+          "message": "Not yet: with two pronouns, the accusative comes first: *Ich habe **ihn ihr** gegeben.*"
+        },
+        {
+          "match": "Ich habe es ihr gegeben",
+          "message": "Almost: *der Schlüssel* is masculine, so the accusative pronoun is *ihn*."
+        },
+        {
+          "match": "Ich habe ihn ihm gegeben",
+          "message": "Almost: *die Schwester* is feminine, so the dative pronoun is *ihr*."
+        },
+        {
+          "match": "Ich habe ihn sie gegeben",
+          "message": "Almost: *geben* takes a dative for the person: *ihr*, not *sie*."
+        }
+      ],
+      "solution": "***Ich habe ihn ihr gegeben.*** Unstressed pronouns stand at the start of the Mittelfeld, in the order nominative, accusative, dative. With two nouns the dative usually comes first (*meiner Schwester den Schlüssel*); with two pronouns the accusative does (*ihn ihr*)."
+    },
+    {
+      "id": "den-sr-vorfeld-den-film",
+      "type": "choice",
+      "prompt": "*Den Film habe ich gesehen, das Buch noch nicht.* Why does *den Film* stand in first position?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look at the second half of the sentence.",
+        "Is *den Film* the subject?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "To set it against *das Buch*: the Vorfeld often holds an element in contrast.",
+          "correct": true,
+          "feedback": "Yes. Fronting *den Film* prepares the contrast with *das Buch*, which follows in the same position."
+        },
+        {
+          "id": "b",
+          "label": "Because the accusative object must always come first in a main clause.",
+          "correct": false,
+          "feedback": "Not yet: the subject is the usual first element. Putting the object first is a choice, made here for contrast."
+        },
+        {
+          "id": "c",
+          "label": "Because *den Film* is the subject of the sentence.",
+          "correct": false,
+          "feedback": "Not yet: *den* is accusative. The subject is *ich*, which follows the verb."
+        },
+        {
+          "id": "d",
+          "label": "Because the sentence is a question.",
+          "correct": false,
+          "feedback": "Not yet: it is a statement with the verb in second place. A yes/no question would start with the verb."
+        }
+      ],
+      "solution": "The Vorfeld holds one element, and it need not be the subject. Here it holds the object ***den Film***, set against *das Buch* in the second half. The verb stays second, and the subject *ich* moves behind it. Without the contrast, the neutral order is *Ich habe den Film gesehen.*"
+    },
+    {
+      "id": "den-sr-wegen-des-streiks",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Rewrite for a formal report, with the genitive: *wegen dem Streik*. Write only the phrase.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*der Streik* is masculine.",
+        "In the genitive, masculine nouns take *-s* or *-es*, and the article changes too."
+      ],
+      "answers": [
+        "wegen des Streiks",
+        "wegen des Streikes"
+      ],
+      "feedback": [
+        {
+          "match": "wegen dem Streik",
+          "message": "That is the spoken form. A formal report keeps the genitive: *wegen des Streiks*."
+        },
+        {
+          "match": "wegen des Streik",
+          "message": "Almost: a masculine noun in the genitive takes *-s* or *-es*: *des Streiks*."
+        },
+        {
+          "match": "wegen der Streik",
+          "message": "Not yet: *der Streik* is masculine, so the genitive article is *des*: *wegen des Streiks*."
+        }
+      ],
+      "solution": "***wegen des Streiks*** (also *des Streikes*). In speech, especially in the south, *wegen dem Streik* is very common, and dictionaries label it colloquial; in formal writing the genitive is expected."
+    },
+    {
+      "id": "den-sr-auto-meiner-tante",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write with a genitive instead of *von*: *das Auto von meiner Tante*.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*die Tante* is feminine.",
+        "Feminine genitive: *der*, *einer*, *meiner*; the noun itself takes no ending."
+      ],
+      "answers": [
+        "das Auto meiner Tante"
+      ],
+      "feedback": [
+        {
+          "match": "das Auto meines Tante",
+          "message": "Not yet: *die Tante* is feminine, so the genitive is *meiner*: *das Auto meiner Tante*."
+        },
+        {
+          "match": "das Auto meiner Tantes",
+          "message": "Almost: feminine nouns take no ending in the genitive: *meiner Tante*."
+        },
+        {
+          "match": "meiner Tante ihr Auto",
+          "message": "That is the possessive dative, heard in many regions but not written in standard texts. With a genitive: *das Auto meiner Tante*."
+        },
+        {
+          "match": "meiner Tante Auto",
+          "message": "That order exists in older and poetic German, but today the genitive follows its noun: *das Auto meiner Tante*."
+        }
+      ],
+      "solution": "***das Auto meiner Tante***. Feminine nouns show the genitive only in the article or possessive (*meiner*), never in the noun. *Das Auto von meiner Tante* is normal in speech; the genitive is the written choice."
+    },
+    {
+      "id": "den-sr-huelfe-old-subjunctive",
+      "type": "choice",
+      "prompt": "In a nineteenth-century novel: *Wenn er mir nur ___!* Which is the old Konjunktiv II of *helfen*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The Konjunktiv II is built from a past stem, with an umlaut.",
+        "The vowel comes from an old plural Präteritum: *sie hulfen*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "hülfe",
+          "correct": true,
+          "feedback": "Yes. *Hülfe* (rarely *hälfe*) is the old Konjunktiv II; today you would write *Wenn er mir nur helfen würde!*"
+        },
+        {
+          "id": "b",
+          "label": "helfe",
+          "correct": false,
+          "feedback": "Not yet: *helfe* is the Konjunktiv I, the form of reported speech (*Er sagt, er helfe ihr*). A wish takes the Konjunktiv II."
+        },
+        {
+          "id": "c",
+          "label": "half",
+          "correct": false,
+          "feedback": "Not yet: *half* is the Präteritum indicative, a plain statement of what happened."
+        },
+        {
+          "id": "d",
+          "label": "hilft",
+          "correct": false,
+          "feedback": "Not yet: *hilft* is the present indicative. A wish needs the Konjunktiv II."
+        }
+      ],
+      "solution": "***hülfe***. Its *ü* keeps the vowel of an older Präteritum plural (*sie hulfen*), long since replaced by *halfen*. In literature and solemn prose *hülfe* survives; in everyday writing and speech, *Wenn er mir nur helfen würde!*"
+    },
+    {
+      "id": "den-sr-empfoehle-wuerde",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Rewrite in today's usual form, with *würde*: *Ich empföhle Ihnen dieses Hotel.* Write the whole sentence.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*würde* is the finite verb, so it takes second place.",
+        "The infinitive *empfehlen* closes the bracket."
+      ],
+      "answers": [
+        "Ich würde Ihnen dieses Hotel empfehlen",
+        "Dieses Hotel würde ich Ihnen empfehlen"
+      ],
+      "feedback": [
+        {
+          "match": "Ich würde Ihnen empfehlen dieses Hotel",
+          "message": "Not yet: the infinitive goes to the end, after the object: *Ich würde Ihnen dieses Hotel empfehlen.*"
+        },
+        {
+          "match": "Ich würde dieses Hotel Ihnen empfehlen",
+          "message": "Almost: an unstressed pronoun comes before a noun in the Mittelfeld: *Ich würde Ihnen dieses Hotel empfehlen.*"
+        },
+        {
+          "match": "Ich empfehle Ihnen dieses Hotel",
+          "message": "That is the indicative: a plain, polite recommendation. The task asks for the Konjunktiv II with *würde*."
+        }
+      ],
+      "solution": "***Ich würde Ihnen dieses Hotel empfehlen.*** *Empföhle* (or *empfähle*) is the old Konjunktiv II of *empfehlen*; outside literature it sounds solemn or playful. *Würde* + infinitive is the usual form for most strong verbs, with *würde* second and the infinitive at the end."
+    },
+    {
+      "id": "den-sr-antragstellung-erfolgt",
+      "type": "choice",
+      "prompt": "*Die Antragstellung erfolgt schriftlich.* Which sentence says the same in plain, neutral German?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Erfolgen* means \"to take place\"; *Antragstellung* is \"the making of an application\".",
+        "Plain German names who acts and uses the verb itself."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Sie müssen den Antrag schriftlich stellen.",
+          "correct": true,
+          "feedback": "Yes. The noun *Antragstellung* becomes the verb phrase *den Antrag stellen*, and the person who acts appears: *Sie*."
+        },
+        {
+          "id": "b",
+          "label": "Der Antrag folgt schriftlich.",
+          "correct": false,
+          "feedback": "Not yet: *folgen* means \"to follow\". This would say the application will come later, in writing."
+        },
+        {
+          "id": "c",
+          "label": "Sie können den Antrag auch mündlich stellen.",
+          "correct": false,
+          "feedback": "Not yet: this says the opposite. *Schriftlich* means in writing."
+        },
+        {
+          "id": "d",
+          "label": "Der Antrag ist erfolgreich.",
+          "correct": false,
+          "feedback": "Not yet: *erfolgreich* means \"successful\". *Erfolgen* and *der Erfolg* look related, but here *erfolgen* simply means \"to take place\"."
+        }
+      ],
+      "solution": "*Erfolgen* is the hallmark of Amtsdeutsch: it turns an action into an event that takes place, and the person who acts disappears. The plain version, ***Sie müssen den Antrag schriftlich stellen*** (or *Bitte stellen Sie den Antrag schriftlich*), names the reader and uses the verb."
+    },
+    {
+      "id": "den-sr-zug-fuhr-ab",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Rewrite in the **Präteritum**, as in a written report: *Der Zug ist um 8 Uhr abgefahren.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*fahren* is strong: *fahren, fuhr, gefahren*.",
+        "In a main clause the separable prefix goes to the end."
+      ],
+      "answers": [
+        "Der Zug fuhr um 8 Uhr ab",
+        "Der Zug fuhr um acht Uhr ab",
+        "Um 8 Uhr fuhr der Zug ab",
+        "Um acht Uhr fuhr der Zug ab"
+      ],
+      "feedback": [
+        {
+          "match": "Der Zug abfuhr um 8 Uhr",
+          "message": "Not yet: in a main clause the prefix separates and goes to the end: *Der Zug fuhr um 8 Uhr ab.*"
+        },
+        {
+          "match": "Der Zug fuhr um 8 Uhr",
+          "message": "Almost: don't forget the prefix *ab* at the end: *Der Zug fuhr um 8 Uhr ab.*"
+        },
+        {
+          "match": "Der Zug fahrte um 8 Uhr ab",
+          "message": "Not yet: *fahren* is a strong verb, so its Präteritum is *fuhr*."
+        },
+        {
+          "match": "Der Zug war um 8 Uhr abgefahren",
+          "message": "That is the Plusquamperfekt (the train had left). The plain Präteritum is *Der Zug fuhr um 8 Uhr ab.*"
+        }
+      ],
+      "solution": "***Der Zug fuhr um 8 Uhr ab*** (or *Um 8 Uhr fuhr der Zug ab*). Written reports and stories use the Präteritum; in speech, especially in the south, the Perfekt is the normal past. Note that *fuhr … ab* is still a bracket: the prefix closes the clause."
+    },
+    {
+      "id": "den-sr-swiss-diglossia",
+      "type": "choice",
+      "prompt": "Which statement about dialect and Standard German in German-speaking Switzerland is accurate?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The lesson calls the Swiss situation *diglossia*: two varieties with different jobs.",
+        "Who speaks dialect, and when?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Almost everyone speaks dialect in everyday life, in every social group; Standard German is used mainly for writing, school, the news and formal speeches.",
+          "correct": true,
+          "feedback": "Yes. That is diglossia: two varieties with different jobs, neither of them higher than the other."
+        },
+        {
+          "id": "b",
+          "label": "Dialect is spoken mainly by older people in the countryside.",
+          "correct": false,
+          "feedback": "Not yet: in Switzerland, dialect is spoken by people of all ages, in cities and villages, at work and at home."
+        },
+        {
+          "id": "c",
+          "label": "Standard German is the everyday spoken language, and dialect is kept for festivals.",
+          "correct": false,
+          "feedback": "Not yet: it is the other way round. Dialect is the everyday spoken language; Standard German is mainly written."
+        },
+        {
+          "id": "d",
+          "label": "Dialect is considered incorrect and is avoided at work.",
+          "correct": false,
+          "feedback": "Not yet: dialect is the normal spoken language at work too, from the bank counter to the office."
+        }
+      ],
+      "solution": "German-speaking Switzerland lives in **diglossia**: Swiss German dialects for almost all speech, by everyone; Standard German for writing, school, the news, formal speeches and conversation with people who don't speak dialect. That is why a Swiss speaker's Standard German can sound careful: it is the language of the written register."
+    },
+    {
+      "id": "den-sr-shorten-the-bracket",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "*Der Ausschuss hat den Antrag, den mehrere Fraktionen im März eingebracht hatten, gestern abgelehnt.* Which rewrites shorten the bracket **without** changing the meaning? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The relative clause can move into the Nachfeld or, with its noun, into the Vorfeld.",
+        "A separable verb in the Präteritum still makes a bracket."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Der Ausschuss hat gestern den Antrag abgelehnt, den mehrere Fraktionen im März eingebracht hatten.",
+          "correct": true,
+          "feedback": "Yes. The relative clause moves into the Nachfeld, right after the participle, and the bracket closes quickly."
+        },
+        {
+          "id": "b",
+          "label": "Den Antrag, den mehrere Fraktionen im März eingebracht hatten, hat der Ausschuss gestern abgelehnt.",
+          "correct": true,
+          "feedback": "Yes. The heavy object, with its clause, fills the Vorfeld; the bracket itself (*hat … abgelehnt*) is now short."
+        },
+        {
+          "id": "c",
+          "label": "Der Ausschuss hat gestern abgelehnt den Antrag, den mehrere Fraktionen im März eingebracht hatten.",
+          "correct": false,
+          "feedback": "Not yet: a noun object cannot follow the participle in standard German. Only clauses, comparisons and some phrases move into the Nachfeld."
+        },
+        {
+          "id": "d",
+          "label": "Der Ausschuss lehnte den Antrag, den mehrere Fraktionen im März eingebracht hatten, gestern ab.",
+          "correct": false,
+          "feedback": "Not yet: *ablehnen* is separable, so *lehnte … ab* is a bracket too, and the clause still sits inside it."
+        }
+      ],
+      "solution": "Two moves work: put the relative clause **in the Nachfeld** (a), or put the object and its clause **in the Vorfeld** (b). Moving a noun object behind the participle (c) is not standard German, and switching to the Präteritum (d) doesn't help with a separable verb. A third way, not shown, is to split the sentence in two."
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "lesson": "can-must-and-may",
+  "exercises": [
+    {
+      "id": "den-mod-er-kann-kochen",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with the right form of **können** (one word): *Er ___ gut kochen.* (He can cook well.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "For *ich* and *er, sie, es*, the modals have no ending at all.",
+        "The singular of *können* has a different vowel: *a* instead of *ö*."
+      ],
+      "answers": [
+        "kann"
+      ],
+      "feedback": [
+        {
+          "match": "kannt",
+          "message": "Almost: modals take no *-t* for *er, sie, es*. Like English *he can*, it is simply *er kann*."
+        },
+        {
+          "match": "könnt",
+          "message": "Not yet: *könnt* goes with *ihr*. For *er*, the form is *kann*."
+        },
+        {
+          "match": "können",
+          "message": "Not yet: *können* is the infinitive and the *wir* / *sie* form. For *er*, use *kann*."
+        },
+        {
+          "match": "kannst",
+          "message": "Almost: *kannst* goes with *du*. For *er*, drop the ending: *kann*."
+        }
+      ],
+      "solution": "**kann**: *Er kann gut kochen.* In the modals, *ich* and *er, sie, es* share one form with no ending, and the singular changes the vowel (*können → kann*). *Kochen* waits at the end as an infinitive."
+    },
+    {
+      "id": "den-mod-musst-du-heute",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with the right form of **müssen** (one word): *___ du heute arbeiten?* (Do you have to work today?)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "In the singular, *müssen* loses its umlaut.",
+        "*Du* forms end in *-st*, as in *du kannst*. With a double *s* already there, add only *-t*."
+      ],
+      "answers": [
+        "Musst"
+      ],
+      "feedback": [
+        {
+          "match": "Muss",
+          "message": "Almost: *muss* is for *ich* and *er, sie, es*. With *du*, add *-t*: *Musst du heute arbeiten?*"
+        },
+        {
+          "match": "Müsst",
+          "message": "Almost: *müsst* is the *ihr* form. The singular has no umlaut: *du musst*."
+        },
+        {
+          "match": "Mußt",
+          "message": "Almost: since the 1996 spelling reform, a short vowel is followed by *ss*, not *ß*: *musst*."
+        },
+        {
+          "match": "Musstest",
+          "message": "Not yet: *musstest* is a past form. For today, use the present: *Musst du heute arbeiten?*"
+        }
+      ],
+      "solution": "**Musst**: *Musst du heute arbeiten?* The singular of *müssen* drops the umlaut (*ich muss, du musst, er muss*), and in a yes/no question the modal comes first, with *arbeiten* at the end. Since the vowel is short, it is written *ss* everywhere, in Switzerland too."
+    },
+    {
+      "id": "den-mod-bracket-cannot-come-tomorrow",
+      "type": "choice",
+      "prompt": "Which sentence means **I can't come tomorrow** and has the right word order?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The modal is the second element; the other verb goes to the very end.",
+        "*Nicht* comes just before the infinitive."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ich kann morgen nicht kommen.",
+          "correct": true,
+          "feedback": "Yes. *Kann* is second, *kommen* is last, and *nicht* sits just before it."
+        },
+        {
+          "id": "b",
+          "label": "Ich kann nicht kommen morgen.",
+          "correct": false,
+          "feedback": "Not yet: this is English order. In German the infinitive closes the clause: *Ich kann morgen nicht kommen.*"
+        },
+        {
+          "id": "c",
+          "label": "Ich morgen kann nicht kommen.",
+          "correct": false,
+          "feedback": "Not yet: the modal must be the second element. Either *Ich kann morgen …* or *Morgen kann ich …*"
+        },
+        {
+          "id": "d",
+          "label": "Ich kann morgen kommen nicht.",
+          "correct": false,
+          "feedback": "Not yet: *nicht* goes before the infinitive, which stays last: *… morgen nicht kommen.*"
+        }
+      ],
+      "solution": "**Ich kann morgen nicht kommen.** The modal and the infinitive form a bracket around the rest of the clause: *kann* … *kommen*. *Morgen kann ich nicht kommen* is also correct, with the time phrase first and the modal still second."
+    },
+    {
+      "id": "den-mod-dont-have-to-come",
+      "type": "choice",
+      "prompt": "Your friend offers to help you move house, but you have enough helpers. How do you say **You don't have to come**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You are not forbidding anything: it's just not necessary.",
+        "Which modal means \"must\"? Now add *nicht*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Du musst nicht kommen.",
+          "correct": true,
+          "feedback": "Yes. *Muss nicht* means \"don't have to\": your friend may still come if they like."
+        },
+        {
+          "id": "b",
+          "label": "Du darfst nicht kommen.",
+          "correct": false,
+          "feedback": "Not yet: *darfst nicht* means \"you must not come\", \"you're not allowed to\". That would be rather unfriendly!"
+        },
+        {
+          "id": "c",
+          "label": "Du sollst nicht kommen.",
+          "correct": false,
+          "feedback": "Not yet: *sollst nicht* means \"you're not supposed to come\", as if someone has decided against it."
+        },
+        {
+          "id": "d",
+          "label": "Du willst nicht kommen.",
+          "correct": false,
+          "feedback": "Not yet: *willst nicht* means \"you don't want to come\"."
+        }
+      ],
+      "solution": "**Du musst nicht kommen.** With *nicht*, German *müssen* means \"no need\" (don't have to), while *dürfen* means \"no permission\" (must not). English *must not* is therefore *darf nicht*."
+    },
+    {
+      "id": "den-mod-ich-will-nach-wien",
+      "type": "choice",
+      "prompt": "Mia says: *Ich will nach Wien.* What does she mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Will* looks like English *will*, but the meaning drifted.",
+        "There is no infinitive: a verb of going is understood."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "I want to go to Vienna.",
+          "correct": true,
+          "feedback": "Yes. *Wollen* means \"want\", and *gehen* or *fahren* is understood."
+        },
+        {
+          "id": "b",
+          "label": "I will go to Vienna.",
+          "correct": false,
+          "feedback": "Not yet: that's the trap. *Ich will* is \"I want\". \"I'll go to Vienna\" is usually *Ich fahre nach Wien*, with a time word."
+        },
+        {
+          "id": "c",
+          "label": "I have to go to Vienna.",
+          "correct": false,
+          "feedback": "Not yet: \"have to\" is *müssen*: *Ich muss nach Wien.*"
+        },
+        {
+          "id": "d",
+          "label": "I'm allowed to go to Vienna.",
+          "correct": false,
+          "feedback": "Not yet: permission is *dürfen*: *Ich darf nach Wien.*"
+        }
+      ],
+      "solution": "**I want to go to Vienna.** German *ich will* and English *I will* come from the same old verb, but in German it still means \"want\". Modals often stand without an infinitive when a verb of going is obvious."
+    },
+    {
+      "id": "den-mod-get-up-early",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German, the whole sentence: **I have to get up early.** (to get up = *aufstehen*, early = *früh*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The modal goes second; the infinitive goes last.",
+        "With a modal, a separable verb stays in one piece at the end."
+      ],
+      "answers": [
+        "Ich muss früh aufstehen"
+      ],
+      "feedback": [
+        {
+          "match": "Ich muss aufstehen früh",
+          "message": "Almost: the infinitive closes the sentence, so *früh* comes before it: *Ich muss früh aufstehen.*"
+        },
+        {
+          "match": "Ich muss früh auf stehen",
+          "message": "Almost: as an infinitive, the separable verb is written as one word: *aufstehen*."
+        },
+        {
+          "match": "Ich muss stehe früh auf",
+          "message": "Not yet: with a modal, the other verb is an infinitive and stays together at the end: *Ich muss früh aufstehen.*"
+        },
+        {
+          "match": "Ich muss früh zu aufstehen",
+          "message": "Almost: after a modal there is no *zu*: *Ich muss früh aufstehen.*"
+        },
+        {
+          "match": "Ich muss früh aufzustehen",
+          "message": "Almost: after a modal there is no *zu*, not even inside the separable verb: *aufstehen*."
+        }
+      ],
+      "solution": "**Ich muss früh aufstehen.** *Muss* is second, and the infinitive *aufstehen* closes the sentence in one piece. Without the modal, the prefix would separate: *Ich stehe früh auf.*"
+    },
+    {
+      "id": "den-mod-no-parking-man",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write the rule in German, with **man**: **You're not allowed to park here.** (here = *hier*, to park = *parken*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Which modal means \"be allowed to\"? *Man* takes the *er* form.",
+        "*Nicht* goes just before the infinitive at the end."
+      ],
+      "answers": [
+        "Hier darf man nicht parken",
+        "Man darf hier nicht parken"
+      ],
+      "feedback": [
+        {
+          "match": "Hier man darf nicht parken",
+          "message": "Almost: after *hier*, the verb must come second, so *man* moves behind it: *Hier darf man nicht parken.*"
+        },
+        {
+          "match": "Hier muss man nicht parken",
+          "message": "Not yet: *muss nicht* means \"you don't have to park here\". For a ban, use *darf nicht*."
+        },
+        {
+          "match": "Hier darf man parken nicht",
+          "message": "Almost: *nicht* comes before the infinitive, which stays last: *nicht parken*."
+        },
+        {
+          "match": "Hier kann man nicht parken",
+          "message": "Close: that says \"you can't park here\" (it's impossible, perhaps no space). For a rule, use *darf*: *Hier darf man nicht parken.*"
+        },
+        {
+          "match": "Hier dürfen man nicht parken",
+          "message": "Almost: *man* takes the *er* form: *man darf*."
+        }
+      ],
+      "solution": "**Hier darf man nicht parken.** (or *Man darf hier nicht parken.*) *Dürfen* is permission, so *darf nicht* is a ban; *man* takes the *er* form, *darf*. A sign may say it more briefly: *Parken verboten.*"
+    },
+    {
+      "id": "den-mod-would-like-a-coffee",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Order politely in a café: **I would like a coffee.** (*der Kaffee*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Would like\" is *möchte*.",
+        "*Kaffee* is masculine and it is the object, so the article changes in the accusative."
+      ],
+      "answers": [
+        "Ich möchte einen Kaffee",
+        "Ich möchte gern einen Kaffee",
+        "Ich möchte gerne einen Kaffee",
+        "Ich möchte einen Kaffee, bitte",
+        "Ich möchte bitte einen Kaffee",
+        "Einen Kaffee, bitte",
+        "Ich hätte gern einen Kaffee",
+        "Ich hätte gerne einen Kaffee",
+        "Ich hätte gern einen Kaffee, bitte",
+        "Ich hätte gerne einen Kaffee, bitte"
+      ],
+      "feedback": [
+        {
+          "match": "Ich möchte ein Kaffee",
+          "message": "Almost: *der Kaffee* is masculine, and as the object it takes the accusative: *einen Kaffee*."
+        },
+        {
+          "match": "Ich will einen Kaffee",
+          "message": "That's correct German, but it means \"I want a coffee\" and can sound blunt when ordering. For \"would like\", use *möchte*."
+        },
+        {
+          "match": "Ich mag einen Kaffee",
+          "message": "Not yet: *mögen* means \"like\" in general (*Ich mag Kaffee*). For \"would like\", now, use *möchte*: *Ich möchte einen Kaffee.*"
+        },
+        {
+          "match": "Ich möchte einen Kaffee haben",
+          "message": "Correct German, but heavier than needed. *Ich möchte einen Kaffee* says it all."
+        }
+      ],
+      "solution": "**Ich möchte einen Kaffee.** *Möchte* is the polite \"would like\", and *Kaffee* is masculine, so *ein* becomes *einen* as the object. *Ich hätte gern einen Kaffee* is just as polite. *Ich will …* is correct German but sounds like a demand."
+    },
+    {
+      "id": "den-mod-soll-doctor-says",
+      "type": "choice",
+      "prompt": "The doctor told Herr Okafor: *Trinken Sie viel Tee!* At home he tells his wife: *Ich ___ viel Tee trinken.* Which modal fits best?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It isn't his own wish; he's passing on someone else's.",
+        "English would say \"I'm supposed to\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "soll",
+          "correct": true,
+          "feedback": "Yes. *Sollen* passes on someone else's wish or instruction: \"I'm supposed to drink a lot of tea.\""
+        },
+        {
+          "id": "b",
+          "label": "will",
+          "correct": false,
+          "feedback": "Not yet: *ich will* would make it his own wish, \"I want to\"."
+        },
+        {
+          "id": "c",
+          "label": "darf",
+          "correct": false,
+          "feedback": "Not yet: *ich darf* means \"I'm allowed to\". Tea is allowed, but the doctor recommended it."
+        },
+        {
+          "id": "d",
+          "label": "mag",
+          "correct": false,
+          "feedback": "Not yet: *ich mag* means \"I like\", and it rarely takes an infinitive in standard German."
+        }
+      ],
+      "solution": "**soll**: *Ich soll viel Tee trinken.* *Sollen* reports what someone else wants or plans for you: the doctor, a teacher, the house rules, even the weather forecast (*Morgen soll es regnen*)."
+    },
+    {
+      "id": "den-mod-do-you-like-tea",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Ask a friend, in German: **Do you like tea?** (in general, not \"would you like one now\")",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Like\", in general, is *mögen*; its *du* form has *a*, not *ö*.",
+        "No article is needed: tea in general."
+      ],
+      "answers": [
+        "Magst du Tee",
+        "Trinkst du gern Tee",
+        "Trinkst du gerne Tee"
+      ],
+      "feedback": [
+        {
+          "match": "Möchtest du Tee",
+          "message": "Correct German, but that's an offer: \"Would you like some tea (now)?\" For tea in general: *Magst du Tee?*"
+        },
+        {
+          "match": "Mögst du Tee",
+          "message": "Almost: the singular of *mögen* has *a*: *du magst*."
+        },
+        {
+          "match": "Magst du den Tee",
+          "message": "That asks about one particular tea (\"Do you like the tea?\"). In general, no article: *Magst du Tee?*"
+        },
+        {
+          "match": "Du magst Tee",
+          "message": "Almost: for a yes/no question the verb comes first: *Magst du Tee?*"
+        }
+      ],
+      "solution": "**Magst du Tee?** (or *Trinkst du gern Tee?*) *Mögen* is \"like\" with a noun; the singular has the vowel *a*: *ich mag, du magst*. *Möchtest du Tee?* would be an offer of a cup now."
+    },
+    {
+      "id": "den-mod-which-signs-forbid",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these say that something is **not allowed**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Verboten* means forbidden.",
+        "Remember the trap: *muss nicht* only means there is no need."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Rauchen verboten",
+          "correct": true,
+          "feedback": "Yes: no smoking."
+        },
+        {
+          "id": "b",
+          "label": "Hier darf man nicht parken.",
+          "correct": true,
+          "feedback": "Yes: *darf nicht* is a ban. No parking here."
+        },
+        {
+          "id": "c",
+          "label": "Hier muss man nicht warten.",
+          "correct": false,
+          "feedback": "Not this one: *muss nicht* means \"you don't have to wait here\". Nothing is forbidden."
+        },
+        {
+          "id": "d",
+          "label": "Betreten verboten",
+          "correct": true,
+          "feedback": "Yes: *betreten* is to step onto or enter. Keep out."
+        },
+        {
+          "id": "e",
+          "label": "Hier kann man gut essen.",
+          "correct": false,
+          "feedback": "Not this one: it says you can eat well here, a recommendation."
+        }
+      ],
+      "solution": "**Rauchen verboten**, **Hier darf man nicht parken** and **Betreten verboten** forbid something. *Hier muss man nicht warten* only says there is no need to wait, and *Hier kann man gut essen* praises the food."
+    },
+    {
+      "id": "den-mod-mochte-or-mochte",
+      "type": "choice",
+      "prompt": "At a bakery you want to say \"I'd like a pretzel\". Which word do you need, and how does it sound?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "One of these words is a past form, \"liked\".",
+        "After *ö* comes the soft ich-sound; after *o*, the ach-sound."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "*möchte*: rounded *ö*, then the soft ich-sound",
+          "correct": true,
+          "feedback": "Yes: *Ich möchte eine Brezel.* The umlaut and the soft *ch* go together."
+        },
+        {
+          "id": "b",
+          "label": "*mochte*: plain *o*, then the ach-sound",
+          "correct": false,
+          "feedback": "Not yet: *mochte* is a past form, \"liked\". *Ich mochte Brezeln* means \"I used to like pretzels\"."
+        },
+        {
+          "id": "c",
+          "label": "*möchte*: rounded *ö*, then the ach-sound",
+          "correct": false,
+          "feedback": "Not yet: right word, wrong *ch*. After *ö*, a front vowel, *ch* is the soft ich-sound."
+        },
+        {
+          "id": "d",
+          "label": "*mag*: said \"mahg\", with a voiced *g*",
+          "correct": false,
+          "feedback": "Not yet: *mag* is \"like\" in general, and its final *g* is devoiced to a *k* sound."
+        }
+      ],
+      "solution": "***möchte***, with *ö* and the ich-sound: *Ich möchte eine Brezel.* *Mochte* (with *o* and the ach-sound) is the past, \"liked\". The two *ch* sounds follow the vowel before them, as in *ich* and *ach*."
+    },
+    {
+      "id": "den-mod-cannot-must-work",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write two short sentences in German: **I can't come tomorrow. I have to work.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Each sentence has a modal in second place and an infinitive at the end.",
+        "*Nicht* goes just before *kommen*. The second sentence needs no object at all."
+      ],
+      "answers": [
+        "Ich kann morgen nicht kommen. Ich muss arbeiten",
+        "Morgen kann ich nicht kommen. Ich muss arbeiten",
+        "Ich kann morgen nicht kommen, ich muss arbeiten",
+        "Morgen kann ich nicht kommen, ich muss arbeiten",
+        "Ich kann morgen leider nicht kommen. Ich muss arbeiten",
+        "Ich kann morgen leider nicht kommen, ich muss arbeiten",
+        "Morgen kann ich leider nicht kommen. Ich muss arbeiten",
+        "Morgen kann ich leider nicht kommen, ich muss arbeiten"
+      ],
+      "feedback": [
+        {
+          "match": "Ich kann nicht kommen morgen. Ich muss arbeiten",
+          "message": "Almost: the infinitive goes to the very end: *Ich kann morgen nicht kommen.*"
+        },
+        {
+          "match": "Morgen ich kann nicht kommen. Ich muss arbeiten",
+          "message": "Almost: after *morgen*, the verb comes second: *Morgen kann ich nicht kommen.*"
+        },
+        {
+          "match": "Ich kann morgen nicht kommen. Ich habe zu arbeiten",
+          "message": "That's real German, but rather formal. With the modal from this lesson: *Ich muss arbeiten.*"
+        },
+        {
+          "match": "Ich kann nicht morgen kommen. Ich muss arbeiten",
+          "message": "Almost: *nicht morgen* would mean \"not tomorrow (but another day)\". To say you can't come, put *nicht* before the infinitive: *morgen nicht kommen*."
+        },
+        {
+          "match": "Ich kann morgen nicht kommen. Ich muss zu arbeiten",
+          "message": "Almost: after a modal there is no *zu*: *Ich muss arbeiten.*"
+        }
+      ],
+      "solution": "**Ich kann morgen nicht kommen. Ich muss arbeiten.** In both sentences the modal is second and the infinitive last. *Morgen kann ich nicht kommen* is just as good, and a friendly *leider* (unfortunately) softens the no."
+    }
+  ]
+}
