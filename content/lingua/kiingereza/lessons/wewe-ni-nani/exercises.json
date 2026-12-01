@@ -1,0 +1,418 @@
+{
+  "lesson": "wewe-ni-nani",
+  "exercises": [
+    {
+      "id": "ki-wewe-ni-nani-neema-nesi",
+      "type": "choice",
+      "prompt": "Neema ni nesi. Ni sentensi ipi inamwelezea kwa usahihi?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Neema ni mwanamke au mwanamume?",
+        "Kumbuka pia *is* na kibainishi kabla ya kazi."
+      ],
+      "solution": "**She is a nurse.** Neema ni mwanamke, kwa hiyo *she*; kitenzi ni *is*; na kazi ya mtu mmoja inahitaji *a*. Inaweza pia kufupishwa: *She's a nurse.*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*She is a nurse.*",
+          "correct": true,
+          "feedback": "Sahihi! *She* kwa mwanamke, *is*, na *a* kabla ya *nurse*."
+        },
+        {
+          "id": "b",
+          "label": "*He is a nurse.*",
+          "correct": false,
+          "feedback": "Umekaribia: sentensi imekamilika, lakini Neema ni mwanamke, kwa hiyo *she*."
+        },
+        {
+          "id": "c",
+          "label": "*She nurse.*",
+          "correct": false,
+          "feedback": "Bado: unakosa kitenzi *is* na kibainishi *a*: *She is a nurse.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-wewe-ni-nani-otieno-daktari",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Unamzungumzia Bwana Otieno. Tafsiri: **Yeye ni daktari.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Bwana Otieno ni mwanamume.",
+        "Usisahau *a* kabla ya kazi."
+      ],
+      "solution": "**He is a doctor.** au **He's a doctor.** *He* kwa sababu Bwana Otieno ni mwanamume, na *a* kwa sababu ni kazi ya mtu mmoja.",
+      "answers": [
+        "He is a doctor",
+        "He's a doctor"
+      ],
+      "feedback": [
+        {
+          "match": "She is a doctor",
+          "message": "Umekaribia: Bwana Otieno ni mwanamume, kwa hiyo *he*: *He is a doctor.*"
+        },
+        {
+          "match": "She's a doctor",
+          "message": "Umekaribia: Bwana Otieno ni mwanamume, kwa hiyo *he*: *He's a doctor.*"
+        },
+        {
+          "match": "He is doctor",
+          "message": "Umekaribia sana: kazi ya mtu mmoja inahitaji *a*: *He is a doctor.*"
+        },
+        {
+          "match": "He doctor",
+          "message": "Bado: unakosa *is* na *a*: *He is a doctor.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-wewe-ni-nani-mimi-mwalimu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri: **Mimi ni mwalimu.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Ni” hapa ni *am*.",
+        "Kiingereza kinahitaji neno dogo kabla ya *teacher*."
+      ],
+      "solution": "**I am a teacher.** au **I'm a teacher.** Kiswahili hakina kibainishi, lakini Kiingereza kinahitaji *a* kabla ya kazi ya mtu mmoja.",
+      "answers": [
+        "I am a teacher",
+        "I'm a teacher"
+      ],
+      "feedback": [
+        {
+          "match": "I am teacher",
+          "message": "Umekaribia sana: unakosa *a*: *I am a teacher.*"
+        },
+        {
+          "match": "I'm teacher",
+          "message": "Umekaribia sana: unakosa *a*: *I'm a teacher.*"
+        },
+        {
+          "match": "I teacher",
+          "message": "Bado: unakosa kitenzi *am* na kibainishi *a*: *I am a teacher.*"
+        },
+        {
+          "match": "I is a teacher",
+          "message": "Umekaribia: pamoja na *I* tunatumia *am*: *I am a teacher.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-wewe-ni-nani-an-engineer",
+      "type": "choice",
+      "prompt": "Wanjiru ni mhandisi. Ni ipi sahihi?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*engineer* inaanza kwa sauti gani?",
+        "Kabla ya sauti ya irabu tunatumia *an*."
+      ],
+      "solution": "**She's an engineer.** *engineer* inaanza kwa sauti ya irabu, kwa hiyo *an*. Kanuni ni ya sauti, si ya herufi: *a university* (sauti “yu”) lakini *an hour* (*h* haitamkwi).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*She's a engineer.*",
+          "correct": false,
+          "feedback": "Umekaribia: kabla ya sauti ya irabu tunatumia *an*: *an engineer*."
+        },
+        {
+          "id": "b",
+          "label": "*She's an engineer.*",
+          "correct": true,
+          "feedback": "Vizuri sana! *an* kabla ya sauti ya irabu."
+        },
+        {
+          "id": "c",
+          "label": "*She's engineer.*",
+          "correct": false,
+          "feedback": "Bado: kazi ya mtu mmoja inahitaji kibainishi: *an engineer*."
+        }
+      ]
+    },
+    {
+      "id": "ki-wewe-ni-nani-university",
+      "type": "choice",
+      "prompt": "Ni ipi sahihi: *Makerere is ___ university in Kampala.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Sikiliza sauti ya kwanza ya *university*, si herufi yake.",
+        "*university* inaanza kwa sauti “yu”."
+      ],
+      "solution": "**a**: *a university*. Ingawa herufi ya kwanza ni irabu *u*, sauti ya kwanza ni “yu” /juː/, ambayo ni ya konsonanti. Kwa hiyo *a*, kama *a uniform* na *a European*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*a*",
+          "correct": true,
+          "feedback": "Sahihi! *university* inaanza kwa sauti “yu”, kwa hiyo *a*."
+        },
+        {
+          "id": "b",
+          "label": "*an*",
+          "correct": false,
+          "feedback": "Umekaribia: herufi ni *u*, lakini sauti ni “yu”, ya konsonanti. Kwa hiyo *a university*."
+        }
+      ]
+    },
+    {
+      "id": "ki-wewe-ni-nani-we-are",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Jaza neno linalokosekana (Sisi ni wanafunzi): **We ___ students.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ni umbo la *to be*.",
+        "Kwa *we*, *you* na *they* tunatumia umbo moja."
+      ],
+      "solution": "**are**: *We are students.* (au *We're students.*) Kwa *we*, *you* na *they* tunatumia *are*. Ona pia kwamba hakuna *a*, kwa sababu ni wanafunzi wengi.",
+      "answers": [
+        "are",
+        "We are students",
+        "We're students"
+      ],
+      "feedback": [
+        {
+          "match": "is",
+          "message": "Umekaribia: *is* ni ya *he*, *she* na *it*. Kwa *we* tunatumia *are*."
+        },
+        {
+          "match": "am",
+          "message": "Umekaribia: *am* ni ya *I* peke yake. Kwa *we* tunatumia *are*."
+        }
+      ]
+    },
+    {
+      "id": "ki-wewe-ni-nani-mama-nyumbani",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Jaza neno linalokosekana (Mama yangu yuko nyumbani): **My mother ___ at home.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Kiswahili kinasema “yuko”, lakini Kiingereza kinatumia *to be* hata kwa mahali.",
+        "*My mother* ni sawa na *she*."
+      ],
+      "solution": "**is**: *My mother is at home.* Kiswahili kina “ni” kwa utambulisho na “-ko” kwa mahali, lakini Kiingereza hutumia *am*, *is*, *are* kwa vyote viwili. *My mother* ni mtu mmoja, kama *she*, kwa hiyo *is*.",
+      "answers": [
+        "is",
+        "My mother is at home"
+      ],
+      "feedback": [
+        {
+          "match": "are",
+          "message": "Umekaribia: *my mother* ni mtu mmoja, kama *she*, kwa hiyo *is*."
+        },
+        {
+          "match": "she is",
+          "message": "Umekaribia: kiima tayari ni *my mother*, kwa hiyo hakihitaji *she* tena. Andika *is* tu."
+        }
+      ]
+    },
+    {
+      "id": "ki-wewe-ni-nani-swali-mkenya",
+      "type": "choice",
+      "prompt": "Unataka kumuuliza mtu: **Wewe ni Mkenya?** Ni swali lipi sahihi?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Katika swali la Kiingereza, kitenzi *to be* kinahamia wapi?",
+        "Kwa *you* tunatumia *are*."
+      ],
+      "solution": "**Are you Kenyan?** Kwa swali la ndiyo au hapana, *are* inakuja kabla ya *you*. Unaweza pia kuuliza *Are you from Kenya?*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Are you Kenyan?*",
+          "correct": true,
+          "feedback": "Sahihi! *Are* kwanza, kisha *you*."
+        },
+        {
+          "id": "b",
+          "label": "*You are Kenyan?*",
+          "correct": false,
+          "feedback": "Umekaribia: katika mazungumzo, kwa sauti ya mshangao, inawezekana. Lakini swali la kawaida hugeuza mpangilio: *Are you Kenyan?*"
+        },
+        {
+          "id": "c",
+          "label": "*Is you Kenyan?*",
+          "correct": false,
+          "feedback": "Bado: *is* si ya *you*. Kwa *you* tunatumia *are*."
+        }
+      ]
+    },
+    {
+      "id": "ki-wewe-ni-nani-yes-i-am",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Mtu anakuuliza *Are you a student?* Wewe ni mwanafunzi. Andika jibu fupi la “ndiyo”.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Jibu fupi hurudia kiima na kitenzi.",
+        "Mwishoni mwa jibu fupi, kitenzi hakifupishwi."
+      ],
+      "solution": "**Yes, I am.** Jibu fupi hurudia *I* na *am*. Usiseme *Yes, I'm*: ufupisho haukai mwishoni mwa sentensi. Unaweza pia kusema sentensi kamili: *Yes, I'm a student.*",
+      "answers": [
+        "Yes, I am",
+        "Yes I am",
+        "Yes, I'm a student",
+        "Yes I'm a student",
+        "Yes, I am a student",
+        "Yes I am a student"
+      ],
+      "feedback": [
+        {
+          "match": "Yes, I'm",
+          "message": "Umekaribia sana: mwishoni mwa jibu fupi, usifupishe: *Yes, I am.*"
+        },
+        {
+          "match": "Yes I'm",
+          "message": "Umekaribia sana: mwishoni mwa jibu fupi, usifupishe: *Yes, I am.*"
+        },
+        {
+          "match": "Yes, I do",
+          "message": "Umekaribia: swali lina *are*, kwa hiyo jibu linarudia *am*: *Yes, I am.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-wewe-ni-nani-aren-t-you",
+      "type": "choice",
+      "prompt": "Mtu anakuuliza *Aren't you Kenyan?* (Wewe si Mkenya?) Kweli wewe si Mkenya: wewe ni Mtanzania. Ni jibu lipi sahihi kwa Kiingereza?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Kwa Kiswahili ungesema “Ndiyo”. Kiingereza hujibu nini: swali au ukweli?",
+        "Jibu la Kiingereza linaeleza ukweli: je, wewe ni Mkenya?"
+      ],
+      "solution": "**No, I'm not. I'm Tanzanian.** Kiingereza hujibu kulingana na ukweli: wewe si Mkenya, kwa hiyo *No*. Kwa Kiswahili tungesema “Ndiyo, si Mkenya”, lakini *Yes* hapa ingemaanisha kwamba wewe ni Mkenya.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*No, I'm not. I'm Tanzanian.*",
+          "correct": true,
+          "feedback": "Vizuri sana! *No*, kwa sababu ukweli ni kwamba wewe si Mkenya."
+        },
+        {
+          "id": "b",
+          "label": "*Yes, I'm not. I'm Tanzanian.*",
+          "correct": false,
+          "feedback": "Umekaribia: hivi ndivyo tunavyojibu kwa Kiswahili (“Ndiyo, si Mkenya”). Kiingereza hakichanganyi *yes* na *not*: *No, I'm not.*"
+        },
+        {
+          "id": "c",
+          "label": "*Yes, I am.*",
+          "correct": false,
+          "feedback": "Bado: jibu hili linamaanisha “Ndiyo, mimi ni Mkenya”."
+        }
+      ]
+    },
+    {
+      "id": "ki-wewe-ni-nani-mtanzania",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri: **Mimi ni Mtanzania.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Jina la nchi ni *Tanzania*. Mtu wa Tanzania ni nini?",
+        "Neno la taifa huanza kwa herufi kubwa na huishia kwa *-n*."
+      ],
+      "solution": "**I'm Tanzanian.** (au *I am Tanzanian*). Unaweza pia kusema *I'm from Tanzania* au *I'm a Tanzanian*. *Tanzania* ni jina la nchi; mtu ni *Tanzanian*.",
+      "answers": [
+        "I'm Tanzanian",
+        "I am Tanzanian",
+        "I'm a Tanzanian",
+        "I am a Tanzanian",
+        "I'm from Tanzania",
+        "I am from Tanzania"
+      ],
+      "feedback": [
+        {
+          "match": "I'm Tanzania",
+          "message": "Umekaribia: *Tanzania* ni nchi. Mtu ni *Tanzanian*: *I'm Tanzanian.* Au: *I'm from Tanzania.*"
+        },
+        {
+          "match": "I am Tanzania",
+          "message": "Umekaribia: *Tanzania* ni nchi. Mtu ni *Tanzanian*: *I am Tanzanian.*"
+        },
+        {
+          "match": "I'm Mtanzania",
+          "message": "Umekaribia: *Mtanzania* ni neno la Kiswahili. Kwa Kiingereza: *I'm Tanzanian.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-wewe-ni-nani-si-walimu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri: **Wao si walimu.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*They* na *are*, kisha *not*.",
+        "Walimu ni wengi: *teacher* inahitaji *-s*, na hakuna *a*."
+      ],
+      "solution": "**They are not teachers.** Zinakubalika pia *They aren't teachers* na *They're not teachers*. *not* huja baada ya *are*, na *teachers* ina *-s* kwa sababu ni wengi.",
+      "answers": [
+        "They are not teachers",
+        "They aren't teachers",
+        "They're not teachers"
+      ],
+      "feedback": [
+        {
+          "match": "They are not teacher",
+          "message": "Umekaribia sana: walimu ni wengi, kwa hiyo *teachers*, kwa *-s*."
+        },
+        {
+          "match": "They not teachers",
+          "message": "Umekaribia: unakosa *are*: *They are not teachers.*"
+        },
+        {
+          "match": "They are not a teachers",
+          "message": "Umekaribia: *a* ni ya mtu mmoja tu. Kwa wengi: *They are not teachers.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-wewe-ni-nani-kiko-wapi",
+      "type": "choice",
+      "prompt": "Unatafuta kitabu chako. Kwa Kiswahili ungeuliza “Kiko wapi?” Kwa Kiingereza unauliza nini?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Kiswahili kinatumia kiambishi *ki-* cha ngeli. Kiingereza kina neno gani kwa vitu?",
+        "Swali la Kiingereza linahitaji kiima kilichoandikwa."
+      ],
+      "solution": "**Where is it?** Kiambishi *ki-* kinawakilisha kitabu; kwa Kiingereza neno *it* hufanya kazi hiyo kwa vitu vyote. Bila *it*, swali halina kiima.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Where is it?*",
+          "correct": true,
+          "feedback": "Sahihi! *it* inasimama badala ya kitabu."
+        },
+        {
+          "id": "b",
+          "label": "*Where is?*",
+          "correct": false,
+          "feedback": "Umekaribia: Kiswahili hakihitaji neno tofauti la kiima, lakini Kiingereza kinahitaji: *Where is it?*"
+        },
+        {
+          "id": "c",
+          "label": "*Where is he?*",
+          "correct": false,
+          "feedback": "Bado: *he* ni ya mwanamume. Kwa kitu tunatumia *it*."
+        }
+      ]
+    }
+  ]
+}
