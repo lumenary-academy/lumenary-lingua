@@ -1,0 +1,269 @@
+{
+  "lesson": "numbers-in-full",
+  "exercises": [
+    {
+      "id": "ru-numfull-dvumya",
+      "type": "choice",
+      "prompt": "Complete: *Я живу с ___ друзьями.* (I live with two friends.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "с + the instrumental: друзьями is instrumental plural.",
+        "In the instrumental, the number takes the same case."
+      ],
+      "options": [
+        { "id": "a", "label": "двумя", "correct": true, "feedback": "Yes: двумя is the instrumental of два, matching друзьями." },
+        { "id": "b", "label": "двух", "correct": false, "feedback": "Not yet: двух is the genitive or prepositional. After с, in the sense *with*, you need the instrumental: двумя." },
+        { "id": "c", "label": "два", "correct": false, "feedback": "Not yet: два is the nominative. In the other cases, the number takes the noun's case: двумя друзьями." },
+        { "id": "d", "label": "двум", "correct": false, "feedback": "Not yet: двум is the dative (к двум друзьям). After с, *with*: двумя." }
+      ],
+      "solution": "**с двумя друзьями.** Outside the nominative and accusative, the number and the noun stand in the same case, and the noun is plural: двумя друзьями, instrumental."
+    },
+    {
+      "id": "ru-numfull-o-pyati",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **пять** in the right case: *Мы говорили о ___ книгах.* (We talked about five books.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "о + the prepositional: книгах is prepositional plural.",
+        "Пять declines like дверь: one form in -и for the genitive, dative and prepositional."
+      ],
+      "answers": [
+        "пяти"
+      ],
+      "feedback": [
+        { "match": "пять", "message": "Almost: after о the number takes the prepositional too: о пяти книгах." },
+        { "match": "пятью", "message": "Almost: пятью is the instrumental (с пятью книгами). After о: пяти." },
+        { "match": "пятих", "message": "Almost: пять declines like дверь, not like an adjective: о пяти книгах." }
+      ],
+      "solution": "**о пяти книгах.** Пять declines like дверь: пяти (gen., dat., prep.), пятью (instr.). In the prepositional, both the number and the noun take the case: о пяти книгах."
+    },
+    {
+      "id": "ru-numfull-k-tryom",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **три** in the right case: *Приходи к ___ часам.* (Come by three o'clock.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "к takes the dative: часам is dative plural.",
+        "три → трёх (gen.), трём (dat.), тремя (instr.)."
+      ],
+      "answers": [
+        "трём",
+        "трем"
+      ],
+      "feedback": [
+        { "match": "трёх", "message": "Almost: трёх is the genitive or prepositional. к takes the dative: к трём часам." },
+        { "match": "трех", "message": "Almost: трёх is the genitive or prepositional. к takes the dative: к трём часам." },
+        { "match": "тремя", "message": "Almost: тремя is the instrumental. к takes the dative: к трём часам." },
+        { "match": "три", "message": "Almost: after к the number must be dative as well: к трём часам." }
+      ],
+      "solution": "**к трём часам.** к + dative, and the number follows: трём часам. Три: трёх, трём, тремя, (о) трёх."
+    },
+    {
+      "id": "ru-numfull-dvoe-detej",
+      "type": "choice",
+      "prompt": "Choose the collective numeral that fits: *У них ___ детей.* (They have two children.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Детей is genitive plural.",
+        "Which word for two goes with children and the genitive plural?"
+      ],
+      "options": [
+        { "id": "a", "label": "двое", "correct": true, "feedback": "Yes: collective numerals go with children and take the genitive plural: двое детей." },
+        { "id": "b", "label": "два", "correct": false, "feedback": "Not yet: два takes the genitive singular (два ребёнка, also correct). With детей, the genitive plural, you need двое." },
+        { "id": "c", "label": "две", "correct": false, "feedback": "Not yet: две is for feminine nouns, and takes the genitive singular. With детей: двое." },
+        { "id": "d", "label": "оба", "correct": false, "feedback": "Not yet: оба means *both*, and takes the genitive singular: оба ребёнка. *Two children* is двое детей." }
+      ],
+      "solution": "**У них двое детей.** Collective numerals (двое, трое, четверо) take the genitive plural and are used for children, men, mixed groups and plural-only nouns (двое суток). Два ребёнка is also correct, but it needs the singular."
+    },
+    {
+      "id": "ru-numfull-pyatogo-maya",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Answer in words: *Когда у тебя день рождения?* **On the fifth of May.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*On* a date is the genitive, with no preposition.",
+        "Пятый → пятого; the month is genitive too."
+      ],
+      "answers": [
+        "пятого мая"
+      ],
+      "feedback": [
+        { "match": "пятое мая", "message": "Almost: пятое мая answers *What's the date?* (Сегодня пятое мая). For *on* a date, use the genitive: пятого мая." },
+        { "match": "в пятое мая", "message": "Almost: dates take no preposition, and *on* is the genitive: пятого мая." },
+        { "match": "пятого май", "message": "Almost: the month is in the genitive too: пятого мая." },
+        { "match": "пять мая", "message": "Almost: a date needs the ordinal (the fifth), in the genitive: пятого мая." }
+      ],
+      "solution": "**Пятого мая.** *On* a date is the ordinal in the genitive, with the month in the genitive and no preposition. *Today is the fifth of May* is Сегодня пятое мая."
+    },
+    {
+      "id": "ru-numfull-poltory",
+      "type": "choice",
+      "prompt": "Complete: *Я жил там ___ недели.* (I lived there for a week and a half.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Неделя is feminine.",
+        "In the nominative and accusative, the word for one and a half has two genders."
+      ],
+      "options": [
+        { "id": "a", "label": "полторы", "correct": true, "feedback": "Yes: полторы goes with feminine nouns, which then take the genitive singular: полторы недели." },
+        { "id": "b", "label": "полтора", "correct": false, "feedback": "Almost: полтора is for masculine and neuter nouns (полтора часа). Неделя is feminine: полторы." },
+        { "id": "c", "label": "полутора", "correct": false, "feedback": "Almost: полутора is the form for the oblique cases: genitive, dative, instrumental, prepositional (около полутора недель). Here, the accusative of time: полторы." },
+        { "id": "d", "label": "полторых", "correct": false, "feedback": "Not yet: полтора does not decline like an adjective. Its forms are полтора, полторы and полутора: полторы недели." }
+      ],
+      "solution": "**полторы недели.** Полтора (m., n.) and полторы (f.) take the genitive singular in the nominative and accusative; in the oblique cases they become полутора, with a plural noun: около полутора часов."
+    },
+    {
+      "id": "ru-numfull-obe-sestry",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate, as the subject of a sentence: **both sisters**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Сестра is feminine.",
+        "After оба / обе, as after два / две, the noun is genitive singular."
+      ],
+      "answers": [
+        "обе сестры"
+      ],
+      "feedback": [
+        { "match": "оба сестры", "message": "Almost: оба is for masculine and neuter nouns. With сестра: обе сестры." },
+        { "match": "обе сёстры", "message": "Almost: сёстры is the nominative plural, but after обе, as after две, the noun is genitive singular: обе сестры." },
+        { "match": "обеих сестёр", "message": "Almost: that is the genitive or animate accusative (Я видел обеих сестёр). As a subject: обе сестры." },
+        { "match": "обеих сестер", "message": "Almost: that is the genitive or animate accusative (Я видел обеих сестёр). As a subject: обе сестры." }
+      ],
+      "solution": "**обе сестры.** Оба / обе work like два / две: the genitive singular after the nominative (оба брата, обе сестры), and plural forms in the other cases (с обеими сёстрами)."
+    },
+    {
+      "id": "ru-numfull-chasa-dva",
+      "type": "choice",
+      "prompt": "How do you say **about two hours**, the way people do in conversation?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Swapping the number and the noun makes an estimate.",
+        "The forms of the words don't change, only their order."
+      ],
+      "options": [
+        { "id": "a", "label": "часа два", "correct": true, "feedback": "Yes: the noun before the number makes it approximate: часа два, about two hours." },
+        { "id": "b", "label": "два часа", "correct": false, "feedback": "Almost: два часа is exactly two hours. Put the noun first for *about*: часа два." },
+        { "id": "c", "label": "часов два", "correct": false, "feedback": "Almost: the order is right, but keep the form that два takes: часа. So: часа два." },
+        { "id": "d", "label": "два часов", "correct": false, "feedback": "Not yet: after два the noun is genitive singular, часа. For *about*, reverse the order: часа два." }
+      ],
+      "solution": "**часа два.** Putting the noun before the number turns it into an estimate, with the same forms: часа два, лет пять, человек двадцать; with a preposition, минут через десять."
+    },
+    {
+      "id": "ru-numfull-chelovek-dvadcat",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What does «Пришло человек двадцать» mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the order: the noun comes before the number.",
+        "Пришло is the past of прийти, to come."
+      ],
+      "answers": [
+        "about twenty people came",
+        "around twenty people came",
+        "some twenty people came",
+        "roughly twenty people came",
+        "twenty or so people came",
+        "about 20 people came",
+        "around 20 people came"
+      ],
+      "solution": "**About twenty people came.** Человек двадцать, with the noun first, is an estimate; двадцать человек would be exactly twenty. The verb is neuter singular (пришло), as often after a number."
+    },
+    {
+      "id": "ru-numfull-century",
+      "type": "choice",
+      "prompt": "How is «в XIX веке» read aloud?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Centuries are ordinals: the nineteenth century.",
+        "в + prepositional, and the ordinal agrees with веке."
+      ],
+      "options": [
+        { "id": "a", "label": "в девятнадцатом веке", "correct": true, "feedback": "Yes: the ordinal agrees with веке, prepositional after в." },
+        { "id": "b", "label": "в девятнадцать веке", "correct": false, "feedback": "Not yet: a century takes the ordinal (the nineteenth), not the cardinal: в девятнадцатом веке." },
+        { "id": "c", "label": "в девятнадцатый век", "correct": false, "feedback": "Almost: that is the accusative (в девятнадцатый век, into the nineteenth century). *In* a century: в девятнадцатом веке." },
+        { "id": "d", "label": "в девятнадцатого века", "correct": false, "feedback": "Not yet: в does not take the genitive; a genitive century hangs on another word (в начале девятнадцатого века). *In* the century: в девятнадцатом веке." }
+      ],
+      "solution": "**в девятнадцатом веке.** Centuries are written in Roman numerals and read as ordinals; *in* a century is в + prepositional: в девятнадцатом веке, в двадцать первом веке."
+    },
+    {
+      "id": "ru-numfull-pyatyustami",
+      "type": "choice",
+      "prompt": "Complete: *Он пришёл в магазин с ___ рублями.* (He came to the shop with five hundred roubles.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "с + instrumental, like рублями.",
+        "Both halves of пятьсот decline."
+      ],
+      "options": [
+        { "id": "a", "label": "пятьюстами", "correct": true, "feedback": "Yes: пять → пятью, сто → стами: пятьюстами." },
+        { "id": "b", "label": "пятистами", "correct": false, "feedback": "Almost: пятистам is the dative and пятистах the prepositional. In the instrumental, пять is пятью: пятьюстами." },
+        { "id": "c", "label": "пятисот", "correct": false, "feedback": "Not yet: пятисот is the genitive. With с, *with*: пятьюстами." },
+        { "id": "d", "label": "пятьсот", "correct": false, "feedback": "Not yet: in the instrumental the number declines with its noun: пятьюстами рублями." }
+      ],
+      "solution": "**с пятьюстами рублями.** In the hundreds both halves decline: пятьсот, пятисот, пятистам, пятьюстами, пятистах."
+    },
+    {
+      "id": "ru-numfull-year",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Write out in words: **в 2026 году**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Only the last word is an ordinal, and only it changes.",
+        "в + prepositional: шестой → шестом."
+      ],
+      "answers": [
+        "в две тысячи двадцать шестом году"
+      ],
+      "feedback": [
+        { "match": "в две тысячи двадцать шестой год", "message": "Almost: *in* a year is в + prepositional: в … шестом году." },
+        { "match": "в двух тысячах двадцать шестом году", "message": "Almost: only the last word changes in a year; the others stay as they are: в две тысячи двадцать шестом году." },
+        { "match": "в две тысячи двадцать шесть году", "message": "Almost: the last word is an ordinal (the twenty-sixth): в две тысячи двадцать шестом году." },
+        { "match": "в две тысячи двадцат шестом году", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**в две тысячи двадцать шестом году.** In a year only the last word is an ordinal and declines; the words before it stay as they are: в две тысячи двадцать шестом году, but a full date in the genitive: две тысячи двадцать шестого года."
+    },
+    {
+      "id": "ru-numfull-decimal",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Write **2,5** in words, as a decimal (as you might read it in a report).",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The whole part is counted in целых (the hidden noun is часть, feminine).",
+        "Then the tenths: пять десятых."
+      ],
+      "answers": [
+        "две целых пять десятых",
+        "две целых и пять десятых"
+      ],
+      "feedback": [
+        { "match": "два с половиной", "message": "That is exactly how people say it in conversation! Here, practise the decimal: две целых пять десятых." },
+        { "match": "два целых пять десятых", "message": "Almost: целых stands for целых частей, and часть is feminine, so: две целых." },
+        { "match": "две целых пять десятые", "message": "Almost: after пять, the ordinal is genitive plural: пять десятых." },
+        { "match": "две целых пят десятых", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "две целых и пят десятых", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**две целых пять десятых.** A decimal names the whole part with целых and then the fraction: две целых пять десятых. In speech, два с половиной is more usual. A noun after it is genitive singular: 2,5 процента."
+    }
+  ]
+}

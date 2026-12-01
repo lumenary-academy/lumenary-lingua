@@ -1,0 +1,265 @@
+{
+  "lesson": "tolstoy-and-dostoevsky",
+  "exercises": [
+    {
+      "id": "ru-longsent-pokhozhi-meaning",
+      "type": "choice",
+      "prompt": "In «Все счастливые семьи похожи друг на друга», what does **похожи друг на друга** mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "похож на кого-то: like someone, resembling someone.",
+        "друг на друга: one on the other, that is, each other."
+      ],
+      "options": [
+        { "id": "a", "label": "are like one another", "correct": true, "feedback": "Yes: похожи is the short plural of похожий, and друг на друга means \"one another\"." },
+        { "id": "b", "label": "are friends with one another", "correct": false, "feedback": "Not yet: друг here is part of друг на друга, \"one another\", not the noun \"friend\"." },
+        { "id": "c", "label": "lean on one another", "correct": false, "feedback": "Not yet: на comes from похож на, \"like\". Nobody is leaning: the families are alike." },
+        { "id": "d", "label": "are looking at one another", "correct": false, "feedback": "Not yet: that would be смотрят друг на друга. Похожи means \"alike\"." }
+      ],
+      "solution": "**are like one another.** Похожи is a short adjective used as the predicate (похож на + accusative), and друг на друга is the reciprocal \"one another\"."
+    },
+    {
+      "id": "ru-longsent-odin-a-certain",
+      "type": "choice",
+      "prompt": "Dostoevsky's novel begins with **один молодой человек вышел из своей каморки**. What does **один** do here?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Is the number of young men the point?",
+        "Russian has no articles, but it has a word that can work like \"a certain\"."
+      ],
+      "options": [
+        { "id": "a", "label": "It means \"a certain\": someone the reader doesn't know yet.", "correct": true, "feedback": "Yes: in a story's opening, один introduces a new, unnamed person, the nearest Russian comes to an article." },
+        { "id": "b", "label": "It means \"one\", as opposed to two or three.", "correct": false, "feedback": "Not yet: nobody is counting young men. In an opening like this, один means \"a certain\"." },
+        { "id": "c", "label": "It means \"alone\".", "correct": false, "feedback": "Not yet: \"alone\" would be один after the verb or одинокий. Before a noun phrase at the start of a story, один means \"a certain\"." },
+        { "id": "d", "label": "It means \"the only\".", "correct": false, "feedback": "Not yet: \"the only\" is единственный. Here один means \"a certain\"." }
+      ],
+      "solution": "**\"A certain\".** Один before a noun can introduce someone new to the listener: Ко мне подошёл один человек, \"a man came up to me\". Dostoevsky keeps his hero's name back for pages."
+    },
+    {
+      "id": "ru-longsent-family-genitive",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put the family name into the right form: **Мы провели вечер у ___ (Соколовы).**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "у takes the genitive.",
+        "Surnames in -ов have the plural genitive of an adjective: like в доме Облонских, у Карениных."
+      ],
+      "answers": [
+        "Соколовых"
+      ],
+      "feedback": [
+        { "match": "Соколовов", "message": "Almost: surnames in -ов take the adjective ending in the genitive plural: у Соколовых, like у Карениных." },
+        { "match": "Соколовы", "message": "Not yet: у takes the genitive. The family in the genitive plural is Соколовых." },
+        { "match": "Соколова", "message": "Not yet: that is one woman, or the genitive of one man. The whole family is plural: у Соколовых." }
+      ],
+      "solution": "**у Соколовых**: \"at the Sokolovs'\". In the plural, surnames in -ов and -ин take adjective endings in every case except the nominative: Соколовы, Соколовых, Соколовым, Соколовыми. Surnames in -ский are adjectives throughout: Облонские, в доме Облонских."
+    },
+    {
+      "id": "ru-longsent-main-verbs",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which are the main verbs, the skeleton, of Dostoevsky's first sentence? «…один молодой человек вышел из своей каморки, которую нанимал от жильцов в С—м переулке, на улицу и медленно, как бы в нерешимости, отправился к К—ну мосту.» Choose all that are.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Bracket the relative clause first: from которую to the next comma.",
+        "Two verbs share the subject один молодой человек, joined by и."
+      ],
+      "options": [
+        { "id": "a", "label": "вышел", "correct": true, "feedback": "Yes: the young man came out, the first event." },
+        { "id": "b", "label": "нанимал", "correct": false, "feedback": "Not quite: нанимал belongs to the relative clause которую нанимал …, which describes the room." },
+        { "id": "c", "label": "отправился", "correct": true, "feedback": "Yes: the second event, joined to вышел by и." },
+        { "id": "d", "label": "нерешимости", "correct": false, "feedback": "Not quite: нерешимость is a noun, indecision, inside the phrase как бы в нерешимости." }
+      ],
+      "solution": "**вышел and отправился**: one subject, two perfectives in sequence. The relative clause (которую нанимал…) and the phrases of time and manner hang on them."
+    },
+    {
+      "id": "ru-longsent-kotoruyu",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **который** into the right form: **…вышел из своей каморки, ___ нанимал от жильцов.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Gender and number come from каморка, a feminine singular noun.",
+        "The case comes from its own clause: он нанимал что? The object of нанимать."
+      ],
+      "answers": [
+        "которую"
+      ],
+      "feedback": [
+        { "match": "которой", "message": "Almost: которой would copy the case of каморки (genitive after из). Inside its own clause, который is the object of нанимал: accusative, которую." },
+        { "match": "который", "message": "Not yet: каморка is feminine, so который must be feminine too, and accusative as the object of нанимал: которую." },
+        { "match": "которая", "message": "Almost: feminine is right, but которая is the subject form. He rented it, so it is the object: которую." }
+      ],
+      "solution": "**которую.** Который agrees with its noun (каморка: feminine, singular) and takes its case from its own clause, where it is the direct object of нанимал."
+    },
+    {
+      "id": "ru-longsent-participle-agrees",
+      "type": "choice",
+      "prompt": "In **…и думал о письме, полученном накануне от сестры**, why does the participle end in **-ом**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A participle agrees with its noun in gender, number and case.",
+        "Which noun is neuter and in the prepositional?"
+      ],
+      "options": [
+        { "id": "a", "label": "It agrees with письме: neuter, prepositional.", "correct": true, "feedback": "Yes: о письме is prepositional, and полученном copies it. The letter is what was received." },
+        { "id": "b", "label": "It agrees with сестры.", "correct": false, "feedback": "Not yet: сестры is feminine genitive, so a participle with it would be полученной. The sister sent the letter; the letter was received." },
+        { "id": "c", "label": "It agrees with Андрей Васильевич.", "correct": false, "feedback": "Not yet: he is in the nominative. A participle with him would be полученный, and he wasn't received: the letter was." },
+        { "id": "d", "label": "It is a verbal adverb, which never changes.", "correct": false, "feedback": "Not yet: verbal adverbs end in -я, -а, -в or -вши and never agree. -ом is an adjective ending: this is a participle." }
+      ],
+      "solution": "**It agrees with письме.** Полученном is a past passive participle (получить → полученный) in the neuter prepositional, matching о письме. Follow the ending, and you find the noun."
+    },
+    {
+      "id": "ru-longsent-skeleton",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Strip this sentence to its skeleton: remove both participial phrases, the verbal-adverb phrase and the relative clause, and change nothing else. **Андрей Васильевич, проснувшийся в этот день раньше обыкновенного, долго лежал на диване, глядя в окно, за которым шёл мелкий дождь, и думал о письме, полученном накануне от сестры.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The phrases to remove start with проснувшийся, глядя, за которым and полученном, and end at the next comma.",
+        "What is left is a subject and two verbs joined by и, with no commas."
+      ],
+      "answers": [
+        "Андрей Васильевич долго лежал на диване и думал о письме"
+      ],
+      "feedback": [
+        { "match": "Андрей Васильевич долго лежал на диване глядя в окно и думал о письме", "message": "Almost: глядя в окно is a verbal-adverb phrase. Remove it too: Андрей Васильевич долго лежал на диване и думал о письме." },
+        { "match": "Андрей Васильевич лежал и думал", "message": "Almost: keep the words that belong to the verbs themselves (долго, на диване, о письме); remove only the four phrases." },
+        { "match": "Андрей Василевич долго лежал на диване и думал о писме", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Андрей Васильевич долго лежал на диване и думал о письме.** Subject + two imperfective verbs, with their own adverb and objects. The four bracketed pieces only add detail to it."
+    },
+    {
+      "id": "ru-longsent-dialogue-dashes",
+      "type": "choice",
+      "prompt": "Which is punctuated correctly as Russian dialogue? (\"I'm tired,\" he said. \"Let's go home.\")",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The first part is a whole sentence.",
+        "After the narrator's words: a full stop, a dash, and a capital letter."
+      ],
+      "options": [
+        { "id": "a", "label": "— Я устал, — сказал он. — Пойдём домой.", "correct": true, "feedback": "Yes: comma and dash before the narrator's words; full stop after them, because the first part is a whole sentence; then a dash and a capital." },
+        { "id": "b", "label": "— Я устал — сказал он — пойдём домой.", "correct": false, "feedback": "Not yet: a comma goes before the dash after a speech (Я устал, —), and the second sentence starts with a capital after a full stop." },
+        { "id": "c", "label": "— Я устал, — Сказал он, — пойдём домой.", "correct": false, "feedback": "Not yet: the narrator's words start with a small letter (сказал), and the second sentence with a capital (Пойдём)." },
+        { "id": "d", "label": "\"Я устал,\" сказал он. \"Пойдём домой.\"", "correct": false, "feedback": "Not yet: that is English punctuation. A Russian novel sets out speech with dashes." }
+      ],
+      "solution": "**— Я устал, — сказал он. — Пойдём домой.** If the narrator's words interrupt in the middle of a sentence, the speech continues in small letters after a comma and dash: — Я, — сказал он, — никуда не пойду."
+    },
+    {
+      "id": "ru-longsent-slushayu-s",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Make it deferential, as a nineteenth-century servant would, with the particle that comes from сударь: **Слушаю**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The particle is a single letter.",
+        "It is joined to the word with a hyphen."
+      ],
+      "answers": [
+        "Слушаю-с"
+      ],
+      "feedback": [
+        { "match": "Слушаюс", "message": "Almost: the particle -с is joined with a hyphen: Слушаю-с." },
+        { "match": "Слушаю, сударь", "message": "That is correct and polite. The task asks for the short particle that grew out of сударь: Слушаю-с." },
+        { "match": "Слушаю сударь", "message": "That is correct and polite. The task asks for the short particle that grew out of сударь: Слушаю-с." },
+        { "match": "Слушаюсь", "message": "That is a real word too, an old \"very well, I obey\" (from слушаться, to obey). The task asks for the particle -с: Слушаю-с." }
+      ],
+      "solution": "**Слушаю-с.** The particle -с, a worn-down сударь, marked deference in the speech of clerks, servants and shop assistants. Today it is only a joke or a period touch."
+    },
+    {
+      "id": "ru-longsent-izvolte-videt",
+      "type": "choice",
+      "prompt": "The clerk in the lesson's passage says: **Извольте видеть, жалованье нам задержали.** What does **извольте видеть** do here?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Извольте is the imperative of изволить, \"to deign\".",
+        "He is explaining himself to an older woman, politely."
+      ],
+      "options": [
+        { "id": "a", "label": "It is a deferential \"you see\", introducing his explanation.", "correct": true, "feedback": "Yes: \"be pleased to see\", that is, a humble \"you see\"." },
+        { "id": "b", "label": "He asks her to look at something.", "correct": false, "feedback": "Not yet: nothing is shown to her. Извольте видеть is a polite formula, \"you see\"." },
+        { "id": "c", "label": "He insists, rather rudely.", "correct": false, "feedback": "Not yet: извольте is deferential. It can sound cold in a quarrel, but here he is embarrassed and humble." },
+        { "id": "d", "label": "He asks her permission to see the landlord.", "correct": false, "feedback": "Not yet: nobody else is mentioned. Извольте видеть introduces his excuse: \"you see\"." }
+      ],
+      "solution": "**A deferential \"you see\".** Извольте + infinitive is a polite \"kindly, please do\" (Извольте садиться), and извольте видеть is a set phrase for \"you see\". The passage marks his rank and his embarrassment with it."
+    },
+    {
+      "id": "ru-longsent-one-character-names",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these can all refer to the same man, **Родион Романович Раскольников**? Choose all that do.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The patronymic tells you the father's name, and the order matters.",
+        "A surname ending in -а belongs to a woman."
+      ],
+      "options": [
+        { "id": "a", "label": "Родя", "correct": true, "feedback": "Yes: the diminutive his mother and sister use." },
+        { "id": "b", "label": "Раскольников", "correct": true, "feedback": "Yes: the surname alone, as the narrator and officials say it." },
+        { "id": "c", "label": "Родион Романович", "correct": true, "feedback": "Yes: first name and patronymic, the polite address." },
+        { "id": "d", "label": "Роман Родионович", "correct": false, "feedback": "Not quite: that would be a man named Роман whose father was Родион. Our hero is Родион, son of Роман." },
+        { "id": "e", "label": "Раскольникова", "correct": false, "feedback": "Not quite: that is the feminine surname, his mother's or his sister's." }
+      ],
+      "solution": "**Родя, Раскольников, Родион Романович.** Each form places the speaker: family, officialdom, politeness. Роман Родионович would be someone else, and Раскольникова is a woman of the family."
+    },
+    {
+      "id": "ru-longsent-translate-unhappy",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate into English: **каждая несчастливая семья несчастлива по-своему**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "несчастлива is a short adjective used as the predicate: \"is unhappy\".",
+        "по-своему: in its own way."
+      ],
+      "answers": [
+        "every unhappy family is unhappy in its own way",
+        "each unhappy family is unhappy in its own way",
+        "every unhappy family is unhappy in its own fashion",
+        "each unhappy family is unhappy in its own fashion",
+        "every unhappy family is unhappy after its own fashion",
+        "each unhappy family is unhappy after its own fashion"
+      ],
+      "feedback": [
+        { "match": "every unhappy family is unhappy in their own way", "message": "Almost: the family is singular, so English says \"its own way\"." },
+        { "match": "all unhappy families are unhappy in their own way", "message": "Almost: Tolstoy switches from все (all) to каждая (every) on purpose: every unhappy family is unhappy in its own way." }
+      ],
+      "solution": "**Every unhappy family is unhappy in its own way.** Tolstoy sets все and the plural (all happy families) against каждая and the singular (every unhappy one): the happy are alike, the unhappy are each alone."
+    },
+    {
+      "id": "ru-longsent-modern-indecision",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Dostoevsky writes **в нерешимости**. Which noun from the same root does today's Russian use for \"indecision\"? Give it in the nominative.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The adjective is нерешительный, indecisive.",
+        "Add the suffix -ость to the adjective's stem."
+      ],
+      "answers": [
+        "нерешительность"
+      ],
+      "feedback": [
+        { "match": "нерешимость", "message": "That is Dostoevsky's word. Today's word adds -тель-: нерешительность." },
+        { "match": "нерешительности", "message": "Almost: that is the prepositional (в нерешительности). The nominative is нерешительность." },
+        { "match": "нерешителност", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**нерешительность**, from нерешительный. Today one says в нерешительности; нерешимость is a nineteenth-century form you will meet in books."
+    }
+  ]
+}

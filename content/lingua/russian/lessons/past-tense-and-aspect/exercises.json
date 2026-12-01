@@ -1,0 +1,266 @@
+{
+  "lesson": "past-tense-and-aspect",
+  "exercises": [
+    {
+      "id": "ru-past-anna-was-reading",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **чита́ть** in the past: *Вчера́ А́нна ___ журна́л.* (Yesterday Anna was reading a magazine.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Remove -ть and add the past ending.",
+        "А́нна is a woman: the feminine ending is -ла."
+      ],
+      "answers": [
+        "чита́ла",
+        "читала"
+      ],
+      "feedback": [
+        { "match": "чита́л", "message": "Almost: чита́л is for a man. А́нна needs the feminine: чита́ла." },
+        { "match": "читал", "message": "Almost: чита́л is for a man. А́нна needs the feminine: чита́ла." },
+        { "match": "чита́ли", "message": "Almost: -ли is the plural. For one woman: чита́ла." },
+        { "match": "читали", "message": "Almost: -ли is the plural. For one woman: чита́ла." },
+        { "match": "прочита́ла", "message": "Almost: that is correct Russian, but it means she finished it. The prompt asks for чита́ть: чита́ла." },
+        { "match": "прочитала", "message": "Almost: that is correct Russian, but it means she finished it. The prompt asks for чита́ть: чита́ла." }
+      ],
+      "solution": "**чита́ла**: *Вчера́ А́нна чита́ла журна́л.* The past agrees with the subject's gender: он чита́л, она́ чита́ла, они́ чита́ли."
+    },
+    {
+      "id": "ru-past-they-lived",
+      "type": "choice",
+      "prompt": "*Они́ ___ в Каза́ни.* (They lived in Kazan.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Они́ is plural.",
+        "The plural past ends in -ли."
+      ],
+      "options": [
+        { "id": "a", "label": "жил", "correct": false, "feedback": "Not yet: жил is masculine singular. Они́ needs the plural." },
+        { "id": "b", "label": "жила́", "correct": false, "feedback": "Not yet: жила́ is feminine singular. Они́ needs the plural." },
+        { "id": "c", "label": "жи́ли", "correct": true, "feedback": "Yes: the plural, with the stress back on the stem." },
+        { "id": "d", "label": "жи́ло", "correct": false, "feedback": "Not yet: жи́ло is neuter singular. Они́ needs жи́ли." }
+      ],
+      "solution": "**Они́ жи́ли в Каза́ни.** жить: жил, жила́, жи́ло, жи́ли. Only the feminine has its stress on the ending."
+    },
+    {
+      "id": "ru-past-vy-byli",
+      "type": "choice",
+      "prompt": "You ask your teacher, a woman: *Вы ___ вчера́ в шко́ле?* (Were you at school yesterday?)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the pronoun, not at the person.",
+        "вы always takes the plural, even to one person."
+      ],
+      "options": [
+        { "id": "a", "label": "была́", "correct": false, "feedback": "Almost: she is one woman, but вы always takes the plural: бы́ли." },
+        { "id": "b", "label": "был", "correct": false, "feedback": "Not yet: был is masculine singular. With вы, use бы́ли." },
+        { "id": "c", "label": "бы́ли", "correct": true, "feedback": "Yes: вы always takes the plural past, even to one person." },
+        { "id": "d", "label": "бы́ло", "correct": false, "feedback": "Not yet: бы́ло is neuter. With вы, use бы́ли." }
+      ],
+      "solution": "**Вы бы́ли вчера́ в шко́ле?** The polite вы is grammatically plural, so its past is always бы́ли, чита́ли, жи́ли."
+    },
+    {
+      "id": "ru-past-masha-was-walking",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **идти́** in the past: *Ма́ша ___ домо́й.* (Masha was walking home.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "идти́ has an irregular past: шёл for a man.",
+        "Ма́ша is a woman."
+      ],
+      "answers": [
+        "шла"
+      ],
+      "feedback": [
+        { "match": "шёл", "message": "Almost: шёл is for a man. For Ма́ша: шла." },
+        { "match": "шел", "message": "Almost: шёл is for a man. For Ма́ша: шла." },
+        { "match": "идла́", "message": "A good guess from the regular pattern, but идти́ is irregular: шёл, шла, шло, шли." },
+        { "match": "идла", "message": "A good guess from the regular pattern, but идти́ is irregular: шёл, шла, шло, шли." },
+        { "match": "шли", "message": "Almost: шли is plural. For one woman: шла." }
+      ],
+      "solution": "**шла**: *Ма́ша шла домо́й.* The past of идти́ comes from a different stem: шёл, шла, шло, шли."
+    },
+    {
+      "id": "ru-past-every-day-paper",
+      "type": "choice",
+      "prompt": "*Ка́ждый день я ___ газе́ту.* (Every day I bought a newspaper.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ка́ждый день means the action was repeated.",
+        "Repetition takes the imperfective."
+      ],
+      "options": [
+        { "id": "a", "label": "покупа́л", "correct": true, "feedback": "Yes: a repeated action, so the imperfective покупа́ть." },
+        { "id": "b", "label": "купи́л", "correct": false, "feedback": "Not yet: купи́л is one completed purchase. Every day means repetition: покупа́л." }
+      ],
+      "solution": "**Ка́ждый день я покупа́л газе́ту.** Habit and repetition (ка́ждый день, ча́сто, всегда́) take the imperfective. One purchase, done, would be купи́л: *Сего́дня я купи́л газе́ту.*"
+    },
+    {
+      "id": "ru-past-finally-wrote",
+      "type": "choice",
+      "prompt": "*Я до́лго писа́л письмо́ и наконе́ц ___ его́.* (I spent a long time writing the letter and finally finished it.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "наконе́ц marks a result reached.",
+        "The perfective partner of писа́ть is написа́ть."
+      ],
+      "options": [
+        { "id": "a", "label": "писа́л", "correct": false, "feedback": "Not yet: писа́л shows the process, which the first half of the sentence already did. Наконе́ц asks for the result: написа́л." },
+        { "id": "b", "label": "написа́л", "correct": true, "feedback": "Yes: first the process (писа́л), then the result (написа́л)." },
+        { "id": "c", "label": "пишу́", "correct": false, "feedback": "Not yet: пишу́ is the present. The story is in the past." }
+      ],
+      "solution": "**Я до́лго писа́л письмо́ и наконе́ц написа́л его́.** до́лго goes with the imperfective (duration), наконе́ц with the perfective (the result)."
+    },
+    {
+      "id": "ru-past-i-wrote-the-letter",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian, as a man: **I wrote the letter.** (It is finished.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "One completed action with a result: perfective.",
+        "The perfective of писа́ть is написа́ть; a man says написа́л."
+      ],
+      "answers": [
+        "Я написа́л письмо́",
+        "Я написал письмо",
+        "Написа́л письмо́",
+        "Написал письмо"
+      ],
+      "feedback": [
+        { "match": "Я писа́л письмо́", "message": "Almost: писа́л shows the activity, not the result. For a finished letter, use the perfective: Я написа́л письмо́." },
+        { "match": "Я писал письмо", "message": "Almost: писа́л shows the activity, not the result. For a finished letter, use the perfective: Я написа́л письмо́." },
+        { "match": "Я написа́ла письмо́", "message": "Almost: написа́ла is what a woman says. As a man: Я написа́л письмо́." },
+        { "match": "Я написала письмо", "message": "Almost: написа́ла is what a woman says. As a man: Я написа́л письмо́." },
+        { "match": "Я написа́л письма́", "message": "Almost: one letter is письмо́, unchanged in the accusative: Я написа́л письмо́." },
+        { "match": "Я написал письма", "message": "Almost: one letter is письмо́, unchanged in the accusative: Я написа́л письмо́." },
+        { "match": "Я написал писмо", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Написал писмо", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Я написа́л письмо́.** The perfective presents the writing as complete. письмо́ is neuter, so it doesn't change in the accusative."
+    },
+    {
+      "id": "ru-past-what-did-you-do",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian, to a female friend: **What did you do yesterday?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You are asking about her activities, not about a result: imperfective.",
+        "ты де́лала, because your friend is a woman."
+      ],
+      "answers": [
+        "Что ты де́лала вчера́",
+        "Что ты делала вчера",
+        "Что ты вчера́ де́лала",
+        "Что ты вчера делала"
+      ],
+      "feedback": [
+        { "match": "Что ты сде́лала вчера́", "message": "Almost: сде́лала asks what she got done. To ask about her day, use the imperfective: Что ты де́лала вчера́?" },
+        { "match": "Что ты сделала вчера", "message": "Almost: сде́лала asks what she got done. To ask about her day, use the imperfective: Что ты де́лала вчера́?" },
+        { "match": "Что ты вчера́ сде́лала", "message": "Almost: сде́лала asks what she got done. To ask about her day, use the imperfective: Что ты вчера́ де́лала?" },
+        { "match": "Что ты вчера сделала", "message": "Almost: сде́лала asks what she got done. To ask about her day, use the imperfective: Что ты вчера́ де́лала?" },
+        { "match": "Что ты де́лал вчера́", "message": "Almost: де́лал is for a man. To a woman: Что ты де́лала вчера́?" },
+        { "match": "Что ты делал вчера", "message": "Almost: де́лал is for a man. To a woman: Что ты де́лала вчера́?" },
+        { "match": "Что вы де́лали вчера́", "message": "Almost: that is right with вы. To a friend, use ты: Что ты де́лала вчера́?" },
+        { "match": "Что вы делали вчера", "message": "Almost: that is right with вы. To a friend, use ты: Что ты де́лала вчера́?" }
+      ],
+      "solution": "**Что ты де́лала вчера́?** The question \"what were you doing, what did you do?\" asks about activities, so it takes the imperfective, and the past agrees with your friend's gender."
+    },
+    {
+      "id": "ru-past-no-time",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **I had no time.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Start from the present У меня́ нет вре́мени.",
+        "In the past, нет becomes не́ было, always neuter."
+      ],
+      "answers": [
+        "У меня́ не́ было вре́мени",
+        "У меня не было времени"
+      ],
+      "feedback": [
+        { "match": "У меня́ не была́ вре́мени", "message": "Almost: \"there was no\" is always не́ было, whatever the gender: У меня́ не́ было вре́мени." },
+        { "match": "У меня не была времени", "message": "Almost: \"there was no\" is always не́ было, whatever the gender: У меня́ не́ было вре́мени." },
+        { "match": "У меня́ не был вре́мени", "message": "Almost: \"there was no\" is always не́ было, whatever the gender: У меня́ не́ было вре́мени." },
+        { "match": "У меня не был времени", "message": "Almost: \"there was no\" is always не́ было, whatever the gender: У меня́ не́ было вре́мени." },
+        { "match": "У меня́ не́ было вре́мя", "message": "Almost: after не́ было, use the genitive: вре́мени." },
+        { "match": "У меня не было время", "message": "Almost: after не́ было, use the genitive: вре́мени." },
+        { "match": "У меня́ нет вре́мени", "message": "Almost: that is the present, \"I have no time\". In the past: У меня́ не́ было вре́мени." },
+        { "match": "У меня нет времени", "message": "Almost: that is the present, \"I have no time\". In the past: У меня́ не́ было вре́мени." }
+      ],
+      "solution": "**У меня́ не́ было вре́мени.** нет becomes не́ было in the past, always neuter, and the missing thing stays in the genitive (вре́мени, from вре́мя)."
+    },
+    {
+      "id": "ru-past-which-imperfective",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these need the **imperfective** in Russian? Choose all that do.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The imperfective is for process, duration and repetition.",
+        "The perfective is for one completed result or a sudden event."
+      ],
+      "options": [
+        { "id": "a", "label": "I watched TV all evening.", "correct": true, "feedback": "Yes: \"all evening\" is duration: смотре́л." },
+        { "id": "b", "label": "I often phoned home.", "correct": true, "feedback": "Yes: \"often\" is repetition: звони́л." },
+        { "id": "c", "label": "I finally read the book to the end.", "correct": false, "feedback": "Not this one: \"finally … to the end\" is a result: прочита́л." },
+        { "id": "d", "label": "Suddenly I fell asleep.", "correct": false, "feedback": "Not this one: a sudden single event takes the perfective: засну́л." },
+        { "id": "e", "label": "Mum was cooking and Dad was watching TV.", "correct": true, "feedback": "Yes: two processes at the same time: гото́вила, смотре́л." }
+      ],
+      "solution": "**All evening, often, and two things happening at once** take the imperfective (смотре́л, звони́л, гото́вила). A result reached and a sudden event take the perfective (прочита́л, засну́л)."
+    },
+    {
+      "id": "ru-past-fell-asleep",
+      "type": "choice",
+      "prompt": "*Я смотре́ла фильм и вдруг ___.* (I was watching a film and suddenly fell asleep.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "вдруг (suddenly) marks a single event.",
+        "засну́ть is the perfective, засыпа́ть the imperfective."
+      ],
+      "options": [
+        { "id": "a", "label": "засну́ла", "correct": true, "feedback": "Yes: a sudden, single event: perfective." },
+        { "id": "b", "label": "засыпа́ла", "correct": false, "feedback": "Almost: засыпа́ла would be \"was falling asleep\", a process, which doesn't fit вдруг. Use засну́ла." },
+        { "id": "c", "label": "засну́л", "correct": false, "feedback": "Almost: the speaker is a woman (смотре́ла), so the verb is feminine too: засну́ла." }
+      ],
+      "solution": "**Я смотре́ла фильм и вдруг засну́ла.** The background (watching) is imperfective; the sudden event that interrupts it is perfective."
+    },
+    {
+      "id": "ru-past-he-couldnt",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **мочь** in the past: *Он не ___ позвони́ть.* (He couldn't call.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "мочь has an irregular past.",
+        "The masculine form has no л at all."
+      ],
+      "answers": [
+        "мог"
+      ],
+      "feedback": [
+        { "match": "могл", "message": "Almost: the masculine past of мочь has no л: мог. The others have it: могла́, могли́." },
+        { "match": "мочл", "message": "A good guess from the regular pattern, but мочь is irregular: мог, могла́, могли́." },
+        { "match": "могла́", "message": "Almost: могла́ is for a woman. For он: мог." },
+        { "match": "могла", "message": "Almost: могла́ is for a woman. For он: мог." }
+      ],
+      "solution": "**мог**: *Он не мог позвони́ть.* мочь: мог, могла́, могло́, могли́. A few verbs, mostly those in -чь like мочь, have no л in the masculine past."
+    }
+  ]
+}

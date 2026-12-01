@@ -1,0 +1,293 @@
+{
+  "lesson": "sounds-and-stress",
+  "exercises": [
+    {
+      "id": "ru-sounds-soft-vowel-letters",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these vowel letters make the consonant before them **soft**? Choose all that apply.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The vowels come in two series: а э ы о у, and я е и ё ю.",
+        "The second series makes the consonant before it soft."
+      ],
+      "options": [
+        { "id": "a", "label": "я", "correct": true, "feedback": "Yes: я is the soft partner of а, as in ряд (row)." },
+        { "id": "b", "label": "ы", "correct": false, "feedback": "Not yet: ы belongs to the hard series. Its soft partner is и: мы́ло, ми́ло." },
+        { "id": "c", "label": "ю", "correct": true, "feedback": "Yes: ю is the soft partner of у, as in люк (hatch)." },
+        { "id": "d", "label": "о", "correct": false, "feedback": "Not yet: о leaves the consonant hard. Its soft partner is ё: нос, нёс." },
+        { "id": "e", "label": "е", "correct": true, "feedback": "Yes: е is the soft partner of э, so the н of нет is soft." }
+      ],
+      "solution": "**я, ю and е.** The soft series is я, е, и, ё, ю; the hard series is а, э, ы, о, у. Russian shows a soft consonant by the vowel letter after it: рад (glad), ряд (row)."
+    },
+    {
+      "id": "ru-sounds-type-cheese",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Type the Russian word for **cheese**. It has the vowel ы.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is a word of one syllable: с, a vowel, р.",
+        "The vowel is the one English doesn't have, written ы (in Latin letters, *y*)."
+      ],
+      "answers": [
+        "сыр",
+        "syr"
+      ],
+      "feedback": [
+        { "match": "сир", "message": "Almost: и would make the с soft. Cheese is said with the hard vowel ы: сыр." },
+        { "match": "sir", "message": "Almost: и would make the с soft. Cheese is said with the hard vowel ы: сыр." },
+        { "match": "сер", "message": "Not yet: the vowel is ы, the one English doesn't have: сыр." },
+        { "match": "ser", "message": "Not yet: the vowel is ы, the one English doesn't have: сыр." }
+      ],
+      "solution": "**сыр** (*syr*), cheese. Say и, then pull your tongue back without rounding your lips: that is ы."
+    },
+    {
+      "id": "ru-sounds-type-day",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Type the Russian word for **day**. It ends in a soft н, so it needs the soft sign.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "д, е, н, and then a letter with no sound of its own.",
+        "The soft sign ь makes the н before it soft."
+      ],
+      "answers": [
+        "день",
+        "den'"
+      ],
+      "feedback": [
+        { "match": "денъ", "message": "Almost: that is the hard sign ъ. To make the н soft, use the soft sign ь: день." },
+        { "match": "den", "message": "Almost: that is the hard sign ъ. To make the н soft, use the soft sign ь: день." },
+        { "match": "ден", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**день** (*den'*), day. At the end of a word, only ь can show that a consonant is soft: there is no vowel after it to do the job."
+    },
+    {
+      "id": "ru-sounds-to-take",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "брат means *brother*. Type the word for **to take**: the same letters, but with a soft т at the end.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Nothing follows the т, so a vowel letter can't make it soft.",
+        "Add the soft sign after the т."
+      ],
+      "answers": [
+        "брать",
+        "brat'"
+      ],
+      "feedback": [
+        { "match": "брат", "message": "Almost: брат is *brother*, with a hard т. For *to take*, make the т soft with ь: брать." },
+        { "match": "brat", "message": "Almost: брат is *brother*, with a hard т. For *to take*, make the т soft with ь: брать." },
+        { "match": "братъ", "message": "Almost: that is the hard sign ъ. The soft sign is ь: брать." }
+      ],
+      "solution": "**брать** (*brat'*), to take. One soft sign turns *brother* into *to take*: the т is said with the middle of the tongue raised."
+    },
+    {
+      "id": "ru-sounds-moloko-sound",
+      "type": "choice",
+      "prompt": "How is молоко́ (milk) said?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Only one о is stressed: the last one.",
+        "An unstressed о sounds like а."
+      ],
+      "options": [
+        { "id": "a", "label": "[малако́]", "correct": true, "feedback": "Yes: only the stressed о keeps its sound; the two unstressed ones sound like а." },
+        { "id": "b", "label": "[молоко́]", "correct": false, "feedback": "Not yet: that follows the spelling, but only the stressed о is said as о." },
+        { "id": "c", "label": "[малоко́]", "correct": false, "feedback": "Almost: the second о is unstressed too, so it sounds like а as well." },
+        { "id": "d", "label": "[мо́лока]", "correct": false, "feedback": "Not yet: the stress is on the last syllable, молоко́, so the last о is the full one." }
+      ],
+      "solution": "**[малако́]**. Unstressed о sounds like а (а́канье), and the stress of молоко́ is on the last syllable. The spelling keeps о; only the sound changes."
+    },
+    {
+      "id": "ru-sounds-khleb-end",
+      "type": "choice",
+      "prompt": "How is хлеб (bread) said?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "б is voiced; its voiceless partner is п.",
+        "At the end of a word, a voiced consonant loses its voice."
+      ],
+      "options": [
+        { "id": "a", "label": "[хлеп]", "correct": true, "feedback": "Yes: at the end of a word, б loses its voice and sounds like п." },
+        { "id": "b", "label": "[хлеб]", "correct": false, "feedback": "Not yet: Russian doesn't keep a voiced consonant at the end of a word. б becomes п: [хлеп]." },
+        { "id": "c", "label": "[хлеф]", "correct": false, "feedback": "Not yet: ф is the partner of в. The partner of б is п: [хлеп]." },
+        { "id": "d", "label": "[хлепь]", "correct": false, "feedback": "Almost: the sound is п, but it stays hard: there is no ь in хлеб." }
+      ],
+      "solution": "**[хлеп]**. The voiced consonants б, в, г, д, ж, з become п, ф, к, т, ш, с at the end of a word: хлеб [хлеп], сад [сат], друг [друк]."
+    },
+    {
+      "id": "ru-sounds-hear-f",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "In which of these do you hear the sound [ф]? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "в becomes [ф] at the end of a word and before a voiceless consonant (п, ф, к, т, ш, с …).",
+        "л, м, н, р and й never change their neighbours."
+      ],
+      "options": [
+        { "id": "a", "label": "всё", "correct": true, "feedback": "Yes: в comes before the voiceless с, so it loses its voice: [фсё]." },
+        { "id": "b", "label": "Ивано́в", "correct": true, "feedback": "Yes: в at the end of a word becomes [ф]: [ивано́ф]." },
+        { "id": "c", "label": "в такси́", "correct": true, "feedback": "Yes: в is said together with the next word, and т is voiceless: [фтакси́]." },
+        { "id": "d", "label": "в Москве́", "correct": false, "feedback": "Not yet: м has no voiceless partner and never changes its neighbours, so в stays [в]: [вмаскве́]." },
+        { "id": "e", "label": "вода́", "correct": false, "feedback": "Not yet: в comes before a vowel here, so it keeps its voice: [вада́]." }
+      ],
+      "solution": "**всё, Ивано́в and в такси́.** в is said [ф] at the end of a word and before a voiceless consonant. Before a vowel, or before л, м, н, р, й, it stays [в]."
+    },
+    {
+      "id": "ru-sounds-towns",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "го́род means *town*. Type **towns**. (The stress moves to the end, and the word ends in а.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Keep го́род as it is and add one letter at the end.",
+        "The new last syllable takes the stress: го-ро-да́."
+      ],
+      "answers": [
+        "города́",
+        "города",
+        "gorodá",
+        "goroda"
+      ],
+      "feedback": [
+        { "match": "городы", "message": "Almost: many words make their plural with ы, but this one takes а: города́. Lesson 4 shows these plurals." },
+        { "match": "gorody", "message": "Almost: many words make their plural with ы, but this one takes а: города́. Lesson 4 shows these plurals." },
+        { "match": "гарада", "message": "Almost: that is how it sounds, [гарада́], but the spelling keeps the о's: города́." },
+        { "match": "garada", "message": "Almost: that is how it sounds, [гарада́], but the spelling keeps the о's: города́." }
+      ],
+      "solution": "**города́** (*gorodá*), towns, said [гарада́]. The stress has moved from the first syllable to the last, so both о's are now unstressed and sound like а."
+    },
+    {
+      "id": "ru-sounds-houses",
+      "type": "choice",
+      "prompt": "One of these words means *at home* and the other *houses*. Which one means **houses**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The letters are the same: only the stress differs.",
+        "The plural of дом (house) puts the stress on its ending."
+      ],
+      "options": [
+        { "id": "a", "label": "до́ма", "correct": false, "feedback": "Not yet: with the stress on the first syllable, до́ма means *at home*." },
+        { "id": "b", "label": "дома́", "correct": true, "feedback": "Yes: дома́, with the stress on the ending, is the plural of дом, houses." }
+      ],
+      "solution": "**дома́**, houses. до́ма means *at home*. The same letters, two words: one more reason to learn every word with its stress."
+    },
+    {
+      "id": "ru-sounds-question-rise",
+      "type": "choice",
+      "prompt": "Tom points at a cup and asks Э́то ко́фе? He wants to know whether it is coffee or tea. Where does his voice rise?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The voice rises on the word he is asking about.",
+        "It rises on that word's stressed syllable, then drops at once."
+      ],
+      "options": [
+        { "id": "a", "label": "Sharply on the first syllable of ко́фе, its stressed syllable, then it falls", "correct": true, "feedback": "Yes: he asks about the drink, so the rise is on ко́фе, on its stressed syllable." },
+        { "id": "b", "label": "Gently at the very end, on -фе, as in English", "correct": false, "feedback": "Not yet: a rise at the very end is the English habit. In Russian the rise is on the stressed syllable of ко́фе, its first, and the voice falls after it." },
+        { "id": "c", "label": "On э́то", "correct": false, "feedback": "Almost: a rise on э́то asks \"Is *this* coffee?\", about which cup. Tom asks about the drink, so the rise goes on ко́фе." },
+        { "id": "d", "label": "Nowhere: the voice falls, as in a statement", "correct": false, "feedback": "Not yet: with a falling voice, Э́то ко́фе. is a statement, \"This is coffee.\"" }
+      ],
+      "solution": "**On the first syllable of ко́фе.** A Russian yes/no question uses the words of the statement; the voice rises sharply on the stressed syllable of the word asked about and then drops."
+    },
+    {
+      "id": "ru-sounds-is-this-tea",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Type in Russian: **Is this tea?** Then say it aloud, with the rise on the word for tea.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Russian keeps the words of the statement *This is tea*: no helper verb, no change of order.",
+        "э́то (this is) + чай (tea), and a question mark."
+      ],
+      "answers": [
+        "Э́то чай",
+        "Это чай",
+        "Éto chay",
+        "Eto chay"
+      ],
+      "feedback": [
+        { "match": "Это есть чай", "message": "Almost: Russian leaves out *is* in the present. Just say Э́то чай? with the voice rising on чай." },
+        { "match": "Eto yest' chay", "message": "Almost: Russian leaves out *is* in the present. Just say Э́то чай? with the voice rising on чай." },
+        { "match": "Eto est' chay", "message": "Almost: Russian leaves out *is* in the present. Just say Э́то чай? with the voice rising on чай." }
+      ],
+      "solution": "**Э́то чай?** (*Éto chay?*) The words are those of the statement Э́то чай. Only the voice changes: it rises sharply on чай."
+    },
+    {
+      "id": "ru-sounds-always-hard",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these consonants are **always hard**, whatever letter follows? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Five consonants have only one version: three always hard, two always soft.",
+        "маши́на is said [машы́на]; чай has a soft ч."
+      ],
+      "options": [
+        { "id": "a", "label": "ж", "correct": true, "feedback": "Yes: ж is always hard, so жизнь is said [жызнь]." },
+        { "id": "b", "label": "ч", "correct": false, "feedback": "Not yet: ч is always soft, even before а, as in чай." },
+        { "id": "c", "label": "ш", "correct": true, "feedback": "Yes: ш is always hard, so маши́на is said [машы́на]." },
+        { "id": "d", "label": "щ", "correct": false, "feedback": "Not yet: щ is always soft, as in ещё." },
+        { "id": "e", "label": "ц", "correct": true, "feedback": "Yes: ц is always hard, so цирк is said [цырк]." }
+      ],
+      "solution": "**ж, ш and ц** are always hard; **ч and щ** are always soft. So spelling can write жи, ши, ча and щу: the vowel letter doesn't change how these consonants sound."
+    },
+    {
+      "id": "ru-sounds-repeat-please",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Ask your teacher, in Russian: **Repeat, please.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Repeat* is повтори́те, the polite form.",
+        "*Please* is пожа́луйста, with a comma before it."
+      ],
+      "answers": [
+        "Повтори́те, пожа́луйста",
+        "Повторите, пожалуйста",
+        "Повторите пожалуйста",
+        "Povtoríte, pozháluysta",
+        "Povtoríte pozháluysta",
+        "Povtorite, pozhaluysta",
+        "Povtorite pozhaluysta",
+        "Пожа́луйста, повтори́те",
+        "Пожалуйста, повторите",
+        "Пожалуйста повторите",
+        "Pozháluysta, povtoríte",
+        "Pozháluysta povtoríte",
+        "Pozhaluysta, povtorite",
+        "Pozhaluysta povtorite"
+      ],
+      "feedback": [
+        { "match": "Повтори, пожалуйста", "message": "Almost: повтори́ is what you say to a friend. To a teacher, use the polite повтори́те." },
+        { "match": "Повтори пожалуйста", "message": "Almost: повтори́ is what you say to a friend. To a teacher, use the polite повтори́те." },
+        { "match": "Povtori, pozhaluysta", "message": "Almost: повтори́ is what you say to a friend. To a teacher, use the polite повтори́те." },
+        { "match": "Povtori pozhaluysta", "message": "Almost: повтори́ is what you say to a friend. To a teacher, use the polite повтори́те." },
+        { "match": "Ещё раз", "message": "Almost: ещё раз (once more) works too, but the phrase asked for is Повтори́те, пожа́луйста." },
+        { "match": "Еще раз", "message": "Almost: ещё раз (once more) works too, but the phrase asked for is Повтори́те, пожа́луйста." },
+        { "match": "Yeshchó raz", "message": "Almost: ещё раз (once more) works too, but the phrase asked for is Повтори́те, пожа́луйста." },
+        { "match": "Yeshcho raz", "message": "Almost: ещё раз (once more) works too, but the phrase asked for is Повтори́те, пожа́луйста." },
+        { "match": "Eshcho raz", "message": "Almost: ещё раз (once more) works too, but the phrase asked for is Повтори́те, пожа́луйста." },
+        { "match": "Yeshche raz", "message": "Almost: ещё раз (once more) works too, but the phrase asked for is Повтори́те, пожа́луйста." },
+        { "match": "Eshche raz", "message": "Almost: ещё раз (once more) works too, but the phrase asked for is Повтори́те, пожа́луйста." }
+      ],
+      "solution": "**Повтори́те, пожа́луйста.** (*Povtoríte, pozháluysta.*) In quick speech пожа́луйста often sounds like [пажа́лста]."
+    }
+  ]
+}

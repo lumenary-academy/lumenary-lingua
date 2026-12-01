@@ -1,0 +1,278 @@
+{
+  "lesson": "relative-clauses",
+  "exercises": [
+    {
+      "id": "ru-kotory-book-im-reading",
+      "type": "choice",
+      "prompt": "Choose the form: *Вот кни́га, ___ я сейча́с чита́ю.* (Here is the book I'm reading now.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Gender and number from кни́га: feminine singular.",
+        "Case from its own clause: я чита́ю кни́гу, an object."
+      ],
+      "options": [
+        { "id": "a", "label": "кото́рую", "correct": true, "feedback": "Yes: feminine like кни́га, accusative because it is the object of чита́ю." },
+        { "id": "b", "label": "кото́рая", "correct": false, "feedback": "Not yet: кото́рая is nominative, for a subject. Here я is the subject and the book is the object: кото́рую." },
+        { "id": "c", "label": "кото́рый", "correct": false, "feedback": "Not yet: кни́га is feminine, so кото́рый must be feminine too: кото́рую." },
+        { "id": "d", "label": "что", "correct": false, "feedback": "Not quite: что can replace кото́рый in relaxed speech, but the standard form here is кото́рую." }
+      ],
+      "solution": "**кото́рую.** Кото́рый takes its gender and number from кни́га (feminine singular) and its case from its own clause, where the book is the object of чита́ю: accusative, кото́рую."
+    },
+    {
+      "id": "ru-kotory-friend-in-minsk",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Fill the gap: *Я звоню́ дру́гу, ___ живёт в Ми́нске.* (I'm calling a friend who lives in Minsk.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Don't copy the case of дру́гу: look at the clause.",
+        "In its own clause, the friend is the one who lives: the subject."
+      ],
+      "answers": [
+        "кото́рый",
+        "который"
+      ],
+      "feedback": [
+        { "match": "которому", "message": "Almost: дру́гу is dative because of звоню́, but in its own clause the friend is the subject of живёт: кото́рый." },
+        { "match": "которая", "message": "Almost: друг is masculine: кото́рый." },
+        { "match": "кто", "message": "Not yet: after a noun, use кото́рый. Кто follows тот or a pronoun: тот, кто." }
+      ],
+      "solution": "**кото́рый.** *Я звоню́ дру́гу, кото́рый живёт в Ми́нске.* The case of кото́рый comes from its own clause, where it is the subject of живёт: nominative, masculine like друг."
+    },
+    {
+      "id": "ru-kotory-house-we-live-in",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Fill the gap: *Э́то дом, в ___ мы живём.* (This is the house we live in.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Мы живём в до́ме: в + the prepositional.",
+        "Дом is masculine; the prepositional of кото́рый ends like но́вом."
+      ],
+      "answers": [
+        "кото́ром",
+        "котором"
+      ],
+      "feedback": [
+        { "match": "который", "message": "Almost: after в, for a place, кото́рый takes the prepositional: в кото́ром." },
+        { "match": "которой", "message": "Almost: that is the feminine. Дом is masculine: в кото́ром." }
+      ],
+      "solution": "**кото́ром.** *Э́то дом, в кото́ром мы живём.* The preposition goes in front of кото́рый, and the case is the one в needs for a place: prepositional. English can put *in* at the end; Russian can't."
+    },
+    {
+      "id": "ru-kotory-friend-i-work-with",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Fill the gap with **с** and the right form: *Э́то подру́га, ___ я рабо́таю.* (This is the friend I work with.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Я рабо́таю с подру́гой: с + the instrumental.",
+        "Feminine instrumental: like но́вой."
+      ],
+      "answers": [
+        "с кото́рой",
+        "с которой"
+      ],
+      "feedback": [
+        { "match": "с которым", "message": "Almost: кото́рым is masculine. Подру́га is feminine: с кото́рой." },
+        { "match": "которой", "message": "Almost: the form is right, but don't forget the preposition, in front: с кото́рой." },
+        { "match": "с которая", "message": "Almost: с (with) takes the instrumental: с кото́рой." }
+      ],
+      "solution": "**с кото́рой.** *Э́то подру́га, с кото́рой я рабо́таю.* Feminine from подру́га; instrumental because рабо́тать с takes it. The preposition always comes before кото́рый."
+    },
+    {
+      "id": "ru-kotory-neighbour-i-help",
+      "type": "choice",
+      "prompt": "Choose the form: *Вот сосе́д, ___ я помога́ю.* (Here is the neighbour I help.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "помога́ть takes the dative: помога́ть сосе́ду.",
+        "Masculine dative: like но́вому."
+      ],
+      "options": [
+        { "id": "a", "label": "кото́рому", "correct": true, "feedback": "Yes: помога́ть кому́? takes the dative, so кото́рому." },
+        { "id": "b", "label": "кото́рого", "correct": false, "feedback": "Not yet: кото́рого would be an object in the accusative. Помога́ть takes the dative: кото́рому." },
+        { "id": "c", "label": "кото́рый", "correct": false, "feedback": "Not yet: the neighbour is not the subject here; я is. Помога́ть takes the dative: кото́рому." }
+      ],
+      "solution": "**кото́рому.** *Вот сосе́д, кото́рому я помога́ю.* In English the verb *help* takes a plain object; in Russian, помога́ть takes the dative, and кото́рый follows the verb of its own clause."
+    },
+    {
+      "id": "ru-kotory-people-i-told-you-about",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Fill the gap with **о** and the right form: *Э́то лю́ди, ___ я тебе́ расска́зывал.* (These are the people I told you about.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Расска́зывать о + the prepositional.",
+        "Plural prepositional: like но́вых."
+      ],
+      "answers": [
+        "о кото́рых",
+        "о которых"
+      ],
+      "feedback": [
+        { "match": "о которые", "message": "Almost: after о, the prepositional plural: о кото́рых." },
+        { "match": "о котором", "message": "Almost: лю́ди is plural: о кото́рых." },
+        { "match": "которых", "message": "Almost: put the preposition in front: о кото́рых." }
+      ],
+      "solution": "**о кото́рых.** *Э́то лю́ди, о кото́рых я тебе́ расска́зывал.* Plural from лю́ди, prepositional from расска́зывать о. English leaves *about* at the end; Russian puts о before кото́рых."
+    },
+    {
+      "id": "ru-kotory-everything-you-did",
+      "type": "choice",
+      "prompt": "Choose the word: *Спаси́бо за всё, ___ ты сде́лала.* (Thanks for everything you've done.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "There is no noun to refer to, only всё.",
+        "After всё and то, the relative word for things is что."
+      ],
+      "options": [
+        { "id": "a", "label": "что", "correct": true, "feedback": "Yes: всё, что means everything that." },
+        { "id": "b", "label": "кото́рое", "correct": false, "feedback": "Not yet: кото́рый refers to a noun. After всё or то, use что." },
+        { "id": "c", "label": "кто", "correct": false, "feedback": "Not yet: кто is for people. Everything you've done: всё, что." }
+      ],
+      "solution": "**что.** *Спаси́бо за всё, что ты сде́лала.* With no noun to refer to, Russian uses то, что or всё, что for things, and тот, кто or все, кто for people."
+    },
+    {
+      "id": "ru-kotory-thinking-about-what-you-said",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **I'm thinking about what you said.** (Speak to a friend who is a man.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "ду́мать о + prepositional: о + the prepositional of то.",
+        "Then a comma and что ты сказа́л."
+      ],
+      "answers": [
+        "Я ду́маю о том, что ты сказа́л",
+        "Я думаю о том, что ты сказал",
+        "Я думаю о том что ты сказал",
+        "Ду́маю о том, что ты сказа́л",
+        "Думаю о том, что ты сказал",
+        "Думаю о том что ты сказал"
+      ],
+      "feedback": [
+        { "match": "Я думаю о что ты сказал", "message": "Almost: о can't go straight before что here. Russian needs то in the case о wants: о том, что ты сказа́л." },
+        { "match": "Я думаю о том, что ты сказала", "message": "Almost: your friend is a man: ты сказа́л." },
+        { "match": "Я думаю о том что ты сказала", "message": "Almost: your friend is a man: ты сказа́л." },
+        { "match": "Я думаю, что ты сказал", "message": "Not yet: that means \"I think that you said (it)\". For \"about what you said\": Я ду́маю о том, что ты сказа́л." },
+        { "match": "Я думаю что ты сказал", "message": "Not yet: that means \"I think that you said (it)\". For \"about what you said\": Я ду́маю о том, что ты сказа́л." }
+      ],
+      "solution": "**Я ду́маю о том, что ты сказа́л.** Ду́мать о takes the prepositional, so то becomes о том; что is the object in its own clause (ты сказа́л что). Each part takes the case its own verb needs."
+    },
+    {
+      "id": "ru-kotory-whose-keys",
+      "type": "choice",
+      "prompt": "Choose the right form: *___ э́то ключи́?* (Whose keys are these?)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "чей agrees with the thing owned.",
+        "ключи́ is plural."
+      ],
+      "options": [
+        { "id": "a", "label": "Чьи", "correct": true, "feedback": "Yes: plural, like ключи́." },
+        { "id": "b", "label": "Чей", "correct": false, "feedback": "Not yet: чей is masculine singular (Чей э́то ключ?). For keys: Чьи." },
+        { "id": "c", "label": "Чья", "correct": false, "feedback": "Not yet: чья is feminine singular (Чья э́то су́мка?). For keys: Чьи." },
+        { "id": "d", "label": "Чьё", "correct": false, "feedback": "Not yet: чьё is neuter (Чьё э́то пальто́?). For keys: Чьи." }
+      ],
+      "solution": "**Чьи э́то ключи́?** Чей agrees in gender and number with what is owned: чей телефо́н, чья су́мка, чьё пальто́, чьи ключи́."
+    },
+    {
+      "id": "ru-kotory-whose-bag",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What does this mean in English? **Чья э́то су́мка?**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Чья is a feminine form of чей.",
+        "су́мка is a bag."
+      ],
+      "answers": [
+        "Whose bag is this",
+        "Whose bag is it",
+        "Whose is this bag",
+        "Whose bag is that",
+        "Whose is that bag"
+      ],
+      "feedback": [
+        { "match": "Which bag is this", "message": "Almost: \"which\" is како́й or кото́рый. Чья asks about the owner: Whose bag is this?" }
+      ],
+      "solution": "**Whose bag is this?** Чья is feminine because су́мка is, whoever the owner is."
+    },
+    {
+      "id": "ru-kotory-town-where-born",
+      "type": "choice",
+      "prompt": "Choose the word: *Каза́нь — го́род, ___ я родила́сь.* (Kazan is the town where I was born.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Being born happens in a place: где?",
+        "куда́ is for going to, отку́да for coming from."
+      ],
+      "options": [
+        { "id": "a", "label": "где", "correct": true, "feedback": "Yes: где for a place where something happens. В кото́ром would also be correct." },
+        { "id": "b", "label": "куда́", "correct": false, "feedback": "Not yet: куда́ is for movement towards a place: го́род, куда́ мы е́дем." },
+        { "id": "c", "label": "отку́да", "correct": false, "feedback": "Not yet: отку́да is for coming from: го́род, отку́да она́ прие́хала." },
+        { "id": "d", "label": "кото́рый", "correct": false, "feedback": "Almost: with кото́рый you need the preposition and the prepositional case: в кото́ром." }
+      ],
+      "solution": "**где.** *Каза́нь — го́род, где я родила́сь.* Где, куда́ and отку́да work as relatives for places, chosen just as in questions; го́род, в кото́ром я родила́сь says the same."
+    },
+    {
+      "id": "ru-kotory-writer-whose-books",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian with **кото́рый**: **the writer whose books I love**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "For \"whose\", put the genitive of кото́рый after the noun it owns.",
+        "писа́тель is masculine: кото́рого. The order is: noun owned, then кото́рого."
+      ],
+      "answers": [
+        "писа́тель, кни́ги кото́рого я люблю́",
+        "писатель, книги которого я люблю",
+        "писатель книги которого я люблю"
+      ],
+      "feedback": [
+        { "match": "писатель, которого книги я люблю", "message": "Almost: кото́рого goes after the noun it owns: кни́ги кото́рого." },
+        { "match": "писатель которого книги я люблю", "message": "Almost: кото́рого goes after the noun it owns: кни́ги кото́рого." },
+        { "match": "писатель, чьи книги я люблю", "message": "That is correct Russian too, a little bookish. The prompt asks for кото́рый: писа́тель, кни́ги кото́рого я люблю́." },
+        { "match": "писатель чьи книги я люблю", "message": "That is correct Russian too, a little bookish. The prompt asks for кото́рый: писа́тель, кни́ги кото́рого я люблю́." },
+        { "match": "писатель, книги которых я люблю", "message": "Almost: кото́рых would refer to several owners. One writer: кни́ги кото́рого." },
+        { "match": "писатель книги которых я люблю", "message": "Almost: кото́рых would refer to several owners. One writer: кни́ги кото́рого." },
+        { "match": "писатель, книги который я люблю", "message": "Almost: \"whose\" needs the genitive: кни́ги кото́рого." },
+        { "match": "писатель книги который я люблю", "message": "Almost: \"whose\" needs the genitive: кни́ги кото́рого." },
+        { "match": "писател, книги которого я люблю", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "писател книги которого я люблю", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**писа́тель, кни́ги кото́рого я люблю́.** For \"whose\", the genitive кото́рого (m., n.), кото́рой (f.) or кото́рых (pl.) follows the noun it owns, and it never changes with that noun's case."
+    },
+    {
+      "id": "ru-kotory-commas",
+      "type": "choice",
+      "prompt": "Which sentence is punctuated correctly? (The student who is sitting by the window has come from Almaty.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A relative clause always starts with a comma.",
+        "If the sentence goes on after it, the clause closes with a comma too."
+      ],
+      "options": [
+        { "id": "a", "label": "Студе́нт, кото́рый сиди́т у окна́, прие́хал из Алматы́.", "correct": true, "feedback": "Yes: the clause is closed off by a comma on each side." },
+        { "id": "b", "label": "Студе́нт кото́рый сиди́т у окна́ прие́хал из Алматы́.", "correct": false, "feedback": "Not yet: Russian always puts commas around a relative clause, even where English wouldn't." },
+        { "id": "c", "label": "Студе́нт, кото́рый сиди́т у окна́ прие́хал из Алматы́.", "correct": false, "feedback": "Almost: the clause also needs a comma where it ends, before прие́хал." }
+      ],
+      "solution": "**Студе́нт, кото́рый сиди́т у окна́, прие́хал из Алматы́.** A relative clause has a comma before it, and another after it if the sentence goes on. Russian makes no distinction like the English \"that\" without commas and \", which\" with them."
+    }
+  ]
+}

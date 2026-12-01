@@ -1,0 +1,340 @@
+{
+  "lesson": "who-you-are",
+  "exercises": [
+    {
+      "id": "ru-who-i-am-a-student",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Tom says in Russian: **I am a student.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Russian has no word for *am* in the present, and no *a*.",
+        "Tom is a man: студе́нт."
+      ],
+      "answers": [
+        "Я студе́нт",
+        "Я студент",
+        "Ya studént",
+        "Ya student"
+      ],
+      "feedback": [
+        { "match": "Я есть студент", "message": "Almost: in the present Russian leaves out *am*. Just put the two words side by side: Я студе́нт." },
+        { "match": "Ya yest' student", "message": "Almost: in the present Russian leaves out *am*. Just put the two words side by side: Я студе́нт." },
+        { "match": "Ya est' student", "message": "Almost: in the present Russian leaves out *am*. Just put the two words side by side: Я студе́нт." },
+        { "match": "Я студентка", "message": "Almost: студе́нтка is a woman student. Tom is a man, so he says Я студе́нт." },
+        { "match": "Ya studentka", "message": "Almost: студе́нтка is a woman student. Tom is a man, so he says Я студе́нт." }
+      ],
+      "solution": "**Я студе́нт.** Two words: *I student*. Russian has no *am*, *is* or *are* in the present and no articles."
+    },
+    {
+      "id": "ru-who-my-name-is-anna",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Anna introduces herself: **My name is Anna.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Russian says *they call me*, not *my name is*.",
+        "Меня́ зову́т … and the name."
+      ],
+      "answers": [
+        "Меня́ зову́т А́нна",
+        "Меня зовут Анна",
+        "Menyá zovút Ánna",
+        "Menya zovut Anna",
+        "Я А́нна",
+        "Я Анна",
+        "Ya Ánna",
+        "Ya Anna"
+      ],
+      "feedback": [
+        { "match": "Моё имя Анна", "message": "Almost: that is understood, but it sounds stiff. Russian speakers say Меня́ зову́т А́нна." },
+        { "match": "Мое имя Анна", "message": "Almost: that is understood, but it sounds stiff. Russian speakers say Меня́ зову́т А́нна." },
+        { "match": "Moyó imya Anna", "message": "Almost: that is understood, but it sounds stiff. Russian speakers say Меня́ зову́т А́нна." },
+        { "match": "Moyo imya Anna", "message": "Almost: that is understood, but it sounds stiff. Russian speakers say Меня́ зову́т А́нна." },
+        { "match": "Moye imya Anna", "message": "Almost: that is understood, but it sounds stiff. Russian speakers say Меня́ зову́т А́нна." },
+        { "match": "Moe imya Anna", "message": "Almost: that is understood, but it sounds stiff. Russian speakers say Меня́ зову́т А́нна." },
+        { "match": "Меня зовут Анну", "message": "Almost: the name itself doesn't change here: Меня́ зову́т А́нна." },
+        { "match": "Menya zovut Annu", "message": "Almost: the name itself doesn't change here: Меня́ зову́т А́нна." },
+        { "match": "Я зовут Анна", "message": "Almost: the phrase starts with меня́, *me*: Меня́ зову́т А́нна, literally *me they-call Anna*." },
+        { "match": "Ya zovut Anna", "message": "Almost: the phrase starts with меня́, *me*: Меня́ зову́т А́нна, literally *me they-call Anna*." }
+      ],
+      "solution": "**Меня́ зову́т А́нна.** Literally *me they-call Anna*. A short Я А́нна is fine too."
+    },
+    {
+      "id": "ru-who-ask-name-politely",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Ask a new colleague at work, politely: **What is your name?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A new colleague gets вы.",
+        "Как … зову́т? with the вы form, вас."
+      ],
+      "answers": [
+        "Как вас зову́т",
+        "Как вас зовут",
+        "Kak vas zovút",
+        "Kak vas zovut"
+      ],
+      "feedback": [
+        { "match": "Как тебя зовут", "message": "Almost: тебя́ is for a friend or a child. To a new colleague, use вас: Как вас зову́т?" },
+        { "match": "Kak tebya zovut", "message": "Almost: тебя́ is for a friend or a child. To a new colleague, use вас: Как вас зову́т?" },
+        { "match": "Как вы зовут", "message": "Almost: the phrase uses вас, another form of вы: Как вас зову́т?" },
+        { "match": "Kak vy zovut", "message": "Almost: the phrase uses вас, another form of вы: Как вас зову́т?" },
+        { "match": "Как ваше имя", "message": "Almost: that is understood, but the everyday question is Как вас зову́т?" },
+        { "match": "Kak vashe imya", "message": "Almost: that is understood, but the everyday question is Как вас зову́т?" }
+      ],
+      "solution": "**Как вас зову́т?** To someone you have just met at work, use вы. Its form in this phrase is вас, as in Меня́ зову́т, *they call me*."
+    },
+    {
+      "id": "ru-who-whom-ty",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "To whom do you say **ты**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ты is for one person you are close to, or a child.",
+        "To several people at once, there is only вы."
+      ],
+      "options": [
+        { "id": "a", "label": "Your younger brother", "correct": true, "feedback": "Yes: family members get ты." },
+        { "id": "b", "label": "A child you meet in the park", "correct": true, "feedback": "Yes: adults say ты to children." },
+        { "id": "c", "label": "A shop assistant", "correct": false, "feedback": "Not yet: a stranger gets вы." },
+        { "id": "d", "label": "Your classmate", "correct": true, "feedback": "Yes: classmates usually say ты to each other." },
+        { "id": "e", "label": "Your friend's grandmother", "correct": false, "feedback": "Not yet: an older person you don't know well gets вы, with her name and patronymic." },
+        { "id": "f", "label": "Two of your friends, together", "correct": false, "feedback": "Not yet: to more than one person, the only *you* is вы. It isn't polite here, just plural." }
+      ],
+      "solution": "**Your brother, a child and your classmate.** ты is for one person you are close to; вы is for one stranger, an older or senior person, and for any group."
+    },
+    {
+      "id": "ru-who-two-children",
+      "type": "choice",
+      "prompt": "You want to know the names of two children playing together. What do you ask them?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "You are speaking to two people at once.",
+        "With more than one person, вы is simply plural."
+      ],
+      "options": [
+        { "id": "a", "label": "Как вас зову́т?", "correct": true, "feedback": "Yes: to two children at once, вы is the plural *you*, so вас." },
+        { "id": "b", "label": "Как тебя́ зову́т?", "correct": false, "feedback": "Almost: that is right for one child. For two at once, you need the plural: Как вас зову́т?" },
+        { "id": "c", "label": "Как его́ зову́т?", "correct": false, "feedback": "Not yet: that asks about a third person, *what's his name?*" },
+        { "id": "d", "label": "Как они́ зову́т?", "correct": false, "feedback": "Not yet: the phrase asks about *you*, and uses the form вас: Как вас зову́т?" }
+      ],
+      "solution": "**Как вас зову́т?** вы is the polite *you* for one person, and also the only *you* for more than one. With two children it is not polite, just plural."
+    },
+    {
+      "id": "ru-who-teacher-patronymic",
+      "type": "choice",
+      "prompt": "Your teacher's first name is А́нна, and her father's name is Серге́й. How do you address her?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Use her first name and her patronymic.",
+        "A daughter's patronymic ends like Петро́вна or Ива́новна, a son's like Петро́вич."
+      ],
+      "options": [
+        { "id": "a", "label": "А́нна Серге́евна", "correct": true, "feedback": "Yes: first name and patronymic, the polite way to address a teacher." },
+        { "id": "b", "label": "А́нна Серге́евич", "correct": false, "feedback": "Almost: Серге́евич is a son of Серге́й. A daughter is Серге́евна." },
+        { "id": "c", "label": "А́ня", "correct": false, "feedback": "Not yet: А́ня is the short form, for friends and family. To a teacher, say А́нна Серге́евна." },
+        { "id": "d", "label": "госпожа́ А́нна", "correct": false, "feedback": "Not yet: госпожа́ belongs to official letters. In class, say А́нна Серге́евна." }
+      ],
+      "solution": "**А́нна Серге́евна.** From Серге́й, a son is Серге́евич and a daughter Серге́евна. First name and patronymic, with вы, is how students address a teacher."
+    },
+    {
+      "id": "ru-who-ivan-petrovich",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Ivan's father is called Пётр. Type Ivan's first name and patronymic.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A son's patronymic ends like Ива́нович or Серге́евич; a daughter's like Ива́новна.",
+        "Пётр gives Петро́в-: the ё becomes е, and the stress moves."
+      ],
+      "answers": [
+        "Ива́н Петро́вич",
+        "Иван Петрович",
+        "Iván Petróvich",
+        "Ivan Petrovich"
+      ],
+      "feedback": [
+        { "match": "Иван Петровна", "message": "Almost: Петро́вна is a daughter of Пётр. Ivan is a son: Петро́вич." },
+        { "match": "Ivan Petrovna", "message": "Almost: Петро́вна is a daughter of Пётр. Ivan is a son: Петро́вич." },
+        { "match": "Иван Пётрович", "message": "Almost: the stress moves to the ending, so the ё becomes е: Петро́вич." },
+        { "match": "Ivan Pyótrovich", "message": "Almost: the stress moves to the ending, so the ё becomes е: Петро́вич." },
+        { "match": "Ivan Pyotrovich", "message": "Almost: the stress moves to the ending, so the ё becomes е: Петро́вич." },
+        { "match": "Иван Петров", "message": "Almost: Петро́в is a surname. The patronymic of a son of Пётр is Петро́вич." },
+        { "match": "Ivan Petrov", "message": "Almost: Петро́в is a surname. The patronymic of a son of Пётр is Петро́вич." }
+      ],
+      "solution": "**Ива́н Петро́вич.** A patronymic is the father's name with an ending for a son or a daughter: Ива́н → Ива́нович, Ива́новна; Пётр → Петро́вич, Петро́вна, where the stress moves and ё becomes е."
+    },
+    {
+      "id": "ru-who-not-a-doctor",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Someone asks you Вы врач? Answer: **No, I'm not a doctor.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*No* answers the question; *not* goes before the word it denies.",
+        "нет …, я не …"
+      ],
+      "answers": [
+        "Нет, я не врач",
+        "Нет я не врач",
+        "Net, ya ne vrach",
+        "Net ya ne vrach",
+        "Нет, не врач",
+        "Нет не врач",
+        "Net, ne vrach",
+        "Net ne vrach"
+      ],
+      "feedback": [
+        { "match": "Нет, я нет врач", "message": "Almost: нет is the answer *no*. Inside the sentence, *not* is не: Нет, я не врач." },
+        { "match": "Нет я нет врач", "message": "Almost: нет is the answer *no*. Inside the sentence, *not* is не: Нет, я не врач." },
+        { "match": "Net, ya net vrach", "message": "Almost: нет is the answer *no*. Inside the sentence, *not* is не: Нет, я не врач." },
+        { "match": "Net ya net vrach", "message": "Almost: нет is the answer *no*. Inside the sentence, *not* is не: Нет, я не врач." },
+        { "match": "Не, я не врач", "message": "Almost: *no* as an answer is нет: Нет, я не врач." },
+        { "match": "Не я не врач", "message": "Almost: *no* as an answer is нет: Нет, я не врач." },
+        { "match": "Ne, ya ne vrach", "message": "Almost: *no* as an answer is нет: Нет, я не врач." },
+        { "match": "Ne ya ne vrach", "message": "Almost: *no* as an answer is нет: Нет, я не врач." },
+        { "match": "Нет, я есть не врач", "message": "Almost: no *am* in the present: Нет, я не врач." },
+        { "match": "Нет я есть не врач", "message": "Almost: no *am* in the present: Нет, я не врач." },
+        { "match": "Net, ya yest' ne vrach", "message": "Almost: no *am* in the present: Нет, я не врач." },
+        { "match": "Net ya yest' ne vrach", "message": "Almost: no *am* in the present: Нет, я не врач." },
+        { "match": "Net, ya est' ne vrach", "message": "Almost: no *am* in the present: Нет, я не врач." },
+        { "match": "Net ya est' ne vrach", "message": "Almost: no *am* in the present: Нет, я не врач." }
+      ],
+      "solution": "**Нет, я не врач.** нет answers the question; не stands right before the word it denies. It leans on that word: [нивра́ч]."
+    },
+    {
+      "id": "ru-who-pronoun-they",
+      "type": "choice",
+      "prompt": "You are talking about Leyla and Tom together. Which pronoun replaces them?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Two people you are talking about, not to.",
+        "English *they*."
+      ],
+      "options": [
+        { "id": "a", "label": "они́", "correct": true, "feedback": "Yes: они́ is *they*." },
+        { "id": "b", "label": "мы", "correct": false, "feedback": "Not yet: мы is *we*, a group that includes you." },
+        { "id": "c", "label": "вы", "correct": false, "feedback": "Not yet: вы is *you*, the people you are talking to." },
+        { "id": "d", "label": "она́", "correct": false, "feedback": "Almost: она́ replaces Leyla alone. For both of them, они́." }
+      ],
+      "solution": "**они́**, *they*. The pronouns are я, ты, он, она́, оно́, мы, вы, они́."
+    },
+    {
+      "id": "ru-who-from-toronto",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Say in Russian: **I'm from Toronto.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*From* a city is из.",
+        "Foreign names ending in -о, like Торо́нто, never change."
+      ],
+      "answers": [
+        "Я из Торо́нто",
+        "Я из Торонто",
+        "Ya iz Torónto",
+        "Ya iz Toronto"
+      ],
+      "feedback": [
+        { "match": "Я от Торонто", "message": "Almost: *from* a city or a country is из: Я из Торо́нто." },
+        { "match": "Ya ot Toronto", "message": "Almost: *from* a city or a country is из: Я из Торо́нто." },
+        { "match": "Я есть из Торонто", "message": "Almost: no *am* in the present: Я из Торо́нто." },
+        { "match": "Ya yest' iz Toronto", "message": "Almost: no *am* in the present: Я из Торо́нто." },
+        { "match": "Ya est' iz Toronto", "message": "Almost: no *am* in the present: Я из Торо́нто." },
+        { "match": "Я из Торонта", "message": "Almost: Торо́нто ends in -о, like many foreign names, and never changes: Я из Торо́нто." },
+        { "match": "Ya iz Toronta", "message": "Almost: Торо́нто ends in -о, like many foreign names, and never changes: Я из Торо́нто." }
+      ],
+      "solution": "**Я из Торо́нто.** Most names change their ending after из (Москва́ → из Москвы́), but foreign names in -о never do."
+    },
+    {
+      "id": "ru-who-speak-a-little",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **I speak a little Russian.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Я говорю́ … (I speak …) and немно́го (a little).",
+        "For a language, use the word with по- and a hyphen."
+      ],
+      "answers": [
+        "Я немно́го говорю́ по-ру́сски",
+        "Я немного говорю по-русски",
+        "Ya nemnógo govoryú po-rússki",
+        "Ya nemnogo govoryu po-russki",
+        "Я говорю́ немно́го по-ру́сски",
+        "Я говорю немного по-русски",
+        "Ya govoryú nemnógo po-rússki",
+        "Ya govoryu nemnogo po-russki",
+        "Я говорю́ по-ру́сски немно́го",
+        "Я говорю по-русски немного",
+        "Ya govoryú po-rússki nemnógo",
+        "Ya govoryu po-russki nemnogo",
+        "Немно́го говорю́ по-ру́сски",
+        "Немного говорю по-русски",
+        "Nemnógo govoryú po-rússki",
+        "Nemnogo govoryu po-russki"
+      ],
+      "feedback": [
+        { "match": "Я немного говорю русский", "message": "Almost: after говорю́, a language is said with по- and a hyphen: по-ру́сски." },
+        { "match": "Ya nemnogo govoryu russkiy", "message": "Almost: after говорю́, a language is said with по- and a hyphen: по-ру́сски." },
+        { "match": "Я немного говорю по русски", "message": "Almost: по-ру́сски is written with a hyphen." },
+        { "match": "Ya nemnogo govoryu po russki", "message": "Almost: по-ру́сски is written with a hyphen." }
+      ],
+      "solution": "**Я немно́го говорю́ по-ру́сски.** немно́го (a little) usually comes before the verb. Languages: по-ру́сски, по-англи́йски."
+    },
+    {
+      "id": "ru-who-this-is-ivan",
+      "type": "choice",
+      "prompt": "Which sentence means **This is Ivan. He's an engineer.**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "No *is* in the present.",
+        "Ivan is a man: which pronoun?"
+      ],
+      "options": [
+        { "id": "a", "label": "Э́то Ива́н. Он инжене́р.", "correct": true, "feedback": "Yes: э́то for *this is*, он for Ivan, and no verb." },
+        { "id": "b", "label": "Э́то есть Ива́н. Он есть инжене́р.", "correct": false, "feedback": "Not yet: Russian leaves out *is* in the present. Drop есть." },
+        { "id": "c", "label": "Э́то Ива́н. Она́ инжене́р.", "correct": false, "feedback": "Almost: она́ is *she*. For Ivan, он." },
+        { "id": "d", "label": "Э́то Ива́н. Он не инжене́р.", "correct": false, "feedback": "Not yet: не makes it *He isn't an engineer*." }
+      ],
+      "solution": "**Э́то Ива́н. Он инжене́р.** э́то means *this is* and never changes; *he is an engineer* is simply *he engineer*. In writing, two nouns take a dash: Ива́н — инжене́р."
+    },
+    {
+      "id": "ru-who-nice-to-meet-you",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What does **О́чень прия́тно!** mean, said after you hear someone's name?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You say it when you meet someone for the first time.",
+        "Literally, *very pleasant*."
+      ],
+      "answers": [
+        "Nice to meet you",
+        "Pleased to meet you",
+        "Glad to meet you",
+        "Very nice to meet you",
+        "It's nice to meet you",
+        "Very pleasant",
+        "Nice to meet you too"
+      ],
+      "solution": "**Nice to meet you.** Literally *very pleasant*. The other person may say it too, or answer Мне то́же (likewise)."
+    }
+  ]
+}

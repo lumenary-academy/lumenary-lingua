@@ -1,0 +1,297 @@
+{
+  "lesson": "translation-pitfalls",
+  "exercises": [
+    {
+      "id": "ru-trans-magazin-shop",
+      "type": "choice",
+      "prompt": "What does «По дороге домой я зайду в магазин» mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "«Магазин» is one of the oldest false friends.",
+        "«Зайти» is to drop in somewhere on the way."
+      ],
+      "options": [
+        { "id": "a", "label": "On my way home I'll drop into the shop.", "correct": true, "feedback": "Yes: «магазин» is a shop, and «зайду» is the perfective future of «зайти», to drop in." },
+        { "id": "b", "label": "On my way home I'll look at a magazine.", "correct": false, "feedback": "Not yet: that is the false friend. A magazine is «журнал»; «магазин» is a shop." },
+        { "id": "c", "label": "On my way home I'll go to the warehouse.", "correct": false, "feedback": "Not yet: a warehouse is «склад». «Магазин» is a shop where you buy things." }
+      ],
+      "solution": "**On my way home I'll drop into the shop.** «Магазин» = shop, store; a magazine is «журнал»."
+    },
+    {
+      "id": "ru-trans-familiya-meaning",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What does «фамилия» mean? Answer in English with one word or a short phrase.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Not a family: that is «семья».",
+        "On a form, it comes before «имя» and «отчество»."
+      ],
+      "answers": [
+        "surname",
+        "a surname",
+        "the surname",
+        "last name",
+        "a last name",
+        "family name",
+        "a family name"
+      ],
+      "feedback": [
+        { "match": "family", "message": "Not yet: that is the false friend. A family is «семья»; «фамилия» is a surname." },
+        { "match": "first name", "message": "Not yet: a first name is «имя». «Фамилия» is the surname." }
+      ],
+      "solution": "**Surname** (last name, family name). A form asks for «фамилия, имя, отчество»: surname, first name, patronymic. A family is «семья»."
+    },
+    {
+      "id": "ru-trans-neat-sister",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate: **My sister is very neat.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Here the word that looks like \"accurate\" is exactly the right one.",
+        "No verb \"is\" in the present, and the adjective agrees with «сестра»."
+      ],
+      "answers": [
+        "Моя сестра очень аккуратная",
+        "Сестра у меня очень аккуратная",
+        "Моя сестра очень аккуратна",
+        "У меня очень аккуратная сестра"
+      ],
+      "feedback": [
+        { "match": "Моя сестра очень точная", "message": "Almost: «точный» is accurate, precise. Neat and tidy is «аккуратный»: «Моя сестра очень аккуратная»." },
+        { "match": "Моя сестра очень аккуратный", "message": "Almost: the adjective agrees with «сестра», which is feminine: «аккуратная»." },
+        { "match": "Моя сестра есть очень аккуратная", "message": "Almost: Russian leaves out \"is\" in the present: «Моя сестра очень аккуратная»." },
+        { "match": "Моя сестра очен аккуратная", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Сестра у меня очен аккуратная", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Моя сестра очен аккуратна", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "У меня очен аккуратная сестра", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Моя сестра очень аккуратная.** «Аккуратный» means neat, tidy, careful; \"accurate\" is «точный». The short form «аккуратна» is also correct and a little more bookish."
+    },
+    {
+      "id": "ru-trans-decade",
+      "type": "choice",
+      "prompt": "How do you say **a decade** (ten years) in careful Russian?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "One of the words looks right and means ten days.",
+        "Ten years: «десять лет» in one word."
+      ],
+      "options": [
+        { "id": "a", "label": "десятилетие", "correct": true, "feedback": "Yes: «десятилетие» is ten years." },
+        { "id": "b", "label": "декада", "correct": false, "feedback": "Not yet: in standard Russian «декада» is ten days, and careful editors correct it when it means ten years." },
+        { "id": "c", "label": "десяток", "correct": false, "feedback": "Not yet: «десяток» is a group of ten things («десяток яиц», ten eggs), not a period of time." }
+      ],
+      "solution": "**десятилетие.** «Декада» is ten days; «десяток» is a set of ten; ten years is «десятилетие»."
+    },
+    {
+      "id": "ru-trans-three-years-kazan",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate: **I have been living in Kazan for three years** (and still do).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You still live there, so Russian uses the present tense.",
+        "No preposition is needed for \"for three years\"; «уже» is a natural addition."
+      ],
+      "answers": [
+        "Я живу в Казани три года",
+        "Я живу в Казани уже три года",
+        "Я уже три года живу в Казани",
+        "Я три года живу в Казани",
+        "Уже три года я живу в Казани",
+        "Я живу в Казани уже 3 года",
+        "Я живу в Казани 3 года"
+      ],
+      "feedback": [
+        { "match": "Я жил в Казани три года", "message": "Almost: the past means you no longer live there. For something still true, Russian uses the present: «Я живу в Казани три года»." },
+        { "match": "Я жила в Казани три года", "message": "Almost: the past means you no longer live there. For something still true, Russian uses the present: «Я живу в Казани три года»." },
+        { "match": "Я живу в Казани для трёх лет", "message": "Not yet: «для» means \"for the benefit of\". A length of time needs no preposition: «три года»." },
+        { "match": "Я живу в Казани для трех лет", "message": "Not yet: «для» means \"for the benefit of\". A length of time needs no preposition: «три года»." },
+        { "match": "Я живу в Казань три года", "message": "Almost: \"in\" a place takes the prepositional: «в Казани»." }
+      ],
+      "solution": "**Я живу в Казани (уже) три года.** The English present perfect for a state that is still going on becomes the Russian present. «Три года» is in the accusative of duration, with no preposition."
+    },
+    {
+      "id": "ru-trans-he-said-tired",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate: **He said he was tired.** (His words were «Я устал».)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Russian keeps the tense of the speaker's own words.",
+        "His words: «Я устал». So: «Он сказал, что …»"
+      ],
+      "answers": [
+        "Он сказал, что устал",
+        "Он сказал что устал",
+        "Он сказал, что он устал",
+        "Он сказал что он устал"
+      ],
+      "feedback": [
+        { "match": "Он сказал, что был усталым", "message": "Almost: Russian does not shift the tense back. His words were «Я устал», so: «Он сказал, что устал»." },
+        { "match": "Он сказал что был усталым", "message": "Almost: Russian does not shift the tense back. His words were «Я устал», so: «Он сказал, что устал»." },
+        { "match": "Он сказал, что он был усталый", "message": "Almost: Russian does not shift the tense back. His words were «Я устал», so: «Он сказал, что устал»." },
+        { "match": "Он сказал что он был усталый", "message": "Almost: Russian does not shift the tense back. His words were «Я устал», so: «Он сказал, что устал»." },
+        { "match": "Он сказал, что устаёт", "message": "Almost: «устаёт» means he gets tired (regularly). His words were «Я устал», a perfective with its result now: «Он сказал, что устал»." },
+        { "match": "Он сказал что устаёт", "message": "Almost: «устаёт» means he gets tired (regularly). His words were «Я устал», a perfective with its result now: «Он сказал, что устал»." },
+        { "match": "Он сказал, что устает", "message": "Almost: «устаёт» means he gets tired (regularly). His words were «Я устал», a perfective with its result now: «Он сказал, что устал»." },
+        { "match": "Он сказал что устает", "message": "Almost: «устаёт» means he gets tired (regularly). His words were «Я устал», a perfective with its result now: «Он сказал, что устал»." },
+        { "match": "Он говорил, что устал", "message": "That is possible, but «говорил» suggests he said it more than once or at length. For one remark, «сказал»: «Он сказал, что устал»." },
+        { "match": "Он говорил что устал", "message": "That is possible, but «говорил» suggests he said it more than once or at length. For one remark, «сказал»: «Он сказал, что устал»." }
+      ],
+      "solution": "**Он сказал, что устал.** Reported speech keeps the form of the original words, «Я устал» (a perfective past whose result is now: I'm tired). English shifts it to \"was tired\"; Russian does not."
+    },
+    {
+      "id": "ru-trans-quote-comma",
+      "type": "choice",
+      "prompt": "Which sentence is punctuated the Russian way?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In Russian, the comma does not go inside the quotation marks.",
+        "After the comma comes a dash, then the author's words."
+      ],
+      "options": [
+        { "id": "a", "label": "«Я устал», — сказал он.", "correct": true, "feedback": "Yes: the quotation, the closing marks, a comma, a dash, then the author's words." },
+        { "id": "b", "label": "«Я устал,» — сказал он.", "correct": false, "feedback": "Almost: that is the English habit. In Russian the comma comes after the closing «»." },
+        { "id": "c", "label": "«Я устал», сказал он.", "correct": false, "feedback": "Almost: Russian needs a dash before the author's words: «Я устал», — сказал он." },
+        { "id": "d", "label": "\"Я устал,\" сказал он.", "correct": false, "feedback": "Not yet: this is English punctuation with Russian words. Russian uses «ёлочки», puts the comma outside and adds a dash." }
+      ],
+      "solution": "**«Я устал», — сказал он.** Russian: quotation, «», comma, dash. A question or exclamation mark stays inside and takes no comma: «Ты устал?» — спросила она."
+    },
+    {
+      "id": "ru-trans-a-woman-came-in",
+      "type": "choice",
+      "prompt": "Translate **A woman came into the room** (she is new to the story).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "New information goes at the end of a Russian sentence.",
+        "Who came in is the news here."
+      ],
+      "options": [
+        { "id": "a", "label": "В комнату вошла женщина.", "correct": true, "feedback": "Yes: the new person comes last, which is how Russian says \"a woman\"." },
+        { "id": "b", "label": "Женщина вошла в комнату.", "correct": false, "feedback": "Almost: with the woman first, she is already known: \"The woman came into the room.\"" },
+        { "id": "c", "label": "Эта женщина вошла в комнату.", "correct": false, "feedback": "Not yet: «эта» points back to a woman already mentioned: \"That woman came into the room.\"" }
+      ],
+      "solution": "**В комнату вошла женщина.** Russian puts known information first and new information last, so word order does the work of the English articles."
+    },
+    {
+      "id": "ru-trans-i-have-a-car",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate: **I have a car.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Possession of a thing: «у» + the genitive of the owner.",
+        "Here the existence of the car is the point, so keep «есть»."
+      ],
+      "answers": [
+        "У меня есть машина",
+        "У меня есть автомобиль"
+      ],
+      "feedback": [
+        { "match": "Я имею машину", "message": "Almost: grammatical, but it sounds translated. For owning things, Russian says «У меня есть машина»." },
+        { "match": "У меня машина", "message": "Almost: without «есть» the sentence answers a different question (what kind of car, or how I'll get there). To say you own one, keep «есть»: «У меня есть машина»." },
+        { "match": "У меня есть машину", "message": "Almost: the car is the subject of «есть», so it stays in the nominative: «машина»." },
+        { "match": "У меня ест машина", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "У меня ест автомобил", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**У меня есть машина.** «У» + genitive + «есть» + nominative is how Russian owns things. «Иметь» belongs with abstract nouns («иметь право») or to business style."
+    },
+    {
+      "id": "ru-trans-imet-natural",
+      "type": "choice",
+      "prompt": "In which sentence is «иметь» the natural choice?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«Иметь» likes abstract nouns.",
+        "Concrete things and family members go with «у меня есть»."
+      ],
+      "options": [
+        { "id": "a", "label": "Это не имеет значения.", "correct": true, "feedback": "Yes: «иметь значение» (to matter) is a fixed phrase with an abstract noun." },
+        { "id": "b", "label": "Я имею двух сестёр.", "correct": false, "feedback": "Not yet: grammatical, but for family Russian says «У меня две сестры»." },
+        { "id": "c", "label": "Он имеет температуру.", "correct": false, "feedback": "Not yet: a passing state is «У него температура», with no verb at all." },
+        { "id": "d", "label": "Мы имеем дачу у озера.", "correct": false, "feedback": "Not yet: it sounds like a legal document. In normal speech: «У нас (есть) дача у озера»." }
+      ],
+      "solution": "**Это не имеет значения.** «Иметь» goes with abstract nouns: «иметь значение, иметь право, иметь в виду, иметь дело с». For people and things, «у меня есть»."
+    },
+    {
+      "id": "ru-trans-wrote-to-sarah-smith",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate: **I wrote to Sarah Smith.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"To\" someone: the dative, with no preposition.",
+        "Сара declines like any noun in -а; a woman's surname that ends in a consonant does not decline."
+      ],
+      "answers": [
+        "Я написала Саре Смит",
+        "Я написал Саре Смит",
+        "Я написала письмо Саре Смит",
+        "Я написал письмо Саре Смит",
+        "Я написала Саре Смит письмо",
+        "Я написал Саре Смит письмо",
+        "Я писала Саре Смит",
+        "Я писал Саре Смит"
+      ],
+      "feedback": [
+        { "match": "Я написала Саре Смиту", "message": "Almost: a woman's surname ending in a consonant does not decline: «Саре Смит». (A man would be «Джону Смиту».)" },
+        { "match": "Я написал Саре Смиту", "message": "Almost: a woman's surname ending in a consonant does not decline: «Саре Смит». (A man would be «Джону Смиту».)" },
+        { "match": "Я написала Сара Смит", "message": "Almost: the first name declines like any noun in -а, so in the dative it is «Саре»: «Я написала Саре Смит»." },
+        { "match": "Я написала к Саре Смит", "message": "Almost: \"write to someone\" takes the dative alone, without «к»: «Я написала Саре Смит»." },
+        { "match": "Я написала писмо Саре Смит", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Я написал писмо Саре Смит", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Я написала Саре Смит писмо", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Я написал Саре Смит писмо", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Я написала (написал) Саре Смит.** «Сара» declines like «сестра» (dative «Саре»); «Смит» on a woman stays the same in every case. For John Smith: «Джону Смиту»."
+    },
+    {
+      "id": "ru-trans-simpatichny",
+      "type": "choice",
+      "prompt": "A friend says: «Ваш новый сосед очень симпатичный». What does she mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Симпатичный» is about how someone looks or comes across.",
+        "Sympathy, in the English sense, is «сочувствие»."
+      ],
+      "options": [
+        { "id": "a", "label": "Your new neighbour is very nice-looking and likeable.", "correct": true, "feedback": "Yes: «симпатичный» = attractive, pleasant, likeable." },
+        { "id": "b", "label": "Your new neighbour is very sympathetic.", "correct": false, "feedback": "Not yet: that is the false friend. Sympathetic is «отзывчивый» or «сочувствующий»." },
+        { "id": "c", "label": "Your new neighbour is very intelligent.", "correct": false, "feedback": "Not yet: intelligent is «умный». «Симпатичный» is about how he looks and comes across." }
+      ],
+      "solution": "**Nice-looking and likeable.** «Симпатичный» describes someone pleasant to look at or to be with; for sympathy, say «отзывчивый» (kind, responsive) or «сочувствующий»."
+    },
+    {
+      "id": "ru-trans-ya-vas-lyubil",
+      "type": "choice",
+      "prompt": "Pushkin wrote «Я вас любил…» (1829). What can no English translation show?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Look at the pronoun.",
+        "English has one \"you\"; Russian has two."
+      ],
+      "options": [
+        { "id": "a", "label": "The polite distance of «вас»: he still says «вы» to the woman he loved.", "correct": true, "feedback": "Yes: English \"you\" cannot show the respectful distance of «вы»." },
+        { "id": "b", "label": "The past tense of «любил».", "correct": false, "feedback": "Not yet: English has a past tense too (\"I loved\"). What it lacks is a second \"you\"." },
+        { "id": "c", "label": "The word for love.", "correct": false, "feedback": "Not yet: \"love\" translates «любить» well. The loss is in the pronoun." }
+      ],
+      "solution": "**The polite «вас».** Russian marks the distance between two people in every sentence with «ты» or «вы»; English cannot, so a translator must show it some other way, or let it go."
+    }
+  ]
+}

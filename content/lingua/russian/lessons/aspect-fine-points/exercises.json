@@ -1,0 +1,302 @@
+{
+  "lesson": "aspect-fine-points",
+  "exercises": [
+    {
+      "id": "ru-aspfine-have-you-read",
+      "type": "choice",
+      "prompt": "At a party you want to know whether a new friend has ever read *Anna Karenina*. What do you ask?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You are asking about an experience, not about a particular result.",
+        "Ever / never questions take the general-fact aspect."
+      ],
+      "options": [
+        { "id": "a", "label": "Вы читали «Анну Каренину»?", "correct": true, "feedback": "Yes: the plain-fact imperfective asks whether the reading ever happened." },
+        { "id": "b", "label": "Вы прочитали «Анну Каренину»?", "correct": false, "feedback": "Not yet: прочитали asks about a particular result, \"did you finish it?\", as if you had lent the book or set it as homework." },
+        { "id": "c", "label": "Вы читаете «Анну Каренину»?", "correct": false, "feedback": "Not yet: that asks whether they are reading it now." },
+        { "id": "d", "label": "Вы почитали «Анну Каренину»?", "correct": false, "feedback": "Not yet: почитать means to read for a while. It doesn't ask whether they know the book." }
+      ],
+      "solution": "**Вы читали «Анну Каренину»?** When the question is whether something ever happened, Russian uses the imperfective, even for a finished action. The answer is the same: Читал(а)."
+    },
+    {
+      "id": "ru-aspfine-yes-i-have",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "— Вы читали «Анну Каренину»? Answer **Yes, I have** with the verb, as a man would.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Russian answers a yes/no question by repeating the verb.",
+        "Keep the aspect of the question."
+      ],
+      "answers": [
+        "Да, читал",
+        "Да читал",
+        "Читал",
+        "Да, я читал",
+        "Да я читал",
+        "Да, читал её",
+        "Да читал её",
+        "Да, читал ее",
+        "Да читал ее"
+      ],
+      "feedback": [
+        { "match": "Да, прочитал", "message": "Almost: the question was about the experience, so answer with the same imperfective: Да, читал." },
+        { "match": "Да прочитал", "message": "Almost: the question was about the experience, so answer with the same imperfective: Да, читал." },
+        { "match": "Да, читала", "message": "That is the woman's form, and it's right for a woman. The task asks for a man's: Да, читал." },
+        { "match": "Да читала", "message": "That is the woman's form, and it's right for a woman. The task asks for a man's: Да, читал." },
+        { "match": "Да, я читаю", "message": "Not yet: that is the present, \"I'm reading it\". Answer in the past: Да, читал." },
+        { "match": "Да я читаю", "message": "Not yet: that is the present, \"I'm reading it\". Answer in the past: Да, читал." }
+      ],
+      "solution": "**Да, читал** (a woman: **читала**). The answer repeats the question's verb and keeps its aspect: the general-fact imperfective."
+    },
+    {
+      "id": "ru-aspfine-brother-came",
+      "type": "choice",
+      "prompt": "A neighbour says: **Вчера ко мне приходил брат.** Where is the brother now?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "приходил is imperfective; пришёл would be perfective.",
+        "Which aspect says that a result has been undone?"
+      ],
+      "options": [
+        { "id": "a", "label": "He has left: he came and went.", "correct": true, "feedback": "Yes: the imperfective past of a reversible action says the result no longer holds." },
+        { "id": "b", "label": "He is still at the neighbour's.", "correct": false, "feedback": "Not yet: that would be Вчера ко мне пришёл брат (and he's here). Приходил means he came and left." },
+        { "id": "c", "label": "He was on his way but never arrived.", "correct": false, "feedback": "Not yet: then the neighbour would say шёл ко мне or не пришёл. Приходил is a visit that happened." },
+        { "id": "d", "label": "He comes every day.", "correct": false, "feedback": "Not yet: вчера limits it to one visit. With каждый день, приходил would mean a habit." }
+      ],
+      "solution": "**He has left.** Ко мне приходил брат: a visit, over. Ко мне пришёл брат: he has come, and he's here. The same pattern: ходил в кино, ездили в Бишкек."
+    },
+    {
+      "id": "ru-aspfine-who-opened",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "The window is shut, but the room is freezing: someone must have had it open. Ask **Who opened the window?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The window was opened and then shut again: the result has been undone.",
+        "открывать / открыть: which one says the result no longer holds?"
+      ],
+      "answers": [
+        "Кто открывал окно"
+      ],
+      "feedback": [
+        { "match": "Кто открыл окно", "message": "Almost: открыл suggests the window is open now. It's shut, so the result has been undone: Кто открывал окно?" },
+        { "match": "Кто открывает окно", "message": "Not yet: that is the present, \"who is opening the window\". Ask about the past, with the undone result: Кто открывал окно?" }
+      ],
+      "solution": "**Кто открывал окно?** The imperfective past of a reversible action (open, take, come, switch on) says that it was done and then undone. Кто открыл окно? would be asked about a window that is open now."
+    },
+    {
+      "id": "ru-aspfine-deny-it",
+      "type": "choice",
+      "prompt": "Someone thinks you opened the window. You had nothing to do with it. What do you say?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Are you denying the action itself, or saying that a result didn't come?",
+        "A denial covers the whole action: the imperfective."
+      ],
+      "options": [
+        { "id": "a", "label": "Я не открывал окно.", "correct": true, "feedback": "Yes: the imperfective with не denies the action altogether. It wasn't you." },
+        { "id": "b", "label": "Я не открыл окно.", "correct": false, "feedback": "Not yet: that means you didn't get it open, as if you had tried or had been asked to. You want to deny the action itself." },
+        { "id": "c", "label": "Я не открою окно.", "correct": false, "feedback": "Not yet: that is a refusal about the future, \"I won't open the window\"." },
+        { "id": "d", "label": "Я не открывался окно.", "correct": false, "feedback": "Not yet: открываться is \"to open\" of a thing (Окно не открывается). A person открывает окно." }
+      ],
+      "solution": "**Я не открывал окно.** With не, the imperfective denies that the action happened at all; the perfective says an expected result didn't come (Я не открыл окно: I didn't manage to, or didn't get round to it). In careful writing, окна, in the genitive of negation, is also correct."
+    },
+    {
+      "id": "ru-aspfine-no-need-to-call",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate, as a man would say it: **There's no need to call; I've already called.** Use **не нужно**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "не нужно + which aspect of the infinitive?",
+        "For your own call, the result holds: I've phoned."
+      ],
+      "answers": [
+        "Не нужно звонить, я уже позвонил",
+        "Не нужно звонить я уже позвонил",
+        "Не нужно звонить, я уже звонил",
+        "Не нужно звонить я уже звонил"
+      ],
+      "feedback": [
+        { "match": "Не нужно позвонить, я уже позвонил", "message": "Almost: \"no need\" takes the imperfective infinitive: не нужно звонить." },
+        { "match": "Не нужно позвонить я уже позвонил", "message": "Almost: \"no need\" takes the imperfective infinitive: не нужно звонить." },
+        { "match": "Не нужно звонить, я уже позвонила", "message": "That is right for a woman. The task asks for a man's form: позвонил." },
+        { "match": "Не нужно звонить я уже позвонила", "message": "That is right for a woman. The task asks for a man's form: позвонил." },
+        { "match": "Не нужно звонить, я уже звоню", "message": "Almost: \"I've already called\" is in the past: я уже позвонил." },
+        { "match": "Не нужно звонить я уже звоню", "message": "Almost: \"I've already called\" is in the past: я уже позвонил." },
+        { "match": "Не нужно звонит, я уже позвонил", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Не нужно звонит я уже позвонил", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Не нужно звонит, я уже звонил", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Не нужно звонит я уже звонил", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Не нужно звонить, я уже позвонил.** Нужно позвонить (one action needed), but не нужно звонить (no need): the negation turns the infinitive imperfective. Я уже звонил is also good, as a plain fact."
+    },
+    {
+      "id": "ru-aspfine-cant-open-jar",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "You are struggling with a jar right now. Say **I can't open this jar.** Use **мочь** and **банка**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One attempt, one result that you can't reach: which aspect of открывать / открыть?",
+        "банка is the object, in the accusative: эту банку."
+      ],
+      "answers": [
+        "Я не могу открыть эту банку",
+        "Не могу открыть эту банку",
+        "Я не могу открыть банку",
+        "Не могу открыть банку"
+      ],
+      "feedback": [
+        { "match": "Я не могу открывать эту банку", "message": "Almost: for one result out of reach right now, the infinitive is perfective: не могу открыть." },
+        { "match": "Я не могу открыть эта банка", "message": "Almost: банка is the object, so it goes into the accusative: эту банку." },
+        { "match": "Я не смогу открыть эту банку", "message": "That is \"I won't be able to\". For \"I can't\" right now: Я не могу открыть эту банку." },
+        { "match": "Я не могу открыт эту банку", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Не могу открыт эту банку", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Я не могу открыт банку", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Не могу открыт банку", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Я не могу открыть эту банку.** One result, out of reach: the perfective infinitive. Stronger, with no verb at all: Мне не открыть эту банку. And the jar's own refusal: Банка не открывается."
+    },
+    {
+      "id": "ru-aspfine-ne-uspet",
+      "type": "choice",
+      "prompt": "Looking at the clock, your friend says: **Нам не успеть.** What does she mean?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Dative + не + perfective infinitive, with no other verb.",
+        "успеть: to make it in time."
+      ],
+      "options": [
+        { "id": "a", "label": "We'll never make it in time.", "correct": true, "feedback": "Yes: the dative with не and a perfective infinitive says the result is out of reach." },
+        { "id": "b", "label": "We aren't allowed to hurry.", "correct": false, "feedback": "Not yet: a ban would be нельзя спешить. Нам не успеть is about what is possible." },
+        { "id": "c", "label": "We didn't make it.", "correct": false, "feedback": "Not yet: that would be мы не успели, in the past. Нам не успеть looks ahead." },
+        { "id": "d", "label": "We don't need to hurry.", "correct": false, "feedback": "Not yet: that would be нам не нужно спешить. Нам не успеть means we can't make it." }
+      ],
+      "solution": "**We'll never make it in time.** Мне не открыть, тебе его не догнать, нам не успеть: dative + не + perfective infinitive, a short and strong \"there's no way\"."
+    },
+    {
+      "id": "ru-aspfine-host-invites",
+      "type": "choice",
+      "prompt": "Your guests are at the door. What is the warm, natural thing for a host to say?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A host invites the guests to do what they are expected to do anyway.",
+        "Which aspect is the hospitable one in imperatives?"
+      ],
+      "options": [
+        { "id": "a", "label": "Проходите, раздевайтесь, садитесь!", "correct": true, "feedback": "Yes: imperfective imperatives invite and welcome." },
+        { "id": "b", "label": "Пройдите, разденьтесь, сядьте!", "correct": false, "feedback": "Not yet: correct Russian, but from a host it sounds like a list of orders, as at a doctor's or an office." },
+        { "id": "c", "label": "Не проходите, не раздевайтесь!", "correct": false, "feedback": "Not yet: that tells them not to come in or take their coats off." },
+        { "id": "d", "label": "Вы не пройдёте?", "correct": false, "feedback": "Not yet: a negative question with a perfective is a polite request to a stranger, not a host's welcome." }
+      ],
+      "solution": "**Проходите, раздевайтесь, садитесь!** The imperfective imperative invites an action the situation expects. The perfective asks for one specific thing (Передайте соль, пожалуйста) and, out of place, sounds like an order."
+    },
+    {
+      "id": "ru-aspfine-could-you-tell",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Ask a stranger very politely: **Could you tell me what time it is?** Use **не скажете**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A negative question with a perfective future: \"you wouldn't tell me…?\"",
+        "What time is it: который час (or сколько времени)."
+      ],
+      "answers": [
+        "Вы не скажете, который час",
+        "Вы не скажете который час",
+        "Не скажете, который час",
+        "Не скажете который час",
+        "Вы не скажете, сколько времени",
+        "Вы не скажете сколько времени",
+        "Не скажете, сколько времени",
+        "Не скажете сколько времени"
+      ],
+      "feedback": [
+        { "match": "Вы не говорите, который час", "message": "Almost: this polite formula uses the perfective future: Вы не скажете, который час?" },
+        { "match": "Вы не говорите который час", "message": "Almost: this polite formula uses the perfective future: Вы не скажете, который час?" },
+        { "match": "Вы скажете, который час", "message": "Almost: the не is what makes it tentative and polite: Вы не скажете, который час?" },
+        { "match": "Вы скажете который час", "message": "Almost: the не is what makes it tentative and polite: Вы не скажете, который час?" },
+        { "match": "Вы не скажете, сколко времени", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Вы не скажете сколко времени", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Не скажете, сколко времени", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Не скажете сколко времени", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Вы не скажете, который час?** The не makes the request tentative, not negative; the perfective future asks for one act. Also: Не подскажете, как пройти к вокзалу?"
+    },
+    {
+      "id": "ru-aspfine-byvalo",
+      "type": "choice",
+      "prompt": "**Бывало, придёт отец с работы, сядет у окна и молчит.** When do these events happen?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "бывало: it used to happen.",
+        "The perfective futures show one typical evening as an example."
+      ],
+      "options": [
+        { "id": "a", "label": "Again and again, in the past.", "correct": true, "feedback": "Yes: after бывало the perfective future shows a typical, repeated past event." },
+        { "id": "b", "label": "Tomorrow.", "correct": false, "feedback": "Not yet: the form is the perfective future, but бывало puts the whole picture in the past." },
+        { "id": "c", "label": "Once, yesterday.", "correct": false, "feedback": "Not yet: бывало means it used to happen, many times." },
+        { "id": "d", "label": "Now, as we speak.", "correct": false, "feedback": "Not yet: the present молчит belongs to the same remembered scene, not to now." }
+      ],
+      "solution": "**Again and again, in the past.** \"Father would come home from work, sit down by the window and say nothing.\" After бывало, perfective futures act out one example of a repeated past event."
+    },
+    {
+      "id": "ru-aspfine-historic-present",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Retell it in the historic present, as in a lively spoken story: **Вчера я шёл по улице и вдруг увидел Марата.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Put both verbs into the present tense of the imperfective: шёл → иду, увидел → вижу.",
+        "Keep вчера: the present is vivid, the time is still yesterday."
+      ],
+      "answers": [
+        "Иду я вчера по улице и вдруг вижу Марата",
+        "Вчера я иду по улице и вдруг вижу Марата",
+        "Иду я вчера по улице, вдруг вижу Марата",
+        "Иду я вчера по улице вдруг вижу Марата",
+        "Вчера иду я по улице и вдруг вижу Марата",
+        "Я вчера иду по улице и вдруг вижу Марата"
+      ],
+      "feedback": [
+        { "match": "Вчера я иду по улице и вдруг увижу Марата", "message": "Almost: увижу is a perfective future. In the historic present, use the imperfective present: вижу." },
+        { "match": "Вчера я хожу по улице и вдруг вижу Марата", "message": "Almost: one walk in one direction is идти: иду." }
+      ],
+      "solution": "**Иду я вчера по улице и вдруг вижу Марата.** The historic present uses imperfective present forms for past events, and spoken stories often put the verb first: Иду я…"
+    },
+    {
+      "id": "ru-aspfine-biaspectual",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these verbs can be either imperfective or perfective, with no change of form? Choose all that can.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Three of them are in the lesson's table.",
+        "The others have ordinary partners: решать / решить, писать / написать."
+      ],
+      "options": [
+        { "id": "a", "label": "использовать", "correct": true, "feedback": "Yes: Мы используем его каждый день (impf.); Я использую эту возможность (pf., future)." },
+        { "id": "b", "label": "жениться", "correct": true, "feedback": "Yes: Здесь женятся рано (impf.); Он женился в мае (pf.)." },
+        { "id": "c", "label": "организовать", "correct": true, "feedback": "Yes: both aspects, though speech also uses организовывать as a clear imperfective." },
+        { "id": "d", "label": "решить", "correct": false, "feedback": "Not quite: решить is perfective; its imperfective partner is решать." },
+        { "id": "e", "label": "писать", "correct": false, "feedback": "Not quite: писать is imperfective; its perfective is написать." }
+      ],
+      "solution": "**использовать, жениться, организовать.** Biaspectual verbs take their aspect from the context: the time phrase, the sequence of events, or a present form used as a future."
+    }
+  ]
+}
