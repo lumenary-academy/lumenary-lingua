@@ -1,0 +1,253 @@
+{
+  "lesson": "afal-murakkaba",
+  "exercises": [
+    {
+      "id": "ij-turn-it-off",
+      "type": "choice",
+      "prompt": "التلفاز يعمل ولا أحد يشاهده. أيّ جملة صحيحة؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*turn off* فعل قابل للفصل.",
+        "مع الأفعال القابلة للفصل، أين يقع الضمير *it*؟"
+      ],
+      "solution": "**Turn it off.** مع الأفعال القابلة للفصل يقع الضمير بين الفعل والأداة دائمًا. ويصحّ مع الاسم الترتيبان: *Turn off the TV* و*Turn the TV off*.",
+      "options": [
+        { "id": "a", "label": "*Turn off it.*", "correct": false, "feedback": "ليس بعد: الضمير لا يأتي بعد الأداة. قل *Turn it off*." },
+        { "id": "b", "label": "*Turn it off.*", "correct": true, "feedback": "أحسنت! الضمير بين الفعل والأداة." },
+        { "id": "c", "label": "*Close it.*", "correct": false, "feedback": "ليس بعد: الأجهزة لا تُغلق بـ*close* في الإنجليزية، بل تُطفأ بـ*turn off* أو *switch off*." }
+      ]
+    },
+    {
+      "id": "ij-iftah-an-nur",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم إلى الإنجليزية: **افتح النور من فضلك.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "النور لا «يُفتح» في الإنجليزية.",
+        "استعمل *turn on* أو *switch on*."
+      ],
+      "solution": "**Turn on the light, please.** ويصحّ *Switch on the light*، و*Turn the light on*، و*Please turn on the light*. أما *Open the light* فترجمة حرفية من العربية.",
+      "answers": [
+        "Turn on the light, please",
+        "Turn on the light please",
+        "Please turn on the light",
+        "Turn the light on, please",
+        "Turn the light on please",
+        "Please turn the light on",
+        "Switch on the light, please",
+        "Switch on the light please",
+        "Please switch on the light",
+        "Switch the light on, please",
+        "Switch the light on please",
+        "Please switch the light on",
+        "Could you turn on the light, please",
+        "Could you turn the light on, please",
+        "Can you turn on the light, please",
+        "Can you turn the light on, please"
+      ],
+      "feedback": [
+        { "match": "Open the light please", "message": "قريب من المعنى، لكن الإنجليزية لا «تفتح» النور. قل *Turn on the light, please*." },
+        { "match": "Open the light, please", "message": "قريب من المعنى، لكن الإنجليزية لا «تفتح» النور. قل *Turn on the light, please*." },
+        { "match": "Please open the light", "message": "قريب من المعنى، لكن الإنجليزية لا «تفتح» النور. قل *Please turn on the light*." }
+      ]
+    },
+    {
+      "id": "ij-run-out-of",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل بفعل مركّب من ثلاث كلمات (بمعنى «نفد منّا»): **We've ______ milk.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الفعل الأصلي *run*، وبعده أداتان.",
+        "*run … of*"
+      ],
+      "solution": "**run out of** ← *We've run out of milk.* والأفعال المركّبة من ثلاث كلمات لا تنفصل عادةً: *We've run out of it*.",
+      "answers": ["run out of", "We've run out of milk", "We have run out of milk"],
+      "feedback": [
+        { "match": "run out", "message": "قريب جدًا: تنقصها الكلمة الثالثة *of* قبل الشيء الذي نفد." },
+        { "match": "finished", "message": "يصحّ المعنى (*We've finished the milk*)، لكن المطلوب الفعل المركّب: *run out of*." }
+      ]
+    },
+    {
+      "id": "ij-look-after",
+      "type": "choice",
+      "prompt": "أيّ جملة صحيحة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*look after* فعل غير قابل للفصل.",
+        "مع الأفعال غير القابلة للفصل، يأتي المفعول به بعد الأداة، حتى لو كان ضميرًا."
+      ],
+      "solution": "**My grandmother looks after them.** *look after* غير قابل للفصل، فيأتي المفعول به بعد الأداة دائمًا، اسمًا كان أو ضميرًا.",
+      "options": [
+        { "id": "a", "label": "*My grandmother looks them after.*", "correct": false, "feedback": "ليس بعد: *look after* لا ينفصل. قل *looks after them*." },
+        { "id": "b", "label": "*My grandmother looks after them.*", "correct": true, "feedback": "أحسنت! المفعول به بعد الأداة." },
+        { "id": "c", "label": "*My grandmother looks after for them.*", "correct": false, "feedback": "ليس بعد: لا حاجة إلى *for*؛ *look after* وحدها تعني «اعتنى بـ»." }
+      ]
+    },
+    {
+      "id": "ij-put-off",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أعد كتابة الجملة بفعل مركّب بدل الكلمة الرسمية: **They postponed the meeting.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«أجّل» في الحديث اليومي: *put …*",
+        "الفعل قابل للفصل، فيصحّ وضع *the meeting* قبل الأداة أو بعدها."
+      ],
+      "solution": "**They put off the meeting.** أو *They put the meeting off.* فعل *put* لا يتغير في الماضي.",
+      "answers": ["They put off the meeting", "They put the meeting off", "They've put off the meeting", "They've put the meeting off", "They have put off the meeting", "They have put the meeting off"],
+      "feedback": [
+        { "match": "They putted off the meeting", "message": "قريب: ماضي *put* هو *put* نفسه، بلا *-ed*." },
+        { "match": "They put of the meeting", "message": "قريب جدًا: الأداة *off* بحرفَي *f*، أما *of* فحرف جر آخر." }
+      ]
+    },
+    {
+      "id": "ij-maqam-email",
+      "type": "choice",
+      "prompt": "تكتب تقريرًا رسميًا لمديرك. أيّ جملة أنسب لهذا المقام؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الأفعال المركّبة أنسب للحديث، والأفعال المفردة للكتابة الرسمية.",
+        "ما الفعل المفرد المقابل لـ*look into*؟"
+      ],
+      "solution": "**We will investigate the causes of the delay.** في التقرير الرسمي يناسب الفعل المفرد *investigate*. أما *look into* فصحيحة تمامًا، لكنها أنسب لحديث أو رسالة ودّية.",
+      "options": [
+        { "id": "a", "label": "*We'll look into why it's late.*", "correct": false, "feedback": "قريب: الجملة صحيحة، لكنها بأسلوب الحديث. في التقرير الرسمي يناسب *investigate*." },
+        { "id": "b", "label": "*We will investigate the causes of the delay.*", "correct": true, "feedback": "أحسنت! فعل مفرد يناسب الكتابة الرسمية." },
+        { "id": "c", "label": "*We will investigate into the causes of the delay.*", "correct": false, "feedback": "ليس بعد: *investigate* لا يحتاج إلى *into*. أما *look into* فهي التي تحتاج إلى الأداة." }
+      ]
+    },
+    {
+      "id": "ij-give-up-meaning",
+      "type": "choice",
+      "prompt": "ما معنى *give up* في الجملة: *She never gives up, even when the work is hard.*؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الجملة تمدح المرأة.",
+        "ماذا تفعل حين يصعب العمل؟"
+      ],
+      "solution": "**تستسلم.** *give up* تعني «استسلم» أو «ترك عادةً»: *She never gives up* = لا تستسلم أبدًا. وهذا مثال على فعل اصطلاحي لا تدلّ أجزاؤه على معناه.",
+      "options": [
+        { "id": "a", "label": "تعطي", "correct": false, "feedback": "ليس بعد: *give* وحدها «أعطى»، لكن *give up* معناها مختلف." },
+        { "id": "b", "label": "تستسلم", "correct": true, "feedback": "صحيح! لا تستسلم أبدًا." },
+        { "id": "c", "label": "تنهض", "correct": false, "feedback": "ليس بعد: «نهض» هي *get up*." }
+      ]
+    },
+    {
+      "id": "ij-pick-me-up",
+      "type": "text",
+      "lang": "en",
+      "prompt": "رتّب الكلمات في جملة صحيحة: **up / at / me / eight / pick / can you**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ابدأ بـ*Can you*.",
+        "*pick up* قابل للفصل، والضمير *me* يقع بين الفعل والأداة."
+      ],
+      "solution": "**Can you pick me up at eight?** الضمير *me* بين *pick* و*up*، كما في *Turn it off*.",
+      "answers": ["Can you pick me up at eight", "Can you pick me up at 8"],
+      "feedback": [
+        { "match": "Can you pick up me at eight", "message": "قريب: الضمير لا يأتي بعد الأداة. قل *pick me up*." },
+        { "match": "Can you up pick me at eight", "message": "ليس بعد: الأداة تأتي بعد الفعل: *pick me up*." }
+      ]
+    },
+    {
+      "id": "ij-turn-down-offer",
+      "type": "choice",
+      "prompt": "*Salma turned down the job in Riyadh.* ماذا فعلت سلمى؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*turn down* لها معنيان: مع الصوت، ومع العروض.",
+        "هنا المفعول به وظيفة."
+      ],
+      "solution": "**رفضت الوظيفة.** مع العروض والدعوات تعني *turn down* «رفض»، ومع الأجهزة تعني «خفّض» الصوت أو الحرارة.",
+      "options": [
+        { "id": "a", "label": "قبلت الوظيفة", "correct": false, "feedback": "ليس بعد: القبول هو *accept* أو *take the job*." },
+        { "id": "b", "label": "رفضت الوظيفة", "correct": true, "feedback": "صحيح! *turn down an offer* = رفض عرضًا." },
+        { "id": "c", "label": "خفّضت راتبها", "correct": false, "feedback": "ليس بعد: الأداة *down* توحي بالتخفيض، لكن *turn down* مع العروض تعني الرفض." }
+      ]
+    },
+    {
+      "id": "ij-look-forward-to",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **أتطلّع إلى العطلة.** (استعمل صيغة المضارع المستمر)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الفعل المركّب من ثلاث كلمات: *look forward to*.",
+        "*I'm looking …*"
+      ],
+      "solution": "**I'm looking forward to the holidays.** ويصحّ *the holiday* بالمفرد. والكلمة الأخيرة *to* حرف جر، فإذا جاء بعدها فعل جاء بصيغة *-ing*: *I'm looking forward to seeing you*.",
+      "answers": [
+        "I'm looking forward to the holidays",
+        "I am looking forward to the holidays",
+        "I'm looking forward to the holiday",
+        "I am looking forward to the holiday",
+        "I'm looking forward to the vacation",
+        "I am looking forward to the vacation"
+      ],
+      "feedback": [
+        { "match": "I'm looking forward the holidays", "message": "قريب جدًا: تنقصها *to*: *looking forward to the holidays*." },
+        { "match": "I'm looking forward for the holidays", "message": "قريب: الأداة الثالثة *to*، لا *for*." }
+      ]
+    },
+    {
+      "id": "ij-nabr-takeoff",
+      "type": "choice",
+      "prompt": "في أيّ جملة تكون *takeoff* (أو *take off*) **اسمًا** يقع نبره على الجزء الأول؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الاسم يُسبق غالبًا بأداة مثل *the* أو *a*.",
+        "في الفعل يقع النبر على الأداة: *took OFF*."
+      ],
+      "solution": "**The takeoff was smooth.** هنا *takeoff* اسم (إقلاع) يُكتب كلمة واحدة وينبر جزؤه الأول: *TAKEoff*. أما في *The plane took off* و*Take off your shoes* فهو فعل ينبر على *off*.",
+      "options": [
+        { "id": "a", "label": "*The plane took off at noon.*", "correct": false, "feedback": "ليس بعد: هنا فعل، والنبر على *off*." },
+        { "id": "b", "label": "*The takeoff was smooth.*", "correct": true, "feedback": "أحسنت! اسم بكلمة واحدة، والنبر على *take*." },
+        { "id": "c", "label": "*Take off your shoes, please.*", "correct": false, "feedback": "ليس بعد: هنا فعل بمعنى «اخلع»، والنبر على *off*." }
+      ]
+    },
+    {
+      "id": "ij-fill-in-form",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **املأ هذه الاستمارة من فضلك.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الفعل المركّب *fill in*، ويقول الأمريكيون كثيرًا *fill out*.",
+        "«هذه الاستمارة» = *this form*."
+      ],
+      "solution": "**Please fill in this form.** ويصحّ *Fill in this form, please*، و*Fill out this form* (الأكثر شيوعًا في أمريكا)، و*Fill this form in*. كلها صحيحة ومفهومة.",
+      "answers": [
+        "Please fill in this form",
+        "Fill in this form, please",
+        "Fill in this form please",
+        "Please fill out this form",
+        "Fill out this form, please",
+        "Fill out this form please",
+        "Please fill this form in",
+        "Fill this form in, please",
+        "Fill this form in please",
+        "Please fill this form out",
+        "Fill this form out, please",
+        "Fill this form out please"
+      ],
+      "feedback": [
+        { "match": "Please fill this form", "message": "قريب: تنقصها الأداة. قل *fill in this form* أو *fill out this form*." },
+        { "match": "Please full this form", "message": "قريب: الفعل *fill* (ملأ)، أما *full* فصفة (ممتلئ). قل *fill in this form*." }
+      ]
+    }
+  ]
+}
