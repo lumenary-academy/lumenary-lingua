@@ -1,0 +1,254 @@
+{
+  "lesson": "escribir-con-precision",
+  "exercises": [
+    {
+      "id": "ptes-precision-crase-diretora",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "Corrige el error y escribe la oración completa:\n\n*Entreguei o relatório a diretora.*",
+      "answers": ["Entreguei o relatório à diretora"],
+      "feedback": [
+        { "match": "Entreguei o relatório á diretora", "message": "Casi: la crase se marca con el acento **grave** (à), no con el agudo (á)." },
+        { "match": "Entreguei o relatório para a diretora", "message": "Casi: *para a diretora* se oye en el habla, pero el ejercicio pide corregir la crase: *entregar algo a alguém*." }
+      ],
+      "hints": [
+        "Haz la prueba del masculino: *Entreguei o relatório ___ diretor*.",
+        "Si con el masculino sale *ao*, con el femenino sale *à*."
+      ],
+      "solution": "*Entregar algo **a** alguém* + *a diretora* = **à diretora**. La prueba: con un masculino diríamos *ao diretor*. Resultado: **Entreguei o relatório à diretora.**"
+    },
+    {
+      "id": "ptes-precision-faz-dois-anos",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Corrige el error y escribe la oración completa:\n\n*Fazem dois anos que moro em Lisboa.*",
+      "answers": [
+        "Faz dois anos que moro em Lisboa",
+        "Faz dois anos que eu moro em Lisboa",
+        "Há dois anos que moro em Lisboa",
+        "Há dois anos que eu moro em Lisboa",
+        "Moro em Lisboa há dois anos",
+        "Eu moro em Lisboa há dois anos"
+      ],
+      "feedback": [
+        { "match": "Fazem dois anos que moro em Lisboa", "message": "Todavía no: la oración está igual. Fíjate en el verbo que indica el tiempo transcurrido." },
+        { "match": "Hacen dos años que vivo en Lisboa", "message": "Todavía no: eso es español, y además con el mismo error. En portugués, *faz* en singular." }
+      ],
+      "hints": [
+        "¿Dirías en español «hacen dos años»?",
+        "*Fazer* que indica tiempo transcurrido es impersonal: siempre en singular."
+      ],
+      "solution": "*Fazer* de tiempo es impersonal, como *hacer* en español: **Faz dois anos que moro em Lisboa.** También es correcto con *haver*: *Há dois anos que moro em Lisboa* o *Moro em Lisboa há dois anos*, muy natural en Portugal."
+    },
+    {
+      "id": "ptes-precision-houve",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Corrige el verbo y escribe la oración completa:\n\n*Houveram muitos problemas na reunião.*",
+      "answers": ["Houve muitos problemas na reunião"],
+      "feedback": [
+        { "match": "Houveram muitos problemas na reunião", "message": "Todavía no: la oración está igual. *Haver* con el sentido de «existir» no concuerda con lo que existe." },
+        { "match": "Teve muitos problemas na reunião", "message": "Casi: en el habla de Brasil se oye mucho *ter* con este sentido, pero en la escritura cuidada se usa *haver*, en singular." },
+        { "match": "Tiveram muitos problemas na reunião", "message": "Casi: *tiveram* significa «tuvieron» (alguien los tuvo). El ejercicio pide corregir *haver*." }
+      ],
+      "hints": [
+        "¿Dirías en español «hubieron muchos problemas»?",
+        "*Haver* = existir es impersonal: tercera persona del singular."
+      ],
+      "solution": "*Haver* con el sentido de «existir» es impersonal: **Houve muitos problemas na reunião.** Igual que en español la norma pide *hubo*, no «hubieron». Con auxiliar, tampoco cambia: *Deve haver soluções*."
+    },
+    {
+      "id": "ptes-precision-acordo-1990",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "multiple": true,
+      "prompt": "¿Qué palabras están bien escritas según el Acuerdo Ortográfico de 1990? Marca todas las correctas.",
+      "options": [
+        { "id": "a", "label": "*ideia*", "correct": true, "feedback": "¡Sí! Llana con el diptongo *ei*: sin tilde desde 1990." },
+        { "id": "b", "label": "*vôo*", "correct": false, "feedback": "Todavía no: las vocales dobles *oo* y *ee* perdieron el circunflejo: *voo*." },
+        { "id": "c", "label": "*heroico*", "correct": true, "feedback": "¡Sí! Llana con el diptongo *oi*: sin tilde. (La aguda *herói* sí la conserva.)" },
+        { "id": "d", "label": "*lêem*", "correct": false, "feedback": "Todavía no: hoy se escribe *leem*, sin circunflejo." },
+        { "id": "e", "label": "*voo*", "correct": true, "feedback": "¡Sí! Sin circunflejo, como *enjoo*." },
+        { "id": "f", "label": "*idéia*", "correct": false, "feedback": "Casi: así se escribía en Brasil antes del Acuerdo. Hoy, *ideia*." }
+      ],
+      "hints": [
+        "El Acuerdo quitó la tilde de los diptongos abiertos *éi*, *ói* en las palabras llanas.",
+        "También quitó el circunflejo de las vocales dobles *ee*, *oo*."
+      ],
+      "solution": "Bien escritas: **ideia**, **heroico** y **voo**. Desde 1990, los diptongos abiertos de las llanas no llevan tilde (*ideia*, *heroico*, *assembleia*), pero sí los de las agudas (*herói*, *papéis*); y las vocales dobles perdieron el circunflejo (*voo*, *leem*, *veem*)."
+    },
+    {
+      "id": "ptes-precision-raiz",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Escribe en portugués, con el artículo, «la raíz» (en singular).",
+      "answers": ["a raiz"],
+      "feedback": [
+        { "match": "a raíz", "message": "Casi: en español lleva tilde, pero en portugués la i tónica seguida de z en la misma sílaba no se acentúa: *raiz*. (El plural sí: *raízes*.)" },
+        { "match": "raiz", "message": "Casi: la palabra está bien escrita; falta el artículo." }
+      ],
+      "hints": [
+        "Es una aguda terminada en z.",
+        "La i va seguida de z en la misma sílaba: por eso no lleva tilde. En el plural, *ra-í-zes*, sí."
+      ],
+      "solution": "**A raiz**, sin tilde: la i tónica del hiato va seguida de z en la misma sílaba (*ra-iz*), como en *juiz*. En el plural queda sola en su sílaba y la lleva: *raízes*, *juízes*. En español, en cambio, *raíz* lleva tilde."
+    },
+    {
+      "id": "ptes-precision-anti-inflamatorio",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Escribe la palabra según el Acuerdo de 1990: *anti* + *inflamatório*.",
+      "answers": ["anti-inflamatório"],
+      "feedback": [
+        { "match": "antiinflamatório", "message": "Casi: así se escribe en español (antiinflamatorio). En portugués, cuando el prefijo acaba en la misma vocal con que empieza la palabra, va guion." },
+        { "match": "antinflamatório", "message": "Todavía no: no se elimina ninguna i. Se escriben las dos, separadas por un guion." }
+      ],
+      "hints": [
+        "El prefijo termina en *i* y la palabra empieza por *i*.",
+        "Piensa en *micro-ondas* y *contra-ataque*."
+      ],
+      "solution": "**Anti-inflamatório.** Prefijo terminado en vocal + palabra que empieza por la misma vocal = guion (*micro-ondas*, *contra-ataque*). Con vocal distinta, todo junto: *antiaéreo*, *autoestima*."
+    },
+    {
+      "id": "ptes-precision-autorretrato",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Escribe la palabra según el Acuerdo de 1990: *auto* + *retrato*.",
+      "answers": ["autorretrato"],
+      "feedback": [
+        { "match": "auto-retrato", "message": "Casi: así se escribía antes de 1990. Hoy, prefijo en vocal + r: todo junto y con la r duplicada." },
+        { "match": "autoretrato", "message": "Casi: sin guion es correcto, pero con una sola r entre vocales sonaría como la r suave de *caro*. Hay que duplicarla." }
+      ],
+      "hints": [
+        "Sin guion.",
+        "Para que la r siga sonando fuerte entre vocales, se escribe doble."
+      ],
+      "solution": "**Autorretrato.** Cuando el prefijo termina en vocal y la palabra empieza por r o s, se unen sin guion y se duplica la consonante para conservar su sonido: *autorretrato*, *antirracista*, *minissaia*, *ultrassom*."
+    },
+    {
+      "id": "ptes-precision-virgula",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "multiple": true,
+      "prompt": "¿Qué oraciones están bien puntuadas? Marca todas las correctas.",
+      "options": [
+        { "id": "a", "label": "*Os alunos que chegaram atrasados perderam a explicação.*", "correct": true, "feedback": "¡Sí! Un sujeto largo no justifica una coma antes del verbo." },
+        { "id": "b", "label": "*Os alunos que chegaram atrasados, perderam a explicação.*", "correct": false, "feedback": "Todavía no: esa coma separa el sujeto (*Os alunos que chegaram atrasados*) del verbo." },
+        { "id": "c", "label": "*O plano, porém, falhou.*", "correct": true, "feedback": "¡Sí! Un conector intercalado va entre comas." },
+        { "id": "d", "label": "*Bom dia, Ana.*", "correct": true, "feedback": "¡Sí! El vocativo se separa con coma." },
+        { "id": "e", "label": "*A diretora explicou, as novas regras.*", "correct": false, "feedback": "Todavía no: no se pone coma entre el verbo y su complemento directo." }
+      ],
+      "hints": [
+        "Busca comas entre el sujeto y el verbo, o entre el verbo y su complemento.",
+        "Los conectores intercalados y los vocativos sí van entre comas."
+      ],
+      "solution": "Bien puntuadas: **a**, **c** y **d**. La coma nunca separa el sujeto del verbo (b) ni el verbo de su complemento (e), igual que en español. Sí aísla los conectores intercalados (*porém*) y el vocativo (*Ana*)."
+    },
+    {
+      "id": "ptes-precision-assistir",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "En un texto cuidado: *Ontem assisti ___ jogo no estádio.*",
+      "options": [
+        { "id": "a", "label": "*ao*", "correct": true, "feedback": "¡Exacto! *Assistir* con el sentido de «ver, presenciar» pide *a*: *assistir ao jogo*." },
+        { "id": "b", "label": "*o*", "correct": false, "feedback": "Casi: *assisti o jogo* es muy común en el habla de Brasil, pero la norma escrita pide la preposición." },
+        { "id": "c", "label": "*no*", "correct": false, "feedback": "Todavía no: *em* no es la preposición de *assistir*." },
+        { "id": "d", "label": "*para o*", "correct": false, "feedback": "Todavía no: *assistir* no lleva *para*." }
+      ],
+      "hints": [
+        "*Assistir* con el sentido de «ver» lleva la misma preposición que en español «asistir a».",
+        "*a* + *o* = ?"
+      ],
+      "solution": "**Assisti ao jogo.** *Assistir a* = ver, presenciar. Sin preposición, *assistir alguém* significa atender, ayudar (*O médico assistiu o doente*). En el habla brasileña se oye mucho *assistir o jogo*; en la escritura cuidada, *assistir ao*."
+    },
+    {
+      "id": "ptes-precision-preferir",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "Reescribe según la norma escrita:\n\n*Prefiro café do que chá.*",
+      "answers": ["Prefiro café a chá", "Eu prefiro café a chá", "Prefiro o café ao chá", "Eu prefiro o café ao chá"],
+      "feedback": [
+        { "match": "Prefiro mais café do que chá", "message": "Todavía no: *preferir* ya compara; sobran *mais* y *do que*." },
+        { "match": "Prefiro café que chá", "message": "Casi: has quitado el *do*, pero la segunda opción se introduce con la preposición *a*." },
+        { "match": "Prefiro café do que chá", "message": "Todavía no: la oración está igual. Cambia *do que* por la preposición que pide *preferir*." }
+      ],
+      "hints": [
+        "*Preferir X ___ Y*, como en español «prefiero X a Y».",
+        "Con artículos: *o café ao chá*."
+      ],
+      "solution": "**Prefiro café a chá** (o, con artículos, *Prefiro o café ao chá*). *Preferir* ya contiene la comparación: *preferir X a Y*, sin *mais* ni *do que*, que son muy frecuentes en el habla."
+    },
+    {
+      "id": "ptes-precision-aonde",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "En un texto cuidado: *___ vais com tanta pressa?*",
+      "options": [
+        { "id": "a", "label": "*Aonde*", "correct": true, "feedback": "¡Muy bien! Con un verbo de movimiento (*ir*), el lugar al que se va: *aonde*, como «adónde»." },
+        { "id": "b", "label": "*Onde*", "correct": false, "feedback": "Casi: en el habla de los dos países se dice mucho *Onde vais?*, pero en la escritura cuidada, con *ir*, se usa *aonde*." },
+        { "id": "c", "label": "*Donde*", "correct": false, "feedback": "Todavía no: *donde* (= *de onde*) es el lugar del que se viene." },
+        { "id": "d", "label": "*Aonde que*", "correct": false, "feedback": "Todavía no: sobra el *que*." }
+      ],
+      "hints": [
+        "*Ir* es un verbo de movimiento.",
+        "Piensa en «dónde» y «adónde»."
+      ],
+      "solution": "**Aonde vais com tanta pressa?** *Aonde* (= *a* + *onde*) acompaña a los verbos de movimiento con *a* (*ir*, *chegar*, *levar*); *onde*, a los de lugar estático (*Onde fica?*, *Onde moras?*)."
+    },
+    {
+      "id": "ptes-precision-por-que-brasil",
+      "type": "text",
+      "lang": "pt-BR",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Completa como se escribe en Brasil:\n\n*Você não veio à festa ___?*",
+      "answers": ["por quê"],
+      "feedback": [
+        { "match": "porque", "message": "Todavía no: *porque*, junto, es la conjunción causal (la respuesta). Aquí es una pregunta." },
+        { "match": "por que", "message": "Casi: es la forma de las preguntas, pero al final de la frase lleva tilde." },
+        { "match": "porquê", "message": "Casi: así se escribe en Portugal al final de la pregunta. En Brasil, separado." }
+      ],
+      "hints": [
+        "Es una pregunta, y el hueco está al final de la frase.",
+        "En Brasil, las preguntas usan *por que* separado; al final, la última palabra se vuelve tónica."
+      ],
+      "solution": "**Você não veio à festa por quê?** En Brasil, el interrogativo es *por que*, separado, y al final de la frase lleva circunflejo: *por quê*. En Portugal se escribiría *Não vieste à festa porquê?*"
+    },
+    {
+      "id": "ptes-precision-porque-portugal",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "En un texto escrito en Portugal, ¿cómo se escribe habitualmente la pregunta «¿Por qué no viniste?»?",
+      "options": [
+        { "id": "a", "label": "*Porque não vieste?*", "correct": true, "feedback": "¡Eso es! En Portugal, el interrogativo se escribe junto, como la conjunción." },
+        { "id": "b", "label": "*Por que não vieste?*", "correct": false, "feedback": "Casi: así, separado, es como se escribe en Brasil (con *você*: *Por que você não veio?*). En Portugal se escribe junto." },
+        { "id": "c", "label": "*Por quê não vieste?*", "correct": false, "feedback": "Todavía no: la forma con tilde solo va al final de la frase, y es brasileña." },
+        { "id": "d", "label": "*¿Porque não vieste?*", "correct": false, "feedback": "Casi: la palabra es la de Portugal, pero el portugués no abre las preguntas con ¿." }
+      ],
+      "hints": [
+        "Fíjate en el verbo: *vieste* es de *tu*, la forma habitual en Portugal.",
+        "Portugal escribe junto el interrogativo al comienzo de la pregunta."
+      ],
+      "solution": "**Porque não vieste?** En Portugal, el interrogativo es *porque* (junto) al comienzo y *porquê* al final (*Não vieste porquê?*). En Brasil sería *Por que você não veio?* / *Você não veio por quê?* Y en ninguno de los dos se abre con ¿."
+    }
+  ]
+}

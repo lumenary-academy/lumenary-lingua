@@ -1,0 +1,578 @@
+{
+  "lesson": "estilo-indirecto",
+  "exercises": [
+    {
+      "id": "ptes-indirecto-estava-cansada",
+      "type": "choice",
+      "prompt": "Ayer Ana te dijo: *Estou cansada.* Hoy se lo cuentas a un amigo. Elige la frase correcta.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "options": [
+        {
+          "id": "a",
+          "label": "A Ana disse que estava cansada.",
+          "correct": true,
+          "feedback": "Sí. El verbo introductorio está en pasado, y el presente *estou* retrocede al imperfeito *estava*."
+        },
+        {
+          "id": "b",
+          "label": "A Ana disse que estou cansada.",
+          "correct": false,
+          "feedback": "Todavía no: así dirías que la cansada eres tú. *Eu* pasa a *ela*: *estava cansada*."
+        },
+        {
+          "id": "c",
+          "label": "A Ana disse que esteve cansada.",
+          "correct": false,
+          "feedback": "Todavía no: el perfeito *esteve* cuenta un cansancio ya terminado. Ana hablaba de cómo estaba en ese momento: *estava*."
+        },
+        {
+          "id": "d",
+          "label": "A Ana disse se estava cansada.",
+          "correct": false,
+          "feedback": "Todavía no: *se* introduce preguntas de sí o no. Para contar una afirmación, *que*."
+        }
+      ],
+      "hints": [
+        "*Disse* está en pasado: lo que se cuenta da un paso atrás.",
+        "El presente pasa al imperfeito, como en español: *estoy* → *estaba*."
+      ],
+      "solution": "**A Ana disse que estava cansada.**\n\nComo en español (*dijo que estaba cansada*), el presente de lo dicho pasa al imperfeito cuando el verbo introductorio está en pasado, y la persona cambia: *estou* → *estava*."
+    },
+    {
+      "id": "ptes-indirecto-pedro-ligar",
+      "type": "text",
+      "prompt": "La semana pasada Pedro dijo: *Vou ligar amanhã.* Cuéntalo hoy, empezando por *O Pedro disse que…*",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "O Pedro disse que ia ligar no dia seguinte",
+        "O Pedro disse que ia ligar no dia a seguir",
+        "O Pedro disse que ligaria no dia seguinte",
+        "O Pedro disse que ligaria no dia a seguir",
+        "O Pedro disse que ligava no dia seguinte",
+        "O Pedro disse que ligava no dia a seguir",
+        "Pedro disse que ia ligar no dia seguinte",
+        "Pedro disse que ia ligar no dia a seguir",
+        "Pedro disse que ligaria no dia seguinte",
+        "Pedro disse que ligaria no dia a seguir",
+        "Pedro disse que ligava no dia seguinte",
+        "Pedro disse que ligava no dia a seguir"
+      ],
+      "feedback": [
+        {
+          "match": "O Pedro disse que ia ligar amanhã",
+          "message": "Casi: el tiempo está bien, pero ha pasado una semana: *amanhã* ya no es mañana. Di *no dia seguinte*."
+        },
+        {
+          "match": "O Pedro disse que vai ligar no dia seguinte",
+          "message": "Casi: la palabra de tiempo está bien, pero *vai ligar* también retrocede: *ia ligar*."
+        },
+        {
+          "match": "O Pedro disse que ia a ligar no dia seguinte",
+          "message": "Casi: *ir* + infinitivo no lleva *a*: *ia ligar*."
+        }
+      ],
+      "hints": [
+        "*Vou ligar* (ir + infinitivo) pasa a *ia ligar*.",
+        "Ha pasado una semana: *amanhã* ya no es mañana."
+      ],
+      "solution": "**O Pedro disse que ia ligar no dia seguinte.**\n\nDos cambios: el tiempo (*vou ligar* → *ia ligar*; también *ligaria*) y la palabra de tiempo (*amanhã* → *no dia seguinte*, o *no dia a seguir* en Portugal), porque lo cuentas una semana después. Si lo contaras el mismo día, *amanhã* se quedaría igual."
+    },
+    {
+      "id": "ptes-indirecto-queria-cafe",
+      "type": "text",
+      "prompt": "Tu compañera te preguntó: *Queres café?* Cuéntalo empezando por *Ela perguntou…*",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "Ela perguntou se eu queria café",
+        "Ela perguntou se queria café",
+        "Ela me perguntou se eu queria café",
+        "Ela me perguntou se queria café",
+        "Ela perguntou-me se eu queria café",
+        "Ela perguntou-me se queria café"
+      ],
+      "feedback": [
+        {
+          "match": "Ela perguntou que se eu queria café",
+          "message": "Casi: el *que si* del español coloquial no viaja. Solo *se*: *Ela perguntou se eu queria café*."
+        },
+        {
+          "match": "Ela me perguntou que se eu queria café",
+          "message": "Casi: el *que si* del español coloquial no viaja. Solo *se*: *Ela me perguntou se eu queria café*."
+        },
+        {
+          "match": "Ela perguntou se eu quero café",
+          "message": "Casi: la pregunta ya pasó, así que el verbo retrocede: *queria*."
+        },
+        {
+          "match": "Ela perguntou se queres café",
+          "message": "Todavía no: cambia la persona (*tu* → *eu*) y el tiempo (*queres* → *queria*): *se eu queria café*."
+        }
+      ],
+      "hints": [
+        "Es una pregunta de sí o no: se cuenta con *se*.",
+        "*Queres* (presente) retrocede al imperfeito, y la segunda persona pasa a *eu*."
+      ],
+      "solution": "**Ela perguntou se eu queria café.** (o *Ela me perguntou…* en Brasil, *Ela perguntou-me…* en Portugal)\n\nLas preguntas de sí o no se cuentan con *se*, sin signo de interrogación. El presente pasa al imperfeito (*queres* → *queria*). Y nada de *que se*: el *que si* del español coloquial no viaja."
+    },
+    {
+      "id": "ptes-indirecto-o-que-ia-fazer",
+      "type": "choice",
+      "prompt": "Rui te preguntó: *O que vais fazer no sábado?* ¿Cómo lo cuentas?",
+      "difficulty": "core",
+      "mode": "H",
+      "options": [
+        {
+          "id": "a",
+          "label": "O Rui perguntou o que eu ia fazer no sábado.",
+          "correct": true,
+          "feedback": "Sí. La palabra interrogativa se mantiene, con su artículo (*o que*), y *vais fazer* pasa a *ia fazer*."
+        },
+        {
+          "id": "b",
+          "label": "O Rui perguntou que eu ia fazer no sábado.",
+          "correct": false,
+          "feedback": "Todavía no: es el calco de *qué iba a hacer*. En portugués el interrogativo lleva artículo: *o que*."
+        },
+        {
+          "id": "c",
+          "label": "O Rui perguntou se o que eu ia fazer no sábado.",
+          "correct": false,
+          "feedback": "Todavía no: *se* es para preguntas de sí o no. Aquí basta la palabra interrogativa: *o que*."
+        },
+        {
+          "id": "d",
+          "label": "O Rui perguntou o que vais fazer no sábado.",
+          "correct": false,
+          "feedback": "Casi: falta cambiar la persona y el tiempo: *tu vais* → *eu ia*."
+        }
+      ],
+      "hints": [
+        "En una pregunta con interrogativo, este se mantiene, sin *se*.",
+        "El español dice *qué*; ¿cómo es el interrogativo en portugués?"
+      ],
+      "solution": "**O Rui perguntou o que eu ia fazer no sábado.**\n\nLas preguntas con interrogativo se cuentan con la misma palabra: *o que*, *onde*, *quando*, *quanto*, *quem*. El español *qué* corresponde a *o que*, con artículo. La persona y el tiempo cambian como siempre: *vais fazer* → *eu ia fazer*."
+    },
+    {
+      "id": "ptes-indirecto-fechar-janela",
+      "type": "text",
+      "prompt": "Tu madre te dijo: *Fecha a janela!* Cuéntalo con **pedir para** + infinitivo, empezando por *A minha mãe…*",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "A minha mãe pediu para eu fechar a janela",
+        "A minha mãe pediu para fechar a janela",
+        "A minha mãe me pediu para eu fechar a janela",
+        "A minha mãe me pediu para fechar a janela",
+        "A minha mãe pediu-me para eu fechar a janela",
+        "A minha mãe pediu-me para fechar a janela",
+        "Minha mãe pediu para eu fechar a janela",
+        "Minha mãe pediu para fechar a janela",
+        "Minha mãe me pediu para eu fechar a janela",
+        "Minha mãe me pediu para fechar a janela",
+        "Minha mãe pediu-me para eu fechar a janela",
+        "Minha mãe pediu-me para fechar a janela"
+      ],
+      "feedback": [
+        {
+          "match": "A minha mãe pediu para mim fechar a janela",
+          "message": "Casi: *para mim fechar* se oye en Brasil, pero el sujeto del infinitivo va en forma de sujeto: *para eu fechar*."
+        },
+        {
+          "match": "Minha mãe pediu para mim fechar a janela",
+          "message": "Casi: *para mim fechar* se oye en Brasil, pero el sujeto del infinitivo va en forma de sujeto: *para eu fechar*."
+        },
+        {
+          "match": "A minha mãe pediu para eu fechasse a janela",
+          "message": "Casi: no mezcles las dos construcciones. *Pediu para eu fechar* o *pediu que eu fechasse*."
+        },
+        {
+          "match": "A minha mãe pediu que eu fechasse a janela",
+          "message": "Casi: es correcto, pero aquí te pedimos *pedir para* + infinitivo: *pediu para eu fechar a janela*."
+        }
+      ],
+      "hints": [
+        "*Pedir para* va seguido de un infinitivo, que puede llevar su propio sujeto.",
+        "El sujeto del infinitivo va en forma de sujeto: *eu*, no *mim*."
+      ],
+      "solution": "**A minha mãe pediu para eu fechar a janela.** (también *me pediu*, *pediu-me para fechar a janela*)\n\n*Pedir para* + infinitivo es la manera más frecuente de contar una petición en los dos países. El infinitivo personal puede llevar su sujeto delante (*para eu fechar*, *para nós fecharmos*). La versión con subjuntivo también es correcta: *pediu que eu fechasse a janela*."
+    },
+    {
+      "id": "ptes-indirecto-descansasse",
+      "type": "text",
+      "prompt": "Completa con el verbo *descansar*:\n\n*O médico pediu que eu ___ uma semana.*",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "descansasse"
+      ],
+      "feedback": [
+        {
+          "match": "descanse",
+          "message": "Casi: *pediu* está en pasado, así que el subjuntivo retrocede: *descansasse*."
+        },
+        {
+          "match": "descansar",
+          "message": "Casi: el infinitivo va con *pedir para* (*pediu para eu descansar*). Con *pedir que*, subjuntivo: *descansasse*."
+        },
+        {
+          "match": "descansara",
+          "message": "Todavía no: *descansara* es el pluscuamperfecto literario. El imperfecto de subjuntivo va en *-sse*: *descansasse*."
+        },
+        {
+          "match": "descansava",
+          "message": "Todavía no: *pedir que* va con subjuntivo, no con indicativo: *descansasse*."
+        }
+      ],
+      "hints": [
+        "*Pedir que* va con subjuntivo.",
+        "*Pediu* está en pasado: el subjuntivo también retrocede, como *me pidió que descansara*."
+      ],
+      "solution": "**descansasse**: *O médico pediu que eu descansasse uma semana.*\n\n*Pedir que* lleva subjuntivo, y con el verbo principal en pasado, imperfeito do subjuntivo: *descansasse* (como *descansara* o *descansase*). Con *para*, sería el infinitivo personal: *pediu para eu descansar*."
+    },
+    {
+      "id": "ptes-indirecto-marta-ligava",
+      "type": "choice",
+      "prompt": "El lunes, Marta te dijo: *Amanhã ligo-te.* El viernes se lo cuentas a alguien. Elige la frase correcta.",
+      "difficulty": "core",
+      "mode": "H",
+      "options": [
+        {
+          "id": "a",
+          "label": "A Marta disse que me ligava no dia seguinte.",
+          "correct": true,
+          "feedback": "Sí. *Ligo-te* pasa a *me ligava* (cambian la persona y el tiempo) y *amanhã*, cuatro días después, a *no dia seguinte*."
+        },
+        {
+          "id": "b",
+          "label": "A Marta disse que me ligava amanhã.",
+          "correct": false,
+          "feedback": "Casi: el viernes, *amanhã* sería el sábado. Lo que Marta llamaba *amanhã* era el martes: *no dia seguinte*."
+        },
+        {
+          "id": "c",
+          "label": "A Marta disse que te ligava no dia seguinte.",
+          "correct": false,
+          "feedback": "Todavía no: el *te* de Marta eras tú, y ahora lo cuentas tú: *me ligava*."
+        },
+        {
+          "id": "d",
+          "label": "A Marta disse que me liga no dia seguinte.",
+          "correct": false,
+          "feedback": "Casi: el presente también retrocede: *me ligava* (o *me ligaria*)."
+        }
+      ],
+      "hints": [
+        "Cambian tres cosas: la persona, el tiempo y la palabra de tiempo.",
+        "Cuatro días después, ¿sigue siendo *amanhã*?"
+      ],
+      "solution": "**A Marta disse que me ligava no dia seguinte.**\n\nEl pronombre cambia según quién cuenta (*te* → *me*), el presente retrocede (*ligo* → *ligava*, o *ligaria*) y la palabra de tiempo se ajusta al día en que hablas (*amanhã* → *no dia seguinte*). Con *que* delante, en Portugal el pronombre va antes del verbo: *que me ligava*."
+    },
+    {
+      "id": "ptes-indirecto-esperem-aqui",
+      "type": "choice",
+      "prompt": "El guía le dijo a tu grupo: *Esperem aqui.* Ahora lo cuentas en otro lugar. Marca **todas** las frases correctas.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "multiple": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "O guia pediu que esperássemos ali.",
+          "correct": true,
+          "feedback": "Sí. *Pedir que* + imperfeito do subjuntivo, y *aqui* pasa a *ali* porque ya no estás allí."
+        },
+        {
+          "id": "b",
+          "label": "O guia pediu para esperarmos ali.",
+          "correct": true,
+          "feedback": "Sí. *Pedir para* + infinitivo personal: *esperarmos* lleva la marca de *nós*."
+        },
+        {
+          "id": "c",
+          "label": "O guia mandou-nos esperar ali.",
+          "correct": true,
+          "feedback": "Sí. *Mandar* + infinitivo, con el pronombre detrás del verbo, como en Portugal."
+        },
+        {
+          "id": "d",
+          "label": "O guia pediu que esperamos ali.",
+          "correct": false,
+          "feedback": "Todavía no: *pedir que* va con subjuntivo, y en pasado: *esperássemos*."
+        },
+        {
+          "id": "e",
+          "label": "O guia disse que esperávamos ali.",
+          "correct": false,
+          "feedback": "Todavía no: así cuentas un hecho (que esperábamos allí), no una petición. Usa *pedir que*, *pedir para* o *dizer para*."
+        },
+        {
+          "id": "f",
+          "label": "O guia pediu para esperássemos ali.",
+          "correct": false,
+          "feedback": "Todavía no: no mezcles las construcciones. *Pediu para esperarmos* o *pediu que esperássemos*."
+        }
+      ],
+      "hints": [
+        "Una orden o petición se cuenta con *pedir que* + subjuntivo, *pedir para* + infinitivo o *mandar* + infinitivo.",
+        "Hay tres respuestas correctas. Y fíjate en *aqui*: ya no estás allí."
+      ],
+      "solution": "Son correctas **a**, **b** y **c**.\n\nTres maneras de contar una orden: *pediu que esperássemos* (subjuntivo), *pediu para esperarmos* (infinitivo personal) y *mandou-nos esperar* (en Brasil, *mandou a gente esperar* al hablar). Lo que no se puede es mezclar *para* con un subjuntivo, ni contar la orden con *disse que* + indicativo, que la convierte en un hecho."
+    },
+    {
+      "id": "ptes-indirecto-garantiu",
+      "type": "text",
+      "prompt": "Traduce al portugués:\n\n**Me aseguró que no había dicho nada.**",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "garantiu que não tinha dito nada",
+        "garantiu que não havia dito nada",
+        "me garantiu que não tinha dito nada",
+        "me garantiu que não havia dito nada",
+        "garantiu-me que não tinha dito nada",
+        "garantiu-me que não havia dito nada",
+        "assegurou que não tinha dito nada",
+        "assegurou que não havia dito nada",
+        "me assegurou que não tinha dito nada",
+        "me assegurou que não havia dito nada",
+        "assegurou-me que não tinha dito nada",
+        "assegurou-me que não havia dito nada",
+        "Ele garantiu que não tinha dito nada",
+        "Ele garantiu que não havia dito nada",
+        "Ele me garantiu que não tinha dito nada",
+        "Ele me garantiu que não havia dito nada",
+        "Ele garantiu-me que não tinha dito nada",
+        "Ele garantiu-me que não havia dito nada",
+        "Ele assegurou que não tinha dito nada",
+        "Ele assegurou que não havia dito nada",
+        "Ele me assegurou que não tinha dito nada",
+        "Ele me assegurou que não havia dito nada",
+        "Ele assegurou-me que não tinha dito nada",
+        "Ele assegurou-me que não havia dito nada",
+        "Ela garantiu que não tinha dito nada",
+        "Ela garantiu que não havia dito nada",
+        "Ela me garantiu que não tinha dito nada",
+        "Ela me garantiu que não havia dito nada",
+        "Ela garantiu-me que não tinha dito nada",
+        "Ela garantiu-me que não havia dito nada",
+        "Ela assegurou que não tinha dito nada",
+        "Ela assegurou que não havia dito nada",
+        "Ela me assegurou que não tinha dito nada",
+        "Ela me assegurou que não havia dito nada",
+        "Ela assegurou-me que não tinha dito nada",
+        "Ela assegurou-me que não havia dito nada",
+        "me garantiu que não tinha falado nada",
+        "Ele me garantiu que não tinha falado nada",
+        "Ela me garantiu que não tinha falado nada"
+      ],
+      "feedback": [
+        {
+          "match": "Garantiu-me que não disse nada",
+          "message": "Casi: al hablar se oye, pero «había dicho» es el pluscuamperfecto: *não tinha dito nada*."
+        },
+        {
+          "match": "Me garantiu que não disse nada",
+          "message": "Casi: al hablar se oye, pero «había dicho» es el pluscuamperfecto: *não tinha dito nada*."
+        }
+      ],
+      "hints": [
+        "«Asegurar que» es *garantir que* (o *assegurar que*, más formal).",
+        "«Había dicho» es el pluscuamperfecto compuesto: *tinha* + participio."
+      ],
+      "solution": "**Garantiu-me que não tinha dito nada.** (en Brasil, *Me garantiu que…*)\n\n*Garantir que* es el verbo más natural para «asegurar que»; *assegurar* suena más formal. El pluscuamperfecto se forma con *ter*: *tinha dito*. *Havia dito* también es correcto, pero más formal."
+    },
+    {
+      "id": "ptes-indirecto-carro-dela",
+      "type": "choice",
+      "prompt": "En São Paulo, Ana te dice: *Meu carro quebrou.* Más tarde se lo cuentas a un amigo brasileño. ¿Qué frase no deja dudas?",
+      "difficulty": "core",
+      "mode": "H",
+      "options": [
+        {
+          "id": "a",
+          "label": "A Ana disse que o carro dela tinha quebrado.",
+          "correct": true,
+          "feedback": "Sí. *Dela* deja claro que el coche es de Ana."
+        },
+        {
+          "id": "b",
+          "label": "A Ana disse que o seu carro tinha quebrado.",
+          "correct": false,
+          "feedback": "Casi: es gramatical, pero en Brasil *seu* suena a «tu» (de *você*): tu amigo entendería que se rompió su propio coche."
+        },
+        {
+          "id": "c",
+          "label": "A Ana disse que meu carro tinha quebrado.",
+          "correct": false,
+          "feedback": "Todavía no: *meu* es tuyo. Al contar, el *meu* de Ana pasa a la tercera persona: *o carro dela*."
+        },
+        {
+          "id": "d",
+          "label": "A Ana disse que o carro dele tinha quebrado.",
+          "correct": false,
+          "feedback": "Todavía no: *dele* es «de él». Para Ana, *dela*."
+        }
+      ],
+      "hints": [
+        "El *meu* de Ana pasa a tercera persona.",
+        "En Brasil, *seu* se entiende casi siempre como «tu»."
+      ],
+      "solution": "**A Ana disse que o carro dela tinha quebrado.**\n\nEn Brasil, *seu, sua* son el posesivo de *você*, así que para «de él, de ella» se usa *dele, dela* detrás del sustantivo. En Portugal *o seu carro* podría ser «su coche», pero *o carro dela* es igual de natural y nunca es ambiguo. (En Portugal el coche, además, *avaria*.)"
+    },
+    {
+      "id": "ptes-indirecto-quando-chegasse",
+      "type": "text",
+      "prompt": "Rui te dijo: *Quando chegar a Lisboa, ligo-te.* Días después lo cuentas, empezando por *O Rui disse que…*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "O Rui disse que, quando chegasse a Lisboa, me ligava",
+        "O Rui disse que, quando chegasse a Lisboa, me ligaria",
+        "O Rui disse que, quando chegasse a Lisboa, ligava-me",
+        "O Rui disse que, quando chegasse a Lisboa, ia me ligar",
+        "O Rui disse que, quando chegasse a Lisboa, ia ligar-me",
+        "O Rui disse que, quando chegasse a Lisboa me ligava",
+        "O Rui disse que, quando chegasse a Lisboa me ligaria",
+        "O Rui disse que, quando chegasse a Lisboa ligava-me",
+        "O Rui disse que, quando chegasse a Lisboa ia me ligar",
+        "O Rui disse que, quando chegasse a Lisboa ia ligar-me",
+        "O Rui disse que quando chegasse a Lisboa, me ligava",
+        "O Rui disse que quando chegasse a Lisboa, me ligaria",
+        "O Rui disse que quando chegasse a Lisboa, ligava-me",
+        "O Rui disse que quando chegasse a Lisboa, ia me ligar",
+        "O Rui disse que quando chegasse a Lisboa, ia ligar-me",
+        "O Rui disse que quando chegasse a Lisboa me ligava",
+        "O Rui disse que quando chegasse a Lisboa me ligaria",
+        "O Rui disse que quando chegasse a Lisboa ligava-me",
+        "O Rui disse que quando chegasse a Lisboa ia me ligar",
+        "O Rui disse que quando chegasse a Lisboa ia ligar-me",
+        "Rui disse que, quando chegasse a Lisboa, me ligava",
+        "Rui disse que, quando chegasse a Lisboa, me ligaria",
+        "Rui disse que, quando chegasse a Lisboa, ligava-me",
+        "Rui disse que, quando chegasse a Lisboa, ia me ligar",
+        "Rui disse que, quando chegasse a Lisboa, ia ligar-me",
+        "Rui disse que, quando chegasse a Lisboa me ligava",
+        "Rui disse que, quando chegasse a Lisboa me ligaria",
+        "Rui disse que, quando chegasse a Lisboa ligava-me",
+        "Rui disse que, quando chegasse a Lisboa ia me ligar",
+        "Rui disse que, quando chegasse a Lisboa ia ligar-me",
+        "Rui disse que quando chegasse a Lisboa, me ligava",
+        "Rui disse que quando chegasse a Lisboa, me ligaria",
+        "Rui disse que quando chegasse a Lisboa, ligava-me",
+        "Rui disse que quando chegasse a Lisboa, ia me ligar",
+        "Rui disse que quando chegasse a Lisboa, ia ligar-me",
+        "Rui disse que quando chegasse a Lisboa me ligava",
+        "Rui disse que quando chegasse a Lisboa me ligaria",
+        "Rui disse que quando chegasse a Lisboa ligava-me",
+        "Rui disse que quando chegasse a Lisboa ia me ligar",
+        "Rui disse que quando chegasse a Lisboa ia ligar-me"
+      ],
+      "feedback": [
+        {
+          "match": "O Rui disse que, quando chegar a Lisboa, me ligava",
+          "message": "Casi: el futuro de subjuntivo también retrocede: *quando chegasse*."
+        },
+        {
+          "match": "O Rui disse que, quando chegasse a Lisboa, te ligava",
+          "message": "Casi: el *te* de Rui eras tú, y ahora lo cuentas tú: *me ligava*."
+        },
+        {
+          "match": "O Rui disse que, quando chegou a Lisboa, me ligava",
+          "message": "Casi: *chegou* diría que ya llegó. Para un hecho futuro visto desde el pasado, subjuntivo: *quando chegasse*."
+        },
+        {
+          "match": "O Rui disse que, quando chegara a Lisboa, me ligava",
+          "message": "Casi: *chegara* es el pluscuamperfecto literario. El imperfecto de subjuntivo va en *-sse*: *chegasse*."
+        }
+      ],
+      "hints": [
+        "*Quando chegar* lleva futuro de subjuntivo. Al contarlo en pasado, retrocede como el español *cuando llegara*.",
+        "*Ligo-te* pasa a *me ligava* (o *me ligaria*): cambian la persona y el tiempo."
+      ],
+      "solution": "**O Rui disse que, quando chegasse a Lisboa, me ligava.** (también *me ligaria*)\n\nEl futuro de subjuntivo (*quando chegar*) pasa al imperfeito do subjuntivo (*quando chegasse*), igual que el español pasa de *cuando llegue* a *cuando llegara*. La consecuencia retrocede al imperfeito o al condicional, y el pronombre cambia según quién cuenta: *te* → *me*."
+    },
+    {
+      "id": "ptes-indirecto-prometeu",
+      "type": "choice",
+      "prompt": "Tiago dijo: *Prometo que amanhã pago.* Días después lo cuentas. Marca **todas** las frases correctas.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "multiple": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "O Tiago prometeu que pagava no dia seguinte.",
+          "correct": true,
+          "feedback": "Sí. *Prometer que* + el presente retrocedido (*pagava*, o *pagaria*)."
+        },
+        {
+          "id": "b",
+          "label": "O Tiago prometeu pagar no dia seguinte.",
+          "correct": true,
+          "feedback": "Sí. Con el mismo sujeto, *prometer* + infinitivo es muy natural."
+        },
+        {
+          "id": "c",
+          "label": "O Tiago prometeu que pagou no dia seguinte.",
+          "correct": false,
+          "feedback": "Todavía no: *pagou* diría que pagó de verdad. La promesa miraba al futuro: *pagava* o *pagaria*."
+        },
+        {
+          "id": "d",
+          "label": "O Tiago prometeu que pague no dia seguinte.",
+          "correct": false,
+          "feedback": "Todavía no: *prometer que* va con indicativo (o condicional), no con subjuntivo."
+        }
+      ],
+      "hints": [
+        "*Prometer* admite *que* + verbo conjugado o, con el mismo sujeto, un infinitivo.",
+        "Hay dos respuestas correctas."
+      ],
+      "solution": "Son correctas **a** y **b**.\n\n*Prometer que* lleva el tiempo retrocedido, en indicativo o condicional (*pagava*, *pagaria*), y con el mismo sujeto también se dice *prometeu pagar*. *Amanhã* pasa a *no dia seguinte* porque lo cuentas días después."
+    },
+    {
+      "id": "ptes-indirecto-respondeu",
+      "type": "text",
+      "prompt": "Traduce al portugués:\n\n**Contestó que no lo sabía.**",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "respondeu que não sabia",
+        "respondeu que não o sabia",
+        "Ele respondeu que não sabia",
+        "Ele respondeu que não o sabia",
+        "Ela respondeu que não sabia",
+        "Ela respondeu que não o sabia"
+      ],
+      "feedback": [
+        {
+          "match": "Contestou que não sabia",
+          "message": "Casi: en portugués *contestar* significa «rebatir, impugnar». Para «contestar» en el sentido de responder, *respondeu*."
+        },
+        {
+          "match": "Respondeu que não sabe",
+          "message": "Casi: lo contó en pasado, así que *sabe* retrocede: *não sabia*."
+        },
+        {
+          "match": "Respondeu que não lo sabia",
+          "message": "Casi: *lo* es español. Omite el pronombre (*não sabia*) o usa *o*: *não o sabia*."
+        }
+      ],
+      "hints": [
+        "Cuidado con el falso amigo: el portugués *contestar* no significa «responder».",
+        "*Saber* en imperfeito: *sabia*. El *lo* se suele callar."
+      ],
+      "solution": "**Respondeu que não sabia.**\n\nEl verbo para «contestar» es *responder*: el portugués *contestar* significa «rebatir, protestar» (*contestou a decisão*: impugnó la decisión). El *lo* se suele omitir; *não o sabia* es correcto, pero más formal."
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "lesson": "oratoria",
+  "exercises": [
+    {
+      "id": "ptes-oratoria-anafora",
+      "type": "choice",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "*Quatro mil alunos. Quatro mil cadernos corrigidos ao serão. Quatro mil nomes que a Teresa sabia de cor.* ¿Qué figura domina este pasaje?",
+      "options": [
+        { "id": "a", "label": "Anáfora: las tres frases empiezan igual.", "correct": true, "feedback": "¡Eso es! *Quatro mil* abre las tres frases, y como son tres, forman además una tríada." },
+        { "id": "b", "label": "Quiasmo: los términos se cruzan en espejo.", "correct": false, "feedback": "Todavía no: en un quiasmo los términos se invierten (AB, BA). Aquí se repite el comienzo." },
+        { "id": "c", "label": "Antítesis: se oponen dos contrarios.", "correct": false, "feedback": "Todavía no: no hay ninguna oposición; las tres frases suman en la misma dirección." },
+        { "id": "d", "label": "Pregunta retórica.", "correct": false, "feedback": "Todavía no: no hay ninguna pregunta en el pasaje." }
+      ],
+      "hints": [
+        "Mira cómo empieza cada frase.",
+        "Su nombre griego significa algo así como «volver a traer»: lo que vuelve es el principio de la frase."
+      ],
+      "solution": "Es una **anáfora**: *Quatro mil…* se repite al comienzo de tres frases seguidas. Como son tres elementos paralelos, el pasaje es también una **tríada**, y cada frase añade algo más concreto (alumnos, cuadernos, nombres)."
+    },
+    {
+      "id": "ptes-oratoria-quiasmo",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "*Não é a escola que faz o professor; é o professor que faz a escola.* ¿Qué figura es?",
+      "options": [
+        { "id": "a", "label": "Quiasmo: escola–professor, professor–escola.", "correct": true, "feedback": "¡Muy bien! Los dos términos se cruzan en espejo, y el cruce da la idea: es el profesor quien hace la escuela." },
+        { "id": "b", "label": "Anáfora.", "correct": false, "feedback": "Casi: las dos mitades empiezan de forma parecida, pero lo que importa es que *escola* y *professor* cambian de lugar." },
+        { "id": "c", "label": "Gradación.", "correct": false, "feedback": "Todavía no: una gradación sube de menos a más en varios pasos. Aquí hay dos términos que se invierten." },
+        { "id": "d", "label": "Apóstrofe.", "correct": false, "feedback": "Todavía no: la apóstrofe se dirige a un ausente o a una cosa (*E tu, velha escola…*). Aquí nadie recibe la palabra." }
+      ],
+      "hints": [
+        "Escribe las dos mitades una debajo de la otra.",
+        "¿Qué pasa con el orden de *escola* y *professor*?"
+      ],
+      "solution": "Es un **quiasmo**: A (escola) – B (professor) / B (professor) – A (escola). La inversión obliga a comparar las dos ideas y deja la segunda, la importante, al final."
+    },
+    {
+      "id": "ptes-oratoria-solo-brasil",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "multiple": true,
+      "prompt": "¿Qué palabras o fórmulas son **propias de Brasil**? Marca todas las correctas.",
+      "options": [
+        { "id": "a", "label": "*Excelentíssimo Senhor Prefeito*", "correct": true, "feedback": "¡Sí! En Brasil el alcalde es el *prefeito*; en Portugal, el *Presidente da Câmara Municipal*." },
+        { "id": "b", "label": "*a aposentadoria*", "correct": true, "feedback": "¡Sí! Es la jubilación en Brasil; en Portugal se dice *a reforma*." },
+        { "id": "c", "label": "*o paraninfo da turma*", "correct": true, "feedback": "¡Sí! La figura del paraninfo que la promoción elige y que da un discurso es una tradición brasileña." },
+        { "id": "d", "label": "*a Queima das Fitas*", "correct": false, "feedback": "Todavía no: es la gran fiesta estudiantil de Portugal, sobre todo en Coimbra y en Oporto." },
+        { "id": "e", "label": "*Bem hajam!*", "correct": false, "feedback": "Todavía no: este agradecimiento cálido es de Portugal." },
+        { "id": "f", "label": "*Magnífico Reitor*", "correct": false, "feedback": "Casi: se usa en Brasil, pero también en Portugal. No es exclusivo de ninguno." }
+      ],
+      "hints": [
+        "Hay tres de Brasil, dos de Portugal y una que se usa en los dos.",
+        "Piensa en cómo se dice «alcalde» y «jubilación» a cada lado del Atlántico."
+      ],
+      "solution": "Son de Brasil **prefeito**, **aposentadoria** y **paraninfo** (en el sentido de la graduación). *Queima das Fitas* y *Bem hajam!* son de Portugal, y *Magnífico Reitor* se usa en los dos países."
+    },
+    {
+      "id": "ptes-oratoria-aposentar",
+      "type": "text",
+      "lang": "pt-BR",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Escribe en infinitivo el verbo que se usa **en Brasil** para «jubilarse».",
+      "answers": ["aposentar-se", "se aposentar", "aposentar"],
+      "feedback": [
+        { "match": "jubilar-se", "message": "Todavía no: en las universidades brasileñas, *jubilar* a un alumno es darlo de baja por agotar el plazo de la carrera. La jubilación es otra palabra." },
+        { "match": "reformar-se", "message": "Casi: así se dice en Portugal. En Brasil, *reforma* suena sobre todo a obras en casa." },
+        { "match": "jubilar", "message": "Todavía no: en Brasil, *jubilar* tiene que ver con dar de baja a un estudiante. Busca el verbo de *aposentadoria*." }
+      ],
+      "hints": [
+        "Es el verbo de *aposentadoria*.",
+        "Es pronominal, como «jubilarse»."
+      ],
+      "solution": "**Aposentar-se** (o, en el orden del habla brasileña, *se aposentar*): *Ela vai se aposentar em março.* En Portugal se dice *reformar-se*: *Ela vai reformar-se em março.*"
+    },
+    {
+      "id": "ptes-oratoria-brinde",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "Completa la fórmula con una palabra: *Proponho um ___ aos noivos!* (Propongo un brindis por los novios.)",
+      "answers": ["brinde"],
+      "feedback": [
+        { "match": "brindis", "message": "Casi: esa es la palabra española. En portugués termina en -e." },
+        { "match": "brinde aos", "message": "Casi: escribe solo la palabra que falta." }
+      ],
+      "hints": [
+        "Viene del verbo *brindar*.",
+        "Termina en -e, como *convite* o *bilhete*."
+      ],
+      "solution": "**Brinde**: *Proponho um brinde aos noivos!* Fíjate también en la preposición: en portugués se brinda **a** alguien (*aos noivos*, *à Teresa*), donde el español dice «por»."
+    },
+    {
+      "id": "ptes-oratoria-brindis",
+      "type": "choice",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "multiple": true,
+      "prompt": "Levantas la copa en una cena. ¿Qué puedes decir para brindar? Marca todas las correctas.",
+      "options": [
+        { "id": "a", "label": "*Saúde!*", "correct": true, "feedback": "¡Sí! El brindis universal, en Brasil y en Portugal." },
+        { "id": "b", "label": "*Tim-tim!*", "correct": true, "feedback": "¡Sí! Muy habitual en Brasil, imitando el sonido de las copas." },
+        { "id": "c", "label": "*À nossa!*", "correct": true, "feedback": "¡Sí! «¡Por nosotros!», sobre todo en Portugal." },
+        { "id": "d", "label": "*Bom proveito!*", "correct": false, "feedback": "Todavía no: es «¡buen provecho!», lo que se dice a quien va a comer, no un brindis." },
+        { "id": "e", "label": "*Parabéns!*", "correct": false, "feedback": "Todavía no: es «¡felicidades!, ¡enhorabuena!». Puede ir en el discurso, pero no es la fórmula del brindis." }
+      ],
+      "hints": [
+        "Hay tres fórmulas de brindis.",
+        "Una de las incorrectas se dice al empezar a comer."
+      ],
+      "solution": "Para brindar: **Saúde!** (en todas partes), **Tim-tim!** (sobre todo en Brasil) y **À nossa!** (sobre todo en Portugal). *Bom proveito* se dice a quien come; *Parabéns*, a quien celebra algo."
+    },
+    {
+      "id": "ptes-oratoria-excelentissimo",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Escribe en portugués el tratamiento «Excelentísimo».",
+      "answers": ["Excelentíssimo"],
+      "feedback": [
+        { "match": "Excelentísimo", "message": "Casi: el superlativo portugués se escribe con dos eses, -íssimo. Con una sola, la s entre vocales sonaría [z]." },
+        { "match": "Excelentissimo", "message": "Casi: las eses están bien; falta la tilde de la í." }
+      ],
+      "hints": [
+        "El superlativo portugués termina en -íssimo.",
+        "Entre vocales, una s sola suena [z]; para el sonido [s] hace falta ss."
+      ],
+      "solution": "**Excelentíssimo**, con -íssimo, como *muitíssimo*, *queridíssimo* o *belíssimo*. La doble s mantiene el sonido [s] entre vocales; con una sola, sonaría [z], como en *casa*."
+    },
+    {
+      "id": "ptes-oratoria-vossa-excelencia",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "*Vossa Excelência ___ toda a razão.* ¿Qué forma del verbo *ter* va en el hueco?",
+      "options": [
+        { "id": "a", "label": "*tem*", "correct": true, "feedback": "¡Exacto! *Vossa Excelência* lleva el verbo en tercera persona del singular, como *você* o *o senhor*." },
+        { "id": "b", "label": "*tendes*", "correct": false, "feedback": "Casi: el *vossa* invita a usar *vós*, pero el tratamiento concuerda en tercera persona." },
+        { "id": "c", "label": "*tens*", "correct": false, "feedback": "Todavía no: *tens* es la forma de *tu*, demasiado familiar y gramaticalmente incorrecta aquí." },
+        { "id": "d", "label": "*têm*", "correct": false, "feedback": "Casi: es tercera persona, pero del plural. Se habla a una sola persona." }
+      ],
+      "hints": [
+        "Piensa en cómo concuerda *você*.",
+        "*Vossa Excelência* es una sola persona."
+      ],
+      "solution": "**Tem.** *Vossa Excelência* se dirige a la persona, pero concuerda en tercera persona del singular, y sus posesivos son *seu*, *sua*: *Vossa Excelência tem toda a razão*; *Vossa Excelência e a sua equipa*."
+    },
+    {
+      "id": "ptes-oratoria-comeco",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Completa la antítesis con una palabra: *Não estamos celebrando um fim. Estamos celebrando um ___.*",
+      "answers": ["começo", "início", "princípio"],
+      "feedback": [
+        { "match": "comienzo", "message": "Casi: esa es la palabra española. En portugués se escribe con ç." },
+        { "match": "comeco", "message": "Casi: falta la cedilla: *começo*. Sin ella, la c sonaría [k]." },
+        { "match": "inicio", "message": "Casi: la palabra es correcta, pero en portugués lleva tilde: *início*." }
+      ],
+      "hints": [
+        "El contrario de *um fim*.",
+        "Viene del verbo *começar*."
+      ],
+      "solution": "**Começo** (también *início* o *princípio*). La antítesis *um fim / um começo* es el cierre clásico de un discurso de graduación: da la vuelta a lo que el público espera."
+    },
+    {
+      "id": "ptes-oratoria-vogais",
+      "type": "choice",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "Das un discurso en Lisboa. ¿Cómo conviene pronunciar *professores*?",
+      "options": [
+        { "id": "a", "label": "[pɾu.fɨ.ˈso.ɾɨʃ]: despacio, con todas las sílabas, pero con las átonas reducidas.", "correct": true, "feedback": "¡Muy bien! Claridad sin perder el portugués: cada sílaba se oye, y las átonas siguen siendo breves y relajadas." },
+        { "id": "b", "label": "[pro.fe.ˈso.res]: con vocales españolas, para que se entienda mejor.", "correct": false, "feedback": "Casi: se entiende, pero suena a español. En Portugal las átonas se reducen también en un discurso." },
+        { "id": "c", "label": "[pɾfˈsoɾʃ]: como en la conversación rápida.", "correct": false, "feedback": "Casi: así puede sonar en una charla rápida, pero en un discurso las sílabas se tragan demasiado." },
+        { "id": "d", "label": "[pɾofeˈsoɾis]: como en Brasil.", "correct": false, "feedback": "Todavía no: es una buena pronunciación brasileña, pero estás en Lisboa. Las dos variedades son válidas; mezclar rasgos, no tanto." }
+      ],
+      "hints": [
+        "En el habla de Portugal las vocales átonas se reducen mucho.",
+        "Un discurso pide ir despacio, no cambiar de lengua."
+      ],
+      "solution": "En un discurso en Portugal, lo ideal es **[pɾu.fɨ.ˈso.ɾɨʃ]**: más despacio que en la conversación, con cada sílaba presente, pero con las átonas reducidas a [u] y [ɨ]. Las vocales españolas suenan extranjeras, y el habla rápida se traga demasiado."
+    },
+    {
+      "id": "ptes-oratoria-paraninfo",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "En una *formatura* brasileña, ¿quién es el *paraninfo*?",
+      "options": [
+        { "id": "a", "label": "Una persona, a menudo un profesor, a quien la promoción elige para homenajear y que da un discurso.", "correct": true, "feedback": "¡Eso es! Es un gran honor, y su discurso es uno de los momentos centrales de la ceremonia." },
+        { "id": "b", "label": "El alumno que habla en nombre de toda la promoción.", "correct": false, "feedback": "Casi: ese es el *orador da turma*. El paraninfo es alguien a quien la promoción homenajea." },
+        { "id": "c", "label": "El rector, que entrega los títulos.", "correct": false, "feedback": "Todavía no: el rector preside el acto, pero no es el paraninfo." },
+        { "id": "d", "label": "El padrino de boda de uno de los graduados.", "correct": false, "feedback": "Todavía no: la palabra tuvo ese sentido antiguo, pero en una *formatura* significa otra cosa." }
+      ],
+      "hints": [
+        "No es un alumno.",
+        "La promoción lo elige para rendirle homenaje."
+      ],
+      "solution": "El **paraninfo** es la persona (a menudo un profesor querido) que la promoción elige como su padrino o madrina, a quien homenajea y que pronuncia un discurso. El alumno que habla por todos es el *orador da turma*."
+    },
+    {
+      "id": "ptes-oratoria-tenho-dito",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "Escribe en portugués la fórmula solemne de cierre que equivale a «He dicho».",
+      "answers": ["Tenho dito"],
+      "feedback": [
+        { "match": "Hei dito", "message": "Casi: el portugués casi nunca usa *haver* como auxiliar del pretérito compuesto. Aquí el auxiliar es *ter*." },
+        { "match": "He dito", "message": "Casi: *he* no existe en portugués. El auxiliar de este tiempo es *ter*." },
+        { "match": "Disse", "message": "Casi: *disse* es «dije». La fórmula fija usa el tiempo compuesto con *ter*." }
+      ],
+      "hints": [
+        "Es un tiempo compuesto, pero con otro auxiliar que en español.",
+        "*Ter* en primera persona del presente + el participio de *dizer*."
+      ],
+      "solution": "**Tenho dito.** Es una de las pocas fórmulas en que el compuesto *tenho* + participio no expresa repetición: es un cierre fijo de la oratoria parlamentaria y solemne. Recuerda que el portugués forma este tiempo con *ter*, no con *haver*."
+    },
+    {
+      "id": "ptes-oratoria-obrigada",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "Ana termina su discurso ante un auditorio lleno. ¿Qué dice para dar las gracias? (dos palabras)",
+      "answers": ["Muito obrigada"],
+      "feedback": [
+        { "match": "Muito obrigado", "message": "Casi: *obrigado* concuerda con quien habla, no con el público. Ana es mujer." },
+        { "match": "Muitas obrigadas", "message": "Todavía no: *muito* no varía aquí, y *obrigada* va en singular porque habla una sola persona." },
+        { "match": "Muitas gracias", "message": "Todavía no: es portuñol. En portugués se agradece con *obrigado* u *obrigada*." }
+      ],
+      "hints": [
+        "*Obrigado* significa algo así como «agradecido»: concuerda con quien lo siente.",
+        "Ana es una mujer que habla sola."
+      ],
+      "solution": "**Muito obrigada.** *Obrigado/obrigada* concuerda con la persona que agradece (literalmente, «agradecido/agradecida»), no con quien escucha. Un orador dice *Muito obrigado*."
+    }
+  ]
+}

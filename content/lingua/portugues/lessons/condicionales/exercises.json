@@ -1,0 +1,589 @@
+{
+  "lesson": "condicionales",
+  "exercises": [
+    {
+      "id": "ptes-cond-si-tuviera-tiempo",
+      "type": "choice",
+      "prompt": "¿Cómo se dice **Si tuviera tiempo, viajaría más**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "options": [
+        {
+          "id": "a",
+          "label": "Se eu tivesse tempo, viajaria mais.",
+          "correct": true,
+          "feedback": "Sí. *Se* + imperfeito do subjuntivo (*tivesse*) + condicional (*viajaria*): la misma arquitectura que en español."
+        },
+        {
+          "id": "b",
+          "label": "Se eu tivera tempo, viajaria mais.",
+          "correct": false,
+          "feedback": "Todavía no: *tivera* es el pluscuamperfecto literario («había tenido»). El imperfecto de subjuntivo tiene una sola forma, en *-sse*: *tivesse*."
+        },
+        {
+          "id": "c",
+          "label": "Se eu tiver tempo, viajaria mais.",
+          "correct": false,
+          "feedback": "Todavía no: *tiver* es el futuro de subjuntivo, para condiciones reales (*Se eu tiver tempo, viajo*). Con *viajaria*, la condición es una hipótesis: *tivesse*."
+        },
+        {
+          "id": "d",
+          "label": "Se eu teria tempo, viajaria mais.",
+          "correct": false,
+          "feedback": "Todavía no: después de *se* condicional nunca va el condicional, ni en portugués ni en el español normativo. Di *Se eu tivesse tempo*."
+        }
+      ],
+      "hints": [
+        "*Tuviera* es un imperfecto de subjuntivo. En portugués solo tiene una forma, la de *-sse*.",
+        "Sale del perfeito *tiveram*: quita *-ram* y añade *-sse*."
+      ],
+      "solution": "**Se eu tivesse tempo, viajaria mais.**\n\nEl imperfecto de subjuntivo se forma desde la tercera persona del plural del perfeito: *tiveram* → *tive-* → *tivesse*. Donde el español duda entre *tuviera* y *tuviese*, el portugués solo tiene *tivesse*. La forma *tivera* existe, pero es el pluscuamperfecto literario (*había tenido*)."
+    },
+    {
+      "id": "ptes-cond-fizesse",
+      "type": "text",
+      "prompt": "Completa con el imperfeito do subjuntivo de *fazer*:\n\n*Se eu ___ isso, a minha mãe ficaria furiosa.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "fizesse"
+      ],
+      "feedback": [
+        {
+          "match": "fazesse",
+          "message": "Casi: *fazer* es irregular y el subjuntivo sale del perfeito *fizeram*, no del infinitivo: *fizesse*."
+        },
+        {
+          "match": "fizera",
+          "message": "Todavía no: *fizera* es el pluscuamperfecto literario («había hecho»). Para el imperfecto de subjuntivo, la forma en *-sse*: *fizesse*."
+        },
+        {
+          "match": "faria",
+          "message": "Todavía no: *faria* es el condicional, que va en la otra mitad (*ficaria*). Después de *se*, imperfeito do subjuntivo: *fizesse*."
+        },
+        {
+          "match": "fizer",
+          "message": "Casi: *fizer* es el futuro de subjuntivo, para condiciones reales (*Se eu fizer isso, ela fica furiosa*). Con *ficaria*, la condición es una hipótesis: *fizesse*."
+        }
+      ],
+      "hints": [
+        "Busca el perfeito de *fazer* en la tercera persona del plural: *eles fizeram*.",
+        "Quita *-ram* y añade *-sse*."
+      ],
+      "solution": "**fizesse**: *Se eu fizesse isso, a minha mãe ficaria furiosa.*\n\n*Fazer* es irregular en el perfeito (*fiz, fez, fizeram*), y el subjuntivo hereda esa raíz: *fizeram* → *fize-* → *fizesse* (como *hiciera* sale de *hicieron*). La *e* es abierta, como en *fizeram*: por eso *nós fizéssemos* lleva tilde aguda."
+    },
+    {
+      "id": "ptes-cond-fossemos",
+      "type": "text",
+      "prompt": "Completa con el imperfeito do subjuntivo de *ser* (*nós*):\n\n*Se nós ___ mais novos, íamos de mochila pela Europa.*",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "fôssemos"
+      ],
+      "feedback": [
+        {
+          "match": "fossemos",
+          "message": "Casi: la forma de *nós* lleva tilde, como *fuéramos*: *fôssemos*, con circunflejo porque la *o* es cerrada."
+        },
+        {
+          "match": "fóssemos",
+          "message": "Casi: la *o* de *foram* es cerrada [o], así que la tilde es circunfleja: *fôssemos*."
+        },
+        {
+          "match": "fôramos",
+          "message": "Todavía no: *fôramos* es el pluscuamperfecto literario («habíamos sido»). El imperfecto de subjuntivo va en *-sse*: *fôssemos*."
+        },
+        {
+          "match": "seríamos",
+          "message": "Todavía no: *seríamos* es el condicional. Después de *se* va el imperfeito do subjuntivo: *fôssemos*."
+        }
+      ],
+      "hints": [
+        "*Ser* y *ir* comparten el perfeito: *eles foram*.",
+        "La forma de *nós* lleva tilde, como *fuéramos*. ¿Aguda o circunfleja? Depende de cómo suena la *o* de *foram*."
+      ],
+      "solution": "**fôssemos**: *Se nós fôssemos mais novos, íamos de mochila pela Europa.*\n\n*Foram* → *fo-* → *fosse*, *fôssemos*. La forma de *nós* siempre lleva tilde, y aquí es circunfleja porque la *o* de *foram* es cerrada [o]. (*Íamos* es el imperfeito que se usa al hablar en lugar del condicional *iríamos*.)"
+    },
+    {
+      "id": "ptes-cond-se-chover",
+      "type": "choice",
+      "prompt": "Elige la forma correcta:\n\n*Se ___ amanhã, o jogo é adiado.*",
+      "difficulty": "core",
+      "mode": "H",
+      "options": [
+        {
+          "id": "a",
+          "label": "chover",
+          "correct": true,
+          "feedback": "Sí. Una condición real sobre el futuro lleva futuro de subjuntivo, y la consecuencia va en presente: *o jogo é adiado*."
+        },
+        {
+          "id": "b",
+          "label": "chove",
+          "correct": false,
+          "feedback": "Todavía no: es el calco del español *si llueve*. Para una condición sobre el futuro, el portugués usa el futuro de subjuntivo: *chover*."
+        },
+        {
+          "id": "c",
+          "label": "chovesse",
+          "correct": false,
+          "feedback": "Casi: *chovesse* sirve para una hipótesis, pero entonces la consecuencia iría en condicional (*o jogo seria adiado*). Con *é adiado*, la condición es real: *chover*."
+        },
+        {
+          "id": "d",
+          "label": "choveria",
+          "correct": false,
+          "feedback": "Todavía no: después de *se* condicional nunca va el condicional."
+        }
+      ],
+      "hints": [
+        "Mira la consecuencia: *é adiado* está en presente. ¿Hablamos de una posibilidad real o de una hipótesis?",
+        "Las condiciones reales sobre el futuro llevan el tiempo que viste en la lección de B1 sobre el futuro de subjuntivo."
+      ],
+      "solution": "**chover**: *Se chover amanhã, o jogo é adiado.* (Si llueve mañana, se aplaza el partido.)\n\nEs una condición real: puede llover. El español pone presente de indicativo (*si llueve*), el portugués futuro de subjuntivo (*se chover*). Si quisieras presentarla como hipótesis, cambiarían las dos mitades: *Se chovesse amanhã, o jogo seria adiado.*"
+    },
+    {
+      "id": "ptes-cond-si-lo-hubiera-sabido",
+      "type": "text",
+      "prompt": "Traduce al portugués:\n\n**Si lo hubiera sabido, habría venido.**",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "Se eu tivesse sabido, eu teria vindo",
+        "Se eu tivesse sabido, eu tinha vindo",
+        "Se eu tivesse sabido, teria vindo",
+        "Se eu tivesse sabido, tinha vindo",
+        "Se eu tivesse sabido eu teria vindo",
+        "Se eu tivesse sabido eu tinha vindo",
+        "Se eu tivesse sabido teria vindo",
+        "Se eu tivesse sabido tinha vindo",
+        "Se tivesse sabido, eu teria vindo",
+        "Se tivesse sabido, eu tinha vindo",
+        "Se tivesse sabido, teria vindo",
+        "Se tivesse sabido, tinha vindo",
+        "Se tivesse sabido eu teria vindo",
+        "Se tivesse sabido eu tinha vindo",
+        "Se tivesse sabido teria vindo",
+        "Se tivesse sabido tinha vindo",
+        "Se eu o tivesse sabido, eu teria vindo",
+        "Se eu o tivesse sabido, eu tinha vindo",
+        "Se eu o tivesse sabido, teria vindo",
+        "Se eu o tivesse sabido, tinha vindo",
+        "Se eu o tivesse sabido eu teria vindo",
+        "Se eu o tivesse sabido eu tinha vindo",
+        "Se eu o tivesse sabido teria vindo",
+        "Se eu o tivesse sabido tinha vindo",
+        "Se o tivesse sabido, eu teria vindo",
+        "Se o tivesse sabido, eu tinha vindo",
+        "Se o tivesse sabido, teria vindo",
+        "Se o tivesse sabido, tinha vindo",
+        "Se o tivesse sabido eu teria vindo",
+        "Se o tivesse sabido eu tinha vindo",
+        "Se o tivesse sabido teria vindo",
+        "Se o tivesse sabido tinha vindo",
+        "Se eu soubesse, eu teria vindo",
+        "Se eu soubesse, eu tinha vindo",
+        "Se eu soubesse, teria vindo",
+        "Se eu soubesse, tinha vindo",
+        "Se eu soubesse eu teria vindo",
+        "Se eu soubesse eu tinha vindo",
+        "Se eu soubesse teria vindo",
+        "Se eu soubesse tinha vindo",
+        "Se soubesse, eu teria vindo",
+        "Se soubesse, eu tinha vindo",
+        "Se soubesse, teria vindo",
+        "Se soubesse, tinha vindo",
+        "Se soubesse eu teria vindo",
+        "Se soubesse eu tinha vindo",
+        "Se soubesse teria vindo",
+        "Se soubesse tinha vindo"
+      ],
+      "feedback": [
+        {
+          "match": "Se eu tivesse sabido, tivesse vindo",
+          "message": "Casi: en español vale *hubiera venido* en las dos mitades, pero en portugués la consecuencia va en condicional: *teria vindo* (o *tinha vindo* al hablar)."
+        },
+        {
+          "match": "Se eu houvesse sabido, haveria vindo",
+          "message": "Casi: se entiende, pero suena literario. El portugués de hoy usa *ter*: *Se eu tivesse sabido, teria vindo*."
+        },
+        {
+          "match": "Se eu tivera sabido, teria vindo",
+          "message": "Casi: *tivera* es una forma literaria. Para el subjuntivo, *tivesse*: *Se eu tivesse sabido, teria vindo*."
+        }
+      ],
+      "hints": [
+        "El pasado que no fue: *se* + *tivesse* + participio, y en la otra mitad *teria* + participio.",
+        "El auxiliar es *ter*, no *haver*. Y el portugués no necesita el *lo*."
+      ],
+      "solution": "**Se eu tivesse sabido, teria vindo.**\n\nUn pasado irreal se construye con *tivesse* + participio y *teria* + participio. Al hablar, *teria vindo* se cambia a menudo por *tinha vindo*, y con *saber* basta muchas veces el imperfeito: *Se eu soubesse, tinha vindo*. Todas son correctas. El auxiliar es siempre *ter*: *houvesse sabido* suena a libro antiguo."
+    },
+    {
+      "id": "ptes-cond-ojala-fuera-verdad",
+      "type": "text",
+      "prompt": "Traduce al portugués:\n\n**¡Ojalá fuera verdad!**",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "Quem me dera que fosse verdade",
+        "Quem me dera que isso fosse verdade",
+        "Quem me dera fosse verdade",
+        "Quem me dera isso fosse verdade",
+        "Oxalá fosse verdade",
+        "Oxalá isso fosse verdade",
+        "Tomara que fosse verdade",
+        "Tomara que isso fosse verdade"
+      ],
+      "feedback": [
+        {
+          "match": "Oxalá seja verdade",
+          "message": "Casi: eso es «ojalá sea verdad», un deseo que puede cumplirse. *¡Ojalá fuera!* pide el imperfeito: *Oxalá fosse verdade*."
+        },
+        {
+          "match": "Tomara que seja verdade",
+          "message": "Casi: eso es «ojalá sea verdad». Para *¡ojalá fuera!*, el imperfeito: *Tomara que fosse verdade*."
+        },
+        {
+          "match": "Quem me dera que fora verdade",
+          "message": "Casi: *fora* es una forma literaria. Di *fosse*: *Quem me dera que fosse verdade*."
+        },
+        {
+          "match": "Oxalá fora verdade",
+          "message": "Casi: *fora* aparece en textos antiguos; hoy se dice *Oxalá fosse verdade*."
+        }
+      ],
+      "hints": [
+        "Es un deseo improbable: lleva imperfeito do subjuntivo.",
+        "Tienes tres maneras de empezar: *Quem me dera (que)*, *Oxalá* o, en Brasil, *Tomara que*."
+      ],
+      "solution": "**Quem me dera que fosse verdade!** También *Oxalá fosse verdade!* o, en Brasil, *Tomara que fosse verdade!*\n\nPara desear algo improbable, el español usa *ojalá* + imperfecto de subjuntivo, y el portugués igual, con *fosse*. *Quem me dera* es la fórmula más expresiva en los dos países; *oxalá* (de la misma raíz árabe que *ojalá*) es más frecuente en Portugal; *tomara que* es el «ojalá» cotidiano de Brasil."
+    },
+    {
+      "id": "ptes-cond-desde-que",
+      "type": "choice",
+      "prompt": "*Podes levar o carro, desde que o tragas antes das dez.*\n\n¿Qué significa aquí *desde que*?",
+      "difficulty": "core",
+      "mode": "H",
+      "options": [
+        {
+          "id": "a",
+          "label": "siempre que, con tal de que",
+          "correct": true,
+          "feedback": "Sí. Con subjuntivo (*tragas*), *desde que* pone una condición: puedes llevarte el coche si lo traes antes de las diez."
+        },
+        {
+          "id": "b",
+          "label": "desde el momento en que",
+          "correct": false,
+          "feedback": "Todavía no: ese sentido temporal existe, pero va con indicativo (*Desde que me mudei, durmo melhor*). Aquí el verbo está en subjuntivo."
+        },
+        {
+          "id": "c",
+          "label": "ya que, puesto que",
+          "correct": false,
+          "feedback": "Todavía no: no explica una causa, pone una condición. Fíjate en el subjuntivo *tragas*."
+        },
+        {
+          "id": "d",
+          "label": "aunque",
+          "correct": false,
+          "feedback": "Todavía no: «aunque» sería *mesmo que* o *embora*. Aquí *desde que* pone una condición."
+        }
+      ],
+      "hints": [
+        "Mira el modo del verbo que sigue: *tragas* es presente de subjuntivo de *trazer*.",
+        "Con indicativo, *desde que* es temporal, como en español; con subjuntivo, es otra cosa."
+      ],
+      "solution": "**Siempre que, con tal de que.** *Puedes llevarte el coche, siempre que lo traigas antes de las diez.*\n\n*Desde que* tiene dos caras: con indicativo es temporal (*desde que cheguei*), con subjuntivo es condicional, como *contanto que*. Es una trampa clásica para el hispanohablante, que solo conoce la primera."
+    },
+    {
+      "id": "ptes-cond-yo-que-tu",
+      "type": "choice",
+      "prompt": "Quieres decir **Yo que tú, no lo compraría.** Marca **todas** las frases correctas.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "multiple": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Se eu fosse você, não compraria.",
+          "correct": true,
+          "feedback": "Sí. Es la fórmula de Brasil. Al hablar, el brasileño suele omitir el pronombre complemento."
+        },
+        {
+          "id": "b",
+          "label": "Se eu fosse a ti, não o comprava.",
+          "correct": true,
+          "feedback": "Sí. Es la fórmula coloquial de Portugal, con esa *a* inesperada y el imperfeito *comprava* en lugar del condicional."
+        },
+        {
+          "id": "c",
+          "label": "No teu lugar, não o compraria.",
+          "correct": true,
+          "feedback": "Sí. *No teu lugar* (en tu lugar) es la opción cuidada de Portugal; en Brasil, *no seu lugar*."
+        },
+        {
+          "id": "d",
+          "label": "Se eu fora você, não compraria.",
+          "correct": false,
+          "feedback": "Todavía no: *fora* es el pluscuamperfecto literario. Para «si yo fuera», *se eu fosse*."
+        },
+        {
+          "id": "e",
+          "label": "Se eu seria você, não compraria.",
+          "correct": false,
+          "feedback": "Todavía no: después de *se* nunca va el condicional. *Se eu fosse você*."
+        },
+        {
+          "id": "f",
+          "label": "Se eu for você, não compro.",
+          "correct": false,
+          "feedback": "Todavía no: *for* es futuro de subjuntivo, para algo que puede pasar de verdad. Ser tú es una hipótesis imposible: *se eu fosse*."
+        }
+      ],
+      "hints": [
+        "Es una hipótesis imposible: *se* + imperfeito do subjuntivo.",
+        "Hay tres respuestas correctas: una brasileña, una portuguesa coloquial y una portuguesa más cuidada."
+      ],
+      "solution": "Son correctas **a**, **b** y **c**.\n\nPara aconsejar, Brasil dice *Se eu fosse você…*, y Portugal, al hablar, *Se eu fosse a ti…* (o, con más cuidado, *No teu lugar…*). La consecuencia puede ir en condicional (*compraria*) o, al hablar, en imperfeito (*comprava*). Lo que nunca va después de *se* es el condicional ni la forma *fora*."
+    },
+    {
+      "id": "ptes-cond-faria",
+      "type": "text",
+      "prompt": "Completa con el **condicional** de *fazer*:\n\n*Com mais tempo, eu ___ um curso de cerâmica.*",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "faria"
+      ],
+      "feedback": [
+        {
+          "match": "fazeria",
+          "message": "Casi: *fazer* es irregular en el condicional, como *hacer* en español: *faria*."
+        },
+        {
+          "match": "fazia",
+          "message": "Casi: al hablar se oye mucho, sobre todo en Portugal, pero aquí pedimos el condicional: *faria*."
+        },
+        {
+          "match": "fizesse",
+          "message": "Todavía no: *fizesse* es el imperfeito do subjuntivo, que va después de *se*. La consecuencia lleva condicional: *faria*."
+        }
+      ],
+      "hints": [
+        "El condicional se forma como el futuro, con *-ia* en vez de *-ei*.",
+        "*Fazer* tiene la misma raíz corta en el futuro (*farei*) y en el condicional."
+      ],
+      "solution": "**faria**: *Com mais tempo, eu faria um curso de cerâmica.*\n\n*Fazer*, *dizer* y *trazer* pierden *-ze-* en el futuro y en el condicional: *faria*, *diria*, *traria*, como en español *haría*, *diría* y *traería*. Al hablar, sobre todo en Portugal, oirás también *fazia*."
+    },
+    {
+      "id": "ptes-cond-comprava-significa",
+      "type": "choice",
+      "prompt": "Una amiga de Oporto te dice: *Se tivesse dinheiro, comprava uma casa no campo.*\n\n¿Qué significa aquí *comprava*?",
+      "difficulty": "core",
+      "mode": "H",
+      "options": [
+        {
+          "id": "a",
+          "label": "compraría",
+          "correct": true,
+          "feedback": "Sí. Al hablar, en Portugal sobre todo, el imperfeito sustituye muy a menudo al condicional después de una hipótesis."
+        },
+        {
+          "id": "b",
+          "label": "compraba (por costumbre, en el pasado)",
+          "correct": false,
+          "feedback": "Todavía no: la hipótesis *se tivesse dinheiro* (si tuviera dinero) obliga a leerlo como un condicional."
+        },
+        {
+          "id": "c",
+          "label": "había comprado",
+          "correct": false,
+          "feedback": "Todavía no: eso sería *tinha comprado*. *Comprava* es el imperfeito usado como condicional."
+        },
+        {
+          "id": "d",
+          "label": "compre",
+          "correct": false,
+          "feedback": "Todavía no: *compre* es presente de subjuntivo, y aquí *comprava* es un imperfeito de indicativo con valor de condicional."
+        }
+      ],
+      "hints": [
+        "La primera mitad es una hipótesis: *se* + imperfeito do subjuntivo.",
+        "Piensa en el español coloquial *si tuviera dinero, me compraba una casa*."
+      ],
+      "solution": "**Compraría.** *Si tuviera dinero, me compraría una casa en el campo.*\n\nEn la conversación, el imperfeito ocupa muy a menudo el lugar del condicional: *comprava* = *compraria*. Es muy común en Portugal y frecuente en Brasil, donde también se oye *ia comprar*. El español coloquial hace algo parecido (*me la compraba*)."
+    },
+    {
+      "id": "ptes-cond-lisboa",
+      "type": "text",
+      "prompt": "Traduce al portugués:\n\n**Si hubiera aceptado aquel trabajo, ahora viviría en Lisboa.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "Se eu tivesse aceitado aquele emprego, agora moraria em Lisboa",
+        "Se eu tivesse aceitado aquele emprego, agora viveria em Lisboa",
+        "Se eu tivesse aceitado aquele emprego, agora morava em Lisboa",
+        "Se eu tivesse aceitado aquele emprego, agora vivia em Lisboa",
+        "Se eu tivesse aceitado aquele emprego, hoje moraria em Lisboa",
+        "Se eu tivesse aceitado aquele emprego, hoje viveria em Lisboa",
+        "Se eu tivesse aceitado aquele emprego, hoje morava em Lisboa",
+        "Se eu tivesse aceitado aquele emprego, hoje vivia em Lisboa",
+        "Se eu tivesse aceitado aquele emprego agora moraria em Lisboa",
+        "Se eu tivesse aceitado aquele emprego agora viveria em Lisboa",
+        "Se eu tivesse aceitado aquele emprego agora morava em Lisboa",
+        "Se eu tivesse aceitado aquele emprego agora vivia em Lisboa",
+        "Se eu tivesse aceitado aquele emprego hoje moraria em Lisboa",
+        "Se eu tivesse aceitado aquele emprego hoje viveria em Lisboa",
+        "Se eu tivesse aceitado aquele emprego hoje morava em Lisboa",
+        "Se eu tivesse aceitado aquele emprego hoje vivia em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho, agora moraria em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho, agora viveria em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho, agora morava em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho, agora vivia em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho, hoje moraria em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho, hoje viveria em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho, hoje morava em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho, hoje vivia em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho agora moraria em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho agora viveria em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho agora morava em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho agora vivia em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho hoje moraria em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho hoje viveria em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho hoje morava em Lisboa",
+        "Se eu tivesse aceitado aquele trabalho hoje vivia em Lisboa",
+        "Se tivesse aceitado aquele emprego, agora moraria em Lisboa",
+        "Se tivesse aceitado aquele emprego, agora viveria em Lisboa",
+        "Se tivesse aceitado aquele emprego, agora morava em Lisboa",
+        "Se tivesse aceitado aquele emprego, agora vivia em Lisboa",
+        "Se tivesse aceitado aquele emprego, hoje moraria em Lisboa",
+        "Se tivesse aceitado aquele emprego, hoje viveria em Lisboa",
+        "Se tivesse aceitado aquele emprego, hoje morava em Lisboa",
+        "Se tivesse aceitado aquele emprego, hoje vivia em Lisboa",
+        "Se tivesse aceitado aquele emprego agora moraria em Lisboa",
+        "Se tivesse aceitado aquele emprego agora viveria em Lisboa",
+        "Se tivesse aceitado aquele emprego agora morava em Lisboa",
+        "Se tivesse aceitado aquele emprego agora vivia em Lisboa",
+        "Se tivesse aceitado aquele emprego hoje moraria em Lisboa",
+        "Se tivesse aceitado aquele emprego hoje viveria em Lisboa",
+        "Se tivesse aceitado aquele emprego hoje morava em Lisboa",
+        "Se tivesse aceitado aquele emprego hoje vivia em Lisboa",
+        "Se tivesse aceitado aquele trabalho, agora moraria em Lisboa",
+        "Se tivesse aceitado aquele trabalho, agora viveria em Lisboa",
+        "Se tivesse aceitado aquele trabalho, agora morava em Lisboa",
+        "Se tivesse aceitado aquele trabalho, agora vivia em Lisboa",
+        "Se tivesse aceitado aquele trabalho, hoje moraria em Lisboa",
+        "Se tivesse aceitado aquele trabalho, hoje viveria em Lisboa",
+        "Se tivesse aceitado aquele trabalho, hoje morava em Lisboa",
+        "Se tivesse aceitado aquele trabalho, hoje vivia em Lisboa",
+        "Se tivesse aceitado aquele trabalho agora moraria em Lisboa",
+        "Se tivesse aceitado aquele trabalho agora viveria em Lisboa",
+        "Se tivesse aceitado aquele trabalho agora morava em Lisboa",
+        "Se tivesse aceitado aquele trabalho agora vivia em Lisboa",
+        "Se tivesse aceitado aquele trabalho hoje moraria em Lisboa",
+        "Se tivesse aceitado aquele trabalho hoje viveria em Lisboa",
+        "Se tivesse aceitado aquele trabalho hoje morava em Lisboa",
+        "Se tivesse aceitado aquele trabalho hoje vivia em Lisboa"
+      ],
+      "feedback": [
+        {
+          "match": "Se eu tivesse aceitado aquele emprego, agora teria morado em Lisboa",
+          "message": "Casi: *teria morado* sería «habría vivido». La consecuencia es presente (*ahora viviría*): *agora moraria em Lisboa*."
+        },
+        {
+          "match": "Se eu teria aceitado aquele emprego, agora moraria em Lisboa",
+          "message": "Casi: después de *se* no va el condicional. Usa *tivesse aceitado*."
+        },
+        {
+          "match": "Se eu houvesse aceitado aquele emprego, agora moraria em Lisboa",
+          "message": "Casi: el auxiliar del portugués de hoy es *ter*: *Se eu tivesse aceitado…*"
+        },
+        {
+          "match": "Se eu tivesse aceito aquele emprego, agora moraria em Lisboa",
+          "message": "Casi: con *ter* va el participio regular, *aceitado*. *Aceito* va sobre todo con *ser* y *estar* (*foi aceito*)."
+        }
+      ],
+      "hints": [
+        "Las dos mitades no están en el mismo tiempo: la condición es pasada (*hubiera aceptado*), la consecuencia es presente (*ahora viviría*).",
+        "Condición: *tivesse* + participio regular. Consecuencia: condicional simple (*moraria* o *viveria*)."
+      ],
+      "solution": "**Se eu tivesse aceitado aquele emprego, agora moraria em Lisboa.**\n\nEs un condicional mixto, como en español: un pasado que no fue (*tivesse aceitado*) con una consecuencia en el presente (*moraria*, *viveria*; al hablar, *morava*, *vivia*). Con *ter*, el participio es el regular, *aceitado*; las formas cortas *aceito* (Brasil) y *aceite* (Portugal) van con *ser* y *estar*. «Trabajo» como puesto es *emprego*; *trabalho* también sirve."
+    },
+    {
+      "id": "ptes-cond-como-se",
+      "type": "choice",
+      "prompt": "Elige la forma correcta:\n\n*Ele fala como se ___ o dono da empresa.*",
+      "difficulty": "core",
+      "mode": "H",
+      "options": [
+        {
+          "id": "a",
+          "label": "fosse",
+          "correct": true,
+          "feedback": "Sí. *Como se* (como si) va siempre con imperfeito do subjuntivo, igual que en español: *como si fuera*."
+        },
+        {
+          "id": "b",
+          "label": "é",
+          "correct": false,
+          "feedback": "Todavía no: *como se* no admite el presente de indicativo, igual que *como si* en español."
+        },
+        {
+          "id": "c",
+          "label": "seja",
+          "correct": false,
+          "feedback": "Todavía no: el presente de subjuntivo no va con *como se*. Di *fosse*."
+        },
+        {
+          "id": "d",
+          "label": "fora",
+          "correct": false,
+          "feedback": "Casi: *como se fora* aparece en textos literarios antiguos, pero hoy se dice *como se fosse*."
+        }
+      ],
+      "hints": [
+        "Piensa en el español: *habla como si ___ el dueño*.",
+        "En portugués, el imperfecto de subjuntivo solo tiene la forma en *-sse*."
+      ],
+      "solution": "**fosse**: *Ele fala como se fosse o dono da empresa.* (Habla como si fuera el dueño de la empresa.)\n\n*Como se* funciona exactamente como *como si*: siempre con imperfeito do subjuntivo para el presente (*fosse*) y con *tivesse* + participio para el pasado (*como se tivesse visto um fantasma*)."
+    },
+    {
+      "id": "ptes-cond-caso-precise",
+      "type": "text",
+      "prompt": "Completa con el verbo *precisar*:\n\n*Caso você ___ de ajuda, me ligue.*",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "precise"
+      ],
+      "feedback": [
+        {
+          "match": "precisar",
+          "message": "Casi: con *se* sería correcto (*se você precisar*), pero *caso* no admite el futuro de subjuntivo en la norma. Di *caso precise*."
+        },
+        {
+          "match": "precisa",
+          "message": "Todavía no: *caso* siempre va con subjuntivo: *precise*."
+        },
+        {
+          "match": "precisasse",
+          "message": "Casi: *caso precisasse* existe para lo improbable, pero va con un condicional (*eu ajudaria*). Con el imperativo *me ligue*, presente: *precise*."
+        }
+      ],
+      "hints": [
+        "*Caso* siempre va con subjuntivo, pero no con cualquiera.",
+        "La otra mitad es un imperativo (*me ligue*): busca el presente de subjuntivo."
+      ],
+      "solution": "**precise**: *Caso você precise de ajuda, me ligue.* (En caso de que necesites ayuda, llámame.)\n\n*Caso* lleva presente de subjuntivo para lo posible (*caso precise*) e imperfeito para lo improbable, con condicional en la otra mitad (*caso precisasse, eu ajudaria*). Nunca el futuro de subjuntivo, aunque en Brasil se oiga *caso precisar*."
+    }
+  ]
+}
