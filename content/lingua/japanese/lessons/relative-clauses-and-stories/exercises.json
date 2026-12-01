@@ -1,0 +1,278 @@
+{
+  "lesson": "relative-clauses-and-stories",
+  "exercises": [
+    {
+      "id": "ja-rel-book",
+      "type": "choice",
+      "prompt": "Which phrase means **the book I bought yesterday**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "In Japanese the describing clause comes before the noun.",
+        "The clause is in the plain form."
+      ],
+      "options": [
+        { "id": "a", "label": "きのう買った本", "correct": true, "feedback": "Yes: the plain-form clause きのう買った goes straight before 本." },
+        { "id": "b", "label": "本をきのう買った", "correct": false, "feedback": "Not yet: this is a sentence, \"I bought the book yesterday\", not a phrase describing the book." },
+        { "id": "c", "label": "きのう買いました本", "correct": false, "feedback": "Almost: the ます form does not go inside a clause before a noun. Use the plain form: 買った本." },
+        { "id": "d", "label": "本はきのう買った", "correct": false, "feedback": "Not yet: this is a sentence about the book (\"as for the book, I bought it yesterday\")." }
+      ],
+      "solution": "**きのう買った本.** Japanese has no word for *that* or *which*: the clause, in the plain form, simply goes before the noun. In a polite sentence, the politeness comes at the end: これはきのう買った本です."
+    },
+    {
+      "id": "ja-rel-glasses",
+      "type": "choice",
+      "prompt": "Which phrase means **the person wearing glasses**? (めがねをかける: to wear glasses)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The clause is めがねをかけている.",
+        "Nothing comes between a verb clause and its noun."
+      ],
+      "options": [
+        { "id": "a", "label": "めがねをかけている人", "correct": true, "feedback": "Yes: the plain clause + 人." },
+        { "id": "b", "label": "めがねをかけているの人", "correct": false, "feedback": "Not yet: の links nouns (日本人の友だち), not a verb and a noun. Drop it: かけている人." },
+        { "id": "c", "label": "めがねをかけていますの人", "correct": false, "feedback": "Not yet: no ます form, and no の: めがねをかけている人." },
+        { "id": "d", "label": "人のめがねをかけている", "correct": false, "feedback": "Not yet: this says someone is wearing another person's glasses!" }
+      ],
+      "solution": "**めがねをかけている人.** A verb in the plain form attaches directly to the noun. の is only for joining a noun to a noun: 日本人の友だち, a friend who is Japanese."
+    },
+    {
+      "id": "ja-rel-cake",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Write the phrase **the cake my mother made**. Use 母 (はは) and 作る (つくる). Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The clause comes first, in the plain past.",
+        "母が作った + ケーキ."
+      ],
+      "answers": [
+        "母が作ったケーキ",
+        "ははがつくったケーキ",
+        "母がつくったケーキ",
+        "ははが作ったケーキ",
+        "母の作ったケーキ",
+        "ははのつくったケーキ",
+        "母のつくったケーキ",
+        "ははの作ったケーキ"
+      ],
+      "feedback": [
+        { "match": "母が作りましたケーキ", "message": "Almost: inside the clause, use the plain form: 母が作ったケーキ." },
+        { "match": "ははがつくりましたケーキ", "message": "Almost: inside the clause, use the plain form: 母が作ったケーキ." },
+        { "match": "母がつくりましたケーキ", "message": "Almost: inside the clause, use the plain form: 母が作ったケーキ." },
+        { "match": "ははが作りましたケーキ", "message": "Almost: inside the clause, use the plain form: 母が作ったケーキ." },
+        { "match": "ケーキは母が作った", "message": "Almost: that is a sentence (\"my mother made the cake\"). As a phrase, the clause goes before the noun: 母が作ったケーキ." },
+        { "match": "ケーキはははがつくった", "message": "Almost: that is a sentence (\"my mother made the cake\"). As a phrase, the clause goes before the noun: 母が作ったケーキ." },
+        { "match": "ケーキは母がつくった", "message": "Almost: that is a sentence (\"my mother made the cake\"). As a phrase, the clause goes before the noun: 母が作ったケーキ." },
+        { "match": "ケーキはははが作った", "message": "Almost: that is a sentence (\"my mother made the cake\"). As a phrase, the clause goes before the noun: 母が作ったケーキ." },
+        { "match": "母は作ったケーキ", "message": "Almost: inside a clause the subject takes が (or の), not は: 母が作ったケーキ." },
+        { "match": "はははつくったケーキ", "message": "Almost: inside a clause the subject takes が (or の), not は: 母が作ったケーキ." },
+        { "match": "母はつくったケーキ", "message": "Almost: inside a clause the subject takes が (or の), not は: 母が作ったケーキ." },
+        { "match": "ははは作ったケーキ", "message": "Almost: inside a clause the subject takes が (or の), not は: 母が作ったケーキ." }
+      ],
+      "solution": "**母が作ったケーキ** (or 母の作ったケーキ). Inside a clause before a noun, the subject takes が, which may become の. は does not appear inside such a clause."
+    },
+    {
+      "id": "ja-rel-ga-no",
+      "type": "choice",
+      "prompt": "In 私が好きな歌 (my favourite song), which particle can replace が without changing the meaning?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Inside a clause before a noun, the subject's particle has an alternative.",
+        "Think of 背の高い人."
+      ],
+      "options": [
+        { "id": "a", "label": "の", "correct": true, "feedback": "Yes: 私の好きな歌. In a clause before a noun, が can become の." },
+        { "id": "b", "label": "は", "correct": false, "feedback": "Not yet: は marks the topic of a sentence and does not appear inside a clause before a noun." },
+        { "id": "c", "label": "を", "correct": false, "feedback": "Not yet: 好き takes が for the thing liked, and the subject here is 私." },
+        { "id": "d", "label": "に", "correct": false, "feedback": "Not yet: に would change the meaning entirely." }
+      ],
+      "solution": "**の.** Inside a clause that modifies a noun, the subject's が can be replaced by の: 母の作ったケーキ, 背の高い人, 私の好きな歌. The の version is common in writing and set phrases; が is clearer in a long clause."
+    },
+    {
+      "id": "ja-rel-hobby",
+      "type": "choice",
+      "prompt": "Fill the gap: 趣味 (しゅみ) は写真 (しゃしん) を撮る（　）です。 (My hobby is taking photos.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The clause becomes a noun before です.",
+        "Before です, only one of the two nominalisers works."
+      ],
+      "options": [
+        { "id": "a", "label": "こと", "correct": true, "feedback": "Yes: before です, a clause becomes a noun with こと." },
+        { "id": "b", "label": "の", "correct": false, "feedback": "Almost: の turns clauses into nouns too, but not before です. 撮るのです would sound like an explanation: \"it's that I take photos\"." },
+        { "id": "c", "label": "もの", "correct": false, "feedback": "Not yet: もの means a (physical) thing; a hobby is an activity: こと." }
+      ],
+      "solution": "**こと.** こと turns a clause into a noun for facts, ideas and fixed patterns: before です (趣味は撮ることです), and with できる and ある (話すことができる, 行ったことがある)."
+    },
+    {
+      "id": "ja-rel-see",
+      "type": "choice",
+      "prompt": "Fill the gap: 子どもたちが公園 (こうえん) で遊んでいる（　）が見えます。 (I can see the children playing in the park.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "見える is a verb of seeing.",
+        "With verbs of seeing and hearing, one nominaliser is used."
+      ],
+      "options": [
+        { "id": "a", "label": "の", "correct": true, "feedback": "Yes: with 見える, 見る, 聞こえる and 聞く, the clause takes の." },
+        { "id": "b", "label": "こと", "correct": false, "feedback": "Not yet: こと is for facts and ideas. Something you see happening takes の." }
+      ],
+      "solution": "**の.** Verbs of perception (見る, 見える, 聞く, 聞こえる) take a clause with の: 遊んでいるのが見える, ピアノを弾いているのが聞こえる. The rule of thumb: の for what you see, hear and do here and now; こと for facts and ideas."
+    },
+    {
+      "id": "ja-rel-before-bed",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Complete with 寝る (ねる, to go to bed): ＿＿＿、歯 (は) をみがきます。 (Before I go to bed, I brush my teeth.) Type the missing words in kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Before\" is まえに (前に).",
+        "まえに always follows the dictionary form."
+      ],
+      "answers": [
+        "寝る前に",
+        "ねるまえに",
+        "寝るまえに",
+        "ねる前に"
+      ],
+      "feedback": [
+        { "match": "寝た前に", "message": "Almost: まえに always takes the dictionary form, even for the past: 寝る前に." },
+        { "match": "ねたまえに", "message": "Almost: まえに always takes the dictionary form, even for the past: 寝る前に." },
+        { "match": "寝たまえに", "message": "Almost: まえに always takes the dictionary form, even for the past: 寝る前に." },
+        { "match": "ねた前に", "message": "Almost: まえに always takes the dictionary form, even for the past: 寝る前に." },
+        { "match": "寝ます前に", "message": "Almost: use the plain dictionary form before まえに: 寝る前に." },
+        { "match": "ねますまえに", "message": "Almost: use the plain dictionary form before まえに: 寝る前に." },
+        { "match": "寝ますまえに", "message": "Almost: use the plain dictionary form before まえに: 寝る前に." },
+        { "match": "ねます前に", "message": "Almost: use the plain dictionary form before まえに: 寝る前に." },
+        { "match": "寝る前", "message": "Almost: add に: 寝る前に." },
+        { "match": "ねるまえ", "message": "Almost: add に: 寝る前に." },
+        { "match": "寝るまえ", "message": "Almost: add に: 寝る前に." },
+        { "match": "ねる前", "message": "Almost: add に: 寝る前に." }
+      ],
+      "solution": "**寝る前に.** 〜まえに takes the dictionary form whatever the tense of the sentence: 日本に来る前に、日本語を勉強しました (before I came to Japan, I studied Japanese). With a noun: 食事の前に."
+    },
+    {
+      "id": "ja-rel-after-dinner",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Complete with 食べる: 晩ご飯 (ばんごはん) を＿＿＿、散歩 (さんぽ) をしました。 (After eating dinner, I went for a walk.) Type the missing words in kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"After\" is あとで (後で) or てから.",
+        "あとで follows the た form; てから follows the te-form."
+      ],
+      "answers": [
+        "食べたあとで",
+        "たべたあとで",
+        "食べた後で",
+        "たべた後で",
+        "食べたあと",
+        "たべたあと",
+        "食べた後",
+        "たべた後",
+        "食べてから",
+        "たべてから"
+      ],
+      "feedback": [
+        { "match": "食べるあとで", "message": "Almost: あとで follows the た form: 食べたあとで." },
+        { "match": "たべるあとで", "message": "Almost: あとで follows the た form: 食べたあとで." },
+        { "match": "食べる後で", "message": "Almost: あとで follows the た form: 食べた後で." },
+        { "match": "たべる後で", "message": "Almost: あとで follows the た form: 食べた後で." },
+        { "match": "食べながら", "message": "Not yet: ながら means \"while\": eating and walking at the same time. For \"after\", use 食べたあとで or 食べてから." },
+        { "match": "たべながら", "message": "Not yet: ながら means \"while\": eating and walking at the same time. For \"after\", use 食べたあとで or 食べてから." }
+      ],
+      "solution": "**食べたあとで** (or 食べてから). あとで follows the past た form; てから, after the te-form, stresses the order (first this, then that). まえに, by contrast, always takes the dictionary form."
+    },
+    {
+      "id": "ja-rel-nagara",
+      "type": "choice",
+      "prompt": "Which sentence says **I study while listening to music**? (音楽, おんがく: music)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ながら follows the ます stem.",
+        "The main action, studying, comes last."
+      ],
+      "options": [
+        { "id": "a", "label": "音楽を聞きながら、勉強します。", "correct": true, "feedback": "Yes: ます stem 聞き + ながら, and the main action, 勉強します, at the end." },
+        { "id": "b", "label": "勉強しながら、音楽を聞きます。", "correct": false, "feedback": "Almost: grammatical, but now listening is the main action: \"I listen to music while studying\"." },
+        { "id": "c", "label": "音楽を聞くながら、勉強します。", "correct": false, "feedback": "Not yet: ながら follows the ます stem (聞き), not the dictionary form." },
+        { "id": "d", "label": "音楽を聞いてながら、勉強します。", "correct": false, "feedback": "Not yet: ながら follows the ます stem: 聞きながら." }
+      ],
+      "solution": "**音楽を聞きながら、勉強します。** 〜ながら joins two actions done by the same person at the same time; the main one comes last. For two different people, use とき or 間 (あいだ)."
+    },
+    {
+      "id": "ja-rel-toki",
+      "type": "choice",
+      "prompt": "You want to say you bought this bag **in Kyoto, while you were in Japan**. Which sentence fits?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The tense before とき is measured from the main event.",
+        "You bought the bag after arriving in Japan."
+      ],
+      "options": [
+        { "id": "a", "label": "日本に行ったとき、京都でこのかばんを買いました。", "correct": true, "feedback": "Yes: 行ったとき, once the going was done, so you were in Japan when you bought it." },
+        { "id": "b", "label": "日本に行くとき、京都でこのかばんを買いました。", "correct": false, "feedback": "Almost: 行くとき means you were still on your way, before arriving. That does not fit a purchase in Kyoto." },
+        { "id": "c", "label": "日本に行く前に、京都でこのかばんを買いました。", "correct": false, "feedback": "Not yet: before going to Japan, you could not shop in Kyoto." }
+      ],
+      "solution": "**日本に行ったとき、京都で…** Before とき, the tense is relative to the main event: 行くとき (on the way, before arriving), 行ったとき (having arrived). 日本に行くとき、空港でかばんを買いました would mean you bought it at the airport before you left."
+    },
+    {
+      "id": "ja-rel-story-how",
+      "type": "choice",
+      "prompt": "In the story 青い傘, how did the old man manage to send the box to Haruka?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the paragraph that begins 一週間後.",
+        "The answer is given with the explaining のだ."
+      ],
+      "options": [
+        { "id": "a", "label": "Her name and her school's name were written inside the umbrella.", "correct": true, "feedback": "Yes: 傘の内側に、はるかの名前と学校の名前が書いてあったのだ." },
+        { "id": "b", "label": "Haruka had given him her address at the bus stop.", "correct": false, "feedback": "Not yet: she only said 家はすぐ近くですから. Look at the sentence ending in のだ." },
+        { "id": "c", "label": "He met her mother at the hospital.", "correct": false, "feedback": "Not yet: Haruka's mother only hears the story at the end." },
+        { "id": "d", "label": "He saw Haruka again on the bus a week later.", "correct": false, "feedback": "Not yet: the box arrived at the school's reception desk." }
+      ],
+      "solution": "**Her name and her school's name were written inside the umbrella.** The story explains this with のだ: 傘の内側に、はるかの名前と学校の名前が書いてあったのだ. In narration, のだ gives the reason behind what has just been told."
+    },
+    {
+      "id": "ja-rel-story-box",
+      "type": "text",
+      "lang": "en",
+      "prompt": "In the story, what was in the box besides the umbrella and the letter? Answer in English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look for the sentence that begins 箱の中には.",
+        "お菓子 (おかし); the letter says where they were made."
+      ],
+      "answers": [
+        "sweets",
+        "some sweets",
+        "Japanese sweets",
+        "sweets from his town",
+        "sweets made in his town",
+        "snacks",
+        "some snacks",
+        "candy",
+        "confectionery",
+        "cakes",
+        "some cakes"
+      ],
+      "feedback": [
+        { "match": "a letter", "message": "Almost: the letter is already mentioned. The third thing was お菓子." },
+        { "match": "money", "message": "Not yet: look again at 箱の中には…お菓子が入っていた." }
+      ],
+      "solution": "**Sweets** (お菓子), made in the old man's town: 私の町で作られているお菓子です. Notice the passive inside the clause before お菓子."
+    }
+  ]
+}

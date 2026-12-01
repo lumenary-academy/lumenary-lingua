@@ -1,0 +1,301 @@
+{
+  "lesson": "potential-and-ability",
+  "exercises": [
+    {
+      "id": "ja-pot-kaku",
+      "type": "choice",
+      "prompt": "What is the plain potential of 書く (かく, to write)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "書く is a group 1 (godan) verb.",
+        "Move the last kana from the う column to the え column, and add る."
+      ],
+      "options": [
+        { "id": "a", "label": "書ける", "correct": true, "feedback": "Yes: く becomes け, and る is added: 書ける, \"can write\"." },
+        { "id": "b", "label": "書かれる", "correct": false, "feedback": "Not yet: 書かれる is the passive, \"be written\". The potential of a godan verb is shorter: 書ける." },
+        { "id": "c", "label": "書けられる", "correct": false, "feedback": "Not yet: られる belongs to ichidan verbs. A godan verb only changes its last sound and adds る." },
+        { "id": "d", "label": "書きられる", "correct": false, "feedback": "Not yet: there is no such form. Take the う-sound く to the え-sound け, then add る." }
+      ],
+      "solution": "**書ける.** Group 1 verbs move their final sound from the う column to the え column and add る: 書く → 書ける, 読む → 読める, 話す → 話せる, 待つ → 待てる. The result is an ichidan verb: 書けない, 書けた, 書けます."
+    },
+    {
+      "id": "ja-pot-taberu",
+      "type": "choice",
+      "prompt": "In careful written Japanese, such as a school textbook, what is the potential of 食べる?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "食べる is a group 2 (ichidan) verb.",
+        "Replace る with られる."
+      ],
+      "options": [
+        { "id": "a", "label": "食べられる", "correct": true, "feedback": "Yes: an ichidan verb replaces る with られる." },
+        { "id": "b", "label": "食べれる", "correct": false, "feedback": "Almost: 食べれる is the ら-less form, very common in conversation. Formal writing and textbooks keep 食べられる." },
+        { "id": "c", "label": "食べける", "correct": false, "feedback": "Not yet: ichidan verbs do not change their last sound like godan verbs; る becomes られる." },
+        { "id": "d", "label": "食べさせる", "correct": false, "feedback": "Not yet: 食べさせる is the causative, \"make or let someone eat\", which comes in a later lesson." }
+      ],
+      "solution": "**食べられる.** Ichidan verbs replace る with られる: 見る → 見られる, 起きる → 起きられる. In speech you will often hear the ら-less 食べれる; in writing, the news and exams, 食べられる is the norm."
+    },
+    {
+      "id": "ja-pot-oyogu",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Write the plain potential of 泳ぐ (およぐ, to swim). Type kana or kanji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "泳ぐ is a group 1 (godan) verb ending in ぐ.",
+        "ぐ moves to げ, then add る."
+      ],
+      "answers": [
+        "泳げる",
+        "およげる"
+      ],
+      "feedback": [
+        { "match": "泳げられる", "message": "Not yet: られる is for ichidan verbs. 泳ぐ is godan: ぐ → げ, then る." },
+        { "match": "およげられる", "message": "Not yet: られる is for ichidan verbs. 泳ぐ is godan: ぐ → げ, then る." },
+        { "match": "泳がれる", "message": "Not yet: 泳がれる is a passive form. The potential is 泳げる." },
+        { "match": "およがれる", "message": "Not yet: 泳がれる is a passive form. The potential is 泳げる." },
+        { "match": "泳げます", "message": "Almost: that is the polite form. The plain potential is 泳げる." },
+        { "match": "およげます", "message": "Almost: that is the polite form. The plain potential is 泳げる." }
+      ],
+      "solution": "**泳げる** (およげる). ぐ moves from the う column to the え column (げ), and る is added. Its forms: 泳げない, 泳げた, 泳げます. 「三か月練習して、泳げるようになりました。」"
+    },
+    {
+      "id": "ja-pot-suru",
+      "type": "choice",
+      "prompt": "運転する (うんてんする) means \"to drive\". Which sentence says **I can drive**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "する is irregular, and so is its potential.",
+        "The potential of する is a verb you met in the lesson on は and が."
+      ],
+      "options": [
+        { "id": "a", "label": "運転できます。", "correct": true, "feedback": "Yes: the potential of する is できる, so 運転する → 運転できる. 運転ができます is also right." },
+        { "id": "b", "label": "運転されます。", "correct": false, "feedback": "Not yet: される is the passive (or respectful) form of する, not its potential." },
+        { "id": "c", "label": "運転すれます。", "correct": false, "feedback": "Not yet: する has no form すれる. Its potential is できる." },
+        { "id": "d", "label": "運転しられます。", "correct": false, "feedback": "Not yet: there is no such form. The potential of する is できる." }
+      ],
+      "solution": "**運転できます。** The potential of する is できる, so every する verb makes its potential with できる: 勉強できる, 練習できる. With the noun alone you can also say 運転ができます."
+    },
+    {
+      "id": "ja-pot-kuru",
+      "type": "choice",
+      "prompt": "Which is the potential of 来る (くる) as a textbook writes it?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "来る is irregular: its vowel changes, as in the negative こない.",
+        "It takes the same ending as an ichidan verb."
+      ],
+      "options": [
+        { "id": "a", "label": "来られる (こられる)", "correct": true, "feedback": "Yes: く becomes こ, and られる is added." },
+        { "id": "b", "label": "来れる (これる)", "correct": false, "feedback": "Almost: 来れる is the ら-less form, very common in speech. Textbooks and formal writing keep 来られる." },
+        { "id": "c", "label": "来える (くえる)", "correct": false, "feedback": "Not yet: there is no such form; 来る is irregular." },
+        { "id": "d", "label": "くれる", "correct": false, "feedback": "Not yet: くれる is a different verb, \"to give (to me)\", from a later lesson." }
+      ],
+      "solution": "**来られる** (こられる). 来る changes its vowel (く → こ) and adds られる, like an ichidan verb. In conversation many speakers say 来れる (これる); both are understood, and 来られる is the form for writing."
+    },
+    {
+      "id": "ja-pot-hiragana",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say politely: **I can read hiragana.** Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The potential of 読む (よむ) is 読める.",
+        "ひらがな + が (or を) + the polite potential."
+      ],
+      "answers": [
+        "ひらがなが読めます",
+        "ひらがながよめます",
+        "ひらがなを読めます",
+        "ひらがなをよめます",
+        "ひらがなは読めます",
+        "ひらがなはよめます",
+        "ひらがなを読むことができます",
+        "ひらがなをよむことができます",
+        "私はひらがなが読めます",
+        "わたしはひらがながよめます",
+        "私はひらがながよめます",
+        "わたしはひらがなが読めます",
+        "私はひらがなを読めます",
+        "わたしはひらがなをよめます",
+        "私はひらがなをよめます",
+        "わたしはひらがなを読めます",
+        "私はひらがなを読むことができます",
+        "わたしはひらがなをよむことができます",
+        "私はひらがなをよむことができます",
+        "わたしはひらがなを読むことができます"
+      ],
+      "feedback": [
+        { "match": "ひらがなが読まれます", "message": "Not yet: 読まれる is the passive, \"be read\". The potential of 読む is 読める: ひらがなが読めます." },
+        { "match": "ひらがながよまれます", "message": "Not yet: 読まれる is the passive, \"be read\". The potential of 読む is 読める: ひらがなが読めます." },
+        { "match": "ひらがなが読めることができます", "message": "Almost: use the potential or ことができる, not both: ひらがなが読めます, or ひらがなを読むことができます." },
+        { "match": "ひらがながよめることができます", "message": "Almost: use the potential or ことができる, not both: ひらがなが読めます, or ひらがなを読むことができます." },
+        { "match": "ひらがなが読める", "message": "Almost: that is the plain form. The question asks for polite: 読めます." },
+        { "match": "ひらがながよめる", "message": "Almost: that is the plain form. The question asks for polite: 読めます." }
+      ],
+      "solution": "**ひらがなが読めます。** The traditional particle is が (ひらがなが読めます), but を is common too (ひらがなを読めます). The more formal ひらがなを読むことができます is also right. わたしは can be added or, as usual, left out."
+    },
+    {
+      "id": "ja-pot-mieru",
+      "type": "choice",
+      "prompt": "晴れた (はれた) 日には、ここから海が（　）。 (On clear days you can see the sea from here.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Does the sea reach your eyes by itself, or do you need a chance or a ticket?",
+        "Distance and weather call for the verb meaning \"be visible\"."
+      ],
+      "options": [
+        { "id": "a", "label": "見えます", "correct": true, "feedback": "Yes: the sea comes into view by itself when the weather is clear, so 見える." },
+        { "id": "b", "label": "見られます", "correct": false, "feedback": "Almost: 見られる is \"get to see\", when an opportunity allows it, like a film online. For something visible in the distance, use 見える." },
+        { "id": "c", "label": "見ます", "correct": false, "feedback": "Not yet: 見ます is simply \"look at, watch\", with no *can*; and its object would take を." },
+        { "id": "d", "label": "見せます", "correct": false, "feedback": "Not yet: 見せる means \"to show\"." }
+      ],
+      "solution": "**見えます.** 見える means the sight reaches your eyes by itself: distance, weather and eyesight decide. 見られる, the potential of 見る, means you get the chance to see something: この映画はネットで見られます."
+    },
+    {
+      "id": "ja-pot-kikoeru",
+      "type": "choice",
+      "prompt": "On the phone the line is bad. You say: すみません、声がよく（　）。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The voice is not reaching your ears.",
+        "Use the verb that means \"be audible\"."
+      ],
+      "options": [
+        { "id": "a", "label": "聞こえません", "correct": true, "feedback": "Yes: the sound is not reaching your ears, so 聞こえない." },
+        { "id": "b", "label": "聞けません", "correct": false, "feedback": "Almost: 聞ける means \"get to listen\" (a radio app, a concert you have tickets for). A voice that does not reach your ears is 聞こえない." },
+        { "id": "c", "label": "聞きません", "correct": false, "feedback": "Not yet: 聞きません means \"I don't listen\", which sounds like a refusal!" },
+        { "id": "d", "label": "聞かれません", "correct": false, "feedback": "Not yet: 聞かれる is the passive, \"be heard\" or \"be asked\"." }
+      ],
+      "solution": "**聞こえません.** 聞こえる is about sound reaching your ears: noise, distance, a bad line. 聞ける, the potential of 聞く, is about getting the chance to listen: このアプリで世界中のラジオが聞けます."
+    },
+    {
+      "id": "ja-pot-ranuki",
+      "type": "choice",
+      "prompt": "A friend says 「その映画、ネットで見れるよ。」 with 見れる instead of 見られる. Which statement is accurate?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Think about who says it, and where.",
+        "The lesson describes the two forms without ranking them."
+      ],
+      "options": [
+        { "id": "a", "label": "見れる is a ら-less form, common in everyday speech; formal writing, the news and exams usually keep 見られる.", "correct": true, "feedback": "Yes: both are understood by everyone; they belong to different settings." },
+        { "id": "b", "label": "見れる is a learner's mistake that native speakers never make.", "correct": false, "feedback": "Not yet: a great many native speakers say 見れる; surveys find it about as common as 見られる for this verb." },
+        { "id": "c", "label": "見れる has replaced 見られる, which is now old-fashioned.", "correct": false, "feedback": "Not yet: 見られる is still the form of writing, the news and exams, and many people use it in speech too." },
+        { "id": "d", "label": "見れる is used only in the Kansai region.", "correct": false, "feedback": "Not yet: the ら-less forms are heard all over Japan." }
+      ],
+      "solution": "**The first.** 見れる, 食べれる and 来れる are ら抜き言葉 (らぬきことば), heard everywhere in conversation for most of a century. Formal writing, textbooks, the news and exams keep 見られる. Use られる when you write, and recognise both when you listen."
+    },
+    {
+      "id": "ja-pot-noreru",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Fill in the gap with the right form of 乗る (のる, to ride): 子どものころは自転車 (じてんしゃ) に乗れませんでしたが、十歳で＿＿＿ようになりました。 (As a small child I couldn't ride a bicycle, but at ten I became able to.) Type only the missing word, in kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Before ようになる, use the plain potential.",
+        "乗る is a group 1 verb: る → れ, then る."
+      ],
+      "answers": [
+        "乗れる",
+        "のれる"
+      ],
+      "feedback": [
+        { "match": "乗られる", "message": "Not yet: 乗る looks like an ichidan verb but is group 1, so its potential is 乗れる." },
+        { "match": "のられる", "message": "Not yet: 乗る looks like an ichidan verb but is group 1, so its potential is 乗れる." },
+        { "match": "乗れます", "message": "Almost: before ようになる the verb is plain: 乗れるようになりました." },
+        { "match": "のれます", "message": "Almost: before ようになる the verb is plain: 乗れるようになりました." },
+        { "match": "乗る", "message": "Almost: 乗るようになる would mean \"start riding regularly\". For an ability, use the potential: 乗れる." },
+        { "match": "のる", "message": "Almost: 乗るようになる would mean \"start riding regularly\". For an ability, use the potential: 乗れる." }
+      ],
+      "solution": "**乗れる** (のれる): 十歳で乗れるようになりました. 乗る is group 1, so る moves to れ and る is added. The potential + ようになる says that an ability came with time."
+    },
+    {
+      "id": "ja-pot-no-longer",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Complete the sentence so that it means **As I've got older, I can no longer read small print**: 年を取って (としをとって)、小さい字 (じ) が＿＿＿。 Type the missing words in kana or kanji, polite or plain.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Start from the negative potential of 読む: 読めない.",
+        "ない works like an い-adjective: drop い and add くなる."
+      ],
+      "answers": [
+        "読めなくなりました",
+        "よめなくなりました",
+        "読めなくなった",
+        "よめなくなった"
+      ],
+      "feedback": [
+        { "match": "読めないになりました", "message": "Almost: ない changes like an い-adjective: 読めない → 読めなくなりました." },
+        { "match": "よめないになりました", "message": "Almost: ない changes like an い-adjective: 読めない → 読めなくなりました." },
+        { "match": "読めないようになりました", "message": "Almost: for an ability that has gone, the natural form is 〜なくなる: 読めなくなりました." },
+        { "match": "よめないようになりました", "message": "Almost: for an ability that has gone, the natural form is 〜なくなる: 読めなくなりました." },
+        { "match": "読めなくなります", "message": "Almost: the change has already happened, so use the past: 読めなくなりました." },
+        { "match": "よめなくなります", "message": "Almost: the change has already happened, so use the past: 読めなくなりました." },
+        { "match": "読まなくなりました", "message": "Almost: 読まなくなった means \"I no longer read it\" (by choice). For \"can no longer\", use the potential: 読めなくなりました." },
+        { "match": "よまなくなりました", "message": "Almost: 読まなくなった means \"I no longer read it\" (by choice). For \"can no longer\", use the potential: 読めなくなりました." }
+      ],
+      "solution": "**読めなくなりました** (or plain 読めなくなった). 読める → 読めない → 読めなくなる, the い of ない becoming く as in any い-adjective (高い → 高くなる). 〜なくなる is the opposite of 〜ようになる."
+    },
+    {
+      "id": "ja-pot-koto",
+      "type": "choice",
+      "prompt": "A museum sign says that photographs may be taken in this room. Which sentence is correct? この部屋 (へや) では写真 (しゃしん) を（　）。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "〜ことができる follows the dictionary form.",
+        "Use the potential or ことができる, never both."
+      ],
+      "options": [
+        { "id": "a", "label": "撮ることができます", "correct": true, "feedback": "Yes: dictionary form 撮る (とる) + ことができます, the formal style of signs." },
+        { "id": "b", "label": "撮れることができます", "correct": false, "feedback": "Not yet: this says *can* twice. Use 撮ることができます, or simply 撮れます." },
+        { "id": "c", "label": "撮りことができます", "correct": false, "feedback": "Not yet: こと follows the dictionary form, not the ます stem: 撮ることができます." },
+        { "id": "d", "label": "撮るができます", "correct": false, "feedback": "Almost: a verb needs こと to become a noun before が: 撮ることができます." }
+      ],
+      "solution": "**撮ることができます.** The pattern is dictionary form + ことができる. It means the same as the potential 撮れます but sounds more formal, so it is the usual style of signs, rules and guidebooks."
+    },
+    {
+      "id": "ja-pot-meaning",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What does 「日本語が話せます。」 mean? Answer in English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "話す means \"to speak\".",
+        "話せる is its potential."
+      ],
+      "answers": [
+        "I can speak Japanese",
+        "can speak Japanese",
+        "I am able to speak Japanese",
+        "I'm able to speak Japanese",
+        "able to speak Japanese",
+        "I speak Japanese",
+        "you can speak Japanese",
+        "he can speak Japanese",
+        "she can speak Japanese",
+        "we can speak Japanese",
+        "they can speak Japanese"
+      ],
+      "feedback": [
+        { "match": "I speak", "message": "Almost: say what is spoken. 日本語 is Japanese: I can speak Japanese." },
+        { "match": "I can understand Japanese", "message": "Almost: understanding is わかる. 話せます is \"can speak\"." }
+      ],
+      "solution": "**I can speak Japanese.** 話せます is the polite potential of 話す (to speak). The subject is not said, so it could also be he, she, we or they, depending on the conversation."
+    }
+  ]
+}
