@@ -1,0 +1,304 @@
+{
+  "lesson": "reading-the-news",
+  "exercises": [
+    {
+      "id": "ja-news-dearu",
+      "type": "choice",
+      "prompt": "A report in the written plain style would turn 大きな問題です into which of these?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The written plain style drops です and ます.",
+        "For a noun, the formal written copula is である."
+      ],
+      "options": [
+        { "id": "a", "label": "大きな問題である。", "correct": true, "feedback": "Yes: である is the written copula of reports, essays and much journalism." },
+        { "id": "b", "label": "大きな問題でございます。", "correct": false, "feedback": "Not yet: でございます is very polite spoken keigo, the opposite of the impersonal written style." },
+        { "id": "c", "label": "大きな問題であります。", "correct": false, "feedback": "Almost: であります exists in speeches, but it is polite. The written plain style uses である (or だ)." }
+      ],
+      "solution": "**大きな問題である。** In the written plain style, です becomes だ or, more formally, である. であります and でございます are spoken, polite forms."
+    },
+    {
+      "id": "ja-news-oku",
+      "type": "choice",
+      "prompt": "An article says the project costs 1億2000万円. How much is that?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "億 is ten thousand times 万.",
+        "1億 = 100,000,000, and 2000万 = 20,000,000."
+      ],
+      "options": [
+        { "id": "a", "label": "12 million yen", "correct": false, "feedback": "Not yet: that would be 1200万円. 億 is a hundred million." },
+        { "id": "b", "label": "120 million yen", "correct": true, "feedback": "Yes: 1億 (100 million) + 2000万 (20 million) = 120 million yen." },
+        { "id": "c", "label": "1.2 billion yen", "correct": false, "feedback": "Not yet: that would be 12億円. A billion is 十億." }
+      ],
+      "solution": "**120 million yen.** Japanese groups numbers by four digits: 万 = 10,000, 億 = 100,000,000, 兆 = 1,000,000,000,000. So 1億2000万 = 100,000,000 + 20,000,000."
+    },
+    {
+      "id": "ja-news-billion",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Write \"three billion yen\" in Japanese, the way a newspaper or a speaker would give the amount. Type kanji (digits are fine for the 30) or kana.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A billion is ten 億.",
+        "Three billion is thirty 億: 30億円."
+      ],
+      "answers": [
+        "30億円",
+        "30おくえん",
+        "30億えん",
+        "30おく円",
+        "三十億円",
+        "さんじゅうおくえん",
+        "三十億えん",
+        "さんじゅうおく円"
+      ],
+      "feedback": [
+        { "match": "3億円", "message": "Not yet: 3億円 is 300 million yen. A billion is 十億, so three billion is 30億円." },
+        { "match": "3おくえん", "message": "Not yet: 3億円 is 300 million yen. A billion is 十億, so three billion is 30億円." },
+        { "match": "3億えん", "message": "Not yet: 3億円 is 300 million yen. A billion is 十億, so three billion is 30億円." },
+        { "match": "3おく円", "message": "Not yet: 3億円 is 300 million yen. A billion is 十億, so three billion is 30億円." },
+        { "match": "3兆円", "message": "Not yet: 兆 is a trillion, so 3兆円 is three trillion yen. Three billion is 30億円." },
+        { "match": "3ちょうえん", "message": "Not yet: 兆 is a trillion, so 3兆円 is three trillion yen. Three billion is 30億円." },
+        { "match": "3兆えん", "message": "Not yet: 兆 is a trillion, so 3兆円 is three trillion yen. Three billion is 30億円." },
+        { "match": "3ちょう円", "message": "Not yet: 兆 is a trillion, so 3兆円 is three trillion yen. Three billion is 30億円." },
+        { "match": "三億円", "message": "Not yet: 三億円 is 300 million yen. Three billion is 三十億円." },
+        { "match": "さんおくえん", "message": "Not yet: 三億円 is 300 million yen. Three billion is 三十億円." },
+        { "match": "三億えん", "message": "Not yet: 三億円 is 300 million yen. Three billion is 三十億円." },
+        { "match": "さんおく円", "message": "Not yet: 三億円 is 300 million yen. Three billion is 三十億円." }
+      ],
+      "solution": "**30億円** (さんじゅうおくえん). 1億 is a hundred million, so 10億 is a billion and 30億 is three billion. Newspapers usually write the digits with the kanji unit: 30億円."
+    },
+    {
+      "id": "ja-news-he",
+      "type": "choice",
+      "prompt": "What does this headline mean? 「みなと市に新駅　来年3月開業へ」",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Particles are dropped, and 開業 (かいぎょう) is opening for business.",
+        "〜へ at the end of a headline means \"heading for\", \"set to\"."
+      ],
+      "options": [
+        { "id": "a", "label": "Minato City to get a new station, set to open next March", "correct": true, "feedback": "Yes: 〜へ marks the expected result: the opening is planned and on its way." },
+        { "id": "b", "label": "A new station opened in Minato City last March", "correct": false, "feedback": "Not yet: 来年 is next year, and 〜へ points to the future, not the past." },
+        { "id": "c", "label": "Trains will run from the new station to Minato City from March", "correct": false, "feedback": "Not yet: へ here is not a direction of travel. In a headline, 〜へ means \"set to\"." }
+      ],
+      "solution": "**Minato City to get a new station, set to open next March.** Headlines drop particles and end on nouns; a final 〜へ means that something is heading for a result, a step short of certain. Written out: みなと市に新しい駅ができ、来年3月に開業する見通しだ."
+    },
+    {
+      "id": "ja-news-taigen",
+      "type": "choice",
+      "prompt": "Which sentence ends in 体言止め (on a noun)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "体言 is an old grammatical term for nouns.",
+        "Look for the sentence that stops on a noun, with no だ, である or verb."
+      ],
+      "options": [
+        { "id": "a", "label": "開業は来年3月の予定。", "correct": true, "feedback": "Yes: it stops on the noun 予定 (plan), with no だ or である." },
+        { "id": "b", "label": "開業は来年3月の予定だ。", "correct": false, "feedback": "Not yet: this ends with the copula だ. Take it away and you have 体言止め." },
+        { "id": "c", "label": "来年3月に開業する。", "correct": false, "feedback": "Not yet: this ends with the verb 開業する." }
+      ],
+      "solution": "**開業は来年3月の予定。** 体言止め (たいげんどめ) ends a sentence on a noun. Headlines use it constantly, and articles use it for short factual sentences: 事業費は約2億円。"
+    },
+    {
+      "id": "ja-news-teori",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Rewrite the first half of this sentence in newspaper style, replacing 〜ていて: 人口が減っていて、空き家が増えている。 Type only the first half, up to the comma, in kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In writing, 〜ている becomes 〜ており when it links two clauses.",
+        "減っていて → 減っており. The kango 減少する works too."
+      ],
+      "answers": [
+        "人口が減っており",
+        "じんこうがへっており",
+        "人口がへっており",
+        "じんこうが減っており",
+        "人口は減っており",
+        "じんこうはへっており",
+        "人口はへっており",
+        "じんこうは減っており",
+        "人口が減少しており",
+        "じんこうがげんしょうしており",
+        "人口がげんしょうしており",
+        "じんこうが減少しており",
+        "人口の減少が続いており",
+        "じんこうのげんしょうがつづいており",
+        "人口の減少がつづいており",
+        "人口のげんしょうが続いており",
+        "人口のげんしょうがつづいており",
+        "じんこうの減少が続いており",
+        "じんこうの減少がつづいており",
+        "じんこうのげんしょうが続いており"
+      ],
+      "feedback": [
+        { "match": "人口が減って", "message": "Almost: that is still the te-form. In a newspaper, 〜ている before a comma becomes 〜ており." },
+        { "match": "じんこうがへって", "message": "Almost: that is still the te-form. In a newspaper, 〜ている before a comma becomes 〜ており." },
+        { "match": "人口がへって", "message": "Almost: that is still the te-form. In a newspaper, 〜ている before a comma becomes 〜ており." },
+        { "match": "じんこうが減って", "message": "Almost: that is still the te-form. In a newspaper, 〜ている before a comma becomes 〜ており." },
+        { "match": "人口が減り", "message": "Almost: the stem works for a plain verb (減り、), but here the verb is 減っている, ongoing. Keep the ongoing sense with 〜ており." },
+        { "match": "じんこうがへり", "message": "Almost: the stem works for a plain verb (減り、), but here the verb is 減っている, ongoing. Keep the ongoing sense with 〜ており." },
+        { "match": "人口がへり", "message": "Almost: the stem works for a plain verb (減り、), but here the verb is 減っている, ongoing. Keep the ongoing sense with 〜ており." },
+        { "match": "じんこうが減り", "message": "Almost: the stem works for a plain verb (減り、), but here the verb is 減っている, ongoing. Keep the ongoing sense with 〜ており." }
+      ],
+      "solution": "**人口が減っており、** (or 人口が減少しており、). In written Japanese, 〜ていて linking two clauses becomes 〜ており. The whole sentence reads: 人口が減っており、空き家が増えている。"
+    },
+    {
+      "id": "ja-news-yoruto",
+      "type": "choice",
+      "prompt": "What does 市によると mean at the start of a sentence in an article?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "〜によると introduces the source of the information.",
+        "The sentence usually ends with という or a similar reporting phrase."
+      ],
+      "options": [
+        { "id": "a", "label": "according to the city", "correct": true, "feedback": "Yes: 〜によると names the source of what follows." },
+        { "id": "b", "label": "depending on the city", "correct": false, "feedback": "Not yet: \"depending on\" is 〜によって (or 〜によっては)." },
+        { "id": "c", "label": "by the city (as the agent of a passive)", "correct": false, "feedback": "Not yet: the agent of a formal passive is 〜によって: 市によって建てられた (built by the city)." }
+      ],
+      "solution": "**According to the city.** 〜によると introduces a source, and the sentence often ends in という, そうだ or とのことだ. Do not confuse it with 〜によって, which means \"by\" (an agent) or \"depending on\"."
+    },
+    {
+      "id": "ja-news-nitsuite",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Complete with a compound particle meaning \"about\": 市長は新しい計画（　）説明した。 Type only the missing particle, in kana.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is built from に and a verb meaning \"to follow, to attach\".",
+        "〜について; the more formal 〜に関して also fits."
+      ],
+      "answers": [
+        "について",
+        "に関して",
+        "にかんして",
+        "につきまして"
+      ],
+      "feedback": [
+        { "match": "に対して", "message": "Almost: に対して means towards, against or whereas. For the topic of an explanation, use について." },
+        { "match": "にたいして", "message": "Almost: に対して means towards, against or whereas. For the topic of an explanation, use について." },
+        { "match": "として", "message": "Not yet: として means \"as\", in a role. The mayor explained about the plan: について." }
+      ],
+      "solution": "**について**: 市長は新しい計画について説明した (The mayor explained the new plan). に関して means the same and is a little more formal; before a noun they become についての and に関する."
+    },
+    {
+      "id": "ja-news-nitaishite",
+      "type": "choice",
+      "prompt": "What does のに対して mean here? 「都市部の人口が増えているのに対して、地方では減っている。」",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Two situations are being set side by side.",
+        "One rises, the other falls."
+      ],
+      "options": [
+        { "id": "a", "label": "whereas", "correct": true, "feedback": "Yes: after a clause with の, に対して contrasts two facts: whereas the cities grow, the regions shrink." },
+        { "id": "b", "label": "against", "correct": false, "feedback": "Almost: に対して can mean against (計画に対して反対する), but here it joins two contrasting facts." },
+        { "id": "c", "label": "because", "correct": false, "feedback": "Not yet: nothing here gives a reason. The two facts are contrasted, not linked by cause." }
+      ],
+      "solution": "**Whereas.** After a clause + の, に対して sets two facts against each other: Whereas the population of the cities is growing, it is falling in the regions. With a noun it means towards (住民に対して) or against (計画に対して)."
+    },
+    {
+      "id": "ja-news-kango",
+      "type": "choice",
+      "prompt": "Which kango word does a news article use for the everyday verb 調べる?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look for a two-kanji word + する meaning to investigate.",
+        "Its first kanji is the same as in 調べる."
+      ],
+      "options": [
+        { "id": "a", "label": "調査する (ちょうさする)", "correct": true, "feedback": "Yes: 調査する is the written, formal 調べる: to investigate, to survey." },
+        { "id": "b", "label": "検討する (けんとうする)", "correct": false, "feedback": "Not yet: 検討する is to consider or look into a matter, the kango for よく考える." },
+        { "id": "c", "label": "実施する (じっしする)", "correct": false, "feedback": "Not yet: 実施する is to carry out, the kango for 行う." }
+      ],
+      "solution": "**調査する.** News Japanese prefers kango: 調べる → 調査する, 始める → 開始する, 増える → 増加する, 減る → 減少する. Learning the pairs lets you hear the everyday verb behind the written noun."
+    },
+    {
+      "id": "ja-news-toshite",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say in Japanese: \"She works as an interpreter.\" (interpreter: 通訳, つうやく) Use the compound particle meaning \"as\". Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"As\" in a role is 〜として.",
+        "通訳として + 働いています."
+      ],
+      "answers": [
+        "彼女は通訳として働いています",
+        "かのじょはつうやくとしてはたらいています",
+        "彼女は通訳としてはたらいています",
+        "彼女はつうやくとして働いています",
+        "彼女はつうやくとしてはたらいています",
+        "かのじょは通訳として働いています",
+        "かのじょは通訳としてはたらいています",
+        "かのじょはつうやくとして働いています",
+        "彼女は通訳として働いている",
+        "かのじょはつうやくとしてはたらいている",
+        "彼女は通訳としてはたらいている",
+        "彼女はつうやくとして働いている",
+        "彼女はつうやくとしてはたらいている",
+        "かのじょは通訳として働いている",
+        "かのじょは通訳としてはたらいている",
+        "かのじょはつうやくとして働いている",
+        "通訳として働いています",
+        "つうやくとしてはたらいています",
+        "通訳としてはたらいています",
+        "つうやくとして働いています",
+        "通訳として働いている",
+        "つうやくとしてはたらいている",
+        "通訳としてはたらいている",
+        "つうやくとして働いている",
+        "彼女は通訳として仕事をしています",
+        "かのじょはつうやくとしてしごとをしています",
+        "彼女は通訳としてしごとをしています",
+        "彼女はつうやくとして仕事をしています",
+        "彼女はつうやくとしてしごとをしています",
+        "かのじょは通訳として仕事をしています",
+        "かのじょは通訳としてしごとをしています",
+        "かのじょはつうやくとして仕事をしています"
+      ],
+      "feedback": [
+        { "match": "彼女は通訳で働いています", "message": "Almost: で marks a place or means. For a role, use として: 通訳として働いています." },
+        { "match": "かのじょはつうやくではたらいています", "message": "Almost: で marks a place or means. For a role, use として: 通訳として働いています." },
+        { "match": "彼女は通訳ではたらいています", "message": "Almost: で marks a place or means. For a role, use として: 通訳として働いています." },
+        { "match": "彼女はつうやくで働いています", "message": "Almost: で marks a place or means. For a role, use として: 通訳として働いています." },
+        { "match": "彼女はつうやくではたらいています", "message": "Almost: で marks a place or means. For a role, use として: 通訳として働いています." },
+        { "match": "かのじょは通訳で働いています", "message": "Almost: で marks a place or means. For a role, use として: 通訳として働いています." },
+        { "match": "かのじょは通訳ではたらいています", "message": "Almost: で marks a place or means. For a role, use として: 通訳として働いています." },
+        { "match": "かのじょはつうやくで働いています", "message": "Almost: で marks a place or means. For a role, use として: 通訳として働いています." }
+      ],
+      "solution": "**彼女は通訳として働いています。** 〜として means \"as\", in a role or capacity: 解決策として (as a solution), 寮として使う (use as a dormitory). The plain 働いている fits a written text."
+    },
+    {
+      "id": "ja-news-niokeru",
+      "type": "choice",
+      "prompt": "A report is titled 「日本における外国人労働者」. What does における mean here?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is a formal, written word that comes before a noun.",
+        "In conversation, you would say 日本で働く外国人."
+      ],
+      "options": [
+        { "id": "a", "label": "in (Japan)", "correct": true, "feedback": "Yes: 〜における is a formal \"in, at\" before a noun: foreign workers in Japan." },
+        { "id": "b", "label": "against (Japan)", "correct": false, "feedback": "Not yet: \"against\" would be 〜に対する. における gives the place or field." },
+        { "id": "c", "label": "about (Japan)", "correct": false, "feedback": "Not yet: \"about\" would be 〜についての or 〜に関する." }
+      ],
+      "solution": "**In.** 〜における is the written equivalent of 〜での before a noun: 日本における外国人労働者 (ろうどうしゃ), foreign workers in Japan. It belongs to titles, reports and academic writing."
+    }
+  ]
+}
