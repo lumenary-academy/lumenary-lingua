@@ -1,0 +1,237 @@
+{
+  "lesson": "professional-and-academic",
+  "exercises": [
+    {
+      "id": "pten-work-fui-despedido-in-lisbon",
+      "type": "choice",
+      "prompt": "A colleague in Lisbon tells you: *Fui despedido na semana passada.* What happened?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Despedir* someone is to send them away from their job.",
+        "The passive *fui despedido* means it was done to him."
+      ],
+      "options": [
+        { "id": "a", "label": "He was dismissed from his job.", "correct": true, "feedback": "Yes. In Portugal *despedir* is the usual verb for dismissing an employee; in Brazil one would more often hear *fui demitido*." },
+        { "id": "b", "label": "He resigned.", "correct": false, "feedback": "Not yet: resigning is reflexive, *despedi-me* or *demiti-me* (Portugal), *pedi demissão* (Brazil). *Fui despedido* is passive: someone dismissed him." },
+        { "id": "c", "label": "He said goodbye to his colleagues.", "correct": false, "feedback": "Not yet: saying goodbye is *despedir-se de alguém*, also reflexive. *Fui despedido* is passive." },
+        { "id": "d", "label": "He was promoted.", "correct": false, "feedback": "Not yet: \"promoted\" is *promovido*." }
+      ],
+      "solution": "**He was dismissed.** In Portugal: *despedir* (dismiss), *ser despedido* (be dismissed), *despedir-se* or *demitir-se* (resign). In Brazil: *demitir*, *ser demitido*, *pedir demissão*."
+    },
+    {
+      "id": "pten-work-ordem-de-trabalhos",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "In **Portugal**, what is the agenda of a meeting called? Complete: *o primeiro ponto da ______*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is a three-word phrase, literally \"order of works\".",
+        "Brazil says *a pauta* for the same thing."
+      ],
+      "answers": ["ordem de trabalhos"],
+      "feedback": [
+        { "match": "pauta", "message": "That is the Brazilian word (*o primeiro item da pauta*). In Portugal: *o primeiro ponto da ordem de trabalhos*." },
+        { "match": "ordem do dia", "message": "Almost: *ordem do dia* is used for parliaments and assemblies. For an ordinary meeting in Portugal: *ordem de trabalhos*." },
+        { "match": "agenda", "message": "Almost: *agenda* is understood, but the usual word in Portuguese minutes and notices is *ordem de trabalhos*." }
+      ],
+      "solution": "***A ordem de trabalhos*** (Portugal) = ***a pauta*** (Brazil): the list of points (*pontos* or *itens*) a meeting will discuss. Its record is *a ata* in both countries."
+    },
+    {
+      "id": "pten-work-demitiu-se",
+      "type": "choice",
+      "prompt": "*O diretor financeiro demitiu-se ontem.* What does this mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Notice the reflexive pronoun *se*.",
+        "He did it to himself, so to speak."
+      ],
+      "options": [
+        { "id": "a", "label": "The finance director resigned yesterday.", "correct": true, "feedback": "Yes. *Demitir-se* is to resign, especially from a post." },
+        { "id": "b", "label": "The finance director was fired yesterday.", "correct": false, "feedback": "Not yet: that would be passive, *foi demitido* (or *foi despedido* in Portugal). The reflexive *demitiu-se* means he resigned." },
+        { "id": "c", "label": "The finance director fired someone yesterday.", "correct": false, "feedback": "Not yet: then the verb would have an object (*demitiu um funcionário*). With *se*, he is the one leaving." },
+        { "id": "d", "label": "The finance director took a day off yesterday.", "correct": false, "feedback": "Not yet: a day off is *uma folga*, or *tirar o dia*." }
+      ],
+      "solution": "**He resigned.** *Demitir-se* (reflexive) = to resign; *ser demitido* (passive) = to be dismissed. In Brazil, \"to resign\" in everyday speech is usually *pedir demissão*."
+    },
+    {
+      "id": "pten-work-extra-payments",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these are **extra payments** that employees receive on top of their monthly salary, in Brazil or Portugal? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One comes at Christmas in each country; one comes with the holidays.",
+        "The others are about freelance work and meetings."
+      ],
+      "options": [
+        { "id": "a", "label": "o décimo terceiro", "correct": true, "feedback": "Yes: Brazil's thirteenth-month salary, paid by the end of the year." },
+        { "id": "b", "label": "o subsídio de Natal", "correct": true, "feedback": "Yes: Portugal's Christmas payment." },
+        { "id": "c", "label": "o subsídio de férias", "correct": true, "feedback": "Yes: Portugal's holiday payment, which is why Portuguese salaries are often quoted in fourteen payments a year." },
+        { "id": "d", "label": "os recibos verdes", "correct": false, "feedback": "Not this one: *recibos verdes* are the invoices of the self-employed in Portugal, not a payment to employees." },
+        { "id": "e", "label": "a ata", "correct": false, "feedback": "Not this one: *a ata* is the minutes of a meeting." },
+        { "id": "f", "label": "a pauta", "correct": false, "feedback": "Not this one: *a pauta* is a meeting's agenda in Brazil." }
+      ],
+      "solution": "**O décimo terceiro** (Brazil), **o subsídio de Natal** and **o subsídio de férias** (Portugal). Brazil also pays a *terço de férias*, an extra third of a month's salary with the holidays."
+    },
+    {
+      "id": "pten-acad-doutoramento-in-portugal",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "In **Portugal**, what is a doctorate called? Write the noun (with or without the article).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It ends in *-mento*, like many nouns of process.",
+        "Brazil's word ends in *-ado*."
+      ],
+      "answers": ["doutoramento", "o doutoramento", "um doutoramento"],
+      "feedback": [
+        { "match": "doutorado", "message": "That is the Brazilian word, correct in Brazil. In Portugal: *o doutoramento*." },
+        { "match": "o doutorado", "message": "That is the Brazilian word, correct in Brazil. In Portugal: *o doutoramento*." }
+      ],
+      "solution": "***O doutoramento*** (Portugal) = ***o doutorado*** (Brazil). The person is *doutor* or *doutora* in both, and the thesis is *a tese* in both."
+    },
+    {
+      "id": "pten-acad-resumo-false-friend",
+      "type": "choice",
+      "prompt": "Your supervisor asks for *um resumo de 200 palavras* for your article. What should you send?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Resumo* comes from *resumir*, to summarise.",
+        "An article, not a job application."
+      ],
+      "options": [
+        { "id": "a", "label": "An abstract: a short summary of the article", "correct": true, "feedback": "Yes. *Um resumo* is a summary; for an article, the abstract, usually followed by *palavras-chave*." },
+        { "id": "b", "label": "Your CV", "correct": false, "feedback": "Not yet: that is the English false friend \"résumé\". A CV is *o currículo*." },
+        { "id": "c", "label": "A list of references", "correct": false, "feedback": "Not yet: the references are *as referências* or *a bibliografia*." },
+        { "id": "d", "label": "A cover letter", "correct": false, "feedback": "Not yet: a cover letter is *uma carta de apresentação*." }
+      ],
+      "solution": "**An abstract.** *Resumo* = summary, abstract. The document for a job application is *o currículo*; the letter that goes with it is *a carta de apresentação*."
+    },
+    {
+      "id": "pten-acad-nominalise-reduzir",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Turn the verb into a noun: *reduzir os custos* → *______ dos custos* (the reduction of costs). Include the article.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Nouns from verbs in *-uzir* often end in *-ução*.",
+        "Nouns in *-ção* are feminine."
+      ],
+      "answers": ["a redução"],
+      "feedback": [
+        { "match": "o redução", "message": "Almost: nouns in *-ção* are feminine: *a redução*." },
+        { "match": "redução", "message": "Almost: include the article: *a redução dos custos*." }
+      ],
+      "solution": "***A redução** dos custos.* Likewise *produzir* → *a produção*, *introduzir* → *a introdução*. The object of the verb (*os custos*) becomes a complement with *de* (*dos custos*)."
+    },
+    {
+      "id": "pten-acad-a-analise-dos-dados",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Rewrite with a noun as the subject:\n\n*Analisamos os dados e concluímos que o método funciona.* → *______ dos dados permite concluir que o método funciona.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Which noun corresponds to *analisar*?",
+        "It is feminine and takes an accent: *-álise*."
+      ],
+      "answers": ["A análise"],
+      "feedback": [
+        { "match": "O análise", "message": "Almost: *análise* is feminine: *A análise dos dados*." },
+        { "match": "A analisação", "message": "Not yet: the noun of *analisar* is *a análise*." },
+        { "match": "Análise", "message": "Almost: as the subject, the noun needs its article: *A análise dos dados*." }
+      ],
+      "solution": "***A análise** dos dados permite concluir que o método funciona.* The clause *analisamos os dados* becomes the noun phrase *a análise dos dados*, which can then be the subject of a new verb (*permite*)."
+    },
+    {
+      "id": "pten-acad-hedging-expressions",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these **soften** (hedge) a claim in an academic text? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ask of each: does it make the claim stronger or more careful?",
+        "Four soften; two make the claim stronger."
+      ],
+      "options": [
+        { "id": "a", "label": "os dados sugerem que", "correct": true, "feedback": "Yes: *sugerir* is more careful than *provar* or *mostrar*." },
+        { "id": "b", "label": "ao que tudo indica", "correct": true, "feedback": "Yes: \"by all indications\"." },
+        { "id": "c", "label": "é possível que", "correct": true, "feedback": "Yes, followed by the subjunctive: *é possível que o efeito seja menor*." },
+        { "id": "d", "label": "tende a", "correct": true, "feedback": "Yes: \"tends to\" admits exceptions." },
+        { "id": "e", "label": "os dados provam que", "correct": false, "feedback": "Not this one: *provar* (prove) is the strongest claim of all." },
+        { "id": "f", "label": "é evidente que", "correct": false, "feedback": "Not this one: *é evidente que* (it is obvious that) strengthens the claim." }
+      ],
+      "solution": "Hedges: **os dados sugerem que, ao que tudo indica, é possível que** (+ subjunctive) and **tende a**; also *parece*, *em certa medida*, *poderia*. *Provam que* and *é evidente que* claim certainty."
+    },
+    {
+      "id": "pten-acad-pode-afirmar-se",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write the impersonal phrase **\"It can be stated that…\"** with *poder*, *afirmar* and *se*, as it would open a sentence in an academic text. Write only the phrase, ending with *que*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A written sentence does not begin with a clitic.",
+        "Attach *se* to *pode* (usual in Brazil) or to the infinitive (usual in Portugal)."
+      ],
+      "answers": ["Pode-se afirmar que", "Pode afirmar-se que"],
+      "feedback": [
+        { "match": "Se pode afirmar que", "message": "Almost: this order is heard in Brazilian speech, but written sentences do not begin with a clitic: *Pode-se afirmar que* (Brazil) or *Pode afirmar-se que* (Portugal)." },
+        { "match": "Pode-se afirmar", "message": "Almost: end the phrase with *que*: *Pode-se afirmar que…*" },
+        { "match": "Pode afirmar-se", "message": "Almost: end the phrase with *que*: *Pode afirmar-se que…*" }
+      ],
+      "solution": "***Pode-se afirmar que…*** (usual in Brazil, also used in Portugal) or ***Pode afirmar-se que…*** (usual in Portugal). Both avoid a clitic at the start and keep the impersonal tone of academic prose."
+    },
+    {
+      "id": "pten-work-porque-e-que-se-candidatou",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "You are interviewing a candidate in **Portugal**. Ask formally, without a pronoun for \"you\": **Why did you apply for this vacancy?** Use *candidatar-se* and *esta vaga*.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "In Portugal the question word is written *porque*, and often reinforced: *porque é que*.",
+        "*Porque* attracts the pronoun, and the verb is in the third person for formal address."
+      ],
+      "answers": [
+        "Porque é que se candidatou a esta vaga",
+        "Porque se candidatou a esta vaga",
+        "Por que razão se candidatou a esta vaga",
+        "Por que motivo se candidatou a esta vaga"
+      ],
+      "feedback": [
+        { "match": "Por que você se candidatou a esta vaga", "message": "That is the Brazilian question, correct in Brazil. In Portugal, formally and without *você*: *Porque é que se candidatou a esta vaga?*" },
+        { "match": "Porque é que candidatou-se a esta vaga", "message": "Almost: *que* attracts the pronoun before the verb: *Porque é que se candidatou…?*" },
+        { "match": "Porque candidatou-se a esta vaga", "message": "Almost: the question word *porque* attracts the pronoun before the verb: *Porque se candidatou…?*" },
+        { "match": "Porque é que se candidatou para esta vaga", "message": "Almost: *candidatar-se* takes *a*: *candidatou-se a esta vaga*." }
+      ],
+      "solution": "***Porque é que se candidatou a esta vaga?*** In Portugal the question word is *porque* (Brazil: *por que*), the formal verb needs no pronoun, and *porque* or *que* pulls *se* before the verb. In Brazil: *Por que você se candidatou a esta vaga?*"
+    },
+    {
+      "id": "pten-acad-abnt-long-quotation",
+      "type": "choice",
+      "prompt": "Under the Brazilian **ABNT** rules, how is a direct quotation **longer than three lines** set out?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Short quotations stay in the paragraph, between quotation marks.",
+        "Long ones are set apart visually."
+      ],
+      "options": [
+        { "id": "a", "label": "As a separate indented block, in smaller type, without quotation marks", "correct": true, "feedback": "Yes. The block layout itself shows that it is a quotation." },
+        { "id": "b", "label": "In the paragraph, in italics, between quotation marks", "correct": false, "feedback": "Not yet: that is roughly how a short quotation is handled (in quotation marks, not italics). Long ones go in a separate block." },
+        { "id": "c", "label": "Only in a footnote", "correct": false, "feedback": "Not yet: the quotation stays in the text, set apart, with its source in the author-date citation." },
+        { "id": "d", "label": "It must be paraphrased instead", "correct": false, "feedback": "Not yet: long direct quotations are allowed; they just have their own layout." }
+      ],
+      "solution": "**A separate indented block** (the standard asks for an indent of 4 cm), in smaller type and without quotation marks, followed by the citation, e.g. *(ALMEIDA, 2019, p. 42)*. Shorter quotations stay in the text between quotation marks."
+    }
+  ]
+}
