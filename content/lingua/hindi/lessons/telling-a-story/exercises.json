@@ -1,0 +1,266 @@
+{
+  "lesson": "telling-a-story",
+  "exercises": [
+    {
+      "id": "hn-story-once-upon-a-time",
+      "type": "choice",
+      "prompt": "Which phrase traditionally opens a Hindi story, like English *Once upon a time*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Literally: \"it is a matter of one time\".",
+        "It uses बार (time, occasion) and बात (matter)."
+      ],
+      "options": [
+        { "id": "a", "label": "एक बार की बात है।", "correct": true, "feedback": "Yes: एक बार की बात है, \"it is a matter of one time\", is the classic opening." },
+        { "id": "b", "label": "एक बार फिर।", "correct": false, "feedback": "Not yet: एक बार फिर means \"once again\". Stories open with एक बार की बात है." },
+        { "id": "c", "label": "सीख यह है।", "correct": false, "feedback": "Not yet: सीख is the moral, which comes at the end. Stories open with एक बार की बात है." },
+        { "id": "d", "label": "और वे सुख से रहने लगे।", "correct": false, "feedback": "Not yet: that is the happy ending, \"and they lived happily ever after\". Stories open with एक बार की बात है." }
+      ],
+      "solution": "**एक बार की बात है।** Other openings: बहुत समय पहले की बात है (long, long ago), किसी गाँव में एक … रहता था (in a village there lived a …)."
+    },
+    {
+      "id": "hn-story-kaam-karke",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the conjunctive participle of करना in Devanagari: काम ___ वह घर गया। (He finished the work and went home.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Most verbs add -कर to the stem.",
+        "करना is the one exception: it avoids saying कर twice."
+      ],
+      "answers": [
+        "करके"
+      ],
+      "feedback": [
+        { "match": "करकर", "message": "Almost: करना is the one exception. Its conjunctive participle is करके, never करकर." },
+        { "match": "कर के", "message": "Almost: the standard spelling writes it as one word: करके." },
+        { "match": "करते", "message": "Not yet: करते is the imperfective participle. \"Having done\" is करके." }
+      ],
+      "solution": "**करके**: काम करके वह घर गया. The conjunctive participle is the stem + -कर (खाकर, उठकर), except for करना, which gives करके."
+    },
+    {
+      "id": "hn-story-khakar-so-gaya",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word in Devanagari: वह खाना ___ सो गया। (He ate and went to sleep.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"Having eaten\": the stem of खाना + the conjunctive ending.",
+        "In writing, the ending is -कर, joined to the stem."
+      ],
+      "answers": [
+        "खाकर"
+      ],
+      "feedback": [
+        { "match": "खा कर", "message": "Almost: you will see it written apart, but the standard spelling joins it: खाकर." },
+        { "match": "खाके", "message": "Almost: that is how many people say it. In writing, use -कर: खाकर." },
+        { "match": "खा के", "message": "Almost: that is how many people say it. In writing, use -कर, joined to the stem: खाकर." },
+        { "match": "खाया और", "message": "Almost: with खाया the first half would need ने (उसने खाना खाया और सो गया), and the gap wants one word. Join the actions with the conjunctive participle: खाकर." }
+      ],
+      "solution": "**खाकर**: वह खाना खाकर सो गया. The -कर form joins two actions with the same subject. Because the last verb, सो गया, is intransitive, there is no ने."
+    },
+    {
+      "id": "hn-story-last-verb-decides-ne",
+      "type": "choice",
+      "prompt": "Which sentence is correct?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Only one verb in each sentence is conjugated: the last one.",
+        "That verb alone decides whether the subject takes ने."
+      ],
+      "options": [
+        { "id": "a", "label": "राम ने खाना खाकर सो गया।", "correct": false, "feedback": "Not yet: the last verb, सो गया, is intransitive, so there is no ने: राम खाना खाकर सो गया." },
+        { "id": "b", "label": "राम खाना खाकर चाय पी।", "correct": false, "feedback": "Not yet: the last verb, पी, is a transitive perfective, so it needs ने: राम ने खाना खाकर चाय पी." },
+        { "id": "c", "label": "राम ने खाना खाकर चाय पी।", "correct": true, "feedback": "Yes: the last verb, पीना, is transitive, so ने; पी agrees with चाय (feminine)." },
+        { "id": "d", "label": "राम ने खाना खाकर चाय पिया।", "correct": false, "feedback": "Almost: ने is right, but with ने the verb agrees with चाय, which is feminine: पी." }
+      ],
+      "solution": "**राम ने खाना खाकर चाय पी।** The -कर form never changes and has no say about ने. The last verb decides: पीना is transitive (ने, agreeing with चाय), while सो जाना is intransitive (no ने)."
+    },
+    {
+      "id": "hn-story-pahunchte-hi",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing words in Devanagari: घर ___ बारिश शुरू हो गई। (As soon as we got home, it started to rain.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"As soon as\" is the -ते form of the verb + a small word of emphasis.",
+        "The verb is पहुँचना, to arrive."
+      ],
+      "answers": [
+        "पहुँचते ही",
+        "पहुंचते ही",
+        "पहुञ्चते ही"
+      ],
+      "feedback": [
+        { "match": "पहुँचकर", "message": "Almost: पहुँचकर means \"having arrived\", and it usually needs the same subject in both clauses. \"As soon as\" is पहुँचते ही." },
+        { "match": "पहुंचकर", "message": "Almost: पहुँचकर means \"having arrived\", and it usually needs the same subject in both clauses. \"As soon as\" is पहुँचते ही." },
+        { "match": "पहुञ्चकर", "message": "Almost: पहुँचकर means \"having arrived\", and it usually needs the same subject in both clauses. \"As soon as\" is पहुँचते ही." },
+        { "match": "पहुँचते", "message": "Almost: add ही for \"as soon as\": पहुँचते ही." },
+        { "match": "पहुंचते", "message": "Almost: add ही for \"as soon as\": पहुँचते ही." },
+        { "match": "पहुञ्चते", "message": "Almost: add ही for \"as soon as\": पहुँचते ही." },
+        { "match": "पहुँचते हुए", "message": "Not yet: पहुँचते हुए means \"while arriving\". \"As soon as\" is पहुँचते ही." },
+        { "match": "पहुंचते हुए", "message": "Not yet: पहुँचते हुए means \"while arriving\". \"As soon as\" is पहुँचते ही." },
+        { "match": "पहुञ्चते हुए", "message": "Not yet: पहुँचते हुए means \"while arriving\". \"As soon as\" is पहुँचते ही." },
+        { "match": "जब पहुँचे", "message": "Almost: जब हम पहुँचे works in a full clause, but here the gap wants the short form: पहुँचते ही." },
+        { "match": "जब पहुंचे", "message": "Almost: जब हम पहुँचे works in a full clause, but here the gap wants the short form: पहुँचते ही." },
+        { "match": "जब पहुञ्चे", "message": "Almost: जब हम पहुँचे works in a full clause, but here the gap wants the short form: पहुँचते ही." }
+      ],
+      "solution": "**पहुँचते ही**: घर पहुँचते ही बारिश शुरू हो गई. The oblique imperfective participle + ही means \"as soon as\"; it never changes, and the subject of the second clause (बारिश) can differ from the first."
+    },
+    {
+      "id": "hn-story-roti-hui-ladki",
+      "type": "choice",
+      "prompt": "Which means **a crying girl**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Someone in the middle of an action: the imperfective participle + हुआ.",
+        "Before a noun, both parts agree with it like adjectives; लड़की is feminine."
+      ],
+      "options": [
+        { "id": "a", "label": "रोती हुई लड़की", "correct": true, "feedback": "Yes: the imperfective participle + हुआ, both agreeing with लड़की: रोती हुई." },
+        { "id": "b", "label": "रोता हुआ लड़की", "correct": false, "feedback": "Almost: the participle agrees with the noun, and लड़की is feminine: रोती हुई लड़की." },
+        { "id": "c", "label": "रोकर लड़की", "correct": false, "feedback": "Not yet: रोकर means \"having cried\" and links two actions; it cannot describe a noun. Say रोती हुई लड़की." },
+        { "id": "d", "label": "रोते ही लड़की", "correct": false, "feedback": "Not yet: रोते ही means \"as soon as (she) cried\". Say रोती हुई लड़की." }
+      ],
+      "solution": "**रोती हुई लड़की.** The -ता हुआ participle describes someone in the middle of an action and agrees like an adjective: रोता हुआ बच्चा, रोती हुई लड़की, रोते हुए बच्चे."
+    },
+    {
+      "id": "hn-story-muskurate-hue-kaha",
+      "type": "choice",
+      "prompt": "Which means **She said with a smile**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You want the manner of an action: smiling while saying.",
+        "For manner, the participle takes the invariable form -ते हुए."
+      ],
+      "options": [
+        { "id": "a", "label": "उसने मुस्कुराते हुए कहा।", "correct": true, "feedback": "Yes: -ते हुए says how she spoke, and ने goes with the perfective कहा." },
+        { "id": "b", "label": "उसने मुस्कुराते ही कहा।", "correct": false, "feedback": "Not yet: मुस्कुराते ही means \"as soon as she smiled\". For \"while smiling\", use मुस्कुराते हुए." },
+        { "id": "c", "label": "वह मुस्कुराते हुए कहा।", "correct": false, "feedback": "Almost: कहना in the perfective needs ने: उसने मुस्कुराते हुए कहा." },
+        { "id": "d", "label": "उसने मुस्कुराना कहा।", "correct": false, "feedback": "Not yet: the infinitive cannot describe manner. Use मुस्कुराते हुए." }
+      ],
+      "solution": "**उसने मुस्कुराते हुए कहा।** The participle in -ते हुए describes how something is done. It does not change, and it has no say about ने: कहा, the main verb, decides."
+    },
+    {
+      "id": "hn-story-darwaza-khula",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing participle in Devanagari: दरवाज़ा ___ हुआ था। (The door was open.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You want a state: the door was in an open state.",
+        "Use the perfective participle of the intransitive verb खुलना (to open, come open)."
+      ],
+      "answers": [
+        "खुला"
+      ],
+      "feedback": [
+        { "match": "खुलता", "message": "Not yet: खुलता हुआ is \"opening, in the middle of opening\". For the state, use the perfective: खुला हुआ." },
+        { "match": "खोलकर", "message": "Not yet: खोलकर means \"having opened\". For the state of the door, use खुला हुआ." }
+      ],
+      "solution": "**खुला**: दरवाज़ा खुला हुआ था (or simply दरवाज़ा खुला था). The perfective participle + हुआ describes a state that results from an action. खुला comes from intransitive खुलना; खोला, from खोलना, is the action: उसने दरवाज़ा खोला."
+    },
+    {
+      "id": "hn-story-train-had-left",
+      "type": "choice",
+      "prompt": "What does जब हम स्टेशन पहुँचे, ट्रेन जा चुकी थी। mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "चुकना means \"already\".",
+        "थी puts it in the past, before the moment we arrived."
+      ],
+      "options": [
+        { "id": "a", "label": "When we reached the station, the train had already left.", "correct": true, "feedback": "Yes: जा चुकी थी steps back to something that had already happened before we arrived." },
+        { "id": "b", "label": "When we reached the station, the train was leaving.", "correct": false, "feedback": "Not yet: \"was leaving\" would be जा रही थी. चुकना means it was already gone." },
+        { "id": "c", "label": "When we reach the station, the train will have left.", "correct": false, "feedback": "Not yet: पहुँचे and थी are past. This happened, it isn't a prediction." },
+        { "id": "d", "label": "When we reached the station, the train could leave.", "correct": false, "feedback": "Not yet: \"could\" would be सकना. चुकना means \"already\"." }
+      ],
+      "solution": "**The train had already left.** In a story, the past perfect (or चुका था) steps back to an earlier event: ट्रेन निकल गई थी or ट्रेन जा चुकी थी."
+    },
+    {
+      "id": "hn-story-finally",
+      "type": "choice",
+      "prompt": "Which word means **at last, finally**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It contains the word आख़िर, \"end\".",
+        "Another way to say it is अंत में."
+      ],
+      "options": [
+        { "id": "a", "label": "आख़िरकार", "correct": true, "feedback": "Yes: आख़िरकार, \"at last, finally\", like अंत में." },
+        { "id": "b", "label": "अचानक", "correct": false, "feedback": "Not yet: अचानक means \"suddenly\"." },
+        { "id": "c", "label": "तभी", "correct": false, "feedback": "Not yet: तभी means \"just then\"." },
+        { "id": "d", "label": "पहले", "correct": false, "feedback": "Not yet: पहले means \"first, before\"." }
+      ],
+      "solution": "**आख़िरकार.** A story's signposts: पहले (first), फिर (then), उसके बाद (after that), तभी (just then), अचानक (suddenly), आख़िरकार or अंत में (finally)."
+    },
+    {
+      "id": "hn-story-bina-kuchh-kahe",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word in Devanagari: वह बिना कुछ ___ चला गया। (He left without saying anything.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"Without doing\" is बिना + a form of the verb ending in -ए.",
+        "The verb is कहना (or बोलना)."
+      ],
+      "answers": [
+        "कहे",
+        "बोले"
+      ],
+      "feedback": [
+        { "match": "कहकर", "message": "Not yet: कहकर means \"having said\", the opposite. After बिना, use the -ए form: कहे." },
+        { "match": "कहना", "message": "Almost: after बिना, the verb takes the -ए form: बिना कुछ कहे." },
+        { "match": "कहते", "message": "Not yet: after बिना, use the -ए form: बिना कुछ कहे." }
+      ],
+      "solution": "**कहे** (or **बोले**): वह बिना कुछ कहे चला गया. बिना + the perfective participle in its -ए form means \"without doing\": बिना खाए (without eating), बिना सोचे-समझे (without thinking it through), and from करना, बिना किए."
+    },
+    {
+      "id": "hn-story-lekar-meaning",
+      "type": "choice",
+      "prompt": "What does वह छाता लेकर निकली। mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "लेकर is the -कर form of लेना, \"having taken\".",
+        "In use, it often means simply \"with\"."
+      ],
+      "options": [
+        { "id": "a", "label": "She went out with an umbrella.", "correct": true, "feedback": "Yes: लेकर, \"having taken\", is the everyday way to say \"with\" for something you carry." },
+        { "id": "b", "label": "She went out to buy an umbrella.", "correct": false, "feedback": "Not yet: a purpose would be छाता ख़रीदने निकली. लेकर means she took it with her." },
+        { "id": "c", "label": "She went out without an umbrella.", "correct": false, "feedback": "Not yet: \"without\" would be बिना छाते के. लेकर means she took it." },
+        { "id": "d", "label": "She took the umbrella out.", "correct": false, "feedback": "Not yet: निकली is intransitive, \"she went out\"; the umbrella went with her." }
+      ],
+      "solution": "**She went out with an umbrella.** Some -कर forms are everyday words: लेकर (with), मिलकर (together), जानबूझकर (on purpose), ख़ासकर (especially)."
+    },
+    {
+      "id": "hn-story-why-ramesh-ashamed",
+      "type": "choice",
+      "prompt": "In the tale of Amma's mango tree, why does Ramesh feel ashamed (शर्मिंदा) at the end?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Read the paragraph where Ramesh first sees Amma planting the stone.",
+        "Then look at who is eating the mangoes at the end."
+      ],
+      "options": [
+        { "id": "a", "label": "He had laughed at Amma for planting a tree whose fruit she would never eat, and now his own son is enjoying it.", "correct": true, "feedback": "Yes: रमेश को अपनी पुरानी बात याद आई: he remembers laughing, and his son Monu is eating the mangoes." },
+        { "id": "b", "label": "He had stolen mangoes from Amma's tree.", "correct": false, "feedback": "Not yet: nobody steals anything. Amma picks the mango and gives it to Monu herself." },
+        { "id": "c", "label": "He had forgotten to water the tree.", "correct": false, "feedback": "Not yet: Amma waters the sapling every morning (हर सुबह उठकर पौधे को पानी देती थी)." },
+        { "id": "d", "label": "His son had eaten three mangoes without asking.", "correct": false, "feedback": "Not yet: Monu did eat three, but Amma gave them gladly. Ramesh remembers what he had said years before." }
+      ],
+      "solution": "Ramesh had laughed: आप इसके फल कभी नहीं खा पाएँगी. Years later, his own son eats the fruit, and रमेश को अपनी पुरानी बात याद आई और वह शर्मिंदा हो गया. Amma's answer is the point of the tale: जो पेड़ लगाता है, वह सबके लिए लगाता है."
+    }
+  ]
+}
