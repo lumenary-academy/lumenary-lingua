@@ -1,7 +1,6 @@
 /** Links from Lumenary Lingua to the rest of Lumenary Academy and to its own source. */
 import { LOCALES } from "@lumenary/core/i18n";
-import { PREP_URL } from "@lumenary/core/site";
-export { ACADEMY_URL, PREP_URL, SCIENTIA_URL } from "@lumenary/core/site";
+export { ACADEMY_URL, SCIENTIA_URL } from "@lumenary/core/site";
 
 /** The canonical origin of this site, for metadata and the sitemap. */
 export const SITE_URL = "https://lingua.lumenary.academy";
@@ -17,10 +16,11 @@ export const TUTORING_URL = "https://www.gideontasks.com/tutoring";
  * the same owner" (#same-owner, `lingua.sameOwner.*`, one line each), right after "Tutors & classes",
  * which already covers Gideon Tasks. The footer links that section. They are never linked or named in
  * a lesson, an exercise or a course page. The owner's rule of 22 November 2026, replacing his rule of
- * 19 November 2026 (no promotion beyond "Tutors & classes").
+ * 19 November 2026 (no promotion beyond "Tutors & classes"). Since 1 December 2026, by the owner's
+ * rule, the paid Lumenary Prep is not among them, and the site neither links nor names it anywhere:
+ * Lingua is free and does not advertise it.
  */
 export const OWNER_PROJECTS = [
-  { key: "prep", name: "Lumenary Prep", url: PREP_URL },
   { key: "games", name: "Peace Cat Games", url: "https://www.peacecatgames.com" },
   { key: "tax", name: "Gideon Tax", url: "https://www.gideontax.com" },
 ] as const;
