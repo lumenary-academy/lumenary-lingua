@@ -1,0 +1,218 @@
+{
+  "lesson": "shakespeare-and-the-bible",
+  "exercises": [
+    {
+      "id": "wherefore-romeo",
+      "type": "choice",
+      "prompt": "Juliet says: *O Romeo, Romeo, wherefore art thou Romeo?* What is she asking?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Wherefore* is a false friend: it does not ask about place.",
+        "Juliet is troubled by Romeo's name and family."
+      ],
+      "solution": "**Why are you Romeo?** *Wherefore* means *why*. Juliet wishes Romeo were not a Montague, the son of her family's enemy: *Deny thy father and refuse thy name.* She does not know he is standing below her window.",
+      "options": [
+        { "id": "a", "label": "Why are you Romeo (a Montague)?", "correct": true, "feedback": "Yes! *Wherefore* = *why*." },
+        { "id": "b", "label": "Where are you, Romeo?", "correct": false, "feedback": "Not yet: this is the most famous misreading in English. *Wherefore* means *why*; *where* is *where*." },
+        { "id": "c", "label": "How are you, Romeo?", "correct": false, "feedback": "Not yet: she is not asking after his health. *Wherefore* means *why*." }
+      ]
+    },
+    {
+      "id": "thou-art-modern",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Write in modern English: **Thou art more lovely and more temperate.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Thou* is the subject form of singular *you*.",
+        "*Art* is the form of *be* that goes with *thou*."
+      ],
+      "solution": "**You are more lovely and more temperate.** *Thou* (subject) = *you*, and *art* is the *thou*-form of *be*, as in *thou art*. (*Lovelier* would also be modern, but the poem's *more lovely* is still correct English.)",
+      "answers": ["You are more lovely and more temperate", "You're more lovely and more temperate", "You are lovelier and more temperate", "You're lovelier and more temperate"],
+      "feedback": [
+        { "match": "You art more lovely and more temperate", "message": "Almost: *art* belongs with *thou*. With *you*, write *are*." },
+        { "match": "Thou are more lovely and more temperate", "message": "Not yet: keep the forms together. The modern version is *You are…*." }
+      ]
+    },
+    {
+      "id": "hath-modern",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*And summer's lease **hath** all too short a date.* Write the modern word for **hath**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Hath* is the old *-eth* form of a very common verb, with *he*, *she* or *it*.",
+        "*Doth* = *does*; *hath* = ?"
+      ],
+      "solution": "**has.** *Hath* is the older third-person form of *have*, with the ending *-eth* (*he hath*, *she hath*); the *-s* form (*has*) came from the north of England and won. The line means that summer's lease (its rental contract) expires all too soon.",
+      "answers": ["has"],
+      "feedback": [
+        { "match": "have", "message": "Almost: the subject is *summer's lease* (it), so the modern form is *has*." },
+        { "match": "had", "message": "Not yet: *hath* is present tense. The modern form is *has*." }
+      ]
+    },
+    {
+      "id": "i-know-not",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Hamlet says *I know not seems.* Write **I know not** as modern English would say it.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Modern English makes negatives with a helper verb.",
+        "*I ___ not know*, or its short form."
+      ],
+      "solution": "**I don't know** (or *I do not know*). Early Modern English could make a negative by putting *not* after the main verb (*I know not*, *Fear not*); modern English needs *do*. Hamlet means: I don't deal in *seeming*; my grief is real.",
+      "answers": ["I don't know", "I do not know"],
+      "feedback": [
+        { "match": "I not know", "message": "Not yet: modern English needs the helper *do*: *I don't know*." },
+        { "match": "I no know", "message": "Not yet: the modern negative is *I don't know*." },
+        { "match": "I dont know", "message": "Almost: don't forget the apostrophe: *I don't know*." }
+      ]
+    },
+    {
+      "id": "thou-you-switch",
+      "type": "choice",
+      "prompt": "The queen says to her son *Hamlet, thou hast thy father much offended*, and he answers *Mother, you have my father much offended.* What does Hamlet's switch from *thou* to *you* suggest?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Thou* was intimate; *you* was the polite, more distant form.",
+        "Hamlet is angry with his mother."
+      ],
+      "solution": "**He answers with cold, formal distance.** His mother uses the intimate *thou*, as to a child; Hamlet replies with the distant *you*, and turns her sentence round: her *thy father* is his stepfather Claudius, his *my father* is the king Claudius murdered. In the King James Version, by contrast, *thou* is simply the singular, with no social meaning.",
+      "options": [
+        { "id": "a", "label": "Cold, formal distance: he rebukes her.", "correct": true, "feedback": "Yes! *You* against *thou* sets him at a distance from her." },
+        { "id": "b", "label": "Greater warmth and affection.", "correct": false, "feedback": "Not yet: in Shakespeare's time the intimate form was *thou*; *you* is the more distant one." },
+        { "id": "c", "label": "He is speaking to several people at once.", "correct": false, "feedback": "Not yet: he speaks only to his mother. *You* to one person was the polite or distant singular." },
+        { "id": "d", "label": "Nothing: the two pronouns were used at random.", "correct": false, "feedback": "Not yet: the choice carried social meaning, and Shakespeare uses it deliberately." }
+      ]
+    },
+    {
+      "id": "shall-not-want",
+      "type": "choice",
+      "prompt": "*The LORD is my shepherd; I shall not want.* (Psalm 23:1, King James Version) What does **I shall not want** mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Want* had an older meaning, still alive in *for want of*.",
+        "A good shepherd provides everything the sheep need."
+      ],
+      "solution": "**I shall lack nothing.** *Want* originally meant *lack*, a sense that survives in *for want of a better word* and *a life of want*. The modern sense, *wish for*, grew out of it: you wish for what you lack.",
+      "options": [
+        { "id": "a", "label": "I shall lack nothing.", "correct": true, "feedback": "Yes! *Want* = *lack, be in need*." },
+        { "id": "b", "label": "I shall not wish for anything.", "correct": false, "feedback": "Not yet: that is the modern sense. In 1611, *want* here means *lack*." },
+        { "id": "c", "label": "Nobody will want me.", "correct": false, "feedback": "Not yet: *I* is the subject, and *want* means *lack*: I will be in need of nothing." }
+      ]
+    },
+    {
+      "id": "skin-of-teeth",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete the idiom that comes from the Book of Job (meaning *only just*): **I passed the exam by the skin of my ______.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "In Job 19:20, Job says he has *escaped with* it.",
+        "The skin of something that has no skin: that is the joke of the image."
+      ],
+      "solution": "**teeth.** *By the skin of my teeth* means *only just, by the smallest margin*. The King James wording (Job 19:20) is *I am escaped with the skin of my teeth*; modern English has changed *with* to *by*.",
+      "answers": ["teeth", "I passed the exam by the skin of my teeth"],
+      "feedback": [
+        { "match": "tooth", "message": "Almost: the idiom uses the plural, *teeth*." }
+      ]
+    },
+    {
+      "id": "suffer-children",
+      "type": "choice",
+      "prompt": "*Suffer the little children to come unto me, and forbid them not* (Mark 10:14, King James Version). What does **suffer** mean here?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the second half: *and forbid them not*.",
+        "The opposite of *forbid*."
+      ],
+      "solution": "**allow, let.** *Suffer* meant *permit*: let the children come to me, and don't stop them. The modern sense, *feel pain*, comes from the related older sense *endure*, which Hamlet uses: *to suffer the slings and arrows of outrageous fortune*.",
+      "options": [
+        { "id": "a", "label": "allow, let", "correct": true, "feedback": "Yes! *Suffer* = *permit*, the opposite of *forbid*." },
+        { "id": "b", "label": "feel pain", "correct": false, "feedback": "Not yet: that is the modern meaning. Here it is the opposite of *forbid*." },
+        { "id": "c", "label": "punish", "correct": false, "feedback": "Not yet: the verse is welcoming, not punishing. *Suffer* means *allow*." }
+      ]
+    },
+    {
+      "id": "thou-agreement",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Someone imitating old English writes **Thou is my friend.** Correct it, keeping *thou*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Thou* has its own form of *be*.",
+        "Think of *Thou ___ more lovely…*"
+      ],
+      "solution": "**Thou art my friend.** The forms agree: *thou art*, *thou hast*, *thou wilt*, *thou goest*. *Is* belongs with *he*, *she* and *it*.",
+      "answers": ["Thou art my friend"],
+      "feedback": [
+        { "match": "Thou are my friend", "message": "Almost: with *thou*, the form of *be* is *art*: *Thou art my friend*." },
+        { "match": "You are my friend", "message": "Almost: that is correct modern English, but the task is to keep *thou*: *Thou art my friend*." },
+        { "match": "Thee art my friend", "message": "Not yet: *thee* is the object form. The subject is *thou*: *Thou art my friend*." }
+      ]
+    },
+    {
+      "id": "spot-pentameter",
+      "type": "choice",
+      "prompt": "Which line is **iambic pentameter** (ten syllables, weak–strong five times)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Count the syllables first.",
+        "Then listen for da-DUM five times."
+      ],
+      "solution": "**Shall I compare thee to a summer's day?** Ten syllables, five iambs: shall I | com-PARE | thee TO | a SUM | mer's DAY. The Genesis verse is prose, *To every thing there is a season* has eight syllables, and *What's in a name?* has four.",
+      "options": [
+        { "id": "a", "label": "Shall I compare thee to a summer's day?", "correct": true, "feedback": "Yes! Ten syllables, five iambs." },
+        { "id": "b", "label": "In the beginning God created the heaven and the earth.", "correct": false, "feedback": "Not yet: this is prose, with more than ten syllables and no regular beat." },
+        { "id": "c", "label": "To every thing there is a season", "correct": false, "feedback": "Not yet: count the syllables: only eight." },
+        { "id": "d", "label": "What's in a name?", "correct": false, "feedback": "Not yet: four syllables are less than half a line of pentameter." }
+      ]
+    },
+    {
+      "id": "greek-to-me",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete the expression from *Julius Caesar*, meaning *I can't understand it at all*: **This contract is all ______ to me.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In the play, Casca says Cicero spoke in this language.",
+        "A language that educated Romans knew but Casca did not."
+      ],
+      "solution": "**Greek.** In *Julius Caesar*, Casca reports that Cicero spoke Greek, and adds *it was Greek to me*. The phrase now means anything incomprehensible. (Other languages use other images for the same idea.)",
+      "answers": ["Greek", "This contract is all Greek to me"],
+      "feedback": [
+        { "match": "Latin", "message": "Not yet: the Romans in the play speak in Latin among themselves. The incomprehensible language is *Greek*." }
+      ]
+    },
+    {
+      "id": "feminine-ending",
+      "type": "choice",
+      "prompt": "*To be, or not to be, that is the question:* has **eleven** syllables. What is the extra unstressed syllable at the end of a line of pentameter called?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The line ends on a weak syllable: QUES-tion.",
+        "The term is a traditional, gendered one from prosody."
+      ],
+      "solution": "**A feminine ending.** A line that ends on an extra weak syllable (*QUES-tion*) has a feminine ending; one that ends on a stress has a masculine ending. *Enjambment* is a sentence running over the line end, a *caesura* is a pause inside a line, and a *couplet* is a pair of rhyming lines.",
+      "options": [
+        { "id": "a", "label": "A feminine ending", "correct": true, "feedback": "Yes! An extra weak syllable at the end of the line." },
+        { "id": "b", "label": "Enjambment", "correct": false, "feedback": "Not yet: enjambment is a sentence running on past the end of a line without a pause." },
+        { "id": "c", "label": "A caesura", "correct": false, "feedback": "Not yet: a caesura is a pause in the middle of a line, like the one after *to be*." },
+        { "id": "d", "label": "A couplet", "correct": false, "feedback": "Not yet: a couplet is a pair of rhyming lines, like the end of a sonnet." }
+      ]
+    }
+  ]
+}

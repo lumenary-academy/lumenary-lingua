@@ -1,0 +1,228 @@
+{
+  "lesson": "comparing-things",
+  "exercises": [
+    {
+      "id": "bus-cheaper-than-train",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with the comparative of **cheap**: **The bus is ______ than the train.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Cheap* is a short adjective.",
+        "Add *-er*."
+      ],
+      "solution": "**cheaper** → *The bus is cheaper than the train.* Short adjectives make the comparative with *-er*, and then *than*.",
+      "answers": ["cheaper", "The bus is cheaper than the train"],
+      "feedback": [
+        { "match": "more cheap", "message": "Almost: *cheap* is short, so add *-er*: *cheaper*." },
+        { "match": "more cheaper", "message": "Almost: use *-er* or *more*, not both: *cheaper*." },
+        { "match": "cheapest", "message": "Not yet: *cheapest* is for one of many. For two things, use *cheaper*." }
+      ]
+    },
+    {
+      "id": "new-flat-bigger",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with the comparative of **big**: **My new flat is ______ than my old one.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Big* has one vowel and one consonant at the end.",
+        "Write the *g* two times, then add *-er*."
+      ],
+      "solution": "**bigger** → *My new flat is bigger than my old one.* In a short adjective with one vowel and one consonant at the end, write the consonant two times: *big → bigger*, *hot → hotter*.",
+      "answers": ["bigger", "My new flat is bigger than my old one"],
+      "feedback": [
+        { "match": "biger", "message": "Almost: write the *g* two times: *bigger*." },
+        { "match": "more big", "message": "Almost: *big* is short, so add *-er*: *bigger*." },
+        { "match": "more bigger", "message": "Almost: use *-er* or *more*, not both: *bigger*." }
+      ]
+    },
+    {
+      "id": "book-more-interesting",
+      "type": "choice",
+      "prompt": "Choose the right words: **This book is ______ than the film.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Interesting* is a long adjective: in-ter-est-ing.",
+        "Long adjectives use a word before them."
+      ],
+      "solution": "**more interesting** → *This book is more interesting than the film.* Long adjectives make the comparative with *more* + adjective. *-er* is for short ones.",
+      "options": [
+        { "id": "a", "label": "interestinger", "correct": false, "feedback": "Not yet: *interesting* is long, so use *more*: *more interesting*." },
+        { "id": "b", "label": "more interesting", "correct": true, "feedback": "Yes! Long adjective: *more interesting*." },
+        { "id": "c", "label": "more interestinger", "correct": false, "feedback": "Not yet: use *more* or *-er*, never both." },
+        { "id": "d", "label": "the most interesting", "correct": false, "feedback": "Not yet: the sentence compares two things with *than*, so use the comparative: *more interesting*." }
+      ]
+    },
+    {
+      "id": "feel-better-today",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with the comparative of **good**: **Today I feel ______ than yesterday.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Good* is irregular.",
+        "Good → ______ → the best."
+      ],
+      "solution": "**better** → *Today I feel better than yesterday.* *Good* is irregular: *good → better → the best*. In the same way, *bad → worse → the worst*.",
+      "answers": ["better", "Today I feel better than yesterday"],
+      "feedback": [
+        { "match": "gooder", "message": "Almost: a natural guess, but *good* is irregular: *better*." },
+        { "match": "more good", "message": "Almost: *good* is irregular: *better*." },
+        { "match": "best", "message": "Not yet: *the best* is for one of many. To compare two days, use *better*." }
+      ]
+    },
+    {
+      "id": "everest-highest",
+      "type": "choice",
+      "prompt": "Choose the right words: **Mount Everest is ______ mountain in the world.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You compare Everest with **all** the mountains in the world.",
+        "The superlative needs *the*."
+      ],
+      "solution": "**the highest** → *Mount Everest is the highest mountain in the world.* To compare one thing with all the others in a group, use *the* + superlative (*-est* or *most*). *High* is short, so: *the highest*.",
+      "options": [
+        { "id": "a", "label": "the higher", "correct": false, "feedback": "Not yet: *higher* compares two things. For one of many, use *the highest*." },
+        { "id": "b", "label": "highest", "correct": false, "feedback": "Almost: the superlative needs *the* here: *the highest mountain*." },
+        { "id": "c", "label": "the highest", "correct": true, "feedback": "Yes! *The highest mountain in the world.*" },
+        { "id": "d", "label": "the most high", "correct": false, "feedback": "Not yet: *high* is short, so use *-est*: *the highest*." }
+      ]
+    },
+    {
+      "id": "worst-day-of-my-life",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with the superlative of **bad** (two words): **It was ______ day of my life!**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Bad* is irregular: bad → worse → …",
+        "Don't forget *the*."
+      ],
+      "solution": "**the worst** → *It was the worst day of my life!* *Bad* is irregular: *bad → worse → the worst*. With a time (*of my life*, *of the year*), use *of*.",
+      "answers": ["the worst", "It was the worst day of my life"],
+      "feedback": [
+        { "match": "worst", "message": "Almost: add *the*: *the worst day*." },
+        { "match": "the baddest", "message": "Almost: you may hear *the baddest* in slang, but the superlative of *bad* is *the worst*." },
+        { "match": "the worse", "message": "Almost: *worse* compares two things. For one of many, use *the worst*." },
+        { "match": "the most bad", "message": "Not yet: *bad* is irregular: *the worst*." }
+      ]
+    },
+    {
+      "id": "as-tall-as-my-brother",
+      "type": "choice",
+      "prompt": "My brother is 1.80 metres tall, and I am 1.80 metres tall too. Choose: **I'm ______ my brother.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You are the same height.",
+        "The pattern is *as + adjective + as*."
+      ],
+      "solution": "**as tall as** → *I'm as tall as my brother.* To say two things are the same, use *as + adjective + as*.",
+      "options": [
+        { "id": "a", "label": "as tall as", "correct": true, "feedback": "Yes! *As tall as*: the same height." },
+        { "id": "b", "label": "as tall than", "correct": false, "feedback": "Not yet: after *as tall*, use *as* again: *as tall as*." },
+        { "id": "c", "label": "taller than", "correct": false, "feedback": "Not yet: *taller than* means you are not the same height. You are both 1.80 metres." },
+        { "id": "d", "label": "tall like", "correct": false, "feedback": "Not yet: the pattern for \"the same\" is *as tall as*." }
+      ]
+    },
+    {
+      "id": "bus-not-as-fast",
+      "type": "text",
+      "lang": "en",
+      "prompt": "The train takes 3 hours. The bus takes 4 hours. Complete with one adjective: **The bus isn't as ______ as the train.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Which one takes less time?",
+        "After *as*, use the plain adjective, with no *-er*."
+      ],
+      "solution": "**fast** (or **quick**) → *The bus isn't as fast as the train.* *Not as … as* is a soft way to say \"less\": it means the train is faster. After *as*, use the plain adjective.",
+      "answers": ["fast", "quick", "The bus isn't as fast as the train", "The bus isn't as quick as the train"],
+      "feedback": [
+        { "match": "faster", "message": "Almost: after *as*, use the plain adjective: *as fast as*." },
+        { "match": "slow", "message": "Not yet: the bus is slow, so it **isn't as fast as** the train." }
+      ]
+    },
+    {
+      "id": "phone-too-expensive",
+      "type": "choice",
+      "prompt": "You want a new phone, but you don't have the money. Choose: **I can't buy this phone. It's ______.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "There is a problem: you can't buy it.",
+        "Which word means \"more than is good\"?"
+      ],
+      "solution": "**too expensive** → *It's too expensive.* *Too* + adjective means \"more than is good\", so there is a problem. *Too* goes straight before the adjective, with no *much*.",
+      "options": [
+        { "id": "a", "label": "too expensive", "correct": true, "feedback": "Yes! *Too* shows the problem: you can't buy it." },
+        { "id": "b", "label": "expensive enough", "correct": false, "feedback": "Not yet: *expensive enough* means it is as expensive as you need. That isn't the problem here." },
+        { "id": "c", "label": "enough expensive", "correct": false, "feedback": "Not yet: *enough* goes after an adjective, and it doesn't fit the meaning here. Say *too expensive*." },
+        { "id": "d", "label": "too much expensive", "correct": false, "feedback": "Not yet: no *much* here: *too expensive*." }
+      ]
+    },
+    {
+      "id": "not-tall-enough",
+      "type": "text",
+      "lang": "en",
+      "prompt": "You can't reach the top shelf. Complete with **tall** and **enough**: **I'm not ______.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Where does *enough* go with an adjective?",
+        "*Enough* goes after the adjective."
+      ],
+      "solution": "**tall enough** → *I'm not tall enough.* With an adjective, *enough* goes **after** it: *big enough*, *old enough*. With a noun, it goes before: *enough money*.",
+      "answers": ["tall enough", "I'm not tall enough", "I am not tall enough"],
+      "feedback": [
+        { "match": "enough tall", "message": "Almost: *enough* goes after the adjective: *tall enough*." },
+        { "match": "too tall", "message": "Not yet: if you were too tall, you could reach the shelf! Say *tall enough*." }
+      ]
+    },
+    {
+      "id": "older-than-not-then",
+      "type": "choice",
+      "prompt": "Choose the right word: **My sister is older ______ me.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "After a comparative, which word comes next?",
+        "It sounds almost like *then*, but it is spelled differently."
+      ],
+      "solution": "**than** → *My sister is older than me.* After a comparative, use *than*. *Then* means \"after that\" or \"at that time\". (You can also say *older than I am*.)",
+      "options": [
+        { "id": "a", "label": "that", "correct": false, "feedback": "Not yet: after a comparative, use *than*." },
+        { "id": "b", "label": "than", "correct": true, "feedback": "Yes! *older than me*." },
+        { "id": "c", "label": "then", "correct": false, "feedback": "Not yet: *then* means \"after that\". For comparing, write *than*." },
+        { "id": "d", "label": "as", "correct": false, "feedback": "Not yet: *as* goes in *as old as*. After *older*, use *than*." }
+      ]
+    },
+    {
+      "id": "bus-much-cheaper-than-taxi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "A taxi costs 30 euros. The bus costs 2 euros. It's a big difference! Complete with **one** word: **The bus is ______ cheaper than a taxi.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Which word before a comparative shows a big difference?",
+        "Not *very*. It is a word you also use in *How ______ is it?*"
+      ],
+      "solution": "**much** (or **far**) → *The bus is much cheaper than a taxi.* Before a comparative, *much*, *far* and *a lot* show a big difference; *a bit* shows a small one. *Very* doesn't go before a comparative.",
+      "answers": ["much", "far", "The bus is much cheaper than a taxi", "The bus is far cheaper than a taxi"],
+      "feedback": [
+        { "match": "very", "message": "Almost: *very* doesn't go before a comparative. Use *much* or *far*: *much cheaper*." },
+        { "match": "a lot", "message": "Almost: *a lot cheaper* is correct, but it is two words. The one-word answer is *much* (or *far*)." },
+        { "match": "more", "message": "Not yet: *more cheaper* is not English. Use *much*: *much cheaper*." },
+        { "match": "too", "message": "Not yet: *too* doesn't go before a comparative. Use *much*." }
+      ]
+    }
+  ]
+}

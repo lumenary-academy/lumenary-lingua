@@ -1,0 +1,225 @@
+{
+  "lesson": "reported-speech",
+  "exercises": [
+    {
+      "id": "she-told-me-leeds",
+      "type": "choice",
+      "prompt": "Choose the right verb: **She ______ me that she was moving to Leeds.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "There's a person (*me*) right after the gap, with no *to*.",
+        "Which verb takes a person directly?"
+      ],
+      "solution": "**told**. *Tell* is followed directly by the person: *tell me, tell us, tell Ana*. *Say* is not: you can say *She said that…* or *She said to me that…*, but not *She said me*. *Speak* and *talk* don't report the words of a message.",
+      "options": [
+        { "id": "a", "label": "told", "correct": true, "feedback": "Yes! *Tell* + person: *She told me that…*" },
+        { "id": "b", "label": "said", "correct": false, "feedback": "Not yet: *say* can't take a person directly. You'd need *said to me*." },
+        { "id": "c", "label": "spoke", "correct": false, "feedback": "Not yet: *speak* doesn't report a message with *that*." },
+        { "id": "d", "label": "talked", "correct": false, "feedback": "Not yet: *talk* doesn't report a message with *that*." }
+      ]
+    },
+    {
+      "id": "can-you-tell-me-the-time",
+      "type": "choice",
+      "prompt": "Choose the right verb: **Excuse me, can you ______ me the time?**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "There's a person (*me*) right after the gap.",
+        "It's also a fixed phrase: ___ the time."
+      ],
+      "solution": "**tell**. *Tell someone the time* is a fixed phrase, and *tell* takes a person directly. Other fixed phrases with *tell*: *tell the truth, tell a story, tell a joke, tell the difference*.",
+      "options": [
+        { "id": "a", "label": "say", "correct": false, "feedback": "Not yet: *say* can't take a person directly, and the phrase is *tell someone the time*." },
+        { "id": "b", "label": "tell", "correct": true, "feedback": "Yes! *Tell me the time*." },
+        { "id": "c", "label": "speak", "correct": false, "feedback": "Not yet: you speak a language or speak to someone, but you *tell* someone the time." },
+        { "id": "d", "label": "explain", "correct": false, "feedback": "Not yet: *explain* doesn't take a person directly (*explain to me*), and it's too much for the time!" }
+      ]
+    },
+    {
+      "id": "amara-would-call-next-day",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Amara said: *\"I will call you tomorrow.\"* A week later you report it. Complete with one word: **Amara said she ______ call me the next day.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Said* is past, so the tense moves one step back.",
+        "*will* → ?"
+      ],
+      "solution": "**would** → *Amara said she would call me the next day.* After a past reporting verb, *will* becomes *would*. Because you report it a week later, *tomorrow* becomes *the next day*.",
+      "answers": ["would", "Amara said she would call me the next day", "Amara said she'd call me the next day"],
+      "feedback": [
+        { "match": "will", "message": "Almost: you report it a week later, after a past verb (*said*), so *will* moves back to *would*." }
+      ]
+    },
+    {
+      "id": "raj-said-he-had-finished",
+      "type": "choice",
+      "prompt": "*\"I have finished the report,\"* said Raj. Report it the next week: **Raj said he ______ the report.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The present perfect moves one step back.",
+        "Present perfect → past perfect."
+      ],
+      "solution": "**had finished**. After a past reporting verb, the present perfect (*have finished*) moves back to the past perfect (*had finished*). The person changes too: *I* becomes *he*.",
+      "options": [
+        { "id": "a", "label": "had finished", "correct": true, "feedback": "Yes! Present perfect → past perfect." },
+        { "id": "b", "label": "have finished", "correct": false, "feedback": "Not yet: with *he*, it would be *has*, and a week later the tense moves back: *had finished*." },
+        { "id": "c", "label": "finishes", "correct": false, "feedback": "Not yet: the present simple changes the meaning. He said the work was complete: *had finished*." },
+        { "id": "d", "label": "was finish", "correct": false, "feedback": "Not yet: this form doesn't exist. The past perfect is *had* + past participle: *had finished*." }
+      ]
+    },
+    {
+      "id": "asked-me-where-i-lived",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*\"Where do you live?\"* she asked me. Complete with one word: **She asked me where I ______.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A reported question has no *do/does/did*.",
+        "After a past reporting verb, the present simple usually becomes the past simple."
+      ],
+      "solution": "**lived** → *She asked me where I lived.* A reported question has statement word order and no *do*. The tense usually moves back (*live → lived*); if you still live there, *where I live* is also correct.",
+      "answers": ["lived", "live", "She asked me where I lived", "She asked me where I live"],
+      "feedback": [
+        { "match": "did live", "message": "Almost: a reported question has no *did*. Just the verb: *where I lived*." },
+        { "match": "do live", "message": "Almost: a reported question has no *do*. Just the verb: *where I lived*." },
+        { "match": "living", "message": "Not yet: use a finite verb: *where I lived*." }
+      ]
+    },
+    {
+      "id": "asked-if-i-was-coming",
+      "type": "choice",
+      "prompt": "*\"Are you coming to the party?\"* he asked. **He asked me ______ I was coming to the party.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It's a yes/no question: there is no question word.",
+        "Yes/no questions are reported with *if* or *whether*."
+      ],
+      "solution": "**if** (or *whether*). Yes/no questions have no question word, so in reported speech we add *if* or *whether*: *He asked me if I was coming to the party.*",
+      "options": [
+        { "id": "a", "label": "if", "correct": true, "feedback": "Yes! *if* (or *whether*) introduces a reported yes/no question." },
+        { "id": "b", "label": "that", "correct": false, "feedback": "Not yet: *that* reports a statement, not a question." },
+        { "id": "c", "label": "what", "correct": false, "feedback": "Not yet: there is no *what* in the original question. Use *if*." },
+        { "id": "d", "label": "do", "correct": false, "feedback": "Not yet: reported questions have no *do*. Use *if*." }
+      ]
+    },
+    {
+      "id": "what-time-the-film-started",
+      "type": "choice",
+      "prompt": "Which reported question is correct?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Reported questions are not real questions any more.",
+        "No *did*, statement word order, no question mark."
+      ],
+      "solution": "**She asked me what time the film started.** A reported question has normal statement word order (*the film started*), no *do/does/did*, and a full stop, not a question mark.",
+      "options": [
+        { "id": "a", "label": "She asked me what time the film started.", "correct": true, "feedback": "Yes! Statement word order and no *did*." },
+        { "id": "b", "label": "She asked me what time did the film start.", "correct": false, "feedback": "Not yet: a reported question has no *did*: *what time the film started*." },
+        { "id": "c", "label": "She asked me what time does the film start?", "correct": false, "feedback": "Not yet: no *does*, no question mark, and the tense usually moves back: *what time the film started*." }
+      ]
+    },
+    {
+      "id": "told-us-not-to-be-late",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*\"Don't be late,\"* the teacher said to us. Complete: **The teacher told us ______ late.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Orders are reported with *tell* + person + *to* + verb.",
+        "For a negative order, *not* goes before *to*."
+      ],
+      "solution": "**not to be** → *The teacher told us not to be late.* We report an order with *tell* + person + *to* + verb, and a negative order with *not to*.",
+      "answers": ["not to be", "The teacher told us not to be late"],
+      "feedback": [
+        { "match": "don't be", "message": "Almost: in reported speech, an order becomes *(not) to* + verb: *not to be*." },
+        { "match": "to not be", "message": "Almost: people do say this, but the usual order is *not to be*." },
+        { "match": "not be", "message": "Almost: add *to*: *not to be*." }
+      ]
+    },
+    {
+      "id": "asked-me-to-close-the-door",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*\"Please close the door,\"* she said to me. Complete: **She asked me ______ the door.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A request is reported with *ask* + person + … + verb.",
+        "Add one small word before the verb."
+      ],
+      "solution": "**to close** → *She asked me to close the door.* A polite request is reported with *ask* + person + *to* + verb. (*Please* disappears: *asked* already shows it was polite.)",
+      "answers": ["to close", "She asked me to close the door"],
+      "feedback": [
+        { "match": "close", "message": "Almost: add *to*: *asked me to close the door*." },
+        { "match": "please close", "message": "Almost: in reported speech, *please* disappears and the verb takes *to*: *to close*." },
+        { "match": "closing", "message": "Not yet: *ask* + person is followed by *to* + verb: *to close*." },
+        { "match": "that I close", "message": "Almost: that's possible in formal English, but the usual pattern is *asked me to close*." }
+      ]
+    },
+    {
+      "id": "brother-offered-to-help",
+      "type": "choice",
+      "prompt": "*\"Would you like me to help you with your homework?\"* said my brother. **My brother ______ to help me with my homework.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Would you like me to…?* is how we offer something.",
+        "Which verb can be followed by *to* + verb here?"
+      ],
+      "solution": "**offered**. *Would you like me to help?* is an offer, and *offer* is followed by *to* + verb: *He offered to help me.* *Suggest*, *admit* and *deny* are followed by *-ing* or *that*, never by *to* + verb.",
+      "options": [
+        { "id": "a", "label": "offered", "correct": true, "feedback": "Yes! *offer to* + verb." },
+        { "id": "b", "label": "suggested", "correct": false, "feedback": "Not yet: *suggest* is never followed by *to* + verb, and an offer isn't a suggestion." },
+        { "id": "c", "label": "admitted", "correct": false, "feedback": "Not yet: *admit* means saying something bad is true, and it takes *-ing* or *that*." },
+        { "id": "d", "label": "denied", "correct": false, "feedback": "Not yet: *deny* means saying something isn't true, and it takes *-ing* or *that*." }
+      ]
+    },
+    {
+      "id": "lena-suggested-taking-a-taxi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*\"Let's take a taxi,\"* said Lena. Complete: **Lena suggested ______ a taxi.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Suggest* is never followed by a person + *to*.",
+        "Use the *-ing* form, or *that we* + verb."
+      ],
+      "solution": "**taking** → *Lena suggested taking a taxi.* You can also say *Lena suggested that we take a taxi* (British English also *that we should take*). *Suggest* is never followed by *to* + verb.",
+      "answers": ["taking", "that we take", "that we should take", "we take", "we should take", "Lena suggested taking a taxi", "Lena suggested that we take a taxi", "Lena suggested that we should take a taxi"],
+      "feedback": [
+        { "match": "to take", "message": "Almost: *suggest* is never followed by *to* + verb. Use *taking* or *that we take*." },
+        { "match": "us to take", "message": "Not yet: *suggest* doesn't take a person + *to*. Use *taking* or *that we take*." },
+        { "match": "take", "message": "Almost: use *taking*, or *that we take*." }
+      ]
+    },
+    {
+      "id": "seen-her-the-day-before",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*\"I saw her yesterday,\"* he said. You report it a week later. Complete with **three words**: **He said he had seen her ______.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A week later, *yesterday* isn't yesterday any more.",
+        "It means the day before he spoke."
+      ],
+      "solution": "**the day before** (or **the previous day**). When you report something later, *yesterday* becomes *the day before* or *the previous day*, and *tomorrow* becomes *the next day* or *the following day*.",
+      "answers": ["the day before", "the previous day", "He said he had seen her the day before", "He said he had seen her the previous day"],
+      "feedback": [
+        { "match": "yesterday", "message": "Almost: a week later, *yesterday* would mean the wrong day. Use *the day before* or *the previous day*." },
+        { "match": "the last day", "message": "Not yet: *the last day* means the final day. Use *the day before* or *the previous day*." },
+        { "match": "the next day", "message": "Not yet: *the next day* replaces *tomorrow*. For *yesterday*, use *the day before*." }
+      ]
+    }
+  ]
+}

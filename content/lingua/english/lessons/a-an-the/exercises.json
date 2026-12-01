@@ -1,0 +1,216 @@
+{
+  "lesson": "a-an-the",
+  "exercises": [
+    {
+      "id": "old-man-and-a-dog",
+      "type": "choice",
+      "prompt": "Choose the right articles: **I saw ___ old man and ___ dog in the park. ___ dog was enormous.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The first two are first mentions. Which one needs *an*?",
+        "In the second sentence, do we know which dog?"
+      ],
+      "solution": "**an … a … The**. The first two are first mentions, so *a/an*: *an old man* (vowel sound /əʊ/) and *a dog*. In the second sentence the listener knows which dog, the one I just mentioned, so it becomes *The dog*.",
+      "options": [
+        { "id": "a", "label": "an … a … The", "correct": true, "feedback": "Yes! First mention with *a/an*, second mention with *the*." },
+        { "id": "b", "label": "a … a … The", "correct": false, "feedback": "Not yet: *old* starts with a vowel sound, so it needs *an*: *an old man*." },
+        { "id": "c", "label": "an … a … A", "correct": false, "feedback": "Not yet: in the second sentence we know which dog, the one in the park, so it's *The dog*." },
+        { "id": "d", "label": "the … the … The", "correct": false, "feedback": "Not yet: the listener doesn't know the man and the dog yet. First mention takes *a/an*." }
+      ]
+    },
+    {
+      "id": "she-is-an-engineer",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with one word: **My sister is ______ engineer.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Jobs need an article in English.",
+        "*Engineer* starts with a vowel sound."
+      ],
+      "solution": "**an** → *My sister is an engineer.* With jobs, English uses *a/an* (she is one of many engineers). *Engineer* starts with a vowel sound, /e/, so it's *an*.",
+      "answers": ["an", "My sister is an engineer"],
+      "feedback": [
+        { "match": "a", "message": "Almost: *engineer* starts with a vowel sound, so use *an*." },
+        { "match": "the", "message": "Not yet: *the engineer* would mean a particular engineer we both know. For a job, use *an*." }
+      ]
+    },
+    {
+      "id": "nile-longest-river-africa",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with one word: **______ Nile is the longest river in Africa.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Do rivers take an article?",
+        "Think of *the Thames* and *the Ganges*."
+      ],
+      "solution": "**The** → *The Nile is the longest river in Africa.* Names of rivers take *the* (*the Thames, the Ganges, the Mississippi*), and so do seas, oceans and mountain ranges. Lakes and single mountains don't: *Lake Victoria*, *Mount Kenya*.",
+      "answers": ["The", "The Nile is the longest river in Africa"],
+      "feedback": [
+        { "match": "A", "message": "Not yet: there is only one Nile. Rivers take *the*." }
+      ]
+    },
+    {
+      "id": "sleep-is-important",
+      "type": "choice",
+      "prompt": "Choose the best sentence about sleep **in general**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Is *sleep* countable here?",
+        "In general statements, uncountable nouns take no article."
+      ],
+      "solution": "**Sleep is important for children.** *Sleep* here is uncountable and general, so it takes no article. *The sleep* would mean a specific sleep we both know about, and *a sleep* means one period of sleeping (*I had a short sleep after lunch*), which isn't the meaning here.",
+      "options": [
+        { "id": "a", "label": "Sleep is important for children.", "correct": true, "feedback": "Yes! A general statement with an uncountable noun: no article." },
+        { "id": "b", "label": "The sleep is important for children.", "correct": false, "feedback": "Not yet: *the sleep* would be a particular sleep. In general, use no article." },
+        { "id": "c", "label": "A sleep is important for children.", "correct": false, "feedback": "Not yet: *a sleep* is one period of sleeping, like a nap. For sleep in general, use no article." }
+      ]
+    },
+    {
+      "id": "some-advice-not-an-advice",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Correct the mistake: **Can you give me an advice?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Advice* is uncountable.",
+        "Use *some*, or *a piece of*."
+      ],
+      "solution": "**Can you give me some advice?** (or *some advice*, *a piece of advice*, *a bit of advice*, or simply *advice*). *Advice* is uncountable in English, like *information* and *news*, so it never takes *a/an* and has no plural.",
+      "answers": ["Can you give me some advice", "Can you give me a piece of advice", "Can you give me a bit of advice", "Can you give me advice", "Could you give me some advice", "Could you give me a piece of advice"],
+      "feedback": [
+        { "match": "Can you give me an advise", "message": "Not yet: *advise* is the verb. The noun is *advice*, and it's uncountable: *some advice*." },
+        { "match": "Can you give me some advices", "message": "Almost: *advice* has no plural: *some advice*." },
+        { "match": "Can you give me the advice", "message": "Not yet: *the advice* would be a particular piece of advice we both know. Say *some advice*." }
+      ]
+    },
+    {
+      "id": "went-to-bed-an-hour-ago",
+      "type": "choice",
+      "prompt": "— *Where's Dad?*\n\n— *He went to ______ an hour ago. He was very tired.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Dad went there to sleep.",
+        "With places used for their purpose, English uses no article."
+      ],
+      "solution": "**bed** → *He went to bed.* When we think of the purpose of a place (bed for sleeping, school for studying, church for praying), there is no article. *The bed* is the piece of furniture: *Your shoes are under the bed.*",
+      "options": [
+        { "id": "a", "label": "bed", "correct": true, "feedback": "Yes! *Go to bed* = go to sleep." },
+        { "id": "b", "label": "the bed", "correct": false, "feedback": "Not yet: *the bed* is the furniture. To go to sleep, say *go to bed*." },
+        { "id": "c", "label": "a bed", "correct": false, "feedback": "Not yet: *a bed* would be any bed somewhere. To go to sleep, say *go to bed*." }
+      ]
+    },
+    {
+      "id": "a-few-good-friends",
+      "type": "choice",
+      "prompt": "Choose the best answer: **I'm happy in my new town. I already have ______ good friends.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Friends* is plural and countable.",
+        "The speaker is happy: is the meaning positive or negative?"
+      ],
+      "solution": "**a few**. *Friends* is a countable plural, so *few* or *a few*, not *little*. The speaker is happy, so the meaning is positive (\"some\"): *a few*. *Few* without *a* is negative: *I have few friends* means \"not many, not enough\".",
+      "options": [
+        { "id": "a", "label": "a few", "correct": true, "feedback": "Yes! *A few* + plural = some, a positive idea." },
+        { "id": "b", "label": "few", "correct": false, "feedback": "Not yet: *few* alone means \"not many\", which doesn't fit a happy speaker." },
+        { "id": "c", "label": "a little", "correct": false, "feedback": "Not yet: *a little* goes with uncountable nouns (*a little money*). *Friends* is countable." },
+        { "id": "d", "label": "little", "correct": false, "feedback": "Not yet: *little* goes with uncountable nouns, and it's negative." }
+      ]
+    },
+    {
+      "id": "visited-the-philippines",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with one word: **Last year we visited ______ Philippines.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The country's name is plural: it's a group of islands.",
+        "Think of *the Netherlands* and *the Bahamas*."
+      ],
+      "solution": "**the** → *the Philippines*. Most countries take no article (*Kenya, Japan, Peru*), but countries with a plural name (*the Philippines, the Netherlands*) or with words like *States*, *Kingdom* or *Republic* (*the United States, the UK*) take *the*.",
+      "answers": ["the", "Last year we visited the Philippines", "Last year, we visited the Philippines"],
+      "feedback": [
+        { "match": "a", "message": "Not yet: there is only one Philippines. Plural country names take *the*." }
+      ]
+    },
+    {
+      "id": "lake-victoria-no-article",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Correct the mistake: **The Lake Victoria is the largest lake in Africa.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One article in this sentence is wrong. Which one?",
+        "Names of lakes take no article."
+      ],
+      "solution": "**Lake Victoria is the largest lake in Africa.** Names of lakes, like names of single mountains, take no article: *Lake Victoria*, *Lake Ontario*, *Mount Kenya*. The second *the* is right: superlatives take *the* (*the largest lake*).",
+      "answers": ["Lake Victoria is the largest lake in Africa", "Lake Victoria is the biggest lake in Africa"],
+      "feedback": [
+        { "match": "Lake Victoria is largest lake in Africa", "message": "Almost: you removed the right *the*, but the superlative needs its *the*: *the largest lake*." },
+        { "match": "The Lake Victoria is largest lake in Africa", "message": "Not yet: it's the other *the* that is wrong. Lakes take no article; superlatives take *the*." }
+      ]
+    },
+    {
+      "id": "have-breakfast-at-seven",
+      "type": "choice",
+      "prompt": "Which sentence is correct?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Think about meals in general: breakfast, lunch, dinner.",
+        "Meals take no article unless they have an adjective or are specific."
+      ],
+      "solution": "**I usually have breakfast at seven.** The names of meals take no article: *have breakfast, have lunch, What's for dinner?* With an adjective, use *a*: *We had a big breakfast*. For a specific meal, *the*: *The breakfast at this hotel is great*.",
+      "options": [
+        { "id": "a", "label": "I usually have breakfast at seven.", "correct": true, "feedback": "Yes! Meals take no article in general." },
+        { "id": "b", "label": "I usually have the breakfast at seven.", "correct": false, "feedback": "Not yet: *the breakfast* would be one specific breakfast. For your usual meal, no article." },
+        { "id": "c", "label": "I usually have a breakfast at seven.", "correct": false, "feedback": "Not yet: use *a* only with an adjective (*a big breakfast*). Here, no article." }
+      ]
+    },
+    {
+      "id": "best-coffee-ive-ever-had",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with one word: **This is ______ best coffee I've ever had!**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Best* is a superlative.",
+        "There is only one best."
+      ],
+      "solution": "**the** → *the best coffee*. Superlatives (*the best, the biggest, the most beautiful*) take *the*, because there is only one \"best\".",
+      "answers": ["the", "This is the best coffee I've ever had", "This is the best coffee I have ever had"],
+      "feedback": [
+        { "match": "a", "message": "Not yet: superlatives take *the*: there is only one best." }
+      ]
+    },
+    {
+      "id": "the-said-thee",
+      "type": "choice",
+      "prompt": "In which phrase do many speakers say *the* as /ðiː/ (like *thee*)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "/ðiː/ comes before a vowel **sound**, not a vowel letter.",
+        "Say each next word aloud: what is its first sound?"
+      ],
+      "solution": "**the hour**. *Hour* has a silent *h*, so it starts with a vowel sound, /aʊ/, and many speakers say /ðiː/ before it (just as we say *an hour*). *University* starts with /j/, *one* with /w/ and *book* with /b/: all consonant sounds, so /ðə/.",
+      "options": [
+        { "id": "a", "label": "the hour", "correct": true, "feedback": "Yes! Silent *h*, vowel sound, so /ðiː/." },
+        { "id": "b", "label": "the university", "correct": false, "feedback": "Not yet: *university* starts with the sound /j/, like *you*: /ðə/." },
+        { "id": "c", "label": "the one", "correct": false, "feedback": "Not yet: *one* starts with the sound /w/: /ðə/." },
+        { "id": "d", "label": "the book", "correct": false, "feedback": "Not yet: *book* starts with a consonant sound: /ðə/." }
+      ]
+    }
+  ]
+}
