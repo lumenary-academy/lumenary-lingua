@@ -1,0 +1,453 @@
+{
+  "lesson": "herufi-na-salamu",
+  "exercises": [
+    {
+      "id": "ki-herufi-na-salamu-jioni",
+      "type": "choice",
+      "prompt": "Ni saa mbili usiku, na unafika nyumbani kwa marafiki zako kwa chakula cha jioni. Utawasalimiaje?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Fikiri: unafika, au unaondoka?",
+        "Kiingereza kina salamu mbili za usiku: moja ya kufika, nyingine ya kuaga."
+      ],
+      "solution": "**Good evening!** Jioni na usiku tunasalimia kwa *Good evening*, au kwa *Hi* kati ya marafiki. *Good night* ni ya kuondoka au kabla ya kulala tu, na *Good afternoon* ni ya mchana, kuanzia saa sita mchana hadi saa kumi na mbili jioni hivi.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Good evening!*",
+          "correct": true,
+          "feedback": "Sahihi! *Good evening* ni salamu ya kufika jioni au usiku."
+        },
+        {
+          "id": "b",
+          "label": "*Good night!*",
+          "correct": false,
+          "feedback": "Bado: *Good night* ni ya kuaga au kabla ya kulala. Ukiisema unapofika, watu watafikiri unaondoka."
+        },
+        {
+          "id": "c",
+          "label": "*Good afternoon!*",
+          "correct": false,
+          "feedback": "Bado: *Good afternoon* ni ya mchana. Saa mbili usiku ni *evening*."
+        }
+      ]
+    },
+    {
+      "id": "ki-herufi-na-salamu-jina-la-e",
+      "type": "choice",
+      "prompt": "Unataja herufi za jina *Neema*. Herufi **E** inaitwa vipi kwa Kiingereza?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Huu ni mtego wa irabu tano za Kiswahili.",
+        "Herufi E iko katika kundi moja na B, C na D."
+      ],
+      "solution": "Herufi E inaitwa “ii” /iː/, kama B “bii”, C “sii” na D “dii”. Ukiitaja “e” kwa sauti ya Kiswahili, msikilizaji atasikia herufi A, ambayo jina lake ni “ei” /eɪ/. Na “ai” /aɪ/ ni jina la herufi I.",
+      "options": [
+        {
+          "id": "a",
+          "label": "“ii” /iː/",
+          "correct": true,
+          "feedback": "Sahihi! E ni “ii”: *N, double E, M, A*."
+        },
+        {
+          "id": "b",
+          "label": "“e”, kama e ya Kiswahili",
+          "correct": false,
+          "feedback": "Umekaribia: hivi ndivyo tunavyoitaja kwa Kiswahili. Lakini kwa sikio la Kiingereza sauti hii inafanana na “ei”, jina la herufi A."
+        },
+        {
+          "id": "c",
+          "label": "“ai” /aɪ/",
+          "correct": false,
+          "feedback": "Bado: “ai” ni jina la herufi I."
+        }
+      ]
+    },
+    {
+      "id": "ki-herufi-na-salamu-herufi-ai",
+      "type": "choice",
+      "prompt": "Herufi ipi inaitwa “ai” /aɪ/ kwa Kiingereza?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Herufi hii pia ni neno la Kiingereza linalomaanisha “mimi”.",
+        "Herufi Y (“wai”) ina sauti hiyohiyo mwishoni, lakini jina lake ni tofauti."
+      ],
+      "solution": "**I**. Jina lake ni “ai” /aɪ/, na ndilo neno *I* (mimi), linaloandikwa kwa herufi kubwa daima. E ni “ii”, A ni “ei”, na Y ni “wai”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "E",
+          "correct": false,
+          "feedback": "Bado: E inaitwa “ii” /iː/."
+        },
+        {
+          "id": "b",
+          "label": "I",
+          "correct": true,
+          "feedback": "Vizuri sana! I ni “ai”, sawa na neno *I* (mimi)."
+        },
+        {
+          "id": "c",
+          "label": "A",
+          "correct": false,
+          "feedback": "Bado: A inaitwa “ei” /eɪ/."
+        },
+        {
+          "id": "d",
+          "label": "Y",
+          "correct": false,
+          "feedback": "Umekaribia: Y ina sauti /aɪ/ mwishoni, lakini jina lake ni “wai”."
+        }
+      ]
+    },
+    {
+      "id": "ki-herufi-na-salamu-jina-langu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri kwa Kiingereza: **Jina langu ni Neema.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Kimilikishi “langu” kinakuja kabla ya nomino kwa Kiingereza.",
+        "“Ni” hapa ni *is*."
+      ],
+      "solution": "**My name is Neema.** Inakubalika pia *My name's Neema*, *I'm Neema* na *I am Neema*. Kumbuka kwamba *my* hukaa kabla ya *name*, ingawa Kiswahili husema “jina **langu**”.",
+      "answers": [
+        "My name is Neema",
+        "My name's Neema",
+        "I'm Neema",
+        "I am Neema",
+        "I am called Neema",
+        "I'm called Neema"
+      ],
+      "feedback": [
+        {
+          "match": "Name my is Neema",
+          "message": "Umekaribia: kwa Kiingereza *my* hukaa kabla ya nomino: *My name is Neema*."
+        },
+        {
+          "match": "My name Neema",
+          "message": "Umekaribia: unakosa *is*, yaani “ni”: *My name is Neema*."
+        },
+        {
+          "match": "My name are Neema",
+          "message": "Umekaribia: kwa *my name* tunatumia *is*: *My name is Neema*."
+        }
+      ]
+    },
+    {
+      "id": "ki-herufi-na-salamu-nimefurahi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Unakutana na mtu kwa mara ya kwanza. Tafsiri: **Nimefurahi kukutana nawe.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Kiingereza husema, neno kwa neno, “ni vizuri kukutana nawe”.",
+        "Anza kwa *Nice to…*"
+      ],
+      "solution": "**Nice to meet you.** Zinakubalika pia *Pleased to meet you* (rasmi kidogo), *It's nice to meet you* na *I'm happy to meet you*. Sentensi hii inasemwa katika mkutano wa kwanza tu; kwa mtu unayemfahamu tayari, sema *Nice to see you*.",
+      "answers": [
+        "Nice to meet you",
+        "It's nice to meet you",
+        "It is nice to meet you",
+        "Pleased to meet you",
+        "Good to meet you",
+        "I'm happy to meet you",
+        "I am happy to meet you",
+        "I'm glad to meet you",
+        "I am glad to meet you",
+        "I'm pleased to meet you",
+        "I am pleased to meet you"
+      ],
+      "feedback": [
+        {
+          "match": "Nice to see you",
+          "message": "Umekaribia: *Nice to see you* ni kwa mtu unayemfahamu tayari. Katika mkutano wa kwanza tunasema *Nice to meet you*."
+        },
+        {
+          "match": "I am happy to meet with you",
+          "message": "Umekaribia sana: katika kujitambulisha tunasema *meet you*, bila *with*: *I'm happy to meet you*."
+        },
+        {
+          "match": "Nice to meeting you",
+          "message": "Umekaribia: baada ya *to* tunatumia kitenzi bila *-ing*: *Nice to meet you*."
+        }
+      ]
+    },
+    {
+      "id": "ki-herufi-na-salamu-kesho",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Jaza neno linalokosekana (“Tutaonana kesho!”): **See you ______!**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Unahitaji neno moja linalomaanisha “kesho”.",
+        "Linaanza kwa *to-* na lina herufi *r* mbili."
+      ],
+      "solution": "**tomorrow**, hivyo sentensi kamili ni *See you tomorrow!* Kwa mtindo huohuo: *See you later* (tutaonana baadaye) na *See you soon* (tutaonana hivi karibuni).",
+      "answers": [
+        "tomorrow",
+        "See you tomorrow"
+      ],
+      "feedback": [
+        {
+          "match": "tomorow",
+          "message": "Umekaribia sana: *tomorrow* ina *m* moja na *r* mbili."
+        },
+        {
+          "match": "tommorow",
+          "message": "Umekaribia sana: *tomorrow* ina *m* moja na *r* mbili."
+        },
+        {
+          "match": "tommorrow",
+          "message": "Umekaribia sana: *tomorrow* ina *m* moja tu: t-o-m-o-r-r-o-w."
+        },
+        {
+          "match": "morning",
+          "message": "Bado: *morning* ni “asubuhi”. “Kesho” ni *tomorrow*."
+        }
+      ]
+    },
+    {
+      "id": "ki-herufi-na-salamu-asante-sana",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri: **Asante sana.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Anza kwa *Thank you…*",
+        "“Sana” hapa ni *very much*."
+      ],
+      "solution": "**Thank you very much.** Zinakubalika pia *Thanks very much*, *Thank you so much*, *Thanks a lot* (isiyo rasmi) na *Many thanks*. Jibu lake ni *You're welcome*.",
+      "answers": [
+        "Thank you very much",
+        "Thanks very much",
+        "Thank you so much",
+        "Thanks so much",
+        "Thanks a lot",
+        "Many thanks"
+      ],
+      "feedback": [
+        {
+          "match": "Thank you much",
+          "message": "Umekaribia: unakosa *very*: *Thank you very much*."
+        },
+        {
+          "match": "Thanks you very much",
+          "message": "Umekaribia: sema *Thank you* au *Thanks*, lakini si *Thanks you*."
+        },
+        {
+          "match": "Thank you very",
+          "message": "Umekaribia: *very* inahitaji *much* baada yake: *Thank you very much*."
+        }
+      ]
+    },
+    {
+      "id": "ki-herufi-na-salamu-double",
+      "type": "choice",
+      "prompt": "Unataja herufi za jina *Mussa*. Kwa kawaida unasema nini kuhusu herufi mbili *SS* zinazofuatana?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Uliliona neno hili katika sehemu ya “Maneno ya kutaja herufi”.",
+        "Linatumika pia katika *N, … E, M, A* kwa jina Neema."
+      ],
+      "solution": "**double S**: *M, U, double S, A*. Neno *double* ndilo linalotumika kwa kawaida kwa herufi mbili zinazofanana zikifuatana: *double E*, *double L*, *double N*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*double S*",
+          "correct": true,
+          "feedback": "Sahihi! *M, U, double S, A.*"
+        },
+        {
+          "id": "b",
+          "label": "*two S*",
+          "correct": false,
+          "feedback": "Umekaribia: msikilizaji ataelewa, lakini watu husema *double S*."
+        },
+        {
+          "id": "c",
+          "label": "*S S*, kwa haraka",
+          "correct": false,
+          "feedback": "Umekaribia: inawezekana, lakini ni rahisi kusikika kama herufi moja. Ni wazi zaidi kusema *double S*."
+        }
+      ]
+    },
+    {
+      "id": "ki-herufi-na-salamu-double-u",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Andika herufi ambayo jina lake la Kiingereza ni “dabo-yuu” (*double U*).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Jina lake linamaanisha “U mbili”.",
+        "Umbo lake linafanana na herufi mbili za V au U zilizoshikamana."
+      ],
+      "solution": "**W**. Jina lake ni *double U*, yaani “U mbili”, kwa sababu zamani iliandikwa kama U mbili kando kwa kando. Ni herufi ya kwanza ya *Welcome* na *What's your name?*",
+      "answers": [
+        "W"
+      ],
+      "feedback": [
+        {
+          "match": "U",
+          "message": "Umekaribia: U ni herufi moja, “yuu”. “Dabo-yuu” ni W."
+        },
+        {
+          "match": "UU",
+          "message": "Umekaribia sana, hivyo ndivyo ilivyoanza! Lakini leo ni herufi moja: W."
+        },
+        {
+          "match": "V",
+          "message": "Bado: V inaitwa “vii”. “Dabo-yuu” ni W."
+        }
+      ]
+    },
+    {
+      "id": "ki-herufi-na-salamu-rafiki-yangu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Unamtambulisha rafiki yako kwa mwalimu. Tafsiri: **Huyu ni rafiki yangu Baraka.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Kumtambulisha mtu, anza kwa *This is…*",
+        "“Rafiki yangu” ni *my friend*: kimilikishi kinakuja kwanza."
+      ],
+      "solution": "**This is my friend Baraka.** *This is* hutumika kwa watu na vitu pia, na *my* hukaa kabla ya *friend*. Unaweza pia kuweka koma: *This is my friend, Baraka.*",
+      "answers": [
+        "This is my friend Baraka",
+        "This is my friend, Baraka"
+      ],
+      "feedback": [
+        {
+          "match": "This is friend my Baraka",
+          "message": "Umekaribia: kwa Kiingereza *my* hukaa kabla ya nomino: *my friend*. Hivyo: *This is my friend Baraka*."
+        },
+        {
+          "match": "He is my friend Baraka",
+          "message": "Umekaribia: *He is my friend* ni sahihi kisarufi, lakini kumtambulisha mtu tunasema *This is…*: *This is my friend Baraka*."
+        },
+        {
+          "match": "This my friend Baraka",
+          "message": "Umekaribia: unakosa *is*, yaani “ni”: *This is my friend Baraka*."
+        }
+      ]
+    },
+    {
+      "id": "ki-herufi-na-salamu-jibu-la-asante",
+      "type": "choice",
+      "prompt": "Uko London. Umemsaidia mtu kubeba begi, naye anasema *Thank you!* Ni jibu lipi litaeleweka vizuri popote ulimwenguni?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Kwa Kiswahili ungesema “Karibu.” Lakini neno “karibu” lina tafsiri kadhaa.",
+        "Unatafuta jibu la “asante”, si salamu ya kumpokea mgeni."
+      ],
+      "solution": "**You're welcome.** Ndilo jibu la “asante” linaloeleweka kila mahali; *No problem* na *My pleasure* pia ni mazuri. Afrika Mashariki *Welcome!* peke yake hutumika na kueleweka kama jibu la “asante”, lakini katika nchi nyingine humkaribisha mgeni anayefika mahali.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*You're welcome.*",
+          "correct": true,
+          "feedback": "Sahihi! *You're welcome* ni jibu la “asante” linaloeleweka popote."
+        },
+        {
+          "id": "b",
+          "label": "*Welcome!*",
+          "correct": false,
+          "feedback": "Umekaribia: Afrika Mashariki jibu hili ni la kawaida na linaeleweka. Lakini London, *Welcome!* peke yake husikika kama “karibu hapa” kwa mgeni. *You're welcome* inafaa kila mahali."
+        },
+        {
+          "id": "c",
+          "label": "*Sorry!*",
+          "correct": false,
+          "feedback": "Bado: *Sorry* ni kuomba msamaha au kuonyesha huruma, si kujibu “asante”."
+        },
+        {
+          "id": "d",
+          "label": "*Excuse me.*",
+          "correct": false,
+          "feedback": "Bado: *Excuse me* ni kuvuta usikivu wa mtu au kuomba kupita."
+        }
+      ]
+    },
+    {
+      "id": "ki-herufi-na-salamu-herufi-kubwa",
+      "type": "choice",
+      "prompt": "Ni sentensi ipi imeandikwa kwa herufi kubwa mahali panapostahili?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Neno “mimi” lina sheria yake maalum katika Kiingereza.",
+        "Majina ya lugha pia huanza kwa herufi kubwa."
+      ],
+      "solution": "**My friend and I speak Swahili.** Sentensi huanza kwa herufi kubwa, neno *I* (mimi) ni herufi kubwa daima hata katikati ya sentensi, na majina ya lugha (*Swahili*, *English*) huanza kwa herufi kubwa.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*My friend and I speak Swahili.*",
+          "correct": true,
+          "feedback": "Vizuri sana! *My* mwanzoni, *I* daima, na *Swahili* kwa sababu ni jina la lugha."
+        },
+        {
+          "id": "b",
+          "label": "*My friend and i speak Swahili.*",
+          "correct": false,
+          "feedback": "Umekaribia sana: lakini *I* (mimi) huandikwa kwa herufi kubwa hata katikati ya sentensi."
+        },
+        {
+          "id": "c",
+          "label": "*My friend and I speak swahili.*",
+          "correct": false,
+          "feedback": "Umekaribia: majina ya lugha huanza kwa herufi kubwa: *Swahili*, kama tunavyoandika *Kiswahili*."
+        }
+      ]
+    },
+    {
+      "id": "ki-herufi-na-salamu-pole",
+      "type": "choice",
+      "prompt": "Mjini Toronto, rafiki yako anajikwaa barabarani. Unataka kusema “Pole!” Ni sentensi ipi itaeleweka kama huruma popote ulimwenguni, bila kudhaniwa kuwa unaomba msamaha?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Neno “pole” halina tafsiri moja ya Kiingereza.",
+        "Mara nyingi watu humuuliza aliyeumia kama yuko salama."
+      ],
+      "solution": "**Oh no! Are you OK?** Kiingereza hakina neno moja la “pole”; baada ya ajali ndogo watu humuuliza mtu kama yuko salama. Afrika Mashariki *Sorry!* inaeleweka kama huruma, lakini mahali pengine msikilizaji anaweza kufikiri unaomba msamaha kwa kosa lako.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Oh no! Are you OK?*",
+          "correct": true,
+          "feedback": "Sahihi! Hii inaonyesha huruma na inaeleweka popote."
+        },
+        {
+          "id": "b",
+          "label": "*Sorry!*",
+          "correct": false,
+          "feedback": "Umekaribia sana: Afrika Mashariki hili ni neno zuri la huruma, na kila mtu ataelewa. Lakini Toronto rafiki yako anaweza kudhani unaomba msamaha, kana kwamba ni kosa lako."
+        },
+        {
+          "id": "c",
+          "label": "*Excuse me!*",
+          "correct": false,
+          "feedback": "Bado: *Excuse me* ni kuomba kupita au kuvuta usikivu wa mtu, si kuonyesha huruma."
+        },
+        {
+          "id": "d",
+          "label": "*You're welcome!*",
+          "correct": false,
+          "feedback": "Bado: *You're welcome* ni jibu la “asante”."
+        }
+      ]
+    }
+  ]
+}

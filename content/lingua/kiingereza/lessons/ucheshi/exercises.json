@@ -1,0 +1,391 @@
+{
+  "lesson": "ucheshi",
+  "exercises": [
+    {
+      "id": "ki-ucheshi-dhihaka",
+      "type": "choice",
+      "prompt": "Umeme umekatika kwa mara ya tatu leo. Mwenzako anasema kwa sauti tambarare: *Oh, great. Just what I needed.* Anajisikiaje?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Linganisha maneno yake na hali halisi.",
+        "Sauti tambarare katika sentensi ya “furaha” ni ishara ya nini?"
+      ],
+      "solution": "**Amekereka.** Hii ni dhihaka (*sarcasm*): maneno yanasema “vizuri sana”, lakini hali na sauti vinasema kinyume. Hakuna anayefurahia umeme kukatika mara tatu.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Amekereka.",
+          "correct": true,
+          "feedback": "Sahihi! Ni dhihaka: anasema kinyume cha anachomaanisha."
+        },
+        {
+          "id": "b",
+          "label": "Anafurahi, kwa sababu sasa anaweza kupumzika.",
+          "correct": false,
+          "feedback": "Umekaribia: maneno yanasikika ya furaha, lakini sauti tambarare inaonyesha dhihaka."
+        },
+        {
+          "id": "c",
+          "label": "Anashukuru kampuni ya umeme.",
+          "correct": false,
+          "feedback": "Bado: *Just what I needed* hapa ni dhihaka, si shukrani."
+        }
+      ]
+    },
+    {
+      "id": "ki-ucheshi-patients",
+      "type": "choice",
+      "prompt": "*The clinic was so busy that all the patients needed a lot of patience.* Mchezo wa maneno uko katika maneno yapi mawili?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Tafuta maneno mawili yanayosikika sawa.",
+        "Moja ni “wagonjwa”, jingine ni “subira”."
+      ],
+      "solution": "***patients* na *patience*.** Yanatamkwa karibu sawa, /ˈpeɪʃənts/ na /ˈpeɪʃəns/, lakini moja ni “wagonjwa” na jingine ni “subira”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*clinic* na *busy*",
+          "correct": false,
+          "feedback": "Bado: maneno haya hayasikiki sawa."
+        },
+        {
+          "id": "b",
+          "label": "*patients* na *patience*",
+          "correct": true,
+          "feedback": "Sahihi! Wagonjwa wanahitaji subira: sauti moja, maana mbili."
+        },
+        {
+          "id": "c",
+          "label": "*needed* na *lot*",
+          "correct": false,
+          "feedback": "Bado: mchezo uko katika maneno mawili yanayosikika karibu sawa."
+        }
+      ]
+    },
+    {
+      "id": "ki-ucheshi-flour",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Mwokaji mikate wa Moshi alipanda mfuko wa *flour* (unga) akisubiri uchanue. Andika neno la Kiingereza lenye sauti ileile, linalomaanisha “ua”.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Linaanza kwa *flo-*.",
+        "Lina herufi *w* katikati."
+      ],
+      "solution": "**flower.** *Flour* (unga) na *flower* (ua) hutamkwa sawa, /ˈflaʊə/ (Marekani /ˈflaʊər/). Mwokaji alipanda unga akitarajia ua.",
+      "answers": [
+        "flower",
+        "a flower"
+      ],
+      "feedback": [
+        {
+          "match": "flour",
+          "message": "Umekaribia: hilo ndilo neno la unga. Andika neno lenye sauti ileile linalomaanisha “ua”."
+        },
+        {
+          "match": "flawer",
+          "message": "Umekaribia sana: tahajia ni *flower*."
+        },
+        {
+          "match": "floor",
+          "message": "Bado: *floor* ni sakafu, na sauti yake ni tofauti. Ua ni *flower*."
+        }
+      ]
+    },
+    {
+      "id": "ki-ucheshi-right",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Jaza neno linalobeba maana mbili, “sahihi” na “kulia”: **I tried to write with my left hand, but it never came out ______.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Neno hili linasikika sawa na *write*.",
+        "Ni kinyume cha *left*, na pia cha *wrong*."
+      ],
+      "solution": "**right.** *Right* ni “sahihi” (kinyume cha *wrong*) na “kulia” (kinyume cha *left*), na linasikika sawa na *write*. Hivyo sentensi moja inabeba michezo miwili.",
+      "answers": [
+        "right"
+      ],
+      "feedback": [
+        {
+          "match": "write",
+          "message": "Umekaribia sana: sauti ni sahihi, lakini *write* ni “kuandika”. Neno la “sahihi/kulia” ni *right*."
+        },
+        {
+          "match": "rite",
+          "message": "Umekaribia: *rite* ni ibada au desturi. Hapa tunahitaji *right*."
+        },
+        {
+          "match": "correct",
+          "message": "Umekaribia: maana ni sahihi, lakini haina mchezo wa maneno. Tafuta neno linalomaanisha pia “kulia”: *right*."
+        }
+      ]
+    },
+    {
+      "id": "ki-ucheshi-look-down-on",
+      "type": "choice",
+      "prompt": "*Kilimanjaro is a very humble mountain. It's the highest in Africa, but it never looks down on anyone.* Kwa nini sentensi hii inachekesha?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Look down on someone* ni nahau.",
+        "Mlima mrefu kweli huwaona watu wote kutoka juu."
+      ],
+      "solution": "**Kwa sababu *look down on* ina maana mbili.** Kama nahau, ni “kumdharau mtu”; neno kwa neno, ni “kumtazama mtu kutoka juu”. Mlima mrefu kuliko yote Afrika unaambiwa haudharau mtu, ingawa kwa kweli huwatazama wote kutoka juu.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Look down on* ni “kudharau” na pia “kutazama kutoka juu”.",
+          "correct": true,
+          "feedback": "Vizuri sana! Nahau na maana yake halisi zinachezeana."
+        },
+        {
+          "id": "b",
+          "label": "Kilimanjaro si mlima mrefu kuliko yote Afrika.",
+          "correct": false,
+          "feedback": "Bado: Kilimanjaro ndio mlima mrefu kuliko yote Afrika. Utani uko katika nahau."
+        },
+        {
+          "id": "c",
+          "label": "*Humble* lina sauti sawa na *Kilimanjaro*.",
+          "correct": false,
+          "feedback": "Bado: hayasikiki sawa. Angalia *looks down on*."
+        }
+      ]
+    },
+    {
+      "id": "ki-ucheshi-wee-bit-fresh",
+      "type": "choice",
+      "prompt": "Mtaa mzima umefunikwa na theluji. Bi Fraser anasema: *It's a wee bit fresh out there today.* Huu ni mfano wa nini?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Je, maneno yake yanalingana na ukubwa wa hali?",
+        "Kumbuka mtindo unaohusishwa sana na Uingereza na Uskochi."
+      ],
+      "solution": "**Kupunguza uzito (*understatement*).** Hali ni ya baridi kali, lakini Bi Fraser anasema hewa ni “mbichi kidogo tu”. Si dhihaka ya kuudhi; ni mtindo wa utulivu wa kuchekesha.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kukuza (*hyperbole*)",
+          "correct": false,
+          "feedback": "Bado: kukuza ni kusema jambo dogo kwa maneno makubwa. Hapa ni kinyume chake."
+        },
+        {
+          "id": "b",
+          "label": "Kupunguza uzito (*understatement*)",
+          "correct": true,
+          "feedback": "Sahihi! Jambo kubwa, maneno madogo."
+        },
+        {
+          "id": "c",
+          "label": "Mchezo wa maneno (*pun*)",
+          "correct": false,
+          "feedback": "Umekaribia: *fresh* lina maana kadhaa, lakini hapa ucheshi uko katika kupunguza uzito wa hali."
+        }
+      ]
+    },
+    {
+      "id": "ki-ucheshi-mango",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*Knock, knock. Who's there? Mango. Mango who? ______ and open the door, it's raining!* Andika maneno mawili ambayo *Mango* inasikika kama hayo.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Gawanya neno katika sehemu mbili: *Man…* na *…go*.",
+        "Ni kama kumwita mtu, kisha kumwambia afanye kitu."
+      ],
+      "solution": "**Man, go**: *Man, go and open the door, it's raining!* Kichekesho cha *knock-knock* hugeuza jina kuwa sehemu ya sentensi nyingine.",
+      "answers": [
+        "Man, go",
+        "Man go",
+        "Man, go and open the door, it's raining",
+        "Man, go and open the door"
+      ],
+      "feedback": [
+        {
+          "match": "Mango",
+          "message": "Umekaribia: gawanya neno katika maneno mawili ya Kiingereza: *Man, go*."
+        },
+        {
+          "match": "Man come",
+          "message": "Umekaribia: neno la pili lazima lisikike kama sehemu ya *Mango*: *Man, go*."
+        }
+      ]
+    },
+    {
+      "id": "ki-ucheshi-punchline",
+      "type": "choice",
+      "prompt": "*Punchline* ya kichekesho ni nini?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Kichekesho kina sehemu mbili: maandalizi na…",
+        "Ni sehemu inayoleta kicheko."
+      ],
+      "solution": "**Sentensi ya mwisho inayoleta kicheko.** Kichekesho kina maandalizi (*set-up*) na *punchline*. Neno muhimu la *punchline* huwekwa mwishoni kabisa, baada ya kimya kifupi.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sentensi ya kwanza inayomtambulisha mhusika.",
+          "correct": false,
+          "feedback": "Bado: hiyo ni sehemu ya maandalizi (*set-up*)."
+        },
+        {
+          "id": "b",
+          "label": "Sentensi ya mwisho inayoleta kicheko.",
+          "correct": true,
+          "feedback": "Sahihi! Ndiyo kilele cha kichekesho."
+        },
+        {
+          "id": "c",
+          "label": "Maelezo yanayofuata kichekesho ili wote waelewe.",
+          "correct": false,
+          "feedback": "Bado: kichekesho kilichoelezwa hupoteza ladha yake. Usikieleze."
+        }
+      ]
+    },
+    {
+      "id": "ki-ucheshi-kitendawili",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri kitendawili hiki kwa Kiingereza: **Nyumba yangu haina mlango.** (Jibu ni yai.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Anza kwa *My house…*",
+        "“Haina” inaweza kuwa *has no* au *doesn't have*."
+      ],
+      "solution": "**My house has no door.** Inakubalika pia *My house doesn't have a door* na *I have a house with no door*. Katika Kiingereza, kitendawili huishia mara nyingi kwa swali: *What is it?*",
+      "answers": [
+        "My house has no door",
+        "My house doesn't have a door",
+        "My house does not have a door",
+        "My house has no door. What is it",
+        "My house doesn't have a door. What is it",
+        "I have a house with no door",
+        "I have a house without a door",
+        "My house has no doors",
+        "My house has got no door",
+        "My house hasn't got a door"
+      ],
+      "feedback": [
+        {
+          "match": "My house has not door",
+          "message": "Umekaribia: sema *has no door* au *doesn't have a door*."
+        },
+        {
+          "match": "My house don't have a door",
+          "message": "Umekaribia sana: kwa *my house* (nafsi ya tatu) ni *doesn't*: *My house doesn't have a door.*"
+        },
+        {
+          "match": "House my has no door",
+          "message": "Umekaribia: *my* hukaa kabla ya nomino: *My house has no door.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-ucheshi-tractors",
+      "type": "choice",
+      "prompt": "*The mayor met the farmers with the new tractors.* Kwa nini sentensi hii ina utata?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Kifungu *with the new tractors* kinaweza kushikamana na nomino mbili.",
+        "Nani ana trekta?"
+      ],
+      "solution": "**Haijulikani nani ana trekta mpya: meya au wakulima.** *With the new tractors* kinaweza kueleza *met* (meya alikuja na trekta) au *the farmers* (wakulima wenye trekta). Kwa kichekesho ni silaha; kwa habari ni kasoro, na inarekebishwa hivi: *The mayor met the farmers who had the new tractors.*",
+      "options": [
+        {
+          "id": "a",
+          "label": "Haijulikani nani ana trekta mpya, meya au wakulima.",
+          "correct": true,
+          "feedback": "Sahihi! Kifungu kimoja, maana mbili."
+        },
+        {
+          "id": "b",
+          "label": "*Met* inaweza kuwa wakati uliopo au uliopita.",
+          "correct": false,
+          "feedback": "Bado: *met* ni wakati uliopita tu. Utata uko katika *with the new tractors*."
+        },
+        {
+          "id": "c",
+          "label": "*Mayor* na *more* zinasikika sawa.",
+          "correct": false,
+          "feedback": "Umekaribia: katika lafudhi nyingine zinakaribiana, lakini utata hapa ni wa muundo wa sentensi."
+        }
+      ]
+    },
+    {
+      "id": "ki-ucheshi-pulling-leg",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Umemwambia rafiki yako, kwa mzaha, kwamba mtihani wa kesho umefutwa. Ameamini. Mwambie kwamba unatania: **Don't worry, I'm only ______ your leg!**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Nahau ni *to … someone's leg*.",
+        "Kitenzi ni “kuvuta”, katika umbo la *-ing*."
+      ],
+      "solution": "**pulling**: *I'm only pulling your leg!* yaani “nakutania tu”. *Pull someone's leg* ni kumwambia mtu jambo lisilo kweli kwa mzaha.",
+      "answers": [
+        "pulling",
+        "I'm only pulling your leg",
+        "Don't worry, I'm only pulling your leg",
+        "Don't worry I'm only pulling your leg"
+      ],
+      "feedback": [
+        {
+          "match": "pull",
+          "message": "Umekaribia sana: baada ya *I'm* tunahitaji *-ing*: *pulling*."
+        },
+        {
+          "match": "breaking",
+          "message": "Bado: *break a leg* ni nahau nyingine, ya kumtakia mwigizaji kila la heri. Hapa ni *pulling*."
+        },
+        {
+          "match": "joking",
+          "message": "Umekaribia: maana ni sahihi (*I'm only joking*), lakini nahau inahitaji *pulling your leg*."
+        }
+      ]
+    },
+    {
+      "id": "ki-ucheshi-mahojiano",
+      "type": "choice",
+      "prompt": "Uko katika mahojiano ya kazi mjini Johannesburg, na mhojaji anauliza kuhusu udhaifu wako. Ni jibu lipi lenye ucheshi unaofaa mazingira haya?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Mazingira ni rasmi, na hamfahamiani.",
+        "Ucheshi salama zaidi ni wa kujicheka kidogo, bila kumdhihaki mtu mwingine."
+      ],
+      "solution": "**Ule wa kujicheka kidogo kuhusu kahawa, kisha jibu la kweli.** Ucheshi wa kujicheka mwenyewe ni salama na huonyesha unyenyekevu, mradi unafuatwa na jibu la maana. Kumcheka mhojaji au kundi la watu ni hatari kubwa katika mahojiano.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Probably my love of coffee! But seriously, I'm learning to delegate more.*",
+          "correct": true,
+          "feedback": "Sahihi! Kujicheka kidogo, kisha jibu la kweli."
+        },
+        {
+          "id": "b",
+          "label": "*My weakness? Interviewers who ask that question!*",
+          "correct": false,
+          "feedback": "Umekaribia: ni ya kuchekesha, lakini inamdhihaki mhojaji. Hatari kubwa katika mahojiano."
+        },
+        {
+          "id": "c",
+          "label": "Kichekesho kuhusu watu wa kabila fulani.",
+          "correct": false,
+          "feedback": "Bado: vichekesho vya kabila au dini vinaweza kuumiza, na kazini ni marufuku kabisa."
+        }
+      ]
+    }
+  ]
+}

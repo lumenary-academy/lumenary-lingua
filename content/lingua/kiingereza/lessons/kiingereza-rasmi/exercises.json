@@ -1,0 +1,547 @@
+{
+  "lesson": "kiingereza-rasmi",
+  "exercises": [
+    {
+      "id": "ki-kiingereza-rasmi-yours-faithfully",
+      "type": "choice",
+      "prompt": "Barua rasmi ya Kiingereza cha Uingereza inaanza *Dear Sir or Madam,*. Uimalizie kwa maneno gani?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Kanuni ya Uingereza inategemea kama unalijua jina la msomaji.",
+        "Hapa hulijui jina."
+      ],
+      "solution": "**Yours faithfully,**. Kanuni ya Uingereza: *Dear Sir or Madam* → *Yours faithfully*; *Dear Mr Kimaro* (jina linajulikana) → *Yours sincerely*. Marekani: *Sincerely* kwa zote mbili. Katika barua pepe, *Kind regards* inafaa kila mahali.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Cheers,*",
+          "correct": false,
+          "feedback": "Bado: *Cheers* ni ya marafiki na wenzako wa karibu, si ya barua rasmi."
+        },
+        {
+          "id": "b",
+          "label": "*Yours faithfully,*",
+          "correct": true,
+          "feedback": "Sahihi! Hulijui jina, kwa hiyo *faithfully*."
+        },
+        {
+          "id": "c",
+          "label": "*Yours sincerely,*",
+          "correct": false,
+          "feedback": "Umekaribia: kwa kanuni ya Uingereza, *Yours sincerely* ni pale unapolijua jina (*Dear Mr Kimaro*). Kwa *Dear Sir or Madam*: *Yours faithfully*."
+        }
+      ]
+    },
+    {
+      "id": "ki-kiingereza-rasmi-lainisha-ripoti",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Badilisha amri hii kuwa ombi la upole kwa meneja wako: **Send me the report.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Tumia swali badala ya amri.",
+        "Anza kwa *Could you…* au *Would you mind…*"
+      ],
+      "solution": "**Could you send me the report, please?** Zinakubalika pia *Would you mind sending me the report?*, *Could you please send me the report?* na *Can you send me the report, please?* (ya kawaida zaidi). Swali lenye *could* au *would* ni laini kuliko amri.",
+      "answers": [
+        "Could you send me the report, please",
+        "Could you send me the report please",
+        "Could you please send me the report",
+        "Could you send me the report",
+        "Can you send me the report, please",
+        "Can you send me the report please",
+        "Can you please send me the report",
+        "Can you send me the report",
+        "Would you send me the report, please",
+        "Would you send me the report please",
+        "Would you please send me the report",
+        "Would you send me the report",
+        "Please could you send me the report",
+        "Would you mind sending me the report",
+        "Would you mind sending me the report, please",
+        "Would you mind sending me the report please",
+        "Could you possibly send me the report",
+        "Could you possibly send me the report, please",
+        "Would it be possible to send me the report",
+        "Would it be possible for you to send me the report"
+      ],
+      "feedback": [
+        {
+          "match": "Send me the report, please",
+          "message": "Umekaribia: *please* inasaidia, lakini bado ni amri. Ifanye swali: *Could you send me the report, please?*"
+        },
+        {
+          "match": "Would you mind to send me the report",
+          "message": "Umekaribia: baada ya *mind*, kitenzi huchukua *-ing*: *Would you mind sending me the report?*"
+        },
+        {
+          "match": "Kindly send me the report",
+          "message": "Umekaribia: Afrika Mashariki hii ni ya adabu kabisa. Lakini zoezi linaomba swali la upole: *Could you send me the report, please?*"
+        }
+      ]
+    },
+    {
+      "id": "ki-kiingereza-rasmi-nimeambatisha-wasifu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri sentensi hii ya barua pepe: **Nimeambatisha wasifu wangu.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Kuambatisha” ni *attach*.",
+        "Kuna njia mbili za kawaida: *Please find attached…* na *I have attached…*"
+      ],
+      "solution": "**I have attached my CV.** (au *I've attached my CV*.) Katika barua rasmi zaidi: *Please find attached my CV*. Marekani husema *résumé* (mara nyingi huandikwa *resume*).",
+      "answers": [
+        "Please find attached my CV",
+        "Please find my CV attached",
+        "I have attached my CV",
+        "I've attached my CV",
+        "Attached is my CV",
+        "I attach my CV",
+        "Please see attached my CV",
+        "Please find attached my resume",
+        "Please find my resume attached",
+        "I have attached my resume",
+        "I've attached my resume",
+        "Attached is my resume",
+        "I attach my resume",
+        "Please see attached my resume",
+        "Please find attached my résumé",
+        "Please find my résumé attached",
+        "I have attached my résumé",
+        "I've attached my résumé",
+        "Attached is my résumé",
+        "I attach my résumé",
+        "Please see attached my résumé",
+        "Please find attached my curriculum vitae",
+        "Please find my curriculum vitae attached",
+        "I have attached my curriculum vitae",
+        "I've attached my curriculum vitae",
+        "Attached is my curriculum vitae",
+        "I attach my curriculum vitae",
+        "Please see attached my curriculum vitae"
+      ],
+      "feedback": [
+        {
+          "match": "I have attached my CV with this email",
+          "message": "Umekaribia sana: ni sahihi, lakini *with this email* si lazima: *I have attached my CV.*"
+        },
+        {
+          "match": "I have attachment my CV",
+          "message": "Umekaribia: *attachment* ni nomino. Kitenzi ni *attach*: *I have attached my CV.*"
+        },
+        {
+          "match": "Please find the attached my CV",
+          "message": "Umekaribia: ondoa *the*: *Please find attached my CV.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-kiingereza-rasmi-purchase",
+      "type": "choice",
+      "prompt": "Katika ripoti rasmi ya fedha, ni kitenzi kipi rasmi zaidi badala ya *buy*? *The company will ______ two new vehicles.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Lugha rasmi hupendelea neno lenye asili ya Kilatini.",
+        "Linaanza kwa *pur-*."
+      ],
+      "solution": "**purchase**: *The company will purchase two new vehicles.* *Purchase* ni rasmi; *buy* ni ya kawaida na inafaa pia katika barua nyingi. *Get* na *pick up* ni za mazungumzo.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*purchase*",
+          "correct": true,
+          "feedback": "Sahihi! *Purchase* ni neno rasmi la *buy*."
+        },
+        {
+          "id": "b",
+          "label": "*get*",
+          "correct": false,
+          "feedback": "Bado: *get* ni ya mazungumzo, si rasmi."
+        },
+        {
+          "id": "c",
+          "label": "*pick up*",
+          "correct": false,
+          "feedback": "Bado: *pick up* ni kitenzi ambatani cha mazungumzo, si cha ripoti rasmi."
+        }
+      ]
+    },
+    {
+      "id": "ki-kiingereza-rasmi-haitawezekana",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Mteja anaomba punguzo ambalo huwezi kumpa. Kataa kwa adabu: **Haitawezekana.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Kabla ya habari mbaya, Kiingereza rasmi huweka msemo wa kulainisha.",
+        "Msemo huo una neno *afraid*, ingawa haumaanishi “naogopa”."
+      ],
+      "solution": "**I'm afraid that won't be possible.** *I'm afraid* hapa ni “samahani, lakini…”. Zinakubalika pia *Unfortunately, that won't be possible* na *I'm sorry, but that won't be possible*.",
+      "answers": [
+        "I'm afraid that won't be possible",
+        "I'm afraid that will not be possible",
+        "I'm afraid it won't be possible",
+        "I'm afraid it will not be possible",
+        "I'm afraid this won't be possible",
+        "I'm afraid this will not be possible",
+        "I am afraid that won't be possible",
+        "I am afraid that will not be possible",
+        "I am afraid it won't be possible",
+        "I am afraid it will not be possible",
+        "I am afraid this won't be possible",
+        "I am afraid this will not be possible",
+        "Unfortunately, that won't be possible",
+        "Unfortunately, that will not be possible",
+        "Unfortunately, it won't be possible",
+        "Unfortunately, it will not be possible",
+        "Unfortunately, this won't be possible",
+        "Unfortunately, this will not be possible",
+        "Unfortunately that won't be possible",
+        "Unfortunately that will not be possible",
+        "Unfortunately it won't be possible",
+        "Unfortunately it will not be possible",
+        "Unfortunately this won't be possible",
+        "Unfortunately this will not be possible",
+        "I'm sorry, but that won't be possible",
+        "I'm sorry, but that will not be possible",
+        "I'm sorry, but it won't be possible",
+        "I'm sorry, but it will not be possible",
+        "I'm sorry, but this won't be possible",
+        "I'm sorry, but this will not be possible",
+        "I am sorry, but that won't be possible",
+        "I am sorry, but that will not be possible",
+        "I am sorry, but it won't be possible",
+        "I am sorry, but it will not be possible",
+        "I am sorry, but this won't be possible",
+        "I am sorry, but this will not be possible",
+        "I'm sorry but that won't be possible",
+        "I'm sorry but that will not be possible",
+        "I'm sorry but it won't be possible",
+        "I'm sorry but it will not be possible",
+        "I'm sorry but this won't be possible",
+        "I'm sorry but this will not be possible",
+        "I'm afraid that's not possible",
+        "I'm afraid that isn't possible",
+        "I am afraid that is not possible",
+        "I'm afraid it's not possible",
+        "I'm afraid we won't be able to do that",
+        "I'm afraid we will not be able to do that"
+      ],
+      "feedback": [
+        {
+          "match": "That won't be possible",
+          "message": "Umekaribia: ni sahihi, lakini inasikika kavu. Ongeza *I'm afraid* au *Unfortunately* mwanzoni."
+        },
+        {
+          "match": "It is not possible",
+          "message": "Umekaribia: inaeleweka, lakini kwa adabu zaidi: *I'm afraid that won't be possible.*"
+        },
+        {
+          "match": "I fear that won't be possible",
+          "message": "Umekaribia sana: msemo wa kawaida ni *I'm afraid*: *I'm afraid that won't be possible.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-kiingereza-rasmi-get-back",
+      "type": "choice",
+      "prompt": "Unamjibu mteja mjini Toronto kwamba utampa jibu kesho. Ni sentensi ipi itaeleweka bila shaka yoyote huko?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Moja ya sentensi hizi ni ya kawaida katika ofisi za Afrika Mashariki na India.",
+        "Kanada, *revert* kwa kawaida humaanisha “kurudi katika hali ya zamani”."
+      ],
+      "solution": "**I'll get back to you tomorrow.** Afrika Mashariki na India, *I will revert to you* ni ya kawaida na inaeleweka. Kanada, Uingereza au Marekani, *revert* humaanisha hasa “kurudi katika hali ya zamani”, kwa hiyo *get back to you* ni wazi zaidi huko.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I'll revert to you tomorrow.*",
+          "correct": false,
+          "feedback": "Umekaribia: wenzako wa Afrika Mashariki wataelewa vizuri. Lakini Toronto msomaji anaweza kushangaa, kwa sababu huko *revert* ni “kurudi katika hali ya zamani”."
+        },
+        {
+          "id": "b",
+          "label": "*I'll return back to you tomorrow.*",
+          "correct": false,
+          "feedback": "Bado: *return* tayari ni “rudi”, na hapa haina maana ya kujibu. Sema *I'll get back to you*."
+        },
+        {
+          "id": "c",
+          "label": "*I'll get back to you tomorrow.*",
+          "correct": true,
+          "feedback": "Sahihi! Inaeleweka kila mahali."
+        }
+      ]
+    },
+    {
+      "id": "ki-kiingereza-rasmi-kuomba-likizo",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Anza barua rasmi: **Ninaandika kuomba likizo ya mwaka.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Mwanzo wa kawaida ni *I am writing to…*",
+        "Kitenzi *request* hakichukui *for*."
+      ],
+      "solution": "**I am writing to request annual leave.** Kitenzi *request* hufuatwa moja kwa moja na kitu (*request leave*), lakini nomino *a request* huchukua *for* (*a request for leave*). Inakubalika pia *I'm writing to ask for annual leave*.",
+      "answers": [
+        "I am writing to request annual leave",
+        "I am writing to request my annual leave",
+        "I am writing to ask for annual leave",
+        "I am writing to ask for my annual leave",
+        "I am writing to apply for annual leave",
+        "I am writing to apply for my annual leave",
+        "I am writing to request leave",
+        "I am writing to make a request for annual leave",
+        "I'm writing to request annual leave",
+        "I'm writing to request my annual leave",
+        "I'm writing to ask for annual leave",
+        "I'm writing to ask for my annual leave",
+        "I'm writing to apply for annual leave",
+        "I'm writing to apply for my annual leave",
+        "I'm writing to request leave",
+        "I'm writing to make a request for annual leave"
+      ],
+      "feedback": [
+        {
+          "match": "I am writing to request for annual leave",
+          "message": "Umekaribia: hii husikika sana Afrika Mashariki. Lakini kitenzi *request* hakichukui *for*: *I am writing to request annual leave.*"
+        },
+        {
+          "match": "I'm writing to request for annual leave",
+          "message": "Umekaribia: hii husikika sana Afrika Mashariki. Lakini kitenzi *request* hakichukui *for*: *I'm writing to request annual leave.*"
+        },
+        {
+          "match": "I am writing for requesting annual leave",
+          "message": "Umekaribia: kwa lengo, tumia *to* + kitenzi: *I am writing to request annual leave.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-kiingereza-rasmi-wondering",
+      "type": "choice",
+      "prompt": "Mfanyakazi anamwambia meneja: *I was wondering if I could leave a little early today.* Kwa nini anatumia wakati uliopita (*was wondering*)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Je, anazungumzia jambo la jana?",
+        "Wakati uliopita unaweza kuweka “umbali” wa heshima."
+      ],
+      "solution": "**Ni njia ya upole ya kuomba ruhusa; haizungumzii zamani.** *I was wondering if…* huweka umbali wa heshima, na hivyo ombi husikika laini kuliko *I want to leave early today*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ni kosa; angesema *I am wondering*.",
+          "correct": false,
+          "feedback": "Bado: *I was wondering if…* ni sahihi kabisa na ya kawaida sana katika maombi ya upole."
+        },
+        {
+          "id": "b",
+          "label": "Ni njia ya upole ya kuomba; haizungumzii zamani.",
+          "correct": true,
+          "feedback": "Sahihi! Wakati uliopita hapa ni wa adabu, si wa zamani."
+        },
+        {
+          "id": "c",
+          "label": "Alikuwa akifikiria jambo hili jana.",
+          "correct": false,
+          "feedback": "Umekaribia: kisarufi ni wakati uliopita, lakini hapa ni mbinu ya upole. Ombi linahusu leo."
+        }
+      ]
+    },
+    {
+      "id": "ki-kiingereza-rasmi-kipengele-kinachofuata",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Unaongoza kikao. Sema: **Tuendelee na kipengele kinachofuata.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Kipengele” cha ajenda ni *item*.",
+        "*Let's move on to…*"
+      ],
+      "solution": "**Let's move on to the next item.** Zinakubalika pia *Shall we move on to the next item?* na *Let's move on to the next item on the agenda*. *Move on to* ni kitenzi ambatani cha kawaida katika vikao.",
+      "answers": [
+        "Let's move on to the next item",
+        "Let's move on to the next item on the agenda",
+        "Let's move on to the next agenda item",
+        "Let's go on to the next item",
+        "Let's go on to the next item on the agenda",
+        "Let's go on to the next agenda item",
+        "Let's move to the next item",
+        "Let's move to the next item on the agenda",
+        "Let's move to the next agenda item",
+        "Let's continue with the next item",
+        "Let's continue with the next item on the agenda",
+        "Let's continue with the next agenda item",
+        "Let's proceed to the next item",
+        "Let's proceed to the next item on the agenda",
+        "Let's proceed to the next agenda item",
+        "Let us move on to the next item",
+        "Let us move on to the next item on the agenda",
+        "Let us move on to the next agenda item",
+        "Let us go on to the next item",
+        "Let us go on to the next item on the agenda",
+        "Let us go on to the next agenda item",
+        "Let us move to the next item",
+        "Let us move to the next item on the agenda",
+        "Let us move to the next agenda item",
+        "Let us continue with the next item",
+        "Let us continue with the next item on the agenda",
+        "Let us continue with the next agenda item",
+        "Let us proceed to the next item",
+        "Let us proceed to the next item on the agenda",
+        "Let us proceed to the next agenda item",
+        "Shall we move on to the next item",
+        "Shall we move on to the next item on the agenda",
+        "Shall we go on to the next item",
+        "Shall we go on to the next item on the agenda",
+        "Shall we move to the next item",
+        "Shall we move to the next item on the agenda",
+        "Shall we proceed to the next item",
+        "Shall we proceed to the next item on the agenda"
+      ],
+      "feedback": [
+        {
+          "match": "Let's continue to the next item",
+          "message": "Umekaribia: inaeleweka, lakini katika vikao husemwa *Let's move on to the next item.*"
+        },
+        {
+          "match": "Let's move on the next item",
+          "message": "Umekaribia sana: unakosa *to*: *move on to the next item*."
+        },
+        {
+          "match": "Let's go to next item",
+          "message": "Umekaribia: ongeza *the* (*the next item*), na kwa kawaida *move on to*: *Let's move on to the next item.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-kiingereza-rasmi-dear-sir-or-madam",
+      "type": "choice",
+      "prompt": "Unaandika barua ya maombi ya kazi kwa kampuni, lakini hujui jina la atakayeisoma. Uanze vipi barua rasmi ya kimataifa?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Hujui jina wala jinsia ya msomaji.",
+        "Salamu inapaswa kumfaa mwanamume au mwanamke."
+      ],
+      "solution": "**Dear Sir or Madam,** Inamfaa msomaji yeyote. Ukijua cheo chake, *Dear Hiring Manager,* ni nzuri zaidi. *Dear Sir* peke yake inadhani msomaji ni mwanamume, na *Greetings* ni ya uchangamfu lakini si ya kawaida katika barua rasmi za kimataifa.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Dear Sir or Madam,*",
+          "correct": true,
+          "feedback": "Sahihi! Inamfaa msomaji yeyote."
+        },
+        {
+          "id": "b",
+          "label": "*Dear Sir,*",
+          "correct": false,
+          "feedback": "Umekaribia: ilitumika zamani, lakini inadhani msomaji ni mwanamume. Sema *Dear Sir or Madam,*"
+        },
+        {
+          "id": "c",
+          "label": "*Greetings,*",
+          "correct": false,
+          "feedback": "Umekaribia: Afrika Mashariki salamu hii ni ya kawaida na ya uchangamfu. Lakini barua rasmi za kimataifa huanza kwa *Dear…*: *Dear Sir or Madam,*"
+        }
+      ]
+    },
+    {
+      "id": "ki-kiingereza-rasmi-barua-ya-tarehe",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Anza jibu lako: **Asante kwa barua pepe yako ya tarehe 3 Machi.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Thank you for…* + nomino.",
+        "Tarehe: *of 3 March* (Uingereza, Afrika Mashariki) au *of March 3* (Marekani)."
+      ],
+      "solution": "**Thank you for your email of 3 March.** Marekani: *Thank you for your email of March 3.* Zinakubalika pia *dated 3 March* na *Thanks for your email…* (si rasmi sana). Ona kwamba hatuandiki *of the date of*.",
+      "answers": [
+        "Thank you for your email of 3 March",
+        "Thank you for your email of 3rd March",
+        "Thank you for your email of the 3rd of March",
+        "Thank you for your email of March 3",
+        "Thank you for your email of March 3rd",
+        "Thank you for your email dated 3 March",
+        "Thank you for your email dated March 3",
+        "Thank you for your email from 3 March",
+        "Thank you for your email from March 3",
+        "Thank you for your email of 3 March 2026",
+        "Thanks for your email of 3 March",
+        "Thanks for your email of 3rd March",
+        "Thanks for your email of the 3rd of March",
+        "Thanks for your email of March 3",
+        "Thanks for your email of March 3rd",
+        "Thanks for your email dated 3 March",
+        "Thanks for your email dated March 3",
+        "Thanks for your email from 3 March",
+        "Thanks for your email from March 3",
+        "Thanks for your email of 3 March 2026",
+        "Thank you for your e-mail of 3 March",
+        "Thank you for your e-mail of 3rd March",
+        "Thank you for your e-mail of the 3rd of March",
+        "Thank you for your e-mail of March 3",
+        "Thank you for your e-mail of March 3rd",
+        "Thank you for your e-mail dated 3 March",
+        "Thank you for your e-mail dated March 3",
+        "Thank you for your e-mail from 3 March",
+        "Thank you for your e-mail from March 3",
+        "Thank you for your e-mail of 3 March 2026"
+      ],
+      "feedback": [
+        {
+          "match": "Thank you for your email of date 3 March",
+          "message": "Umekaribia: neno *date* halihitajiki: *Thank you for your email of 3 March.*"
+        },
+        {
+          "match": "Thank you for your email on 3 March",
+          "message": "Umekaribia: kwa barua iliyotumwa tarehe fulani, tunasema *of 3 March* au *dated 3 March*."
+        }
+      ]
+    },
+    {
+      "id": "ki-kiingereza-rasmi-maswali-kwetu",
+      "type": "choice",
+      "prompt": "Mwisho wa usaili, mwajiri anauliza: *Do you have any questions for us?* Ni jibu lipi linaacha picha nzuri zaidi?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Jibu linaweza kuonyesha kwamba unaipenda kazi yenyewe.",
+        "Swali zuri linahusu kazi, timu au mafunzo."
+      ],
+      "solution": "***Yes, thank you. Could you tell me a little more about the training you offer new staff?*** Swali la kufikiria linaonyesha kwamba unaipenda kazi. Kusema *No* peke yake kunaweza kuonekana kama huna hamu.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*No.*",
+          "correct": false,
+          "feedback": "Bado: ni jibu la kweli, lakini fupi mno; linaweza kuonekana kama huna hamu na kazi."
+        },
+        {
+          "id": "b",
+          "label": "*No, thank you. I think you've answered everything.*",
+          "correct": false,
+          "feedback": "Umekaribia: ni la adabu na linakubalika. Lakini swali moja zuri lingeonyesha hamu zaidi."
+        },
+        {
+          "id": "c",
+          "label": "*Yes, thank you. Could you tell me a little more about the training you offer new staff?*",
+          "correct": true,
+          "feedback": "Sahihi! Swali la adabu linaloonyesha hamu."
+        }
+      ]
+    }
+  ]
+}
