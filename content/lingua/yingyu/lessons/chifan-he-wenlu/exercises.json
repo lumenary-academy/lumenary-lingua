@@ -1,0 +1,244 @@
+{
+  "lesson": "chifan-he-wenlu",
+  "exercises": [
+    {
+      "id": "bu-ke-shu",
+      "type": "choice",
+      "prompt": "哪个词是**不可数**名词，不能直接说 *a* 或者加 -s？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "想一想：哪个东西像一团，没法一个一个数？",
+        "米饭要用“一碗”来计量。"
+      ],
+      "solution": "**rice**（米饭）是不可数名词：不说 *a rice*，也不说 *rices*。要计量就说 *a bowl of rice*、*two bowls of rice*。*egg*、*apple*、*dumpling* 都是可数名词：*an egg*，*two apples*，*some dumplings*。",
+      "options": [
+        { "id": "a", "label": "egg", "correct": false, "feedback": "还差一点：鸡蛋可以一个一个数：*an egg*，*three eggs*。" },
+        { "id": "b", "label": "rice", "correct": true, "feedback": "对！*rice* 不可数：*some rice*，*a bowl of rice*。" },
+        { "id": "c", "label": "apple", "correct": false, "feedback": "还差一点：苹果可以数：*an apple*，*two apples*。" },
+        { "id": "d", "label": "dumpling", "correct": false, "feedback": "还差一点：饺子可以数：*ten dumplings*。" }
+      ]
+    },
+    {
+      "id": "yi-bei-cha",
+      "type": "text",
+      "lang": "en",
+      "prompt": "用 *a … of …* 的说法翻译：**一杯茶**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*tea* 是不可数名词，要用容器来计量。",
+        "茶杯是 *cup*，中间别忘了 *of*。"
+      ],
+      "solution": "**a cup of tea.** *tea* 不可数，用 *a cup of* 来计量。在咖啡馆点单时，口语里也常说 *a tea*，意思一样。",
+      "answers": ["a cup of tea", "one cup of tea", "a mug of tea"],
+      "feedback": [
+        { "match": "a cup tea", "message": "差不多了：中间要有 *of*：*a cup of tea*。" },
+        { "match": "a tea", "message": "差不多了：在咖啡馆点单时可以这么说，但这道题请用 *a … of …*：*a cup of tea*。" },
+        { "match": "a cup of teas", "message": "差不多了：*tea* 不可数，不加 -s：*a cup of tea*。" }
+      ]
+    },
+    {
+      "id": "how-many-eggs",
+      "type": "choice",
+      "prompt": "*How ___ eggs do we need?*（我们需要几个鸡蛋？）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*eggs* 是可数还是不可数？",
+        "可数名词的复数用 *many*。"
+      ],
+      "solution": "**many**：*eggs* 是可数名词的复数，用 *How many*。不可数名词用 *How much*：*How much milk do we need?*",
+      "options": [
+        { "id": "a", "label": "much", "correct": false, "feedback": "还差一点：*much* 跟不可数名词。*eggs* 可以数，用 *many*。" },
+        { "id": "b", "label": "many", "correct": true, "feedback": "对！*How many eggs?*" },
+        { "id": "c", "label": "lot", "correct": false, "feedback": "还差一点：英语不说 *How lot*。问数量用 *How many* 或 *How much*。" }
+      ]
+    },
+    {
+      "id": "any-milk",
+      "type": "choice",
+      "prompt": "*Is there ___ milk in the fridge?*（冰箱里有牛奶吗？）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "这是一般疑问句，不是请求。",
+        "*milk* 不可数，不能用 *a*。"
+      ],
+      "solution": "**any**：一般疑问句和否定句里用 *any*：*Is there any milk?* *There isn't any milk.* *milk* 是不可数名词，不能说 *a milk*。",
+      "options": [
+        { "id": "a", "label": "a", "correct": false, "feedback": "还差一点：*milk* 不可数，前面不加 *a*。" },
+        { "id": "b", "label": "many", "correct": false, "feedback": "还差一点：*many* 跟可数名词的复数。而且这里问的是“有没有”，用 *any*。" },
+        { "id": "c", "label": "any", "correct": true, "feedback": "对！一般疑问句里用 *any*。" }
+      ]
+    },
+    {
+      "id": "fujin-you-yinhang",
+      "type": "text",
+      "lang": "en",
+      "prompt": "在街上问人：**附近有银行吗？**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "问的是“某处有没有”，不是“某人有没有”。",
+        "*Is there…?*"
+      ],
+      "solution": "**Is there a bank near here?** 也可以说 *Is there a bank nearby?* 或 *Is there a bank around here?* 前面加 *Excuse me* 更礼貌。“某处有”用 *there is*，问句把 *is* 放到 *there* 前面。",
+      "answers": ["Is there a bank near here", "Is there a bank nearby", "Is there a bank around here", "Excuse me, is there a bank near here", "Excuse me is there a bank near here", "Excuse me, is there a bank nearby", "Excuse me is there a bank nearby", "Excuse me, is there a bank around here", "Excuse me is there a bank around here"],
+      "feedback": [
+        { "match": "Near here has a bank", "message": "还差一点：这是中文语序。“某处有”用 *there is*：*Is there a bank near here?*" },
+        { "match": "Is there bank near here", "message": "差不多了：*bank* 是可数名词，单数前面要有 *a*：*Is there a bank near here?*" },
+        { "match": "Have a bank near here", "message": "还差一点：“某处有”不用 *have*，用 *there is*：*Is there a bank near here?*" },
+        { "match": "There is a bank near here", "message": "差不多了：这是陈述句。问句要把 *is* 放到前面：*Is there a bank near here?*" }
+      ]
+    },
+    {
+      "id": "zhuoshang-liangben-shu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "翻译成英语：**桌上有两本书。**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "两本书是复数：用 *there is* 还是 *there are*？",
+        "英语一般先说“有什么”，地点放在后面。"
+      ],
+      "solution": "**There are two books on the table.** 复数用 *there are*；英语一般先说 *There are two books*，再说地点 *on the table*。",
+      "answers": ["There are two books on the table", "On the table there are two books", "There're two books on the table"],
+      "feedback": [
+        { "match": "There is two books on the table", "message": "差不多了：*two books* 是复数，用 *are*：*There are two books on the table*。" },
+        { "match": "On the table has two books", "message": "还差一点：这是中文语序。“某处有”用 *there are*：*There are two books on the table*。" },
+        { "match": "The table has two books", "message": "差不多了：这样说听起来像桌子“拥有”两本书。说 *There are two books on the table*。" },
+        { "match": "There are two book on the table", "message": "差不多了：两本书要用复数：*books*。" }
+      ]
+    },
+    {
+      "id": "limao-diancan",
+      "type": "choice",
+      "prompt": "在伦敦的咖啡馆，哪一种点单方式最礼貌、最自然？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "中文说“我要一杯咖啡”很自然，英语呢？",
+        "*please* 很重要。"
+      ],
+      "solution": "**Could I have a coffee, please?** 用 *Could I have…?* 或 *I'd like…*，再加 *please*，又礼貌又自然。*I want a coffee* 语法没错，但对服务员这样说听起来生硬；*Give me a coffee* 更像命令。",
+      "options": [
+        { "id": "a", "label": "I want a coffee.", "correct": false, "feedback": "还差一点：语法没错，但对服务员说有点生硬。" },
+        { "id": "b", "label": "Give me a coffee.", "correct": false, "feedback": "还差一点：这听起来像命令。" },
+        { "id": "c", "label": "Could I have a coffee, please?", "correct": true, "feedback": "对！礼貌又自然。" }
+      ]
+    },
+    {
+      "id": "maidan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "你在英国的餐馆吃完饭，想结账。用英语对服务员说：**请结账。**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "账单在英国叫 *the bill*，在美国叫 *the check*。",
+        "可以用 *Could we have…, please?*"
+      ],
+      "solution": "**Could we have the bill, please?** 也可以说 *Can we have the bill, please?* 或者简单的 *The bill, please.* 在美国说 *Could we get the check, please?* 千万别把“买单”逐字译成 *buy the bill*。",
+      "answers": ["Could we have the bill, please", "Could we have the bill please", "Can we have the bill, please", "Can we have the bill please", "Could I have the bill, please", "Could I have the bill please", "Can I have the bill, please", "Can I have the bill please", "The bill, please", "The bill please", "Could we get the bill, please", "Could we get the bill please", "Could we have the check, please", "Could we have the check please", "Could we get the check, please", "Could we get the check please", "Can we get the check, please", "Can we get the check please", "Can I get the check, please", "Can I get the check please", "The check, please", "The check please"],
+      "feedback": [
+        { "match": "Buy the bill", "message": "还差一点：“买单”不能逐字翻译。说 *Could we have the bill, please?*" },
+        { "match": "Buy bill", "message": "还差一点：“买单”不能逐字翻译。说 *Could we have the bill, please?*" },
+        { "match": "Pay the bill", "message": "差不多了：*pay the bill* 是“付账”，但对服务员要这样请求：*Could we have the bill, please?*" },
+        { "match": "I want to pay", "message": "差不多了：能听懂，但更自然的是 *Could we have the bill, please?*" }
+      ]
+    },
+    {
+      "id": "opposite",
+      "type": "choice",
+      "prompt": "*The café is opposite the bank.* 咖啡馆在哪儿？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*opposite* 是“相对”的意思。",
+        "美国英语常说 *across from*。"
+      ],
+      "solution": "**在银行对面。** *opposite* 英国常用，美国常说 *across from*，意思一样。“在旁边”是 *next to*，“在中间”是 *between*。",
+      "options": [
+        { "id": "a", "label": "在银行旁边", "correct": false, "feedback": "还差一点：“在旁边”是 *next to*。" },
+        { "id": "b", "label": "在银行对面", "correct": true, "feedback": "对！*opposite* = 在……对面。" },
+        { "id": "c", "label": "在银行里面", "correct": false, "feedback": "还差一点：“在里面”是 *in* 或 *inside*。" }
+      ]
+    },
+    {
+      "id": "yizhi-wangqian",
+      "type": "text",
+      "lang": "en",
+      "prompt": "给人指路：**一直往前走。**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“直的”是 *straight*。",
+        "英国常说 *Go straight on*，各地都说 *Go straight ahead*。"
+      ],
+      "solution": "**Go straight on.**（英国常用）或 **Go straight ahead.**（各地通用）。美国口语里也常说 *Go straight*。",
+      "answers": ["Go straight on", "Go straight ahead", "Go straight", "Keep going straight", "Keep going straight ahead", "Carry on straight ahead", "Walk straight ahead", "Walk straight on"],
+      "feedback": [
+        { "match": "Go front", "message": "还差一点：“往前”不说 *front*。说 *Go straight on* 或 *Go straight ahead*。" },
+        { "match": "Go straight front", "message": "差不多了：不用 *front*。说 *Go straight on* 或 *Go straight ahead*。" },
+        { "match": "Go forward", "message": "差不多了：能听懂，但指路时更常说 *Go straight on* 或 *Go straight ahead*。" }
+      ]
+    },
+    {
+      "id": "yes-there-is",
+      "type": "choice",
+      "prompt": "*Is there a park near here?* 确实有。简短回答是：",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "问句用 *Is there…?*，回答就重复 *there is*。",
+        "肯定的简短回答不缩写。"
+      ],
+      "solution": "**Yes, there is.** 用 *Is there* 问，就用 *there is* 答；肯定的简短回答不缩写，不说 *Yes, there's*。否定是 *No, there isn't*。",
+      "options": [
+        { "id": "a", "label": "Yes, have.", "correct": false, "feedback": "还差一点：这是中文“有”的直译。说 *Yes, there is*。" },
+        { "id": "b", "label": "Yes, there is.", "correct": true, "feedback": "对！" },
+        { "id": "c", "label": "Yes, there's.", "correct": false, "feedback": "还差一点：句末的 *is* 不能缩写：*Yes, there is*。" },
+        { "id": "d", "label": "Yes, it has.", "correct": false, "feedback": "还差一点：问的是“某处有没有”，用 *there is* 回答。" }
+      ]
+    },
+    {
+      "id": "of-ruodu",
+      "type": "choice",
+      "prompt": "在 *a cup of tea* 里，*of* 通常怎么读？",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "小词在句子里通常读得又轻又短。",
+        "重读的是 *cup* 和 *tea*。"
+      ],
+      "solution": "**弱读成 /əv/，说得快时只剩 /ə/。** *a cup of tea* 听起来像 “a cuppa tea”。把 *of*、*a* 这样的小词读轻，把力气留给 *cup* 和 *tea*，英语就自然多了。",
+      "options": [
+        { "id": "a", "label": "清清楚楚地读 /ɒv/，和 *cup*、*tea* 一样重", "correct": false, "feedback": "还差一点：小词在句子里一般弱读，不和重要的词一样重。" },
+        { "id": "b", "label": "弱读成 /əv/，说得快时只剩 /ə/", "correct": true, "feedback": "对！“a cuppa tea”。" },
+        { "id": "c", "label": "完全不读，也不留任何声音", "correct": false, "feedback": "还差一点：*of* 会弱化，但通常还剩一个轻轻的 /ə/。" }
+      ]
+    },
+    {
+      "id": "yixie-mifan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "在餐馆里礼貌地说：**我想要一些米饭。**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“我想要”客气的说法是 *I'd like*。",
+        "*rice* 不可数，用 *some*，不加 -s。"
+      ],
+      "solution": "**I'd like some rice, please.** 也可以说 *Could I have some rice, please?* 或 *Can I have some rice, please?* *rice* 是不可数名词，用 *some*，不说 *a rice* 或 *rices*。",
+      "answers": ["I'd like some rice", "I'd like some rice, please", "I'd like some rice please", "I would like some rice", "I would like some rice, please", "I would like some rice please", "Could I have some rice", "Could I have some rice, please", "Could I have some rice please", "Can I have some rice", "Can I have some rice, please", "Can I have some rice please", "Could I get some rice, please", "Could I get some rice please", "Can I get some rice, please", "Can I get some rice please"],
+      "feedback": [
+        { "match": "I'd like some rices", "message": "差不多了：*rice* 不可数，没有复数：*I'd like some rice*。" },
+        { "match": "I'd like a rice", "message": "差不多了：*rice* 不可数，不加 *a*。说 *some rice* 或 *a bowl of rice*。" },
+        { "match": "I want some rice", "message": "差不多了：语法没错，但对服务员说 *I'd like some rice, please* 更礼貌。" },
+        { "match": "I want rice", "message": "差不多了：语法没错，但听起来有点生硬。说 *I'd like some rice, please*。" }
+      ]
+    }
+  ]
+}
