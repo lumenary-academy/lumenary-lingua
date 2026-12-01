@@ -1,0 +1,444 @@
+{
+  "lesson": "nombres-heures-et-dates",
+  "exercises": [
+    {
+      "id": "an-nombres-heures-et-dates-thirteen",
+      "type": "choice",
+      "prompt": "Au téléphone, vous entendez un nombre dont la fin est **longue et accentuée** : *thir-TEEN*. Quel nombre est-ce ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Les nombres en *-teen* ont une voyelle longue, souvent accentuée.",
+        "Les dizaines en *-ty* sont accentuées au début, avec une fin brève."
+      ],
+      "solution": "**13**, *thirteen*. Les nombres de 13 à 19 finissent par *-teen*, long et souvent accentué. *Thirty* (30) est accentué au début, *THIR-ty*, avec une fin brève. En cas de doute, faites préciser : *one three or three zero?*",
+      "options": [
+        {
+          "id": "a",
+          "label": "13",
+          "correct": true,
+          "feedback": "Exactement ! *Thir-TEEN* : la fin longue et accentuée."
+        },
+        {
+          "id": "b",
+          "label": "30",
+          "correct": false,
+          "feedback": "Pas encore : 30, *thirty*, est accentué au début (*THIR-ty*) et finit par une voyelle brève."
+        },
+        {
+          "id": "c",
+          "label": "3",
+          "correct": false,
+          "feedback": "Pas encore : 3 se dit *three*, en une seule syllabe."
+        }
+      ]
+    },
+    {
+      "id": "an-nombres-heures-et-dates-forty",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Écrivez en toutes lettres : **40**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Les dizaines finissent par *-ty*.",
+        "Attention : on écrit *four* et *fourteen*, mais 40 perd une lettre."
+      ],
+      "solution": "***forty***, sans *u*. C’est un piège d’orthographe, même pour les anglophones : *four* (4), *fourteen* (14), mais *forty* (40).",
+      "answers": [
+        "forty"
+      ],
+      "feedback": [
+        {
+          "match": "fourty",
+          "message": "Presque : 40 s’écrit sans *u* : *forty*. Le *u* reste dans *four* et *fourteen*."
+        },
+        {
+          "match": "fourteen",
+          "message": "Pas encore : *fourteen*, c’est 14. Pour 40 : *forty*."
+        },
+        {
+          "match": "quarante",
+          "message": "Pas encore : écrivez le nombre en anglais. 40 se dit *forty*."
+        }
+      ]
+    },
+    {
+      "id": "an-nombres-heures-et-dates-two-hundred",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Écrivez en toutes lettres : **200**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "« Cent » se dit *hundred*.",
+        "Après un nombre, *hundred* ne prend jamais de *-s*."
+      ],
+      "solution": "***two hundred.*** Après un nombre, *hundred*, *thousand* et *million* restent invariables : *two hundred*, *five thousand*. Le *-s* n’apparaît que sans nombre précis : *hundreds of people*.",
+      "answers": [
+        "two hundred"
+      ],
+      "feedback": [
+        {
+          "match": "two hundreds",
+          "message": "Presque : en anglais, *hundred* ne prend pas de *-s* après un nombre : *two hundred*."
+        },
+        {
+          "match": "two hundred and",
+          "message": "Presque : *and* ne s’emploie que s’il y a une suite, comme dans *two hundred and five*. Pour 200 : *two hundred*."
+        },
+        {
+          "match": "two houndred",
+          "message": "Presque : « cent » s’écrit *hundred*."
+        }
+      ]
+    },
+    {
+      "id": "an-nombres-heures-et-dates-point",
+      "type": "choice",
+      "prompt": "Comment lit-on le nombre anglais **3.5** ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En anglais, la décimale s’écrit avec un point.",
+        "Ce point a un nom quand on le lit."
+      ],
+      "solution": "***three point five.*** L’anglais écrit 3.5 là où le français écrit 3,5, et le point se lit *point*. La virgule anglaise sépare les milliers : 1,000 = « 1 000 ». On dit aussi *three and a half* pour 3,5.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*three comma five*",
+          "correct": false,
+          "feedback": "Pas encore : c’est la lecture française. En anglais, la décimale est un point : *three point five*."
+        },
+        {
+          "id": "b",
+          "label": "*three point five*",
+          "correct": true,
+          "feedback": "Bravo : le point décimal se dit *point*."
+        },
+        {
+          "id": "c",
+          "label": "*three thousand five hundred*",
+          "correct": false,
+          "feedback": "Pas encore : 3.5 est un nombre décimal (3,5 en français), pas 3 500."
+        },
+        {
+          "id": "d",
+          "label": "*three dot five*",
+          "correct": false,
+          "feedback": "Presque : *dot* sert pour les adresses e-mail. Pour un nombre, on dit *point*."
+        }
+      ]
+    },
+    {
+      "id": "an-nombres-heures-et-dates-pounds",
+      "type": "choice",
+      "prompt": "Dans un marché de Manchester, l’étiquette indique **£5.50**. Comment le vendeur dit-il ce prix ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le symbole s’écrit avant le nombre, mais il se dit au milieu.",
+        "On dit d’abord les livres, puis les centimes."
+      ],
+      "solution": "***five pounds fifty.*** On dit le nombre de livres, puis *pounds*, puis les pence. De même, €3.20 se dit *three euros twenty*. On entend aussi, familièrement, *five fifty*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*pounds five fifty*",
+          "correct": false,
+          "feedback": "Pas encore : le symbole s’écrit devant, mais on ne le lit pas en premier. On dit *five pounds fifty*."
+        },
+        {
+          "id": "b",
+          "label": "*five point five pounds*",
+          "correct": false,
+          "feedback": "Pas encore : pour l’argent, on ne lit pas le point. On dit *five pounds fifty*."
+        },
+        {
+          "id": "c",
+          "label": "*five pounds fifty*",
+          "correct": true,
+          "feedback": "Exactement ! Les livres, puis les pence."
+        }
+      ]
+    },
+    {
+      "id": "an-nombres-heures-et-dates-quelle-heure",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Demandez l’heure en anglais : **Quelle heure est-il ?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« L’heure » qu’on lit sur une montre se dit *time*, pas *hour*.",
+        "Commencez par *What time…*"
+      ],
+      "solution": "***What time is it?*** On dit aussi *What's the time?*, surtout au Royaume-Uni. *Hour* désigne une durée de soixante minutes, pas l’heure de l’horloge : *What hour is it?* ne se dit pas.",
+      "answers": [
+        "What time is it",
+        "What's the time",
+        "What is the time",
+        "Do you have the time",
+        "Have you got the time",
+        "Do you know what time it is",
+        "What time is it now",
+        "What time is it, please",
+        "What time is it please"
+      ],
+      "feedback": [
+        {
+          "match": "What hour is it",
+          "message": "Pas encore : *hour* est une durée (soixante minutes). L’heure de l’horloge, c’est *time* : *What time is it?*"
+        },
+        {
+          "match": "Which hour is it",
+          "message": "Pas encore : on demande l’heure avec *time* : *What time is it?*"
+        },
+        {
+          "match": "What time it is",
+          "message": "Presque : dans la question, *is* passe devant *it* : *What time is it?*"
+        }
+      ]
+    },
+    {
+      "id": "an-nombres-heures-et-dates-quarter-to",
+      "type": "choice",
+      "prompt": "Il est **7 h 45**. Comment le dit-on avec *past* ou *to* ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Après la demie, on compte les minutes qui manquent jusqu’à l’heure suivante.",
+        "Un quart d’heure, c’est *quarter*."
+      ],
+      "solution": "***It's quarter to eight.*** Après la demie, on dit combien il manque avant l’heure suivante, avec *to*. Aux États-Unis, on entend aussi *a quarter of eight*. Partout, on peut dire *seven forty-five*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*It's quarter past seven.*",
+          "correct": false,
+          "feedback": "Pas encore : *quarter past seven*, c’est 7 h 15."
+        },
+        {
+          "id": "b",
+          "label": "*It's quarter to eight.*",
+          "correct": true,
+          "feedback": "Bravo : un quart d’heure avant huit heures."
+        },
+        {
+          "id": "c",
+          "label": "*It's half past seven.*",
+          "correct": false,
+          "feedback": "Pas encore : *half past seven*, c’est 7 h 30."
+        },
+        {
+          "id": "d",
+          "label": "*It's eight less quarter.*",
+          "correct": false,
+          "feedback": "Pas encore : c’est le calque de « huit heures moins le quart ». En anglais : *quarter to eight*."
+        }
+      ]
+    },
+    {
+      "id": "an-nombres-heures-et-dates-sept-heures-et-demie",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez : **Il est sept heures et demie.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Commencez par *It's…*",
+        "« Et demie » se dit *half past* devant l’heure, ou *thirty* après l’heure."
+      ],
+      "solution": "***It's half past seven.*** On dit aussi *It's seven thirty*, compris partout, et au Royaume-Uni, familièrement, *It's half seven*. *Hours* ne s’emploie pas pour dire l’heure.",
+      "answers": [
+        "It's half past seven",
+        "It is half past seven",
+        "It's seven thirty",
+        "It is seven thirty",
+        "It's half seven",
+        "It is half seven",
+        "It's 7:30",
+        "It is 7:30",
+        "It's 7.30",
+        "It is 7.30",
+        "Half past seven",
+        "Seven thirty"
+      ],
+      "feedback": [
+        {
+          "match": "It's seven and half",
+          "message": "Presque : on dit *half past seven* ou *seven thirty*."
+        },
+        {
+          "match": "It's seven and a half",
+          "message": "Presque : pour l’heure, on dit *half past seven* ou *seven thirty*."
+        },
+        {
+          "match": "It's seven hours and half",
+          "message": "Pas encore : c’est le calque de « sept heures et demie ». Dites *It's half past seven*."
+        },
+        {
+          "match": "It's half past eight",
+          "message": "Pas encore : *half past eight* veut dire 8 h 30. On compte la demie **après** sept heures : *half past seven*."
+        }
+      ]
+    },
+    {
+      "id": "an-nombres-heures-et-dates-on-monday",
+      "type": "choice",
+      "prompt": "Complétez : *The meeting is ___ Monday.* (La réunion a lieu lundi.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le français ne met pas de préposition devant le jour ; l’anglais, si.",
+        "Pour un jour ou une date, la préposition est la même."
+      ],
+      "solution": "***on*** : *on Monday*. Les jours et les dates prennent *on* (*on Monday*, *on 3 May*) ; les heures prennent *at* (*at 7 o'clock*) ; les mois, les années et les saisons prennent *in* (*in May*, *in 2026*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*at*",
+          "correct": false,
+          "feedback": "Pas encore : *at* sert pour une heure précise : *at 7 o'clock*."
+        },
+        {
+          "id": "b",
+          "label": "*on*",
+          "correct": true,
+          "feedback": "C’est ça : *on* devant un jour ou une date."
+        },
+        {
+          "id": "c",
+          "label": "*in*",
+          "correct": false,
+          "feedback": "Pas encore : *in* sert pour un mois, une année ou une saison : *in May*."
+        }
+      ]
+    },
+    {
+      "id": "an-nombres-heures-et-dates-en-mai",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez : **en mai**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Pour un mois, la préposition est *in*.",
+        "Le mois prend une majuscule en anglais."
+      ],
+      "solution": "***in May.*** Un mois, une année ou une saison prennent *in* : *in May*, *in 2026*, *in summer*. Et les mois s’écrivent avec une majuscule.",
+      "answers": [
+        "in May"
+      ],
+      "feedback": [
+        {
+          "match": "on May",
+          "message": "Presque : *on* est pour un jour précis (*on 3 May*). Pour le mois entier : *in May*."
+        },
+        {
+          "match": "at May",
+          "message": "Presque : *at* est pour une heure. Pour un mois : *in May*."
+        },
+        {
+          "match": "in mai",
+          "message": "Presque : « mai » se dit *May* en anglais."
+        }
+      ]
+    },
+    {
+      "id": "an-nombres-heures-et-dates-date-us",
+      "type": "choice",
+      "prompt": "Mia, de New York, vous écrit : *The party is on 07/04.* De quel jour parle-t-elle ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Aux États-Unis, l’ordre des chiffres n’est pas le même qu’en France ou au Royaume-Uni.",
+        "Aux États-Unis, le mois vient en premier."
+      ],
+      "solution": "**Le 4 juillet.** Aux États-Unis, on écrit le mois d’abord : 07/04 = *July 4*. Au Royaume-Uni et dans la plupart des pays francophones, la même date se lirait « 7 avril ». Pour éviter le malentendu, écrivez le mois en lettres.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Le 7 avril",
+          "correct": false,
+          "feedback": "Pas encore : ce serait la lecture française ou britannique. Aux États-Unis, le mois vient d’abord : 07/04, c’est le 4 juillet."
+        },
+        {
+          "id": "b",
+          "label": "Le 4 juillet",
+          "correct": true,
+          "feedback": "Exactement ! Mois, puis jour : *July 4*."
+        }
+      ]
+    },
+    {
+      "id": "an-nombres-heures-et-dates-trois-mai",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Comment **dit-on** à voix haute la date *3 May*, à la britannique ? Écrivez-la comme on la prononce, en toutes lettres.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Pour une date, on emploie un ordinal : « troisième ».",
+        "Au Royaume-Uni : *the …th of May* ; ici, l’ordinal est irrégulier."
+      ],
+      "solution": "***the third of May.*** Les dates se disent avec un ordinal : *first*, *second*, *third*, *fourth*… Aux États-Unis, on dirait plutôt *May third*. On ne dit pas *the three of May*.",
+      "answers": [
+        "the third of May",
+        "third of May",
+        "May the third",
+        "May third",
+        "the 3rd of May",
+        "3rd of May",
+        "May 3rd"
+      ],
+      "feedback": [
+        {
+          "match": "the three of May",
+          "message": "Presque : pour une date, on emploie l’ordinal : *the third of May*."
+        },
+        {
+          "match": "three May",
+          "message": "Presque : à l’oral, on dit l’ordinal : *the third of May*."
+        },
+        {
+          "match": "the threeth of May",
+          "message": "Presque : « troisième » est irrégulier : *third*. *The third of May*."
+        }
+      ]
+    },
+    {
+      "id": "an-nombres-heures-et-dates-telephone",
+      "type": "choice",
+      "prompt": "Vous dictez la fin d’un numéro de téléphone : **55 12**. Comment le dites-vous en anglais ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "En anglais, on ne lit pas les numéros par paires.",
+        "Deux chiffres identiques peuvent se dire avec *double*."
+      ],
+      "solution": "***double five, one two*** (ou *five five, one two*). En anglais, on dicte un numéro chiffre par chiffre. *Double* est surtout britannique ; les deux façons sont comprises partout.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*fifty-five, twelve*",
+          "correct": false,
+          "feedback": "Pas encore : c’est la lecture par paires, à la française. En anglais, chiffre par chiffre : *double five, one two*."
+        },
+        {
+          "id": "b",
+          "label": "*double five, one two*",
+          "correct": true,
+          "feedback": "Bravo : chiffre par chiffre, avec *double* pour 55."
+        },
+        {
+          "id": "c",
+          "label": "*five thousand five hundred and twelve*",
+          "correct": false,
+          "feedback": "Pas encore : un numéro de téléphone n’est pas un nombre qu’on lit en entier. On dit *double five, one two*."
+        }
+      ]
+    }
+  ]
+}

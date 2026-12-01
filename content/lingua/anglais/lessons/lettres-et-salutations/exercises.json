@@ -1,0 +1,539 @@
+{
+  "lesson": "lettres-et-salutations",
+  "exercises": [
+    {
+      "id": "an-lettres-et-salutations-good-evening",
+      "type": "choice",
+      "prompt": "Il est 21 h et vous **arrivez** chez des amis à Londres. Comment les saluez-vous ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Arrivez-vous ou partez-vous ?",
+        "L’anglais a deux « bonsoir » : un pour arriver, un pour partir."
+      ],
+      "solution": "***Good evening!*** Le soir, on salue avec *Good evening* (ou *Hi* entre amis). *Good night* sert seulement à prendre congé ou à aller se coucher, et *Good afternoon* convient l’après-midi, jusque vers 18 h.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Good evening!*",
+          "correct": true,
+          "feedback": "Exactement ! *Good evening* salue en soirée, à l’arrivée."
+        },
+        {
+          "id": "b",
+          "label": "*Good night!*",
+          "correct": false,
+          "feedback": "Pas encore : *Good night* se dit en partant ou avant d’aller dormir. En arrivant, vous sembleriez déjà repartir."
+        },
+        {
+          "id": "c",
+          "label": "*Good afternoon!*",
+          "correct": false,
+          "feedback": "Pas encore : *Good afternoon* convient l’après-midi. À 21 h, c’est déjà le soir, l’heure de *Good evening*."
+        }
+      ]
+    },
+    {
+      "id": "an-lettres-et-salutations-lettre-e",
+      "type": "choice",
+      "prompt": "Vous épelez votre nom en anglais. Comment se dit la lettre **E** ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "C’est l’un des pièges des francophones.",
+        "La lettre E rime avec B, C et D."
+      ],
+      "solution": "La lettre E se dit **/iː/, comme un « i » long**. Elle rime avec B « bi », C « si » et D « di ». Attention : la lettre I se dit « aï », et la lettre A se dit « éï ».",
+      "options": [
+        {
+          "id": "a",
+          "label": "« eu », comme en français",
+          "correct": false,
+          "feedback": "Pas encore : c’est le nom français. Votre interlocuteur ne reconnaîtra pas la lettre."
+        },
+        {
+          "id": "b",
+          "label": "/iː/, comme un « i » long",
+          "correct": true,
+          "feedback": "Bravo : le E anglais se dit « i »."
+        },
+        {
+          "id": "c",
+          "label": "/aɪ/, comme « aï »",
+          "correct": false,
+          "feedback": "Pas encore : « aï » est le nom de la lettre I."
+        },
+        {
+          "id": "d",
+          "label": "/eɪ/, comme « éï »",
+          "correct": false,
+          "feedback": "Pas encore : « éï » est le nom de la lettre A."
+        }
+      ]
+    },
+    {
+      "id": "an-lettres-et-salutations-g-et-j",
+      "type": "choice",
+      "prompt": "Au téléphone, on vous épelle un prénom et vous entendez **« djéï »** au début. Quelle lettre faut-il écrire ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "« Djéï » rime avec K « kéï » et avec A « éï ».",
+        "Le G et le J anglais ont les voyelles inversées par rapport au français."
+      ],
+      "solution": "**J.** En anglais, J se dit /dʒeɪ/, « djéï », et rime avec K. Le G se dit /dʒiː/, « dji », et rime avec B, C, D. C’est l’inverse du français, où G se dit « gé » et J se dit « ji » : d’où la confusion.",
+      "options": [
+        {
+          "id": "a",
+          "label": "G",
+          "correct": false,
+          "feedback": "Pas encore : le G anglais se dit « dji », avec le son « i » de B, C, D. « Djéï », c’est le J."
+        },
+        {
+          "id": "b",
+          "label": "J",
+          "correct": true,
+          "feedback": "Exactement ! J se dit « djéï » et rime avec K."
+        },
+        {
+          "id": "c",
+          "label": "Y",
+          "correct": false,
+          "feedback": "Pas encore : Y se dit « ouaï », comme le mot *why*."
+        }
+      ]
+    },
+    {
+      "id": "an-lettres-et-salutations-je-m-appelle",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Je m’appelle Léa.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "En anglais, on ne dit pas *I call myself* : pas de verbe pronominal.",
+        "Dites mot à mot « Mon nom est Léa », ou bien « Je suis Léa »."
+      ],
+      "solution": "***My name is Léa.*** On dit aussi *My name's Léa*, *I'm Léa* ou *I am Léa* (et parfois *I'm called Léa*, surtout au Royaume-Uni). « Je m’appelle » est un verbe pronominal français ; l’anglais dit « mon nom est » ou « je suis ». L’accent de Léa peut s’écrire ou non.",
+      "answers": [
+        "My name is Léa",
+        "My name's Léa",
+        "I'm Léa",
+        "I am Léa",
+        "My name is Lea",
+        "My name's Lea",
+        "I'm Lea",
+        "I am Lea",
+        "I'm called Léa",
+        "I am called Léa",
+        "I'm called Lea",
+        "I am called Lea"
+      ],
+      "feedback": [
+        {
+          "match": "I call myself Léa",
+          "message": "Pas encore : c’est le calque de « je m’appelle ». En anglais, on dit *My name is Léa* ou *I'm Léa*."
+        },
+        {
+          "match": "I call myself Lea",
+          "message": "Pas encore : c’est le calque de « je m’appelle ». En anglais, on dit *My name is Léa* ou *I'm Léa*."
+        },
+        {
+          "match": "I call me Léa",
+          "message": "Pas encore : c’est le calque de « je m’appelle ». Dites *My name is Léa* ou *I'm Léa*."
+        }
+      ]
+    },
+    {
+      "id": "an-lettres-et-salutations-enchante",
+      "type": "text",
+      "lang": "en",
+      "prompt": "On vous présente quelqu’un pour la première fois. Dites en anglais : **Enchanté.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "L’expression anglaise veut dire mot à mot « agréable de vous rencontrer ».",
+        "Commencez par *Nice to…*"
+      ],
+      "solution": "***Nice to meet you.*** Un homme et une femme disent la même chose. On dit aussi *Pleased to meet you* (un peu plus soutenu) ou *It's nice to meet you*. On ne le dit qu’à la première rencontre ; ensuite, c’est *Nice to see you*.",
+      "answers": [
+        "Nice to meet you",
+        "Pleased to meet you",
+        "It's nice to meet you",
+        "It is nice to meet you",
+        "Good to meet you",
+        "Nice meeting you",
+        "Great to meet you",
+        "Lovely to meet you"
+      ],
+      "feedback": [
+        {
+          "match": "Enchanted",
+          "message": "Pas encore : *enchanted* veut dire « ensorcelé », comme dans un conte. Dites *Nice to meet you*."
+        },
+        {
+          "match": "Nice to see you",
+          "message": "Presque : *Nice to see you* se dit à quelqu’un qu’on connaît déjà. La première fois, c’est *Nice to meet you*."
+        },
+        {
+          "match": "Nice to meet",
+          "message": "Presque : il manque *you* à la fin : *Nice to meet you*."
+        }
+      ]
+    },
+    {
+      "id": "an-lettres-et-salutations-cedille",
+      "type": "choice",
+      "prompt": "Vous épelez **François**. Comment dites-vous la lettre **ç** ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "On nomme la lettre, puis on ajoute *with…* et le signe.",
+        "La cédille se dit *cedilla* en anglais."
+      ],
+      "solution": "***C with a cedilla.*** Pour une lettre accentuée, on dit la lettre, puis *with* et le nom du signe : *E with an acute accent* (é), *E with a grave accent* (è), *O with a circumflex* (ô).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*C with a cedilla*",
+          "correct": true,
+          "feedback": "C’est ça : la lettre, puis *with a cedilla*."
+        },
+        {
+          "id": "b",
+          "label": "*C with an acute accent*",
+          "correct": false,
+          "feedback": "Pas encore : *acute accent* est l’accent aigu (é). Le signe sous le c, c’est la cédille, *cedilla*."
+        },
+        {
+          "id": "c",
+          "label": "*S with a cedilla*",
+          "correct": false,
+          "feedback": "Pas encore : le ç se prononce comme un s, mais c’est bien la lettre C. Dites *C with a cedilla*."
+        },
+        {
+          "id": "d",
+          "label": "*double C*",
+          "correct": false,
+          "feedback": "Pas encore : *double C* signifie deux C à la suite, comme dans *accent*."
+        }
+      ]
+    },
+    {
+      "id": "an-lettres-et-salutations-comment-ca-s-ecrit",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Vous n’êtes pas sûr de l’orthographe d’un nom. Demandez en anglais : **Comment ça s’écrit ?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le verbe qui veut dire « épeler » est *spell*.",
+        "Mot à mot : « Comment épelez-vous ça ? » Commencez par *How do you…*"
+      ],
+      "solution": "***How do you spell that?*** On dit aussi *How do you spell it?*, *Can you spell that, please?* ou *How is that spelled?* (*spelt* au Royaume-Uni). Le verbe *write* ne s’emploie pas ici : on demande d’épeler, *spell*.",
+      "answers": [
+        "How do you spell that",
+        "How do you spell it",
+        "How do you spell that please",
+        "How do you spell that, please",
+        "Can you spell that",
+        "Can you spell that please",
+        "Can you spell that, please",
+        "Could you spell that",
+        "Could you spell that please",
+        "Could you spell that, please",
+        "Can you spell it",
+        "Could you spell it",
+        "How is that spelled",
+        "How is that spelt",
+        "How is it spelled",
+        "How is it spelt",
+        "How do you spell your name",
+        "How do you spell it, please",
+        "How do you spell it please"
+      ],
+      "feedback": [
+        {
+          "match": "How does it write",
+          "message": "Pas encore : c’est le calque de « comment ça s’écrit ». En anglais, on demande d’épeler : *How do you spell that?*"
+        },
+        {
+          "match": "How it writes",
+          "message": "Pas encore : c’est le calque de « comment ça s’écrit ». En anglais : *How do you spell that?*"
+        },
+        {
+          "match": "How do you write that",
+          "message": "Presque : on vous comprendra, mais pour l’orthographe on emploie *spell* : *How do you spell that?*"
+        },
+        {
+          "match": "How you spell that",
+          "message": "Presque : la question a besoin de *do* : *How do you spell that?*"
+        }
+      ]
+    },
+    {
+      "id": "an-lettres-et-salutations-zee",
+      "type": "choice",
+      "prompt": "Mia, de Toronto, et Jake, de Chicago, épellent tous deux le nom **Lopez**. Lequel des deux dit le plus probablement *zee* pour la lettre Z ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La lettre Z a deux noms, selon les pays.",
+        "Le Canada partage ce nom-là avec le Royaume-Uni, l’Irlande et l’Australie."
+      ],
+      "solution": "**Jake, de Chicago.** Aux États-Unis, on dit *zee* ; au Canada, comme au Royaume-Uni, en Irlande, en Australie ou en Afrique du Sud, on dit *zed*. Les deux noms sont corrects : on vous comprendra partout avec l’un ou l’autre.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mia, de Toronto",
+          "correct": false,
+          "feedback": "Pas encore : au Canada, on dit *zed*, comme au Royaume-Uni."
+        },
+        {
+          "id": "b",
+          "label": "Jake, de Chicago",
+          "correct": true,
+          "feedback": "Exactement ! *Zee* est le nom américain du Z."
+        },
+        {
+          "id": "c",
+          "label": "Les deux disent *zed*",
+          "correct": false,
+          "feedback": "Pas encore : aux États-Unis, on dit *zee*. *Zed* s’entend au Canada et dans la plupart des autres pays anglophones."
+        }
+      ]
+    },
+    {
+      "id": "an-lettres-et-salutations-de-rien",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Quelqu’un vous dit *Thank you!* Répondez en anglais : **De rien.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La réponse la plus courante a deux mots, dont l’un est contracté.",
+        "Commencez par *You're…*"
+      ],
+      "solution": "***You're welcome.*** On entend aussi *You are welcome*, *No problem* (familier), *My pleasure* (aimable) et *Don't mention it*. Au Québec, on dit souvent « bienvenue » pour « de rien » ; mais en anglais, *welcome* tout seul veut dire « bienvenue » à l’arrivée : il faut *You're welcome*.",
+      "answers": [
+        "You're welcome",
+        "You are welcome",
+        "No problem",
+        "My pleasure",
+        "Don't mention it",
+        "Not at all",
+        "No worries",
+        "It's my pleasure",
+        "It's a pleasure",
+        "You're very welcome",
+        "It was my pleasure"
+      ],
+      "feedback": [
+        {
+          "match": "Welcome",
+          "message": "Presque : *Welcome!* tout seul accueille quelqu’un qui arrive. Pour répondre à un merci, dites *You're welcome*."
+        },
+        {
+          "match": "Of nothing",
+          "message": "Pas encore : c’est la traduction mot à mot de « de rien », qui n’a pas de sens en anglais. Dites *You're welcome*."
+        },
+        {
+          "match": "Your welcome",
+          "message": "Presque : ça se prononce pareil, mais s’écrit *You're* (= *you are*) : *You're welcome*."
+        },
+        {
+          "match": "For nothing",
+          "message": "Pas encore : *for nothing* veut dire « pour rien, gratuitement ». Dites *You're welcome*."
+        }
+      ]
+    },
+    {
+      "id": "an-lettres-et-salutations-je-vais-bien",
+      "type": "text",
+      "lang": "en",
+      "prompt": "On vous demande *How are you?* Répondez : **Je vais bien, merci.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En anglais, on ne « va » pas bien : on « est » bien.",
+        "Commencez par *I'm fine…*"
+      ],
+      "solution": "***I'm fine, thanks.*** On dit aussi *I'm fine, thank you*, *I'm good, thanks* (très courant en Amérique du Nord), *I'm well, thanks*, *Very well, thank you* ou simplement *Fine, thanks*. Le verbe *go* ne s’emploie pas ici : « je vais bien » se dit avec *be*.",
+      "answers": [
+        "I'm fine, thanks",
+        "I'm fine thanks",
+        "I'm fine, thank you",
+        "I'm fine thank you",
+        "I am fine, thanks",
+        "I am fine thanks",
+        "I am fine, thank you",
+        "I am fine thank you",
+        "Fine, thanks",
+        "Fine thanks",
+        "Fine, thank you",
+        "Fine thank you",
+        "I'm good, thanks",
+        "I'm good thanks",
+        "I'm good, thank you",
+        "I'm good thank you",
+        "I'm well, thanks",
+        "I'm well thanks",
+        "I'm well, thank you",
+        "I'm well thank you",
+        "I am well, thank you",
+        "I am well thank you",
+        "Very well, thank you",
+        "Very well thank you",
+        "Very well, thanks",
+        "Very well thanks",
+        "Good, thanks",
+        "Good thanks",
+        "I'm doing well, thanks",
+        "I'm doing well thanks",
+        "I'm doing well, thank you",
+        "I'm doing well thank you",
+        "I'm very well, thank you",
+        "I'm very well thank you"
+      ],
+      "feedback": [
+        {
+          "match": "I go well, thanks",
+          "message": "Pas encore : c’est le calque de « je vais bien ». En anglais, on emploie *be* : *I'm fine, thanks*."
+        },
+        {
+          "match": "I go well thanks",
+          "message": "Pas encore : c’est le calque de « je vais bien ». En anglais, on emploie *be* : *I'm fine, thanks*."
+        },
+        {
+          "match": "I go fine, thanks",
+          "message": "Pas encore : « aller bien » se dit avec *be* : *I'm fine, thanks*."
+        },
+        {
+          "match": "I'm fine, merci",
+          "message": "Presque : il ne reste qu’à dire « merci » en anglais : *thanks* ou *thank you*."
+        }
+      ]
+    },
+    {
+      "id": "an-lettres-et-salutations-titre",
+      "type": "choice",
+      "prompt": "Votre nouvelle responsable s’appelle **Helen Clarke**. Vous ne savez pas si elle est mariée. Comment la saluez-vous poliment, le premier matin ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Un titre se place devant le nom de famille, pas devant le prénom.",
+        "Un des titres ne dit rien de l’état civil."
+      ],
+      "solution": "***Good morning, Ms Clarke.*** *Ms* /mɪz/ convient à toute femme, mariée ou non, et c’est le titre le plus sûr au travail. Un titre accompagne toujours le **nom de famille** : *Mrs Helen* ne se dit pas. Elle vous dira peut-être ensuite *Please, call me Helen*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Good morning, Ms Clarke.*",
+          "correct": true,
+          "feedback": "Bravo : *Ms* + nom de famille, poli et sûr."
+        },
+        {
+          "id": "b",
+          "label": "*Good morning, Mrs Helen.*",
+          "correct": false,
+          "feedback": "Pas encore : un titre se met devant le nom de famille, jamais devant le prénom seul. Et *Mrs* suppose qu’elle est mariée."
+        },
+        {
+          "id": "c",
+          "label": "*Good morning, Madam Clarke.*",
+          "correct": false,
+          "feedback": "Pas encore : *Madam* ne se place pas devant un nom. Avec le nom, on dit *Ms Clarke*."
+        },
+        {
+          "id": "d",
+          "label": "*Good night, Ms Clarke.*",
+          "correct": false,
+          "feedback": "Pas encore : le titre est bon, mais *Good night* sert à prendre congé le soir. Le matin, c’est *Good morning*."
+        }
+      ]
+    },
+    {
+      "id": "an-lettres-et-salutations-depart",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Cochez **toutes** les expressions qu’on peut dire **en partant**.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Il y en a trois.",
+        "En français, « salut » sert dans les deux sens ; en anglais, *Hi* et *Bye* se partagent le travail."
+      ],
+      "solution": "On peut dire en partant ***Bye!***, ***See you later!*** et ***Good night!*** (le soir). *Hi* et *Good evening* servent seulement à saluer en arrivant.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Bye!*",
+          "correct": true,
+          "feedback": "Oui : *Bye*, c’est le « salut » du départ."
+        },
+        {
+          "id": "b",
+          "label": "*Hi!*",
+          "correct": false,
+          "feedback": "Pas celle-ci : *Hi* est le « salut » de l’arrivée seulement."
+        },
+        {
+          "id": "c",
+          "label": "*See you later!*",
+          "correct": true,
+          "feedback": "Oui : « à plus tard », « à tantôt »."
+        },
+        {
+          "id": "d",
+          "label": "*Good evening!*",
+          "correct": false,
+          "feedback": "Pas celle-ci : *Good evening* salue à l’arrivée, le soir."
+        },
+        {
+          "id": "e",
+          "label": "*Good night!*",
+          "correct": true,
+          "feedback": "Oui : le soir, en partant ou avant d’aller dormir."
+        }
+      ]
+    },
+    {
+      "id": "an-lettres-et-salutations-dot",
+      "type": "choice",
+      "prompt": "Vous dictez l’adresse e-mail `kofi.mensah@example.com`. Comment dites-vous le **point** entre *kofi* et *mensah* ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "C’est le même mot que dans *example … com*.",
+        "Le point de fin de phrase a un autre nom : *full stop* au Royaume-Uni, *period* aux États-Unis."
+      ],
+      "solution": "***dot*** : *kofi dot mensah at example dot com*. Dans une adresse e-mail ou un site web, le point se dit toujours *dot*, et @ se dit *at*. *Full stop* (Royaume-Uni) et *period* (États-Unis) désignent le point qui termine une phrase.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*point*",
+          "correct": false,
+          "feedback": "Pas encore : *point* sert aux nombres décimaux (*3.5*, *three point five*), pas aux adresses."
+        },
+        {
+          "id": "b",
+          "label": "*dot*",
+          "correct": true,
+          "feedback": "C’est ça : *kofi dot mensah at example dot com*."
+        },
+        {
+          "id": "c",
+          "label": "*full stop*",
+          "correct": false,
+          "feedback": "Pas encore : *full stop* est le point à la fin d’une phrase, en anglais britannique."
+        },
+        {
+          "id": "d",
+          "label": "*at*",
+          "correct": false,
+          "feedback": "Pas encore : *at* désigne le signe @, l’arobase."
+        }
+      ]
+    }
+  ]
+}

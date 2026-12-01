@@ -72,14 +72,19 @@ describe("the locales", () => {
   it("publishes every course in a locale the site is served in", () => {
     for (const c of courses.getCourses()) expect(LINGUA_LOCALES, c.path).toContain(c.course.locale);
   });
-  it("lists the planned pairs taught in the new locales as coming", () => {
+  it("lists the planned pairs taught in the new locales as coming until their course exists", () => {
     const all = courses.getCourses();
     for (const via of NEW) {
       const planned = PAIRS.filter((p) => p.via.includes(via));
       expect(planned.length, via).toBeGreaterThan(0);
-      // No course is taught in these yet, so every pair through them shows as pending on every front page.
-      for (const p of planned) expect(courseFor(all, p.learn, via), `${p.learn} via ${via}`).toBeUndefined();
+      // A pair through these shows as pending on every front page until its course exists, and that course is published in this locale only.
+      for (const p of planned) {
+        const course = courseFor(all, p.learn, via);
+        if (course) expect(href("en", course.path), `${p.learn} via ${via}`).toBe(`/${via}/${course.path}/`);
+      }
     }
+    // The first course taught in one of them: English, taught in French.
+    expect(courseFor(all, "en", "fr")?.path).toBe("anglais");
     expect(PAIRS.filter((p) => p.via.includes("fr")).map((p) => p.learn)).toEqual(["en", "ar"]);
     expect(PAIRS.filter((p) => p.via.includes("pt")).map((p) => p.learn)).toEqual(["en", "es"]);
   });

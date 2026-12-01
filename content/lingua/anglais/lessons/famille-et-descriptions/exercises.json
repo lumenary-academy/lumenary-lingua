@@ -1,0 +1,473 @@
+{
+  "lesson": "famille-et-descriptions",
+  "exercises": [
+    {
+      "id": "an-famille-et-descriptions-uncle",
+      "type": "choice",
+      "prompt": "Le frère de votre mère est votre…",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "En français : votre oncle.",
+        "Sa femme serait votre *aunt*."
+      ],
+      "solution": "***uncle*** (oncle). Ses enfants sont vos *cousins* ; vous êtes son *nephew* (neveu) ou sa *niece* (nièce).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*uncle*",
+          "correct": true,
+          "feedback": "Exactement ! *Uncle* = oncle."
+        },
+        {
+          "id": "b",
+          "label": "*cousin*",
+          "correct": false,
+          "feedback": "Pas encore : votre *cousin* est l’enfant de votre oncle ou de votre tante."
+        },
+        {
+          "id": "c",
+          "label": "*nephew*",
+          "correct": false,
+          "feedback": "Pas encore : *nephew* = neveu, le fils de votre frère ou de votre sœur."
+        },
+        {
+          "id": "d",
+          "label": "*grandfather*",
+          "correct": false,
+          "feedback": "Pas encore : *grandfather* = grand-père, le père de votre mère ou de votre père."
+        }
+      ]
+    },
+    {
+      "id": "an-famille-et-descriptions-his-mother",
+      "type": "choice",
+      "prompt": "Traduisez : **Paul et sa mère**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "En anglais, ce n’est pas la mère qui décide du possessif, c’est le possesseur.",
+        "À qui est la mère ? À Paul, un homme."
+      ],
+      "solution": "***Paul and his mother.*** La mère est à Paul, un homme : *his*. En français, « sa » s’accorde avec « mère » ; en anglais, *his* ou *her* dépendent de celui ou celle qui possède.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Paul and her mother*",
+          "correct": false,
+          "feedback": "Pas encore : *her* suivrait une femme possesseur. Ici, c’est Paul : *his mother*."
+        },
+        {
+          "id": "b",
+          "label": "*Paul and his mother*",
+          "correct": true,
+          "feedback": "Bravo : le possesseur est un homme, donc *his*."
+        },
+        {
+          "id": "c",
+          "label": "*Paul and its mother*",
+          "correct": false,
+          "feedback": "Pas encore : *its* est pour une chose ou un animal. Pour Paul : *his*."
+        }
+      ]
+    },
+    {
+      "id": "an-famille-et-descriptions-her-father",
+      "type": "choice",
+      "prompt": "Traduisez : **Marie et son père**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "« Son » est masculin en français, mais regardez le possesseur.",
+        "À qui est le père ? À Marie, une femme."
+      ],
+      "solution": "***Marie and her father.*** Le père est à Marie, une femme : *her*. Le français dit « son père » parce que « père » est masculin ; l’anglais regarde qui possède.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Marie and his father*",
+          "correct": false,
+          "feedback": "Pas encore : c’est le piège de « son père ». Le possesseur est Marie, une femme : *her father*."
+        },
+        {
+          "id": "b",
+          "label": "*Marie and her father*",
+          "correct": true,
+          "feedback": "Exactement ! Marie possède, donc *her*."
+        },
+        {
+          "id": "c",
+          "label": "*Marie and their father*",
+          "correct": false,
+          "feedback": "Pas encore : *their* veut dire « leur », pour plusieurs possesseurs."
+        }
+      ]
+    },
+    {
+      "id": "an-famille-et-descriptions-their",
+      "type": "choice",
+      "prompt": "Complétez : *The children are in the garden with ___ dog.* (Les enfants sont dans le jardin avec leur chien.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Il y a plusieurs possesseurs.",
+        "C’est le possessif de *they*."
+      ],
+      "solution": "***their*** : *with their dog*. *Their* correspond à « leur » et à « leurs », sans jamais prendre de *-s*. Attention à l’orthographe : *their* (leur), *there* (là) et *they're* (ils sont) se prononcent pareil.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*their*",
+          "correct": true,
+          "feedback": "C’est ça : *their*, le possessif de *they*."
+        },
+        {
+          "id": "b",
+          "label": "*theirs*",
+          "correct": false,
+          "feedback": "Pas encore : *theirs* veut dire « le leur » et s’emploie seul. Devant un nom : *their dog*."
+        },
+        {
+          "id": "c",
+          "label": "*there*",
+          "correct": false,
+          "feedback": "Presque : ça se prononce pareil, mais *there* veut dire « là ». Le possessif s’écrit *their*."
+        },
+        {
+          "id": "d",
+          "label": "*his*",
+          "correct": false,
+          "feedback": "Pas encore : *his* renvoie à un seul possesseur, un homme. Ici, ce sont les enfants : *their*."
+        }
+      ]
+    },
+    {
+      "id": "an-famille-et-descriptions-voiture-de-marie",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez avec *'s* : **la voiture de Marie**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Pour une personne, le possesseur vient en premier.",
+        "Marie + *'s* + *car*."
+      ],
+      "solution": "***Marie's car.*** L’anglais place le possesseur d’abord, avec *'s*, puis la chose possédée. *The car of Marie* se comprend, mais sonne très lourd.",
+      "answers": [
+        "Marie's car"
+      ],
+      "feedback": [
+        {
+          "match": "the car of Marie",
+          "message": "Presque : on vous comprendrait, mais pour une personne, l’anglais dit *Marie's car*."
+        },
+        {
+          "match": "Maries car",
+          "message": "Presque : il manque l’apostrophe : *Marie's car*."
+        },
+        {
+          "match": "the Marie's car",
+          "message": "Presque : pas d’article devant *Marie's* : *Marie's car*."
+        },
+        {
+          "match": "Marie car",
+          "message": "Presque : il manque *'s* : *Marie's car*."
+        }
+      ]
+    },
+    {
+      "id": "an-famille-et-descriptions-parents-house",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez : **la maison de mes parents**.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Parents* est un pluriel qui finit déjà par *-s*.",
+        "Après un pluriel en *-s*, on n’ajoute que l’apostrophe."
+      ],
+      "solution": "***my parents' house.*** Les possesseurs (*my parents*) viennent d’abord. Comme *parents* finit déjà par *-s*, on n’ajoute que l’apostrophe : *parents'*. Avec *parent's*, on parlerait d’un seul parent.",
+      "answers": [
+        "my parents' house",
+        "my parents' home"
+      ],
+      "feedback": [
+        {
+          "match": "my parent's house",
+          "message": "Presque : *parent's* renvoie à un seul parent. Pour les deux, l’apostrophe va après le *-s* : *my parents' house*."
+        },
+        {
+          "match": "my parents house",
+          "message": "Presque : il manque l’apostrophe après *parents* : *my parents' house*."
+        },
+        {
+          "match": "the house of my parents",
+          "message": "Presque : on vous comprendrait, mais l’anglais préfère *my parents' house*."
+        },
+        {
+          "match": "my parents's house",
+          "message": "Presque : après un pluriel en *-s*, on ajoute seulement l’apostrophe : *my parents' house*."
+        }
+      ]
+    },
+    {
+      "id": "an-famille-et-descriptions-red-car",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez : **une voiture rouge**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "« Rouge » se dit *red*, « voiture » *car*.",
+        "En anglais, l’adjectif se place avant le nom."
+      ],
+      "solution": "***a red car.*** L’adjectif anglais se place avant le nom : *a red car*, alors que le français dit « une voiture rouge ».",
+      "answers": [
+        "a red car"
+      ],
+      "feedback": [
+        {
+          "match": "a car red",
+          "message": "Presque : en anglais, l’adjectif va avant le nom : *a red car*."
+        },
+        {
+          "match": "an red car",
+          "message": "Presque : *red* commence par un son de consonne, donc *a* : *a red car*."
+        }
+      ]
+    },
+    {
+      "id": "an-famille-et-descriptions-chats-noirs",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez : **deux chats noirs**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’adjectif se place avant le nom.",
+        "Seul le nom prend le *-s* du pluriel ; l’adjectif ne change jamais."
+      ],
+      "solution": "***two black cats.*** L’adjectif *black* va avant le nom et ne prend jamais de *-s* : seul *cats* est au pluriel.",
+      "answers": [
+        "two black cats",
+        "2 black cats"
+      ],
+      "feedback": [
+        {
+          "match": "two blacks cats",
+          "message": "Presque : l’adjectif ne s’accorde jamais : *two black cats*."
+        },
+        {
+          "match": "two cats black",
+          "message": "Presque : l’adjectif va avant le nom : *two black cats*."
+        },
+        {
+          "match": "two cats blacks",
+          "message": "Pas encore : l’adjectif va avant le nom et reste invariable : *two black cats*."
+        },
+        {
+          "match": "two black cat",
+          "message": "Presque : le nom, lui, prend le *-s* du pluriel : *two black cats*."
+        }
+      ]
+    },
+    {
+      "id": "an-famille-et-descriptions-long-hair",
+      "type": "choice",
+      "prompt": "Comment dit-on **Elle a les cheveux longs.** ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En anglais, *hair* ne se compte pas : il reste au singulier.",
+        "Et pas d’article devant les cheveux ou les yeux."
+      ],
+      "solution": "***She has long hair.*** (ou *She's got long hair*). L’anglais met l’adjectif devant *hair*, sans article, et *hair* reste au singulier : la chevelure ne se compte pas. *Hairs* désigne quelques cheveux isolés.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*She has long hair.*",
+          "correct": true,
+          "feedback": "Bravo : sans article, et *hair* au singulier."
+        },
+        {
+          "id": "b",
+          "label": "*She has long hairs.*",
+          "correct": false,
+          "feedback": "Pas encore : *hairs* désigne quelques cheveux isolés. La chevelure, c’est *hair*, au singulier."
+        },
+        {
+          "id": "c",
+          "label": "*She has the hair long.*",
+          "correct": false,
+          "feedback": "Pas encore : c’est l’ordre français. En anglais, pas d’article, et l’adjectif avant le nom : *long hair*."
+        },
+        {
+          "id": "d",
+          "label": "*She is long hair.*",
+          "correct": false,
+          "feedback": "Pas encore : pour décrire les cheveux, on emploie *have* : *She has long hair*."
+        }
+      ]
+    },
+    {
+      "id": "an-famille-et-descriptions-deux-soeurs",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez : **J’ai deux sœurs.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Vous pouvez employer *have* ou *have got*.",
+        "N’oubliez pas le *-s* du pluriel."
+      ],
+      "solution": "***I have two sisters.*** On dit aussi *I've got two sisters* (surtout au Royaume-Uni) ou *I have got two sisters*. Le *-s* de *sisters* s’écrit et se prononce.",
+      "answers": [
+        "I have two sisters",
+        "I've got two sisters",
+        "I have got two sisters",
+        "I have 2 sisters",
+        "I've got 2 sisters",
+        "I have got 2 sisters"
+      ],
+      "feedback": [
+        {
+          "match": "I have two sister",
+          "message": "Presque : il manque le *-s* du pluriel : *two sisters*."
+        },
+        {
+          "match": "I've got two sister",
+          "message": "Presque : il manque le *-s* du pluriel : *two sisters*."
+        },
+        {
+          "match": "I got two sisters",
+          "message": "Presque : en anglais soigné, on garde *have* : *I've got two sisters* ou *I have two sisters*."
+        },
+        {
+          "match": "I have two brothers",
+          "message": "Pas encore : *brothers*, ce sont des frères. Des sœurs : *sisters*."
+        }
+      ]
+    },
+    {
+      "id": "an-famille-et-descriptions-children",
+      "type": "choice",
+      "prompt": "Quel est le pluriel de *child* (enfant) ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "C’est un pluriel irrégulier, comme *man*, *men*.",
+        "Il finit par *-ren*."
+      ],
+      "solution": "***children.*** C’est l’un des pluriels irréguliers les plus fréquents, avec *men*, *women*, *people*, *feet* et *teeth*. Il ne prend pas de *-s* en plus : *childrens* n’existe pas (sauf dans le possessif *children's*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*childs*",
+          "correct": false,
+          "feedback": "Pas encore : *child* a un pluriel irrégulier : *children*."
+        },
+        {
+          "id": "b",
+          "label": "*children*",
+          "correct": true,
+          "feedback": "Exactement ! *One child, two children*."
+        },
+        {
+          "id": "c",
+          "label": "*childrens*",
+          "correct": false,
+          "feedback": "Presque : *children* est déjà un pluriel ; on n’ajoute pas de *-s*."
+        },
+        {
+          "id": "d",
+          "label": "*childes*",
+          "correct": false,
+          "feedback": "Pas encore : le pluriel de *child* est irrégulier : *children*."
+        }
+      ]
+    },
+    {
+      "id": "an-famille-et-descriptions-have-got",
+      "type": "choice",
+      "prompt": "On vous demande : *Have you got a car?* Vous en avez une. Quelle est la réponse courte ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "La réponse courte reprend l’auxiliaire de la question.",
+        "Ici, la question commence par *Have*."
+      ],
+      "solution": "***Yes, I have.*** Avec *have got*, la réponse courte reprend *have* : *Yes, I have* ou *No, I haven't*. Si la question était *Do you have a car?*, on répondrait *Yes, I do*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Yes, I have.*",
+          "correct": true,
+          "feedback": "Bravo : la question commence par *Have*, la réponse reprend *have*."
+        },
+        {
+          "id": "b",
+          "label": "*Yes, I've got.*",
+          "correct": false,
+          "feedback": "Pas encore : dans une réponse courte, on ne garde ni la contraction ni *got* : *Yes, I have*."
+        },
+        {
+          "id": "c",
+          "label": "*Yes, I do.*",
+          "correct": false,
+          "feedback": "Presque : *Yes, I do* répond à *Do you have a car?* Ici, la question emploie *have got* : *Yes, I have*."
+        },
+        {
+          "id": "d",
+          "label": "*Yes, I am.*",
+          "correct": false,
+          "feedback": "Pas encore : *am* répondrait à une question avec *be*, comme *Are you a student?*"
+        }
+      ]
+    },
+    {
+      "id": "an-famille-et-descriptions-people",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez : **Les gens sont sympathiques ici.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "« Les gens » se dit *people*, sans article quand on parle des gens en général. Et c’est un pluriel.",
+        "« Sympathique » se dit *friendly* ou *nice*."
+      ],
+      "solution": "***People are friendly here.*** On dit aussi *People here are friendly*, ou *nice* à la place de *friendly*. *People* est un pluriel : *are*, jamais *is*. Attention : *sympathetic* veut dire « compatissant », pas « sympathique ».",
+      "answers": [
+        "People are friendly here",
+        "People here are friendly",
+        "People are nice here",
+        "People here are nice",
+        "The people are friendly here",
+        "The people here are friendly",
+        "The people are nice here",
+        "The people here are nice",
+        "People are very friendly here",
+        "People here are very friendly",
+        "People are kind here",
+        "People here are kind"
+      ],
+      "feedback": [
+        {
+          "match": "People is friendly here",
+          "message": "Presque : *people* est un pluriel : *People are friendly here*."
+        },
+        {
+          "match": "The people is friendly here",
+          "message": "Presque : *people* est un pluriel : *People are friendly here*."
+        },
+        {
+          "match": "People are sympathetic here",
+          "message": "Presque : *sympathetic* veut dire « compatissant ». « Sympathique » se dit *friendly* ou *nice*."
+        },
+        {
+          "match": "People are sympathic here",
+          "message": "Presque : « sympathique » se dit *friendly* ou *nice* : *People are friendly here*."
+        }
+      ]
+    }
+  ]
+}
