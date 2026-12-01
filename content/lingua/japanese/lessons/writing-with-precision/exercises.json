@@ -1,0 +1,254 @@
+{
+  "lesson": "writing-with-precision",
+  "exercises": [
+    {
+      "id": "ja-precise-hakimono",
+      "type": "choice",
+      "prompt": "At the entrance of a temple, a sign in kana reads ここではきものをぬぐ. Where should the 読点 go to give the meaning the temple intends?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "What do visitors take off at a temple entrance?",
+        "はきもの is footwear; きもの is a kimono."
+      ],
+      "options": [
+        { "id": "a", "label": "ここで、はきものをぬぐ", "correct": true, "feedback": "Yes: \"Take off your footwear here.\" In kanji: ここで履物を脱ぐ." },
+        { "id": "b", "label": "ここでは、きものをぬぐ", "correct": false, "feedback": "Not yet: this reads \"Here, take off your kimono\", which is not what the temple means." },
+        { "id": "c", "label": "ここではき、ものをぬぐ", "correct": false, "feedback": "Not yet: this splits the words in a way that makes no sense." }
+      ],
+      "solution": "**ここで、はきものをぬぐ.** The comma shows where one word ends and the next begins. Written with kanji, ここで履物を脱ぐ, the ambiguity disappears, which is one reason why kanji help the reader."
+    },
+    {
+      "id": "ja-precise-crying",
+      "type": "choice",
+      "prompt": "In 私は泣きながら、走る妹を追いかけた。 who was crying?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The comma cuts the link between 泣きながら and what follows.",
+        "So 泣きながら goes with the main verb, 追いかけた."
+      ],
+      "options": [
+        { "id": "a", "label": "The writer (私)", "correct": true, "feedback": "Yes: the comma after 泣きながら attaches it to 追いかけた: I was crying as I ran after my sister." },
+        { "id": "b", "label": "The sister (妹)", "correct": false, "feedback": "Not yet: for that, the comma would go after 私は: 私は、泣きながら走る妹を追いかけた." },
+        { "id": "c", "label": "We cannot tell", "correct": false, "feedback": "Not yet: without any comma we could not, but this comma settles it." }
+      ],
+      "solution": "**The writer.** 私は泣きながら、走る妹を追いかけた: I was crying. 私は、泣きながら走る妹を追いかけた: the sister was crying. One 読点, placed with care, removes the ambiguity."
+    },
+    {
+      "id": "ja-precise-small-library",
+      "type": "choice",
+      "prompt": "You want to say clearly that the **library** is small (the town may be large). Which do you write?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Put the adjective right before the noun it describes.",
+        "小さな町の図書館 is ambiguous."
+      ],
+      "options": [
+        { "id": "a", "label": "小さな町の図書館", "correct": false, "feedback": "Not yet: this can mean the library of a small town." },
+        { "id": "b", "label": "町の小さな図書館", "correct": true, "feedback": "Yes: 小さな now stands right before 図書館." },
+        { "id": "c", "label": "小さな町にある図書館", "correct": false, "feedback": "Not yet: this clearly says that the town is small, the opposite of what you want." }
+      ],
+      "solution": "**町の小さな図書館.** Put the modifier you most want attached to the noun last, right before it. 小さな町にある図書館, with a verb, makes the other meaning exact."
+    },
+    {
+      "id": "ja-precise-nejire",
+      "type": "choice",
+      "prompt": "Which sentence has no ねじれ (no mismatch between topic and predicate)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Reduce each sentence to topic + predicate.",
+        "夢は … です needs a noun after it: what is the dream?"
+      ],
+      "options": [
+        { "id": "a", "label": "私の夢は、医者になりたいです。", "correct": false, "feedback": "Not yet: 夢は…なりたいです says \"my dream wants to become a doctor\". The dream is a thing: 〜ことです." },
+        { "id": "b", "label": "私の夢は、医者になることです。", "correct": true, "feedback": "Yes: 夢は…ことです. The topic and the predicate fit." },
+        { "id": "c", "label": "私の夢は、医者になります。", "correct": false, "feedback": "Not yet: \"my dream will become a doctor\". The predicate must say what the dream is." }
+      ],
+      "solution": "**私の夢は、医者になることです。** A noun topic such as 夢, 目的, 理由 or 特徴 needs a noun predicate: 〜ことだ, 〜ためだ, 〜点だ. Or rephrase: 私は医者になりたいです."
+    },
+    {
+      "id": "ja-precise-miryoku",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Fix the ねじれ by adding one word: この町の魅力は、海がきれいな＿＿だ。 Type the missing word in kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "魅力は … だ needs a noun at the end.",
+        "A nominaliser, or a word meaning \"point\" or \"aspect\"."
+      ],
+      "answers": [
+        "こと",
+        "事",
+        "ところ",
+        "所",
+        "点",
+        "てん"
+      ],
+      "feedback": [
+        { "match": "の", "message": "Almost: の cannot end a definition of this kind (AはBだ). Use こと, ところ or 点." }
+      ],
+      "solution": "**こと** (or ところ, 点): この町の魅力は、海がきれいなことだ。 The topic 魅力 is a noun, so the predicate must be one too. Or rephrase: この町は海がきれいなのが魅力だ。"
+    },
+    {
+      "id": "ja-precise-tearu",
+      "type": "choice",
+      "prompt": "Before a meeting, you tell your manager that the projector is set up and ready. Which sentence says it best?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You want: someone did it, on purpose, and it is now ready.",
+        "Transitive verb + 〜てある."
+      ],
+      "options": [
+        { "id": "a", "label": "プロジェクターは準備してあります。", "correct": true, "feedback": "Yes: 〜てある says the preparation was done and the result is in place." },
+        { "id": "b", "label": "プロジェクターを準備しています。", "correct": false, "feedback": "Not yet: this says someone is preparing it now, not that it is ready." },
+        { "id": "c", "label": "プロジェクターが準備されていきます。", "correct": false, "feedback": "Not yet: this says it will gradually be prepared, which is neither natural nor what you mean." }
+      ],
+      "solution": "**プロジェクターは準備してあります。** Transitive verb + 〜てある: done on purpose, result ready. Transitive + 〜ている: an action in progress. Intransitive + 〜ている: a plain state (電源が入っている)."
+    },
+    {
+      "id": "ja-precise-aketearu",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Someone has opened the window to air the room. Fill in the te-form: 窓が＿＿ある。 Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "〜てある needs a transitive verb.",
+        "開く (to open, intransitive) / 開ける (to open, transitive)."
+      ],
+      "answers": [
+        "開けて",
+        "あけて"
+      ],
+      "feedback": [
+        { "match": "開いて", "message": "Not yet: 開いてある is not Japanese, because 〜てある needs a transitive verb. 窓が開いている describes the state; 窓が開けてある says someone opened it on purpose." },
+        { "match": "あいて", "message": "Not yet: 開いてある is not Japanese, because 〜てある needs a transitive verb. 窓が開いている describes the state; 窓が開けてある says someone opened it on purpose." }
+      ],
+      "solution": "**開けて**: 窓が開けてある. The transitive 開ける with 〜てある says that someone opened the window and it stays open, for a purpose. 窓が開いている simply states that it is open."
+    },
+    {
+      "id": "ja-precise-no-kikoeru",
+      "type": "choice",
+      "prompt": "子どもたちが歌う＿＿が聞こえた。 Which nominaliser fits?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The verb is one of perception: 聞こえる.",
+        "Concrete events you see or hear take one of the two."
+      ],
+      "options": [
+        { "id": "a", "label": "の", "correct": true, "feedback": "Yes: with verbs of perception (見る, 聞く, 聞こえる, 感じる), only の works." },
+        { "id": "b", "label": "こと", "correct": false, "feedback": "Not yet: こと is abstract, a fact or an idea. You hear the singing itself: の." }
+      ],
+      "solution": "**の**: 子どもたちが歌うのが聞こえた。 の is concrete and immediate, an event you perceive; こと is abstract. With 見る, 聞く, 聞こえる, 感じる, 待つ, 手伝う and 止める, use の."
+    },
+    {
+      "id": "ja-precise-shumi",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Fill in the nominaliser: 私の趣味は、写真を撮る＿＿です。 Type kana or kanji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "This is a definition: A は B です.",
+        "Only one of こと and の can stand here."
+      ],
+      "answers": [
+        "こと",
+        "事"
+      ],
+      "feedback": [
+        { "match": "の", "message": "Not yet: in A は B です definitions, the nominaliser must be こと: 趣味は写真を撮ることです." }
+      ],
+      "solution": "**こと**: 私の趣味は、写真を撮ることです。 In definitions of the form AはBです, only こと works. の, in turn, is needed in the cleft: 私が好きなのは、写真を撮ることです."
+    },
+    {
+      "id": "ja-precise-ni-kansuru",
+      "type": "choice",
+      "prompt": "Which phrase correctly links 環境 to the noun 調査 in a report title, meaning *a survey on the environment*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Before a noun, the form ends in 〜る or 〜の.",
+        "に対する means \"towards\" or \"against\"."
+      ],
+      "options": [
+        { "id": "a", "label": "環境に関する調査", "correct": true, "feedback": "Yes: に関する is the noun-modifying form, and suits a formal title. 環境についての調査 is also correct." },
+        { "id": "b", "label": "環境に関して調査", "correct": false, "feedback": "Not yet: に関して links to a verb (環境に関して調査した). Before a noun, use に関する." },
+        { "id": "c", "label": "環境に対する調査", "correct": false, "feedback": "Not yet: に対する means directed at or against. A survey \"against\" the environment is not what you mean." }
+      ],
+      "solution": "**環境に関する調査.** について → についての, に関して → に関する before a noun. に対して is different: a target (質問に対して答える) or a contrast (兄が外向的なのに対して、弟は物静かだ)."
+    },
+    {
+      "id": "ja-precise-zenin",
+      "type": "choice",
+      "prompt": "Some members came to the meeting and some did not. Which sentence says this?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Contrastive は narrows the denial.",
+        "\"Not all\" versus \"none\"."
+      ],
+      "options": [
+        { "id": "a", "label": "全員が来なかった。", "correct": false, "feedback": "Not yet: this means that no one came." },
+        { "id": "b", "label": "全員は来なかった。", "correct": true, "feedback": "Yes: the contrastive は limits the denial to \"all\": not everyone came." },
+        { "id": "c", "label": "全員来なかった。", "correct": false, "feedback": "Not yet: without は, the usual reading is again that no one came." }
+      ],
+      "solution": "**全員は来なかった。** \"Not everyone came.\" 全員が来なかった means \"no one came\". The same holds for 全部は分からない (I don't understand all of it) and 全部分からない (I understand none of it)."
+    },
+    {
+      "id": "ja-precise-tanaka-photo",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "田中さんの写真 is vague. Rewrite it with a verb so that it can only mean *the photo that Tanaka took*. Type kana or kanji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Replace の with a relative clause: subject + が + verb.",
+        "To take a photo: 写真を撮る; in the past, 撮った."
+      ],
+      "answers": [
+        "田中さんが撮った写真",
+        "たなかさんがとったしゃしん",
+        "田中さんが撮ったしゃしん",
+        "田中さんがとった写真",
+        "田中さんがとったしゃしん",
+        "たなかさんが撮った写真",
+        "たなかさんが撮ったしゃしん",
+        "たなかさんがとった写真",
+        "田中さんの撮った写真",
+        "たなかさんのとったしゃしん",
+        "田中さんの撮ったしゃしん",
+        "田中さんのとった写真",
+        "田中さんのとったしゃしん",
+        "たなかさんの撮った写真",
+        "たなかさんの撮ったしゃしん",
+        "たなかさんのとった写真"
+      ],
+      "feedback": [
+        { "match": "田中さんが写っている写真", "message": "Almost: this is a photo of Tanaka, with her in it. The photo she took is 田中さんが撮った写真." },
+        { "match": "たなかさんがうつっているしゃしん", "message": "Almost: this is a photo of Tanaka, with her in it. The photo she took is 田中さんが撮った写真." },
+        { "match": "田中さんが写っているしゃしん", "message": "Almost: this is a photo of Tanaka, with her in it. The photo she took is 田中さんが撮った写真." },
+        { "match": "田中さんがうつっている写真", "message": "Almost: this is a photo of Tanaka, with her in it. The photo she took is 田中さんが撮った写真." },
+        { "match": "田中さんがうつっているしゃしん", "message": "Almost: this is a photo of Tanaka, with her in it. The photo she took is 田中さんが撮った写真." },
+        { "match": "たなかさんが写っている写真", "message": "Almost: this is a photo of Tanaka, with her in it. The photo she took is 田中さんが撮った写真." },
+        { "match": "たなかさんが写っているしゃしん", "message": "Almost: this is a photo of Tanaka, with her in it. The photo she took is 田中さんが撮った写真." },
+        { "match": "たなかさんがうつっている写真", "message": "Almost: this is a photo of Tanaka, with her in it. The photo she took is 田中さんが撮った写真." },
+        { "match": "田中さんが持っている写真", "message": "Almost: this is a photo Tanaka has. The photo she took is 田中さんが撮った写真." },
+        { "match": "たなかさんがもっているしゃしん", "message": "Almost: this is a photo Tanaka has. The photo she took is 田中さんが撮った写真." },
+        { "match": "田中さんが持っているしゃしん", "message": "Almost: this is a photo Tanaka has. The photo she took is 田中さんが撮った写真." },
+        { "match": "田中さんがもっている写真", "message": "Almost: this is a photo Tanaka has. The photo she took is 田中さんが撮った写真." },
+        { "match": "田中さんがもっているしゃしん", "message": "Almost: this is a photo Tanaka has. The photo she took is 田中さんが撮った写真." },
+        { "match": "たなかさんが持っている写真", "message": "Almost: this is a photo Tanaka has. The photo she took is 田中さんが撮った写真." },
+        { "match": "たなかさんが持っているしゃしん", "message": "Almost: this is a photo Tanaka has. The photo she took is 田中さんが撮った写真." },
+        { "match": "たなかさんがもっている写真", "message": "Almost: this is a photo Tanaka has. The photo she took is 田中さんが撮った写真." }
+      ],
+      "solution": "**田中さんが撮った写真.** In a relative clause, が may become の (田中さんの撮った写真), and that is also correct. The other meanings: 田中さんが写っている写真 (a photo of her), 田中さんが持っている写真 (one she has)."
+    }
+  ]
+}

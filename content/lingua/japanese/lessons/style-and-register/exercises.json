@@ -1,0 +1,305 @@
+{
+  "lesson": "style-and-register",
+  "exercises": [
+    {
+      "id": "ja-style-wago",
+      "type": "choice",
+      "prompt": "Which of these is a 和語 (わご), a native Japanese word?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "漢語 are usually read with on'yomi, two kanji read the Chinese way; 外来語 are in katakana.",
+        "Look for a word with a kun'yomi and okurigana."
+      ],
+      "options": [
+        { "id": "a", "label": "決まり", "correct": true, "feedback": "Yes: 決まり (きまり) is native Japanese, a noun from the verb 決まる." },
+        { "id": "b", "label": "規則", "correct": false, "feedback": "Not yet: 規則 (きそく) is a 漢語, two kanji read the Chinese way." },
+        { "id": "c", "label": "ルール", "correct": false, "feedback": "Not yet: ルール is a 外来語, from English *rule*." },
+        { "id": "d", "label": "規定", "correct": false, "feedback": "Not yet: 規定 (きてい) is a 漢語." }
+      ],
+      "solution": "**決まり** is the 和語. 規則 and 規定 are 漢語, and ルール is a 外来語. The three layers overlap in meaning but not in use: 決まり for the agreed way things are done, 規則 for written regulations, ルール for the rules of a game or of manners."
+    },
+    {
+      "id": "ja-style-booking",
+      "type": "choice",
+      "prompt": "Which sentence sounds **odd** to a native speaker?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "中止 is for an event that was going to be held.",
+        "Is a hotel booking an event?"
+      ],
+      "options": [
+        { "id": "a", "label": "ホテルの予約をキャンセルした。", "correct": false, "feedback": "Not yet: this is natural. キャンセル is the normal word for a booking or an order." },
+        { "id": "b", "label": "ホテルの予約を中止した。", "correct": true, "feedback": "Yes: a booking is not an event that is held, so 中止 does not fit. Say キャンセルした, or in formal writing 取り消した." },
+        { "id": "c", "label": "台風のため、花火大会は中止となった。", "correct": false, "feedback": "Not yet: this is natural. A fireworks display is an event, and 中止となった is the written way to say it was called off." },
+        { "id": "d", "label": "ホテルの予約を取り消した。", "correct": false, "feedback": "Not yet: this is natural, a little more formal than キャンセルした." }
+      ],
+      "solution": "**ホテルの予約を中止した** is the odd one. 中止 calls off an event (a match, a festival, a meeting); a booking is cancelled with キャンセルする or, more formally, 取り消す. Words from the three layers overlap without being interchangeable."
+    },
+    {
+      "id": "ja-style-shikashi",
+      "type": "choice",
+      "prompt": "You are turning a spoken passage into a written report. What replaces でも at the start of a sentence?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You want a written connective meaning \"but\".",
+        "It is also the usual \"however\" of essays."
+      ],
+      "options": [
+        { "id": "a", "label": "しかし", "correct": true, "feedback": "Yes: しかし (or だが) is the written \"but, however\"." },
+        { "id": "b", "label": "だけど", "correct": false, "feedback": "Not yet: だけど is as spoken as でも." },
+        { "id": "c", "label": "したがって", "correct": false, "feedback": "Not yet: したがって means \"therefore\", the written form of だから." },
+        { "id": "d", "label": "けど", "correct": false, "feedback": "Not yet: けど is spoken, and it joins clauses rather than opening a sentence." }
+      ],
+      "solution": "**しかし.** The written pairs: でも → しかし, だが; だから → したがって, そのため; 〜けど → 〜が. In a report the spoken forms sound casual; in conversation the written ones sound stiff."
+    },
+    {
+      "id": "ja-style-teiru",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Rewrite 「雨が降ってる」 in written plain style (常体), undoing the contraction. Type kana or kanji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "〜てる is the spoken contraction of a longer form.",
+        "Put back the い of 〜ている."
+      ],
+      "answers": [
+        "雨が降っている",
+        "あめがふっている",
+        "雨がふっている",
+        "あめが降っている"
+      ],
+      "feedback": [
+        { "match": "雨が降っています", "message": "Almost: this is polite (です・ます体). The prompt asks for the plain style: 雨が降っている." },
+        { "match": "あめがふっています", "message": "Almost: this is polite (です・ます体). The prompt asks for the plain style: 雨が降っている." },
+        { "match": "雨がふっています", "message": "Almost: this is polite (です・ます体). The prompt asks for the plain style: 雨が降っている." },
+        { "match": "あめが降っています", "message": "Almost: this is polite (です・ます体). The prompt asks for the plain style: 雨が降っている." },
+        { "match": "雨が降ってる", "message": "Not yet: 〜てる is the spoken contraction. Write it out in full: 〜ている." },
+        { "match": "あめがふってる", "message": "Not yet: 〜てる is the spoken contraction. Write it out in full: 〜ている." },
+        { "match": "雨がふってる", "message": "Not yet: 〜てる is the spoken contraction. Write it out in full: 〜ている." },
+        { "match": "あめが降ってる", "message": "Not yet: 〜てる is the spoken contraction. Write it out in full: 〜ている." }
+      ],
+      "solution": "**雨が降っている.** In writing, contractions are undone: 〜てる → 〜ている, 〜ちゃう → 〜てしまう, 〜とく → 〜ておく, 〜なきゃ → 〜なければならない."
+    },
+    {
+      "id": "ja-style-therefore",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "In a report, which written connective replaces だから (\"so, therefore\") at the start of a sentence? Give one. Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Spoken だから has several written partners.",
+        "One of them is したが… ; another is そのため."
+      ],
+      "answers": [
+        "したがって",
+        "従って",
+        "そのため",
+        "その為",
+        "よって",
+        "それゆえ",
+        "それ故",
+        "ゆえに",
+        "故に"
+      ],
+      "feedback": [
+        { "match": "しかし", "message": "Not yet: しかし means \"but, however\". You want \"therefore\": したがって, そのため or よって." },
+        { "match": "だから", "message": "Not yet: だから is the spoken form. In a report write したがって, そのため or よって." },
+        { "match": "ですから", "message": "Almost: ですから is polite, fine in a speech, but still spoken. In a report write したがって, そのため or よって." }
+      ],
+      "solution": "**したがって** (従って), **そのため** or **よって**; それゆえ and ゆえに are more literary still. したがって is the safest choice in an essay or a report."
+    },
+    {
+      "id": "ja-style-ojosama",
+      "type": "choice",
+      "prompt": "In a novel, which line would a Japanese reader at once hear as a rich young lady (お嬢様)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look for わたくし and the endings 〜ですわ, 〜かしら.",
+        "One line has わし and じゃ: that is another stock voice."
+      ],
+      "options": [
+        { "id": "a", "label": "わしはもう帰るんじゃ。", "correct": false, "feedback": "Not yet: わし and じゃ are the stock voice of an old man or an old scholar." },
+        { "id": "b", "label": "まあ、それは素敵ですわね。わたくしも参りますわ。", "correct": true, "feedback": "Yes: まあ, わたくし and the rising 〜ですわ, 〜ますわ mark the stock お嬢様 voice." },
+        { "id": "c", "label": "拙者、これにて失礼いたす。", "correct": false, "feedback": "Not yet: 拙者 (せっしゃ) and 〜いたす are the samurai's voice." },
+        { "id": "d", "label": "よし、おれに任せとけ！", "correct": false, "feedback": "Not yet: おれ and a blunt command belong to the bold young hero." }
+      ],
+      "solution": "**まあ、それは素敵ですわね。わたくしも参りますわ。** This is 役割語, role language: a code readers recognise, not a description of how wealthy young women actually speak."
+    },
+    {
+      "id": "ja-style-washi",
+      "type": "choice",
+      "prompt": "Who actually says 「わしは知らんのじゃ」 (\"I don't know\") in everyday life?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Think of the difference between fiction and dialect.",
+        "じゃ for だ is regional."
+      ],
+      "options": [
+        { "id": "a", "label": "Only old professors in manga; nobody really speaks like that", "correct": false, "feedback": "Not yet: these forms are not invented. They are everyday speech in parts of Japan." },
+        { "id": "b", "label": "Most elderly men in Tokyo", "correct": false, "feedback": "Not yet: very few older people in Tokyo say わし or じゃ. That is the fictional stereotype." },
+        { "id": "c", "label": "People of all ages in parts of western Japan, such as Hiroshima, as well as old men in fiction", "correct": true, "feedback": "Yes: わし and じゃ are regional speech in western Japan, and fiction borrowed them as the voice of old age." }
+      ],
+      "solution": "**People in parts of western Japan, and old men in fiction.** Role language takes real forms (here, western Japanese わし, じゃ, 〜ん for 〜ない) and attaches them to a type of character. Treat it as a code of fiction, not as a picture of who says what."
+    },
+    {
+      "id": "ja-style-kansai-wa",
+      "type": "choice",
+      "prompt": "In Osaka, a young man says to his friends: 「ほな、先に帰るわ。」 (with a falling わ). What does the わ tell you?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The textbook \"feminine\" わ is rising.",
+        "Kansai speech uses a falling わ widely."
+      ],
+      "options": [
+        { "id": "a", "label": "He is imitating a woman's way of speaking", "correct": false, "feedback": "Not yet: a falling わ is not the textbook feminine わ, which rises." },
+        { "id": "b", "label": "Nothing about gender: a falling わ is ordinary in Kansai, for everyone", "correct": true, "feedback": "Yes: in Kansai, and in relaxed standard Japanese too, a falling わ simply states the speaker's intention or view." },
+        { "id": "c", "label": "He is angry with his friends", "correct": false, "feedback": "Not yet: nothing here is angry. ほな (\"right, then\") and わ make it a friendly goodbye." }
+      ],
+      "solution": "**Nothing about gender.** In Kansai the falling わ is ordinary for every speaker (帰るわ, 知らんわ), and in standard Japanese men also use it in relaxed speech (もう寝るわ). Only the rising わ of fiction and older Tokyo speech is marked as feminine."
+    },
+    {
+      "id": "ja-style-to-mirareru",
+      "type": "choice",
+      "prompt": "A fire was reported this morning. Which sentence suits a **news report** on the investigators' current view of the cause?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You want an outside, provisional judgment.",
+        "News uses one of these endings for estimates by police and experts."
+      ],
+      "options": [
+        { "id": "a", "label": "出火の原因は、電気配線の不具合とみられる。", "correct": true, "feedback": "Yes: 〜とみられる reports a provisional judgment by others, the standard news hedge." },
+        { "id": "b", "label": "出火の原因は、電気配線の不具合だと思う。", "correct": false, "feedback": "Not yet: と思う is the writer's personal opinion; a news report does not say what the reporter thinks." },
+        { "id": "c", "label": "出火の原因は、電気配線の不具合とされる。", "correct": false, "feedback": "Almost: とされる suits an accepted view or tradition (この寺は八世紀に建てられたとされる). A fresh estimate in the news is とみられる." },
+        { "id": "d", "label": "出火の原因は、電気配線の不具合みたい。", "correct": false, "feedback": "Not yet: みたい is spoken and casual." }
+      ],
+      "solution": "**〜とみられる.** In news, とみられる marks a current estimate by investigators or experts. とされる is for what is generally held or officially stated, と考えられる for the writer's own reasoned conclusion in a paper."
+    },
+    {
+      "id": "ja-style-paper",
+      "type": "choice",
+      "prompt": "Which sentence best fits the conclusion of an academic paper?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Academic prose avoids 私 and と思う.",
+        "Look for a 漢語 verb and an impersonal hedge."
+      ],
+      "options": [
+        { "id": "a", "label": "私は、睡眠と記憶はけっこう関係あると思います。", "correct": false, "feedback": "Not yet: 私, けっこう, the dropped が and と思います are all spoken and personal." },
+        { "id": "b", "label": "以上の結果から、睡眠時間と記憶の定着には一定の関係があると考えられる。", "correct": true, "feedback": "Yes: である style, 漢語 (定着, 一定) and the impersonal hedge と考えられる." },
+        { "id": "c", "label": "結果を見ると、睡眠と記憶ってやっぱり関係あるんだよね。", "correct": false, "feedback": "Not yet: って, やっぱり and んだよね belong in conversation." }
+      ],
+      "solution": "**以上の結果から、…と考えられる。** Academic Japanese writes である style, prefers 漢語, refers to the paper as 本稿 and to the writer as 筆者, and states conclusions with と考えられる or といえる."
+    },
+    {
+      "id": "ja-style-shiritsu",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "私立 (private) and 市立 (municipal) are both read しりつ. In speech, how do people often say **私立** to make it clear? Type it in kana.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "They read the first kanji with a native (kun) reading.",
+        "私 can be read わたくし."
+      ],
+      "answers": [
+        "わたくしりつ"
+      ],
+      "feedback": [
+        { "match": "いちりつ", "message": "Not yet: いちりつ is how people say 市立 (municipal), using 市's native reading いち. For 私立, use 私's reading わたくし." },
+        { "match": "しりつ", "message": "Not yet: that is the normal reading, the one that causes the confusion. Use 私's native reading: わたくしりつ." }
+      ],
+      "solution": "**わたくしりつ.** And 市立 becomes いちりつ. Speech has many such workarounds for 漢語 that sound alike: 化学 is said ばけがく to keep it apart from 科学, and 首長 くびちょう to keep it apart from 主張."
+    },
+    {
+      "id": "ja-style-written-but",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Rewrite in written plain style for a report: 「でも、まだ分かってない。」 (\"But it isn't known yet.\") Type kana or kanji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Two things change: the connective and the contraction.",
+        "でも → しかし; 〜てない → 〜ていない."
+      ],
+      "answers": [
+        "しかし、まだ分かっていない",
+        "しかしまだ分かっていない",
+        "しかし,まだ分かっていない",
+        "しかし, まだ分かっていない",
+        "しかし、まだわかっていない",
+        "しかしまだわかっていない",
+        "しかし,まだわかっていない",
+        "しかし, まだわかっていない",
+        "しかし、いまだ分かっていない",
+        "しかしいまだ分かっていない",
+        "しかし,いまだ分かっていない",
+        "しかし, いまだ分かっていない",
+        "しかし、いまだわかっていない",
+        "しかしいまだわかっていない",
+        "しかし,いまだわかっていない",
+        "しかし, いまだわかっていない",
+        "しかし、未だ分かっていない",
+        "しかし未だ分かっていない",
+        "しかし,未だ分かっていない",
+        "しかし, 未だ分かっていない",
+        "しかし、未だわかっていない",
+        "しかし未だわかっていない",
+        "しかし,未だわかっていない",
+        "しかし, 未だわかっていない",
+        "だが、まだ分かっていない",
+        "だがまだ分かっていない",
+        "だが,まだ分かっていない",
+        "だが, まだ分かっていない",
+        "だが、まだわかっていない",
+        "だがまだわかっていない",
+        "だが,まだわかっていない",
+        "だが, まだわかっていない",
+        "だが、いまだ分かっていない",
+        "だがいまだ分かっていない",
+        "だが,いまだ分かっていない",
+        "だが, いまだ分かっていない",
+        "だが、いまだわかっていない",
+        "だがいまだわかっていない",
+        "だが,いまだわかっていない",
+        "だが, いまだわかっていない"
+      ],
+      "feedback": [
+        { "match": "しかし、まだ分かってない", "message": "Almost: しかし is right, but 〜てない is still a spoken contraction. Write 分かっていない." },
+        { "match": "しかしまだ分かってない", "message": "Almost: しかし is right, but 〜てない is still a spoken contraction. Write 分かっていない." },
+        { "match": "しかし,まだ分かってない", "message": "Almost: しかし is right, but 〜てない is still a spoken contraction. Write 分かっていない." },
+        { "match": "しかし, まだ分かってない", "message": "Almost: しかし is right, but 〜てない is still a spoken contraction. Write 分かっていない." },
+        { "match": "しかし、まだわかってない", "message": "Almost: しかし is right, but 〜てない is still a spoken contraction. Write 分かっていない." },
+        { "match": "しかしまだわかってない", "message": "Almost: しかし is right, but 〜てない is still a spoken contraction. Write 分かっていない." },
+        { "match": "しかし,まだわかってない", "message": "Almost: しかし is right, but 〜てない is still a spoken contraction. Write 分かっていない." },
+        { "match": "しかし, まだわかってない", "message": "Almost: しかし is right, but 〜てない is still a spoken contraction. Write 分かっていない." },
+        { "match": "でも、まだ分かっていない", "message": "Almost: the verb is right, but でも is spoken. Open with しかし or だが." },
+        { "match": "でもまだ分かっていない", "message": "Almost: the verb is right, but でも is spoken. Open with しかし or だが." },
+        { "match": "でも,まだ分かっていない", "message": "Almost: the verb is right, but でも is spoken. Open with しかし or だが." },
+        { "match": "でも, まだ分かっていない", "message": "Almost: the verb is right, but でも is spoken. Open with しかし or だが." },
+        { "match": "でも、まだわかっていない", "message": "Almost: the verb is right, but でも is spoken. Open with しかし or だが." },
+        { "match": "でもまだわかっていない", "message": "Almost: the verb is right, but でも is spoken. Open with しかし or だが." },
+        { "match": "でも,まだわかっていない", "message": "Almost: the verb is right, but でも is spoken. Open with しかし or だが." },
+        { "match": "でも, まだわかっていない", "message": "Almost: the verb is right, but でも is spoken. Open with しかし or だが." },
+        { "match": "しかし、まだ分かっていません", "message": "Almost: this is polite (です・ます体). The prompt asks for the plain style of a report: 分かっていない." },
+        { "match": "しかしまだ分かっていません", "message": "Almost: this is polite (です・ます体). The prompt asks for the plain style of a report: 分かっていない." },
+        { "match": "しかし,まだ分かっていません", "message": "Almost: this is polite (です・ます体). The prompt asks for the plain style of a report: 分かっていない." },
+        { "match": "しかし, まだ分かっていません", "message": "Almost: this is polite (です・ます体). The prompt asks for the plain style of a report: 分かっていない." },
+        { "match": "しかし、まだわかっていません", "message": "Almost: this is polite (です・ます体). The prompt asks for the plain style of a report: 分かっていない." },
+        { "match": "しかしまだわかっていません", "message": "Almost: this is polite (です・ます体). The prompt asks for the plain style of a report: 分かっていない." },
+        { "match": "しかし,まだわかっていません", "message": "Almost: this is polite (です・ます体). The prompt asks for the plain style of a report: 分かっていない." },
+        { "match": "しかし, まだわかっていません", "message": "Almost: this is polite (です・ます体). The prompt asks for the plain style of a report: 分かっていない." }
+      ],
+      "solution": "**しかし、まだ分かっていない。** (or いまだ, more written still; だが for しかし). Each spoken marker has a written partner: でも → しかし, 〜てない → 〜ていない."
+    }
+  ]
+}
