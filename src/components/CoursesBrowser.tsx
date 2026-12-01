@@ -159,39 +159,39 @@ export function CoursesBrowser({
       <div className="mb-10">{note}</div>
       {shown.length === 0 && <p className="py-6 leading-relaxed text-ink-2">{labels.none}</p>}
       <div hidden={view !== "list"}>
-      {shown.map(({ learn, name, entries }) => {
-        const open = entries.filter((e) => e.card);
-        const planned = entries.filter((e) => !e.card);
-        return (
-          <section key={learn} id={`learn-${learn}`} className="scroll-mt-20 border-b border-line py-10 first:pt-0 last:border-b-0" aria-labelledby={`learn-${learn}-title`}>
-            <h2 id={`learn-${learn}-title`} className="flex items-center gap-3 text-2xl font-semibold text-ink sm:text-3xl">
-              <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-paper-2 text-ink">
-                <Languages size={20} aria-hidden="true" />
-              </span>
-              {name}
-            </h2>
-            {open.length > 0 && (
-              <ul className="mt-6 grid gap-5 md:grid-cols-2">
-                {open.map((e) => (
-                  <li key={e.key} data-learn={learn} data-via={e.via} className="min-w-0">
-                    {e.card}
-                  </li>
-                ))}
-              </ul>
-            )}
-            {planned.length > 0 && (
-              <ul className="mt-5 flex flex-wrap gap-2 text-sm">
-                {planned.map((e) => (
-                  <li key={e.key} data-learn={learn} data-via={e.via} className="chip">
-                    <Clock size={14} aria-hidden="true" />
-                    {e.coming}
-                  </li>
-                ))}
-              </ul>
-            )}
-          </section>
-        );
-      })}
+        {shown.map(({ learn, name, entries }) => {
+          const open = entries.filter((e) => e.card);
+          const planned = entries.filter((e) => !e.card);
+          return (
+            <section key={learn} id={`learn-${learn}`} className="scroll-mt-20 border-b border-line py-10 first:pt-0 last:border-b-0" aria-labelledby={`learn-${learn}-title`}>
+              <h2 id={`learn-${learn}-title`} className="flex items-center gap-3 text-2xl font-semibold text-ink sm:text-3xl">
+                <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-paper-2 text-ink">
+                  <Languages size={20} aria-hidden="true" />
+                </span>
+                {name}
+              </h2>
+              {open.length > 0 && (
+                <ul className="mt-6 grid gap-5 md:grid-cols-2">
+                  {open.map((e) => (
+                    <li key={e.key} data-learn={learn} data-via={e.via} className="min-w-0">
+                      {e.card}
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {planned.length > 0 && (
+                <ul className="mt-5 flex flex-wrap gap-2 text-sm">
+                  {planned.map((e) => (
+                    <li key={e.key} data-learn={learn} data-via={e.via} className="chip">
+                      <Clock size={14} aria-hidden="true" />
+                      {e.coming}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </section>
+          );
+        })}
       </div>
       {/* Without JavaScript the page shows it after the list: its <noscript> style overrides the class, which the hidden attribute's !important rule would not let it do. */}
       <div id={COURSES_MATRIX_ID} className={view === "matrix" ? undefined : "hidden"}>
