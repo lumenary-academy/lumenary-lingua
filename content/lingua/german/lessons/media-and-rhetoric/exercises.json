@@ -1,0 +1,440 @@
+{
+  "lesson": "media-and-rhetoric",
+  "exercises": [
+    {
+      "id": "den-typical-headline",
+      "type": "choice",
+      "prompt": "Which of these is written like a typical German **headline**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Headlines are short and use the present tense.",
+        "They often leave out the articles."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Bahn erhöht Preise",
+          "correct": true,
+          "feedback": "Yes: present tense, no articles, subject, verb, object. The article itself would say *Die Bahn erhöht ihre Preise.*"
+        },
+        {
+          "id": "b",
+          "label": "Die Bahn hat gestern, wie man hört, ihre Preise erhöht.",
+          "correct": false,
+          "feedback": "Not yet: this is a sentence from an article, or from a conversation. A headline is shorter and in the present."
+        },
+        {
+          "id": "c",
+          "label": "Es ist so, dass die Bahn die Preise erhöht.",
+          "correct": false,
+          "feedback": "Not yet: *Es ist so, dass …* is a spoken lead-in. A headline gets to the point: *Bahn erhöht Preise*."
+        }
+      ],
+      "solution": "***Bahn erhöht Preise.*** Headlines use the present for recent events, drop the articles, and often replace the verb with a noun (*Preiserhöhung bei der Bahn*) or a participle (*Preise erhöht*)."
+    },
+    {
+      "id": "den-soll-gestohlen-haben",
+      "type": "choice",
+      "prompt": "What does this sentence from a news report mean?\n\n*Der Mann soll das Geld gestohlen haben.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In reports, *sollen* can pass on what others say.",
+        "The report does not claim it as fact."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "The man is alleged to have stolen the money.",
+          "correct": true,
+          "feedback": "Yes. *Sollen* + perfect infinitive passes on an allegation without the paper vouching for it."
+        },
+        {
+          "id": "b",
+          "label": "The man should have stolen the money.",
+          "correct": false,
+          "feedback": "Not yet: \"should have\" would be *hätte … stehlen sollen*, and it makes no sense here. *Soll … haben* reports a claim."
+        },
+        {
+          "id": "c",
+          "label": "The man is supposed to steal the money.",
+          "correct": false,
+          "feedback": "Not yet: *gestohlen haben* refers to the past. The sentence reports what he is said to have done."
+        },
+        {
+          "id": "d",
+          "label": "The man stole the money.",
+          "correct": false,
+          "feedback": "Not yet: that would state it as fact (*Der Mann hat das Geld gestohlen*). *Soll* keeps a distance."
+        }
+      ],
+      "solution": "**He is alleged to have stolen the money.** In the news, *sollen* + infinitive (here the perfect infinitive *gestohlen haben*) means \"is said to\": it reports an allegation and keeps the paper at a distance, like *mutmaßlich*."
+    },
+    {
+      "id": "den-man-pruefe-den-vorfall",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Report in **Konjunktiv I**:\n\n*Die Sprecherin sagte: „Wir prüfen den Vorfall.“* → *Die Sprecherin sagte, man ___ den Vorfall.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Man* takes the third person singular.",
+        "Konjunktiv I: the stem of the infinitive + *-e*."
+      ],
+      "answers": [
+        "prüfe"
+      ],
+      "feedback": [
+        {
+          "match": "prüft",
+          "message": "Close: the indicative is common in speech, but news reports use Konjunktiv I: *man prüfe*."
+        },
+        {
+          "match": "prüfen",
+          "message": "Almost: *man* is singular, third person: *man prüfe*."
+        },
+        {
+          "match": "prüfte",
+          "message": "Not yet: *prüfte* is the Präteritum (or Konjunktiv II). The distinct Konjunktiv I form is *prüfe*."
+        }
+      ],
+      "solution": "*Die Sprecherin sagte, man **prüfe** den Vorfall.* The third person singular of Konjunktiv I (stem + *-e*) differs from the indicative *prüft*, so it clearly marks the words as reported. *Wir* becomes *man* (or *sie*) because the speaker is no longer speaking."
+    },
+    {
+      "id": "den-gebuehr-sei-zu-niedrig",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Report in **Konjunktiv I**:\n\n*Der Bürgermeister sagte: „Die Gebühr ist zu niedrig.“* → *Der Bürgermeister sagte, die Gebühr ___ zu niedrig.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The verb is *sein*, third person singular.",
+        "Its Konjunktiv I has no ending in the third person singular."
+      ],
+      "answers": [
+        "sei"
+      ],
+      "feedback": [
+        {
+          "match": "ist",
+          "message": "Close: the indicative is heard in speech, but the news marks reported words with Konjunktiv I: *sei*."
+        },
+        {
+          "match": "wäre",
+          "message": "Almost: Konjunktiv II stands in only where Konjunktiv I looks like the indicative. *Sei* is distinct, so use it."
+        },
+        {
+          "match": "seie",
+          "message": "Almost: *sein* is irregular: *er sei*, without *-e*."
+        }
+      ],
+      "solution": "*Der Bürgermeister sagte, die Gebühr **sei** zu niedrig.* *Sei* is the clearest of all Konjunktiv I forms and the backbone of news German: *er sei, sie seien*."
+    },
+    {
+      "id": "den-steuergeschenk-frame",
+      "type": "choice",
+      "prompt": "A commentator calls a tax cut *ein Steuergeschenk*. How does the word frame it?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Take the compound apart: *Steuer* + *Geschenk*.",
+        "Who gives a present, and does the receiver have to deserve it?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Critically: as an undeserved gift to some, paid for by others",
+          "correct": true,
+          "feedback": "Yes. A *Geschenk* is given, not earned, so the word suggests favouritism. Supporters would say *Entlastung* or *Steuererleichterung*."
+        },
+        {
+          "id": "b",
+          "label": "Neutrally: it is the technical term",
+          "correct": false,
+          "feedback": "Not yet: the neutral wording is *Steuersenkung* (tax cut). *Geschenk* adds a judgement."
+        },
+        {
+          "id": "c",
+          "label": "Favourably: as generous help for everyone",
+          "correct": false,
+          "feedback": "Not yet: the favourable word is *Entlastung* (relief). *Steuergeschenk* is used by critics."
+        }
+      ],
+      "solution": "***Steuergeschenk*** frames the cut **critically**, as a present to some groups. The neutral word is *Steuersenkung*; supporters prefer *Entlastung* or *Steuererleichterung*. None of them is false: each chooses a side."
+    },
+    {
+      "id": "den-tricolon-anaphora",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which devices does this sentence use? Choose all that apply.\n\n*Wir haben geplant, wir haben gebaut, wir haben geliefert.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Count the parts, and look at how each one begins.",
+        "Is anything set against its opposite? Is anything softened?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "tricolon",
+          "correct": true,
+          "feedback": "Yes: three parallel parts, rising from planning to delivery."
+        },
+        {
+          "id": "b",
+          "label": "anaphora",
+          "correct": true,
+          "feedback": "Yes: each part opens with the same words, *wir haben*."
+        },
+        {
+          "id": "c",
+          "label": "antithesis",
+          "correct": false,
+          "feedback": "Not this one: nothing is set against its opposite; the three parts point the same way."
+        },
+        {
+          "id": "d",
+          "label": "euphemism",
+          "correct": false,
+          "feedback": "Not this one: nothing unpleasant is being softened."
+        }
+      ],
+      "solution": "The sentence is a **tricolon** (three parallel parts, rising) built with **anaphora** (each begins *wir haben*). The two devices often appear together in speeches: the repetition makes the rhythm, the three steps make it feel complete."
+    },
+    {
+      "id": "den-kind-und-kegel",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete the twin formula (one word):\n\n*Die ganze Familie kam mit Kind und ___.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It alliterates with *Kind*.",
+        "It is also the word for a skittle or a cone."
+      ],
+      "answers": [
+        "Kegel"
+      ],
+      "feedback": [
+        {
+          "match": "Kinder",
+          "message": "Not yet: the second word alliterates with *Kind* but is a different word: *mit Kind und Kegel*."
+        },
+        {
+          "match": "Kegeln",
+          "message": "Almost: the formula keeps the singular: *mit Kind und Kegel*."
+        }
+      ],
+      "solution": "*mit Kind und **Kegel*** = with the whole family. *Kegel* once meant a child born out of wedlock, so the pair once meant \"with all the children, legitimate or not\". Like other *Zwillingsformeln*, the order is fixed."
+    },
+    {
+      "id": "den-bei-wind-und-wetter",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete the twin formula (one word):\n\n*Die Briefträgerin ist bei Wind und ___ unterwegs.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It alliterates with *Wind*.",
+        "It means \"in all weathers\"."
+      ],
+      "answers": [
+        "Wetter"
+      ],
+      "feedback": [
+        {
+          "match": "Regen",
+          "message": "Close in meaning, but the fixed pair alliterates: *bei Wind und Wetter*."
+        },
+        {
+          "match": "Wasser",
+          "message": "Not yet: the pair is *bei Wind und Wetter*, in all weathers."
+        }
+      ],
+      "solution": "*bei Wind und **Wetter*** = in all weathers. The tabloid report uses it to make the father's complaint vivid. Similar pairs: *Haus und Hof, Hab und Gut, klipp und klar*."
+    },
+    {
+      "id": "den-rhetorical-question-stau",
+      "type": "choice",
+      "prompt": "Which of these is a **rhetorical question**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A rhetorical question expects no answer.",
+        "Its answer is meant to be obvious to everyone."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Wer von uns steht denn gern im Stau?",
+          "correct": true,
+          "feedback": "Yes. Nobody is expected to answer, because the answer (nobody) is obvious. The question makes a claim."
+        },
+        {
+          "id": "b",
+          "label": "Wann fährt der nächste Bus?",
+          "correct": false,
+          "feedback": "Not yet: this asks for real information."
+        },
+        {
+          "id": "c",
+          "label": "Haben Sie die Unterlagen schon bekommen?",
+          "correct": false,
+          "feedback": "Not yet: this expects a real answer, yes or no."
+        },
+        {
+          "id": "d",
+          "label": "Steht ihr gerade im Stau?",
+          "correct": false,
+          "feedback": "Not yet: the speaker really wants to know."
+        }
+      ],
+      "solution": "***Wer von uns steht denn gern im Stau?*** is rhetorical: it states \"nobody likes traffic jams\" in the form of a question, and invites the audience to agree. The particle *denn* makes it sound like common sense."
+    },
+    {
+      "id": "den-swiss-chambers",
+      "type": "choice",
+      "prompt": "What are the two chambers of the Swiss Federal Assembly (*Bundesversammlung*)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One chamber represents the people by population.",
+        "The other represents the cantons; its name contains the old word for them, *Stände*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Nationalrat and Ständerat",
+          "correct": true,
+          "feedback": "Yes. The *Nationalrat* (200 members) and the *Ständerat* (46 members, for the cantons) have equal rank."
+        },
+        {
+          "id": "b",
+          "label": "Bundestag and Bundesrat",
+          "correct": false,
+          "feedback": "Not yet: those are Germany's. (In Switzerland, *der Bundesrat* is the government, the seven-member Federal Council.)"
+        },
+        {
+          "id": "c",
+          "label": "Nationalrat and Bundesrat",
+          "correct": false,
+          "feedback": "Not yet: that pair is Austria's parliament."
+        },
+        {
+          "id": "d",
+          "label": "Landtag and Kantonsrat",
+          "correct": false,
+          "feedback": "Not yet: those are regional parliaments (a *Landtag* in a German or Austrian *Land*, a *Kantonsrat* in many cantons)."
+        }
+      ],
+      "solution": "Switzerland: ***Nationalrat*** and ***Ständerat***. Germany: *Bundestag* and *Bundesrat*. Austria: *Nationalrat* and *Bundesrat*. The same word can mean different things: the Swiss *Bundesrat* is the federal government, not a chamber of parliament."
+    },
+    {
+      "id": "den-madam-president-address",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write the opening of a speech in parliament: **Madam President, ladies and gentlemen,**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Sehr geehrt-* takes an adjective ending that matches *Frau*.",
+        "The feminine of *Präsident* adds *-in*; \"ladies and gentlemen\" starts with a possessive."
+      ],
+      "answers": [
+        "Sehr geehrte Frau Präsidentin, meine Damen und Herren",
+        "Sehr geehrte Frau Präsidentin, sehr geehrte Damen und Herren",
+        "Frau Präsidentin, meine Damen und Herren",
+        "Sehr geehrte Frau Präsidentin! Meine Damen und Herren",
+        "Frau Präsidentin! Meine Damen und Herren"
+      ],
+      "feedback": [
+        {
+          "match": "Sehr geehrter Frau Präsidentin, meine Damen und Herren",
+          "message": "Almost: *Frau Präsidentin* is feminine: *Sehr geehrte Frau Präsidentin*."
+        },
+        {
+          "match": "Sehr geehrte Frau Präsident, meine Damen und Herren",
+          "message": "Almost: a woman presiding is *Frau Präsidentin*."
+        },
+        {
+          "match": "Sehr geehrte Frau Präsidentin meine Damen und Herren",
+          "message": "Almost: separate the two forms of address with a comma (or an exclamation mark)."
+        },
+        {
+          "match": "Sehr geehrte Frau Präsidentin, meine Frauen und Herren",
+          "message": "Almost: the fixed phrase is *meine Damen und Herren*."
+        }
+      ],
+      "solution": "***Sehr geehrte Frau Präsidentin, meine Damen und Herren,*** (the Bundestag record prints *Frau Präsidentin! Meine Damen und Herren!*). The chair is addressed first, then the house; in Austria, *Hohes Haus!* often follows."
+    },
+    {
+      "id": "den-freigesetzt-entlassen",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Replace the euphemism with the plain verb, as a participle:\n\n*Die Firma hat 200 Beschäftigte freigesetzt.* → *Die Firma hat 200 Beschäftigte ___.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Freisetzen* sounds like \"setting free\"; what really happens to the staff?",
+        "The verb takes an accusative object; its participle has no *ge-*."
+      ],
+      "answers": [
+        "entlassen"
+      ],
+      "feedback": [
+        {
+          "match": "gekündigt",
+          "message": "Close: *kündigen* takes the dative (*200 Beschäftigten gekündigt*). With the accusative *200 Beschäftigte*, use *entlassen*."
+        },
+        {
+          "match": "gefeuert",
+          "message": "Close: *feuern* is colloquial. The plain neutral word is *entlassen*."
+        },
+        {
+          "match": "geentlassen",
+          "message": "Almost: verbs with the inseparable prefix *ent-* take no *ge-*: *entlassen*."
+        }
+      ],
+      "solution": "*Die Firma hat 200 Beschäftigte **entlassen**.* *Freisetzen* (to release) is a euphemism: it presents dismissal as if it were freedom. *Entlassen* is the plain word; its participle has no *ge-*, because *ent-* is an inseparable prefix."
+    },
+    {
+      "id": "den-glosse-meaning",
+      "type": "choice",
+      "prompt": "The newspaper's Saturday page has *eine Glosse* by a well-known columnist. What is it?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "This is a false friend.",
+        "It is short, and usually funny."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "a short ironic or satirical column",
+          "correct": true,
+          "feedback": "Yes. *Die Glosse* comments on something with irony, often in a few hundred words."
+        },
+        {
+          "id": "b",
+          "label": "a note explaining a difficult word",
+          "correct": false,
+          "feedback": "Not yet: that is English \"gloss\"; in German, *eine Anmerkung* or *eine Erläuterung*."
+        },
+        {
+          "id": "c",
+          "label": "the paper's official editorial",
+          "correct": false,
+          "feedback": "Not yet: the editorial is *der Leitartikel*."
+        },
+        {
+          "id": "d",
+          "label": "an obituary",
+          "correct": false,
+          "feedback": "Not yet: an obituary is *ein Nachruf*."
+        }
+      ],
+      "solution": "***Die Glosse*** is a short, ironic or satirical comment piece. The other forms of opinion: *der Leitartikel* (editorial), *der Kommentar* (signed comment), *die Kolumne* (a regular column)."
+    }
+  ]
+}
