@@ -3,9 +3,10 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Atom, BookOpen, GraduationCap, Languages, Layers, Unlock, Volume2 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { DIVISIONS } from "@lumenary/core/brand";
-import { href, i18n, pickerFor } from "@/lib/site";
+import { href, i18n, orderNote, pickerFor } from "@/lib/site";
 import { PICKER_ID, baseLanguage, sentenceParts } from "@/lib/picker";
 import { LearnPicker } from "@/components/LearnPicker";
+import { OrderNote } from "@/components/OrderNote";
 import { OWNER_PROJECTS, PREP_URL, SCIENTIA_URL, TUTORING_URL, academyPage } from "@/lib/links";
 
 /**
@@ -56,7 +57,8 @@ function Division({ Icon, accent, name, what, badge, text, action }: { Icon: Luc
       </h3>
       <p className="mt-1 text-xs font-bold uppercase tracking-[0.14em] text-gold-ink">{what}</p>
       {text && <p className="mt-3 leading-relaxed text-ink-2">{text}</p>}
-      {action && <div className="mt-auto pt-6">{action}</div>}
+      {/* A long label wraps rather than widen the cards past a phone's screen (Russian: "Перейти на сайт Lumenary Prep"). */}
+      {action && <div className="mt-auto pt-6 [&_.btn]:whitespace-normal">{action}</div>}
     </article>
   );
 }
@@ -146,6 +148,7 @@ export default async function LinguaHome({ params }: { params: Promise<{ locale:
               {t("lingua.picker.all")} <ArrowRight size={16} className="inline align-[-0.15em] rtl:rotate-180" aria-hidden="true" />
             </Link>
           </p>
+          <OrderNote {...orderNote(locale, t)} className="mt-3" />
         </div>
       </section>
 

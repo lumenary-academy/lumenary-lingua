@@ -3,7 +3,8 @@
  * src/components/LearnPicker.tsx), and the list of every course (/<locale>/courses/). Every course is
  * reachable through the picker; every planned pair without a course shows as coming, with no link; the
  * teaching language starts on the page's own; the sentence is in all eleven locales, with both menus,
- * in each language's own word order; without JavaScript the front page lists every course as a link;
+ * in each language's own word order; both menus list languages by number of speakers, the same in
+ * every locale (src/lib/speakers.ts); without JavaScript the front page lists every course as a link;
  * and the front page itself no longer lists every course, which the courses page does.
  */
 import { describe, expect, it } from "vitest";
@@ -79,7 +80,7 @@ describe.each(LINGUA_LOCALES)("the picker in %s", (locale) => {
   it("starts on the page's own language as the teaching language", async () => {
     const { languages, initial } = await pickerFor(locale);
     // Wherever a language is taught, or planned, in the page's language, that is its default; elsewhere
-    // the first pair with a course in src/lib/pairs.ts's order.
+    // the first pair with a course, by number of speakers.
     for (const l of languages) {
       const own = l.choices.find((c) => c.via === here);
       const pairs = learnGroups(all).find((g) => g.learn === l.value)!.through;
@@ -171,15 +172,15 @@ describe("the sentence's word order", () => {
 
 describe("the picker's choices", () => {
   const fake = (id: string, learn: string, locale: string): LoadedCourse => ({ ...all[0]!, course: { ...all[0]!.course, id, title: id, learn, locale: locale as "en" }, dir: id, path: id });
-  const options = { locale: "en", name: (tag: string) => languageName(tag, "en"), t: (key: string, vars?: Record<string, string | number>) => `${key}:${JSON.stringify(vars ?? {})}`, href: (p: string) => `/x/${p}/`, dir: () => "ltr" as const, collation: "en" };
+  const options = { locale: "en", name: (tag: string) => languageName(tag, "en"), t: (key: string, vars?: Record<string, string | number>) => `${key}:${JSON.stringify(vars ?? {})}`, href: (p: string) => `/x/${p}/`, dir: () => "ltr" as const };
 
   it("take in a course whose pair is not planned, with no edit to the picker", () => {
     const groups = learnGroups([...all, fake("italian", "it", "en")]);
     expect(groups.find((g) => g.learn === "it")?.through.map((t) => [t.via, t.course?.path])).toEqual([["en", "italian"]]);
-    // A course of a planned pair replaces its "coming".
+    // A course of a planned pair replaces its "coming"; the teaching languages come by number of speakers, whatever the list's order.
     const planned = [{ learn: "it", via: ["es", "en"] }];
-    expect(learnGroups([], planned)[0]!.through).toEqual([{ via: "es" }, { via: "en" }]);
-    expect(learnGroups([fake("italiano", "it", "es")], planned)[0]!.through.map((t) => [t.via, t.course?.path])).toEqual([["es", "italiano"], ["en", undefined]]);
+    expect(learnGroups([], planned)[0]!.through).toEqual([{ via: "en" }, { via: "es" }]);
+    expect(learnGroups([fake("italiano", "it", "es")], planned)[0]!.through.map((t) => [t.via, t.course?.path])).toEqual([["en", undefined], ["es", "italiano"]]);
   });
 
   it("tell two courses of one pair apart", () => {
@@ -188,11 +189,18 @@ describe("the picker's choices", () => {
     expect(new Set(languages[0]!.choices.map((c) => c.label)).size).toBe(2);
   });
 
-  it("fall back, where the page's language is not offered, on the first open pair in the list's order, not the menu's", async () => {
-    // French is taught in English and in Arabic; src/lib/pairs.ts names English first, the Spanish menu "árabe" first.
-    const french = (await pickerFor("es")).languages.find((l) => l.value === "fr")!;
-    expect(french.choices.map((c) => c.via)).toEqual(["ar", "en"]);
-    expect(defaultChoice(french, "es").course?.href).toBe(href("es", "french"));
+  it("fall back, where the page's language is not offered, on the first pair with a course by number of speakers", async () => {
+    // French is taught in English and in Arabic: English has more speakers, so it comes first, in every locale, and is the default.
+    for (const locale of LINGUA_LOCALES.filter((l) => !["en", "ar"].includes(l))) {
+      const french = (await pickerFor(locale)).languages.find((l) => l.value === "fr")!;
+      expect(french.choices.map((c) => c.via), locale).toEqual(["en", "ar"]);
+      expect(defaultChoice(french, baseLanguage(locale)).course?.href, locale).toBe(href(locale, "french"));
+    }
+    // A reader of Portuguese starts English on its planned Portuguese pair; a reader of a language English is not
+    // taught in would start on the first pair with a course, by number of speakers: English, taught in English.
+    const english = (await pickerFor("pt")).languages.find((l) => l.value === "en")!;
+    expect(defaultChoice(english, "pt").via).toBe("pt");
+    expect(defaultChoice(english, "de").course?.href).toBe(href("pt", "english"));
   });
 
   it("keep the teaching language the reader picked when they change the language to learn, where it can", async () => {

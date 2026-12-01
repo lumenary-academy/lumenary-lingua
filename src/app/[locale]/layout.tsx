@@ -61,7 +61,8 @@ export default async function LocaleLayout({ children, params }: { children: Rea
               {
                 title: DIVISIONS.lingua,
                 links: [
-                  ...all.map((c) => ({ label: c.course.title, href: href(locale, c.path), lang: c.course.locale })),
+                  // One link to the list of every course, which can be filtered, rather than every course on every page.
+                  { label: t("lingua.allCourses"), href: href(locale, "courses") },
                   { label: t("nav.about"), href: href(locale, "about") },
                   { label: t("lingua.privacy"), href: href(locale, "privacy") },
                   // The front page's "From the same owner" section: the footer's one pointer to the owner's other projects.

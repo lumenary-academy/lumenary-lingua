@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
 import { DIVISIONS } from "@lumenary/core/brand";
 import { PageHeader } from "@lumenary/core/ui";
-import { i18n } from "@/lib/site";
+import { i18n, matrixFor, matrixLabels, orderNote } from "@/lib/site";
+import { PairsMatrix } from "@/components/PairsMatrix";
+import { LANGUAGE_ORDER_ID, OrderNote } from "@/components/OrderNote";
 import { SOURCE_URL, academyPage } from "@/lib/links";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -10,7 +12,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return { title: t("lingua.about.title"), description: t("lingua.about.lead") };
 }
 
-/** About Lumenary Lingua, briefly; Lumenary Academy's own about page covers the whole academy. */
+/**
+ * About Lumenary Lingua, briefly; every language pair as a table (src/components/PairsMatrix.tsx), the
+ * same pairs, in the same order, as the front page's picker and the list of every course; and why
+ * that order is by number of speakers (#language-order), which the line under every list of
+ * languages links. Lumenary Academy's own about page covers the whole academy.
+ */
 export default async function AboutPage({ params }: { params: Promise<{ locale: string }> }) {
   const locale = await i18n.resolveLocale(params);
   const t = await i18n.getT(locale);
@@ -32,6 +39,25 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
             {t("lingua.about.source")} {external}
           </a>
         </p>
+        <section id="pairs" className="mt-14 scroll-mt-20 border-t border-line pt-12" aria-labelledby="pairs-title">
+          <div className="mx-auto max-w-3xl">
+            <h2 id="pairs-title" className="text-2xl font-semibold text-ink sm:text-3xl">
+              {t("lingua.matrix.title")}
+            </h2>
+            <p className="mt-3 leading-relaxed text-ink-2">{t("lingua.matrix.lead")}</p>
+          </div>
+          <div className="mt-6">
+            <PairsMatrix matrix={matrixFor(locale)} labels={matrixLabels(t)} />
+          </div>
+          <OrderNote {...orderNote(locale, t)} className="mx-auto mt-4 max-w-3xl" />
+        </section>
+        {/* Why every list of languages on the site goes by number of speakers: the line under each links here. */}
+        <section id={LANGUAGE_ORDER_ID} className="mx-auto mt-12 max-w-3xl scroll-mt-20" aria-labelledby={`${LANGUAGE_ORDER_ID}-title`}>
+          <h2 id={`${LANGUAGE_ORDER_ID}-title`} className="text-2xl font-semibold text-ink">
+            {t("lingua.order.title")}
+          </h2>
+          <p className="mt-3 leading-relaxed text-ink-2">{t("lingua.order.text")}</p>
+        </section>
       </div>
     </>
   );
