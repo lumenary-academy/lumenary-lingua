@@ -21,17 +21,41 @@ export interface VocabLessonInfo {
   count: number;
 }
 
+/** A level of core words (src/lib/core-words.ts): its sets of 100, and how much of everyday text it covers. */
+export interface CoreLevelInfo {
+  id: string;
+  short: string;
+  title: string;
+  count: number;
+  /** "{n} words. With the levels before it: about {pct} of everyday text.", formatted on the server. */
+  note: string;
+  sets: { n: number; count: number; first: string; last: string }[];
+}
+export interface CoreInfo {
+  levels: CoreLevelInfo[];
+  /** What C2 means for this language, formatted on the server; none when C2 does not ship. */
+  c2?: string;
+  /** Levels not shipped (too few meanings in the teaching language), formatted on the server. */
+  notShipped?: string;
+  /** Each level's sets as a table, with a link to each set's word list: the core words without JavaScript. */
+  tables: Record<string, React.ReactNode>;
+}
+
 interface Scope {
   level: string;
   /** A lesson's own round; otherwise the whole level. */
   lesson?: string;
+  /** A set of core words: the file to load (its words are the round's, and Read's other meanings). */
+  file?: string;
+  /** The heading to focus when the round ends. */
+  focus: string;
   title: string;
 }
 
-/** Each level's words, loaded once per visit, one level at a time. */
+/** Each level's words (or a set of core words), loaded once per visit, one file at a time. */
 const loaded = new Map<string, Promise<VocabLevelFile>>();
-function loadLevel(course: string, level: string): Promise<VocabLevelFile> {
-  const url = `/vocabulary/${course}/${level}.json`;
+function loadLevel(course: string, level: string, file?: string): Promise<VocabLevelFile> {
+  const url = file ?? `/vocabulary/${course}/${level}.json`;
   let p = loaded.get(url);
   if (!p) {
     p = fetch(url).then((r) => {
@@ -56,6 +80,7 @@ export function VocabPractice({
   levels,
   lessons,
   tables,
+  core,
 }: {
   course: string;
   learn: string;
@@ -65,11 +90,15 @@ export function VocabPractice({
   lessons: VocabLessonInfo[];
   /** Each level's word list, a table rendered on the server. */
   tables: Record<string, React.ReactNode>;
+  /** The course's core words, when it has some. */
+  core?: CoreInfo;
 }) {
   const { t, n } = useI18n();
   const [ready, setReady] = useState(false);
   const [lesson, setLesson] = useState<VocabLessonInfo | null>(null);
   const [round, setRound] = useState<{ scope: Scope; mode: Mode; key: number } | null>(null);
+  // the set chosen at each level of core words
+  const [sets, setSets] = useState<Record<string, number>>({});
   // Words missed during this visit come back sooner, in this round and the next.
   const missed = useRef(new Set<string>());
   const panel = useRef<HTMLDivElement>(null);
@@ -90,16 +119,16 @@ export function VocabPractice({
     ready &&
     (count >= 4 ? (
       <div className="mt-4 flex flex-wrap gap-2">
-        <button type="button" className="btn btn-primary btn-sm" onClick={() => start(scope, "read")} aria-describedby={`${scope.lesson ?? scope.level}-read-help`}>
+        <button type="button" className="btn btn-primary btn-sm" onClick={() => start(scope, "read")} aria-describedby={`${scope.focus}-read-help`}>
           <BookOpen size={14} aria-hidden="true" /> {t("vocab.read")}
         </button>
-        <button type="button" className="btn btn-primary btn-sm" onClick={() => start(scope, "write")} aria-describedby={`${scope.lesson ?? scope.level}-write-help`}>
+        <button type="button" className="btn btn-primary btn-sm" onClick={() => start(scope, "write")} aria-describedby={`${scope.focus}-write-help`}>
           <PenLine size={14} aria-hidden="true" /> {t("vocab.write")}
         </button>
-        <span id={`${scope.lesson ?? scope.level}-read-help`} className="sr-only">
+        <span id={`${scope.focus}-read-help`} className="sr-only">
           {t("vocab.readHelp")}
         </span>
-        <span id={`${scope.lesson ?? scope.level}-write-help`} className="sr-only">
+        <span id={`${scope.focus}-write-help`} className="sr-only">
           {t("vocab.writeHelp")}
         </span>
       </div>
@@ -137,7 +166,7 @@ export function VocabPractice({
             missed={missed.current}
             onAgain={() => start(round.scope, round.mode)}
             onExit={() => {
-              const id = round.scope.lesson ? "vocab-lesson" : `vocab-${round.scope.level}`;
+              const id = round.scope.focus;
               setRound(null);
               requestAnimationFrame(() => document.getElementById(id)?.focus());
             }}
@@ -150,7 +179,7 @@ export function VocabPractice({
             {t("vocab.lessonRound", { title: lesson.title })}
           </h2>
           <p className="mt-1 text-sm text-muted">{t("vocab.words", { n: n(lesson.count) })}</p>
-          {buttons({ level: lesson.level, lesson: lesson.slug, title: t("vocab.lessonRound", { title: lesson.title }) }, lesson.count)}
+          {buttons({ level: lesson.level, lesson: lesson.slug, focus: "vocab-lesson", title: t("vocab.lessonRound", { title: lesson.title }) }, lesson.count)}
         </section>
       )}
       <ol className="space-y-6">
@@ -162,12 +191,59 @@ export function VocabPractice({
                 {l.title}
               </h2>
               <p className="mt-1 text-sm text-muted">{t("vocab.words", { n: n(l.count) })}</p>
-              {buttons({ level: l.id, title: t("vocab.levelRound", { level: l.short }) }, l.count)}
+              {buttons({ level: l.id, focus: `vocab-${l.id}`, title: t("vocab.levelRound", { level: l.short }) }, l.count)}
               {tables[l.id]}
             </section>
           </li>
         ))}
       </ol>
+      {core && core.levels.length > 0 && (
+        <section aria-labelledby="core-words" className="space-y-6 border-t border-line pt-10">
+          <div>
+            <h2 id="core-words" className="text-3xl font-semibold text-ink">
+              {t("vocab.core.title")}
+            </h2>
+            <p className="mt-2 max-w-2xl text-ink-2">{t("vocab.core.lead", { language: learnName })}</p>
+            {core.c2 && <p className="mt-2 max-w-2xl font-semibold text-ink">{core.c2}</p>}
+            {core.notShipped && <p className="mt-2 max-w-2xl text-ink-2">{core.notShipped}</p>}
+            <p className="mt-2 max-w-2xl text-sm text-ink-2">{t("vocab.core.credit")}</p>
+          </div>
+          <ol className="space-y-6">
+            {core.levels.map((l) => {
+              const n = sets[l.id] ?? 1;
+              const set = l.sets.find((x) => x.n === n) ?? l.sets[0]!;
+              const file = `/vocabulary/${course}/core/${l.id}-${String(set.n).padStart(3, "0")}.json`;
+              return (
+                <li key={l.id}>
+                  <section id={`core-${l.id}`} className="card scroll-mt-24 p-5" aria-labelledby={`core-${l.id}-title`}>
+                    <p className="eyebrow">{l.short}</p>
+                    <h3 id={`core-${l.id}-title`} tabIndex={-1} className="mt-1 text-2xl font-semibold text-ink outline-none">
+                      {t("vocab.core.title")} · {l.title}
+                    </h3>
+                    <p className="mt-1 text-sm text-muted">{l.note}</p>
+                    {ready && (
+                      <div className="mt-4">
+                        <label className="block text-sm font-semibold text-ink-2" htmlFor={`core-${l.id}-set`}>
+                          {t("vocab.core.set")}
+                        </label>
+                        <select id={`core-${l.id}-set`} className="input mt-1 w-full max-w-md" value={set.n} onChange={(e) => setSets({ ...sets, [l.id]: Number(e.target.value) })}>
+                          {l.sets.map((x) => (
+                            <option key={x.n} value={x.n}>
+                              {t("vocab.core.setOption", { n: String(x.n), first: x.first, last: x.last })}
+                            </option>
+                          ))}
+                        </select>
+                        {buttons({ level: l.id, file, focus: `core-${l.id}-title`, title: t("vocab.core.round", { level: l.short, n: String(set.n) }) }, set.count)}
+                      </div>
+                    )}
+                    {core.tables[l.id]}
+                  </section>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      )}
     </div>
   );
 }
@@ -214,7 +290,7 @@ function Round({
   const input = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    loadLevel(course, scope.level)
+    loadLevel(course, scope.level, scope.file)
       .then((file) => {
         const words = scope.lesson ? file.words.filter((w) => w.s.includes(scope.lesson!)) : file.words;
         setPool(words);
@@ -310,7 +386,8 @@ function Round({
       setQueue(requeue(queue, at, word, again));
       setAgain(new Set(again).add(word));
     }
-    recordWord(mode === "write" ? key : readKey(course, word.w), ok, scope.level);
+    // A core word is the course's word (one key with the lessons'), but its practice counts for no lesson level.
+    recordWord(mode === "write" ? key : readKey(course, word.w), ok, scope.file ? `core-${scope.level}` : scope.level);
   };
   const next = () => {
     setAt(at + 1);
