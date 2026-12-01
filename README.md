@@ -48,7 +48,8 @@ Changes to the linked core show up in `npm run dev` straight away.
 ```
 content/lingua/<course>/          a course: course.json (its syllabus) and lessons/<slug>/{lesson.mdx,exercises.json}
 src/app/(root)/                   / : picks a language (remembered choice, browser preferences, English)
-src/app/[locale]/page.tsx         /<locale>/ : the front page, in every locale: what Lingua is, its courses, language pairs, the academy, tutors and classes, the owner's other projects
+src/app/[locale]/page.tsx         /<locale>/ : the front page, in every locale: what Lingua is, the course picker ("I want to learn … in …"), the academy, tutors and classes, the owner's other projects
+src/app/[locale]/courses/         /<locale>/courses/ : every course, under the language it teaches, and the planned pairs
 src/app/[locale]/[course]/        /<locale>/<course>/ and …/<slug>/ : a course and its lessons, only in the course's teaching locale
 src/app/[locale]/about/           /<locale>/about/
 src/app/[locale]/privacy/         /<locale>/privacy/ : the privacy page, content/pages/privacy/en.mdx in English in every locale (date and contact in src/lib/privacy.ts)
@@ -61,15 +62,19 @@ src/lib/locales.ts                the eleven interface languages the site is ser
 src/lib/site.ts                   the site put together from @lumenary/core: strings, course loader, routing, course pages
 src/lib/links.ts                  links to the rest of Lumenary Academy and to this repository
 src/lib/pairs.ts                  the planned language pairs
+src/lib/picker.ts                 the picker's choices and the courses page's groups, read from the courses and the pairs
 src/lib/achievements.ts           the achievements (docs/achievements.md)
 src/components/Achievements.tsx   the progress page's contents and the unlock notice
+src/components/LearnPicker.tsx    the front page's picker, in the browser
 src/i18n/messages/<locale>.json   Lingua's own interface strings, in en, es, ar, hi, sw, zh-Hans, fr, pt, bn, ru, id
 tests/                            vitest suites
 ```
 
 A course's pages exist only in the locale it is taught in: Spanish (taught in English) at `/en/spanish/`, English (taught in English) at `/en/english/`, English (taught in Spanish) at `/es/ingles/`. Links from every other locale point there, and the language menu sends a reader whose course is not taught in the language they pick to that language's front page.
 
-**Interface languages.** The site is served in eleven locales (`LINGUA_LOCALES` in `src/lib/locales.ts`): @lumenary/core's six (English, Spanish, Arabic, Hindi, Simplified Chinese, Swahili) and five more, French, Portuguese, Bengali, Russian and Indonesian, because planned courses are taught in them (`src/lib/pairs.ts`: English through each of the five, Arabic through French, Spanish through Portuguese) and a course's pages can only exist in a locale the site has. Every locale has the front, about and progress pages; until a course is taught in one of the five, its front page lists the courses taught in other languages, linked to their own locale, and the pairs table shows its pairs as pending. The same list goes to `createI18n`, the routing (and so the language menu) and the root page, which picks among the eleven (`pt-BR` and `pt-PT` read Portuguese, `fr-CA` French, `bn-IN` and `bn-BD` Bengali). Links to lumenary.academy, which has only the six, use English for the five. To add a locale: add it to @lumenary/core first (its metadata and shared strings), then to `LINGUA_LOCALES`, with `src/i18n/messages/<locale>.json` and its loader in `src/lib/site.ts`.
+**Finding a course.** The front page does not list every course. It asks, in the reader's language, "I want to learn [language ▾] in [language ▾]" (`src/components/LearnPicker.tsx`): the first menu lists every language with a course or a planned pair, the second the languages it is taught in, starting on the page's own language where it can. A pair with a course links to it; a pair that is only planned says it is coming, with no link. The choices come from the courses and `src/lib/pairs.ts` (`src/lib/picker.ts`), so a new course appears there by itself. The link reads, in the course's own language, the course's entry in `START` (`src/app/[locale]/page.tsx`: "Aprende inglés"), or "Open the course" without one. Without JavaScript the menus give way to a plain table of the same choices, each course a link. `/<locale>/courses/` lists every course under the language it teaches, with the planned pairs, for anyone who wants to browse. `tests/picker.test.ts` checks all of this.
+
+**Interface languages.** The site is served in eleven locales (`LINGUA_LOCALES` in `src/lib/locales.ts`): @lumenary/core's six (English, Spanish, Arabic, Hindi, Simplified Chinese, Swahili) and five more, French, Portuguese, Bengali, Russian and Indonesian, because planned courses are taught in them (`src/lib/pairs.ts`: English through each of the five, Arabic through French, Spanish through Portuguese) and a course's pages can only exist in a locale the site has. Every locale has the front, about and progress pages; until a course is taught in one of the five, its front page's picker offers the courses taught in other languages, linked to their own locale, and says that its own pairs are coming. The same list goes to `createI18n`, the routing (and so the language menu) and the root page, which picks among the eleven (`pt-BR` and `pt-PT` read Portuguese, `fr-CA` French, `bn-IN` and `bn-BD` Bengali). Links to lumenary.academy, which has only the six, use English for the five. To add a locale: add it to @lumenary/core first (its metadata and shared strings), then to `LINGUA_LOCALES`, with `src/i18n/messages/<locale>.json` and its loader in `src/lib/site.ts`.
 
 The front page ends with one plain section, "Tutors & classes" (`lingua.tutors.*`): the lessons are free and complete on their own, and anyone who wants a person to teach them can find independent tutors and organisations' lessons and classes on Gideon Tasks, a separate marketplace run by Gideon Solutions, LLC, under the same ownership as Lumenary Academy. It is the site's only pointer to tutors and classes: one link (`TUTORING_URL` in `src/lib/links.ts`), with no prices, on the front page only, never in a lesson. `tests/tutors.test.ts` checks this.
 
@@ -114,9 +119,10 @@ npx cap open ios       # Xcode (macOS); or: npx cap open android (Android Studio
 Every non-English interface string is an unreviewed machine draft. Most come from the main Lumenary repository's catalogues. These were written for this site and have had no review at all; please check them in `src/i18n/messages/{es,ar,hi,sw,zh-Hans}.json`:
 
 - `nav.courses`, `nav.short.courses`
-- `lingua.eyebrow`, `lingua.coursesTitle`, `lingua.learn`, `lingua.taughtIn`
+- `lingua.eyebrow`, `lingua.coursesTitle`, `lingua.taughtIn`
 - `lingua.howTitle`, `lingua.howLevels`, `lingua.howLessons`, `lingua.howListen`, `lingua.howFree` (reworded on 22 November 2026: it now says "no third-party ads", not "no advertising")
-- `lingua.pairsTitle`, `lingua.pairsLead`, `lingua.pairLearn`, `lingua.pairVia`, `lingua.pairStatus` (`lingua.pairsLead` and `lingua.about.what` were reworded on 1 December 2026 to name no count and no list of courses, so a new course never needs them changed)
+- `lingua.pairsLead`, `lingua.pairLearn`, `lingua.pairVia` (`lingua.pairsLead` and `lingua.about.what` were reworded on 1 December 2026 to name no count and no list of courses, so a new course never needs them changed)
+- `lingua.picker.sentence`, `lingua.picker.coming`, `lingua.picker.comingOption`, `lingua.picker.all` (added on 1 December 2026, with the front page's picker, in all eleven locales). `lingua.picker.sentence` is one sentence with a placeholder for each menu, `{learn}` (the language learned) and `{via}` (the language it is taught in), which a translation may put in any order: Chinese, Hindi and Bengali name the teaching language first (我想用{via}学习{learn}). The menus show CLDR names as they are, so each sentence is built to read with them: Arabic "باللغة {via}" (the names carry the article), Indonesian "bahasa {learn} dalam bahasa {via}" (the names have no "bahasa"), Bengali "{via} ভাষায়". The picker's menus are labelled for screen readers with `lingua.pairLearn` and `lingua.pairVia`.
 - `lingua.academyTitle`, `lingua.here`, `lingua.visitAcademy`, `lingua.footerMission`
 - `lingua.scientiaText` (added on 22 November 2026: the Lumenary Scientia card on the front page, copied from @lumenary/core's `divisions.scientiaText` drafts with "no advertising" changed to "no third-party ads"; the core string itself still says "no advertising")
 - `lingua.about.title`, `lingua.about.lead`, `lingua.about.what`, `lingua.about.free`, `lingua.about.review`, `lingua.about.reflection`, `lingua.about.source` (`lingua.about.free` was reworded on 22 November 2026: it now says "no third-party ads", not "no advertising"; `lingua.about.what` on 1 December 2026, to name English taught in English)
@@ -130,7 +136,7 @@ Every non-English interface string is an unreviewed machine draft. Most come fro
 **French, Portuguese, Bengali, Russian and Indonesian** (added on 1 December 2026, with @lumenary/core 0.3.0): every string in `src/i18n/messages/{fr,pt,bn,ru,id}.json`, and every shared string in @lumenary/core's catalogues for the same five, is a new machine draft that no one has reviewed. So is @lumenary/core's `language.draftNote` (the language menu's note) in every locale. The catalogues have no plural syntax, so each string with a number is built to read correctly for any number. Please check these first:
 
 - **French** (`fr`):
-  - `lingua.learn` "Langue apprise : {language}" and `lingua.taughtIn` "Enseigné en {language}": built to need no article before the CLDR language names (anglais, chinois…).
+  - `lingua.picker.sentence` "Je veux apprendre : {learn}, enseigné en {via}" and `lingua.taughtIn` "Enseigné en {language}": built to need no article before the CLDR language names (anglais, chinois…).
   - `language.fallbackNotice` with the capitalised native names ("en Français").
   - Achievements as "Succès"; Wonder Trails as "Sentiers d’émerveillement".
   - `modes.C` "Calculatoire" and `modes.lens` "Loupe"; "division" as "branche".
@@ -146,7 +152,7 @@ Every non-English interface string is an unreviewed machine draft. Most come fro
 - **Russian** (`ru`):
   - The counting forms, correct for 1, 2, 5 and 21: "Уроков: {n}", "Получено достижений: {n}", "Получено: {unlocked} из {total}".
   - `language.fallbackNotice`, which quotes the native names so they stay undeclined.
-  - `lingua.learn` "Изучайте {language}" and `lingua.taughtIn` "Язык обучения: {language}" (CLDR names are nominative).
+  - `lingua.picker.sentence` "Я хочу изучать {learn}, язык обучения — {via}" and `lingua.taughtIn` "Язык обучения: {language}" (CLDR names are nominative).
   - `modes.H` "Человеческий" and `modes.lens` "Фокус"; Wonder Trails as "Тропы удивления"; the official CEFR title; "отделения" for the divisions.
 - **Indonesian** (`id`):
   - `modes.H` "Manusiawi"; Wonder Trails as "Jalur Keajaiban"; `divisions.pending` "Belum tersedia"; `language.status.canonical` "Sumber kanonis".

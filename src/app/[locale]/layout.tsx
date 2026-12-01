@@ -34,9 +34,9 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   const messages = await i18n.getMessages(locale);
   const t = makeT(messages);
   const all = courses.getCourses();
-  // "Courses" is the front page, which lists them; it is current on every course's pages too.
+  // "Courses" is the front page, whose picker leads to them; it is current on the list of every course and on every course's pages too.
   const nav: NavItem[] = [
-    { key: "courses", path: "", exact: true, also: all.map((c) => c.path) },
+    { key: "courses", path: "", exact: true, also: ["courses", ...all.map((c) => c.path)] },
     { key: "about", path: "about" },
     { key: "progress", path: "progress" },
   ];
