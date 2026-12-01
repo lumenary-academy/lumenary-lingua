@@ -1,0 +1,450 @@
+{
+  "lesson": "who-you-are",
+  "exercises": [
+    {
+      "id": "den-wir-sind-aus-oesterreich",
+      "type": "choice",
+      "prompt": "Complete: *Wir ___ aus Österreich.* (We're from Austria.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You need a form of *sein* (to be).",
+        "*Wir*, *sie* (they) and *Sie* (you, polite) share one form."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "sind",
+          "correct": true,
+          "feedback": "Yes. *Wir sind*, like *sie sind* and *Sie sind*."
+        },
+        {
+          "id": "b",
+          "label": "seid",
+          "correct": false,
+          "feedback": "Not yet: *seid* goes with *ihr* (you, to several friends): *Ihr seid aus Österreich.*"
+        },
+        {
+          "id": "c",
+          "label": "sein",
+          "correct": false,
+          "feedback": "Not yet: *sein* is the infinitive, \"to be\". With *wir*, the form is *sind*."
+        },
+        {
+          "id": "d",
+          "label": "bin",
+          "correct": false,
+          "feedback": "Not yet: *bin* goes with *ich*: *Ich bin aus Österreich.*"
+        }
+      ],
+      "solution": "**Wir sind aus Österreich.** The forms of *sein* are *ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind*. Notice *sind* (with *n*) for *wir* and *sie*, and *seid* (with *e*) for *ihr*."
+    },
+    {
+      "id": "den-who-is-that",
+      "type": "choice",
+      "prompt": "What does *Wer ist das?* mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Wer* looks like an English word, but it isn't that word.",
+        "*Wo* is the German for \"where\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Who is that?",
+          "correct": true,
+          "feedback": "Yes. *Wer* means \"who\"."
+        },
+        {
+          "id": "b",
+          "label": "Where is that?",
+          "correct": false,
+          "feedback": "Not yet: that would be *Wo ist das?* *Wer* means \"who\"."
+        },
+        {
+          "id": "c",
+          "label": "What is that?",
+          "correct": false,
+          "feedback": "Not yet: \"what\" is *was*: *Was ist das?*"
+        },
+        {
+          "id": "d",
+          "label": "Where is he from?",
+          "correct": false,
+          "feedback": "Not yet: that would be *Woher kommt er?* *Wer* means \"who\"."
+        }
+      ],
+      "solution": "**Who is that?** *Wer* (who) and *wo* (where) look like English *where* and *who* the wrong way round, which makes them the classic trap. *Was* is \"what\", *woher* \"where from\", *wohin* \"where to\"."
+    },
+    {
+      "id": "den-question-word-woher",
+      "type": "choice",
+      "prompt": "Choose the question word: *___ kommst du? — Aus Bern.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The answer begins with *aus* (from).",
+        "German has three \"where\" words: one for a place you are in, one for where you come from, one for where you are going."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Woher",
+          "correct": true,
+          "feedback": "Yes. *Woher* asks \"where from\", and the answer starts with *aus*."
+        },
+        {
+          "id": "b",
+          "label": "Wo",
+          "correct": false,
+          "feedback": "Not yet: *wo* asks where something is: *Wo wohnst du? — In Bern.*"
+        },
+        {
+          "id": "c",
+          "label": "Wohin",
+          "correct": false,
+          "feedback": "Not yet: *wohin* asks where someone is going: *Wohin gehst du? — Nach Hause.*"
+        },
+        {
+          "id": "d",
+          "label": "Wer",
+          "correct": false,
+          "feedback": "Not yet: *wer* means \"who\"."
+        }
+      ],
+      "solution": "**Woher kommst du? — Aus Bern.** *Wo* (where: *in Bern*), *woher* (where from: *aus Bern*), *wohin* (where to: *nach Bern*)."
+    },
+    {
+      "id": "den-in-leipzig-i-study-medicine",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German, starting with *In Leipzig*: **In Leipzig I study medicine.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*In Leipzig* is the first element. What must come second?",
+        "\"I study\" (at university) is *ich studiere*; the subject comes after the verb here."
+      ],
+      "answers": [
+        "In Leipzig studiere ich Medizin"
+      ],
+      "feedback": [
+        {
+          "match": "In Leipzig ich studiere Medizin",
+          "message": "Almost: the verb must be the second element. After *In Leipzig*, the verb comes next, then *ich*: *In Leipzig studiere ich Medizin.*"
+        },
+        {
+          "match": "In Leipzig studiert ich Medizin",
+          "message": "Almost: with *ich*, the ending is *-e*: *studiere*."
+        },
+        {
+          "match": "In Leipzig lerne ich Medizin",
+          "message": "Almost: for a university subject German uses *studieren*: *In Leipzig studiere ich Medizin.*"
+        },
+        {
+          "match": "In Leipzig studiere ich die Medizin",
+          "message": "Almost: a subject of study takes no article: *Ich studiere Medizin.*"
+        }
+      ],
+      "solution": "**In Leipzig studiere ich Medizin.** The verb is always the second element of a statement. When something other than the subject comes first, the subject moves behind the verb: *Ich studiere in Leipzig Medizin* becomes *In Leipzig studiere ich Medizin*."
+    },
+    {
+      "id": "den-du-arbeitest-in-wien",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Type the right form of *arbeiten* (one word): *Du ___ in Wien, oder?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With *du*, the ending is *-st*.",
+        "The stem *arbeit-* ends in *t*: German adds an *e* so you can say the ending."
+      ],
+      "answers": [
+        "arbeitest"
+      ],
+      "feedback": [
+        {
+          "match": "arbeitst",
+          "message": "Almost: after a stem in *-t*, German adds an *e* before *-st*: *du arbeitest*."
+        },
+        {
+          "match": "arbeitet",
+          "message": "Not yet: *arbeitet* goes with *er, sie, es* and *ihr*. With *du*: *arbeitest*."
+        },
+        {
+          "match": "arbeiten",
+          "message": "Not yet: *arbeiten* goes with *wir, sie* and *Sie*. With *du*: *arbeitest*."
+        },
+        {
+          "match": "arbeite",
+          "message": "Not yet: *arbeite* goes with *ich*. With *du*: *arbeitest*."
+        }
+      ],
+      "solution": "**Du arbeitest in Wien, oder?** (You work in Vienna, don't you?) Verbs whose stem ends in *-t* or *-d* add an *e* before the endings *-st* and *-t*: *du arbeitest, er arbeitet, ihr arbeitet*."
+    },
+    {
+      "id": "den-er-spricht",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Type the right form of *sprechen* (one word): *Er ___ Deutsch und Italienisch.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With *er*, the ending is *-t*.",
+        "*Sprechen* changes its vowel in the *du* and *er, sie, es* forms: *e* becomes *i*."
+      ],
+      "answers": [
+        "spricht"
+      ],
+      "feedback": [
+        {
+          "match": "sprecht",
+          "message": "Almost: *sprecht* is the *ihr* form. With *er*, the *e* changes to *i*: *spricht*."
+        },
+        {
+          "match": "sprichst",
+          "message": "Almost: *sprichst* is the *du* form. With *er*, the ending is *-t*: *spricht*."
+        },
+        {
+          "match": "sprechen",
+          "message": "Not yet: *sprechen* goes with *wir, sie* and *Sie*. With *er*: *spricht*."
+        },
+        {
+          "match": "spreche",
+          "message": "Not yet: *spreche* goes with *ich*. With *er*: *spricht*."
+        }
+      ],
+      "solution": "**Er spricht Deutsch und Italienisch.** *Sprechen* changes *e* to *i* only with *du* (*sprichst*) and *er, sie, es* (*spricht*); all the other forms keep *e*: *ich spreche, wir sprechen, ihr sprecht*. Languages have a capital letter."
+    },
+    {
+      "id": "den-answer-a-negative-question-with-doch",
+      "type": "choice",
+      "prompt": "A new colleague asks: *Wohnen Sie nicht in Basel?* (Don't you live in Basel?) You **do** live in Basel. What do you say?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The question is negative: it contains *nicht*.",
+        "German has a special word for \"yes, I do\" after a negative question."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Doch, ich wohne in Basel.",
+          "correct": true,
+          "feedback": "Yes. *Doch* contradicts the negative question: \"Yes, I do.\""
+        },
+        {
+          "id": "b",
+          "label": "Ja, ich wohne in Basel.",
+          "correct": false,
+          "feedback": "Not yet: after a negative question, *ja* is unclear; it can sound as if you agree that you don't. Use *doch*."
+        },
+        {
+          "id": "c",
+          "label": "Nein, ich wohne in Basel.",
+          "correct": false,
+          "feedback": "Not yet: *nein* followed by \"I live in Basel\" contradicts itself."
+        },
+        {
+          "id": "d",
+          "label": "Nein, ich wohne nicht in Basel.",
+          "correct": false,
+          "feedback": "Not yet: this says you *don't* live in Basel."
+        }
+      ],
+      "solution": "**Doch, ich wohne in Basel.** After a negative question, *doch* means \"on the contrary, yes\". *Nein* agrees with the negative: *Nein, ich wohne nicht in Basel.* After a positive question, *ja* and *nein* work as in English."
+    },
+    {
+      "id": "den-i-am-a-teacher-woman",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **I'm a teacher.** (The speaker is a woman.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A woman's job title usually adds *-in*.",
+        "After *sein*, a job takes no article."
+      ],
+      "answers": [
+        "Ich bin Lehrerin"
+      ],
+      "feedback": [
+        {
+          "match": "Ich bin eine Lehrerin",
+          "message": "Almost: after *sein*, a job takes no article: *Ich bin Lehrerin.*"
+        },
+        {
+          "match": "Ich bin Lehrer",
+          "message": "Almost: *Lehrer* is a man. A woman says *Lehrerin*, with *-in*."
+        },
+        {
+          "match": "Ich bin ein Lehrer",
+          "message": "Almost: no article after *sein* with a job, and a woman adds *-in*: *Ich bin Lehrerin.*"
+        },
+        {
+          "match": "Ich bin eine Lehrer",
+          "message": "Almost: no article after *sein* with a job, and a woman adds *-in*: *Ich bin Lehrerin.*"
+        }
+      ],
+      "solution": "**Ich bin Lehrerin.** Two differences from English: no article with a job after *sein*, and a feminine form in *-in* (*Lehrer → Lehrerin*, *Arzt → Ärztin*, *Koch → Köchin*). A man says *Ich bin Lehrer.*"
+    },
+    {
+      "id": "den-she-comes-from-switzerland",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **She comes from Switzerland.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"She comes\" is *sie kommt*; \"from\" a country is *aus*.",
+        "*Schweiz* is one of the few countries with an article. Use the fixed phrase from the lesson."
+      ],
+      "answers": [
+        "Sie kommt aus der Schweiz"
+      ],
+      "feedback": [
+        {
+          "match": "Sie kommt aus Schweiz",
+          "message": "Almost: Switzerland always has its article: *aus der Schweiz*."
+        },
+        {
+          "match": "Sie kommt aus die Schweiz",
+          "message": "Almost: the fixed phrase is *aus der Schweiz*. The reason (the dative) comes in A2."
+        },
+        {
+          "match": "Sie kommt von der Schweiz",
+          "message": "Almost: for the country you come from, German uses *aus*: *aus der Schweiz*."
+        },
+        {
+          "match": "Sie kommen aus der Schweiz",
+          "message": "Almost: *sie kommen* is \"they come\" (or *Sie kommen*, \"you come\"). For \"she comes\": *Sie kommt aus der Schweiz.*"
+        }
+      ],
+      "solution": "**Sie kommt aus der Schweiz.** Most countries have no article (*aus Deutschland*, *aus Österreich*), but *die Schweiz*, *die Türkei* and *die USA* do, and after *aus* they become *aus der Schweiz*, *aus der Türkei*, *aus den USA*. Learn these as fixed phrases for now."
+    },
+    {
+      "id": "den-anna-from-vienna-nationality",
+      "type": "choice",
+      "prompt": "Anna is from Vienna. She says: *Ich bin ___.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You need the word for a person, not the country.",
+        "Anna is a woman: which ending marks a woman?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Österreicherin",
+          "correct": true,
+          "feedback": "Yes: *Österreicher* + *-in* for a woman."
+        },
+        {
+          "id": "b",
+          "label": "Österreicher",
+          "correct": false,
+          "feedback": "Not yet: *Österreicher* is an Austrian man. Anna adds *-in*."
+        },
+        {
+          "id": "c",
+          "label": "Österreich",
+          "correct": false,
+          "feedback": "Not yet: *Österreich* is the country. *Ich bin aus Österreich* would work, but not *Ich bin Österreich*."
+        },
+        {
+          "id": "d",
+          "label": "Österreichisch",
+          "correct": false,
+          "feedback": "Not yet: *österreichisch* is the adjective \"Austrian\" (as in *das österreichische Deutsch*), not a word for a person."
+        }
+      ],
+      "solution": "**Ich bin Österreicherin.** Words for people add *-in* for a woman: *Österreicher → Österreicherin*, *Schweizer → Schweizerin*. *Deutsch* is special: *Ich bin Deutscher* (a man), *Ich bin Deutsche* (a woman). *Ich bin aus Österreich* is another correct way to say it."
+    },
+    {
+      "id": "den-swiss-national-languages",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which are national languages of Switzerland? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "There are four.",
+        "One of them is spoken by a small minority in the canton of Graubünden."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Deutsch",
+          "correct": true,
+          "feedback": "Yes: German is spoken by most Swiss people, in the north, centre and east."
+        },
+        {
+          "id": "b",
+          "label": "Französisch",
+          "correct": true,
+          "feedback": "Yes: French is spoken in the west."
+        },
+        {
+          "id": "c",
+          "label": "Italienisch",
+          "correct": true,
+          "feedback": "Yes: Italian is spoken in Ticino and parts of Graubünden."
+        },
+        {
+          "id": "d",
+          "label": "Rätoromanisch",
+          "correct": true,
+          "feedback": "Yes: Romansh, spoken by a small minority in Graubünden."
+        },
+        {
+          "id": "e",
+          "label": "Englisch",
+          "correct": false,
+          "feedback": "Not this one: many Swiss people speak English, but it is not a national language."
+        },
+        {
+          "id": "f",
+          "label": "Luxemburgisch",
+          "correct": false,
+          "feedback": "Not this one: Luxembourgish is the language of Luxembourg."
+        }
+      ],
+      "solution": "Switzerland has four national languages: **Deutsch, Französisch, Italienisch** and **Rätoromanisch** (Romansh). German-speaking Swiss speak Swiss German dialects in everyday life and write Standard German."
+    },
+    {
+      "id": "den-do-you-speak-english-verb-first",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Ask your new manager, with the verb first: **Do you speak English?** (Use *Sie*.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "German has no *do* in questions: put the verb first, then the subject.",
+        "With *Sie*, the verb looks like the infinitive."
+      ],
+      "answers": [
+        "Sprechen Sie Englisch"
+      ],
+      "feedback": [
+        {
+          "match": "Sie sprechen Englisch",
+          "message": "With a rising voice, that works as a question in speech. But this exercise asks for the verb first: *Sprechen Sie Englisch?*"
+        },
+        {
+          "match": "Sprichst du Englisch",
+          "message": "That is the *du* form. Your new manager gets *Sie*: *Sprechen Sie Englisch?*"
+        },
+        {
+          "match": "Spricht Sie Englisch",
+          "message": "Almost: with *Sie*, the verb is *sprechen*: *Sprechen Sie Englisch?*"
+        },
+        {
+          "match": "Sprecht Sie Englisch",
+          "message": "Almost: *sprecht* is the *ihr* form. With *Sie*: *Sprechen Sie Englisch?*"
+        }
+      ],
+      "solution": "**Sprechen Sie Englisch?** A yes/no question puts the verb first: *Sprechen Sie…?*, *Wohnst du…?*, *Bist du…?* There is no *do*: English \"Do you speak…?\" is German \"Speak you…?\". With *Sie* the verb is *sprechen*; to a friend, *Sprichst du Englisch?*"
+    }
+  ]
+}
