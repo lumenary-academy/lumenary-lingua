@@ -168,27 +168,33 @@ describe.each(LINGUA_LOCALES)("the courses page in %s", (locale) => {
     }
   });
 
-  it("switches between the list, the default, and the matrix", async () => {
+  it("switches between the list, the default, the matrix and all languages", async () => {
     const t = makeT(await i18n.getMessages(locale));
     const { browser } = await page(locale);
     const pressed = (html: string) => [...html.matchAll(/<button type="button" aria-pressed="(true|false)"[^>]*>[\s\S]*?<\/button>/g)].map((m) => m[1]);
     const list = filtered(browser, NO_FILTER);
     expect(list).toContain(`<div role="group" aria-label="${t("lingua.matrix.view")}"`);
-    expect(pressed(list)).toEqual(["true", "false"]);
+    expect(pressed(list)).toEqual(["true", "false", "false"]);
     expect(listOf(list)).not.toMatch(/<div hidden=""><section/);
     expect(list).toContain(`<div id="${COURSES_MATRIX_ID}" class="hidden">`);
     const matrix = filtered(browser, NO_FILTER, "matrix");
-    expect(pressed(matrix)).toEqual(["false", "true"]);
+    expect(pressed(matrix)).toEqual(["false", "true", "false"]);
     expect(matrix).toContain(`<div id="${COURSES_MATRIX_ID}">`);
     expect(listOf(matrix)).toMatch(/<div hidden=""><section id="learn-/);
     for (const key of ["list", "matrix"]) expect(list).toContain(t(`lingua.matrix.${key}`));
+    expect(list).toContain(t("lingua.languages.view"));
+    // All languages: the filters do not apply, so they are hidden there.
+    const languages = filtered(browser, NO_FILTER, "languages");
+    expect(pressed(languages)).toEqual(["false", "false", "true"]);
+    expect(languages).toContain(`<div id="${COURSES_MATRIX_ID}" class="hidden">`);
+    expect(languages).toMatch(/<form role="search"[^>]* hidden=""/);
   });
 
   it("without JavaScript, holds every course as a link and every planned pair, and hides the filters", async () => {
     const t = makeT(await i18n.getMessages(locale));
     const { tree } = await page(locale);
     const html = decode(renderToStaticMarkup(tree));
-    expect(html).toContain(`<noscript><style>#${COURSES_FILTER_ID}{display:none}#${COURSES_MATRIX_ID}{display:block !important;margin-top:2.5rem}</style></noscript>`);
+    expect(html).toContain(`<noscript><style>#${COURSES_FILTER_ID}{display:none}#${COURSES_MATRIX_ID},#courses-languages{display:block !important;margin-top:2.5rem}</style></noscript>`);
     expect(html).toContain(`id="${COURSES_FILTER_ID}"`);
     // The list first, shown; then the matrix, which the style above shows too.
     expect(html.indexOf(`id="learn-`)).toBeLessThan(html.indexOf(`id="${COURSES_MATRIX_ID}"`));

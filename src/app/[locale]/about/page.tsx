@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
 import { DIVISIONS } from "@lumenary/core/brand";
 import { PageHeader } from "@lumenary/core/ui";
-import { i18n, matrixFor, matrixLabels, orderNote } from "@/lib/site";
+import { href, i18n, matrixFor, matrixLabels, orderNote } from "@/lib/site";
+import { TOP_COUNT } from "@/lib/languages";
 import { PairsMatrix } from "@/components/PairsMatrix";
 import { LANGUAGE_ORDER_ID, OrderNote } from "@/components/OrderNote";
 import { SOURCE_URL, academyPage } from "@/lib/links";
@@ -50,6 +51,12 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
             <PairsMatrix matrix={matrixFor(locale)} labels={matrixLabels(t)} />
           </div>
           <OrderNote {...orderNote(locale, t)} className="mx-auto mt-4 max-w-3xl" />
+          {/* The world's most spoken languages, most not taught here yet: the courses page's third view. */}
+          <p className="mx-auto mt-3 max-w-3xl">
+            <a href={`${href(locale, "courses")}?view=languages`} className="link font-semibold">
+              {t("lingua.languages.seeAll", { n: TOP_COUNT })}
+            </a>
+          </p>
         </section>
         {/* Why every list of languages on the site goes by number of speakers: the line under each links here. */}
         <section id={LANGUAGE_ORDER_ID} className="mx-auto mt-12 max-w-3xl scroll-mt-20" aria-labelledby={`${LANGUAGE_ORDER_ID}-title`}>
