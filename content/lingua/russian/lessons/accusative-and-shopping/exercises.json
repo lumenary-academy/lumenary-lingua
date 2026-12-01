@@ -1,0 +1,293 @@
+{
+  "lesson": "accusative-and-shopping",
+  "exercises": [
+    {
+      "id": "ru-acc-which-object-changes",
+      "type": "choice",
+      "prompt": "In only one of these sentences does the object look different from its dictionary form. Which one?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Only two kinds of noun change: those ending in -а or -я, and masculine nouns for people and animals.",
+        "Look for a noun whose dictionary form ends in -а."
+      ],
+      "options": [
+        { "id": "a", "label": "Я ем хлеб.", "correct": false, "feedback": "Not yet: хлеб is a masculine thing, so its accusative looks just like the nominative." },
+        { "id": "b", "label": "Я пью молоко́.", "correct": false, "feedback": "Not yet: молоко́ is neuter, and neuter nouns never change in the accusative." },
+        { "id": "c", "label": "Я ви́жу ма́му.", "correct": true, "feedback": "Yes: ма́ма ends in -а, so the object is ма́му." },
+        { "id": "d", "label": "Да́йте, пожа́луйста, соль.", "correct": false, "feedback": "Not yet: соль is feminine, but it ends in -ь, and those nouns don't change in the accusative." }
+      ],
+      "solution": "**Я ви́жу ма́му.** Nouns in -а change it to -у (ма́ма → ма́му). Masculine things (хлеб), neuter nouns (молоко́) and feminine nouns in -ь (соль) keep their dictionary form."
+    },
+    {
+      "id": "ru-acc-i-love-mum",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **ма́ма** in the accusative: *Я люблю́ ___.* (I love my mum.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ма́ма is the object of люблю́.",
+        "A noun in -а changes its -а to -у."
+      ],
+      "answers": [
+        "ма́му",
+        "маму"
+      ],
+      "feedback": [
+        { "match": "ма́ма", "message": "Almost: that is the dictionary form. As the object, -а becomes -у: ма́му." },
+        { "match": "мама", "message": "Almost: that is the dictionary form. As the object, -а becomes -у: ма́му." },
+        { "match": "ма́мы", "message": "Not yet: that ending belongs to another case. For the object, -а becomes -у: ма́му." },
+        { "match": "мамы", "message": "Not yet: that ending belongs to another case. For the object, -а becomes -у: ма́му." },
+        { "match": "ма́ме", "message": "Not yet: that is the form for \"in\" or \"about\" (о ма́ме). For the object, use ма́му." },
+        { "match": "маме", "message": "Not yet: that is the form for \"in\" or \"about\" (о ма́ме). For the object, use ма́му." }
+      ],
+      "solution": "**ма́му**: *Я люблю́ ма́му.* Nouns ending in -а take -у in the accusative."
+    },
+    {
+      "id": "ru-acc-waiting-for-brother",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **брат** in the accusative: *Я жду ___.* (I'm waiting for my brother.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A brother is a person: is брат a masculine thing or a masculine person?",
+        "Masculine people and animals add -а."
+      ],
+      "answers": [
+        "бра́та",
+        "брата"
+      ],
+      "feedback": [
+        { "match": "брат", "message": "Almost: only masculine things stay the same. A brother is a person, so add -а: бра́та." },
+        { "match": "бра́ту", "message": "Not yet: that is another case, which you will meet later. For the object, a masculine person adds -а: бра́та." },
+        { "match": "брату", "message": "Not yet: that is another case, which you will meet later. For the object, a masculine person adds -а: бра́та." },
+        { "match": "для бра́та", "message": "Almost: ждать needs no word for \"for\". Just бра́та." },
+        { "match": "для брата", "message": "Almost: ждать needs no word for \"for\". Just бра́та." }
+      ],
+      "solution": "**бра́та**: *Я жду бра́та.* Masculine nouns for people and animals add -а in the accusative, and ждать takes its object directly, with no word for \"for\"."
+    },
+    {
+      "id": "ru-acc-waiting-for-father",
+      "type": "choice",
+      "prompt": "*Мы ждём ___.* (We're waiting for Father.) The dictionary form is **оте́ц**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A father is a person, so the noun takes -а.",
+        "The е of оте́ц drops out when an ending is added."
+      ],
+      "options": [
+        { "id": "a", "label": "оте́ц", "correct": false, "feedback": "Not yet: a father is a person, so the accusative isn't the same as the dictionary form." },
+        { "id": "b", "label": "оте́ца", "correct": false, "feedback": "Almost: the ending is right, but the е drops out when an ending is added: отца́." },
+        { "id": "c", "label": "отца́", "correct": true, "feedback": "Yes: -а for a masculine person, and the е drops out: отца́." },
+        { "id": "d", "label": "отцу́", "correct": false, "feedback": "Not yet: that is another case (\"to Father\"). The object takes -а: отца́." }
+      ],
+      "solution": "**Мы ждём отца́.** оте́ц is a masculine person, so it adds -а, and its е drops out, as it does in every form with an ending. Compare огуре́ц (cucumber), a thing, which stays огуре́ц."
+    },
+    {
+      "id": "ru-acc-water-please",
+      "type": "choice",
+      "prompt": "How do you ask for water? *Да́йте, пожа́луйста, ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "вода́ ends in -а, so the ending becomes -у.",
+        "Watch the stress: it moves in this word."
+      ],
+      "options": [
+        { "id": "a", "label": "вода́", "correct": false, "feedback": "Not yet: that is the dictionary form. As the object, -а becomes -у." },
+        { "id": "b", "label": "воду́", "correct": false, "feedback": "Almost: the ending is right, but the stress moves to the first syllable: во́ду." },
+        { "id": "c", "label": "во́ду", "correct": true, "feedback": "Yes: -а becomes -у, and the stress moves forward: во́ду." },
+        { "id": "d", "label": "воды́", "correct": false, "feedback": "Not yet: that ending belongs to another case. The object is во́ду." }
+      ],
+      "solution": "**Да́йте, пожа́луйста, во́ду.** вода́ takes -у like every noun in -а, and it is one of a few short feminine nouns whose stress moves forward in the accusative (зима́ → зи́му, среда́ → в сре́ду)."
+    },
+    {
+      "id": "ru-acc-they-want-tea",
+      "type": "choice",
+      "prompt": "Choose the right form of хоте́ть: *Они́ ___ чай.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Они́ is plural.",
+        "The plural of хоте́ть is like the second conjugation: хоти́м, хоти́те, …"
+      ],
+      "options": [
+        { "id": "a", "label": "хочу́", "correct": false, "feedback": "Not yet: хочу́ goes with я." },
+        { "id": "b", "label": "хо́чет", "correct": false, "feedback": "Not yet: хо́чет is for он or она́. Они́ needs the plural." },
+        { "id": "c", "label": "хотя́т", "correct": true, "feedback": "Yes: они́ хотя́т." },
+        { "id": "d", "label": "хо́чут", "correct": false, "feedback": "Almost: a good guess from the singular, but the plural of хоте́ть is like the second conjugation: хотя́т." }
+      ],
+      "solution": "**Они́ хотя́т чай.** хоте́ть: я хочу́, ты хо́чешь, он хо́чет, мы хоти́м, вы хоти́те, они́ хотя́т. The singular has ч, the plural т."
+    },
+    {
+      "id": "ru-acc-i-want-coffee",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **I want coffee.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"I want\" is я хочу́.",
+        "ко́фе is borrowed and never changes."
+      ],
+      "answers": [
+        "Я хочу́ ко́фе",
+        "Я хочу кофе",
+        "Хочу́ ко́фе",
+        "Хочу кофе"
+      ],
+      "feedback": [
+        { "match": "Я хо́чет ко́фе", "message": "Almost: хо́чет is for он or она́. With я, say хочу́." },
+        { "match": "Я хочет кофе", "message": "Almost: хо́чет is for он or она́. With я, say хочу́." },
+        { "match": "Я хо́чешь ко́фе", "message": "Almost: хо́чешь is for ты. With я, say хочу́." },
+        { "match": "Я хочешь кофе", "message": "Almost: хо́чешь is for ты. With я, say хочу́." },
+        { "match": "Я хочу́ ко́фу", "message": "Almost: ко́фе is a borrowed word and never changes its ending: Я хочу́ ко́фе." },
+        { "match": "Я хочу кофу", "message": "Almost: ко́фе is a borrowed word and never changes its ending: Я хочу́ ко́фе." }
+      ],
+      "solution": "**Я хочу́ ко́фе.** хоте́ть takes the accusative, but borrowed nouns ending in -е, like ко́фе, кафе́ and меню́, never change. Among friends that is fine; in a café, *Мне ко́фе, пожа́луйста* or *Мо́жно ко́фе?* sounds politer."
+    },
+    {
+      "id": "ru-acc-i-see-her",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Answer with a pronoun: *Ты ви́дишь А́нну? — Да, я ___ ви́жу.* (Yes, I can see her.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "А́нна is a woman, so you need the object form of она́.",
+        "It is the same word as \"her\" in \"her brother\"."
+      ],
+      "answers": [
+        "её",
+        "ее"
+      ],
+      "feedback": [
+        { "match": "она́", "message": "Almost: она́ is the subject form. The object of ви́жу is её." },
+        { "match": "она", "message": "Almost: она́ is the subject form. The object of ви́жу is её." },
+        { "match": "его́", "message": "Not yet: его́ is \"him\", or \"it\" for a masculine noun. For А́нна, use её." },
+        { "match": "его", "message": "Not yet: его́ is \"him\", or \"it\" for a masculine noun. For А́нна, use её." },
+        { "match": "ей", "message": "Not yet: ей is \"to her\", a form for a later lesson. The object is её." }
+      ],
+      "solution": "**её**: *Да, я её ви́жу.* The object pronouns are меня́, тебя́, его́, её, нас, вас, их, and a pronoun object usually comes before the verb."
+    },
+    {
+      "id": "ru-acc-which-agree",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these can follow *Я ви́жу …*? Choose all that are right.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With a masculine person, the possessive becomes моего́ and the noun adds -а.",
+        "A feminine noun in -а takes -у, and its possessive takes -ю: мою́."
+      ],
+      "options": [
+        { "id": "a", "label": "моего́ бра́та", "correct": true, "feedback": "Yes: a masculine person, so моего́ and бра́та." },
+        { "id": "b", "label": "мою́ сестру́", "correct": true, "feedback": "Yes: feminine, so мою́ and сестру́." },
+        { "id": "c", "label": "мой дом", "correct": true, "feedback": "Yes: a house is a masculine thing, so nothing changes." },
+        { "id": "d", "label": "мой бра́та", "correct": false, "feedback": "Not yet: the noun is right, but the possessive must agree with it: моего́ бра́та." },
+        { "id": "e", "label": "моя́ сестру́", "correct": false, "feedback": "Not yet: моя́ is the nominative. With сестру́ the possessive becomes мою́." }
+      ],
+      "solution": "**моего́ бра́та, мою́ сестру́, мой дом.** Adjectives and possessives change together with their noun: a masculine person takes моего́, но́вого; a feminine noun takes мою́, но́вую; a masculine thing stays as it is."
+    },
+    {
+      "id": "ru-acc-new-bag",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **I'm buying a new bag.** Use покупа́ть.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"I'm buying\" is я покупа́ю.",
+        "Both но́вая and су́мка are feminine: both change in the accusative."
+      ],
+      "answers": [
+        "Я покупа́ю но́вую су́мку",
+        "Я покупаю новую сумку",
+        "Покупа́ю но́вую су́мку",
+        "Покупаю новую сумку"
+      ],
+      "feedback": [
+        { "match": "Я покупа́ю но́вая су́мка", "message": "Almost: the bag is the object, so both words change: но́вую су́мку." },
+        { "match": "Я покупаю новая сумка", "message": "Almost: the bag is the object, so both words change: но́вую су́мку." },
+        { "match": "Я покупа́ю но́вая су́мку", "message": "Almost: the noun is right, and the adjective changes too: но́вую су́мку." },
+        { "match": "Я покупаю новая сумку", "message": "Almost: the noun is right, and the adjective changes too: но́вую су́мку." },
+        { "match": "Я покупа́ю но́вую су́мка", "message": "Almost: the adjective is right, and the noun changes too: су́мку." },
+        { "match": "Я покупаю новую сумка", "message": "Almost: the adjective is right, and the noun changes too: су́мку." },
+        { "match": "Я покупа́ю но́вого су́мку", "message": "Almost: но́вого is for a masculine person. A bag is feminine: но́вую су́мку." },
+        { "match": "Я покупаю нового сумку", "message": "Almost: но́вого is for a masculine person. A bag is feminine: но́вую су́мку." }
+      ],
+      "solution": "**Я покупа́ю но́вую су́мку.** In the accusative, a feminine adjective changes like но́вая → но́вую, and the noun like су́мка → су́мку."
+    },
+    {
+      "id": "ru-acc-going-to-market",
+      "type": "choice",
+      "prompt": "Which sentence means **I'm going to the market**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"To\" a place is в or на with the accusative; \"at\" a place is в or на with the prepositional.",
+        "ры́нок takes на, and as a masculine thing it doesn't change in the accusative."
+      ],
+      "options": [
+        { "id": "a", "label": "Я иду́ на ры́нок.", "correct": true, "feedback": "Yes: на + the accusative answers куда́? (where to?)." },
+        { "id": "b", "label": "Я иду́ на ры́нке.", "correct": false, "feedback": "Not yet: на ры́нке is the prepositional, \"at the market\", for где? After a verb of going, use на ры́нок." },
+        { "id": "c", "label": "Я на ры́нке.", "correct": false, "feedback": "Not yet: that means \"I'm at the market\"." },
+        { "id": "d", "label": "Я иду́ в ры́нок.", "correct": false, "feedback": "Almost: the case is right, but ры́нок takes на: на ры́нке, на ры́нок." }
+      ],
+      "solution": "**Я иду́ на ры́нок.** With the prepositional, в and на say where something is (на ры́нке); with the accusative, where it is going (на ры́нок). A word that takes на for one takes на for the other."
+    },
+    {
+      "id": "ru-acc-waiting-for-you",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian, speaking to a friend: **I'm waiting for you.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"I'm waiting\" is я жду, with no word for \"for\".",
+        "To a friend, \"you\" is ты; its object form is тебя́."
+      ],
+      "answers": [
+        "Я тебя́ жду",
+        "Я тебя жду",
+        "Я жду тебя́",
+        "Я жду тебя",
+        "Жду тебя́",
+        "Жду тебя",
+        "Тебя́ жду",
+        "Тебя жду"
+      ],
+      "feedback": [
+        { "match": "Я жду ты", "message": "Almost: ты is the subject form. As the object, it is тебя́: Я тебя́ жду." },
+        { "match": "Я ты жду", "message": "Almost: ты is the subject form. As the object, it is тебя́: Я тебя́ жду." },
+        { "match": "Я жду для тебя́", "message": "Almost: ждать needs no word for \"for\": Я тебя́ жду." },
+        { "match": "Я жду для тебя", "message": "Almost: ждать needs no word for \"for\": Я тебя́ жду." },
+        { "match": "Я вас жду", "message": "Almost: that is right with вы, to a stranger or to several people. To a friend, say Я тебя́ жду." },
+        { "match": "Я жду вас", "message": "Almost: that is right with вы, to a stranger or to several people. To a friend, say Я жду тебя́." }
+      ],
+      "solution": "**Я тебя́ жду.** (also *Я жду тебя́*) ждать takes the accusative directly, and the object of ты is тебя́. A pronoun object usually comes before the verb."
+    },
+    {
+      "id": "ru-acc-slushayu-vas",
+      "type": "choice",
+      "prompt": "At a market stall, the seller says to you: *Слу́шаю вас.* What does she mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "слу́шать means \"to listen to\", and вас is the object form of вы.",
+        "Think of what a seller says to a new customer."
+      ],
+      "options": [
+        { "id": "a", "label": "How can I help you?", "correct": true, "feedback": "Yes: literally \"I'm listening to you\", the usual way for a seller, waiter or receptionist to offer help." },
+        { "id": "b", "label": "I can't hear you.", "correct": false, "feedback": "Not yet: there is no не, and the seller is ready to listen, not complaining." },
+        { "id": "c", "label": "Listen to me.", "correct": false, "feedback": "Not yet: вас is \"you\" (the object), so the seller is the one listening." },
+        { "id": "d", "label": "I know you.", "correct": false, "feedback": "Not yet: \"I know you\" would be Я вас зна́ю. слу́шать means \"to listen\"." }
+      ],
+      "solution": "**How can I help you?** Слу́шаю вас is literally \"I'm listening to you\": вас is the accusative of вы. You will hear it at counters, in shops and on the phone."
+    }
+  ]
+}
