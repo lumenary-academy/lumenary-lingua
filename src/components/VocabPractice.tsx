@@ -32,6 +32,13 @@ export interface CoreLevelInfo {
   note: string;
   sets: { n: number; count: number; first: string; last: string }[];
 }
+/** Names and places (src/lib/names-places.ts): two lists, each in sets of 100. */
+export interface NamesPlacesInfo {
+  lists: { id: "places" | "names"; title: string; note: string; count: number; sets: { n: number; count: number; first: string; last: string }[] }[];
+  /** How much of everyday text core words cover with and without these names and places, formatted on the server. */
+  coverage?: string;
+  tables: Record<string, React.ReactNode>;
+}
 export interface CoreInfo {
   levels: CoreLevelInfo[];
   /** What C2 means for this language, formatted on the server; none when C2 does not ship. */
@@ -50,6 +57,8 @@ interface Scope {
   file?: string;
   /** The heading to focus when the round ends. */
   focus: string;
+  /** Read only (people's names: there is nothing to write from "a woman's name"). */
+  readOnly?: boolean;
   title: string;
 }
 
@@ -95,6 +104,7 @@ export function VocabPractice({
   lessons,
   tables,
   core,
+  np,
 }: {
   course: string;
   learn: string;
@@ -106,8 +116,11 @@ export function VocabPractice({
   tables: Record<string, React.ReactNode>;
   /** The course's core words, when it has some. */
   core?: CoreInfo;
+  /** The course's names and places, when it has some. */
+  np?: NamesPlacesInfo;
 }) {
   const { t, n } = useI18n();
+  const n2 = n;
   const [ready, setReady] = useState(false);
   const [lesson, setLesson] = useState<VocabLessonInfo | null>(null);
   const [round, setRound] = useState<{ scope: Scope; mode: Mode; key: number } | null>(null);
@@ -122,13 +135,13 @@ export function VocabPractice({
   const panel = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (!inApp() || !core?.levels.length) return;
+    if (!inApp() || (!core?.levels.length && !np?.lists.length)) return;
     setApp(true);
     fetch(PACKS_MANIFEST)
       .then((r) => r.json() as Promise<{ packs: Pack[] }>)
       .then((m) => setPackList(Object.fromEntries(m.packs.filter((p) => p.course === course).map((p) => [p.level, p]))))
       .catch(() => {});
-  }, [course, core]);
+  }, [course, core, np]);
 
   useEffect(() => {
     setReady(true);
@@ -149,9 +162,11 @@ export function VocabPractice({
         <button type="button" className="btn btn-primary btn-sm" onClick={() => start(scope, "read")} aria-describedby={`${scope.focus}-read-help`}>
           <BookOpen size={14} aria-hidden="true" /> {t("vocab.read")}
         </button>
-        <button type="button" className="btn btn-primary btn-sm" onClick={() => start(scope, "write")} aria-describedby={`${scope.focus}-write-help`}>
-          <PenLine size={14} aria-hidden="true" /> {t("vocab.write")}
-        </button>
+        {!scope.readOnly && (
+          <button type="button" className="btn btn-primary btn-sm" onClick={() => start(scope, "write")} aria-describedby={`${scope.focus}-write-help`}>
+            <PenLine size={14} aria-hidden="true" /> {t("vocab.write")}
+          </button>
+        )}
         <span id={`${scope.focus}-read-help`} className="sr-only">
           {t("vocab.readHelp")}
         </span>
@@ -265,6 +280,54 @@ export function VocabPractice({
                       </div>
                     )}
                     {!app && core.tables[l.id]}
+                  </section>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      )}
+      {np && np.lists.length > 0 && (
+        <section aria-labelledby="names-places" className="space-y-6 border-t border-line pt-10">
+          <div>
+            <h2 id="names-places" className="text-3xl font-semibold text-ink">
+              {t("vocab.np.title")}
+            </h2>
+            <p className="mt-2 max-w-2xl text-ink-2">{t("vocab.np.lead", { language: learnName })}</p>
+            {np.coverage && <p className="mt-2 max-w-2xl text-ink-2">{np.coverage}</p>}
+            <p className="mt-2 max-w-2xl text-sm text-ink-2">{t("vocab.np.credit")}</p>
+          </div>
+          <ol className="space-y-6">
+            {np.lists.map((l) => {
+              const n = sets[l.id] ?? 1;
+              const set = l.sets.find((x) => x.n === n) ?? l.sets[0]!;
+              const file = `/vocabulary/${course}/names-places/${l.id}-${String(set.n).padStart(3, "0")}.json`;
+              return (
+                <li key={l.id}>
+                  <section id={`np-${l.id}`} className="card scroll-mt-24 p-5" aria-labelledby={`np-${l.id}-title`}>
+                    <h3 id={`np-${l.id}-title`} tabIndex={-1} className="text-2xl font-semibold text-ink outline-none">
+                      {l.title}
+                    </h3>
+                    <p className="mt-1 text-sm text-muted">
+                      {t("vocab.words", { n: n2(l.count) })}. {l.note}
+                    </p>
+                    {ready && app && packList[l.id] && <PackControls pack={packList[l.id]!} onChange={(state) => setPackStates((prev) => ({ ...prev, [l.id]: state }))} />}
+                    {ready && (!app || packStates[l.id] === "ready") && (
+                      <div className="mt-4">
+                        <label className="block text-sm font-semibold text-ink-2" htmlFor={`np-${l.id}-set`}>
+                          {t("vocab.core.set")}
+                        </label>
+                        <select id={`np-${l.id}-set`} className="input mt-1 w-full max-w-md" value={set.n} onChange={(e) => setSets({ ...sets, [l.id]: Number(e.target.value) })}>
+                          {l.sets.map((x) => (
+                            <option key={x.n} value={x.n}>
+                              {t("vocab.core.setOption", { n: String(x.n), first: x.first, last: x.last })}
+                            </option>
+                          ))}
+                        </select>
+                        {buttons({ level: l.id, file, focus: `np-${l.id}-title`, readOnly: l.id === "names", title: `${l.title} · ${t("vocab.np.set", { n: String(set.n) })}` }, set.count)}
+                      </div>
+                    )}
+                    {!app && np.tables[l.id]}
                   </section>
                 </li>
               );
@@ -472,7 +535,7 @@ function Round({
   }
   if (!word) return null;
 
-  const key = vocabKey(course, word.w);
+  const key = vocabKey(course, word.k ?? word.w);
   const finish = (ok: boolean) => {
     setVerdict(ok ? { ok: true } : { ok: false });
     setAnswered(true);
@@ -484,7 +547,7 @@ function Round({
       setAgain(new Set(again).add(word));
     }
     // A core word is the course's word (one key with the lessons'), but its practice counts for no lesson level.
-    recordWord(mode === "write" ? key : readKey(course, word.w), ok, scope.file ? `core-${scope.level}` : scope.level);
+    recordWord(mode === "write" ? key : readKey(course, word.k ?? word.w), ok, scope.file ? `core-${scope.level}` : scope.level);
   };
   const next = () => {
     setAt(at + 1);

@@ -1,0 +1,44 @@
+{
+ "cldr": {
+  "cldr-localenames-full": {
+   "url": "https://registry.npmjs.org/cldr-localenames-full/-/cldr-localenames-full-49.0.0.tgz",
+   "sha256": "d00bafb534848f142b3645d6046be81a1094fb00e809cd2c519f5e031198ba11"
+  },
+  "cldr-core": {
+   "url": "https://registry.npmjs.org/cldr-core/-/cldr-core-49.0.0.tgz",
+   "sha256": "085b1c7d83f00692505c79d575c21eea89534466eb3e70b455688851a45c87bc"
+  }
+ },
+ "wikidata": {
+  "capitals": {
+   "query": "SELECT ?item ?iso (MAX(?p) AS ?pop) WHERE {\n  ?country wdt:P31 wd:Q3624078; wdt:P297 ?iso; wdt:P36 ?item . OPTIONAL { ?item wdt:P1082 ?p }\n} GROUP BY ?item ?iso",
+   "rows": 203,
+   "sha256": "0e8057c2e27df5fe130f21a08cf1e345708a37fb1bdeee9028ebf5c99abac29f"
+  },
+  "cities": {
+   "query": "SELECT ?item ?iso (MAX(?p) AS ?pop) WHERE {\n  ?item wdt:P1082 ?p . FILTER(?p >= 250000)\n  ?item wdt:P31/wdt:P279* wd:Q515 . ?item wdt:P17 ?country . ?country wdt:P297 ?iso .\n} GROUP BY ?item ?iso",
+   "rows": 1946,
+   "sha256": "2a00cfcd5cc07d3c79c4f68b86e29772303993ea1e975095d87d864e4b44c7e6"
+  },
+  "regions": {
+   "query": "SELECT ?item ?iso (MAX(?s) AS ?links) WHERE {\n  ?country wdt:P31 wd:Q3624078; wdt:P297 ?iso; wdt:P150 ?item . ?item wikibase:sitelinks ?s .\n} GROUP BY ?item ?iso",
+   "rows": 3754,
+   "sha256": "0e5c806d2c2ac55b00b1c33927fd6c1de5ad7a771fcb25fa3a771a05834756fc"
+  },
+  "rivers": {
+   "query": "SELECT ?item (SAMPLE(?i) AS ?iso) (MAX(?s) AS ?links) WHERE {\n  ?item wdt:P31 wd:Q4022; wikibase:sitelinks ?s . FILTER(?s >= 60)\n  OPTIONAL { ?item wdt:P17 ?c . ?c wdt:P297 ?i }\n} GROUP BY ?item",
+   "rows": 176,
+   "sha256": "231022ecf055c14346c0bd9c36a8a607cf4e8030c8a143a1c83b02956edf4995"
+  },
+  "mountains": {
+   "query": "SELECT ?item (SAMPLE(?i) AS ?iso) (MAX(?s) AS ?links) WHERE {\n  VALUES ?kind { wd:Q8502 wd:Q46831 } ?item wdt:P31 ?kind; wikibase:sitelinks ?s . FILTER(?s >= 70)\n  OPTIONAL { ?item wdt:P17 ?c . ?c wdt:P297 ?i }\n} GROUP BY ?item",
+   "rows": 79,
+   "sha256": "87656fb1b105ceb0ac891c5bd4c4aab5e8c2fb595f9221b68b50a843e9336a62"
+  },
+  "labels": {
+   "items": 5913,
+   "sha256": "10daed2ec30ea04078182fe2063716382b6f03a1055b88b836f7221d4b8b4ee8"
+  }
+ },
+ "retrieved": "Wikidata Query Service; the cached results are what the build reads"
+}
