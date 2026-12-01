@@ -1,0 +1,434 @@
+{
+  "lesson": "amani-wa-nadam",
+  "exercises": [
+    {
+      "id": "fa-amani-wa-nadam-si-elle",
+      "type": "choice",
+      "prompt": "أيّ الكتابتين صحيحة؟ (لو علمت هي…)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*si* تُختصر أمام ضميرين فقط.",
+        "*s'il*، *s'ils*… فماذا عن *elle*؟"
+      ],
+      "solution": "**Si elle avait su…** تُختصر *si* أمام *il* و*ils* فقط (*s'il*، *s'ils*). أما أمام *elle* و*on* فتبقى كاملة: *si elle*، *si on*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Si elle avait su…*",
+          "correct": true,
+          "feedback": "أحسنت! *si* لا تُختصر أمام *elle*."
+        },
+        {
+          "id": "b",
+          "label": "*S'elle avait su…*",
+          "correct": false,
+          "feedback": "ليس بعد: *si* تُختصر أمام *il* و*ils* وحدهما. أمام *elle* تبقى كاملة: *Si elle avait su…*"
+        }
+      ]
+    },
+    {
+      "id": "fa-amani-wa-nadam-si-javais-su",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم إلى الفرنسية، والمقصود الماضي (لم تكن تعلم، فلم تأتِ): **لو علمتُ لجئتُ.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الشرط في الماضي: *si* + *plus-que-parfait* لفعل *savoir*.",
+        "والجواب *conditionnel passé* لفعل *venir*، ومساعده *être*."
+      ],
+      "solution": "**Si j'avais su, je serais venu.** الشرط في الماضي *plus-que-parfait* (*j'avais su*)، والجواب *conditionnel passé* (*je serais venu*، وتكتب المرأة *venue*). ويصحّ أن تبدأ بالجواب: *Je serais venu si j'avais su.*",
+      "answers": [
+        "Si j'avais su, je serais venu",
+        "Si j'avais su, je serais venue",
+        "Si j'avais su je serais venu",
+        "Si j'avais su je serais venue",
+        "Je serais venu si j'avais su",
+        "Je serais venue si j'avais su",
+        "Si je l'avais su, je serais venu",
+        "Si je l'avais su, je serais venue"
+      ],
+      "feedback": [
+        {
+          "match": "Si j'aurais su, je serais venu",
+          "message": "قريب: هذا أشهر خطأ في الفرنسية. بعد *si* لا يأتي *conditionnel*: *Si j'avais su, je serais venu*."
+        },
+        {
+          "match": "Si je savais, je viendrais",
+          "message": "قريب: هذا للحاضر («لو كنت أعلم الآن لأتيت»). للماضي: *Si j'avais su, je serais venu*."
+        },
+        {
+          "match": "Si j'avais su, j'aurais venu",
+          "message": "قريب جدًا: *venir* يأخذ *être*: *je serais venu*."
+        }
+      ]
+    },
+    {
+      "id": "fa-amani-wa-nadam-forme-juste",
+      "type": "choice",
+      "prompt": "أيّ الجمل الثلاث صحيحة؟ (لو كان لديّ وقت يومها لساعدتك.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ابحث عن الزمن الذي يأتي بعد *si*.",
+        "الشرط في الماضي: *si* + *plus-que-parfait*."
+      ],
+      "solution": "**Si j'avais eu le temps, je t'aurais aidé.** بعد *si* يأتي *plus-que-parfait* (*j'avais eu*)، وفي الجواب *conditionnel passé* (*je t'aurais aidé*). ولا *conditionnel* بعد *si*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Si j'avais eu le temps, je t'aurais aidé.*",
+          "correct": true,
+          "feedback": "أحسنت! *plus-que-parfait* بعد *si*، و*conditionnel passé* في الجواب."
+        },
+        {
+          "id": "b",
+          "label": "*Si j'aurais eu le temps, je t'aurais aidé.*",
+          "correct": false,
+          "feedback": "ليس بعد: لا *conditionnel* بعد *si*. قل *Si j'avais eu le temps*."
+        },
+        {
+          "id": "c",
+          "label": "*Si j'ai eu le temps, je t'aurais aidé.*",
+          "correct": false,
+          "feedback": "ليس بعد: *passé composé* بعد *si* يقرّر أمرًا ربما وقع. للماضي الذي لم يقع: *Si j'avais eu le temps*."
+        }
+      ]
+    },
+    {
+      "id": "fa-amani-wa-nadam-mixte",
+      "type": "choice",
+      "prompt": "تقول ليلى: «لو درستُ الطب (قبل عشر سنوات) لكنتُ اليوم طبيبة.» أيّ ترجمة أدقّ؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الدراسة في الماضي، أما كونها طبيبة ففي الحاضر.",
+        "كل نصف من الجملة يأخذ زمنه، وكلمة *aujourd'hui* تدلّك."
+      ],
+      "solution": "**Si j'avais fait médecine, je serais médecin aujourd'hui.** شرط مختلط: الشرط في الماضي (*plus-que-parfait*)، والنتيجة في الحاضر (*conditionnel présent*: *je serais*). أما *j'aurais été médecin* فتعني أنها كانت ستكون طبيبة في الماضي.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Si j'avais fait médecine, je serais médecin aujourd'hui.*",
+          "correct": true,
+          "feedback": "أحسنت! الدراسة في الماضي، والمهنة اليوم."
+        },
+        {
+          "id": "b",
+          "label": "*Si j'avais fait médecine, j'aurais été médecin aujourd'hui.*",
+          "correct": false,
+          "feedback": "قريب: مع *aujourd'hui* تكون النتيجة في الحاضر: *je serais médecin*."
+        },
+        {
+          "id": "c",
+          "label": "*Si je faisais médecine, je serais médecin aujourd'hui.*",
+          "correct": false,
+          "feedback": "ليس بعد: *si je faisais* شرط في الحاضر، كأنها تدرس الآن. والدراسة كانت قبل عشر سنوات: *Si j'avais fait médecine*."
+        }
+      ]
+    },
+    {
+      "id": "fa-amani-wa-nadam-aurais-du",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "تعتذر لصديقتك. ترجم: **كان عليّ أن أتصل بك.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«كان عليّ أن… ولم أفعل»: *conditionnel passé* لفعل *devoir*.",
+        "*j'aurais dû* ثم المصدر، والضمير *t'* قبل المصدر."
+      ],
+      "solution": "**J'aurais dû t'appeler.** *j'aurais dû* + المصدر للندم على ما لم تفعله. والضمير يأتي قبل المصدر: *t'appeler*. ويصحّ *J'aurais dû te téléphoner*، ومع *vous*: *J'aurais dû vous appeler*. وانتبه إلى العلامة على *dû*.",
+      "answers": [
+        "J'aurais dû t'appeler",
+        "J'aurais dû te téléphoner",
+        "J'aurais dû vous appeler",
+        "J'aurais dû vous téléphoner",
+        "Pardon, j'aurais dû t'appeler",
+        "Désolé, j'aurais dû t'appeler",
+        "Désolée, j'aurais dû t'appeler"
+      ],
+      "feedback": [
+        {
+          "match": "J'aurai dû t'appeler",
+          "message": "قريب جدًا: *j'aurai* مستقبل. للندم الشرط: *j'aurais dû*. جرّب حيلة *nous*: *nous aurions dû*."
+        },
+        {
+          "match": "Je devais t'appeler",
+          "message": "قريب: *je devais* تعني «كان مقرّرًا أن أتصل»، ولا تحمل الندم بوضوح. للندم: *J'aurais dû t'appeler*."
+        },
+        {
+          "match": "J'aurais dû appeler toi",
+          "message": "قريب: الضمير يأتي قبل المصدر: *J'aurais dû t'appeler*."
+        }
+      ]
+    },
+    {
+      "id": "fa-amani-wa-nadam-reproche",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "تلوم أخاك لأنه لم يخبرك بأنه سيتأخر. أكمل: **Tu ______ me prévenir !** (كان بإمكانك أن تخبرني!)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«كان بإمكانك… ولم تفعل»: *conditionnel passé* لفعل *pouvoir*.",
+        "مع *tu*: *aurais*، ثم اسم مفعول *pouvoir*."
+      ],
+      "solution": "**aurais pu**: *Tu aurais pu me prévenir !* فـ*tu aurais pu* + المصدر لوم على فرصة لم يستعملها المخاطب. ومثلها *Tu aurais dû me prévenir* (كان عليك أن تخبرني)، وهي ألوم قليلًا.",
+      "answers": [
+        "aurais pu",
+        "Tu aurais pu me prévenir"
+      ],
+      "feedback": [
+        {
+          "match": "aurais dû",
+          "message": "قريب: *Tu aurais dû me prévenir* لوم صحيح أيضًا، لكن معناها «كان عليك أن تخبرني». و«كان بإمكانك» هي *tu aurais pu*."
+        },
+        {
+          "match": "pourrais",
+          "message": "قريب: *tu pourrais* للحاضر («تستطيع أن تخبرني»). للوم على الماضي: *tu aurais pu*."
+        },
+        {
+          "match": "auras pu",
+          "message": "قريب: *tu auras pu* مستقبل سابق. للوم: الشرط *tu aurais pu*."
+        },
+        {
+          "match": "as pu",
+          "message": "ليس بعد: *tu as pu* تقرّر أنه استطاع. للوم على ما لم يفعله: *tu aurais pu*."
+        }
+      ]
+    },
+    {
+      "id": "fa-amani-wa-nadam-si-seulement",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم بـ*si seulement*: **ليتني عرفتُ ذلك من قبل!**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«ليت» عن الماضي: *si seulement* + *plus-que-parfait*.",
+        "*savoir* في *plus-que-parfait*: *j'avais su*، و«ذلك» *le* قبل الفعل المساعد."
+      ],
+      "solution": "**Si seulement je l'avais su avant !** «ليت» عن الماضي تأخذ *plus-que-parfait*. ويصحّ *plus tôt* مكان *avant*، أو بلا *le*: *Si seulement j'avais su !* أما *Si seulement je savais* فعن الحاضر: «ليتني أعرف».",
+      "answers": [
+        "Si seulement je l'avais su avant",
+        "Si seulement je l'avais su plus tôt",
+        "Si seulement je l'avais su",
+        "Si seulement j'avais su",
+        "Si seulement j'avais su avant",
+        "Si seulement j'avais su plus tôt",
+        "Si seulement j'avais su ça avant",
+        "Si seulement j'avais su ça plus tôt"
+      ],
+      "feedback": [
+        {
+          "match": "Si seulement je savais",
+          "message": "قريب: هذا عن الحاضر («ليتني أعرف»). عن الماضي: *Si seulement je l'avais su avant !*"
+        },
+        {
+          "match": "Si seulement j'aurais su",
+          "message": "قريب: لا *conditionnel* بعد *si*، حتى مع *seulement*: *Si seulement j'avais su*."
+        },
+        {
+          "match": "Si seulement je le savais avant",
+          "message": "قريب: الحدث في الماضي، فـ*plus-que-parfait*: *Si seulement je l'avais su avant*."
+        }
+      ]
+    },
+    {
+      "id": "fa-amani-wa-nadam-pourvu",
+      "type": "choice",
+      "prompt": "غدًا عرس أختك في حديقة. كيف تقول: «عسى أن يكون الجوّ جميلًا غدًا!»؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*pourvu que* في أول الجملة أمنية فيها قلق.",
+        "وبعدها *subjonctif*: *faire* شاذّ، جذره *fass-*."
+      ],
+      "solution": "**Pourvu qu'il fasse beau demain !** *pourvu que* + *subjonctif* للأمنية القلقة، كـ«عسى» و«يا ربّ». و*faire* في *subjonctif*: *qu'il fasse*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Pourvu qu'il fasse beau demain !*",
+          "correct": true,
+          "feedback": "أحسنت! *pourvu que* + *subjonctif*."
+        },
+        {
+          "id": "b",
+          "label": "*Pourvu qu'il fera beau demain !*",
+          "correct": false,
+          "feedback": "قريب: المستقبل يأتي بعد *espérer que*. أما *pourvu que* فتأخذ *subjonctif*: *qu'il fasse*."
+        },
+        {
+          "id": "c",
+          "label": "*Pourvu qu'il fait beau demain !*",
+          "correct": false,
+          "feedback": "ليس بعد: *il fait* في *indicatif*. بعد *pourvu que*: *qu'il fasse*."
+        }
+      ]
+    },
+    {
+      "id": "fa-amani-wa-nadam-futur-anterieur",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "صرّف *finir* في *futur antérieur*: *Quand tu ______ tes devoirs, tu pourras sortir.* (حين تكون قد أنهيت واجباتك، تستطيع أن تخرج.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "حدثان في المستقبل: إنهاء الواجبات أولًا، ثم الخروج.",
+        "الأسبق يأخذ *futur antérieur*: *avoir* في المستقبل (*tu auras*) ثم اسم المفعول."
+      ],
+      "solution": "**auras fini.** الإنهاء يسبق الخروج، وكلاهما في المستقبل، فيأخذ الأسبق *futur antérieur*: *Quand tu auras fini tes devoirs, tu pourras sortir.* العربية تقول «إذا أنهيتَ» بالماضي، لكن الفرنسية تبقى في المستقبل.",
+      "answers": [
+        "auras fini",
+        "Quand tu auras fini tes devoirs, tu pourras sortir"
+      ],
+      "feedback": [
+        {
+          "match": "finis",
+          "message": "قريب: الحدث في المستقبل وسابق للخروج: *futur antérieur*، *tu auras fini*."
+        },
+        {
+          "match": "as fini",
+          "message": "قريب: هذا *passé composé*. للحدث الذي سيكون قد تمّ في المستقبل: *tu auras fini*."
+        },
+        {
+          "match": "finiras",
+          "message": "قريب: *tu finiras* مستقبل بسيط، ويُسمع في الكلام. لكن الإنهاء يسبق الخروج، وهذا موضع *futur antérieur*: *tu auras fini*."
+        }
+      ]
+    },
+    {
+      "id": "fa-amani-wa-nadam-supposition",
+      "type": "choice",
+      "prompt": "تنتظر كريم في المحطة فلا يأتي. تقول صديقتك: *Il aura raté son train.* ماذا تقصد؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*futur antérieur* له استعمالان. هل الحديث هنا عن المستقبل؟",
+        "كريم لم يأتِ الآن، وصديقتك تخمّن السبب."
+      ],
+      "solution": "**لعلّه فاته القطار.** *futur antérieur* يُستعمل للتخمين فيما حدث على الأرجح في الماضي. ومثلها *Il a dû rater son train* (لا بدّ أنه فاته القطار).",
+      "options": [
+        {
+          "id": "a",
+          "label": "لعلّه فاته القطار.",
+          "correct": true,
+          "feedback": "أحسنت! هذا تخمين عن الماضي بـ*futur antérieur*."
+        },
+        {
+          "id": "b",
+          "label": "سيفوته القطار.",
+          "correct": false,
+          "feedback": "ليس بعد: كريم تأخّر الآن، وصديقتك تخمّن ما حدث، لا ما سيحدث."
+        },
+        {
+          "id": "c",
+          "label": "لو تأخّر لفاته القطار.",
+          "correct": false,
+          "feedback": "ليس بعد: لا شرط في الجملة ولا *si*. إنها تخمين: «لعلّه فاته القطار»."
+        }
+      ]
+    },
+    {
+      "id": "fa-amani-wa-nadam-aurai-aurais",
+      "type": "choice",
+      "prompt": "أكمل: *Si tu m'avais demandé, je t'______ aidé.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "هذا جواب شرط في الماضي: أيّ صيغة؟",
+        "جرّب حيلة *nous*: *nous t'aurons aidé* أم *nous t'aurions aidé*؟"
+      ],
+      "solution": "**aurais.** جواب الشرط في الماضي *conditionnel passé*: *je t'aurais aidé*. وحيلة *nous* تؤكد ذلك: *nous t'aurions aidé*. أما *aurai* فمستقبل.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*aurais*",
+          "correct": true,
+          "feedback": "أحسنت! *je t'aurais aidé*، *conditionnel passé*."
+        },
+        {
+          "id": "b",
+          "label": "*aurai*",
+          "correct": false,
+          "feedback": "قريب في النطق، لكن *j'aurai* مستقبل. جواب الشرط: *je t'aurais aidé* (*nous t'aurions aidé*)."
+        },
+        {
+          "id": "c",
+          "label": "*avais*",
+          "correct": false,
+          "feedback": "ليس بعد: *plus-que-parfait* للشرط بعد *si*، أما الجواب ففيه *conditionnel passé*: *je t'aurais aidé*."
+        }
+      ]
+    },
+    {
+      "id": "fa-amani-wa-nadam-regretter",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم بـ*regretter*: **أنا آسف لأني لم آتِ.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الندم على فعلك أنت: *regretter de* + المصدر الماضي.",
+        "*venir* يأخذ *être*، والنفي *ne pas* معًا قبل *être*."
+      ],
+      "solution": "**Je regrette de ne pas être venu.** الفاعل واحد، فـ*de* + المصدر الماضي (*être venu*)، و*ne pas* معًا قبل الفعل المساعد. وتكتب المرأة *venue*. ويصحّ *Je suis désolé de ne pas être venu*.",
+      "answers": [
+        "Je regrette de ne pas être venu",
+        "Je regrette de ne pas être venue",
+        "Je suis désolé de ne pas être venu",
+        "Je suis désolée de ne pas être venue",
+        "Je regrette de n'être pas venu",
+        "Je regrette de n'être pas venue"
+      ],
+      "feedback": [
+        {
+          "match": "Je regrette de ne être pas venu",
+          "message": "قريب: *ne pas* معًا قبل *être*، و*ne* تُختصر: *de ne pas être venu*."
+        },
+        {
+          "match": "Je regrette que je ne suis pas venu",
+          "message": "قريب: مع الفاعل الواحد لا *que*، بل *de* + المصدر الماضي: *Je regrette de ne pas être venu*."
+        },
+        {
+          "match": "Je regrette de ne pas avoir venu",
+          "message": "قريب جدًا: *venir* يأخذ *être*: *de ne pas être venu*."
+        }
+      ]
+    },
+    {
+      "id": "fa-amani-wa-nadam-samir",
+      "type": "choice",
+      "prompt": "في القراءة، لماذا رفض سمير المنحة، وماذا تنصحه كلير؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "اقرأ *J'ai refusé, parce que…*",
+        "وفي آخر جواب كلير: *demandez-vous ce que vous pouvez encore faire*."
+      ],
+      "solution": "**لأن أمه كانت مريضة؛ وتنصحه بأن يسأل نفسه عمّا يستطيع أن يفعله الآن.** كتب سمير: *J'ai refusé, parce que ma mère était malade*، ونصحته كلير: *Au lieu de vous demander ce que vous auriez pu faire, demandez-vous ce que vous pouvez encore faire.*",
+      "options": [
+        {
+          "id": "a",
+          "label": "لأن أمه كانت مريضة؛ وتنصحه بأن يفكر فيما يستطيع أن يفعله الآن.",
+          "correct": true,
+          "feedback": "أحسنت! *ma mère était malade*، و*ce que vous pouvez encore faire*."
+        },
+        {
+          "id": "b",
+          "label": "لأنه لم يحبّ الهندسة؛ وتنصحه بأن يبقى في البنك.",
+          "correct": false,
+          "feedback": "ليس بعد: كتب سمير أنه رفض *parce que ma mère était malade*، وكلير تقترح عليه دروسًا مسائية أو شهادة عن بُعد."
+        },
+        {
+          "id": "c",
+          "label": "لأن أمه كانت مريضة؛ وتقول له إنه كان عليه أن يقبل.",
+          "correct": false,
+          "feedback": "قريب في السبب، لكن أصدقاءه هم الذين يقولون *j'aurais dû accepter*. أما كلير فتقول *Vous n'avez rien gâché*."
+        }
+      ]
+    }
+  ]
+}
