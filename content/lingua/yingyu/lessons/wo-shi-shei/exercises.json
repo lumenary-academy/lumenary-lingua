@@ -1,0 +1,221 @@
+{
+  "lesson": "wo-shi-shei",
+  "exercises": [
+    {
+      "id": "yy-wo-hen-lei",
+      "type": "choice",
+      "prompt": "“我很累。”用英语怎么说？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "中文这句话里没有“是”，英语却需要 *be*。",
+        "主语是 *I*，*be* 的形式是 *am*，缩写成 *I'm*。"
+      ],
+      "solution": "**I'm tired.** 英语的形容词前面要有 *be*：*I'm tired*，*She's busy*。“很”在这里只是让中文句子听起来完整，不一定要译成 *very*。",
+      "options": [
+        { "id": "a", "label": "I tired.", "correct": false, "feedback": "还差一点：缺了动词 *be*。英语说 *I'm tired*。" },
+        { "id": "b", "label": "I'm tired.", "correct": true, "feedback": "对！形容词前面用 *be*：*I'm tired*。" },
+        { "id": "c", "label": "I very tired.", "correct": false, "feedback": "还差一点：*very* 不能代替 *be*。可以说 *I'm very tired*，但 *am* 不能省。" }
+      ]
+    },
+    {
+      "id": "yy-wo-shi-hushi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "翻译成英语：**我是一名护士。**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "护士是 *nurse*。",
+        "说职业时，单数名词前面要加 *a* 或 *an*。"
+      ],
+      "solution": "**I'm a nurse.** 也可以说 *I am a nurse*。中文说“我是护士”时没有冠词，英语却一定要有 *a*。",
+      "answers": ["I'm a nurse", "I am a nurse"],
+      "feedback": [
+        { "match": "I'm nurse", "message": "还差一点：说职业时要加 *a*：*I'm a nurse*。" },
+        { "match": "I am nurse", "message": "还差一点：说职业时要加 *a*：*I am a nurse*。" },
+        { "match": "I'm an nurse", "message": "差不多了：*nurse* 以辅音 /n/ 开头，用 *a*：*I'm a nurse*。" }
+      ]
+    },
+    {
+      "id": "yy-an-engineer",
+      "type": "choice",
+      "prompt": "填空：*My sister is ___ engineer.*（我姐姐是工程师。）",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "听一听 *engineer* 的第一个音。",
+        "元音开头用 *an*。"
+      ],
+      "solution": "**an**：*engineer* /ˌendʒɪˈnɪə/ 以元音开头，所以说 *an engineer*。同样是 *an artist*、*an accountant*、*an office worker*。",
+      "options": [
+        { "id": "a", "label": "a", "correct": false, "feedback": "还差一点：*engineer* 以元音开头，要用 *an*。" },
+        { "id": "b", "label": "an", "correct": true, "feedback": "对！元音开头用 *an*：*an engineer*。" },
+        { "id": "c", "label": "（不填）", "correct": false, "feedback": "还差一点：说一个人的职业，单数名词前面要有冠词。" }
+      ]
+    },
+    {
+      "id": "yy-a-university-student",
+      "type": "choice",
+      "prompt": "填空：*He's ___ university student.*（他是大学生。）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "要看读音，不是看字母。",
+        "*university* 开头读 /juː/，像 *you*。"
+      ],
+      "solution": "**a**：*university* 虽然以字母 u 开头，但读音以 /j/ 开头，这是一个辅音，所以说 *a university student*。选 *a* 还是 *an*，听的是下一个词的第一个**音**。",
+      "options": [
+        { "id": "a", "label": "a", "correct": true, "feedback": "对！*university* 读 /juː/ 开头，是辅音，用 *a*。" },
+        { "id": "b", "label": "an", "correct": false, "feedback": "还差一点：字母 u 是元音字母，但 *university* 开头的音是 /j/，所以用 *a*。" }
+      ]
+    },
+    {
+      "id": "yy-ta-shi-zhongguoren",
+      "type": "text",
+      "lang": "en",
+      "prompt": "翻译成英语：**她是中国人。**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "国籍通常用形容词，前面不加 *a*。",
+        "注意首字母大写，主语是女性。"
+      ],
+      "solution": "**She's Chinese.** 也可以说 *She is Chinese*、*She's from China* 或 *She is from China*。*She's a Chinese* 听起来不自然，最好避免。",
+      "answers": ["She's Chinese", "She is Chinese", "She's from China", "She is from China"],
+      "feedback": [
+        { "match": "She's a Chinese", "message": "差不多了：国籍通常用形容词，不加 *a*：*She's Chinese*。" },
+        { "match": "She is a Chinese", "message": "差不多了：国籍通常用形容词，不加 *a*：*She is Chinese*。" },
+        { "match": "He's Chinese", "message": "还差一点：“她”是女性，用 *she*：*She's Chinese*。" },
+        { "match": "He is Chinese", "message": "还差一点：“她”是女性，用 *she*：*She is Chinese*。" },
+        { "match": "She Chinese", "message": "还差一点：缺了 *be*：*She's Chinese*。" }
+      ]
+    },
+    {
+      "id": "yy-he-or-she",
+      "type": "choice",
+      "prompt": "*This is my mother. ___ is a doctor.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "说的是妈妈。",
+        "口语的 *tā* 不分男女，英语要分。"
+      ],
+      "solution": "**She**：妈妈是女性，用 *she*。很多中文母语者会把 *he* 和 *she* 说混，因为口语里“他”和“她”读音一样。开口前想一想这个人是男是女。",
+      "options": [
+        { "id": "a", "label": "He", "correct": false, "feedback": "还差一点：*he* 指男性。妈妈要用 *she*。" },
+        { "id": "b", "label": "She", "correct": true, "feedback": "对！妈妈是 *she*。" },
+        { "id": "c", "label": "It", "correct": false, "feedback": "还差一点：*it* 指东西或动物，不指人。" }
+      ]
+    },
+    {
+      "id": "yy-bian-yiwenju",
+      "type": "text",
+      "lang": "en",
+      "prompt": "把这个句子变成一般疑问句：*You are a student.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "中文加“吗”，英语要改语序。",
+        "把 *are* 移到 *you* 前面。"
+      ],
+      "solution": "**Are you a student?** 一般疑问句把 *am*、*is*、*are* 放到主语前面。回答：*Yes, I am* 或 *No, I'm not*。",
+      "answers": ["Are you a student"],
+      "feedback": [
+        { "match": "You are a student", "message": "还差一点：语序没变。把 *are* 移到前面：*Are you a student?*" },
+        { "match": "Are you student", "message": "差不多了：别忘了 *a*：*Are you a student?*" },
+        { "match": "You are a student ma", "message": "还差一点：英语没有“吗”这样的疑问词。把 *are* 移到前面：*Are you a student?*" }
+      ]
+    },
+    {
+      "id": "yy-jianduan-huida",
+      "type": "choice",
+      "prompt": "*Is he from Canada?* 他确实是加拿大人。最好的简短回答是：",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "简短回答 = *Yes* + 主语 + *be*。",
+        "肯定的简短回答不缩写。"
+      ],
+      "solution": "**Yes, he is.** 肯定的简短回答不用缩写：不说 *Yes, he's*。否定的可以缩写：*No, he isn't* 或 *No, he's not*。",
+      "options": [
+        { "id": "a", "label": "Yes, he's.", "correct": false, "feedback": "还差一点：句末的 *is* 不能缩写。说 *Yes, he is*。" },
+        { "id": "b", "label": "Yes, he is.", "correct": true, "feedback": "对！" },
+        { "id": "c", "label": "Yes, is he.", "correct": false, "feedback": "还差一点：回答用陈述句的语序：主语在前，*is* 在后。" },
+        { "id": "d", "label": "Yes, he is from.", "correct": false, "feedback": "还差一点：*from* 后面要接地点。简短回答只说 *Yes, he is*。" }
+      ]
+    },
+    {
+      "id": "yy-nali-ren",
+      "type": "text",
+      "lang": "en",
+      "prompt": "翻译这个问句：**你是哪里人？**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "英语的疑问词放在句子开头。",
+        "*Where…from?*"
+      ],
+      "solution": "**Where are you from?** 中文的“哪里”在句子中间，英语的 *where* 要放在最前面，后面是 *are you*，介词 *from* 留在句末。也可以说 *Where do you come from?*",
+      "answers": ["Where are you from", "Where do you come from", "Where're you from"],
+      "feedback": [
+        { "match": "You are from where", "message": "还差一点：疑问词 *where* 要放在句子开头：*Where are you from?*" },
+        { "match": "Where you are from", "message": "差不多了：问句里 *are* 要放在 *you* 前面：*Where are you from?*" },
+        { "match": "Where are you", "message": "差不多了：这句是“你在哪儿？”。问籍贯要加 *from*：*Where are you from?*" }
+      ]
+    },
+    {
+      "id": "yy-daxie",
+      "type": "choice",
+      "prompt": "哪个句子写得完全正确？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "国家、国籍和语言的首字母怎么写？",
+        "中文没有大小写，所以很容易忘。"
+      ],
+      "solution": "**I speak Chinese and English.** 语言、国籍和国家的首字母永远大写，不管在句子的什么位置。",
+      "options": [
+        { "id": "a", "label": "I speak chinese and english.", "correct": false, "feedback": "还差一点：语言名称的首字母要大写：*Chinese*，*English*。" },
+        { "id": "b", "label": "I speak Chinese and english.", "correct": false, "feedback": "还差一点：*English* 也要大写。" },
+        { "id": "c", "label": "I speak Chinese and English.", "correct": true, "feedback": "对！两个语言名称都大写。" }
+      ]
+    },
+    {
+      "id": "yy-bu-zai-zheli",
+      "type": "text",
+      "lang": "en",
+      "prompt": "翻译成英语：**他们不在这里。**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "说地点也要用 *be*。",
+        "否定：*are* + *not*，可以缩写。"
+      ],
+      "solution": "**They aren't here.** 也可以说 *They're not here* 或 *They are not here*。说人在哪里，英语也用 *be*，不能只说 *They not here*。",
+      "answers": ["They aren't here", "They're not here", "They are not here"],
+      "feedback": [
+        { "match": "They not here", "message": "还差一点：缺了 *be*。说 *They aren't here* 或 *They're not here*。" },
+        { "match": "They don't here", "message": "还差一点：说地点用 *be*，不用 *do*：*They aren't here*。" },
+        { "match": "They isn't here", "message": "差不多了：*they* 配 *are*：*They aren't here*。" }
+      ]
+    },
+    {
+      "id": "yy-yudiao",
+      "type": "choice",
+      "prompt": "说 *Where are you from?* 时，句末的语调一般怎样？",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "这个问题能用 *Yes* 或 *No* 回答吗？",
+        "以 *what*、*where*、*who* 开头的问题，语调和一般疑问句不同。"
+      ],
+      "solution": "**下降 ↘。** 以 *what*、*where*、*who*、*how* 等疑问词开头的问题，句末语调通常下降。能用 *Yes* 或 *No* 回答的一般疑问句，比如 *Are you a student?*，句末通常上扬 ↗。",
+      "options": [
+        { "id": "a", "label": "上扬 ↗", "correct": false, "feedback": "还差一点：上扬是一般疑问句（*Are you…?*）的典型语调。*Where…?* 通常下降。" },
+        { "id": "b", "label": "下降 ↘", "correct": true, "feedback": "对！特殊疑问句通常用降调。" },
+        { "id": "c", "label": "看 *from* 这个词的声调", "correct": false, "feedback": "还差一点：英语单词没有固定的声调，语调属于整个句子。" }
+      ]
+    }
+  ]
+}

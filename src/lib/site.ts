@@ -2,8 +2,10 @@ import "server-only";
 import path from "node:path";
 import { createI18n } from "@lumenary/core/i18n/server";
 import { createCourseLoader, type CourseSite } from "@lumenary/core/course";
+import { createPageLoader } from "@lumenary/core/pages";
 import { createRouting, type RoutingConfig } from "@lumenary/core/routing";
 import en from "@/i18n/messages/en.json";
+import { LINGUA_LOCALES } from "@/lib/locales";
 
 /**
  * Lumenary Lingua, put together from @lumenary/core: its message catalogue (the shared strings plus
@@ -11,8 +13,12 @@ import en from "@/i18n/messages/en.json";
  * follows from them, and the course pages' settings.
  */
 
-/** Lingua's strings (src/i18n/messages) laid over the strings every Lumenary site shares. */
+/**
+ * Lingua's strings (src/i18n/messages) laid over the strings every Lumenary site shares, in the eleven
+ * locales the site is served in (src/lib/locales.ts).
+ */
 export const i18n = createI18n({
+  served: LINGUA_LOCALES,
   en,
   locales: {
     es: () => import("@/i18n/messages/es.json"),
@@ -20,21 +26,30 @@ export const i18n = createI18n({
     hi: () => import("@/i18n/messages/hi.json"),
     "zh-Hans": () => import("@/i18n/messages/zh-Hans.json"),
     sw: () => import("@/i18n/messages/sw.json"),
+    fr: () => import("@/i18n/messages/fr.json"),
+    pt: () => import("@/i18n/messages/pt.json"),
+    bn: () => import("@/i18n/messages/bn.json"),
+    ru: () => import("@/i18n/messages/ru.json"),
+    id: () => import("@/i18n/messages/id.json"),
   },
 });
 
 /** The courses: every directory of content/lingua with a course.json. Its site path is its id: /en/spanish/. */
 export const courses = createCourseLoader({ root: path.join(process.cwd(), "content/lingua") });
 
+/** Prose pages, each content/pages/<slug>/en.mdx with optional translations: the privacy page. */
+export const pages = createPageLoader({ root: path.join(process.cwd(), "content/pages") });
+
 /** Paths that are pages of the site itself, so no course may take them as its id. */
-export const RESERVED_PATHS = ["about", "progress", "achievements.json"];
+export const RESERVED_PATHS = ["about", "privacy", "progress", "achievements.json"];
 
 /**
  * Each course's pages exist only in the locale it is taught in, so links from other locales point
- * there; the language menu sends a reader whose course is not taught in the language they pick to
- * that language's front page, which lists every course.
+ * there; the language menu (which lists the site's locales) sends a reader whose course is not taught
+ * in the language they pick to that language's front page, which lists every course.
  */
 export const routingConfig: RoutingConfig = {
+  locales: LINGUA_LOCALES,
   courses: courses.courseLocales(),
   fallbacks: Object.fromEntries(courses.getCourses().map((c) => [c.path, ""])),
 };

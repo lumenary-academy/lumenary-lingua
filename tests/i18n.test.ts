@@ -1,13 +1,14 @@
 /**
- * Lumenary Lingua's interface strings (src/i18n/messages): every locale has every key, with the same
- * placeholders; the site adds strings without overriding the ones @lumenary/core shares; and every
- * key the site's code looks up exists.
+ * Lumenary Lingua's interface strings (src/i18n/messages): every one of the site's eleven locales has
+ * every key, with the same placeholders; the site adds strings without overriding the ones
+ * @lumenary/core shares; and every key the site's code looks up exists.
  */
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
 import { CORE_MESSAGES, LOCALES, makeT } from "@lumenary/core/i18n";
 import { i18n } from "@/lib/site";
+import { LINGUA_LOCALES } from "@/lib/locales";
 import { ROOT, json } from "./helpers";
 
 type Tree = { [k: string]: string | Tree };
@@ -35,7 +36,13 @@ describe("Lingua's message catalogues", () => {
   it("add strings without overriding the shared ones (a site's English would lose to the core's translations)", () => {
     expect([...en.keys()].filter((k) => core.has(k))).toEqual([]);
   });
-  for (const locale of LOCALES.filter((l) => l !== "en")) {
+  it("exist for exactly the site's eleven locales: @lumenary/core's six and five more", () => {
+    expect(LINGUA_LOCALES).toEqual([...LOCALES, "fr", "pt", "bn", "ru", "id"]);
+    expect(i18n.locales).toEqual(LINGUA_LOCALES);
+    const files = fs.readdirSync(path.join(ROOT, "src/i18n/messages")).map((f) => f.replace(/\.json$/, ""));
+    expect(files.sort()).toEqual([...LINGUA_LOCALES].sort());
+  });
+  for (const locale of LINGUA_LOCALES.filter((l) => l !== "en")) {
     describe(locale, () => {
       const flat = flatten(json<Tree>(`src/i18n/messages/${locale}.json`));
       it("has exactly the keys English has", () => {
@@ -50,6 +57,14 @@ describe("Lingua's message catalogues", () => {
         const english = makeT(await i18n.getMessages("en"));
         // Brand names and similar may be identical; anything longer than a few words must differ.
         for (const k of en.keys()) if (en.get(k)!.split(" ").length > 3) expect(t(k), `${locale}: ${k}`).not.toBe(english(k));
+        // The shared strings come from @lumenary/core's catalogue for the locale, too.
+        for (const k of ["language.draftNote", "divisions.pending", "nav.about"]) expect(t(k), `${locale}: ${k}`).not.toBe(english(k));
+      });
+      it("keeps the names that are never translated", () => {
+        for (const [k, v] of flat) {
+          for (const name of ["Lumenary Academy", "Lumenary Lingua", "Lumenary Scientia", "Gideon Tasks", "Gideon Solutions, LLC", "Apache-2.0", "CC BY-SA 4.0", "$50"])
+            if (en.get(k)!.includes(name)) expect(v, `${locale}: ${k} keeps "${name}"`).toContain(name);
+        }
       });
     });
   }

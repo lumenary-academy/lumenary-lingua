@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { resolveLocale } from "@lumenary/core/i18n/server";
 import { CourseOverview } from "@lumenary/core/course";
-import { courseSite, courses } from "@/lib/site";
+import { courseSite, courses, i18n } from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -20,7 +19,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 export default async function CoursePage({ params }: Params) {
   const { course } = await params;
-  const locale = await resolveLocale(params);
+  const locale = await i18n.resolveLocale(params);
   const c = courses.getCourse(course, "lingua");
   if (!c || c.course.locale !== locale) notFound();
   return <CourseOverview c={c} locale={locale} site={courseSite} />;

@@ -1,0 +1,242 @@
+{
+  "lesson": "guanci",
+  "exercises": [
+    {
+      "id": "yy-guanci-an-engineer",
+      "type": "choice",
+      "prompt": "“她是工程师。”选出正确的英语：**She is ______ engineer.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "中文不用“一个”，英语的单数可数名词前却要有冠词。",
+        "*engineer* 以元音 /e/ 开头。"
+      ],
+      "solution": "**an** → *She is an engineer.* 说职业时，单数可数名词前要加 *a/an*；*engineer* 以元音开头，所以用 *an*。中文说“她是工程师”，什么都不加，这正是很多人漏掉冠词的原因。",
+      "options": [
+        { "id": "a", "label": "a", "correct": false, "feedback": "还差一点：*engineer* 以元音 /e/ 开头，要用 *an*。" },
+        { "id": "b", "label": "an", "correct": true, "feedback": "对！职业前要有冠词，元音开头用 *an*。" },
+        { "id": "c", "label": "the", "correct": false, "feedback": "还差一点：*the engineer* 指双方都知道的那位工程师。这里只是说她的职业，用 *an*。" },
+        { "id": "d", "label": "（不加冠词）", "correct": false, "feedback": "还差一点：中文可以不加，英语不行。单数可数名词前要有冠词：*an engineer*。" }
+      ]
+    },
+    {
+      "id": "yy-i-am-a-student",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**我是学生。**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*student* 是单数可数名词。",
+        "*student* 以辅音 /s/ 开头。"
+      ],
+      "solution": "**I'm a student.** 也可以说 *I am a student*。中文的“是学生”前面什么都没有，英语却必须加 *a*。",
+      "answers": ["I'm a student", "I am a student"],
+      "feedback": [
+        { "match": "I am student", "message": "还差一点：单数可数名词前要有冠词：*I am a student.*" },
+        { "match": "I'm student", "message": "还差一点：单数可数名词前要有冠词：*I'm a student.*" },
+        { "match": "I am an student", "message": "差不多了：*student* 以辅音开头，用 *a*：*I am a student.*" },
+        { "match": "I am the student", "message": "还差一点：*the student* 是“那个学生”。说身份用 *a*：*I am a student.*" }
+      ]
+    },
+    {
+      "id": "yy-lamp-first-mention",
+      "type": "choice",
+      "prompt": "“昨天我买了一盏台灯。台灯很便宜。”选出正确的一组：**Yesterday I bought ______ lamp. ______ lamp was cheap.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "第一次提到时，听话人还不知道是哪一盏。",
+        "第二次提到时，听话人已经知道了。"
+      ],
+      "solution": "**a … The** → *Yesterday I bought a lamp. The lamp was cheap.* 第一次提到用 *a*，因为对方还不知道是哪一盏；第二次提到用 *the*，因为现在双方都知道了。",
+      "options": [
+        { "id": "a", "label": "a … The", "correct": true, "feedback": "对！先 *a*，后 *the*。" },
+        { "id": "b", "label": "the … A", "correct": false, "feedback": "还差一点：顺序反了。第一次提到对方还不知道，用 *a*；再提到就用 *the*。" },
+        { "id": "c", "label": "a … A", "correct": false, "feedback": "还差一点：第二句的 *A lamp* 会让人以为是另一盏灯。已经提过的用 *the*。" },
+        { "id": "d", "label": "the … The", "correct": false, "feedback": "还差一点：第一次提到时，对方不知道是哪一盏，要用 *a*。" }
+      ]
+    },
+    {
+      "id": "yy-the-sun",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填一个词：**______ sun rises in the east.**（太阳从东方升起。）",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "世界上只有一个太阳。",
+        "独一无二的事物前用哪个冠词？"
+      ],
+      "solution": "**The** → *The sun rises in the east.* 世界上只有一个的东西用 *the*：*the sun、the moon、the sky*。",
+      "answers": ["The", "The sun rises in the east"],
+      "feedback": [
+        { "match": "A", "message": "还差一点：*a sun* 意思是“某一个太阳”，好像有很多个。独一无二的用 *the*。" },
+        { "match": "Sun", "message": "还差一点：*sun* 前要有冠词。世界上只有一个太阳，用 *the*。" }
+      ]
+    },
+    {
+      "id": "yy-i-like-music",
+      "type": "choice",
+      "prompt": "“我喜欢音乐。”（泛指一切音乐）选出最自然的英语。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "泛指一类事物时，不可数名词前加冠词吗？",
+        "*music* 不可数。"
+      ],
+      "solution": "**I like music.** 泛指时，不可数名词和复数名词前不加冠词。*I like the music* 是指某一段具体的音乐，比如“我喜欢（这家店放的）这音乐”。",
+      "options": [
+        { "id": "a", "label": "I like music.", "correct": true, "feedback": "对！泛指不加冠词。" },
+        { "id": "b", "label": "I like the music.", "correct": false, "feedback": "还差一点：这句话是对的，但意思是“我喜欢（这里的）这段音乐”，不是泛指。" },
+        { "id": "c", "label": "I like a music.", "correct": false, "feedback": "还差一点：*music* 不可数，不能加 *a*。" },
+        { "id": "d", "label": "I like musics.", "correct": false, "feedback": "还差一点：*music* 不可数，没有复数形式。" }
+      ]
+    },
+    {
+      "id": "yy-wants-to-be-a-doctor",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**他想当医生。**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“想当”可以说 *wants to be*。",
+        "别忘了 *doctor* 前的冠词，还有第三人称单数的 *-s*。"
+      ],
+      "solution": "**He wants to be a doctor.** 也可以说 *He wants to become a doctor* 或 *He'd like to be a doctor*。职业前要有 *a*，主语是 *he*，*want* 要加 *-s*。",
+      "answers": ["He wants to be a doctor", "He wants to become a doctor", "He'd like to be a doctor", "He would like to be a doctor", "He'd like to become a doctor", "He would like to become a doctor"],
+      "feedback": [
+        { "match": "He wants to be doctor", "message": "还差一点：职业前要有冠词：*a doctor*。" },
+        { "match": "He want to be a doctor", "message": "差不多了：主语是 *he*，动词要加 *-s*：*He wants to be a doctor.*" },
+        { "match": "He wants to be the doctor", "message": "还差一点：*the doctor* 指某一位特定的医生。说职业用 *a*：*a doctor*。" }
+      ]
+    },
+    {
+      "id": "yy-which-takes-the",
+      "type": "choice",
+      "prompt": "下面哪个名称前要加 **the**？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "国家、城市和单座山峰一般不加。",
+        "江河要加。"
+      ],
+      "solution": "**Yangtze** → *the Yangtze*（长江）。江河、海洋、山脉、沙漠的名字前加 *the*。*China*、*Beijing*、*Mount Tai* 都不加。",
+      "options": [
+        { "id": "a", "label": "China", "correct": false, "feedback": "还差一点：大多数国家的名字不加冠词。只有 *the People's Republic of China* 这样的全称才加。" },
+        { "id": "b", "label": "Yangtze", "correct": true, "feedback": "对！江河加 *the*：*the Yangtze、the Yellow River*。" },
+        { "id": "c", "label": "Mount Tai", "correct": false, "feedback": "还差一点：单座山峰不加 *the*。山脉才加，如 *the Himalayas*。" },
+        { "id": "d", "label": "Beijing", "correct": false, "feedback": "还差一点：城市名不加冠词。" }
+      ]
+    },
+    {
+      "id": "yy-the-united-states",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填一个词：**I've never been to ______ United States.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "国家名里有 *States*。",
+        "名字里有 *States、Kingdom、Republic* 的国家要加冠词。"
+      ],
+      "solution": "**the** → *I've never been to the United States.* *United States* 是“联合起来的各州”，名字里有 *States*，所以加 *the*。说 *America* 时不加。",
+      "answers": ["the", "I've never been to the United States", "I have never been to the United States"],
+      "feedback": [
+        { "match": "a", "message": "还差一点：只有一个美国，而且名字里有 *States*，要用 *the*。" },
+        { "match": "I've never been to United States", "message": "还差一点：*United States* 前要加 *the*。" }
+      ]
+    },
+    {
+      "id": "yy-school-or-the-school",
+      "type": "choice",
+      "prompt": "“妈妈去学校找老师谈话。”（她不是去上学。）选出正确的英语。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*go to school* 说的是学校的用途：去上学。",
+        "妈妈去的是那栋楼、那个地方。"
+      ],
+      "solution": "**My mother went to the school to talk to the teacher.** 不加冠词的 *go to school* 指去上学（学校的用途）；妈妈是去那个地方办事，所以用 *the school*。",
+      "options": [
+        { "id": "a", "label": "My mother went to school to talk to the teacher.", "correct": false, "feedback": "还差一点：*went to school* 听起来像是妈妈去上学。她是去那个地方，要说 *the school*。" },
+        { "id": "b", "label": "My mother went to the school to talk to the teacher.", "correct": true, "feedback": "对！*the school* 指那个地方，不是去上学。" },
+        { "id": "c", "label": "My mother went to a school to talk to the teacher.", "correct": false, "feedback": "还差一点：*a school* 是“某一所学校”，好像我们不知道是哪所。她去的是孩子的学校，双方都知道。" }
+      ]
+    },
+    {
+      "id": "yy-some-advice",
+      "type": "text",
+      "lang": "en",
+      "prompt": "改正句中的错误：**Can you give me an advice?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*advice* 可数吗？",
+        "不可数名词可以用 *some* 或 *a piece of*。"
+      ],
+      "solution": "**Can you give me some advice?** *advice* 不可数，不能加 *an*，也没有复数。还可以说 *Can you give me a piece of advice?* 或 *Can you give me advice?*",
+      "answers": ["Can you give me some advice", "Can you give me a piece of advice", "Can you give me advice", "Could you give me some advice", "Could you give me a piece of advice", "Could you give me advice"],
+      "feedback": [
+        { "match": "Can you give me advices", "message": "还差一点：*advice* 不可数，没有复数。说 *some advice*。" },
+        { "match": "Can you give me a advice", "message": "还差一点：*advice* 不可数，*a* 和 *an* 都不能加。说 *some advice*。" },
+        { "match": "Can you give me the advice", "message": "差不多了：语法没错，但 *the advice* 指某条已知的建议。一般请人出主意说 *some advice*。" }
+      ]
+    },
+    {
+      "id": "yy-a-few-friends",
+      "type": "choice",
+      "prompt": "“我在这儿有几个朋友，所以不孤单。”选出正确的词：**I have ______ friends here, so I'm not lonely.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*friends* 是可数名词复数。",
+        "这句话的意思是积极的：“有一些”。"
+      ],
+      "solution": "**a few** → *I have a few friends here, so I'm not lonely.* *a few* 用于可数名词复数，意思偏积极（“有几个”）；*few* 是“没几个”，和后半句“不孤单”矛盾。*little* 和 *a little* 用于不可数名词。",
+      "options": [
+        { "id": "a", "label": "a few", "correct": true, "feedback": "对！可数、积极：*a few*。" },
+        { "id": "b", "label": "few", "correct": false, "feedback": "还差一点：*few friends* 是“没几个朋友”，和“不孤单”说不到一块儿。" },
+        { "id": "c", "label": "a little", "correct": false, "feedback": "还差一点：*a little* 用于不可数名词，*friends* 可数。" },
+        { "id": "d", "label": "little", "correct": false, "feedback": "还差一点：*little* 用于不可数名词，而且意思是消极的。" }
+      ]
+    },
+    {
+      "id": "yy-twice-a-week",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语：**一周两次**（例如“我一周游两次泳”中的“一周两次”）",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "英语把次数放在前面。",
+        "表示“每”的冠词是 *a*。"
+      ],
+      "solution": "**twice a week** → *I swim twice a week.* 英语先说次数，再用 *a* 表示“每”：*three times a day*（一天三次），*80 kilometres an hour*（每小时 80 公里）。也可以说 *two times a week*，但 *twice* 更常用。",
+      "answers": ["twice a week", "two times a week", "I swim twice a week", "I swim two times a week"],
+      "feedback": [
+        { "match": "twice one week", "message": "差不多了：这里的“一周”是“每周”，英语用 *a*：*twice a week*。" },
+        { "match": "one week twice", "message": "还差一点：英语把次数放在前面：*twice a week*。" },
+        { "match": "a week twice", "message": "还差一点：英语把次数放在前面：*twice a week*。" }
+      ]
+    },
+    {
+      "id": "yy-a-guest-has-arrived",
+      "type": "choice",
+      "prompt": "中文靠词序表达“哪一个”。**来了一位客人。**（主人事先并不知道会有人来）最贴切的英语是哪一句？",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“客人”放在动词后面，是新出现的、听话人不知道的人。",
+        "比较：“客人来了”是双方都在等的客人。"
+      ],
+      "solution": "**A guest has arrived.** 中文把“客人”放在动词后面，表示新出现的、对方不知道的人，英语用 *a*。“客人来了”把“客人”放在前面，指大家都在等的客人，英语说 *The guests have arrived* 或 *The guest has arrived*。",
+      "options": [
+        { "id": "a", "label": "A guest has arrived.", "correct": true, "feedback": "对！新出现、对方不知道的人用 *a*。" },
+        { "id": "b", "label": "The guest has arrived.", "correct": false, "feedback": "还差一点：*the guest* 是大家都知道、都在等的那位客人，那是“客人来了”。" },
+        { "id": "c", "label": "Guest has arrived.", "correct": false, "feedback": "还差一点：单数可数名词前要有冠词。" }
+      ]
+    }
+  ]
+}
