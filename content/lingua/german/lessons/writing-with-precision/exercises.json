@@ -1,0 +1,442 @@
+{
+  "lesson": "writing-with-precision",
+  "exercises": [
+    {
+      "id": "den-wp-fotografieren-museum",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Replace *Fotos machen* with **one** precise verb: *Im Museum darf man nicht ___.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The verb is built on *Foto*.",
+        "It ends in *-ieren*."
+      ],
+      "answers": [
+        "fotografieren",
+        "photographieren"
+      ],
+      "feedback": [
+        {
+          "match": "Fotos machen",
+          "message": "That is the vague phrase the task asks you to replace. One verb: *fotografieren*."
+        },
+        {
+          "match": "knipsen",
+          "message": "*Knipsen* is colloquial: fine among friends, but a museum sign is neutral or formal. Use *fotografieren*."
+        },
+        {
+          "match": "fotographieren",
+          "message": "Almost: write either *fotografieren* (usual today) or *photographieren*, not a mixture."
+        }
+      ],
+      "solution": "***Im Museum darf man nicht fotografieren.*** One precise verb instead of *machen* + noun. *Fotografieren* is the usual spelling today; *photographieren* is also correct. *Knipsen* is colloquial."
+    },
+    {
+      "id": "den-wp-ohne-zu-comma",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write the sentence with the comma it **requires**: *Sie ging ohne sich zu verabschieden*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Some infinitive groups always take a comma.",
+        "Which words introduce them? *um, ohne, statt, anstatt, außer, als*."
+      ],
+      "answers": [
+        "Sie ging, ohne sich zu verabschieden"
+      ],
+      "feedback": [
+        {
+          "match": "Sie ging ohne sich zu verabschieden",
+          "message": "Almost: an infinitive group introduced by *ohne* always takes a comma: *Sie ging, ohne sich zu verabschieden.*"
+        },
+        {
+          "match": "Sie ging ohne, sich zu verabschieden",
+          "message": "Almost: the comma goes before *ohne*, which opens the group: *Sie ging, ohne sich zu verabschieden.*"
+        }
+      ],
+      "solution": "***Sie ging, ohne sich zu verabschieden.*** Infinitive groups take a comma when they are introduced by *um, ohne, statt, anstatt, außer, als*, when they depend on a noun, or when a reference word such as *es* or *daran* announces them. Otherwise the comma is optional."
+    },
+    {
+      "id": "den-wp-which-comma-required",
+      "type": "choice",
+      "prompt": "In which sentence is a comma **required** at the gap?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look for an infinitive group that depends on a noun.",
+        "Two main clauses with *und*, and a simple infinitive group, leave the choice to you."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Er hatte die Idee _ ein Café zu eröffnen.",
+          "correct": true,
+          "feedback": "Yes. The infinitive group depends on the noun *die Idee*, so the comma is required."
+        },
+        {
+          "id": "b",
+          "label": "Sie versuchte _ zu lächeln.",
+          "correct": false,
+          "feedback": "Not yet: here the comma is optional. *Sie versuchte zu lächeln* and *Sie versuchte, zu lächeln* are both correct."
+        },
+        {
+          "id": "c",
+          "label": "Wir lesen _ und die Kinder spielen.",
+          "correct": false,
+          "feedback": "Not yet: two main clauses joined by *und* may take a comma, but need not."
+        },
+        {
+          "id": "d",
+          "label": "Sie ist größer _ als ich.",
+          "correct": false,
+          "feedback": "Not yet: a comparison without a verb takes no comma. With a clause it would: *größer, als ich dachte*."
+        }
+      ],
+      "solution": "***Er hatte die Idee, ein Café zu eröffnen.*** An infinitive group that depends on a noun requires a comma. In (b) and (c) the comma is optional; in (d) it would be wrong, because *als ich* has no verb."
+    },
+    {
+      "id": "den-wp-no-comma-fronted",
+      "type": "choice",
+      "prompt": "Which sentence is punctuated correctly?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "German commas follow grammar, not pauses.",
+        "Does a fronted time phrase take a comma? Does *dass*?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Am Montag kam sie zurück, weil der Zug ausfiel.",
+          "correct": true,
+          "feedback": "Yes: no comma after the fronted *Am Montag*, and a comma before the subordinate clause with *weil*."
+        },
+        {
+          "id": "b",
+          "label": "Am Montag, kam sie zurück, weil der Zug ausfiel.",
+          "correct": false,
+          "feedback": "Not yet: a fronted adverbial takes no comma in German. The verb follows it directly: *Am Montag kam sie …*"
+        },
+        {
+          "id": "c",
+          "label": "Am Montag kam sie zurück weil der Zug ausfiel.",
+          "correct": false,
+          "feedback": "Not yet: a subordinate clause always takes a comma: *…, weil der Zug ausfiel.*"
+        },
+        {
+          "id": "d",
+          "label": "Am Montag kam sie zurück, weil, der Zug ausfiel.",
+          "correct": false,
+          "feedback": "Not yet: the comma goes before the conjunction, never after it."
+        }
+      ],
+      "solution": "***Am Montag kam sie zurück, weil der Zug ausfiel.*** Two habits from English to unlearn: German puts **no** comma after a fronted adverbial, and **always** one before a subordinate clause (*weil, dass, ob, wenn* …)."
+    },
+    {
+      "id": "den-wp-dass-hoffe-paket",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with *das* or *dass*: *Ich hoffe, ___ das Paket heute ankommt.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Can you replace the word with *dieses* or *welches*?",
+        "If not, it is the conjunction."
+      ],
+      "answers": [
+        "dass"
+      ],
+      "feedback": [
+        {
+          "match": "das",
+          "message": "Not yet: *das* is an article or pronoun (you could say *dieses* or *welches*). Here it introduces a clause: *dass*."
+        },
+        {
+          "match": "daß",
+          "message": "That was the spelling before 1996. Today: *dass*, in every country."
+        }
+      ],
+      "solution": "***Ich hoffe, dass das Paket heute ankommt.*** The test: if you can replace the word with *dieses* or *welches*, write *das* (*das Paket*, *das Haus, das dort steht*); if it introduces a clause, write *dass*. Since 1996 the conjunction is *dass* everywhere."
+    },
+    {
+      "id": "den-wp-quote-comma-after",
+      "type": "choice",
+      "prompt": "Which is punctuated correctly for a text from Germany or Austria?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "German quotation marks start low and end high.",
+        "The reporting clause is separated by a comma even after a question mark."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "„Kommst du mit?“, fragte er.",
+          "correct": true,
+          "feedback": "Yes: German marks, the question mark inside, and a comma after the closing mark."
+        },
+        {
+          "id": "b",
+          "label": "„Kommst du mit?“ fragte er.",
+          "correct": false,
+          "feedback": "Not yet: German puts a comma after the closing mark even when the quotation ends with a question mark."
+        },
+        {
+          "id": "c",
+          "label": "\"Kommst du mit?\", fragte er.",
+          "correct": false,
+          "feedback": "Not yet: the comma is right, but the marks are English. Germany and Austria use „…“."
+        },
+        {
+          "id": "d",
+          "label": "„Kommst du mit“?, fragte er.",
+          "correct": false,
+          "feedback": "Not yet: the question mark belongs to the quotation, so it goes inside: *„Kommst du mit?“, fragte er.*"
+        }
+      ],
+      "solution": "***„Kommst du mit?“, fragte er.*** German keeps the question or exclamation mark inside the quotation and still adds the comma after it. With a colon before the quotation: *Er fragte: „Kommst du mit?“*"
+    },
+    {
+      "id": "den-wp-zurich-guillemets",
+      "type": "choice",
+      "prompt": "Which quotation marks would a newspaper in **Zurich** use?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Switzerland shares this habit with its French-speaking neighbours, minus the spaces.",
+        "The marks point outwards."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "«Grüezi»",
+          "correct": true,
+          "feedback": "Yes. Swiss guillemets point outwards and take no spaces inside."
+        },
+        {
+          "id": "b",
+          "label": "„Grüezi“",
+          "correct": false,
+          "feedback": "Not yet: these low-high marks are the usual ones in Germany and Austria."
+        },
+        {
+          "id": "c",
+          "label": "»Grüezi«",
+          "correct": false,
+          "feedback": "Not yet: inward-pointing guillemets are common in books printed in Germany. Swiss marks point outwards."
+        },
+        {
+          "id": "d",
+          "label": "« Grüezi »",
+          "correct": false,
+          "feedback": "Not yet: the marks are right, but the spaces are French. Swiss German texts write them without spaces."
+        }
+      ],
+      "solution": "**«Grüezi»**. Switzerland and Liechtenstein use outward-pointing guillemets without spaces (inner quotations: ‹…›). Germany and Austria use „…“ (inner ‚…‘), and German books often »…«."
+    },
+    {
+      "id": "den-wp-tochter-der-nachbarin",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "*Ich sprach mit der Tochter der Nachbarin, die in Basel studiert.* Who studies is unclear. Which rewrites make clear that the **daughter** studies in Basel? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*die* can refer to either feminine noun.",
+        "A participial attribute or a second sentence can fix the reference."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ich sprach mit der in Basel studierenden Tochter der Nachbarin.",
+          "correct": true,
+          "feedback": "Yes. The participial attribute sits inside the phrase of *Tochter*, so it can belong only to her."
+        },
+        {
+          "id": "b",
+          "label": "Ich sprach mit der Tochter der Nachbarin. Die Tochter studiert in Basel.",
+          "correct": true,
+          "feedback": "Yes. Repeating the noun in a second sentence removes all doubt."
+        },
+        {
+          "id": "c",
+          "label": "Ich sprach mit der Tochter der Nachbarin, welche in Basel studiert.",
+          "correct": false,
+          "feedback": "Not yet: *welche* is just as ambiguous as *die*; both nouns are feminine."
+        },
+        {
+          "id": "d",
+          "label": "Ich sprach mit der Tochter der Nachbarin, die in Basel studiert hat.",
+          "correct": false,
+          "feedback": "Not yet: the tense changed, but the reference of *die* is still unclear."
+        }
+      ],
+      "solution": "With two feminine nouns, *die* and *welche* can refer to either. Fix the reference: a participial attribute (***der in Basel studierenden Tochter***) or a second sentence that names the person (***Die Tochter studiert in Basel***). With nouns of different genders (*der Sohn der Nachbarin, der …*) the relative pronoun is already clear."
+    },
+    {
+      "id": "den-wp-fernglas-mit",
+      "type": "text",
+      "lang": "de",
+      "prompt": "*Er beobachtete den Mann mit dem Fernglas.* Rewrite so that **he** clearly has the binoculars, starting with *Mit*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Put the prepositional phrase in the Vorfeld, away from *den Mann*.",
+        "The finite verb still comes second."
+      ],
+      "answers": [
+        "Mit dem Fernglas beobachtete er den Mann"
+      ],
+      "feedback": [
+        {
+          "match": "Mit dem Fernglas er beobachtete den Mann",
+          "message": "Almost: after the Vorfeld, the verb comes second: *Mit dem Fernglas beobachtete er den Mann.*"
+        },
+        {
+          "match": "Mit dem Fernglas, beobachtete er den Mann",
+          "message": "Almost: no comma after a fronted phrase: *Mit dem Fernglas beobachtete er den Mann.*"
+        },
+        {
+          "match": "Mit dem Fernglas beobachtete den Mann er",
+          "message": "Almost: an unstressed pronoun subject comes right after the verb: *beobachtete er den Mann*."
+        }
+      ],
+      "solution": "***Mit dem Fernglas beobachtete er den Mann.*** In the Vorfeld, the phrase can only describe how *he* watched. To give the binoculars to the man instead: *Er beobachtete den Mann, der ein Fernglas hatte.*"
+    },
+    {
+      "id": "den-wp-kein-antrag-genehmigt",
+      "type": "text",
+      "lang": "de",
+      "prompt": "*Alle Anträge wurden nicht genehmigt* could mean \"none\" or \"not all\". Rewrite so that it clearly means **none was approved**, starting with *Kein*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*kein* + singular noun: *Antrag* is masculine.",
+        "A singular subject takes a singular verb."
+      ],
+      "answers": [
+        "Kein Antrag wurde genehmigt",
+        "Keine Anträge wurden genehmigt",
+        "Kein einziger Antrag wurde genehmigt"
+      ],
+      "feedback": [
+        {
+          "match": "Kein Antrag wurden genehmigt",
+          "message": "Almost: *kein Antrag* is singular, so the verb is *wurde*: *Kein Antrag wurde genehmigt.*"
+        },
+        {
+          "match": "Keine Antrag wurde genehmigt",
+          "message": "Almost: *der Antrag* is masculine, so *kein Antrag* has no ending."
+        },
+        {
+          "match": "Kein Antrag wurde nicht genehmigt",
+          "message": "Not yet: *kein* already negates; *nicht* would cancel it. *Kein Antrag wurde genehmigt.*"
+        }
+      ],
+      "solution": "***Kein Antrag wurde genehmigt*** (also *Keine Anträge wurden genehmigt*). If you mean \"not all\", say so: *Nicht alle Anträge wurden genehmigt.* Place the negation where it says exactly what you mean."
+    },
+    {
+      "id": "den-wp-zum-beispiel-abbr",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write the abbreviation of *zum Beispiel*.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Two words, two initials, each with a point.",
+        "The official rules put a space between the parts."
+      ],
+      "answers": [
+        "z. B.",
+        "z.B."
+      ],
+      "feedback": [
+        {
+          "match": "zB",
+          "message": "Almost: each part takes a point: *z. B.* (with a space between the parts, as the rules recommend)."
+        },
+        {
+          "match": "zum Bsp.",
+          "message": "That short form exists in notes, but the standard abbreviation is *z. B.*"
+        },
+        {
+          "match": "e.g.",
+          "message": "That is the English abbreviation. German writes *z. B.*"
+        }
+      ],
+      "solution": "***z. B.*** (*zum Beispiel*): a point after each part, ideally a (narrow) space between them, though *z.B.* is common. At the start of a sentence, write it out: *Zum Beispiel …*; and don't add *usw.* after a list that begins with *z. B.*"
+    },
+    {
+      "id": "den-wp-decimal-comma-prozent",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in figures, as in a German or Austrian newspaper: *drei Komma fünf Prozent*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The decimal sign is said aloud: *Komma*.",
+        "Careful typesetting puts a space before %."
+      ],
+      "answers": [
+        "3,5 %",
+        "3,5%",
+        "3,5 Prozent"
+      ],
+      "feedback": [
+        {
+          "match": "3.5 %",
+          "message": "Almost: in German the decimal sign is a comma: *3,5 %*."
+        },
+        {
+          "match": "3.5%",
+          "message": "Almost: in German the decimal sign is a comma: *3,5 %*."
+        },
+        {
+          "match": "3.5 Prozent",
+          "message": "Almost: in German the decimal sign is a comma: *3,5 Prozent*."
+        }
+      ],
+      "solution": "***3,5 %***. German writes a decimal comma (*drei Komma fünf*), and careful typesetting puts a space before the percent sign. Thousands are grouped with a point or a space (*1.000*, *10 000*), and in Switzerland with an apostrophe (*1'000*); Swiss prices in francs take a point (*CHF 4.50*)."
+    },
+    {
+      "id": "den-wp-bzw-respectively",
+      "type": "choice",
+      "prompt": "*Anna und Ben sind 20 bzw. 22 Jahre alt.* What does this mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*bzw.* stands for *beziehungsweise*.",
+        "Match the names to the numbers in order."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Anna is 20 and Ben is 22.",
+          "correct": true,
+          "feedback": "Yes. Here *bzw.* means \"respectively\": the first age goes with the first name."
+        },
+        {
+          "id": "b",
+          "label": "Both are somewhere between 20 and 22.",
+          "correct": false,
+          "feedback": "Not yet: *bzw.* doesn't give a range. That would be *zwischen 20 und 22*."
+        },
+        {
+          "id": "c",
+          "label": "They are 20, or perhaps 22.",
+          "correct": false,
+          "feedback": "Not yet: *bzw.* here pairs the ages with the names in order; it doesn't express doubt."
+        },
+        {
+          "id": "d",
+          "label": "Together they are 42.",
+          "correct": false,
+          "feedback": "Not yet: nothing is added up. *bzw.* means \"respectively\"."
+        }
+      ],
+      "solution": "**Anna is 20 and Ben is 22.** *Beziehungsweise* means \"respectively\" or \"or rather\" (*in Wien bzw. in der Nähe von Wien*). Used as a vague \"or\", it makes the reader stop and wonder; then write *oder* or *und*."
+    }
+  ]
+}

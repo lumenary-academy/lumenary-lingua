@@ -1,0 +1,460 @@
+{
+  "lesson": "numbers-and-time",
+  "exercises": [
+    {
+      "id": "den-what-time-is-halb-vier",
+      "type": "choice",
+      "prompt": "Your friend says: *Wir treffen uns um halb vier.* (We're meeting at *halb vier*.) What time is that?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Halb* looks forward to the next hour.",
+        "*Halb vier* is \"half of the way to four\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "3:30",
+          "correct": true,
+          "feedback": "Yes. *Halb vier* is half of the way to four: 3:30."
+        },
+        {
+          "id": "b",
+          "label": "4:30",
+          "correct": false,
+          "feedback": "Not yet: that is the English pattern, \"half past four\". German *halb* points forward: 4:30 is *halb fünf*."
+        },
+        {
+          "id": "c",
+          "label": "3:15",
+          "correct": false,
+          "feedback": "Not yet: 3:15 is *Viertel nach drei* (or *viertel vier* in some regions)."
+        },
+        {
+          "id": "d",
+          "label": "4:15",
+          "correct": false,
+          "feedback": "Not yet: 4:15 is *Viertel nach vier*. *Halb* means half."
+        }
+      ],
+      "solution": "**3:30.** German counts the half hour towards the next hour: *halb vier* is \"half to four\", *halb acht* is 7:30, *halb zwölf* is 11:30. When in doubt, ask for the 24-hour time: *fünfzehn Uhr dreißig*."
+    },
+    {
+      "id": "den-twenty-one-in-words",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write the number **21** in German, in words.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "German says the unit first, then *und*, then the ten.",
+        "Inside a bigger number, 1 is *ein*, not *eins*. It is all one word."
+      ],
+      "answers": [
+        "einundzwanzig"
+      ],
+      "feedback": [
+        {
+          "match": "zwanzigeins",
+          "message": "Almost: German puts the unit first: \"one-and-twenty\", *einundzwanzig*."
+        },
+        {
+          "match": "zwanzig eins",
+          "message": "Almost: the unit comes first, joined by *und*: *einundzwanzig*."
+        },
+        {
+          "match": "einsundzwanzig",
+          "message": "Almost: inside a bigger number, *eins* loses its *s*: *einundzwanzig*."
+        },
+        {
+          "match": "ein und zwanzig",
+          "message": "Almost: German writes the whole number as one word: *einundzwanzig*."
+        },
+        {
+          "match": "zwanzigundeins",
+          "message": "Almost: the unit comes first: *einundzwanzig*."
+        }
+      ],
+      "solution": "**einundzwanzig**: *ein* (one) + *und* (and) + *zwanzig* (twenty), \"one-and-twenty\", in one word. On its own, 1 is *eins*; inside a number, *ein*."
+    },
+    {
+      "id": "den-forty-seven-in-words",
+      "type": "text",
+      "lang": "de",
+      "prompt": "A shop assistant tells you the price is **47 euros**. Write the number **47** in German, in words.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Unit first: which digit do you say first?",
+        "40 is *vierzig*; join the parts with *und*, all in one word."
+      ],
+      "answers": [
+        "siebenundvierzig"
+      ],
+      "feedback": [
+        {
+          "match": "vierzigsieben",
+          "message": "Almost: the unit comes first: *siebenundvierzig*, \"seven-and-forty\"."
+        },
+        {
+          "match": "vierundsiebzig",
+          "message": "Not yet: that is 74. For 47, say the 7 first: *siebenundvierzig*."
+        },
+        {
+          "match": "sieben und vierzig",
+          "message": "Almost: write it as one word: *siebenundvierzig*."
+        },
+        {
+          "match": "siebzigundvier",
+          "message": "Not yet: the unit (7) comes first, and 40 is *vierzig*: *siebenundvierzig*."
+        }
+      ],
+      "solution": "**siebenundvierzig**: *sieben* (7) + *und* + *vierzig* (40). The digit you hear first is the one you write second, which is why German speakers sometimes switch digits too: *vierundsiebzig* is 74."
+    },
+    {
+      "id": "den-eine-milliarde-is",
+      "type": "choice",
+      "prompt": "A news report says a project costs *eine Milliarde Euro*. How much is that?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Million* is a million. *Milliarde* is the next step up.",
+        "German has a separate word, *Billion*, for an even bigger number."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "A billion euros (1,000,000,000)",
+          "correct": true,
+          "feedback": "Yes. *Eine Milliarde* is a thousand million: an English billion."
+        },
+        {
+          "id": "b",
+          "label": "A million euros",
+          "correct": false,
+          "feedback": "Not yet: a million is *eine Million*. *Milliarde* is a thousand times more."
+        },
+        {
+          "id": "c",
+          "label": "A trillion euros",
+          "correct": false,
+          "feedback": "Not yet: a trillion is a German *Billion*. *Milliarde* is a billion."
+        },
+        {
+          "id": "d",
+          "label": "A hundred thousand euros",
+          "correct": false,
+          "feedback": "Not yet: that would be *hunderttausend Euro*."
+        }
+      ],
+      "solution": "**A billion.** *Eine Million* (1,000,000), *eine Milliarde* (1,000,000,000), *eine Billion* (1,000,000,000,000, an English trillion). Watch *Billion* above all: it looks like \"billion\" but is a thousand times bigger."
+    },
+    {
+      "id": "den-five-to-half-four",
+      "type": "choice",
+      "prompt": "It is **3:25**. Which is the usual way to say it in everyday German?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Find the half hour first: 3:30 is *halb vier*.",
+        "3:25 is five minutes before that."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "fünf vor halb vier",
+          "correct": true,
+          "feedback": "Yes: five minutes before *halb vier* (3:30)."
+        },
+        {
+          "id": "b",
+          "label": "fünf nach halb drei",
+          "correct": false,
+          "feedback": "Not yet: *halb drei* is 2:30, so this is 2:35."
+        },
+        {
+          "id": "c",
+          "label": "fünf vor halb drei",
+          "correct": false,
+          "feedback": "Not yet: *halb drei* is 2:30, so this is 2:25."
+        },
+        {
+          "id": "d",
+          "label": "fünf nach halb vier",
+          "correct": false,
+          "feedback": "Not yet: that is five minutes *after* 3:30: 3:35."
+        }
+      ],
+      "solution": "**fünf vor halb vier.** Around the half hour, Germans count from *halb*: 3:25 is *fünf vor halb vier*, 3:35 is *fünf nach halb vier*. Remember that *halb vier* is 3:30."
+    },
+    {
+      "id": "den-dreiviertel-acht-in-vienna",
+      "type": "choice",
+      "prompt": "In Vienna, a friend says: *Ich komme um dreiviertel acht.* When does she come?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "In this regional system, quarters count towards the next hour, like *halb*.",
+        "*Dreiviertel acht* is three quarters of the way to eight."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "7:45",
+          "correct": true,
+          "feedback": "Yes: three quarters of the way from seven to eight. Elsewhere it's *Viertel vor acht*."
+        },
+        {
+          "id": "b",
+          "label": "8:45",
+          "correct": false,
+          "feedback": "Not yet: like *halb acht* (7:30), *dreiviertel acht* looks towards eight. 8:45 would be *dreiviertel neun*."
+        },
+        {
+          "id": "c",
+          "label": "7:15",
+          "correct": false,
+          "feedback": "Not yet: 7:15 is *viertel acht* in this system, a quarter of the way to eight."
+        },
+        {
+          "id": "d",
+          "label": "8:15",
+          "correct": false,
+          "feedback": "Not yet: in this system the hour named is the one ahead, eight, so the time is before eight."
+        }
+      ],
+      "solution": "**7:45.** In Austria, eastern Germany and parts of southern Germany, many people say *viertel acht* (7:15), *halb acht* (7:30) and *dreiviertel acht* (7:45), all counting towards eight. Elsewhere you hear *Viertel nach sieben* and *Viertel vor acht*. Both are correct German."
+    },
+    {
+      "id": "den-fourteen-thirty-at-the-station",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Your train leaves at **14:30**. Write the time in words as a station announcement says it.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Announcements use the 24-hour clock.",
+        "Hours, then *Uhr*, then the minutes."
+      ],
+      "answers": [
+        "vierzehn Uhr dreißig",
+        "vierzehn Uhr dreissig",
+        "um vierzehn Uhr dreißig",
+        "um vierzehn Uhr dreissig"
+      ],
+      "feedback": [
+        {
+          "match": "halb drei",
+          "message": "That is right in everyday speech. Announcements and timetables use the 24-hour clock: *vierzehn Uhr dreißig*."
+        },
+        {
+          "match": "zwei Uhr dreißig",
+          "message": "Not yet: on the 24-hour clock, *zwei Uhr dreißig* is 2:30 at night. Say *vierzehn Uhr dreißig*."
+        },
+        {
+          "match": "vierzehn dreißig Uhr",
+          "message": "Almost: *Uhr* comes between the hours and the minutes: *vierzehn Uhr dreißig*."
+        },
+        {
+          "match": "vierzehn Uhr dreisig",
+          "message": "Almost: thirty is spelled *dreißig* (or *dreissig*), with a sharp *s*."
+        }
+      ],
+      "solution": "**vierzehn Uhr dreißig.** On the 24-hour clock, read the hours, then *Uhr*, then the minutes: *sieben Uhr fünf* (7:05), *zwanzig Uhr fünfzehn* (20:15). In everyday speech the same time is *halb drei* (2:30)."
+    },
+    {
+      "id": "den-i-am-twenty-five",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Someone asks *Wie alt bist du?* You are 25. Answer with a full sentence.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "German uses the verb *sein*, as English does: \"I am …\".",
+        "25 is \"five-and-twenty\". You can add *Jahre alt* or leave it out."
+      ],
+      "answers": [
+        "Ich bin fünfundzwanzig",
+        "Ich bin fünfundzwanzig Jahre alt",
+        "Ich bin 25",
+        "Ich bin 25 Jahre alt"
+      ],
+      "feedback": [
+        {
+          "match": "Ich habe fünfundzwanzig Jahre",
+          "message": "Almost: German uses *sein*, not *haben*, for age: *Ich bin fünfundzwanzig.*"
+        },
+        {
+          "match": "Ich habe 25 Jahre",
+          "message": "Almost: German uses *sein*, not *haben*, for age: *Ich bin 25.*"
+        },
+        {
+          "match": "Ich bin fünfundzwanzig Jahre",
+          "message": "Almost: add *alt* (*Ich bin fünfundzwanzig Jahre alt*) or leave out *Jahre*."
+        },
+        {
+          "match": "Ich bin zwanzigfünf",
+          "message": "Almost: the unit comes first: *fünfundzwanzig*."
+        }
+      ],
+      "solution": "**Ich bin fünfundzwanzig** or **Ich bin fünfundzwanzig Jahre alt.** As in English, you *are* an age. Speakers of Spanish or French often say \"I have 25 years\"; German doesn't."
+    },
+    {
+      "id": "den-on-monday",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **on Monday** (two words).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "German has three little words for time: one for clock times, one for days, one for months.",
+        "Days take the same word as *am Abend* and *am Wochenende*."
+      ],
+      "answers": [
+        "am Montag"
+      ],
+      "feedback": [
+        {
+          "match": "um Montag",
+          "message": "Almost: *um* is for clock times (*um acht*). Days take *am*: *am Montag*."
+        },
+        {
+          "match": "im Montag",
+          "message": "Almost: *im* is for months and seasons (*im Juli*). Days take *am*: *am Montag*."
+        },
+        {
+          "match": "an Montag",
+          "message": "Almost: before a day, German says *am*: *am Montag*."
+        },
+        {
+          "match": "montags",
+          "message": "*Montags* means \"on Mondays\", every Monday. For one Monday: *am Montag*."
+        }
+      ],
+      "solution": "**am Montag.** *Um* + clock time (*um halb acht*), *am* + day, date or part of the day (*am Montag*, *am Abend*), *im* + month or season (*im Juli*, *im Winter*). Days of the week are written with a capital: *Montag*."
+    },
+    {
+      "id": "den-in-july",
+      "type": "choice",
+      "prompt": "Which is the German for **in July**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Months and seasons share one little word.",
+        "It is the same word as in *im Winter*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "im Juli",
+          "correct": true,
+          "feedback": "Yes: months and seasons take *im*."
+        },
+        {
+          "id": "b",
+          "label": "am Juli",
+          "correct": false,
+          "feedback": "Not yet: *am* is for days and dates (*am Montag*, *am ersten Juli*). A whole month takes *im*."
+        },
+        {
+          "id": "c",
+          "label": "um Juli",
+          "correct": false,
+          "feedback": "Not yet: *um* is for clock times (*um acht Uhr*)."
+        },
+        {
+          "id": "d",
+          "label": "in Juli",
+          "correct": false,
+          "feedback": "Almost: the form is *im*, a contraction you will meet again: *im Juli*."
+        }
+      ],
+      "solution": "**im Juli.** Learn the three together: *um acht Uhr*, *am Montag*, *im Juli*. A date inside the month goes back to *am*: *am ersten Juli*."
+    },
+    {
+      "id": "den-it-costs-three-fifty",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **It costs 3.50 euros.** (Write the price in words or in German digits.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"It costs\" is *das kostet* or *es kostet*.",
+        "Say the currency between the euros and the cents: three euro fifty. In digits, Germany writes a decimal comma."
+      ],
+      "answers": [
+        "Das kostet drei Euro fünfzig",
+        "Es kostet drei Euro fünfzig",
+        "Das kostet drei fünfzig",
+        "Es kostet drei fünfzig",
+        "Das kostet 3,50 Euro",
+        "Es kostet 3,50 Euro",
+        "Das kostet 3,50 €",
+        "Es kostet 3,50 €",
+        "Das kostet € 3,50",
+        "Es kostet € 3,50"
+      ],
+      "feedback": [
+        {
+          "match": "Das kostet 3.50 Euro",
+          "message": "Almost: in Germany and Austria the decimal sign is a comma: *3,50 Euro*. (Swiss prices use a point: *Fr. 3.50*.)"
+        },
+        {
+          "match": "Das kostet 3.50 €",
+          "message": "Almost: in Germany and Austria the decimal sign is a comma: *3,50 €*."
+        },
+        {
+          "match": "Das kostet drei Euros fünfzig",
+          "message": "Almost: after a number, *Euro* has no plural *-s*: *drei Euro fünfzig*."
+        },
+        {
+          "match": "Das kostet drei fünfzig Euro",
+          "message": "Almost: say the currency in the middle: *drei Euro fünfzig*."
+        },
+        {
+          "match": "Das kostet drei Euro und fünfzig",
+          "message": "Almost: no *und* in prices: *drei Euro fünfzig*."
+        }
+      ],
+      "solution": "**Das kostet drei Euro fünfzig** (written *3,50 €*). The currency goes in the middle, with no *-s* and no *und*; in shops, *drei fünfzig* is enough. Germany and Austria write a decimal comma; Swiss price tags use a point: *Fr. 3.50*, read *drei Franken fünfzig*."
+    },
+    {
+      "id": "den-swiss-price-tag",
+      "type": "choice",
+      "prompt": "A price tag in Zurich shows one thousand two hundred and fifty francs fifty. How is it written there?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Switzerland marks thousands with an apostrophe.",
+        "Swiss prices separate francs and Rappen with a point."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "CHF 1'250.50",
+          "correct": true,
+          "feedback": "Yes: an apostrophe for thousands and a point before the Rappen."
+        },
+        {
+          "id": "b",
+          "label": "CHF 1.250,50",
+          "correct": false,
+          "feedback": "Not yet: this is the way Germany and Austria write numbers (*1.250,50 €*). Swiss prices use *1'250.50*."
+        },
+        {
+          "id": "c",
+          "label": "CHF 1,250.50",
+          "correct": false,
+          "feedback": "Not yet: this is the English way, with a comma for thousands. Switzerland uses an apostrophe."
+        },
+        {
+          "id": "d",
+          "label": "CHF 1250,50",
+          "correct": false,
+          "feedback": "Not yet: Swiss price tags use a point before the Rappen, and usually an apostrophe for thousands."
+        }
+      ],
+      "solution": "**CHF 1'250.50**, read *tausend\u00adzwei\u00adhundert\u00adfünfzig Franken fünfzig* (or, as many people say, *zwölfhundertfünfzig Franken fünfzig*). Germany and Austria write the same number *1.250,50*: a point for thousands and a comma for decimals. A franc has 100 *Rappen*, as a euro has 100 *Cent*."
+    }
+  ]
+}

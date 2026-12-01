@@ -1,0 +1,459 @@
+{
+  "lesson": "opinions-and-debate",
+  "exercises": [
+    {
+      "id": "den-opin-meiner-meinung-nach",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German, starting with *Meiner Meinung nach*: **In my opinion, that is too expensive.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Meiner Meinung nach* fills first place. What has to come second?",
+        "No comma after *Meiner Meinung nach*: it is part of the sentence, not a separate clause."
+      ],
+      "answers": [
+        "Meiner Meinung nach ist das zu teuer",
+        "Meiner Meinung nach ist es zu teuer"
+      ],
+      "feedback": [
+        {
+          "match": "Meiner Meinung nach das ist zu teuer",
+          "message": "Almost: *Meiner Meinung nach* is first place, so the verb comes second: *Meiner Meinung nach ist das zu teuer.*"
+        },
+        {
+          "match": "Meiner Meinung nach, das ist zu teuer",
+          "message": "Almost: no comma, and the verb comes straight after *Meiner Meinung nach*: *Meiner Meinung nach ist das zu teuer.*"
+        },
+        {
+          "match": "Meiner Meinung nach, ist das zu teuer",
+          "message": "Almost: the word order is right; just leave out the comma. *Meiner Meinung nach* is part of the sentence."
+        },
+        {
+          "match": "In meiner Meinung ist das zu teuer",
+          "message": "Not yet: that is English word for word. German says *Meiner Meinung nach*."
+        }
+      ],
+      "solution": "*Meiner Meinung nach* (according to my opinion; *nach* follows its noun here) takes first place, so the verb is second: ***Meiner Meinung nach ist** das zu teuer.* No comma: it is an ordinary first element, like *Heute* or *In Wien*."
+    },
+    {
+      "id": "den-opin-agreeing-with-a-colleague",
+      "type": "choice",
+      "prompt": "In a meeting, a colleague you call *Sie* makes a point you agree with. What do you say?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You agree, and you use *Sie*.",
+        "Which phrase says that the other person is right?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "*Da haben Sie recht.*",
+          "correct": true,
+          "feedback": "Yes. *Da haben Sie recht* is \"You're right there\", with *Sie*."
+        },
+        {
+          "id": "b",
+          "label": "*Ich sehe das anders.*",
+          "correct": false,
+          "feedback": "Not yet: this is a polite way to disagree: \"I see it differently.\""
+        },
+        {
+          "id": "c",
+          "label": "*Das kommt darauf an.*",
+          "correct": false,
+          "feedback": "Not yet: \"It depends\" neither agrees nor disagrees; it weighs things up."
+        },
+        {
+          "id": "d",
+          "label": "*Da hast du recht.*",
+          "correct": false,
+          "feedback": "Almost: this agrees, but with *du*. With a colleague you call *Sie*: *Da haben Sie recht.*"
+        }
+      ],
+      "solution": "*Recht haben* is \"to be right\": ***Da haben Sie recht.*** With a friend: *Da hast du recht.* Other ways to agree: *Das stimmt. Genau. Ich sehe das genauso.*"
+    },
+    {
+      "id": "den-opin-frueh-anzufangen",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write *anfangen* with *zu*: *Bei der Prüfung ist es wichtig, früh ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Anfangen* is separable: *an* + *fangen*.",
+        "With a separable verb, *zu* goes between the prefix and the verb, in one word."
+      ],
+      "answers": [
+        "anzufangen"
+      ],
+      "feedback": [
+        {
+          "match": "zu anfangen",
+          "message": "Almost: with a separable verb, *zu* goes inside, between the prefix and the verb: *anzufangen*."
+        },
+        {
+          "match": "an zu fangen",
+          "message": "Almost: the right pieces, but it is written as one word: *anzufangen*."
+        },
+        {
+          "match": "anfangen",
+          "message": "Not yet: after *Es ist wichtig, …* the infinitive needs *zu*: *anzufangen*."
+        }
+      ],
+      "solution": "After *Es ist wichtig, …* comes *zu* + infinitive. With a separable verb, *zu* sits between the prefix and the stem, all in one word: *an* + *zu* + *fangen* = ***anzufangen***. Likewise *anzurufen, mitzukommen, aufzustehen*."
+    },
+    {
+      "id": "den-opin-um-in-wien-zu-studieren",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Join the two sentences with *um … zu*: *Ich lerne Deutsch. Ich möchte in Wien studieren.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The subject is the same (*ich*), so you can use *um … zu*: drop the second *ich* and *möchte*.",
+        "*Um* starts the group, *zu* + infinitive ends it, and a comma comes before *um*."
+      ],
+      "answers": [
+        "Ich lerne Deutsch, um in Wien zu studieren",
+        "Um in Wien zu studieren, lerne ich Deutsch"
+      ],
+      "feedback": [
+        {
+          "match": "Ich lerne Deutsch um in Wien zu studieren",
+          "message": "Almost: put a comma before *um*: *Ich lerne Deutsch, um in Wien zu studieren.*"
+        },
+        {
+          "match": "Ich lerne Deutsch, um zu studieren in Wien",
+          "message": "Almost: *zu* + infinitive goes to the very end: *um in Wien zu studieren*."
+        },
+        {
+          "match": "Ich lerne Deutsch, um in Wien studieren",
+          "message": "Almost: *um* needs *zu* before the infinitive: *um in Wien zu studieren*."
+        },
+        {
+          "match": "Ich lerne Deutsch, um ich in Wien zu studieren",
+          "message": "Almost: an *um … zu* group has no subject of its own: *um in Wien zu studieren*."
+        },
+        {
+          "match": "Ich lerne Deutsch, für in Wien zu studieren",
+          "message": "Not yet: English \"for\" doesn't work here. \"In order to\" is *um … zu*."
+        }
+      ],
+      "solution": "Both sentences have the same subject, so the second becomes an *um … zu* group with no subject: *um* first, *zu* + infinitive last, and a comma before it: *Ich lerne Deutsch, **um** in Wien **zu studieren**.* If the group comes first, it fills first place: *Um in Wien zu studieren, lerne ich Deutsch.*"
+    },
+    {
+      "id": "den-opin-damit-alle-verstehen",
+      "type": "choice",
+      "prompt": "Complete: *Ich spreche langsam, ___ alle mich verstehen.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Who speaks, and who understands? Are they the same people?",
+        "*Um … zu* needs the same subject; a different subject needs a full clause."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "damit",
+          "correct": true,
+          "feedback": "Yes. *Ich* speaks, *alle* understand: different subjects, so *damit* with a full clause."
+        },
+        {
+          "id": "b",
+          "label": "um",
+          "correct": false,
+          "feedback": "Not yet: *um … zu* works only when the subject is the same, and it has no subject of its own. Here *alle* is a new subject."
+        },
+        {
+          "id": "c",
+          "label": "obwohl",
+          "correct": false,
+          "feedback": "Not yet: *obwohl* means \"although\". This is a purpose: so that everyone understands."
+        },
+        {
+          "id": "d",
+          "label": "deshalb",
+          "correct": false,
+          "feedback": "Not yet: *deshalb* gives a result and keeps the verb second. A purpose clause with the verb at the end needs *damit*."
+        }
+      ],
+      "solution": "A purpose with a **different** subject takes *damit* (so that) and a full clause with the verb at the end: *Ich spreche langsam, **damit** alle mich **verstehen**.* With the same subject, use *um … zu*: *Ich spreche langsam, um verständlich zu sein.*"
+    },
+    {
+      "id": "den-opin-obwohl-es-regnet",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write the connector: *___ es regnet, gehen wir spazieren.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The rain is a reason not to go, but we go anyway: \"although\".",
+        "Look at *regnet*: the verb is at the end of the first clause."
+      ],
+      "answers": [
+        "Obwohl"
+      ],
+      "feedback": [
+        {
+          "match": "Trotzdem",
+          "message": "Almost: the meaning is close, but *trotzdem* keeps the verb second (*Es regnet, trotzdem gehen wir*). With the verb at the end, use *Obwohl*."
+        },
+        {
+          "match": "Weil",
+          "message": "Not yet: *weil* gives a reason (because it rains, we go for a walk?). Here the rain is a reason not to go: *Obwohl*."
+        },
+        {
+          "match": "Wenn",
+          "message": "Not yet: *wenn* means \"if\" or \"whenever\". For \"although\", use *Obwohl*."
+        }
+      ],
+      "solution": "\"Although\" is *obwohl*, which sends its verb to the end: ***Obwohl** es regnet, gehen wir spazieren.* The clause fills first place, so the main clause starts with its verb, *gehen*."
+    },
+    {
+      "id": "den-opin-trotzdem-word-order",
+      "type": "choice",
+      "prompt": "Which sentence is correct?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Trotzdem* is an adverb, like *dann* or *deshalb*.",
+        "After an adverb in first place, where does the verb go?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "*Es regnet, trotzdem gehen wir spazieren.*",
+          "correct": true,
+          "feedback": "Yes. *Trotzdem* fills first place, so the verb comes right after it."
+        },
+        {
+          "id": "b",
+          "label": "*Es regnet, trotzdem wir gehen spazieren.*",
+          "correct": false,
+          "feedback": "Not yet: after *trotzdem*, the verb comes next, before the subject: *trotzdem gehen wir*."
+        },
+        {
+          "id": "c",
+          "label": "*Es regnet, trotzdem wir spazieren gehen.*",
+          "correct": false,
+          "feedback": "Not yet: this treats *trotzdem* like *obwohl*. *Trotzdem* is an adverb and keeps the verb second."
+        }
+      ],
+      "solution": "*Trotzdem* (anyway, nevertheless) is an adverb. It fills first place and the verb follows: *Es regnet, **trotzdem gehen** wir spazieren.* It can also stand in the middle: *Wir gehen trotzdem spazieren.* Compare *obwohl*, which sends the verb to the end."
+    },
+    {
+      "id": "den-opin-deshalb-nicht-gekommen",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German, with *deshalb*: **I was ill, so I didn't come.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Deshalb* (that's why) gives the result and fills first place in its clause.",
+        "What follows an element in first place? Then use the Perfekt of *kommen*, with *sein*."
+      ],
+      "answers": [
+        "Ich war krank, deshalb bin ich nicht gekommen",
+        "Ich war krank. Deshalb bin ich nicht gekommen",
+        "Ich war krank, deshalb kam ich nicht",
+        "Ich war krank. Deshalb kam ich nicht"
+      ],
+      "feedback": [
+        {
+          "match": "Ich war krank, deshalb ich bin nicht gekommen",
+          "message": "Almost: after *deshalb*, the verb comes next: *deshalb bin ich nicht gekommen*."
+        },
+        {
+          "match": "Ich war krank, deshalb ich nicht gekommen bin",
+          "message": "Almost: *deshalb* is not *weil*: it keeps the verb second, *deshalb bin ich nicht gekommen*."
+        },
+        {
+          "match": "Ich war krank, deshalb habe ich nicht gekommen",
+          "message": "Almost: *kommen* takes *sein* in the Perfekt: *deshalb bin ich nicht gekommen*."
+        },
+        {
+          "match": "Ich war krank, also ich bin nicht gekommen",
+          "message": "Almost: *also* would work too, but it also keeps the verb second. Here, use *deshalb*: *deshalb bin ich nicht gekommen*."
+        }
+      ],
+      "solution": "*Deshalb* gives the result and fills first place, so the verb comes straight after it: *Ich war krank, **deshalb bin** ich nicht gekommen.* With *weil*, the reason would come second and the verb would go to the end: *Ich bin nicht gekommen, weil ich krank war.*"
+    },
+    {
+      "id": "den-opin-ohne-sich-zu-verabschieden",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German, with the Perfekt of *gehen* and *sich verabschieden*: **He left without saying goodbye.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "English *without* + *-ing* becomes *ohne … zu* + infinitive.",
+        "The reflexive pronoun comes before *zu*, and a comma comes before *ohne*."
+      ],
+      "answers": [
+        "Er ist gegangen, ohne sich zu verabschieden"
+      ],
+      "feedback": [
+        {
+          "match": "Er ist gegangen ohne sich zu verabschieden",
+          "message": "Almost: an infinitive group with *ohne* always takes a comma: *Er ist gegangen, ohne sich zu verabschieden.*"
+        },
+        {
+          "match": "Er ist gegangen, ohne zu verabschieden sich",
+          "message": "Almost: the reflexive pronoun comes before *zu*: *ohne sich zu verabschieden*."
+        },
+        {
+          "match": "Er ist gegangen, ohne sich verabschieden",
+          "message": "Almost: *ohne* needs *zu* before the infinitive: *ohne sich zu verabschieden*."
+        },
+        {
+          "match": "Er hat gegangen, ohne sich zu verabschieden",
+          "message": "Almost: *gehen* takes *sein*: *Er ist gegangen*."
+        },
+        {
+          "match": "Er ist gegangen, ohne sich zu verabschiedet",
+          "message": "Almost: after *zu*, use the infinitive: *verabschieden*."
+        }
+      ],
+      "solution": "English \"without -ing\" is *ohne … zu* + infinitive in German. The reflexive *sich* comes first in the group, *zu* + infinitive last, and *ohne* always takes a comma: *Er ist gegangen, **ohne sich zu verabschieden**.*"
+    },
+    {
+      "id": "den-opin-wir-duzen-uns",
+      "type": "choice",
+      "prompt": "A new colleague in Graz tells you: *Bei uns im Team duzen sich alle.* What does she mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The verb is built from a pronoun.",
+        "*Siezen* is the opposite."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Everyone in the team says *du* to each other.",
+          "correct": true,
+          "feedback": "Yes. *Duzen* is to say *du*; *sich duzen* is to say *du* to each other."
+        },
+        {
+          "id": "b",
+          "label": "Everyone in the team says *Sie* to each other.",
+          "correct": false,
+          "feedback": "Not yet: saying *Sie* is *siezen*. *Duzen* is saying *du*."
+        },
+        {
+          "id": "c",
+          "label": "Everyone in the team argues a lot.",
+          "correct": false,
+          "feedback": "Not yet: arguing is *streiten*. *Duzen* comes from *du*."
+        }
+      ],
+      "solution": "*Duzen* means to say *du*, and *siezen* to say *Sie*. With *sich*, it is mutual: *Bei uns im Team duzen sich alle*, everyone in the team says *du* to each other. To offer it: *Sollen wir uns duzen?*"
+    },
+    {
+      "id": "den-opin-also-means-so",
+      "type": "choice",
+      "prompt": "What does *also* mean in *Es regnet, also bleiben wir zu Hause.*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Also* is a false friend.",
+        "What is the link between the rain and staying at home?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "so, therefore",
+          "correct": true,
+          "feedback": "Yes. *Also* gives a consequence: it's raining, so we're staying at home."
+        },
+        {
+          "id": "b",
+          "label": "also, too",
+          "correct": false,
+          "feedback": "Not yet: *also* is a false friend. English \"also\" is *auch*."
+        },
+        {
+          "id": "c",
+          "label": "although",
+          "correct": false,
+          "feedback": "Not yet: \"although\" is *obwohl*. *Also* gives a consequence."
+        }
+      ],
+      "solution": "German *also* means \"so, therefore\", and like *deshalb* it keeps the verb second: *Es regnet, **also bleiben** wir zu Hause.* English \"also\" is *auch*: *Ich bleibe auch zu Hause.*"
+    },
+    {
+      "id": "den-opin-depends-on-the-weather",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **It depends on the weather.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Two good ways: *ankommen auf* + accusative, or *abhängen von* + dative.",
+        "Both verbs are separable: the prefix goes to the end."
+      ],
+      "answers": [
+        "Das kommt auf das Wetter an",
+        "Das kommt aufs Wetter an",
+        "Es kommt auf das Wetter an",
+        "Es kommt aufs Wetter an",
+        "Das hängt vom Wetter ab",
+        "Das hängt von dem Wetter ab",
+        "Es hängt vom Wetter ab",
+        "Es hängt von dem Wetter ab"
+      ],
+      "feedback": [
+        {
+          "match": "Das kommt an auf das Wetter",
+          "message": "Almost: *an* is a separable prefix and goes to the end: *Das kommt auf das Wetter an.*"
+        },
+        {
+          "match": "Das hängt ab vom Wetter",
+          "message": "Almost: *ab* is a separable prefix and goes to the end: *Das hängt vom Wetter ab.*"
+        },
+        {
+          "match": "Das kommt auf dem Wetter an",
+          "message": "Almost: *ankommen auf* takes the accusative: *auf das Wetter* (or *aufs Wetter*)."
+        },
+        {
+          "match": "Das hängt auf das Wetter ab",
+          "message": "Almost: *abhängen* takes *von* + dative: *Das hängt vom Wetter ab.*"
+        }
+      ],
+      "solution": "\"It depends on\" is *ankommen auf* + accusative or *abhängen von* + dative, both separable: ***Das kommt auf das Wetter an.*** or ***Das hängt vom Wetter ab.*** On its own, \"It depends\" is *Das kommt darauf an.*"
+    },
+    {
+      "id": "den-opin-swiss-voting-days",
+      "type": "choice",
+      "prompt": "How often can Swiss citizens vote on national questions?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Think of the *Volksinitiative* and the *Referendum*.",
+        "There are several fixed voting Sundays every year."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "On up to four Sundays a year",
+          "correct": true,
+          "feedback": "Yes. National votes are held on up to four Sundays a year, alongside cantonal and local ones."
+        },
+        {
+          "id": "b",
+          "label": "Only at the parliamentary election, every four years",
+          "correct": false,
+          "feedback": "Not yet: Swiss citizens elect parliament every four years, but they also vote directly on questions several times a year."
+        },
+        {
+          "id": "c",
+          "label": "Never: parliament decides every question",
+          "correct": false,
+          "feedback": "Not yet: with a *Volksinitiative* or a *Referendum*, citizens themselves decide on constitutional changes and laws."
+        }
+      ],
+      "solution": "Switzerland holds national votes on up to four Sundays a year. With 100,000 signatures, citizens can propose a change to the constitution (*Volksinitiative*); with 50,000, they can force a vote on a new law (*Referendum*). The arguments before each vote are a large part of Swiss public debate."
+    }
+  ]
+}
