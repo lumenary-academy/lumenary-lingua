@@ -1,0 +1,406 @@
+{
+  "lesson": "kulinganisha",
+  "exercises": [
+    {
+      "id": "ki-kulinganisha-cheaper",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Andika ulinganishi wa **cheap** (rahisi kwa bei): *The bus is ______ than the train.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Cheap* ni kivumishi cha silabi moja.",
+        "Vivumishi vifupi huongeza *-er*."
+      ],
+      "solution": "**cheaper**: *The bus is cheaper than the train.* Vivumishi vya silabi moja huongeza *-er*: *cheap → cheaper → the cheapest*.",
+      "answers": [
+        "cheaper",
+        "The bus is cheaper than the train"
+      ],
+      "feedback": [
+        {
+          "match": "more cheap",
+          "message": "Umekaribia: *more* ni kwa vivumishi virefu. *Cheap* ni kifupi, kwa hiyo: *cheaper*."
+        },
+        {
+          "match": "cheap",
+          "message": "Umekaribia: kivumishi kinahitaji kubadilika kabla ya *than*: *cheaper*."
+        },
+        {
+          "match": "more cheaper",
+          "message": "Umekaribia: tumia njia moja tu. *Cheaper* inatosha, bila *more*."
+        }
+      ]
+    },
+    {
+      "id": "ki-kulinganisha-bigger",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Andika ulinganishi wa **big**: *Dar es Salaam is ______ than Dodoma.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Big* inaishia konsonanti + irabu moja + konsonanti.",
+        "Katika hali hiyo konsonanti ya mwisho huongezeka kabla ya *-er*."
+      ],
+      "solution": "**bigger**: *Dar es Salaam is bigger than Dodoma.* Kwa sababu *big* inaishia konsonanti + irabu moja + konsonanti, *g* huongezeka: *big → bigger → the biggest*. Vivyo hivyo *hot → hotter*.",
+      "answers": [
+        "bigger",
+        "larger",
+        "Dar es Salaam is bigger than Dodoma",
+        "Dar es Salaam is larger than Dodoma"
+      ],
+      "feedback": [
+        {
+          "match": "biger",
+          "message": "Umekaribia sana: *g* huongezeka: *bigger*, kwa *g* mbili."
+        },
+        {
+          "match": "more big",
+          "message": "Umekaribia: *big* ni kifupi, kwa hiyo inachukua *-er*: *bigger*."
+        },
+        {
+          "match": "big",
+          "message": "Umekaribia: Kiswahili husema “kubwa kuliko” bila kubadilisha kivumishi, lakini Kiingereza kinakibadilisha: *bigger*."
+        }
+      ]
+    },
+    {
+      "id": "ki-kulinganisha-more-expensive",
+      "type": "choice",
+      "prompt": "Chagua umbo sahihi: *This phone is ___ than that one.* (ghali zaidi)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Expensive* ina silabi tatu.",
+        "Vivumishi virefu havibadiliki; vinachukua neno mbele yake."
+      ],
+      "solution": "**more expensive**. *Expensive* ni kivumishi kirefu, kwa hiyo tunaweka *more* mbele yake, kama “ghali zaidi”. *Expensiver* haipo, na *-er* na *more* havitumiki pamoja.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*expensiver*",
+          "correct": false,
+          "feedback": "Umekaribia: *-er* ni kwa vivumishi vifupi. Kwa *expensive* tunatumia *more*."
+        },
+        {
+          "id": "b",
+          "label": "*more expensive*",
+          "correct": true,
+          "feedback": "Sahihi! Kivumishi kirefu: *more expensive*."
+        },
+        {
+          "id": "c",
+          "label": "*more expensiver*",
+          "correct": false,
+          "feedback": "Bado: hii ni ulinganishi mara mbili. Chagua njia moja: *more expensive*."
+        }
+      ]
+    },
+    {
+      "id": "ki-kulinganisha-nairobi-kisumu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri kwa Kiingereza: **Nairobi ni kubwa kuliko Kisumu.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Badilisha kivumishi *big* kwanza.",
+        "“Kuliko” ni *than*."
+      ],
+      "solution": "**Nairobi is bigger than Kisumu.** Inakubalika pia *larger* na *Nairobi's bigger…*. Kiingereza kinabadilisha kivumishi (*big → bigger*) na kuongeza *than*.",
+      "answers": [
+        "Nairobi is bigger than Kisumu",
+        "Nairobi is larger than Kisumu",
+        "Nairobi's bigger than Kisumu",
+        "Nairobi's larger than Kisumu"
+      ],
+      "feedback": [
+        {
+          "match": "Nairobi is big than Kisumu",
+          "message": "Umekaribia: kivumishi kinabadilika kabla ya *than*: *bigger*."
+        },
+        {
+          "match": "Nairobi is more bigger than Kisumu",
+          "message": "Umekaribia: *bigger* tayari ni ulinganishi; ondoa *more*."
+        },
+        {
+          "match": "Nairobi is bigger from Kisumu",
+          "message": "Umekaribia: “kuliko” ni *than*, si *from*: *bigger than Kisumu*."
+        },
+        {
+          "match": "Nairobi is bigger then Kisumu",
+          "message": "Umekaribia sana: *then* ni “kisha”. “Kuliko” ni *than*, kwa *a*."
+        }
+      ]
+    },
+    {
+      "id": "ki-kulinganisha-highest",
+      "type": "choice",
+      "prompt": "Chagua jibu sahihi: *Kilimanjaro is ___ mountain in Africa.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ni mrefu kuliko milima yote: unahitaji upeo.",
+        "Upeo karibu kila mara huchukua *the*, na kwa milima tunasema *high*."
+      ],
+      "solution": "**the highest**: *Kilimanjaro is the highest mountain in Africa.* Upeo huchukua *the* na *-est*. Kwa milima tunatumia *high* (si *tall*, ambayo ni zaidi kwa watu, miti na majengo).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*the highest*",
+          "correct": true,
+          "feedback": "Sahihi! *The highest mountain in Africa.*"
+        },
+        {
+          "id": "b",
+          "label": "*higher*",
+          "correct": false,
+          "feedback": "Umekaribia: *higher* ni kulinganisha vitu viwili. Kwa “kuliko yote” tunahitaji *the highest*."
+        },
+        {
+          "id": "c",
+          "label": "*the most high*",
+          "correct": false,
+          "feedback": "Umekaribia: *high* ni kifupi, kwa hiyo upeo wake ni *the highest*."
+        }
+      ]
+    },
+    {
+      "id": "ki-kulinganisha-better",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Jaza ulinganishi wa **good**: *Your English is ______ than mine!*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Good* haifuati kanuni ya *-er*.",
+        "Maumbo yake ni *good → ? → the best*."
+      ],
+      "solution": "**better**: *Your English is better than mine!* *Good* haifuati kanuni: *good → better → the best*. Vivyo hivyo *bad → worse → the worst*.",
+      "answers": [
+        "better",
+        "Your English is better than mine"
+      ],
+      "feedback": [
+        {
+          "match": "gooder",
+          "message": "Umekaribia: *good* ni kivumishi kisichofuata kanuni. Ulinganishi wake ni *better*."
+        },
+        {
+          "match": "more good",
+          "message": "Umekaribia: *good* ina umbo lake maalum: *better*."
+        },
+        {
+          "match": "best",
+          "message": "Umekaribia: *best* ni upeo, “bora kuliko wote”. Kulinganisha watu wawili: *better*."
+        }
+      ]
+    },
+    {
+      "id": "ki-kulinganisha-much-cheaper",
+      "type": "choice",
+      "prompt": "Unataka kusema kwamba tofauti ya bei ni kubwa sana. Ni sentensi ipi sahihi?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Very* hukaa na kivumishi cha kawaida, si na ulinganishi.",
+        "Kwa ulinganishi tunatumia *much* au *a lot*."
+      ],
+      "solution": "**The market is much cheaper than the supermarket.** Kuimarisha ulinganishi tunatumia *much*, *a lot* au *far*. *Very* hukaa na kivumishi cha kawaida tu: *very cheap*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The market is very cheaper than the supermarket.*",
+          "correct": false,
+          "feedback": "Umekaribia: *very* haiwezi kukaa na *cheaper*. Sema *much cheaper* au *a lot cheaper*."
+        },
+        {
+          "id": "b",
+          "label": "*The market is much cheaper than the supermarket.*",
+          "correct": true,
+          "feedback": "Sahihi! *Much* huimarisha ulinganishi."
+        },
+        {
+          "id": "c",
+          "label": "*The market is more cheaper than the supermarket.*",
+          "correct": false,
+          "feedback": "Bado: *more cheaper* ni ulinganishi mara mbili. *Cheaper* inatosha, na kuimarisha: *much cheaper*."
+        }
+      ]
+    },
+    {
+      "id": "ki-kulinganisha-as-big-as",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri: **Kisumu si kubwa kama Nairobi.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Kama” katika ulinganishi ni *as … as*.",
+        "Katika ukanushi: *is not as big as*."
+      ],
+      "solution": "**Kisumu is not as big as Nairobi.** Inakubalika pia *isn't as big as* na *not as large as*. Kivumishi hakibadiliki katikati ya *as … as*.",
+      "answers": [
+        "Kisumu is not as big as Nairobi",
+        "Kisumu isn't as big as Nairobi",
+        "Kisumu is not as large as Nairobi",
+        "Kisumu isn't as large as Nairobi",
+        "Kisumu's not as big as Nairobi",
+        "Kisumu is not so big as Nairobi",
+        "Kisumu isn't so big as Nairobi"
+      ],
+      "feedback": [
+        {
+          "match": "Kisumu is not big like Nairobi",
+          "message": "Umekaribia: katika ulinganishi, “kama” ni *as … as*: *Kisumu is not as big as Nairobi*."
+        },
+        {
+          "match": "Kisumu is not as bigger as Nairobi",
+          "message": "Umekaribia: katikati ya *as … as* kivumishi hakibadiliki: *as big as*."
+        },
+        {
+          "match": "Kisumu is not big as Nairobi",
+          "message": "Umekaribia: unahitaji *as* mara mbili: *as big as*."
+        }
+      ]
+    },
+    {
+      "id": "ki-kulinganisha-the-best",
+      "type": "choice",
+      "prompt": "Unamsifu mama yako mbele ya wageni: *Mama's pilau is ___ in Mombasa!*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Unasema ni bora kuliko pilau zote mjini.",
+        "Upeo wa *good* ni umbo lisilofuata kanuni, lenye *the*."
+      ],
+      "solution": "**the best**: *Mama's pilau is the best in Mombasa!* Upeo wa *good* ni *the best*, na upeo karibu kila mara huchukua *the*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*the best*",
+          "correct": true,
+          "feedback": "Sahihi! *The best in Mombasa.*"
+        },
+        {
+          "id": "b",
+          "label": "*the goodest*",
+          "correct": false,
+          "feedback": "Umekaribia: *good* haifuati kanuni. Upeo wake ni *the best*."
+        },
+        {
+          "id": "c",
+          "label": "*better*",
+          "correct": false,
+          "feedback": "Umekaribia: *better* hulinganisha vitu viwili na huhitaji *than*. Kwa “kuliko zote”: *the best*."
+        }
+      ]
+    },
+    {
+      "id": "ki-kulinganisha-worst",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Jaza upeo wa **bad**: *The traffic was terrible. It was the ______ day of the week.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Bad* haifuati kanuni.",
+        "Maumbo yake ni *bad → worse → ?*"
+      ],
+      "solution": "**worst**: *It was the worst day of the week.* *Bad → worse → the worst*.",
+      "answers": [
+        "worst",
+        "It was the worst day of the week"
+      ],
+      "feedback": [
+        {
+          "match": "baddest",
+          "message": "Umekaribia: *bad* haifuati kanuni. Upeo wake ni *the worst*."
+        },
+        {
+          "match": "worse",
+          "message": "Umekaribia sana: *worse* ni ulinganishi wa vitu viwili. Kwa “-baya kuliko yote”: *worst*."
+        },
+        {
+          "match": "most bad",
+          "message": "Umekaribia: *bad* ina umbo lake maalum: *the worst*."
+        }
+      ]
+    },
+    {
+      "id": "ki-kulinganisha-mrefu-kuliko-kaka",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri kuhusu Daudi: **Ni mrefu kuliko kaka yake.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Daudi ni mwanamume: *he*. Na “kaka yake” ni kaka wa Daudi.",
+        "Kwa watu tunatumia *tall*, na ulinganishi wake ni *taller*."
+      ],
+      "solution": "**He is taller than his brother.** Daudi ni mwanamume, kwa hiyo *he* na *his*. Kumbuka kwamba Kiswahili husema “yeye” na “yake” kwa wote, lakini Kiingereza hutofautisha *his* na *her* kulingana na mwenye kitu. Inakubalika pia *He's taller…* na *older brother* au *big brother*.",
+      "answers": [
+        "He is taller than his brother",
+        "He's taller than his brother",
+        "Daudi is taller than his brother",
+        "He is taller than his older brother",
+        "He's taller than his older brother",
+        "He is taller than his big brother",
+        "He's taller than his big brother",
+        "He is taller than his younger brother",
+        "He's taller than his younger brother"
+      ],
+      "feedback": [
+        {
+          "match": "She is taller than her brother",
+          "message": "Umekaribia: Daudi ni mwanamume, kwa hiyo *he* na *his*: *He is taller than his brother*."
+        },
+        {
+          "match": "He is taller than her brother",
+          "message": "Umekaribia: kaka ni wa Daudi, mwanamume, kwa hiyo *his brother*."
+        },
+        {
+          "match": "He is more tall than his brother",
+          "message": "Umekaribia: *tall* ni kifupi, kwa hiyo *taller*."
+        },
+        {
+          "match": "He is higher than his brother",
+          "message": "Umekaribia: kwa watu tunatumia *tall*: *taller*. *High* ni kwa milima na vitu vilivyo juu."
+        }
+      ]
+    },
+    {
+      "id": "ki-kulinganisha-umenenepa",
+      "type": "choice",
+      "prompt": "Unakutana na rafiki yako Mwingereza baada ya mwaka mmoja, na anaonekana mwenye afya. Ni maneno gani yatasikika kama pongezi kwake?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Katika nchi nyingi zinazozungumza Kiingereza, kutaja uzito wa mtu si jambo la adabu.",
+        "Unaweza kusifu jinsi anavyoonekana bila kutaja umbo lake."
+      ],
+      "solution": "**You look great!** Katika sehemu nyingi za Afrika Mashariki, “umenenepa” inaweza kuwa pongezi, lakini nchini Uingereza, Marekani na kwingineko, kutaja kwamba mtu ameongezeka uzito kunaweza kumuumiza. *You look great!* au *You look well!* ni pongezi salama.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*You are fatter than last year!*",
+          "correct": false,
+          "feedback": "Bado: kisarufi ni sahihi kabisa, lakini kwa rafiki wa Uingereza itasikika kama tusi, si pongezi."
+        },
+        {
+          "id": "b",
+          "label": "*You look great!*",
+          "correct": true,
+          "feedback": "Sahihi! Pongezi inayofaa kila mahali."
+        },
+        {
+          "id": "c",
+          "label": "*You are the fattest of my friends!*",
+          "correct": false,
+          "feedback": "Bado: upeo uko sahihi kisarufi, lakini kulinganisha uzito wa watu huumiza katika utamaduni huo."
+        }
+      ]
+    }
+  ]
+}
