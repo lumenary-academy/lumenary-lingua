@@ -1,0 +1,388 @@
+{
+  "lesson": "oratory",
+  "exercises": [
+    {
+      "id": "pten-oratory-parts-in-order",
+      "type": "choice",
+      "prompt": "Which is the classical **order** of the parts of a speech?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The *exórdio* opens; the *peroração* closes.",
+        "The facts come before the arguments."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "exórdio → narração → confirmação → peroração",
+          "correct": true,
+          "feedback": "Yes: greet and announce, tell the facts, argue (and refute), then sum up and move."
+        },
+        {
+          "id": "b",
+          "label": "narração → exórdio → peroração → confirmação",
+          "correct": false,
+          "feedback": "Not yet: the *exórdio* always comes first, to win the audience before the facts."
+        },
+        {
+          "id": "c",
+          "label": "peroração → confirmação → narração → exórdio",
+          "correct": false,
+          "feedback": "Not yet: this is the order backwards. The *peroração* is the closing."
+        }
+      ],
+      "solution": "***Exórdio → narração → confirmação → peroração***, with the *refutação* inside or after the confirmation. A short speech may merge the middle parts, but it keeps an opening that wins the audience and a closing that moves it."
+    },
+    {
+      "id": "pten-oratory-convosco-portugal",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "Open a formal speech **in Portugal**, to the whole audience, using the formal European form for \"with you\" (plural): *É uma honra estar hoje aqui ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Portugal keeps the old plural *vós* in a few forms: *vos*, *vosso*, and \"with you\".",
+        "Like *comigo* and *contigo*: *con-…*"
+      ],
+      "answers": [
+        "convosco"
+      ],
+      "feedback": [
+        {
+          "match": "com vocês",
+          "message": "That is what Brazil says, and many Portuguese say it in conversation too. A formal speech in Portugal prefers *convosco*."
+        },
+        {
+          "match": "com vós",
+          "message": "Almost: after *com*, the *vós* form is fused: *convosco*, like *comigo*, *contigo*, *connosco*."
+        },
+        {
+          "match": "consigo",
+          "message": "Not yet: *consigo* is \"with you\" to one person addressed as *o senhor* or *a senhora*. For the whole audience: *convosco*."
+        }
+      ],
+      "solution": "*É uma honra estar hoje aqui* ***convosco***. In Portugal the plural *vós* survives beside *vocês* in *vos*, *vosso* and *convosco*. In Brazil: *É uma honra estar aqui hoje com vocês.* Note also Portugal's *connosco* (Brazil *conosco*)."
+    },
+    {
+      "id": "pten-oratory-anaphora-lutamos",
+      "type": "choice",
+      "prompt": "*Lutámos pela escola. Lutámos pela biblioteca. Lutámos por cada criança.* Which figure is this?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look at the first word of each sentence.",
+        "From Greek *anaphora*, \"carrying back\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Anáfora",
+          "correct": true,
+          "feedback": "Yes: the same opening word, *Lutámos*, repeated at the head of each sentence."
+        },
+        {
+          "id": "b",
+          "label": "Quiasmo",
+          "correct": false,
+          "feedback": "Not yet: a chiasmus reverses two terms (AB / BA). Here the same word opens each sentence."
+        },
+        {
+          "id": "c",
+          "label": "Eufemismo",
+          "correct": false,
+          "feedback": "Not yet: a euphemism softens a harsh idea. This is repetition for emphasis."
+        }
+      ],
+      "solution": "***Anáfora***: repetition at the start of successive phrases. It also climbs (school, library, every child), so it carries a **gradação** too. *Lutámos* is the European spelling of the preterite; Brazil writes *lutamos*."
+    },
+    {
+      "id": "pten-oratory-chiasmus-trabalhamos",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Complete the **chiasmus** (AB / BA): *Não vivemos para trabalhar; ___ para viver.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The second half reverses the two verbs of the first.",
+        "The subject is still *nós*: conjugate the verb."
+      ],
+      "answers": [
+        "trabalhamos"
+      ],
+      "feedback": [
+        {
+          "match": "trabalhar",
+          "message": "Almost: the first half has a conjugated verb (*vivemos*), so the mirror has one too: *trabalhamos para viver*."
+        },
+        {
+          "match": "vivemos",
+          "message": "Not yet: in a chiasmus the terms swap places. *Viver* moves to the end, so the verb is *trabalhamos*."
+        },
+        {
+          "match": "trabalhámos",
+          "message": "Almost: *trabalhámos* is the European preterite. This is a general truth, in the present: *trabalhamos*."
+        }
+      ],
+      "solution": "*Não vivemos para trabalhar;* ***trabalhamos*** *para viver.* A chiasmus crosses two terms (*viver… trabalhar / trabalhar… viver*), so the audience hears the reversal and remembers it."
+    },
+    {
+      "id": "pten-oratory-vieira-modern-order",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Vieira writes *a terra se não deixa salgar*. Rewrite the words in **modern order**: *a terra ___ salgar.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Vieira puts the pronoun before *não*. Where does it go today?",
+        "*Não* attracts the pronoun to just before the verb."
+      ],
+      "answers": [
+        "não se deixa"
+      ],
+      "feedback": [
+        {
+          "match": "se não deixa",
+          "message": "That is Vieira's seventeenth-century order. Today the pronoun comes between *não* and the verb: *não se deixa*."
+        },
+        {
+          "match": "não deixa-se",
+          "message": "Not yet: after *não*, the pronoun goes before the verb, in both countries: *não se deixa*."
+        }
+      ],
+      "solution": "*A terra* ***não se deixa*** *salgar*: \"the earth does not let itself be salted\". In Vieira's time a pronoun could come before the negation (*se não deixa*); today *não* is followed directly by the pronoun, in Brazil and in Portugal alike."
+    },
+    {
+      "id": "pten-oratory-vieira-devices",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "*Ou é porque o sal não salga, ou porque a terra se não deixa salgar.* Which devices does Vieira use here? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at how the two halves begin.",
+        "Look at *sal*, *salga* and *salgar*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Parallelism: two halves built alike (*ou é porque… ou porque…*)",
+          "correct": true,
+          "feedback": "Yes: two possible causes, set side by side in the same frame."
+        },
+        {
+          "id": "b",
+          "label": "The same root in different forms (*sal, salga, salgar*)",
+          "correct": true,
+          "feedback": "Yes: the noun and two forms of its verb, so the sentence seems to grow from one word."
+        },
+        {
+          "id": "c",
+          "label": "A rhetorical question",
+          "correct": false,
+          "feedback": "Not yet: this sentence is an answer, not a question. The question (what causes the corruption?) comes just before it."
+        },
+        {
+          "id": "d",
+          "label": "A euphemism",
+          "correct": false,
+          "feedback": "Not yet: nothing is softened. The sentence is a double accusation, of preachers and of listeners."
+        }
+      ],
+      "solution": "**Parallelism** and **one root in several forms** (*sal, salga, salgar*). Each half hides an accusation: the preachers (the salt) do not do their work, or the listeners (the earth) refuse it. The sentence is short, concrete and easy to remember, which is why it is still quoted."
+    },
+    {
+      "id": "pten-oratory-xadrez-de-palavras",
+      "type": "choice",
+      "prompt": "*Não fez Deus o céu em xadrez de estrelas, como os pregadores fazem o sermão em xadrez de palavras.* What is Vieira criticising?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Xadrez* is chess, and also a pattern of squares.",
+        "Are the stars arranged in neat rows?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Sermons built on neat, symmetrical wordplay, like the squares of a chessboard",
+          "correct": true,
+          "feedback": "Yes. He mocks the fashion for symmetrical word games, and points to the sky: order without squares."
+        },
+        {
+          "id": "b",
+          "label": "Preachers who spend their time playing chess",
+          "correct": false,
+          "feedback": "Not yet: *xadrez* is an image here, a chessboard pattern, not the game itself."
+        },
+        {
+          "id": "c",
+          "label": "The astronomy of his day",
+          "correct": false,
+          "feedback": "Not yet: the stars are the comparison, not the target. The target is the style of sermons."
+        }
+      ],
+      "solution": "**Symmetrical wordplay.** Vieira compares the sky, where stars are scattered and yet beautiful, with sermons laid out word against word like a chessboard. He makes the case against ornament with a striking image of his own: the irony is part of the art."
+    },
+    {
+      "id": "pten-oratory-nao-senao-only",
+      "type": "text",
+      "lang": "en",
+      "prompt": "In Rui Barbosa's *A regra da igualdade não consiste senão em quinhoar…*, what does *não… senão* mean? Answer with **one English word**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Não… senão* is \"not… except\".",
+        "\"It consists in nothing except…\" = it consists…"
+      ],
+      "answers": [
+        "only",
+        "solely",
+        "merely",
+        "just",
+        "but"
+      ],
+      "feedback": [
+        {
+          "match": "otherwise",
+          "message": "Not yet: *senão* alone can mean \"otherwise\", but after a negative, *não… senão* means \"only\"."
+        },
+        {
+          "match": "if not",
+          "message": "Not yet: that is *se não*, two words. *Não… senão* means \"only\"."
+        }
+      ],
+      "solution": "**Only.** *Não consiste senão em* = \"consists only in\", literally \"does not consist except in\". The construction is formal and frequent in classical prose, in both countries: *Não fiz senão cumprir o meu dever*, \"I only did my duty\"."
+    },
+    {
+      "id": "pten-oratory-condolences",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these are appropriate to say to a bereaved family? Choose all that apply.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Condolences are short and plain.",
+        "Two options belong to a party."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Os meus sentidos pêsames.",
+          "correct": true,
+          "feedback": "Yes: the usual formula in Portugal (and understood in Brazil)."
+        },
+        {
+          "id": "b",
+          "label": "Meus sentimentos.",
+          "correct": true,
+          "feedback": "Yes: the most common words in Brazil."
+        },
+        {
+          "id": "c",
+          "label": "Sinto muito.",
+          "correct": true,
+          "feedback": "Yes: \"I'm so sorry\", simple and right in both countries."
+        },
+        {
+          "id": "d",
+          "label": "Felicidades!",
+          "correct": false,
+          "feedback": "Not yet: *Felicidades!* is a good wish for a wedding or a birthday, not for a funeral."
+        },
+        {
+          "id": "e",
+          "label": "Saúde!",
+          "correct": false,
+          "feedback": "Not yet: *Saúde!* is said when glasses meet in a toast (or after a sneeze)."
+        }
+      ],
+      "solution": "**a**, **b** and **c**. *Os meus sentidos pêsames* (Portugal), *Meus sentimentos* (Brazil) and *Sinto muito* (both) are all right. At a funeral, say little; in writing, *Receba as minhas mais sentidas condolências*."
+    },
+    {
+      "id": "pten-oratory-toast-saude",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Glasses are raised. What **one word** do people say in both Brazil and Portugal as they drink a toast?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It wishes good health.",
+        "It is the noun for health itself."
+      ],
+      "answers": [
+        "Saúde"
+      ],
+      "feedback": [
+        {
+          "match": "Tim-tim",
+          "message": "That is also said, especially in Brazil, as the glasses clink. The word heard in both countries is *Saúde!*"
+        },
+        {
+          "match": "Salud",
+          "message": "Almost: that is Spanish. In Portuguese: *Saúde!*"
+        }
+      ],
+      "solution": "***Saúde!*** \"Health!\" A fuller toast names the person: *À saúde dos noivos!* (Portugal) or *Proponho um brinde aos noivos!* (both countries). Brazilians also say *Tim-tim!* as the glasses meet."
+    },
+    {
+      "id": "pten-oratory-rhetorical-question-quem",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Turn this statement into a **rhetorical question** that begins with *Quem*: *Todos nós já tivemos medo de falar em público.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A rhetorical question implies \"everyone\" by asking about \"no one\".",
+        "*Quem de nós nunca…?*"
+      ],
+      "answers": [
+        "Quem de nós nunca teve medo de falar em público",
+        "Quem nunca teve medo de falar em público",
+        "Quem de nós nunca sentiu medo de falar em público",
+        "Quem nunca sentiu medo de falar em público"
+      ],
+      "feedback": [
+        {
+          "match": "Quem de nós já teve medo de falar em público",
+          "message": "Almost: that is a real question, which someone might answer \"me\". To imply that everyone has, ask the negative: *Quem de nós **nunca** teve medo de falar em público?*"
+        },
+        {
+          "match": "Quem de nós nunca tivemos medo de falar em público",
+          "message": "Almost: the subject is *quem*, which takes the third person singular: *Quem de nós nunca **teve** medo…?*"
+        }
+      ],
+      "solution": "***Quem de nós nunca teve medo de falar em público?*** The audience answers silently, \"no one\", and so agrees with you before you have argued anything. *Quem* takes a singular verb, even with *de nós*."
+    },
+    {
+      "id": "pten-oratory-protocol-brazil",
+      "type": "choice",
+      "prompt": "Which opening is typical of a formal speech **in Brazil**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Who is a Brazilian mayor, and who a Portuguese one?",
+        "One formula greets \"the other dignitaries present\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "*Excelentíssimo Senhor Reitor, demais autoridades presentes, senhoras e senhores,*",
+          "correct": true,
+          "feedback": "Yes: *demais autoridades presentes* and *senhoras e senhores* are the Brazilian formulas."
+        },
+        {
+          "id": "b",
+          "label": "*Senhor Presidente da Câmara, minhas senhoras e meus senhores,*",
+          "correct": false,
+          "feedback": "Not yet: this is a perfect opening in Portugal, where the mayor is *Presidente da Câmara* and the audience *minhas senhoras e meus senhores*. In Brazil the mayor is the *prefeito*."
+        },
+        {
+          "id": "c",
+          "label": "*E aí, galera!*",
+          "correct": false,
+          "feedback": "Not yet: this is a cheerful Brazilian greeting among friends (\"Hey, everyone!\"), not the opening of a formal speech."
+        }
+      ],
+      "solution": "***Excelentíssimo Senhor Reitor, demais autoridades presentes, senhoras e senhores.*** Protocol differs by country: Brazil greets *demais autoridades presentes* and *senhoras e senhores*; Portugal greets the *Presidente da Câmara* and *minhas senhoras e meus senhores*. Both name the highest office first."
+    }
+  ]
+}
