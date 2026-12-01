@@ -144,7 +144,7 @@ export default async function VocabularyPage({ params }: Params) {
       sets: l.sets,
     })),
     ...(index && shipped.some((l) => l.id === "c2") ? { c2: t("vocab.core.c2", { n: num(index.c2.words), pct: pct(index.c2.coverage) }) } : {}),
-    ...(missing.length && shipped.length ? { notShipped: t("vocab.core.notShipped", { language: languageName(locale, locale), levels: missing.join(", ") }) } : {}),
+    ...(missing.length && shipped.length ? { notShipped: t("vocab.core.notShipped", { levels: missing.join(", ") }) } : {}),
     tables: Object.fromEntries(shipped.map((l) => [l.id, <SetTable key={l.id} course={c.path} level={l} labels={{ sets: t("vocab.core.sets"), set: t("vocab.core.set"), words: t("vocab.core.range"), list: t("vocab.core.list") }} />])),
   };
   return (
