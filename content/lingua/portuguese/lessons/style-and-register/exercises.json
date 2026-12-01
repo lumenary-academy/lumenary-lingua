@@ -1,0 +1,440 @@
+{
+  "lesson": "style-and-register",
+  "exercises": [
+    {
+      "id": "pten-register-solicito-official-letter",
+      "type": "choice",
+      "prompt": "You are writing an official letter: *___ a V. Ex.ª que me seja concedido um prazo adicional.* (… that I be granted extra time.) Which opening is the **most formal**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "All three ask for something; they sit at three points on the ladder of registers.",
+        "Which verb belongs to the family of *requerer*, *efetuar* and *possuir*?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Solicito",
+          "correct": true,
+          "feedback": "Yes. *Solicitar* is the formal verb for asking, at home beside *V. Ex.ª* and *que me seja concedido*."
+        },
+        {
+          "id": "b",
+          "label": "Peço",
+          "correct": false,
+          "feedback": "Not yet: *peço* is correct and perfectly polite, but it is the corrente verb. The question asks for the most formal choice."
+        },
+        {
+          "id": "c",
+          "label": "Queria pedir",
+          "correct": false,
+          "feedback": "Not yet: *queria pedir* is a polite form of conversation. Next to *V. Ex.ª* and a passive subjunctive, it makes the letter drift between registers."
+        }
+      ],
+      "solution": "***Solicito*** *a V. Ex.ª que me seja concedido um prazo adicional.* *Pedir* (corrente) and *solicitar* (formal) mean the same; the rest of the sentence (*V. Ex.ª*, *me seja concedido*) is formal, so *solicito* keeps the letter in one register. *Queria pedir* is the polite form of speech."
+    },
+    {
+      "id": "pten-register-proofread-brazilian-email",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Marcos, in São Paulo, is writing to a director he hardly knows to move a meeting. Which phrases are **out of register** for this e-mail? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look for the greeting, the contracted verbs and the spoken *pra*.",
+        "A polite conditional and the usual formal closing belong in such an e-mail."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Oi, Dra. Luciana!",
+          "correct": true,
+          "feedback": "Yes: *Oi* is the greeting of friends and colleagues. To someone he hardly knows: *Prezada Dra. Luciana Menezes,*."
+        },
+        {
+          "id": "b",
+          "label": "tô atolado de trabalho",
+          "correct": true,
+          "feedback": "Yes: *tô* and *atolado de trabalho* are informal. A formal e-mail gives a sober reason, or none: *por motivo de força maior*."
+        },
+        {
+          "id": "c",
+          "label": "Dá pra gente remarcar?",
+          "correct": true,
+          "feedback": "Yes: *dá pra*, *pra* and *a gente* are all spoken forms. Formal: *Seria possível reagendá-la?*"
+        },
+        {
+          "id": "d",
+          "label": "Seria possível reagendá-la para sexta-feira?",
+          "correct": false,
+          "feedback": "Not yet: this is just right. The polite conditional and the enclitic *reagendá-la* are at home in a formal Brazilian e-mail."
+        },
+        {
+          "id": "e",
+          "label": "Atenciosamente,",
+          "correct": false,
+          "feedback": "Not yet: this is the usual formal closing of a Brazilian e-mail. The problem is the rest, which doesn't match it."
+        }
+      ],
+      "solution": "The informal phrases are ***Oi***, ***tô atolado de trabalho*** and ***Dá pra gente remarcar?*** Keep *Seria possível reagendá-la para sexta-feira?* and *Atenciosamente*. The fault in such an e-mail is **drift**: it starts among friends and ends in an office. Choose one register for one reader and keep it from the greeting to the closing."
+    },
+    {
+      "id": "pten-register-envie-me-formal-brazil",
+      "type": "text",
+      "lang": "pt-BR",
+      "prompt": "Rewrite for a **formal e-mail in Brazil**, where a written sentence does not open with a pronoun: *Me envie o relatório até sexta.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Move *me* after the verb, joined by a hyphen.",
+        "Another formal solution starts with *Peço que…*, after which the pronoun goes before the verb."
+      ],
+      "answers": [
+        "Envie-me o relatório até sexta",
+        "Envie-me o relatório até sexta-feira",
+        "Peço que me envie o relatório até sexta",
+        "Peço que me envie o relatório até sexta-feira",
+        "Solicito que me envie o relatório até sexta",
+        "Solicito que me envie o relatório até sexta-feira",
+        "Por favor, envie-me o relatório até sexta",
+        "Por favor envie-me o relatório até sexta",
+        "Por favor, envie-me o relatório até sexta-feira",
+        "Por favor envie-me o relatório até sexta-feira"
+      ],
+      "feedback": [
+        {
+          "match": "Me envie o relatório até sexta",
+          "message": "That is the order of Brazilian speech, and fine in a chat message. In formal writing a pronoun does not open the sentence: *Envie-me o relatório até sexta.*"
+        },
+        {
+          "match": "Envie me o relatório até sexta",
+          "message": "Almost: an enclitic pronoun is joined by a hyphen: *Envie-me*."
+        },
+        {
+          "match": "Peço que envie-me o relatório até sexta",
+          "message": "Almost: *que* attracts the pronoun before the verb: *Peço que **me envie** o relatório até sexta.*"
+        }
+      ],
+      "solution": "***Envie-me o relatório até sexta.*** (or *Peço que me envie…*). Brazilian speech puts the pronoun first (*Me envie*), but formal writing never opens a sentence with it, so enclisis becomes a mark of formality in Brazil. After *que*, the pronoun returns before the verb: *Peço que me envie*."
+    },
+    {
+      "id": "pten-register-enviar-lhe-emos",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "A formal letter, in the future, with **mesoclisis**. Join *(nós) enviaremos* and *lhe*: *___ o contrato amanhã.* (We will send you the contract tomorrow.) Write the verb with its pronoun.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In the future and the conditional, the pronoun cannot follow the whole verb.",
+        "It goes between the infinitive and the ending, with two hyphens: *dir-lhe-ei*."
+      ],
+      "answers": [
+        "Enviar-lhe-emos",
+        "Enviar-lhe-emos o contrato amanhã"
+      ],
+      "feedback": [
+        {
+          "match": "Enviaremos-lhe",
+          "message": "Not yet: the pronoun cannot be attached after a future form. It goes inside, between the infinitive and the ending: *enviar-lhe-emos*."
+        },
+        {
+          "match": "Enviaremos-lhe o contrato amanhã",
+          "message": "Not yet: the pronoun cannot be attached after a future form. It goes inside, between the infinitive and the ending: *Enviar-lhe-emos o contrato amanhã.*"
+        },
+        {
+          "match": "Lhe enviaremos",
+          "message": "In Brazilian speech this would pass, but formal writing in both countries does not open a sentence with a pronoun. With mesoclisis: *Enviar-lhe-emos*."
+        },
+        {
+          "match": "Lhe enviaremos o contrato amanhã",
+          "message": "In Brazilian speech this would pass, but formal writing in both countries does not open a sentence with a pronoun. With mesoclisis: *Enviar-lhe-emos o contrato amanhã.*"
+        }
+      ],
+      "solution": "***Enviar-lhe-emos*** *o contrato amanhã.* The future is the infinitive plus an ending (*enviar + emos*); the pronoun slips in between. With a subject before the verb, Brazilian formal writing often prefers proclisis (*Nós lhe enviaremos…*), while Portugal keeps *Nós enviar-lhe-emos…*."
+    },
+    {
+      "id": "pten-register-waiter-lisbon-o-senhor",
+      "type": "choice",
+      "prompt": "In a café in Lisbon, a waiter speaks to an older customer he does not know. Which question is the most natural?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "In Portugal, a pronoun of address is often replaced by a title, or left out.",
+        "Which form shows respect for age without sounding distant?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "O senhor deseja mais alguma coisa?",
+          "correct": true,
+          "feedback": "Yes. *O senhor* with the third-person verb is the respectful form for an older stranger. *Deseja mais alguma coisa?*, with no pronoun, would also do."
+        },
+        {
+          "id": "b",
+          "label": "Você deseja mais alguma coisa?",
+          "correct": false,
+          "feedback": "Not yet: it is good Portuguese, and the natural choice in Brazil, but in Portugal *você* to an older stranger can sound distant or brusque. A waiter there says *o senhor*, or uses the verb alone."
+        },
+        {
+          "id": "c",
+          "label": "Tu desejas mais alguma coisa?",
+          "correct": false,
+          "feedback": "Not yet: *tu* is for family, friends and people of your own age who have invited it. To an older customer it is too familiar."
+        }
+      ],
+      "solution": "***O senhor deseja mais alguma coisa?*** In Portugal the polite way to address a stranger is often a title or name in the third person (*o senhor*, *a senhora*, *a Joana*), or the verb alone (*Deseja…?*). *Você* is used, but to an older stranger many speakers find it cool. In Brazil, *você* would be fine here, and *o senhor* more respectful."
+    },
+    {
+      "id": "pten-register-possui-formal-ter",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "In a company report, replace *tem* with a **formal** verb (with its preposition, if it takes one): *A empresa ___ três filiais no Nordeste.* (The company has three branches in the Northeast.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Formal Portuguese has several Latinate verbs for \"to have\".",
+        "One of them is *possuir*; two others need *de* or *com*."
+      ],
+      "answers": [
+        "possui",
+        "dispõe de",
+        "conta com",
+        "detém"
+      ],
+      "feedback": [
+        {
+          "match": "tem",
+          "message": "That is the corrente verb the question asks you to replace. A formal report says *possui*, *dispõe de* or *conta com*."
+        },
+        {
+          "match": "dispõe",
+          "message": "Almost: *dispor* takes *de*: *dispõe de três filiais*."
+        },
+        {
+          "match": "conta",
+          "message": "Almost: in this sense *contar* takes *com*: *conta com três filiais*."
+        },
+        {
+          "match": "possue",
+          "message": "Almost: the third person of *possuir* ends in *-ui*: *possui*."
+        }
+      ],
+      "solution": "***Possui*** (also *dispõe de*, *conta com*, *detém*). These verbs are as natural in a Lisbon annual report as in a São Paulo one. In speech, *tem* is the word; in a report, one of these raises the register, but don't put one in every sentence."
+    },
+    {
+      "id": "pten-register-estou-sem-tempo-in-full",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "A friend wrote *Tô sem tempo* (Brazil) or *Tou sem tempo* (Portugal). Write the same sentence with the verb **in full**, as in a corrente e-mail.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Tô* and *tou* are spoken short forms of one verb in the first person.",
+        "It is the verb of states: *estar*."
+      ],
+      "answers": [
+        "Estou sem tempo",
+        "Eu estou sem tempo",
+        "Não tenho tempo",
+        "Eu não tenho tempo"
+      ],
+      "feedback": [
+        {
+          "match": "Tô sem tempo",
+          "message": "That is the spoken form the question gives you. Write the verb in full: *Estou sem tempo.*"
+        },
+        {
+          "match": "Tou sem tempo",
+          "message": "That is the spoken form the question gives you. Write the verb in full: *Estou sem tempo.*"
+        },
+        {
+          "match": "Sou sem tempo",
+          "message": "Not yet: being short of time is a state, so it takes *estar*: *Estou sem tempo.*"
+        }
+      ],
+      "solution": "***Estou sem tempo*** (or *Não tenho tempo*). *Tô* (Brazil) and *tou* (Portugal) are what *estou* becomes in relaxed speech, as *tá* is *está*. They are correct in a text to a friend; an e-mail, even a friendly one, writes the full form."
+    },
+    {
+      "id": "pten-register-officialese-to-cut",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "A plain-language editor is revising an official letter. Which phrases would she **rewrite**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Plain language says who does what, with common words and concrete dates.",
+        "Look for nouns that hide a verb, and for formulas no one would say aloud."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "solicito seja a mesma remarcada",
+          "correct": true,
+          "feedback": "Yes: the missing *que* and *a mesma* as a pronoun are officialese. Plainly: *peço que a reunião seja remarcada*, or better *podemos remarcar a reunião?*"
+        },
+        {
+          "id": "b",
+          "label": "em virtude da ausência de documentação comprobatória",
+          "correct": true,
+          "feedback": "Yes: three nouns where one verb would do: *porque faltou o comprovante* (Brazil) or *porque falta o comprovativo* (Portugal)."
+        },
+        {
+          "id": "c",
+          "label": "do corrente mês",
+          "correct": true,
+          "feedback": "Yes: give the month by name: *4 de março*."
+        },
+        {
+          "id": "d",
+          "label": "Envie o documento até 30 de março.",
+          "correct": false,
+          "feedback": "Not yet: this is exactly what plain language asks for, an action and a concrete date, and it is still polite."
+        },
+        {
+          "id": "e",
+          "label": "o seu pedido",
+          "correct": false,
+          "feedback": "Not yet: *o seu pedido* is clear and polite in both countries. Plain language keeps it."
+        }
+      ],
+      "solution": "Rewrite ***solicito seja a mesma remarcada***, ***em virtude da ausência de documentação comprobatória*** and ***do corrente mês***. Keep *Envie o documento até 30 de março* and *o seu pedido*. Plain language is not informal: it keeps courtesy and drops only the fog."
+    },
+    {
+      "id": "pten-register-cancelamos-plain",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Rewrite in plain language, in the **active voice** and in the past, with *nós* as the subject (stated or not): *Procedeu-se ao cancelamento do contrato.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Turn the noun *cancelamento* back into a verb.",
+        "Who cancelled? *Nós*. Remember that Portugal writes the *nós* preterite of *-ar* verbs with an accent."
+      ],
+      "answers": [
+        "Cancelamos o contrato",
+        "Cancelámos o contrato",
+        "Nós cancelamos o contrato",
+        "Nós cancelámos o contrato"
+      ],
+      "feedback": [
+        {
+          "match": "O contrato foi cancelado",
+          "message": "Clearer than the original, but still passive: it hides who cancelled. With *nós*: *Cancelamos o contrato* (Brazil) or *Cancelámos o contrato* (Portugal)."
+        },
+        {
+          "match": "Cancelaram o contrato",
+          "message": "Not yet: *cancelaram* is *eles* or *vocês*. The question asks for *nós*: *Cancelamos / Cancelámos o contrato.*"
+        },
+        {
+          "match": "Cancelou-se o contrato",
+          "message": "Almost: shorter, but the *se* still hides who acted. With *nós*: *Cancelamos / Cancelámos o contrato.*"
+        }
+      ],
+      "solution": "***Cancelamos o contrato*** (Brazil) or ***Cancelámos o contrato*** (Portugal, where the accent tells the preterite from the present *cancelamos*). *Procedeu-se ao cancelamento* uses a formal verb, a nominalisation and an impersonal *se* to say three words' worth."
+    },
+    {
+      "id": "pten-register-pode-tratar-me-por-tu",
+      "type": "choice",
+      "prompt": "After a meeting in Porto, your new manager, twenty years older than you, says: *Pode tratar-me por tu.* What is she doing?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Tratar alguém por tu* means to address someone with *tu*.",
+        "Who usually offers to shorten the distance: the older person or the younger?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Inviting you to use *tu* with her from now on",
+          "correct": true,
+          "feedback": "Yes. She offers to shorten the distance; it is usually the older or more senior person who does so. You can now say *Queres um café?*"
+        },
+        {
+          "id": "b",
+          "label": "Asking you to be more formal with her",
+          "correct": false,
+          "feedback": "Not yet: *tu* is the closer form, so she is asking for less formality, not more."
+        },
+        {
+          "id": "c",
+          "label": "Telling you politely that you were rude",
+          "correct": false,
+          "feedback": "Not yet: there is no reproach here. Keeping *a senhora* or her title until she said this was the right choice."
+        }
+      ],
+      "solution": "She invites you to use ***tu***. In Portugal, *tratar por tu* (Brazil: *chamar de você*) is offered aloud, usually by the older or more senior person. Until you hear it, keep the more respectful form; after you hear it, using it is a sign of warmth."
+    },
+    {
+      "id": "pten-register-enclisis-marks-brazil",
+      "type": "choice",
+      "prompt": "Which of these is a mark of **formal** register in Brazil but the **neutral** order in Portugal?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Think of how a Brazilian and a Portuguese friend would each say \"Tell me your name\".",
+        "One of the options is formal in both countries, another informal in both."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Enclisis in an affirmative main clause: *Diga-me o seu nome.*",
+          "correct": true,
+          "feedback": "Yes. Brazilian speech says *Me diga*, so *Diga-me* sounds written or formal; in Portugal *Diz-me* and *Diga-me* are everyday speech."
+        },
+        {
+          "id": "b",
+          "label": "Mesoclisis: *Dir-lhe-ei amanhã.*",
+          "correct": false,
+          "feedback": "Not yet: mesoclisis is formal in both countries, though Portugal still hears it in careful speech."
+        },
+        {
+          "id": "c",
+          "label": "*A gente* for *nós*: *A gente chega às oito.*",
+          "correct": false,
+          "feedback": "Not yet: *a gente* is informal in both countries; formal writing says *nós chegamos*."
+        },
+        {
+          "id": "d",
+          "label": "An absolute participle clause: *Findo o prazo, …*",
+          "correct": false,
+          "feedback": "Not yet: this construction is formal, legal or administrative, in both countries."
+        }
+      ],
+      "solution": "***Enclisis***. In Brazil the spoken order is proclisis (*Me diga*), so enclisis (*Diga-me*) signals writing or formality. In Portugal, enclisis is simply the grammar of an affirmative main clause, in every register. Mesoclisis and *Findo o prazo* are formal everywhere; *a gente* is informal everywhere."
+    },
+    {
+      "id": "pten-register-feitas-as-contas",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Complete with a **past participle** to make an absolute participle clause, as formal reports do: *___ as contas, o projeto custou menos do que o previsto.* (When the sums had been done, the project cost less than expected.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The verb is *fazer*; its participle is irregular.",
+        "In this construction the participle agrees with the noun after it: *as contas* is feminine plural."
+      ],
+      "answers": [
+        "Feitas"
+      ],
+      "feedback": [
+        {
+          "match": "Feito",
+          "message": "Almost: the participle agrees with *as contas*, feminine plural: ***Feitas** as contas*."
+        },
+        {
+          "match": "Feitos",
+          "message": "Almost: *contas* is feminine: ***Feitas** as contas*."
+        },
+        {
+          "match": "Feita",
+          "message": "Almost: *as contas* is plural: ***Feitas** as contas*."
+        },
+        {
+          "match": "Fazendo",
+          "message": "Not yet: *fazendo* is the gerund. The absolute construction uses the participle, agreeing with the noun: ***Feitas** as contas*."
+        }
+      ],
+      "solution": "***Feitas*** *as contas, o projeto custou menos do que o previsto.* The absolute participle clause puts the participle first and makes it agree with its noun: *Findo o prazo*, *Concluída a obra*, *Feitas as contas*. It is concise and impersonal, which is why reports and laws in both countries like it."
+    }
+  ]
+}
