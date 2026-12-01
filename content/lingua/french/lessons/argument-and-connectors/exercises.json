@@ -1,0 +1,482 @@
+{
+  "lesson": "argument-and-connectors",
+  "exercises": [
+    {
+      "id": "fen-or-in-the-syllogism",
+      "type": "choice",
+      "prompt": "Complete the classical syllogism:\n\n*Tous les hommes sont mortels ; ___ Socrate est un homme ; donc Socrate est mortel.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The middle step brings in a new fact that the reasoning then uses.",
+        "The word you need looks like an English word but means something quite different."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "or",
+          "correct": true,
+          "feedback": "Yes. *Or* brings in the fact that makes the conclusion possible: \"now, Socrates is a man\"."
+        },
+        {
+          "id": "b",
+          "label": "ou",
+          "correct": false,
+          "feedback": "Not yet: *ou* is English \"or\", an alternative. Nothing here is an alternative."
+        },
+        {
+          "id": "c",
+          "label": "car",
+          "correct": false,
+          "feedback": "Not yet: *car* gives the cause of what came before. Being a man is not the cause of all men being mortal."
+        },
+        {
+          "id": "d",
+          "label": "donc",
+          "correct": false,
+          "feedback": "Not yet: *donc* draws the conclusion, and it already appears in the last step."
+        }
+      ],
+      "solution": "***Or*** is the connector of the middle step: it introduces a new fact that the reasoning cannot ignore (\"now\", \"yet\"). Then *donc* draws the conclusion. It is never the English \"or\", which is *ou*."
+    },
+    {
+      "id": "fen-en-effet-or-en-fait",
+      "type": "choice",
+      "prompt": "Choose the connector: *Ce texte est difficile. ___, il suppose que l'on connaisse le contexte historique.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Does the second sentence correct the first, or explain why it is true?",
+        "One option confirms and explains; a look-alike corrects."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "En effet",
+          "correct": true,
+          "feedback": "Yes. *En effet* introduces the evidence for what was just said: the text is difficult because it assumes knowledge of the context."
+        },
+        {
+          "id": "b",
+          "label": "En fait",
+          "correct": false,
+          "feedback": "Not yet: *en fait* (actually) corrects what came before. Here the second sentence supports the first."
+        },
+        {
+          "id": "c",
+          "label": "Pourtant",
+          "correct": false,
+          "feedback": "Not yet: *pourtant* introduces something surprising given the first sentence. Assuming background knowledge is no surprise in a difficult text."
+        },
+        {
+          "id": "d",
+          "label": "Par conséquent",
+          "correct": false,
+          "feedback": "Not yet: that would make the second sentence a result of the first. It is the cause."
+        }
+      ],
+      "solution": "***En effet*** confirms and explains: what follows is the reason or the proof. Its look-alike *en fait* (actually) corrects. English \"in effect\" is neither of them."
+    },
+    {
+      "id": "fen-which-introduce-consequence",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these introduce a **consequence**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ask of each one: does what follows result from what came before?",
+        "Three of them do. The others confirm, concede or change the topic."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "par conséquent",
+          "correct": true,
+          "feedback": "Yes: \"consequently\"."
+        },
+        {
+          "id": "b",
+          "label": "c'est pourquoi",
+          "correct": true,
+          "feedback": "Yes: \"that is why\"."
+        },
+        {
+          "id": "c",
+          "label": "si bien que",
+          "correct": true,
+          "feedback": "Yes: \"with the result that\", + indicative."
+        },
+        {
+          "id": "d",
+          "label": "en effet",
+          "correct": false,
+          "feedback": "Not this one: *en effet* gives the reason or the proof, the opposite direction."
+        },
+        {
+          "id": "e",
+          "label": "néanmoins",
+          "correct": false,
+          "feedback": "Not this one: *néanmoins* (nevertheless) concedes."
+        },
+        {
+          "id": "f",
+          "label": "quant à",
+          "correct": false,
+          "feedback": "Not this one: *quant à* (as for) turns to a new topic."
+        }
+      ],
+      "solution": "Consequence: **par conséquent**, **c'est pourquoi** and **si bien que** (also *donc, ainsi, d'où*). *En effet* goes back to the cause, *néanmoins* concedes, and *quant à* introduces a new topic."
+    },
+    {
+      "id": "fen-avoir-beau-explain",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete with **avoir beau** in the present, for *je*:\n\n*______ lui expliquer la règle, il ne la comprend pas.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Avoir beau* + infinitive means \"however much I…\".",
+        "Only *avoir* is conjugated; *beau* never changes. Watch the elision with *je*."
+      ],
+      "answers": [
+        "J'ai beau"
+      ],
+      "feedback": [
+        {
+          "match": "Je ai beau",
+          "message": "Almost: before a vowel, *je* becomes *j'*: *J'ai beau*."
+        },
+        {
+          "match": "Je suis beau",
+          "message": "Not yet: the expression uses *avoir*, not *être*: *J'ai beau lui expliquer…*"
+        },
+        {
+          "match": "J'ai bien",
+          "message": "Not yet: the fixed expression is *avoir beau*: *J'ai beau lui expliquer…*"
+        }
+      ],
+      "solution": "***J'ai beau** lui expliquer la règle, il ne la comprend pas* (However much I explain the rule to him, he doesn't understand it). In *avoir beau* + infinitive, only *avoir* is conjugated, and the main clause states what does not change."
+    },
+    {
+      "id": "fen-quand-bien-meme-serait",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete with the right form of **être**:\n\n*Quand bien même la mesure ______ impopulaire, le gouvernement la maintiendrait.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the verb of the main clause: *maintiendrait*.",
+        "*Quand bien même* takes the same mood as that main verb."
+      ],
+      "answers": [
+        "serait"
+      ],
+      "feedback": [
+        {
+          "match": "soit",
+          "message": "Not yet: that is the subjunctive, which goes with *bien que*. *Quand bien même* takes the conditional: *serait*."
+        },
+        {
+          "match": "est",
+          "message": "Not yet: *quand bien même* presents a hypothesis and takes the conditional: *serait*."
+        },
+        {
+          "match": "était",
+          "message": "Close: that would follow *même si*. After *quand bien même*, use the conditional: *serait*."
+        }
+      ],
+      "solution": "***Quand bien même** la mesure **serait** impopulaire…* (Even if the measure were unpopular…). *Quand bien même* takes the **conditional**. Compare *même si la mesure était impopulaire* (imparfait after *si*) and *bien que la mesure soit impopulaire* (subjunctive)."
+    },
+    {
+      "id": "fen-aussi-faut-il-choisir",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Rewrite the second clause in careful written style, starting with **aussi** in the sense of \"therefore\":\n\n*Le budget est limité ; il faut donc choisir.* → *Le budget est limité ; ______.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "At the head of a clause, *aussi* means \"therefore\", not \"also\".",
+        "In careful writing, the subject pronoun then moves after the verb, joined by a hyphen."
+      ],
+      "answers": [
+        "aussi faut-il choisir"
+      ],
+      "feedback": [
+        {
+          "match": "aussi il faut choisir",
+          "message": "Almost: in careful writing, *aussi* at the head of a clause brings inversion: *aussi faut-il choisir*."
+        },
+        {
+          "match": "aussi faut il choisir",
+          "message": "Almost: the inverted pronoun is joined with a hyphen: *faut-il*."
+        },
+        {
+          "match": "il faut aussi choisir",
+          "message": "Not yet: inside the clause, *aussi* means \"also\", which changes the meaning. Put it first, with inversion: *aussi faut-il choisir*."
+        }
+      ],
+      "solution": "***Aussi faut-il choisir.*** At the head of a clause, *aussi* means \"therefore\", and careful writing inverts the subject: *aussi faut-il*, *aussi a-t-il refusé*. Inside the clause (*il faut aussi choisir*), it means \"also\"."
+    },
+    {
+      "id": "fen-quant-a-moi-je-reste",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate, using **quant à**: **As for me, I'm staying.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Quant à* + a stressed pronoun opens the sentence.",
+        "Mind the spelling: it is not the word for \"when\"."
+      ],
+      "answers": [
+        "Quant à moi, je reste",
+        "Quant à moi je reste",
+        "Quant à moi, je vais rester",
+        "Quant à moi je vais rester",
+        "Quant à moi, je resterai",
+        "Quant à moi je resterai"
+      ],
+      "feedback": [
+        {
+          "match": "Quand à moi, je reste",
+          "message": "Almost: the spelling is *quant à*, with a *t*, from Latin *quantum*."
+        },
+        {
+          "match": "Quand à moi je reste",
+          "message": "Almost: the spelling is *quant à*, with a *t*, from Latin *quantum*."
+        },
+        {
+          "match": "Quant à je reste",
+          "message": "Not yet: *quant à* needs a stressed pronoun or a noun after it: *Quant à moi, je reste.*"
+        }
+      ],
+      "solution": "***Quant à moi, je reste.*** *Quant à* (as for) introduces a topic: *quant à moi, quant aux élèves, quant à la question du budget*. The *t* is pronounced in liaison, which is why the misspelling *quand à* is so common."
+    },
+    {
+      "id": "fen-cest-oublier-que-refute",
+      "type": "choice",
+      "prompt": "Which phrase best **refutes** the objection?\n\n*On dit que le vélo est réservé aux beaux jours. ___ bien des cyclistes roulent toute l'année.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The second sentence shows what the objection leaves out.",
+        "One phrase means \"that is to forget that…\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "C'est oublier que",
+          "correct": true,
+          "feedback": "Yes. *C'est oublier que* grants that people say it and shows its blind spot at once."
+        },
+        {
+          "id": "b",
+          "label": "C'est pourquoi",
+          "correct": false,
+          "feedback": "Not yet: *c'est pourquoi* would make cycling all year a consequence of the claim, which makes no sense."
+        },
+        {
+          "id": "c",
+          "label": "En effet,",
+          "correct": false,
+          "feedback": "Not yet: *en effet* would confirm the claim, but the second sentence contradicts it."
+        },
+        {
+          "id": "d",
+          "label": "D'ailleurs,",
+          "correct": false,
+          "feedback": "Not yet: *d'ailleurs* adds support to what was just said; here we want to refute it."
+        }
+      ],
+      "solution": "***C'est oublier que*** (that is to forget that…) is a classic French refutation: it takes the opposing claim and shows what it leaves out. Others: *rien n'est moins sûr*, *c'est aller un peu vite*, *encore faut-il que…*"
+    },
+    {
+      "id": "fen-nominalise-rising-rents",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Replace the clause with a noun phrase:\n\n*Le fait que les loyers augmentent inquiète les étudiants.* → *______ inquiète les étudiants.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Turn the verb *augmenter* into a noun, and *les loyers* into a complement with *de*.",
+        "*de + les* contracts."
+      ],
+      "answers": [
+        "L'augmentation des loyers",
+        "La hausse des loyers",
+        "La montée des loyers"
+      ],
+      "feedback": [
+        {
+          "match": "L'augmentation de les loyers",
+          "message": "Almost: *de + les* contracts to *des*: *l'augmentation des loyers*."
+        },
+        {
+          "match": "La augmentation des loyers",
+          "message": "Almost: before a vowel, *la* becomes *l'*: *l'augmentation des loyers*."
+        },
+        {
+          "match": "L'augmentement des loyers",
+          "message": "Not yet: the noun of *augmenter* is *l'augmentation* (or *la hausse*)."
+        }
+      ],
+      "solution": "***L'augmentation des loyers** inquiète les étudiants* (or *la hausse des loyers*). The verb becomes a noun, and its subject becomes a complement with *de*: one noun phrase now does the work of a whole clause, and can be the subject of a new sentence."
+    },
+    {
+      "id": "fen-noun-of-interdire",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Turn the verb *interdire* into a noun to make a nominal problématique:\n\n*Faut-il interdire les voitures dans le centre ?* → *______ des voitures dans le centre est-elle souhaitable ?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The noun is feminine: look at *est-elle*.",
+        "Many French nouns of action end in *-tion*."
+      ],
+      "answers": [
+        "L'interdiction",
+        "interdiction"
+      ],
+      "feedback": [
+        {
+          "match": "La interdiction",
+          "message": "Almost: before a vowel, *la* becomes *l'*: *L'interdiction*."
+        },
+        {
+          "match": "L'interdit",
+          "message": "Not yet: *l'interdit* is a taboo or a prohibition in general, and it is masculine. The action of banning is *l'interdiction*."
+        }
+      ],
+      "solution": "***L'interdiction** des voitures dans le centre est-elle souhaitable ?* The noun *interdiction* is feminine, hence *est-elle*. Nominal questions like this one are typical of a problématique or a title."
+    },
+    {
+      "id": "fen-synthese-goes-beyond",
+      "type": "choice",
+      "prompt": "In a *plan dialectique* (thèse, antithèse, synthèse), what is the third part for?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The summary belongs elsewhere in the dissertation.",
+        "A good synthesis is not \"a bit of both\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "It goes beyond the opposition, often by redefining the question.",
+          "correct": true,
+          "feedback": "Yes. The synthèse finds a point of view from which the thesis and antithesis no longer clash."
+        },
+        {
+          "id": "b",
+          "label": "It sums up the first two parts.",
+          "correct": false,
+          "feedback": "Not yet: summing up is the job of the transitions and of the *bilan* in the conclusion."
+        },
+        {
+          "id": "c",
+          "label": "It splits the difference: half yes, half no.",
+          "correct": false,
+          "feedback": "Not yet: a compromise of that kind is the classic weak synthesis that teachers warn against."
+        },
+        {
+          "id": "d",
+          "label": "It gives the writer's personal opinion, in the first person.",
+          "correct": false,
+          "feedback": "Not yet: the whole dissertation argues a position, and school dissertations avoid *je*."
+        }
+      ],
+      "solution": "The **synthèse** goes beyond the clash between thèse and antithèse, often by showing that the question was badly put: in the model, the problem was not *whether* to teach languages early but *how*. Summaries belong to transitions and the conclusion."
+    },
+    {
+      "id": "fen-parts-of-an-introduction",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these belong in the **introduction** of a dissertation? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The introduction leads the reader in, asks the real question and shows the route.",
+        "One item belongs at the very end; another belongs in the body."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "l'amorce",
+          "correct": true,
+          "feedback": "Yes: the opening fact, example or quotation that leads to the subject."
+        },
+        {
+          "id": "b",
+          "label": "la problématique",
+          "correct": true,
+          "feedback": "Yes: the real question behind the subject."
+        },
+        {
+          "id": "c",
+          "label": "l'annonce du plan",
+          "correct": true,
+          "feedback": "Yes: *Nous verrons d'abord…, puis…*"
+        },
+        {
+          "id": "d",
+          "label": "la définition des termes du sujet",
+          "correct": true,
+          "feedback": "Yes: defining the key words shows where the difficulty lies."
+        },
+        {
+          "id": "e",
+          "label": "l'ouverture",
+          "correct": false,
+          "feedback": "Not this one: the *ouverture* widens the question at the end of the conclusion."
+        },
+        {
+          "id": "f",
+          "label": "les exemples détaillés",
+          "correct": false,
+          "feedback": "Not this one: detailed examples prove the arguments in the body (*le développement*)."
+        }
+      ],
+      "solution": "The introduction contains the **amorce**, the subject with its **terms defined**, the **problématique** and the **annonce du plan**. The *ouverture* closes the conclusion, and detailed examples belong in the développement."
+    },
+    {
+      "id": "fen-certes-train-slow",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate, using **certes… mais**: **Admittedly, the train is slow, but it is comfortable.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Certes* opens the concession; *mais* brings the point that matters.",
+        "\"Comfortable\" is spelt with an *n* in French."
+      ],
+      "answers": [
+        "Certes, le train est lent, mais il est confortable",
+        "Certes le train est lent, mais il est confortable",
+        "Certes, le train est lent mais il est confortable",
+        "Certes le train est lent mais il est confortable",
+        "Le train est certes lent, mais il est confortable",
+        "Le train est certes lent mais il est confortable",
+        "Certes, le train est lent, mais c'est confortable",
+        "Certes le train est lent, mais c'est confortable",
+        "Certes, le train est lent mais c'est confortable",
+        "Certes le train est lent mais c'est confortable",
+        "Le train est certes lent, mais c'est confortable",
+        "Le train est certes lent mais c'est confortable",
+        "Le train est lent, certes, mais il est confortable",
+        "Le train est lent, certes, mais c'est confortable"
+      ],
+      "feedback": [
+        {
+          "match": "Certes, le train est lent, mais il est comfortable",
+          "message": "Almost: French spells it *confortable*, with an *n*."
+        },
+        {
+          "match": "Certes, le train est lent, cependant il est confortable",
+          "message": "Close: that is correct French, but the prompt asks for the pair *certes… mais*."
+        }
+      ],
+      "solution": "***Certes**, le train est lent, **mais** il est confortable.* *Certes* concedes, *mais* brings the point that carries the argument; here, unlike *bien que… mais*, the two words are meant to work as a pair. *Certes* can also follow the verb: *Le train est certes lent, mais…*"
+    }
+  ]
+}

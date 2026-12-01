@@ -1,0 +1,502 @@
+{
+  "lesson": "nuances-of-mood-and-tense",
+  "exercises": [
+    {
+      "id": "fen-someone-who-can-repair-bikes",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete with **savoir** in the present, indicative or subjunctive, whichever fits. The association has not found anyone yet:\n\n*Nous cherchons quelqu'un qui ______ réparer les vélos.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Does the person exist for certain, or are they only being sought?",
+        "Something sought that may not exist goes in the subjunctive. *Savoir* has an irregular subjunctive stem: *sach-*."
+      ],
+      "answers": [
+        "sache"
+      ],
+      "feedback": [
+        {
+          "match": "sait",
+          "message": "Not yet: *sait* would present the person as real and known. Someone you are still looking for takes the subjunctive: *sache*."
+        },
+        {
+          "match": "saurait",
+          "message": "Close: *qui saurait* is possible French (\"who would know how\"), but the prompt asks for the present. Someone sought takes the present subjunctive: *sache*."
+        },
+        {
+          "match": "sachent",
+          "message": "Almost: *quelqu'un* is singular: *qui sache*."
+        }
+      ],
+      "solution": "*Nous cherchons quelqu'un qui **sache** réparer les vélos.* A relative clause describing something sought, which may not exist, takes the subjunctive. Compare *Je connais quelqu'un qui **sait** réparer les vélos*: that person is real."
+    },
+    {
+      "id": "fen-relative-clauses-needing-subjunctive",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "In which sentences does careful writing put the relative clause in the **subjunctive**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ask whether the clause describes something real and known, or something sought, denied or judged.",
+        "Three take the subjunctive; two describe facts."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Il n'y a personne ici qui ___ (pouvoir) vous aider.",
+          "correct": true,
+          "feedback": "Yes: after a negation, the person is denied to exist: *qui puisse*."
+        },
+        {
+          "id": "b",
+          "label": "Je cherche un logement qui ___ (être) proche de la gare.",
+          "correct": true,
+          "feedback": "Yes: a flat you are still looking for may not exist: *qui soit*."
+        },
+        {
+          "id": "c",
+          "label": "C'est le seul ami qui me ___ (comprendre) vraiment.",
+          "correct": true,
+          "feedback": "Yes: after *le seul*, a personal judgement takes the subjunctive: *qui me comprenne*."
+        },
+        {
+          "id": "d",
+          "label": "J'ai trouvé un logement qui ___ (être) proche de la gare.",
+          "correct": false,
+          "feedback": "Not this one: you found it, so it is real: *qui est*."
+        },
+        {
+          "id": "e",
+          "label": "Je connais une collègue qui ___ (savoir) le lingala.",
+          "correct": false,
+          "feedback": "Not this one: you know her, so the clause states a fact: *qui sait*."
+        }
+      ],
+      "solution": "Subjunctive: ***qui puisse*** (denied), ***qui soit*** (sought) and ***qui me comprenne*** (a judgement after *le seul*). Indicative: *qui est* and *qui sait*, because the flat and the colleague are real and known."
+    },
+    {
+      "id": "fen-tell-him-to-come-dire-que",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate, speaking to a friend (*tu*) and using **dire que** + subjunctive: **Tell him to come.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Dire que* + indicative reports; *dire que* + subjunctive gives an order.",
+        "The imperative of *dire* for *tu* is *dis*; the subjunctive of *venir* for *il* is *vienne*."
+      ],
+      "answers": [
+        "Dis-lui qu'il vienne"
+      ],
+      "feedback": [
+        {
+          "match": "Dis-lui de venir",
+          "message": "That is perfectly natural French too. The prompt asks for *dire que* + subjunctive: *Dis-lui qu'il vienne.*"
+        },
+        {
+          "match": "Dis-lui qu'il vient",
+          "message": "Not yet: with the indicative, this would mean \"Tell him he's coming\" (as information). An order needs the subjunctive: *qu'il vienne*."
+        },
+        {
+          "match": "Dis lui qu'il vienne",
+          "message": "Almost: the imperative and its pronoun are joined by a hyphen: *Dis-lui*."
+        },
+        {
+          "match": "Dites-lui qu'il vienne",
+          "message": "Almost: that is the *vous* form. To a friend: *Dis-lui qu'il vienne.*"
+        }
+      ],
+      "solution": "***Dis-lui qu'il vienne.*** *Dire que* + indicative reports a fact (*Il dit que tu viens*: he says you're coming); + subjunctive, it passes on an order. The everyday alternative is *Dis-lui de venir*."
+    },
+    {
+      "id": "fen-understandable-disappointment",
+      "type": "choice",
+      "prompt": "A friend failed an exam. You want to say that their disappointment is **understandable** (not that you have just realised it):\n\n*Je comprends que tu ___ déçu.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Comprendre que* takes either mood, with two meanings.",
+        "Sympathy (\"I can see why\") goes with the mood of feelings and judgements."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "sois",
+          "correct": true,
+          "feedback": "Yes. With the subjunctive, *comprendre que* means \"I can see why, I find it natural\"."
+        },
+        {
+          "id": "b",
+          "label": "es",
+          "correct": false,
+          "feedback": "Not yet: that is correct French, but with the indicative *je comprends que tu es déçu* means \"I gather that you are disappointed\", a piece of information."
+        },
+        {
+          "id": "c",
+          "label": "seras",
+          "correct": false,
+          "feedback": "Not yet: the future would mean you will be disappointed later."
+        },
+        {
+          "id": "d",
+          "label": "serais",
+          "correct": false,
+          "feedback": "Not yet: the conditional would make the disappointment hypothetical."
+        }
+      ],
+      "solution": "*Je comprends que tu **sois** déçu*: \"I can see why you're disappointed\". With the indicative, *comprendre que* reports what you have understood (*Je comprends que tu es déçu*: I gather you're disappointed). The same pairing works with *admettre que*: indicative to acknowledge, subjunctive to accept or allow."
+    },
+    {
+      "id": "fen-suspect-reportedly-left",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Rewrite as unconfirmed information, as a news report would:\n\n*Selon la police, le suspect a quitté le pays.* → *Selon la police, le suspect ______ le pays.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The journalist does not vouch for the fact: use the conditional.",
+        "The event is in the past, so you need the past conditional: *avoir* in the conditional + participle."
+      ],
+      "answers": [
+        "aurait quitté"
+      ],
+      "feedback": [
+        {
+          "match": "quitterait",
+          "message": "Close: the present conditional would mean he is about to leave or is leaving. The departure is past: *aurait quitté*."
+        },
+        {
+          "match": "a quitté",
+          "message": "Not yet: that states it as a fact. To pass it on without confirming it, use the conditional: *aurait quitté*."
+        },
+        {
+          "match": "aurait quitter",
+          "message": "Almost: after *aurait*, use the participle: *quitté*."
+        }
+      ],
+      "solution": "*Selon la police, le suspect **aurait quitté** le pays*: \"according to the police, the suspect has reportedly left the country\". The present conditional reports a present or future fact (*le ministre serait malade*); the past conditional a past one."
+    },
+    {
+      "id": "fen-fire-reportedly-injured",
+      "type": "choice",
+      "prompt": "A news report says: *L'incendie aurait fait trois blessés.* What does it mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "There is no *si* clause and no condition anywhere.",
+        "In the news, the conditional is a warning label."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "The fire has reportedly injured three people.",
+          "correct": true,
+          "feedback": "Yes. The conditional passes on information the journalist has not confirmed."
+        },
+        {
+          "id": "b",
+          "label": "The fire would have injured three people.",
+          "correct": false,
+          "feedback": "Not yet: that reading needs a condition (if…). In a news report, the conditional means \"reportedly\"."
+        },
+        {
+          "id": "c",
+          "label": "The fire will have injured three people.",
+          "correct": false,
+          "feedback": "Not yet: that would be the futur antérieur, *aura fait*."
+        },
+        {
+          "id": "d",
+          "label": "The fire should have injured three people.",
+          "correct": false,
+          "feedback": "Not yet: nothing here expresses obligation or expectation."
+        }
+      ],
+      "solution": "\"The fire has **reportedly** injured three people.\" The conditional of unconfirmed information is the journalist's way of saying \"according to our sources, not yet confirmed\". English uses *reportedly*, *allegedly* or *is said to*."
+    },
+    {
+      "id": "fen-she-must-have-missed-her-bus",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate, using the **futur antérieur** of guesswork: **She must have missed her bus.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "French can guess about the past with a future tense.",
+        "Futur antérieur: *avoir* in the future + participle (*rater* or *manquer*)."
+      ],
+      "answers": [
+        "Elle aura raté son bus",
+        "Elle aura manqué son bus",
+        "Elle aura loupé son bus",
+        "Elle aura raté son autobus",
+        "Elle aura manqué son autobus",
+        "Elle aura loupé son autobus",
+        "Elle aura raté le bus",
+        "Elle aura manqué le bus",
+        "Elle aura loupé le bus",
+        "Elle aura raté l'autobus",
+        "Elle aura manqué l'autobus",
+        "Elle aura loupé l'autobus"
+      ],
+      "feedback": [
+        {
+          "match": "Elle a dû rater son bus",
+          "message": "That is perfectly natural French too. The prompt asks for the futur antérieur: *Elle aura raté son bus.*"
+        },
+        {
+          "match": "Elle a dû manquer son bus",
+          "message": "That is perfectly natural French too. The prompt asks for the futur antérieur: *Elle aura manqué son bus.*"
+        },
+        {
+          "match": "Elle aurait raté son bus",
+          "message": "Close: the conditional would mean \"she would have missed\" or, in the news, \"she reportedly missed\". A guess uses the futur antérieur: *aura raté*."
+        },
+        {
+          "match": "Elle aura perdu son bus",
+          "message": "Not yet: you miss a bus with *rater* or *manquer*: *Elle aura raté son bus.*"
+        }
+      ],
+      "solution": "***Elle aura raté son bus*** (or *manqué*; *loupé* is familiar; *autobus* is the usual word in Québec). The futur antérieur here is not about the future: it offers the most likely explanation of a past event, like English \"must have\". *Elle a dû rater son bus* says the same with *devoir*."
+    },
+    {
+      "id": "fen-je-crains-quil-ne-pleuve",
+      "type": "choice",
+      "prompt": "What does *Je crains qu'il ne pleuve* mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Is there a *pas* anywhere?",
+        "After *craindre que*, careful French adds a *ne* that negates nothing."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "I'm afraid it will rain.",
+          "correct": true,
+          "feedback": "Yes. The *ne* is a *ne explétif*: it adds style, not negation."
+        },
+        {
+          "id": "b",
+          "label": "I'm afraid it won't rain.",
+          "correct": false,
+          "feedback": "Not yet: that would need *pas*: *Je crains qu'il ne pleuve pas.*"
+        },
+        {
+          "id": "c",
+          "label": "I'm not afraid it will rain.",
+          "correct": false,
+          "feedback": "Not yet: the main verb *je crains* is not negated."
+        },
+        {
+          "id": "d",
+          "label": "I'm afraid it isn't raining.",
+          "correct": false,
+          "feedback": "Not yet: nothing is negated, and *craindre* looks ahead to the rain."
+        }
+      ],
+      "solution": "\"I'm afraid it will rain.\" After verbs of fear, *ne* alone is a ***ne explétif***, with no negative meaning; you may drop it (*Je crains qu'il pleuve*). A real negation needs *pas*: *Je crains qu'il ne pleuve pas* (I'm afraid it won't rain)."
+    },
+    {
+      "id": "fen-where-ne-expletif-fits",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "In which sentences can careful writing put a ***ne explétif*** in the blank? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Its territory: fear, avoiding and preventing, *avant que* and *à moins que*, and comparisons of **inequality**.",
+        "Three sentences qualify."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Elle est plus fatiguée qu'elle ___ le dit.",
+          "correct": true,
+          "feedback": "Yes: a comparison of inequality (*plus… que*)."
+        },
+        {
+          "id": "b",
+          "label": "Partez avant qu'il ___ soit trop tard.",
+          "correct": true,
+          "feedback": "Yes: *avant que* allows it."
+        },
+        {
+          "id": "c",
+          "label": "Il faut éviter que la situation ___ s'aggrave.",
+          "correct": true,
+          "feedback": "Yes: verbs of avoiding and preventing allow it."
+        },
+        {
+          "id": "d",
+          "label": "Il est aussi grand que je ___ le pensais.",
+          "correct": false,
+          "feedback": "Not this one: *aussi… que* is a comparison of equality, which never takes it."
+        },
+        {
+          "id": "e",
+          "label": "Je pense qu'il ___ viendra demain.",
+          "correct": false,
+          "feedback": "Not this one: *penser que* expresses no fear, prevention or comparison; a *ne* here would need *pas* and would negate."
+        },
+        {
+          "id": "f",
+          "label": "Il est parti sans que personne ___ le remarque.",
+          "correct": false,
+          "feedback": "Not this one: careful usage avoids the *ne explétif* after *sans que*."
+        }
+      ],
+      "solution": "The *ne explétif* fits after **plus… que** (*qu'elle ne le dit*), **avant que** (*qu'il ne soit*) and **éviter que** (*qu'elle ne s'aggrave*). Not after a comparison of equality, nor after *penser que*, and careful usage avoids it after *sans que*."
+    },
+    {
+      "id": "fen-quand-il-eut-fini",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete with the **passé antérieur** of **finir**:\n\n*Quand il ______ sa lettre, il la relut.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Passé antérieur = auxiliary in the passé simple + past participle.",
+        "*Finir* takes *avoir*; the passé simple of *avoir* for *il* is *eut*."
+      ],
+      "answers": [
+        "eut fini"
+      ],
+      "feedback": [
+        {
+          "match": "avait fini",
+          "message": "Close: that is the plus-que-parfait. With *quand* and a main verb in the passé simple (*relut*), written narrative uses the passé antérieur: *eut fini*."
+        },
+        {
+          "match": "a eu fini",
+          "message": "Close: that is the passé surcomposé of conversation. In a passé-simple narrative, use the passé antérieur: *eut fini*."
+        },
+        {
+          "match": "eût fini",
+          "message": "Almost: with a circumflex, *eût* is the subjunctive. The passé antérieur has no accent: *eut fini*."
+        },
+        {
+          "match": "finit",
+          "message": "Not yet: that is the passé simple. The action is completed before *relut*: *eut fini*."
+        }
+      ],
+      "solution": "*Quand il **eut fini** sa lettre, il la relut.* The passé antérieur (*eut fini*, *fut parti*) marks an action completed just before another in the passé simple, after *quand, lorsque, dès que, aussitôt que, après que*. In speech, the passé surcomposé does the job: *Quand il a eu fini, il l'a relue.*"
+    },
+    {
+      "id": "fen-mathilde-would-pay",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "In « La Parure », Maupassant writes: *Il fallait payer cette dette effroyable. Elle ______.* (She would pay.) Complete with **payer**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "From a past viewpoint, a future becomes a conditional.",
+        "*Payer* has two accepted spellings in the future and the conditional."
+      ],
+      "answers": [
+        "payerait",
+        "paierait"
+      ],
+      "feedback": [
+        {
+          "match": "payera",
+          "message": "Close: that is the future. Seen from the past (*il fallait*), the future becomes the conditional: *payerait*."
+        },
+        {
+          "match": "paiera",
+          "message": "Close: that is the future. Seen from the past (*il fallait*), the future becomes the conditional: *paierait*."
+        },
+        {
+          "match": "aurait payé",
+          "message": "Not yet: that would mean \"she would have paid\". Her decision looks ahead: *payerait*."
+        }
+      ],
+      "solution": "*Elle **payerait*** (Maupassant's spelling; *paierait* is equally correct). When a narrative looks ahead from a past moment, the future is expressed by the conditional: the **futur dans le passé**. Here it also gives us Mathilde's own resolve, as if we heard her think."
+    },
+    {
+      "id": "fen-softened-requests",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "At an office counter, which of these **soften** a request? Choose all that apply.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Two tenses soften: the conditional and, surprisingly, the imparfait.",
+        "The bare present and the imperative are the blunt options."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Je voulais vous demander un renseignement.",
+          "correct": true,
+          "feedback": "Yes: the imparfait of politeness presents the wish as already formed, discreetly."
+        },
+        {
+          "id": "b",
+          "label": "Je voudrais vous demander un renseignement.",
+          "correct": true,
+          "feedback": "Yes: the conditional of politeness."
+        },
+        {
+          "id": "c",
+          "label": "Vous auriez un instant ?",
+          "correct": true,
+          "feedback": "Yes: a polite conditional question."
+        },
+        {
+          "id": "d",
+          "label": "Je veux un renseignement.",
+          "correct": false,
+          "feedback": "Not this one: the bare present of *vouloir* sounds like a demand."
+        },
+        {
+          "id": "e",
+          "label": "Donnez-moi un renseignement.",
+          "correct": false,
+          "feedback": "Not this one: the imperative is direct; add at least *s'il vous plaît*, or better, use a softened form."
+        }
+      ],
+      "solution": "Softened: ***Je voulais vous demander…*** (imparfait of politeness), ***Je voudrais…*** and ***Vous auriez un instant ?*** (conditional). *Je veux* and the bare imperative sound blunt at a counter."
+    },
+    {
+      "id": "fen-champlain-present-historique",
+      "type": "choice",
+      "prompt": "A history book says: *En 1608, Champlain fonde Québec ; la ville deviendra la capitale de la Nouvelle-France.* Why the present and the future?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The events are clearly past; the tenses are a choice of the writer.",
+        "One tense brings the event close; the other looks ahead from it."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "The présent historique brings the event close, and the future looks ahead from that moment.",
+          "correct": true,
+          "feedback": "Yes. History writing often narrates in the present and uses the future for what came next."
+        },
+        {
+          "id": "b",
+          "label": "They are mistakes for the passé simple (fonda, devint).",
+          "correct": false,
+          "feedback": "Not yet: *fonda* and *devint* would be correct too, but the present and the future are a normal choice in history books and timelines."
+        },
+        {
+          "id": "c",
+          "label": "The present shows that Champlain did this regularly.",
+          "correct": false,
+          "feedback": "Not yet: the founding is a single event; the present here is narrative, not habitual."
+        },
+        {
+          "id": "d",
+          "label": "The future shows that the writer is unsure.",
+          "correct": false,
+          "feedback": "Not yet: a guess would need a different context; here the future simply looks ahead from 1608."
+        }
+      ],
+      "solution": "This is the **présent historique**: past events told in the present to bring them close, very common in history books, timelines and biographies. From that present, what happened later is told in the **future** (*deviendra*). The passé simple (*fonda, devint*) would be the other classic choice."
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "lesson": "reading-literature",
+  "exercises": [
+    {
+      "id": "fen-un-vers-is-a-line",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "What is the French word for a single **line** of a poem? Give the noun with its article.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It looks like an English word that means something larger.",
+        "It ends in *-s* even in the singular, and it is masculine."
+      ],
+      "answers": [
+        "un vers",
+        "le vers",
+        "vers"
+      ],
+      "feedback": [
+        {
+          "match": "une ligne",
+          "message": "Close: *une ligne* is a line of prose or of writing in general. A line of verse is *un vers*."
+        },
+        {
+          "match": "une strophe",
+          "message": "Not yet: *une strophe* is a stanza, a group of lines. One line is *un vers*."
+        },
+        {
+          "match": "un ver",
+          "message": "Almost: *un ver* without *s* is a worm. A line of verse is *un vers*."
+        }
+      ],
+      "solution": "***Un vers*** is one line of poetry: *un alexandrin est un vers de douze syllabes*. A group of lines is *une strophe*, and verse in general is *la poésie*. Careful: *un ver* (no *s*) is a worm, and *vers* is also the preposition \"towards\"."
+    },
+    {
+      "id": "fen-count-racine-je-le-vis",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "How many syllables does Racine's line count in verse? Answer with a number.\n\n*Je le vis, je rougis, je pâlis à sa vue*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Every *e* of *je* and *le* is followed by a consonant, so it counts.",
+        "The final *e* of *vue* never counts at the end of a line."
+      ],
+      "answers": [
+        "12",
+        "douze"
+      ],
+      "feedback": [
+        {
+          "match": "13",
+          "message": "Almost: you counted the final *e* of *vue*. At the end of a line it never counts: 12."
+        },
+        {
+          "match": "9",
+          "message": "Not yet: that is how many you might hear in fast speech, dropping the *e* of *je* and *le*. In verse, before a consonant, they count: 12."
+        },
+        {
+          "match": "8",
+          "message": "Not yet: in verse the *e* of *je* and *le* counts before a consonant. *Je / le / vis / je / rou / gis / je / pâ / lis / à / sa / vue*: 12."
+        }
+      ],
+      "solution": "**12**: *Je / le / vis / je / rou / gis // je / pâ / lis / à / sa / vue*. An alexandrin, with the caesura after *rougis*, and a rhythm of four groups of three. Each *je* and *le* counts because a consonant follows; the *e* of *vue* does not count at the end of the line."
+    },
+    {
+      "id": "fen-neige-a-neige-octosyllable",
+      "type": "choice",
+      "prompt": "How many syllables does Nelligan's line count in verse?\n\n*Ah ! comme la neige a neigé !*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Comme* is followed by a consonant; *neige* by a vowel.",
+        "An *e* before a consonant counts; before a vowel it is elided."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "8",
+          "correct": true,
+          "feedback": "Yes. *Ah / com / me / la / nei / g(e) a / nei / gé*: an octosyllable."
+        },
+        {
+          "id": "b",
+          "label": "7",
+          "correct": false,
+          "feedback": "Not yet: the *e* of *comme* counts, because *la* begins with a consonant."
+        },
+        {
+          "id": "c",
+          "label": "9",
+          "correct": false,
+          "feedback": "Not yet: the *e* of *neige* is elided before *a*, so it does not count."
+        },
+        {
+          "id": "d",
+          "label": "6",
+          "correct": false,
+          "feedback": "Not yet: in verse you count the *e* of *comme*, which speech drops."
+        }
+      ],
+      "solution": "**8**: *Ah / com / me / la / nei / g(e) a / nei / gé*. The *e* of *comme* counts before the consonant of *la*; the *e* of *neige* is elided before the vowel of *a*. Eight-syllable lines (*octosyllabes*) are the oldest common metre in French."
+    },
+    {
+      "id": "fen-why-hommes-counts-two",
+      "type": "choice",
+      "prompt": "In Baudelaire's *les hommes d'équipage*, why does *hommes* count as **two** syllables?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "What sound begins the next word?",
+        "Think of the rule for a final *e* inside the line."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Its final -es is followed by a consonant (d'), so the e counts.",
+          "correct": true,
+          "feedback": "Yes. Inside the line, a final *e* (or *-es*, *-ent*) before a consonant is counted."
+        },
+        {
+          "id": "b",
+          "label": "Because the h of hommes is pronounced.",
+          "correct": false,
+          "feedback": "Not yet: the *h* of *hommes* is silent (*les‿hommes*, with liaison). The extra syllable is at the end of the word."
+        },
+        {
+          "id": "c",
+          "label": "Because of a diérèse.",
+          "correct": false,
+          "feedback": "Not yet: a diérèse splits two vowels side by side, as in *vi-o-lons*. *Hommes* has no such pair."
+        },
+        {
+          "id": "d",
+          "label": "Because plural nouns always count one syllable more.",
+          "correct": false,
+          "feedback": "Not yet: *des mers* is plural and counts one. What matters is the final *e* and what follows it."
+        }
+      ],
+      "solution": "*Hom-mes d'é-qui-pa(ge)*: the final *-es* of *hommes* is followed by the consonant of *d'équipage*, so the *e* counts. Before a vowel, *-es* still counts (*vas-tes oi-seaux*); only a plain *-e* is elided (*nei-g(e) a*)."
+    },
+    {
+      "id": "fen-dierese-in-violons",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "In Verlaine's *Des violons*, the metre needs four syllables, so *violons* is read *vi-o-lons*. What is this device called in French? (One word.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Its opposite, merging two vowels into one syllable, is the *synérèse*.",
+        "The word begins with *di-* and carries two accents."
+      ],
+      "answers": [
+        "diérèse",
+        "la diérèse",
+        "une diérèse"
+      ],
+      "feedback": [
+        {
+          "match": "synérèse",
+          "message": "Not yet: that is the opposite, merging two vowels into one syllable (*an-ciens*). Splitting them is the *diérèse*."
+        },
+        {
+          "match": "élision",
+          "message": "Not yet: elision removes an *e* before a vowel. Splitting *vio-* into two syllables is the *diérèse*."
+        },
+        {
+          "match": "dierese",
+          "message": "Almost: the word has two accents: *diérèse*."
+        }
+      ],
+      "solution": "The ***diérèse*** splits two neighbouring vowels into two syllables (*vi-o-lons*, *pas-si-on*); the *synérèse* merges them (*an-ciens* in *Des jours anciens*, from the same poem). The poet's metre tells you which to use."
+    },
+    {
+      "id": "fen-feminine-rhyme-endings",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these line endings make a **feminine** rhyme? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ignore grammatical gender: look only for a final *e* caduc (*-e, -es, -ent*).",
+        "*-aient* adds no syllable, so it does not count as an *e* caduc."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "la campagne",
+          "correct": true,
+          "feedback": "Yes: it ends in an *e* caduc."
+        },
+        {
+          "id": "b",
+          "label": "un sourire",
+          "correct": true,
+          "feedback": "Yes: a masculine noun, but it ends in an *e* caduc, so the rhyme is feminine."
+        },
+        {
+          "id": "c",
+          "label": "ils chantent",
+          "correct": true,
+          "feedback": "Yes: *-ent* after a consonant is an *e* caduc."
+        },
+        {
+          "id": "d",
+          "label": "la beauté",
+          "correct": false,
+          "feedback": "Not this one: a feminine noun, but *-é* is not an *e* caduc, so the rhyme is masculine."
+        },
+        {
+          "id": "e",
+          "label": "la mort",
+          "correct": false,
+          "feedback": "Not this one: it ends in a consonant sound, so the rhyme is masculine."
+        },
+        {
+          "id": "f",
+          "label": "ils volaient",
+          "correct": false,
+          "feedback": "Not this one: *-aient* is silent and adds no syllable; the rhyme is masculine."
+        }
+      ],
+      "solution": "Feminine rhymes end in an *e* caduc: ***la campagne***, ***un sourire***, ***ils chantent***. Masculine: *la beauté*, *la mort*, *ils volaient*. The rhyme's gender has nothing to do with the word's grammatical gender."
+    },
+    {
+      "id": "fen-albatros-rhyme-pattern",
+      "type": "choice",
+      "prompt": "The first stanza of « L'Albatros » ends its lines with *équipage / mers / voyage / amers*. What is the pattern?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Label the first sound A and the second B.",
+        "Do the rhymes follow each other, cross, or enclose one another?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "rimes croisées (ABAB)",
+          "correct": true,
+          "feedback": "Yes: *équipage* (A), *mers* (B), *voyage* (A), *amers* (B)."
+        },
+        {
+          "id": "b",
+          "label": "rimes plates (AABB)",
+          "correct": false,
+          "feedback": "Not yet: *rimes plates* would put the two A lines next to each other."
+        },
+        {
+          "id": "c",
+          "label": "rimes embrassées (ABBA)",
+          "correct": false,
+          "feedback": "Not yet: *rimes embrassées* would put the B pair inside the A pair."
+        },
+        {
+          "id": "d",
+          "label": "no rhyme",
+          "correct": false,
+          "feedback": "Not yet: *équipage* rhymes with *voyage*, and *mers* with *amers*."
+        }
+      ],
+      "solution": "**Rimes croisées** (ABAB). They also alternate feminine (*équipage / voyage*) and masculine (*mers / amers*), as classical poets did; *mers / amers* share three sounds, a *rime riche*."
+    },
+    {
+      "id": "fen-shape-of-a-french-sonnet",
+      "type": "choice",
+      "prompt": "What is the shape of a French sonnet?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Fourteen lines, but grouped differently from Shakespeare's sonnets.",
+        "*Quatrain* = four lines, *tercet* = three."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Two quatrains and two tercets",
+          "correct": true,
+          "feedback": "Yes: 4 + 4 + 3 + 3, as in « Le Dormeur du val » or « Le Vaisseau d'or »."
+        },
+        {
+          "id": "b",
+          "label": "Three quatrains and a couplet",
+          "correct": false,
+          "feedback": "Not yet: that is the English (Shakespearean) sonnet. The French one ends with two tercets."
+        },
+        {
+          "id": "c",
+          "label": "Seven couplets",
+          "correct": false,
+          "feedback": "Not yet: the French sonnet groups its fourteen lines as 4 + 4 + 3 + 3."
+        },
+        {
+          "id": "d",
+          "label": "Fourteen lines with no stanzas",
+          "correct": false,
+          "feedback": "Not yet: the French sonnet is printed in four stanzas: two quatrains, two tercets."
+        }
+      ],
+      "solution": "A French sonnet has **two quatrains and two tercets**, classically rhymed ABBA ABBA CCD EED (or CCD EDE). The English sonnet's three quatrains and final couplet are a different tradition."
+    },
+    {
+      "id": "fen-obscure-clarte-figure",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Corneille's *Cette obscure clarté qui tombe des étoiles* fuses two opposite words into one expression. Name the figure in French. (One word.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Obscure* (dark) and *clarté* (light) are joined in one noun phrase.",
+        "English has a near-identical word ending in *-on*; French usually drops the *-n*."
+      ],
+      "answers": [
+        "oxymore",
+        "l'oxymore",
+        "un oxymore",
+        "oxymoron",
+        "l'oxymoron",
+        "un oxymoron"
+      ],
+      "feedback": [
+        {
+          "match": "antithèse",
+          "message": "Close: an *antithèse* sets two opposites against each other in different parts of a sentence. Fused in one expression, they make an *oxymore*."
+        },
+        {
+          "match": "métaphore",
+          "message": "Not yet: a metaphor identifies one thing with another. Two opposites fused together make an *oxymore*."
+        },
+        {
+          "match": "paradoxe",
+          "message": "Close: a *paradoxe* is an apparent contradiction in a statement. Two opposite words fused in one phrase make an *oxymore*."
+        }
+      ],
+      "solution": "An ***oxymore*** (also *oxymoron*) fuses two opposites: *obscure clarté*, the faint light of the stars by which Rodrigue sees the enemy fleet. An *antithèse* sets opposites side by side in separate parts of a sentence."
+    },
+    {
+      "id": "fen-serpents-qui-sifflent",
+      "type": "choice",
+      "prompt": "*Pour qui sont ces serpents qui sifflent sur vos têtes ?* (Racine) The repeated [s] sound is…",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Is the repeated sound a consonant or a vowel?",
+        "The repetition of a vowel has another name."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "une allitération",
+          "correct": true,
+          "feedback": "Yes: the repetition of a consonant, here a hissing [s] that imitates the snakes."
+        },
+        {
+          "id": "b",
+          "label": "une assonance",
+          "correct": false,
+          "feedback": "Not yet: an *assonance* repeats a vowel. [s] is a consonant."
+        },
+        {
+          "id": "c",
+          "label": "une anaphore",
+          "correct": false,
+          "feedback": "Not yet: an *anaphore* repeats a word or phrase at the start of lines or clauses."
+        },
+        {
+          "id": "d",
+          "label": "une rime",
+          "correct": false,
+          "feedback": "Not yet: a rhyme links the ends of lines. This repetition runs through the line."
+        }
+      ],
+      "solution": "It is an ***allitération***: the repetition of a consonant, here [s] in *sont, ces, serpents, sifflent, sur*, so the line hisses like the snakes Oreste sees. Repeating a vowel is an *assonance*."
+    },
+    {
+      "id": "fen-tranquille-rejet",
+      "type": "choice",
+      "prompt": "In Rimbaud's *Il dort dans le soleil, la main sur sa poitrine / Tranquille. Il a deux trous rouges au côté droit.*, the word *Tranquille*, which belongs to the first sentence but opens the next line, is…",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The sentence runs over the end of the line and a single word spills into the next.",
+        "The opposite device puts a short element at the end of a line, before the sentence that continues on the next."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "un rejet",
+          "correct": true,
+          "feedback": "Yes: a short element thrown into the next line, which stresses it."
+        },
+        {
+          "id": "b",
+          "label": "un contre-rejet",
+          "correct": false,
+          "feedback": "Not yet: a *contre-rejet* is the reverse: a short element at the end of a line that begins a sentence continued on the next."
+        },
+        {
+          "id": "c",
+          "label": "une césure",
+          "correct": false,
+          "feedback": "Not yet: the *césure* is the pause in the middle of an alexandrin."
+        },
+        {
+          "id": "d",
+          "label": "une diérèse",
+          "correct": false,
+          "feedback": "Not yet: a *diérèse* splits two vowels into two syllables."
+        }
+      ],
+      "solution": "It is a ***rejet***: the sentence runs over (*enjambement*) and *Tranquille* is thrown into the next line, then stopped by a full stop. The reader rests on the calm for a moment, and the rest of the line reveals that the soldier is dead."
+    },
+    {
+      "id": "fen-nouveau-not-nouvel",
+      "type": "choice",
+      "prompt": "Flaubert writes *suivi d'un nouveau habillé en bourgeois*. Why *nouveau*, and not *nouvel* before the vowel sound of *habillé*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Nouvel* is a special form of an adjective placed before a noun.",
+        "What is *un nouveau* in this sentence: an adjective or a noun?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Here nouveau is a noun (a new boy), and nouvel only replaces the adjective before a noun.",
+          "correct": true,
+          "feedback": "Yes. *Un nouveau* is \"a new boy\"; *habillé* describes him and is not a noun after an adjective."
+        },
+        {
+          "id": "b",
+          "label": "It is an old spelling from the 1850s.",
+          "correct": false,
+          "feedback": "Not yet: *nouvel* existed long before Flaubert, and modern French writes this phrase the same way."
+        },
+        {
+          "id": "c",
+          "label": "The h of habillé is aspirated.",
+          "correct": false,
+          "feedback": "Not yet: the *h* of *habiller* is muet (*l'habit, s'habiller*). The reason is grammatical."
+        },
+        {
+          "id": "d",
+          "label": "It is a slip that Flaubert never corrected.",
+          "correct": false,
+          "feedback": "Not yet: it is correct French. The reason is grammatical."
+        }
+      ],
+      "solution": "*Nouvel* (like *bel, vieil*) replaces the adjective **before a noun** beginning with a vowel sound: *un nouvel élève*. Here *un nouveau* is itself a **noun**, \"a new boy\", followed by a participle: no *nouvel*."
+    },
+    {
+      "id": "fen-albatros-object-of-suivent",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "In *Qui suivent, indolents compagnons de voyage, / Le navire glissant sur les gouffres amers*, what do the albatrosses follow? Give the noun with its article.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Indolents compagnons de voyage* describes the birds themselves: skip it.",
+        "The object of *suivent* waits until the next line."
+      ],
+      "answers": [
+        "le navire",
+        "navire",
+        "le navire glissant sur les gouffres amers"
+      ],
+      "feedback": [
+        {
+          "match": "les compagnons de voyage",
+          "message": "Not yet: *indolents compagnons de voyage* is an apposition describing the albatrosses. What they follow comes in the next line: *le navire*."
+        },
+        {
+          "match": "les gouffres amers",
+          "message": "Not yet: the sea is what the ship glides over. The object of *suivent* is *le navire*."
+        }
+      ],
+      "solution": "***Le navire***: *Qui suivent… le navire glissant sur les gouffres amers*. Baudelaire delays the object with an apposition about the birds, so the sentence glides like the ship. Restoring the order (subject, verb, object) is the first step of a close reading."
+    }
+  ]
+}
