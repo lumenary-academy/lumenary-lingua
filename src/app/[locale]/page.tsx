@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, Atom, BookOpen, GraduationCap, Languages, Layers, Unlock, Volume2 } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Atom, BookOpen, Languages, Layers, Unlock, Volume2 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { DIVISIONS } from "@lumenary/core/brand";
 import { href, i18n, orderNote, pickerFor } from "@/lib/site";
 import { PICKER_ID, baseLanguage, sentenceParts } from "@/lib/picker";
 import { LearnPicker } from "@/components/LearnPicker";
 import { OrderNote } from "@/components/OrderNote";
-import { OWNER_PROJECTS, PREP_URL, SCIENTIA_URL, TUTORING_URL, academyPage } from "@/lib/links";
+import { OWNER_PROJECTS, SCIENTIA_URL, TUTORING_URL, academyPage } from "@/lib/links";
 
 /**
  * The picker's link to each course speaks to its own learner, in the language the course is taught in,
@@ -57,7 +57,7 @@ function Division({ Icon, accent, name, what, badge, text, action }: { Icon: Luc
       </h3>
       <p className="mt-1 text-xs font-bold uppercase tracking-[0.14em] text-gold-ink">{what}</p>
       {text && <p className="mt-3 leading-relaxed text-ink-2">{text}</p>}
-      {/* A long label wraps rather than widen the cards past a phone's screen (Russian: "Перейти на сайт Lumenary Prep"). */}
+      {/* A long label wraps rather than widen the cards past a phone's screen. */}
       {action && <div className="mt-auto pt-6 [&_.btn]:whitespace-normal">{action}</div>}
     </article>
   );
@@ -67,7 +67,8 @@ function Division({ Icon, accent, name, what, badge, text, action }: { Icon: Luc
  * Lumenary Lingua's front page, in every locale: what Lingua is, a picker that leads to a course ("I
  * want to learn … in …") with a link to the list of every course, how Lingua teaches, the rest of
  * Lumenary Academy, where to find a tutor or class, and the owner's other projects. It no longer lists
- * every course and pair itself: /<locale>/courses/ does.
+ * every course and pair itself: /<locale>/courses/ does. Lingua is free, so it never advertises the paid
+ * Lumenary Prep: the owner's rule of 1 December 2026. The academy section shows Scientia and Lingua only.
  */
 export default async function LinguaHome({ params }: { params: Promise<{ locale: string }> }) {
   const locale = await i18n.resolveLocale(params);
@@ -170,12 +171,11 @@ export default async function LinguaHome({ params }: { params: Promise<{ locale:
 
       <section className="border-t border-line bg-paper-2/40" aria-labelledby="academy-title">
         <div className="container-page py-14 sm:py-16">
-          <p className="eyebrow">{t("divisions.eyebrow")}</p>
-          <h2 id="academy-title" className="mt-3 text-3xl font-semibold text-ink sm:text-4xl">
+          {/* Not @lumenary/core's "Three divisions" eyebrow and lead, which name the paid Lumenary Prep. */}
+          <h2 id="academy-title" className="text-3xl font-semibold text-ink sm:text-4xl">
             {t("lingua.academyTitle")}
           </h2>
-          <p className="mt-3 max-w-3xl leading-relaxed text-ink-2">{t("divisions.lead")}</p>
-          <ul className="mt-8 grid gap-5 lg:grid-cols-3">
+          <ul className="mt-8 grid gap-5 md:grid-cols-2">
             <li>
               <Division
                 Icon={Atom}
@@ -194,28 +194,10 @@ export default async function LinguaHome({ params }: { params: Promise<{ locale:
             <li>
               <Division Icon={Languages} accent="bg-sky" name={DIVISIONS.lingua} what={t("divisions.linguaWhat")} badge={t("lingua.here")} text={t("lingua.lead")} />
             </li>
-            <li>
-              <Division
-                Icon={GraduationCap}
-                accent="bg-formal"
-                name={DIVISIONS.prep}
-                what={t("divisions.prepWhat")}
-                badge={t("divisions.prepBadge")}
-                text={t("divisions.prepText")}
-                action={
-                  <a href={PREP_URL} className="btn btn-ghost">
-                    {t("divisions.prepCta")} {external}
-                  </a>
-                }
-              />
-            </li>
           </ul>
-          <p className="mt-10 flex flex-wrap gap-x-6 gap-y-3">
+          <p className="mt-10">
             <a href={academyPage(locale)} className="link font-semibold">
               {t("lingua.visitAcademy")}
-            </a>
-            <a href={academyPage(locale, "divisions/")} className="link font-semibold">
-              {t("divisions.more")}
             </a>
           </p>
         </div>
@@ -242,7 +224,7 @@ export default async function LinguaHome({ params }: { params: Promise<{ locale:
             {t("lingua.sameOwner.title")}
           </h2>
           <p className="mt-3 max-w-3xl leading-relaxed text-ink-2">{t("lingua.sameOwner.disclosure")}</p>
-          <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+          <ul className="mt-6 grid gap-4 sm:grid-cols-2">
             {OWNER_PROJECTS.map((p) => (
               <li key={p.key} className="card p-5">
                 <a href={p.url} lang="en" className="link inline-flex items-center gap-1 font-semibold">

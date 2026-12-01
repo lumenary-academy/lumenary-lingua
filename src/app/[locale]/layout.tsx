@@ -7,7 +7,7 @@ import { DIVISIONS } from "@lumenary/core/brand";
 import { fontVariables } from "@lumenary/core/fonts";
 import { SiteFooter, SiteHeader, initScript, type NavItem } from "@lumenary/core/site";
 import { courses, href, i18n, routingConfig } from "@/lib/site";
-import { ACADEMY_URL, CODE_LICENCE_URL, CONTENT_LICENCE_URL, PREP_URL, SCIENTIA_URL, SITE_URL, SOURCE_URL } from "@/lib/links";
+import { ACADEMY_URL, CODE_LICENCE_URL, CONTENT_LICENCE_URL, SCIENTIA_URL, SITE_URL, SOURCE_URL } from "@/lib/links";
 import { LinguaAchievementNotice } from "@/components/Achievements";
 
 export const dynamicParams = false;
@@ -71,10 +71,10 @@ export default async function LocaleLayout({ children, params }: { children: Rea
               },
               {
                 title: DIVISIONS.academy,
+                // The free divisions only: Lingua never advertises the paid Lumenary Prep (the owner's rule of 1 December 2026).
                 links: [
                   { label: DIVISIONS.academy, href: ACADEMY_URL },
                   { label: DIVISIONS.scientia, href: SCIENTIA_URL },
-                  { label: DIVISIONS.prep, href: PREP_URL },
                 ],
               },
               {
