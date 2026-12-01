@@ -1,0 +1,424 @@
+{
+  "lesson": "diqqa",
+  "exercises": [
+    {
+      "id": "fa-diqqa-lettres-ecrites",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل باسم المفعول من *écrire* (كتب): **Les lettres que j'ai ______ sont sur la table.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الفعل المساعد *avoir*. أين المفعول به: قبل اسم المفعول أم بعده؟",
+        "*que* تعود على *les lettres*، وهي مؤنث جمع."
+      ],
+      "solution": "**écrites**: المفعول به *les lettres* (مؤنث جمع) متقدّم على الفعل بواسطة *que*، فيطابقه اسم المفعول مع *avoir*. وهذه المطابقة تُسمع: /ekʁit/، كما تحمل «ها» في «الرسائل التي كتبتُها» تأنيث الرسائل.",
+      "answers": [
+        "écrites",
+        "Les lettres que j'ai écrites sont sur la table"
+      ],
+      "feedback": [
+        {
+          "match": "écrit",
+          "message": "قريب: مع *avoir* يطابق اسم المفعول المفعولَ به المتقدّم. *les lettres* مؤنث جمع: *écrites*."
+        },
+        {
+          "match": "écrite",
+          "message": "قريب جدًا: التأنيث صحيح، لكن *les lettres* جمع: *écrites*."
+        },
+        {
+          "match": "écris",
+          "message": "ليس بعد: *écris* مضارع. بعد *j'ai* يأتي اسم المفعول، ومطابقته هنا *écrites*."
+        }
+      ]
+    },
+    {
+      "id": "fa-diqqa-en",
+      "type": "choice",
+      "prompt": "*Des lettres ? J'en ai ______ trois.* أيّ صيغة صحيحة؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "المفعول به المتقدّم هنا هو الضمير *en*.",
+        "هل يطابق اسم المفعول الضمير *en*؟"
+      ],
+      "solution": "**écrit**. فالضمير *en* لا تجري معه المطابقة، مع أنه متقدّم: *J'en ai écrit trois.* قارن بـ*Ces lettres, je les ai écrites*، حيث *les* ضمير مفعول به مباشر فتجري المطابقة.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*écrit*",
+          "correct": true,
+          "feedback": "أحسنت! لا مطابقة مع *en*."
+        },
+        {
+          "id": "b",
+          "label": "*écrites*",
+          "correct": false,
+          "feedback": "قريب: لو كان الضمير *les* لطابقنا. لكن *en* لا تجري معه المطابقة: *J'en ai écrit trois*."
+        },
+        {
+          "id": "c",
+          "label": "*écrite*",
+          "correct": false,
+          "feedback": "ليس بعد: لا مطابقة مع *en*، والكلام عن ثلاث رسائل لا واحدة: *écrit*."
+        }
+      ]
+    },
+    {
+      "id": "fa-diqqa-mains",
+      "type": "choice",
+      "prompt": "أكمل: *Avant le repas, elles se sont ______ les mains.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "ما الذي غسلنه؟ أنفسهن أم أيديهن؟",
+        "إن كان المفعول به المباشر بعد الفعل فلا مطابقة."
+      ],
+      "solution": "**lavé**. المفعول به المباشر هو *les mains*، وقد جاء بعد الفعل، و*se* هنا بمعنى «لأنفسهن». فلا مطابقة. أما *Elles se sont lavées* بلا *les mains* فتطابق، لأن *se* حينئذ هو المفعول به: غسلن أنفسهن.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*lavé*",
+          "correct": true,
+          "feedback": "أحسنت! المفعول به *les mains* بعد الفعل، فلا مطابقة."
+        },
+        {
+          "id": "b",
+          "label": "*lavées*",
+          "correct": false,
+          "feedback": "قريب: هذه تصحّ في *Elles se sont lavées* وحدها. مع *les mains* بعد الفعل لا مطابقة: *lavé*."
+        },
+        {
+          "id": "c",
+          "label": "*laver*",
+          "correct": false,
+          "feedback": "ليس بعد: بعد *se sont* يأتي اسم المفعول لا المصدر. جرّب حيلة *vendre*: *se sont vendu*، لا *se sont vendre*."
+        }
+      ]
+    },
+    {
+      "id": "fa-diqqa-parle",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل باسم المفعول من *parler*: **Après la dispute, elles se sont enfin ______.** (تكلّمتا أخيرًا)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*parler* يتعدّى بحرف جرّ: *parler à quelqu'un*.",
+        "إن كان *se* مفعولًا به بحرف جرّ، فهل تجري المطابقة؟"
+      ],
+      "solution": "**parlé**: *Elles se sont enfin parlé.* فـ*se* هنا بمعنى «إحداهما للأخرى» (*parler à*)، أي مفعول به بحرف جرّ، فلا مطابقة. ومثله *se téléphoner*، *se sourire*، *se succéder*.",
+      "answers": [
+        "parlé",
+        "Après la dispute, elles se sont enfin parlé"
+      ],
+      "feedback": [
+        {
+          "match": "parlées",
+          "message": "قريب: مع *être* يغريك الفاعل المؤنث. لكن *parler à*: *se* مفعول به بحرف جرّ، فلا مطابقة: *parlé*."
+        },
+        {
+          "match": "parlée",
+          "message": "قريب: *se* هنا بمعنى *à elles*، فلا مطابقة: *parlé*."
+        },
+        {
+          "match": "parler",
+          "message": "ليس بعد: بعد *se sont* اسم المفعول: *parlé*. جرّب حيلة *vendre*: *se sont vendu*."
+        }
+      ]
+    },
+    {
+      "id": "fa-diqqa-tout-heureuse",
+      "type": "choice",
+      "prompt": "أكمل: *En apprenant la nouvelle, Leïla était ______ heureuse.* (سعيدة جدًا)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*tout* هنا ظرف بمعنى «جدًّا، تمامًا».",
+        "الظرف لا يتغير، إلا قبل صفة مؤنثة تبدأ بحرف ساكن أو بـ*h* منفَّسة. والـ*h* في *heureuse* صامتة."
+      ],
+      "solution": "**tout**: *Leïla était tout heureuse.* فـ*tout* ظرف لا يتغير، و*heureuse* تبدأ بـ*h* صامتة. أما قبل صفة مؤنثة تبدأ بحرف ساكن أو *h* منفَّسة فيتغير للنطق: *toute petite*، *toute honteuse*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*tout*",
+          "correct": true,
+          "feedback": "أحسنت! ظرف أمام *h* صامتة، فلا يتغير."
+        },
+        {
+          "id": "b",
+          "label": "*toute*",
+          "correct": false,
+          "feedback": "قريب: *toute* تصحّ قبل صفة مؤنثة تبدأ بحرف ساكن (*toute petite*). و*heureuse* تبدأ بـ*h* صامتة: *tout heureuse*."
+        },
+        {
+          "id": "c",
+          "label": "*toutes*",
+          "correct": false,
+          "feedback": "ليس بعد: ليلى واحدة، و*tout* هنا ظرف بمعنى «جدًّا»: *tout heureuse*."
+        }
+      ]
+    },
+    {
+      "id": "fa-diqqa-quelles-que",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل بالكلمة المناسبة: **______ que soient vos raisons, la date limite ne change pas.** (أيًّا كانت أسبابكم…)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*quel que* + *être* في *subjonctif*، ويطابق *quel* الفاعل الذي بعده.",
+        "الفاعل *vos raisons*: مؤنث جمع."
+      ],
+      "solution": "**Quelles**: *Quelles que soient vos raisons…* فـ*quel* يطابق الفاعل *vos raisons* (مؤنث جمع)، ويُكتب منفصلًا عن *que*. ومع مذكر مفرد: *Quel que soit le prix*.",
+      "answers": [
+        "Quelles",
+        "Quelles que soient vos raisons, la date limite ne change pas"
+      ],
+      "feedback": [
+        {
+          "match": "Quelque",
+          "message": "قريب: *quelque* كلمة واحدة بمعنى «بعض». هنا *quel que* منفصلتان، و*quel* يطابق *vos raisons*: *Quelles*."
+        },
+        {
+          "match": "Quels",
+          "message": "قريب جدًا: *raisons* مؤنثة: *Quelles*."
+        },
+        {
+          "match": "Quel",
+          "message": "قريب: *quel* يطابق الفاعل *vos raisons*، وهو مؤنث جمع: *Quelles*."
+        }
+      ]
+    },
+    {
+      "id": "fa-diqqa-leur",
+      "type": "choice",
+      "prompt": "أيّ جملة صحيحة؟ (أعدت إليهم دفاترهم.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الأولى ضمير قبل الفعل، والثانية صفة ملكية قبل اسم جمع.",
+        "الضمير *leur* لا يتغير أبدًا."
+      ],
+      "solution": "**Je leur ai rendu leurs cahiers.** الضمير *leur* قبل الفعل ثابت لا يأخذ *-s*. أما صفة الملكية فتطابق المملوك: *leurs cahiers*. واسم المفعول *rendu* لا يتغير، لأن المفعول به *leurs cahiers* بعده.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Je leur ai rendu leurs cahiers.*",
+          "correct": true,
+          "feedback": "أحسنت! ضمير ثابت، ثم صفة ملكية جمع."
+        },
+        {
+          "id": "b",
+          "label": "*Je leurs ai rendu leurs cahiers.*",
+          "correct": false,
+          "feedback": "ليس بعد: الضمير قبل الفعل لا يأخذ *-s* أبدًا: *Je leur ai rendu*."
+        },
+        {
+          "id": "c",
+          "label": "*Je leur ai rendu leur cahiers.*",
+          "correct": false,
+          "feedback": "قريب: الضمير صحيح، لكن صفة الملكية تطابق *cahiers* الجمع: *leurs cahiers*."
+        }
+      ]
+    },
+    {
+      "id": "fa-diqqa-dine",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل بالفعل *dîner* (تعشّى) في صيغته الصحيحة: **Hier soir, nous avons ______ chez Karim.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*-é* أم *-er*؟ جرّب حيلة *vendre*.",
+        "*nous avons vendu* أم *nous avons vendre*؟"
+      ],
+      "solution": "**dîné**: *Hier soir, nous avons dîné chez Karim.* بعد *avons* اسم مفعول، وحيلة *vendre* تؤكّد ذلك: *nous avons vendu*. وفي إملاء 1990 يجوز *diné* بلا علامة على الـ*i*.",
+      "answers": [
+        "dîné",
+        "diné",
+        "Hier soir, nous avons dîné chez Karim",
+        "Hier soir, nous avons diné chez Karim"
+      ],
+      "feedback": [
+        {
+          "match": "dîner",
+          "message": "قريب: *dîner* مصدر. بعد *avons* يأتي اسم المفعول: *dîné*. جرّب: *nous avons vendu*، لا *vendre*."
+        },
+        {
+          "match": "dînés",
+          "message": "قريب: مع *avoir* لا يطابق اسم المفعول الفاعل *nous*: *dîné*."
+        },
+        {
+          "match": "dînez",
+          "message": "ليس بعد: *dînez* مع *vous*. بعد *nous avons* اسم المفعول: *dîné*."
+        }
+      ]
+    },
+    {
+      "id": "fa-diqqa-virgule",
+      "type": "choice",
+      "prompt": "أيّ الجمل الثلاث مرقّمة ترقيمًا صحيحًا؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ابحث عن الفاعل وفعله: هل بينهما فاصلة؟",
+        "الفاعل هنا طويل: *Les étudiants qui ont réussi l'examen*."
+      ],
+      "solution": "**Les étudiants qui ont réussi l'examen recevront leur diplôme en juin.** لا فاصلة بين الفاعل والفعل مهما طال الفاعل. أما إذا كانت الجملة الموصولة اعتراضية تصف كل الطلاب، فتُحاط بفاصلتين: *Les étudiants, qui ont tous réussi, recevront…*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Les étudiants qui ont réussi l'examen recevront leur diplôme en juin.*",
+          "correct": true,
+          "feedback": "أحسنت! لا فاصلة بين الفاعل وفعله."
+        },
+        {
+          "id": "b",
+          "label": "*Les étudiants qui ont réussi l'examen, recevront leur diplôme en juin.*",
+          "correct": false,
+          "feedback": "ليس بعد: هذه فاصلة بين الفاعل وفعله *recevront*، وهي ممنوعة مهما طال الفاعل."
+        },
+        {
+          "id": "c",
+          "label": "*Les étudiants, qui ont réussi l'examen recevront leur diplôme en juin.*",
+          "correct": false,
+          "feedback": "ليس بعد: الفاصلة الأولى تفتح اعتراضًا لا يُغلق، وتفصل الفاعل عن بقيته."
+        }
+      ]
+    },
+    {
+      "id": "fa-diqqa-pleonasme",
+      "type": "choice",
+      "prompt": "في أيّ جملة حشو (*pléonasme*)؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ابحث عن كلمتين تقولان الشيء نفسه.",
+        "هل يمكن أن تتوقّع شيئًا بعد حدوثه؟"
+      ],
+      "solution": "**Nous devons prévoir à l'avance le budget de l'année.** فـ*prévoir* تعني أصلًا «توقّع مسبقًا»، و*à l'avance* تكرار لها. والصواب *Nous devons prévoir le budget de l'année*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Nous devons prévoir à l'avance le budget de l'année.*",
+          "correct": true,
+          "feedback": "أحسنت! *prévoir* فيها معنى «مسبقًا»، فـ*à l'avance* حشو."
+        },
+        {
+          "id": "b",
+          "label": "*Nous devons préparer le budget de l'année.*",
+          "correct": false,
+          "feedback": "ليس بعد: هذه جملة سليمة لا تكرار فيها."
+        },
+        {
+          "id": "c",
+          "label": "*Nous devons présenter le budget avant mars.*",
+          "correct": false,
+          "feedback": "ليس بعد: *avant mars* تضيف معلومة جديدة، فلا حشو."
+        }
+      ]
+    },
+    {
+      "id": "fa-diqqa-emporter",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل بالفعل المناسب في صيغة المصدر: **N'oublie pas d'______ ton parapluie, il va pleuvoir !** (أن تأخذ مظلتك معك)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "المظلة شيء لا شخص، وأنت تأخذها معك وأنت تغادر.",
+        "للأشياء: *apporter* (يحضر إلى) و*emporter* (يأخذ معه)."
+      ],
+      "solution": "**emporter**: *N'oublie pas d'emporter ton parapluie !* فـ*emporter* للأشياء التي تأخذها معك حين تغادر، و*apporter* لما تحضره إلى مكان، و*emmener* و*amener* للأشخاص.",
+      "answers": [
+        "emporter",
+        "prendre",
+        "N'oublie pas d'emporter ton parapluie, il va pleuvoir",
+        "N'oublie pas de prendre ton parapluie, il va pleuvoir"
+      ],
+      "feedback": [
+        {
+          "match": "apporter",
+          "message": "قريب: *apporter* «يحضر إلى مكان». وأنت تأخذ المظلة معك وأنت تخرج: *emporter*."
+        },
+        {
+          "match": "emmener",
+          "message": "قريب: *emmener* للأشخاص (*emmener les enfants*). وللأشياء: *emporter*."
+        },
+        {
+          "match": "amener",
+          "message": "ليس بعد: *amener* للأشخاص، بمعنى الإحضار. للمظلة التي تأخذها معك: *emporter*."
+        }
+      ]
+    },
+    {
+      "id": "fa-diqqa-rectifications",
+      "type": "choice",
+      "prompt": "أيّ كتابة **غير** صحيحة، لا في الإملاء التقليدي ولا في إملاء 1990؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "إملاء 1990 يُسقط العلامة ^ عن *i* و*u* في كلمات كثيرة.",
+        "لكنه لا يحذف حرفًا يُكتب في الكلمتين."
+      ],
+      "solution": "**conaître** غير صحيحة: الكلمة تُكتب بحرفَي *n* في الإملاءين. أما *connaître* فالإملاء التقليدي، و*connaitre* إملاء 1990، وكلتاهما مقبولة. وكذلك *évènement* إلى جانب *événement*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*conaître*",
+          "correct": true,
+          "feedback": "أحسنت! حرفا *n* ثابتان في الإملاءين."
+        },
+        {
+          "id": "b",
+          "label": "*connaitre*",
+          "correct": false,
+          "feedback": "ليس بعد: هذه إملاء 1990، بلا ^ على الـ*i*، وهي مقبولة."
+        },
+        {
+          "id": "c",
+          "label": "*connaître*",
+          "correct": false,
+          "feedback": "ليس بعد: هذا الإملاء التقليدي، وهو صحيح."
+        },
+        {
+          "id": "d",
+          "label": "*évènement*",
+          "correct": false,
+          "feedback": "ليس بعد: *évènement* إملاء 1990، وهو مقبول إلى جانب *événement*."
+        }
+      ]
+    },
+    {
+      "id": "fa-diqqa-permets",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "صحّح الخطأ في أول رسالة أمين، واكتب الجملة كاملة: **Je me permet de vous écrire.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الخطأ في نهاية الفعل.",
+        "*permettre* مع *je* في المضارع: مثل *je mets*."
+      ],
+      "solution": "**Je me permets de vous écrire.** فـ*permettre* يُصرَّف مثل *mettre*: *je permets, tu permets, il permet*. والـ*-s* لا تُسمع، لكن غيابها في أول سطر من رسالة رسمية يُرى فورًا.",
+      "answers": [
+        "Je me permets de vous écrire"
+      ],
+      "feedback": [
+        {
+          "match": "Je me permet de vous écrire",
+          "message": "هذه هي الجملة الخاطئة نفسها: الفعل مع *je* ينتهي بـ*-s*: *je me permets*."
+        },
+        {
+          "match": "Je me permais de vous écrire",
+          "message": "قريب: الفعل من عائلة *mettre*: *je permets*، بـ*-ets*."
+        },
+        {
+          "match": "Je me permettre de vous écrire",
+          "message": "ليس بعد: بعد *je me* يأتي الفعل مصرّفًا: *Je me permets de vous écrire*."
+        }
+      ]
+    }
+  ]
+}
