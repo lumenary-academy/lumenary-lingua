@@ -1,0 +1,283 @@
+{
+  "lesson": "comida-y-lugares",
+  "exercises": [
+    {
+      "id": "ptes-comida-no-mercado",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Completa con *em* + *o*: **Estou ____ mercado.** (Estoy en el mercado.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Em* y el artículo *o* se unen siempre.",
+        "El resultado se parece a la negación española, pero no niega nada."
+      ],
+      "solution": "**no** → *Estou no mercado.* *Em* + *o* = *no*; *em* + *a* = *na*; *em* + *os* = *nos*; *em* + *as* = *nas*. La contracción es obligatoria, y *no* nunca significa «no» (eso es *não*).",
+      "answers": ["no"],
+      "feedback": [
+        { "match": "em o", "message": "Casi: *em* + *o* se contraen siempre: *no*." },
+        { "match": "en el", "message": "Todavía no: eso es español. En portugués, *em* + *o* = *no*." },
+        { "match": "na", "message": "Casi: *na* es para femeninos. *Mercado* es masculino: *no*." }
+      ]
+    },
+    {
+      "id": "ptes-comida-ao-a",
+      "type": "choice",
+      "prompt": "Completa: **Vou ____ farmácia e depois ____ banco.** (Voy a la farmacia y después al banco.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Farmácia* es femenino y *banco*, masculino.",
+        "*A* + *a* = *à*; *a* + *o* = *ao*."
+      ],
+      "solution": "**à / ao** → *Vou à farmácia e depois ao banco.* *A* + *a* da *à*, con acento grave, y solo va delante de femeninos; *a* + *o* da *ao*.",
+      "options": [
+        { "id": "a", "label": "à / ao", "correct": true, "feedback": "¡Muy bien! *À farmácia* (femenino), *ao banco* (masculino)." },
+        { "id": "b", "label": "ao / à", "correct": false, "feedback": "Todavía no: está al revés. *Farmácia* es femenino (*à*) y *banco*, masculino (*ao*)." },
+        { "id": "c", "label": "à / à", "correct": false, "feedback": "Casi: *à* solo va delante de femeninos. *Banco* es masculino: *ao banco*." },
+        { "id": "d", "label": "a / a", "correct": false, "feedback": "Todavía no: falta el artículo. *A* + *a* = *à*; *a* + *o* = *ao*." }
+      ]
+    },
+    {
+      "id": "ptes-comida-contracciones-correctas",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Marca **todas** las frases correctas.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Las contracciones con el artículo (*o*, *a*, *os*, *as*) son obligatorias.",
+        "Con *um* y *uma*, la contracción es frecuente pero no obligatoria."
+      ],
+      "solution": "Son correctas **Moro no Brasil**, **É o carro do meu pai** y **Trabalho em um banco** (también *num banco*). *Por a ajuda* debe ser *pela ajuda*, y *a o cinema*, *ao cinema*: con el artículo definido, la contracción es obligatoria.",
+      "options": [
+        { "id": "a", "label": "Moro no Brasil.", "correct": true, "feedback": "Correcta: *Brasil* lleva artículo, y *em* + *o* = *no*." },
+        { "id": "b", "label": "É o carro do meu pai.", "correct": true, "feedback": "Correcta: *de* + *o* = *do*." },
+        { "id": "c", "label": "Obrigado por a ajuda.", "correct": false, "feedback": "Todavía no: *por* + *a* se contrae: *pela ajuda*." },
+        { "id": "d", "label": "Trabalho em um banco.", "correct": true, "feedback": "Correcta: con *um* la contracción (*num*) es opcional; *em um* es muy frecuente en Brasil." },
+        { "id": "e", "label": "Vou a o cinema.", "correct": false, "feedback": "Todavía no: *a* + *o* se contrae: *ao cinema*." }
+      ]
+    },
+    {
+      "id": "ptes-comida-pela-ajuda",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Habla una mujer. Traduce: **¡Gracias por la ayuda!**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Obrigado* concuerda con quien habla.",
+        "*Por* + *a* se contrae."
+      ],
+      "solution": "**Obrigada pela ajuda!** Una mujer dice *obrigada*; un hombre, *obrigado*. *Por* + *a* = *pela* (y *por* + *o* = *pelo*): *Obrigado pelo café*.",
+      "answers": ["Obrigada pela ajuda", "Muito obrigada pela ajuda"],
+      "feedback": [
+        { "match": "Obrigado pela ajuda", "message": "Casi: habla una mujer, así que *obrigada*: *Obrigada pela ajuda!*" },
+        { "match": "Obrigada por a ajuda", "message": "Casi: *por* + *a* se contrae: *pela ajuda*." },
+        { "match": "Obrigada pelo ajuda", "message": "Casi: *ajuda* es femenino: *pela ajuda*." },
+        { "match": "Obrigada por la ajuda", "message": "Casi: en portugués, *por* + *a* = *pela*: *Obrigada pela ajuda*." }
+      ]
+    },
+    {
+      "id": "ptes-comida-dos-pais",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Completa con *de* + *os*: **Esta é a casa ____ meus pais.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*De* se une al artículo, también en plural.",
+        "*De* + *o* = *do*; en plural…"
+      ],
+      "solution": "**dos** → *Esta é a casa dos meus pais* (Esta es la casa de mis padres). *De* + *os* = *dos*; *de* + *as* = *das*. El artículo delante del posesivo (*os meus pais*) se funde con la preposición.",
+      "answers": ["dos"],
+      "feedback": [
+        { "match": "de os", "message": "Casi: *de* + *os* se contraen: *dos*." },
+        { "match": "de", "message": "Casi: aquí hace falta también el artículo: *de* + *os* = *dos*." },
+        { "match": "do", "message": "Casi: *pais* es plural: *dos*." }
+      ]
+    },
+    {
+      "id": "ptes-comida-hay-farmacia",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Pregunta en la calle: **¿Hay una farmacia aquí cerca?** Vale la forma de Brasil o la de Portugal.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Hay» es *tem* en el habla de Brasil y *há* en Portugal.",
+        "«Cerca» es *perto*."
+      ],
+      "solution": "**Tem uma farmácia aqui perto?** (Brasil, al hablar) o **Há uma farmácia aqui perto?** (Portugal, y también la forma escrita en Brasil). «Cerca» es *perto*: en portugués, *cerca* es una valla, y *cerca de*, «aproximadamente».",
+      "answers": [
+        "Tem uma farmácia aqui perto",
+        "Há uma farmácia aqui perto",
+        "Tem alguma farmácia aqui perto",
+        "Há alguma farmácia aqui perto",
+        "Tem uma farmácia perto daqui",
+        "Há uma farmácia perto daqui"
+      ],
+      "feedback": [
+        { "match": "Hay uma farmácia aqui perto", "message": "Casi: «hay» se dice *há* (Portugal) o *tem* (Brasil): *Há uma farmácia aqui perto?*" },
+        { "match": "Tem uma farmácia aqui cerca", "message": "Casi: «cerca» es *perto*: *Tem uma farmácia aqui perto?*" },
+        { "match": "Há uma farmácia aqui cerca", "message": "Casi: «cerca» es *perto*: *Há uma farmácia aqui perto?*" },
+        { "match": "Tem uma farmacia aqui perto", "message": "Casi: *farmácia* lleva tilde en la *a*: *Tem uma farmácia aqui perto?*" }
+      ]
+    },
+    {
+      "id": "ptes-comida-presunto",
+      "type": "choice",
+      "prompt": "En la pizarra de un café de Lisboa lees: *Sandes de presunto*. ¿Qué es?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Sandes* es la palabra de Portugal para «sándwich» o «bocadillo».",
+        "*Presunto* es un falso amigo: tiene que ver con el cerdo."
+      ],
+      "solution": "**Un sándwich de jamón.** *Presunto* es «jamón» (en Portugal, sobre todo el curado). No tiene nada que ver con el «presunto» español, que en portugués es *suposto* o *alegado*.",
+      "options": [
+        { "id": "a", "label": "Un sándwich de jamón", "correct": true, "feedback": "¡Exacto! *Presunto* = jamón." },
+        { "id": "b", "label": "Un sándwich de queso", "correct": false, "feedback": "Todavía no: el queso es *queijo*. *Presunto* es jamón." },
+        { "id": "c", "label": "Un sándwich de atún", "correct": false, "feedback": "Todavía no: el atún es *atum*. *Presunto* es jamón." },
+        { "id": "d", "label": "Un sándwich sorpresa, de relleno sin confirmar", "correct": false, "feedback": "Todavía no: es la trampa del falso amigo. El «presunto» español sería *suposto*; *presunto* en portugués es jamón." }
+      ]
+    },
+    {
+      "id": "ptes-comida-galao-pt",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "En una pastelaria de Lisboa, pide con cortesía, como en Portugal: **Quería un galão, por favor.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Quería» es *queria*, la forma amable de pedir.",
+        "*Galão* es masculino. Para «por favor», en Portugal se oye mucho *se faz favor*."
+      ],
+      "solution": "**Queria um galão, se faz favor** (o *por favor*). *Queria* suaviza la petición, como «quería» en español. *Galão* es masculino: *um galão*. Y *se faz favor* es una fórmula muy portuguesa.",
+      "answers": [
+        "Queria um galão, se faz favor",
+        "Queria um galão se faz favor",
+        "Queria um galão, por favor",
+        "Queria um galão por favor",
+        "Eu queria um galão, se faz favor",
+        "Eu queria um galão se faz favor",
+        "Eu queria um galão, por favor",
+        "Eu queria um galão por favor"
+      ],
+      "feedback": [
+        { "match": "Quero um galão, por favor", "message": "Casi: se entiende, pero *queria* suena más amable: *Queria um galão, se faz favor*." },
+        { "match": "Queria uma galão, por favor", "message": "Casi: *galão* es masculino: *um galão*." },
+        { "match": "Queria um galão, se fas favor", "message": "Casi: es *faz*, con *z*: *se faz favor*." }
+      ]
+    },
+    {
+      "id": "ptes-comida-pedir-brasil",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Estás en la barra de una padaria de São Paulo. Marca **todas** las frases naturales para pedir un jugo de naranja.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En Brasil, «jugo» es *suco*.",
+        "Para pedir hay varias fórmulas amables: *queria*, *vou querer*, *me vê*."
+      ],
+      "solution": "Son naturales **Vou querer um suco de laranja**, **Me vê um suco de laranja** y **Eu queria um suco de laranja**. *Ir* + infinitivo no lleva *a* (*vou querer*, no *vou a querer*), y *quiero* es la forma española de *quero*.",
+      "options": [
+        { "id": "a", "label": "Vou querer um suco de laranja.", "correct": true, "feedback": "Correcta: muy brasileña para pedir." },
+        { "id": "b", "label": "Me vê um suco de laranja.", "correct": true, "feedback": "Correcta: informal y muy común en la barra." },
+        { "id": "c", "label": "Eu queria um suco de laranja.", "correct": true, "feedback": "Correcta: la forma amable, en los dos países." },
+        { "id": "d", "label": "Eu vou a querer um suco de laranja.", "correct": false, "feedback": "Todavía no: en portugués, *ir* + infinitivo va sin *a*: *vou querer*." },
+        { "id": "e", "label": "Quiero um suco de laranja.", "correct": false, "feedback": "Todavía no: *quiero* es español. En portugués, *quero*, o mejor *queria*." }
+      ]
+    },
+    {
+      "id": "ptes-comida-gelado",
+      "type": "choice",
+      "prompt": "¿Cómo se dice **«helado»** en Portugal?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Brasil y Portugal usan palabras distintas.",
+        "La palabra portuguesa se parece a «helado»; la brasileña, a «sorbete»."
+      ],
+      "solution": "**gelado.** En Portugal, *um gelado*; en Brasil, *um sorvete*. Las dos se entienden en los dos países. *Gelo* es «hielo».",
+      "options": [
+        { "id": "a", "label": "gelado", "correct": true, "feedback": "¡Bien! En Portugal, *gelado*." },
+        { "id": "b", "label": "sorvete", "correct": false, "feedback": "Casi: así se dice en Brasil. En Portugal, *gelado*." },
+        { "id": "c", "label": "gelo", "correct": false, "feedback": "Todavía no: *gelo* es «hielo». El helado es *gelado* (Portugal) o *sorvete* (Brasil)." },
+        { "id": "d", "label": "helado", "correct": false, "feedback": "Todavía no: esa es la palabra española. En Portugal, *gelado*." }
+      ]
+    },
+    {
+      "id": "ptes-comida-onde-fica",
+      "type": "choice",
+      "prompt": "Preguntas por la farmacia y te responden: *Fica ali, ao lado do banco, à esquerda.* ¿Dónde está?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Ao lado de* = al lado de.",
+        "*Esquerda* es el lado contrario a *direita*."
+      ],
+      "solution": "**Al lado del banco, a la izquierda.** *Ao lado do banco* = al lado del banco (*a* + *o* = *ao*, *de* + *o* = *do*), y *à esquerda* = a la izquierda.",
+      "options": [
+        { "id": "a", "label": "Al lado del banco, a la izquierda", "correct": true, "feedback": "¡Exacto! *Ao lado do banco, à esquerda*." },
+        { "id": "b", "label": "Enfrente del banco, a la derecha", "correct": false, "feedback": "Todavía no: «enfrente de» es *em frente a*, y «a la derecha», *à direita*." },
+        { "id": "c", "label": "Detrás del banco, a la izquierda", "correct": false, "feedback": "Casi: la izquierda está bien, pero «detrás de» sería *atrás de*. *Ao lado de* es «al lado de»." },
+        { "id": "d", "label": "Lejos del banco, todo recto", "correct": false, "feedback": "Todavía no: «lejos» es *longe*, y «todo recto», *sempre em frente*." }
+      ]
+    },
+    {
+      "id": "ptes-comida-pais-articulo",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Traduce: **Vivo en Brasil, pero soy de Portugal.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Brasil* lleva artículo en portugués; *Portugal*, no.",
+        "«Pero» es *mas*. «Vivir» se dice *morar* o *viver*."
+      ],
+      "solution": "**Moro no Brasil, mas sou de Portugal** (o *Vivo no Brasil…*). *O Brasil* lleva artículo, así que *em* + *o* = *no Brasil*; *Portugal* no lo lleva: *de Portugal*. «Pero» es *mas*.",
+      "answers": [
+        "Moro no Brasil, mas sou de Portugal",
+        "Moro no Brasil mas sou de Portugal",
+        "Eu moro no Brasil, mas sou de Portugal",
+        "Eu moro no Brasil mas sou de Portugal",
+        "Vivo no Brasil, mas sou de Portugal",
+        "Vivo no Brasil mas sou de Portugal",
+        "Eu vivo no Brasil, mas sou de Portugal",
+        "Eu vivo no Brasil mas sou de Portugal"
+      ],
+      "feedback": [
+        { "match": "Moro em Brasil, mas sou de Portugal", "message": "Casi: *Brasil* lleva artículo: *no Brasil*." },
+        { "match": "Moro no Brasil, mas sou do Portugal", "message": "Casi: *Portugal* no lleva artículo: *de Portugal*." },
+        { "match": "Moro no Brasil, pero sou de Portugal", "message": "Casi: «pero» es *mas*: *Moro no Brasil, mas sou de Portugal*." },
+        { "match": "Moro no Brasil, mais sou de Portugal", "message": "Casi: *mais* es «más». «Pero» es *mas*, sin *i*." }
+      ]
+    },
+    {
+      "id": "ptes-comida-num-banco",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Traduce: **Trabajo en un banco.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«En un» es *em um* o, contraído, *num*.",
+        "«Trabajar» es *trabalhar*, con *lh*."
+      ],
+      "solution": "**Trabalho num banco** o **Trabalho em um banco**. Con *um* y *uma*, la contracción (*num*, *numa*) es frecuente en los dos países pero no obligatoria. Ojo: *no banco* sería «en el banco».",
+      "answers": [
+        "Trabalho num banco",
+        "Eu trabalho num banco",
+        "Trabalho em um banco",
+        "Eu trabalho em um banco"
+      ],
+      "feedback": [
+        { "match": "Trabalho no banco", "message": "Casi: *no banco* es «en el banco». «En un banco» es *num banco* (o *em um banco*)." },
+        { "match": "Trabajo num banco", "message": "Casi: «trabajo» es *trabalho*, con *lh*: *Trabalho num banco*." },
+        { "match": "Trabalho en um banco", "message": "Casi: «en» es *em*: *Trabalho em um banco* (o *num banco*)." }
+      ]
+    }
+  ]
+}

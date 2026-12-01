@@ -1,0 +1,261 @@
+{
+  "lesson": "familia-y-descripciones",
+  "exercises": [
+    {
+      "id": "ptes-familia-hermano-mayor",
+      "type": "choice",
+      "prompt": "¿Cómo se dice **«mi hermano mayor»** (el que tiene más años)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "En portugués, *maior* habla de tamaño: «más grande».",
+        "Para la edad se compara con *velho* (viejo) y *novo* (joven)."
+      ],
+      "solution": "**o meu irmão mais velho** (en Brasil también *meu irmão mais velho*). Para la edad, el portugués compara con *velho* y *novo*: *mais velho* = mayor, *mais novo* = menor. *O meu irmão maior* se entendería como «mi hermano más grande», de tamaño.",
+      "options": [
+        { "id": "a", "label": "o meu irmão maior", "correct": false, "feedback": "Todavía no: *maior* es «más grande» de tamaño. Para la edad se dice *mais velho*." },
+        { "id": "b", "label": "o meu irmão mais velho", "correct": true, "feedback": "¡Muy bien! Para la edad, *mais velho*; y para «menor», *mais novo*." },
+        { "id": "c", "label": "o meu irmão mais grande", "correct": false, "feedback": "Todavía no: *mais grande* no se dice (el comparativo de *grande* es *maior*), y además aquí hablamos de edad: *mais velho*." },
+        { "id": "d", "label": "o meu irmão mais novo", "correct": false, "feedback": "Todavía no: *mais novo* es «menor», más joven. El mayor es *mais velho*." }
+      ]
+    },
+    {
+      "id": "ptes-familia-mis-padres",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Traduce: **Mis padres son de Fortaleza.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "«Los padres» (padre y madre) es *os pais*.",
+        "«Son» es *são*. En Portugal se pone el artículo delante del posesivo; en Brasil, como prefieras."
+      ],
+      "solution": "**Os meus pais são de Fortaleza** (en Brasil también *Meus pais são de Fortaleza*). *Pais* = padres; en portugués, *padre* es un sacerdote. Y ojo con la tilde: *país* es «país».",
+      "answers": [
+        "Os meus pais são de Fortaleza",
+        "Meus pais são de Fortaleza"
+      ],
+      "feedback": [
+        { "match": "Os meus padres são de Fortaleza", "message": "Casi: en portugués, *padre* es el sacerdote, el cura. «Mis padres» se dice *os meus pais*." },
+        { "match": "Meus padres são de Fortaleza", "message": "Casi: en portugués, *padre* es el sacerdote, el cura. «Mis padres» se dice *meus pais* (o *os meus pais*)." },
+        { "match": "Os meus pais son de Fortaleza", "message": "Casi: «son» es *são*, con nasal: *Os meus pais são de Fortaleza*." },
+        { "match": "Mis pais são de Fortaleza", "message": "Casi: «mis» es *meus* (o *os meus*): *Os meus pais são de Fortaleza*." }
+      ]
+    },
+    {
+      "id": "ptes-familia-seu-brasil",
+      "type": "choice",
+      "prompt": "En São Paulo, una compañera de trabajo te dice: *O seu irmão é muito simpático.* ¿De quién es el hermano?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "¿A quién le está hablando la compañera?",
+        "En Brasil, *seu* va con *você*; para «de él» o «de ella» se usa *dele* o *dela*."
+      ],
+      "solution": "**Tuyo.** En Brasil, *seu/sua* funciona como «tu» (o «su», de usted) porque acompaña a *você*. Para hablar de otra persona, se dice *o irmão dele* (de él) o *o irmão dela* (de ella), y así no hay ambigüedad.",
+      "options": [
+        { "id": "a", "label": "Tuyo", "correct": true, "feedback": "¡Exacto! En Brasil, *seu* es el posesivo de *você*: «tu hermano»." },
+        { "id": "b", "label": "De ella, la compañera", "correct": false, "feedback": "Todavía no: si hablara de su propio hermano, diría *o meu irmão*." },
+        { "id": "c", "label": "De él, de otro compañero", "correct": false, "feedback": "Todavía no: para «de él», en Brasil se diría *o irmão dele*." },
+        { "id": "d", "label": "De ellos", "correct": false, "feedback": "Todavía no: «de ellos» sería *o irmão deles*." }
+      ]
+    },
+    {
+      "id": "ptes-familia-carro-dele",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Completa para decir que el coche (el carro) es **de él**: **Este é o carro ____.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Une la preposición *de* con el pronombre *ele*.",
+        "Va detrás del nombre, como en «el coche de él»."
+      ],
+      "solution": "**dele** → *Este é o carro dele* (Este es su coche, el de él). *De + ele = dele*, *de + ela = dela*, *de + eles = deles*. Va detrás del nombre y evita la ambigüedad de *seu*.",
+      "answers": ["dele"],
+      "feedback": [
+        { "match": "de ele", "message": "Casi: *de* y *ele* se unen siempre: *dele*." },
+        { "match": "dela", "message": "Todavía no: *dela* es «de ella». «De él» es *dele*." },
+        { "match": "seu", "message": "Casi: *seu* iría delante (*o seu carro*), y en Brasil se entendería como «tu coche». Detrás del nombre, «de él» es *dele*." },
+        { "match": "de él", "message": "Todavía no: eso es español. En portugués, *de* + *ele* = *dele*." }
+      ]
+    },
+    {
+      "id": "ptes-familia-tengo-hambre",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Traduce: **Tengo hambre.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La construcción más frecuente en Brasil es *estar com* + nombre.",
+        "«Hambre» es *fome*."
+      ],
+      "solution": "**Estou com fome** (también *Tenho fome*, correcto en los dos países y muy común en Portugal). Con *estar com* se dicen muchos estados: *estou com sede* (tengo sed), *com frio*, *com calor*, *com sono*, *com pressa*, *com medo*.",
+      "answers": [
+        "Estou com fome",
+        "Eu estou com fome",
+        "Tenho fome",
+        "Eu tenho fome"
+      ],
+      "feedback": [
+        { "match": "Estou fome", "message": "Casi: falta *com*: *Estou com fome*." },
+        { "match": "Sou com fome", "message": "Todavía no: el hambre es un estado pasajero, así que va con *estar*: *Estou com fome*." },
+        { "match": "Estou com hambre", "message": "Casi: «hambre» en portugués es *fome*: *Estou com fome*." },
+        { "match": "Tenho hambre", "message": "Casi: «hambre» en portugués es *fome*: *Tenho fome* o *Estou com fome*." }
+      ]
+    },
+    {
+      "id": "ptes-familia-comparar-correctas",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Marca **todas** las formas correctas de decir: **Ana es más alta que su hermano** (el hermano de Ana).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "El segundo término de la comparación va con *do que* o con *que*.",
+        "Delante de un nombre de persona, el artículo (*a Ana*) es lo normal en Portugal y en buena parte de Brasil; en otras regiones no se pone."
+      ],
+      "solution": "Son correctas **A Ana é mais alta do que o irmão**, **A Ana é mais alta que o irmão** y **Ana é mais alta do que o irmão dela**. *Mais… do que* y *mais… que* valen las dos. *De* no introduce el segundo término, y *como* sirve para la igualdad (*tão alta como*), no para «más que».",
+      "options": [
+        { "id": "a", "label": "A Ana é mais alta do que o irmão.", "correct": true, "feedback": "Correcta: *mais… do que*, la forma más frecuente." },
+        { "id": "b", "label": "A Ana é mais alta que o irmão.", "correct": true, "feedback": "Correcta: el *do* se puede omitir." },
+        { "id": "c", "label": "A Ana é mais alta de o irmão.", "correct": false, "feedback": "Todavía no: el segundo término va con *(do) que*, no con *de*." },
+        { "id": "d", "label": "Ana é mais alta do que o irmão dela.", "correct": true, "feedback": "Correcta: sin artículo ante el nombre, como en muchas regiones de Brasil, y con *dela* para dejar claro de quién es el hermano." },
+        { "id": "e", "label": "A Ana é mais alta como o irmão.", "correct": false, "feedback": "Todavía no: *como* se usa en la igualdad (*tão alta como*). Para «más que», *mais… (do) que*." }
+      ]
+    },
+    {
+      "id": "ptes-familia-maior",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Completa con una sola palabra (sin *mais*): **A casa da minha avó é ____ do que a nossa.** (La casa de mi abuela es más grande que la nuestra.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Como «mayor» en español, *grande* tiene un comparativo de una sola palabra.",
+        "Termina en *-or* y se escribe con *i*."
+      ],
+      "solution": "**maior** → *A casa da minha avó é maior do que a nossa.* *Grande → maior*, *bom → melhor*, *mau → pior*, *pequeno → menor* (o *mais pequeno* en Portugal). *Mais grande* no se dice.",
+      "answers": ["maior"],
+      "feedback": [
+        { "match": "mais grande", "message": "Todavía no: en portugués no se dice *mais grande*. El comparativo de *grande* es *maior*." },
+        { "match": "mayor", "message": "Casi: en portugués se escribe con *i*: *maior*." },
+        { "match": "grande", "message": "Casi: falta comparar. «Más grande» es una sola palabra: *maior*." }
+      ]
+    },
+    {
+      "id": "ptes-familia-portuguesa",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Completa con la nacionalidad en femenino: **O Miguel é português e a mulher dele também é ____.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Las nacionalidades en *-ês* hacen el femenino en *-esa*.",
+        "Al añadir la *-a*, la palabra ya no necesita acento."
+      ],
+      "solution": "**portuguesa**. Las nacionalidades en *-ês* hacen el femenino en *-esa* y pierden el circunflejo: *português → portuguesa*, *inglês → inglesa*, *francês → francesa*, *japonês → japonesa*.",
+      "answers": ["portuguesa"],
+      "feedback": [
+        { "match": "português", "message": "Casi: hablamos de una mujer, así que va en femenino: *portuguesa*." },
+        { "match": "portuguêsa", "message": "Casi: en femenino el acento desaparece: *portuguesa*." }
+      ]
+    },
+    {
+      "id": "ptes-familia-alema",
+      "type": "choice",
+      "prompt": "Completa: **O pai é alemão e a mãe também é ____.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Fíjate en la terminación *-ão*: en femenino pierde la *o*.",
+        "Pasa lo mismo que en *irmão → irmã*."
+      ],
+      "solution": "**alemã**. Muchas palabras en *-ão* hacen el femenino en *-ã*: *alemão → alemã*, *irmão → irmã*, *cidadão → cidadã*. Algunos adjetivos de carácter hacen *-ona*: *brincalhão → brincalhona*. El plural de *alemão* es *alemães*.",
+      "options": [
+        { "id": "a", "label": "alemã", "correct": true, "feedback": "¡Bien! *-ão* → *-ã*: *alemão, alemã*." },
+        { "id": "b", "label": "alemona", "correct": false, "feedback": "Todavía no: *-ona* es para adjetivos como *brincalhão → brincalhona* (bromista). Las nacionalidades en *-ão* hacen *-ã*." },
+        { "id": "c", "label": "alemana", "correct": false, "feedback": "Todavía no: esa es la palabra española. En portugués, *alemã*." },
+        { "id": "d", "label": "alemães", "correct": false, "feedback": "Todavía no: *alemães* es el plural masculino, «los alemanes»." }
+      ]
+    },
+    {
+      "id": "ptes-familia-ruiva",
+      "type": "choice",
+      "prompt": "Una amiga te cuenta: *A minha filha é ruiva.* ¿Cómo tiene el pelo su hija?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Se parece a una palabra española, pero no significa lo mismo.",
+        "«Rubio» se dice *loiro* o *louro*."
+      ],
+      "solution": "**Pelirrojo.** *Ruivo, ruiva* es el pelo de color rojizo. «Rubio» se dice *loiro* o *louro*; las dos formas son correctas en los dos países.",
+      "options": [
+        { "id": "a", "label": "Pelirrojo", "correct": true, "feedback": "¡Exacto! *Ruivo, ruiva* = pelirrojo, pelirroja." },
+        { "id": "b", "label": "Rubio", "correct": false, "feedback": "Todavía no: *ruivo* se parece a «rubio», pero es «pelirrojo». Rubio es *loiro* o *louro*." },
+        { "id": "c", "label": "Castaño", "correct": false, "feedback": "Todavía no: castaño es *castanho*." },
+        { "id": "d", "label": "Rizado", "correct": false, "feedback": "Todavía no: rizado es *cacheado* o *encaracolado*." }
+      ]
+    },
+    {
+      "id": "ptes-familia-minha-mae-pt",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "Escribe como se diría en Portugal: **Mi madre es muy simpática.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En Portugal, el posesivo va con artículo delante del nombre: *o meu*, *a minha*.",
+        "«Muy» es *muito*."
+      ],
+      "solution": "**A minha mãe é muito simpática.** En Portugal, el artículo delante del posesivo es lo normal. En Brasil también se dice así, y aún más *Minha mãe é muito simpática*, sin artículo.",
+      "answers": ["A minha mãe é muito simpática"],
+      "feedback": [
+        { "match": "Minha mãe é muito simpática", "message": "Casi: así se dice en Brasil. En Portugal se pone el artículo: *A minha mãe é muito simpática*." },
+        { "match": "A minha mãe é mui simpática", "message": "Casi: «muy» es *muito*: *A minha mãe é muito simpática*." },
+        { "match": "O minha mãe é muito simpática", "message": "Casi: el artículo concuerda con *mãe*, que es femenino: *A minha mãe*." },
+        { "match": "A meu mãe é muito simpática", "message": "Casi: el posesivo concuerda con *mãe*: *a minha mãe*." }
+      ]
+    },
+    {
+      "id": "ptes-familia-lindissima",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Di **«guapísima»** en una sola palabra con *-íssimo*: **A tua filha é ____!**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "El sufijo es *-íssimo, -íssima*, con dos eses.",
+        "Parte de *linda* o de *bonita*."
+      ],
+      "solution": "**lindíssima** (o *bonitíssima*). El superlativo en *-íssimo* funciona como en español, pero se escribe con **ss**: *caríssimo*, *altíssima*, *lindíssimo*. Y concuerda: *lindíssima*, porque hablamos de una hija.",
+      "answers": ["lindíssima", "bonitíssima"],
+      "feedback": [
+        { "match": "lindísima", "message": "Casi: en portugués el sufijo lleva dos eses: *lindíssima*." },
+        { "match": "bonitísima", "message": "Casi: en portugués el sufijo lleva dos eses: *bonitíssima*." },
+        { "match": "lindíssimo", "message": "Casi: hablamos de una hija, así que va en femenino: *lindíssima*." },
+        { "match": "muito linda", "message": "Casi: es correcto, pero aquí se pide una sola palabra con *-íssimo*: *lindíssima*." }
+      ]
+    },
+    {
+      "id": "ptes-familia-tao-quanto",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Marca **todas** las formas correctas de decir: **El hijo es tan alto como el padre.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Delante del adjetivo va *tão*, como «tan».",
+        "Para el segundo término hay dos palabras posibles, y las dos son correctas."
+      ],
+      "solution": "Son correctas **O filho é tão alto quanto o pai** y **O filho é tão alto como o pai**. *Tão… quanto* es muy frecuente en Brasil; *tão… como*, en Portugal (y también en Brasil). *Tão… que* expresa una consecuencia, no una igualdad.",
+      "options": [
+        { "id": "a", "label": "O filho é tão alto quanto o pai.", "correct": true, "feedback": "Correcta: *tão… quanto*, muy frecuente en Brasil." },
+        { "id": "b", "label": "O filho é tão alto como o pai.", "correct": true, "feedback": "Correcta: *tão… como*, muy frecuente en Portugal y también en Brasil." },
+        { "id": "c", "label": "O filho é tanto alto como o pai.", "correct": false, "feedback": "Todavía no: delante de un adjetivo va *tão*, no *tanto*." },
+        { "id": "d", "label": "O filho é tão alto que o pai.", "correct": false, "feedback": "Todavía no: *tão… que* introduce una consecuencia: *tão alto que não cabe no carro* (tan alto que no cabe en el coche)." }
+      ]
+    }
+  ]
+}
