@@ -5,8 +5,8 @@ import { BookOpen, Check, PenLine, RotateCcw, Sparkles, X } from "lucide-react";
 import { checkText } from "@lumenary/core/exercises";
 import { useI18n } from "@lumenary/core/i18n/client";
 import { Say } from "@lumenary/core/lesson/client";
-import { loadVocab, recordWrite } from "@/lib/vocab-progress";
-import { meaningKey, pickRound, readChoices, requeue, vocabKey, writeAnswers, type LevelWord, type Mode, type VocabLevelFile } from "@/lib/vocab-round";
+import { loadVocab, recordWord } from "@/lib/vocab-progress";
+import { meaningKey, pickRound, readChoices, readKey, requeue, vocabKey, writeAnswers, type LevelWord, type Mode, type VocabLevelFile } from "@/lib/vocab-round";
 
 export interface VocabLevelInfo {
   id: string;
@@ -310,7 +310,7 @@ function Round({
       setQueue(requeue(queue, at, word, again));
       setAgain(new Set(again).add(word));
     }
-    if (mode === "write") recordWrite(key, ok);
+    recordWord(mode === "write" ? key : readKey(course, word.w), ok, scope.level);
   };
   const next = () => {
     setAt(at + 1);
