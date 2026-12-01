@@ -1,0 +1,450 @@
+{
+  "lesson": "who-which-and-whose",
+  "exercises": [
+    {
+      "id": "den-rel-der-mann-der-dort-steht",
+      "type": "choice",
+      "prompt": "Complete: *Der Mann, ___ dort an der Haltestelle steht, ist mein Onkel.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Der Mann* is masculine singular. What is the pronoun's job in its own clause?",
+        "Who is standing there? The pronoun is the subject of *steht*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "der",
+          "correct": true,
+          "feedback": "Yes. Masculine, and the subject of *steht*: nominative *der*."
+        },
+        {
+          "id": "b",
+          "label": "den",
+          "correct": false,
+          "feedback": "Not yet: *den* would be an object. Here the pronoun is the one who stands: the subject, *der*."
+        },
+        {
+          "id": "c",
+          "label": "dem",
+          "correct": false,
+          "feedback": "Not yet: *dem* is dative. *Stehen* has a subject, not a dative object: *der*."
+        },
+        {
+          "id": "d",
+          "label": "was",
+          "correct": false,
+          "feedback": "Not yet: *was* follows *alles, nichts, etwas* and similar words, not a noun like *der Mann*."
+        }
+      ],
+      "solution": "Gender from the noun (*der Mann*, masculine), case from the job in the clause: the man is the one standing, so the pronoun is the subject, nominative: *Der Mann, **der** dort an der Haltestelle steht, ist mein Onkel.*"
+    },
+    {
+      "id": "den-rel-film-den-ich-gesehen-habe",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write the relative pronoun: *Das ist der Film, ___ ich gestern gesehen habe.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Der Film* is masculine. In the relative clause, who does the seeing?",
+        "*Ich* is the subject, so the pronoun is the object of *sehen*: which case?"
+      ],
+      "answers": [
+        "den"
+      ],
+      "feedback": [
+        {
+          "match": "der",
+          "message": "Almost: the gender is right, but *ich* is the subject of the clause. The film is what I saw, the object: accusative *den*."
+        },
+        {
+          "match": "das",
+          "message": "Not yet: *der Film* is masculine. As the object of *sehen*: *den*."
+        },
+        {
+          "match": "dem",
+          "message": "Not yet: *sehen* takes an accusative object: *den*."
+        }
+      ],
+      "solution": "*Der Film* is masculine; in its clause, *ich* is the subject and the film is the object of *gesehen*, so accusative: *Das ist der Film, **den** ich gestern gesehen habe.* English can drop the pronoun (*the film I saw*); German can't."
+    },
+    {
+      "id": "den-rel-nachbar-dem-ich-helfe",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write the relative pronoun: *Herr Keller ist der Nachbar, ___ ich manchmal im Garten helfe.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Der Nachbar* is masculine. Which case does *helfen* take?",
+        "*Helfen* is one of the dative verbs."
+      ],
+      "answers": [
+        "dem"
+      ],
+      "feedback": [
+        {
+          "match": "den",
+          "message": "Almost: *helfen* takes the dative, not the accusative: *dem*."
+        },
+        {
+          "match": "der",
+          "message": "Not yet: *der* would be the subject, but *ich* is the subject here. *Helfen* needs a dative: *dem*."
+        },
+        {
+          "match": "denen",
+          "message": "Not yet: *denen* is the dative plural. One neighbour: *dem*."
+        }
+      ],
+      "solution": "Masculine from *der Nachbar*; dative because the verb in the clause is *helfen* (*ich helfe ihm*): *der Nachbar, **dem** ich manchmal im Garten helfe*."
+    },
+    {
+      "id": "den-rel-kinder-mit-denen",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write the relative pronoun: *Die Kinder, mit ___ ich im Park spiele, sind sechs Jahre alt.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Die Kinder* is plural, and *mit* always takes the dative.",
+        "The dative plural relative pronoun is longer than the article."
+      ],
+      "answers": [
+        "denen"
+      ],
+      "feedback": [
+        {
+          "match": "den",
+          "message": "Almost: *den* is the article (*mit den Kindern*). The dative plural relative pronoun is *denen*."
+        },
+        {
+          "match": "die",
+          "message": "Not yet: after *mit* you need the dative. In the plural: *denen*."
+        },
+        {
+          "match": "dem",
+          "message": "Not yet: *dem* is singular. For *die Kinder*: *denen*."
+        }
+      ],
+      "solution": "Plural from *die Kinder*; dative because of *mit*. The dative plural is the one place where the relative pronoun differs from the article: *Die Kinder, mit **denen** ich im Park spiele, sind sechs Jahre alt.*"
+    },
+    {
+      "id": "den-rel-nachbarin-deren-sohn",
+      "type": "choice",
+      "prompt": "Complete: *Das ist die Nachbarin, ___ Sohn in Graz studiert.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This is \"whose\": the son belongs to the neighbour.",
+        "*Dessen* or *deren*? It depends on the owner, not on the son."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "deren",
+          "correct": true,
+          "feedback": "Yes. The owner, *die Nachbarin*, is feminine, so \"whose\" is *deren*."
+        },
+        {
+          "id": "b",
+          "label": "dessen",
+          "correct": false,
+          "feedback": "Not yet: *dessen* is for a masculine or neuter owner. *Die Nachbarin* is feminine: *deren*."
+        },
+        {
+          "id": "c",
+          "label": "die",
+          "correct": false,
+          "feedback": "Not yet: *die* would make the neighbour the subject of *studiert*. It is her son who studies: *deren Sohn*."
+        },
+        {
+          "id": "d",
+          "label": "ihr",
+          "correct": false,
+          "feedback": "Not yet: *ihr Sohn* would start a main clause. In a relative clause, \"whose\" is *deren*, and the verb goes to the end."
+        }
+      ],
+      "solution": "\"Whose\" is *dessen* or *deren*, chosen by the **owner**: *die Nachbarin* is feminine, so ***deren** Sohn*. That the son is masculine doesn't matter. The noun after *deren* takes no article."
+    },
+    {
+      "id": "den-rel-the-city-i-live-in",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **Linz is the city I live in.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "German never drops the relative pronoun, and the preposition goes first.",
+        "*Die Stadt* is feminine, and *in* + where? takes the dative."
+      ],
+      "answers": [
+        "Linz ist die Stadt, in der ich wohne",
+        "Linz ist die Stadt, in der ich lebe",
+        "Linz ist die Stadt, wo ich wohne",
+        "Linz ist die Stadt, wo ich lebe"
+      ],
+      "feedback": [
+        {
+          "match": "Linz ist die Stadt, ich wohne in",
+          "message": "Not yet: German never leaves the preposition at the end and never drops the pronoun: *die Stadt, in der ich wohne*."
+        },
+        {
+          "match": "Linz ist die Stadt, die ich wohne in",
+          "message": "Almost: the preposition comes first, and it makes the pronoun dative: *in der ich wohne*."
+        },
+        {
+          "match": "Linz ist die Stadt in der ich wohne",
+          "message": "Almost: a relative clause is always set off with a comma: *die Stadt, in der ich wohne*."
+        },
+        {
+          "match": "Linz ist die Stadt, in die ich wohne",
+          "message": "Almost: living somewhere answers *wo?*, so *in* takes the dative: *in der*."
+        },
+        {
+          "match": "Linz ist die Stadt, in der ich wohne in",
+          "message": "Almost: the preposition appears once, at the front: *in der ich wohne*."
+        }
+      ],
+      "solution": "The preposition moves to the front of the relative clause and decides the case: *wohnen in* answers *wo?*, so dative; *die Stadt* is feminine: *in der*. The verb goes to the end: *Linz ist die Stadt, **in der** ich wohne.* *Die Stadt, wo ich wohne* is also correct."
+    },
+    {
+      "id": "den-rel-alles-was-ich-weiss",
+      "type": "choice",
+      "prompt": "Complete: *Das ist alles, ___ ich über die Geschichte von Bern weiß.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "What does the relative clause refer to?",
+        "After *alles, nichts* and *etwas*, German uses a special relative pronoun."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "was",
+          "correct": true,
+          "feedback": "Yes. After *alles*, the relative pronoun is *was*."
+        },
+        {
+          "id": "b",
+          "label": "das",
+          "correct": false,
+          "feedback": "Not yet: *das* refers to a neuter noun (*das Buch, das …*). *Alles* is not a noun: use *was*."
+        },
+        {
+          "id": "c",
+          "label": "dass",
+          "correct": false,
+          "feedback": "Not yet: *dass* is the conjunction \"that\" (*Ich weiß, dass …*), not a relative pronoun."
+        }
+      ],
+      "solution": "*Alles, nichts, etwas, vieles* and *das* are followed by *was*: *Das ist alles, **was** ich über die Geschichte von Bern weiß.* So are superlatives used as nouns: *das Beste, was …*"
+    },
+    {
+      "id": "den-gen-my-fathers-car",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write with the genitive, as in writing: **my father's car**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The genitive comes after the noun: *das Auto* first.",
+        "*Mein Vater* in the genitive: the ein-word ends in *-es*, and the noun adds *-s*."
+      ],
+      "answers": [
+        "das Auto meines Vaters"
+      ],
+      "feedback": [
+        {
+          "match": "das Auto von meinem Vater",
+          "message": "That is perfect in speech. In writing, use the genitive: *das Auto meines Vaters*."
+        },
+        {
+          "match": "das Auto meines Vater",
+          "message": "Almost: a masculine noun adds *-s* in the genitive: *meines Vaters*."
+        },
+        {
+          "match": "meines Vaters Auto",
+          "message": "That order is old-fashioned or poetic. Today the genitive follows the noun: *das Auto meines Vaters*."
+        },
+        {
+          "match": "das Auto meinem Vater",
+          "message": "Not yet: *meinem* is dative. The genitive is *meines Vaters*."
+        },
+        {
+          "match": "meinem Vater sein Auto",
+          "message": "You will hear that in relaxed speech in many regions, but not in writing: *das Auto meines Vaters*."
+        }
+      ],
+      "solution": "The genitive follows the noun it describes, the opposite of English *'s*. *Mein Vater* becomes *meines Vaters* (*-es* on the possessive, *-s* on the noun): *das Auto **meines Vaters***. In speech: *das Auto von meinem Vater*."
+    },
+    {
+      "id": "den-gen-annas-buch",
+      "type": "choice",
+      "prompt": "Which is the standard spelling of **Anna's book**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "German names take the genitive *-s* directly.",
+        "The apostrophe is for names that already end in an *s* sound."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Annas Buch",
+          "correct": true,
+          "feedback": "Yes. A name takes *-s* with no apostrophe and goes before the noun."
+        },
+        {
+          "id": "b",
+          "label": "Anna's Buch",
+          "correct": false,
+          "feedback": "Not yet: you will see this on shop signs, but the standard spelling has no apostrophe: *Annas Buch*."
+        },
+        {
+          "id": "c",
+          "label": "Annas' Buch",
+          "correct": false,
+          "feedback": "Not yet: an apostrophe after the *s* is only for names that already end in an *s* sound, such as *Hans' Buch*."
+        },
+        {
+          "id": "d",
+          "label": "das Buch Anna",
+          "correct": false,
+          "feedback": "Not yet: the name needs the genitive *-s*: *Annas Buch* (or, in speech, *das Buch von Anna*)."
+        }
+      ],
+      "solution": "Names take the genitive *-s* directly and come before the noun: ***Annas** Buch*, *Peters Fahrrad*, *Österreichs Hauptstadt*. Only names that end in an *s* sound take an apostrophe instead: *Hans' Buch*."
+    },
+    {
+      "id": "den-gen-wegen-des-streiks",
+      "type": "choice",
+      "prompt": "You are writing a formal notice for a train company. Which is the right start? *___ fällt der Zug nach Basel heute aus.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Formal writing uses the genitive after *wegen*.",
+        "*Der Streik* is masculine: what are its genitive article and noun ending?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Wegen des Streiks",
+          "correct": true,
+          "feedback": "Yes. In formal writing *wegen* takes the genitive: *des Streiks*."
+        },
+        {
+          "id": "b",
+          "label": "Wegen dem Streik",
+          "correct": false,
+          "feedback": "Not yet: this is very common in speech, but a formal notice uses the genitive: *wegen des Streiks*."
+        },
+        {
+          "id": "c",
+          "label": "Wegen der Streik",
+          "correct": false,
+          "feedback": "Not yet: *der Streik* is masculine, and its genitive is *des Streiks*."
+        },
+        {
+          "id": "d",
+          "label": "Wegen des Streik",
+          "correct": false,
+          "feedback": "Almost: masculine nouns add *-s* in the genitive: *des Streiks*."
+        }
+      ],
+      "solution": "*Wegen* takes the genitive in writing: masculine *der Streik* → *des Streiks*. ***Wegen des Streiks** fällt der Zug nach Basel heute aus.* In conversation, *wegen dem Streik* is widespread, especially in the south."
+    },
+    {
+      "id": "den-gen-trotz-des-regens",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write the article, in written style: *Trotz ___ Regens machten wir eine Führung durch die Altstadt.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Trotz* takes the genitive in writing. *Der Regen* is masculine.",
+        "Look at the noun: *Regens* already has the genitive *-s*."
+      ],
+      "answers": [
+        "des"
+      ],
+      "feedback": [
+        {
+          "match": "dem",
+          "message": "Almost: *trotz dem Regen* is heard in speech, but then the noun has no *-s*. With *Regens*, the written genitive: *des*."
+        },
+        {
+          "match": "der",
+          "message": "Not yet: *der Regen* is masculine; its genitive article is *des*."
+        },
+        {
+          "match": "den",
+          "message": "Not yet: *den* is accusative. *Trotz* takes the genitive: *des*."
+        }
+      ],
+      "solution": "*Trotz* takes the genitive in writing, and *der Regen* is masculine: *des Regens*, with *-s* on the noun as well. *Trotz **des** Regens machten wir eine Führung durch die Altstadt.*"
+    },
+    {
+      "id": "den-rel-froschkoenig-todays-order",
+      "type": "text",
+      "lang": "de",
+      "prompt": "The Grimms wrote *ein König, dessen Töchter waren alle schön*. Rewrite the phrase with today's word order.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Dessen Töchter …* is a relative clause.",
+        "Where does the verb go in a relative clause today?"
+      ],
+      "answers": [
+        "ein König, dessen Töchter alle schön waren"
+      ],
+      "feedback": [
+        {
+          "match": "ein König, dessen Töchter waren alle schön",
+          "message": "That is the 1857 order. Today the verb goes to the end of the relative clause: *dessen Töchter alle schön waren*."
+        },
+        {
+          "match": "ein König, deren Töchter alle schön waren",
+          "message": "Almost: \"whose\" depends on the owner, *der König*, masculine: *dessen*."
+        },
+        {
+          "match": "ein König dessen Töchter alle schön waren",
+          "message": "Almost: put a comma before the relative clause: *ein König, dessen Töchter alle schön waren*."
+        }
+      ],
+      "solution": "In a relative clause the finite verb goes to the end: *ein König, dessen Töchter alle schön **waren***. In 1857 the verb could still stand second in such a clause. *Dessen* stays: the owner, *der König*, is masculine."
+    },
+    {
+      "id": "den-rel-wer-a-sagt",
+      "type": "choice",
+      "prompt": "What does the saying *Wer A sagt, muss auch B sagen* mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Wer* here has no noun before it: \"whoever\".",
+        "Think of the alphabet: after A comes B."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "If you start something, you have to see it through.",
+          "correct": true,
+          "feedback": "Yes. Whoever says A must also say B: once you've started, carry on."
+        },
+        {
+          "id": "b",
+          "label": "Whoever speaks first is right.",
+          "correct": false,
+          "feedback": "Not yet: the saying is about finishing what you begin, not about who is right."
+        },
+        {
+          "id": "c",
+          "label": "Learn the alphabet before you learn to read.",
+          "correct": false,
+          "feedback": "Not yet: the letters are a picture. A and B stand for a first step and the next one."
+        }
+      ],
+      "solution": "*Wer* with no noun before it means \"whoever\": *Wer A sagt, muss auch B sagen*, whoever says A must also say B. If you start something, you have to see it through. Notice the verb at the end of the *wer*-clause and the main verb right after the comma."
+    }
+  ]
+}
