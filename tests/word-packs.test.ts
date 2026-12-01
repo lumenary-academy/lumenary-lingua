@@ -19,6 +19,7 @@ describe("the apps", () => {
     expect(forApps("vocabulary/spanish/core/a1-001.json")).toBe(false);
     expect(forApps("vocabulary/spanish/core/c2-036.html")).toBe(false);
     expect(forApps("vocabulary/spanish/core")).toBe(false);
+    expect(forApps("vocabulary/spanish/names-places/places-001.json")).toBe(false);
     expect(forApps("vocabulary/packs.json")).toBe(true);
     expect(forApps("vocabulary/spanish/a1.json")).toBe(true);
     expect(forApps("en/spanish/vocabulary/index.html")).toBe(true);
@@ -33,9 +34,9 @@ describe("the pack list", () => {
   const manifest = packManifest();
   it("lists every shipped level of every course, with its set files, size and SHA-256", () => {
     const expected = courses.getCourses().flatMap((c) => shippedLevels(c.path).map((l) => `${c.path}/${l.id}`));
-    expect(manifest.packs.map((p) => p.id)).toEqual(expected);
+    expect(manifest.packs.map((p) => p.id).filter((id) => !/\/(places|names)$/.test(id))).toEqual(expected);
     expect(manifest.packs.length).toBeGreaterThan(0);
-    for (const p of manifest.packs) {
+    for (const p of manifest.packs.filter((x) => !/\/(places|names)$/.test(x.id))) {
       const level = shippedLevels(p.course).find((l) => l.id === p.level)!;
       expect(p.files.length, p.id).toBe(level.sets.length);
       expect(p.hash, p.id).toMatch(/^[0-9a-f]{64}$/);

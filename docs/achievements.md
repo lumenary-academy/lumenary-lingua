@@ -14,7 +14,7 @@ The engine, the list, the unlock notice and the switch come from [@lumenary/core
 
 - **Lessons opened**: a course's lesson page records `"<course>/<slug>"` (`spanish/sounds-and-greetings`) when it opens.
 - **Exercises solved**: each exercise, by id, with the lessons it was solved in. An exercise counts towards a lesson, level or course only where it was solved there.
-- **Words practised**: in the vocabulary practice, each word answered, under `vocab` in the same store (see the README's "Vocabulary practice"): in Write keyed `vocab:<course>/<word>`, in Read `vocab-read:<course>/<word>`, with right answers, tries, and `in`, the levels it was answered right in.
+- **Words practised**: in the vocabulary practice, each word answered, under `vocab` in the same store (see the README's "Vocabulary practice"): in Write keyed `vocab:<course>/<word>`, in Read `vocab-read:<course>/<word>`, with right answers, tries, and `in`, the levels it was answered right in. Names and places are kept in the same map under `place:` and `name:` (`vocab:<course>/place:Alemania`) and count for no achievement.
 
 ### How the words are counted
 

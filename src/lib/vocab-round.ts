@@ -22,6 +22,8 @@ export interface LevelWord {
   s: string[];
   /** Other ways Write accepts it: its own widened forms and every word of the course with the same meaning. */
   a?: string[];
+  /** The word as its progress record names it, when that is not `w`: a place or a person's name, "place:Alemania". */
+  k?: string;
 }
 
 export interface VocabLevelFile {
@@ -50,6 +52,12 @@ export const vocabKey = (course: string, word: string) => `${VOCAB_PREFIX}${cour
  */
 export const READ_PREFIX = "vocab-read:";
 export const readKey = (course: string, word: string) => `${READ_PREFIX}${course}/${word.normalize("NFC")}`;
+
+/**
+ * Names and places are kept under their own prefix in the same keys (`vocab:<course>/place:Alemania`,
+ * `vocab-read:<course>/name:José`), so they never collide with a word, and count for no achievement.
+ */
+export const NAME_PLACE = /^(place|name):/;
 
 /** A record's course and word, from its key (`vocab:` or `vocab-read:`); null for any other key. */
 export function parseVocabKey(key: string): { mode: Mode; course: string; word: string } | null {
@@ -122,7 +130,7 @@ export function shuffle<T>(xs: readonly T[], random: () => number): T[] {
 export function pickRound(pool: readonly LevelWord[], opts: { mode: Mode; course: string; size?: number; missed?: ReadonlySet<string>; records?: VocabRecords; random?: () => number }): LevelWord[] {
   const { mode, course, size = ROUND_SIZE, missed = new Set(), records = {}, random = Math.random } = opts;
   const rank = (w: LevelWord) => {
-    const key = vocabKey(course, w.w);
+    const key = vocabKey(course, w.k ?? w.w);
     const rec = records[key];
     if (missed.has(key) || rec?.missed) return 0;
     if (!rec || rec.right === 0) return 1;

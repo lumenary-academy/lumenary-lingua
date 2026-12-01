@@ -13,7 +13,7 @@ import {
   type Tally,
 } from "@lumenary/core/achievements/engine";
 import type { StoreWithVocab } from "@/lib/vocab-progress";
-import { parseVocabKey, type Mode } from "@/lib/vocab-round";
+import { NAME_PLACE, parseVocabKey, type Mode } from "@/lib/vocab-round";
 
 /**
  * Lumenary Lingua's achievements: small milestones read from the learner's own progress, which is
@@ -44,7 +44,7 @@ function answeredRight(p: StoreWithVocab, mode: Mode) {
   const out: { course: string; levels: string[] }[] = [];
   for (const [key, rec] of Object.entries(p.vocab ?? {})) {
     const parsed = parseVocabKey(key);
-    if (parsed?.mode === mode && rec && rec.right > 0) out.push({ course: parsed.course, levels: rec.in ?? [] });
+    if (parsed?.mode === mode && rec && rec.right > 0 && !NAME_PLACE.test(parsed.word)) out.push({ course: parsed.course, levels: rec.in ?? [] });
   }
   return out;
 }
@@ -81,7 +81,7 @@ export const vocabCourses = (n: number) =>
     const courses = new Set<string>();
     for (const [key, rec] of Object.entries(p.vocab ?? {})) {
       const parsed = parseVocabKey(key);
-      if (parsed && rec && rec.tries > 0) courses.add(parsed.course);
+      if (parsed && rec && rec.tries > 0 && !NAME_PLACE.test(parsed.word)) courses.add(parsed.course);
     }
     return tally(courses.size, n);
   });

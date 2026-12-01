@@ -30,7 +30,7 @@ jobs:
 
       # The core-word lists (content/core-words/) against scripts/core-words.py's rules; no download, no wordfreq.
       - name: Core words
-        run: python3 scripts/core-words.py --check
+        run: python3 scripts/core-words.py --check && python3 scripts/names-places.py --check
 
       - name: Tests
         run: npm test

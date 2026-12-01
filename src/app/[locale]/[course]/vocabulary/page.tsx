@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import { LOCALE_META, languageName, type Locale } from "@lumenary/core/i18n";
 import { PageHeader } from "@lumenary/core/ui";
 import { VocabListsOpen } from "@/components/VocabListsOpen";
-import { VocabPractice, type CoreInfo, type VocabLessonInfo } from "@/components/VocabPractice";
+import { VocabPractice, type CoreInfo, type NamesPlacesInfo, type VocabLessonInfo } from "@/components/VocabPractice";
+import { NP_LISTS, npIndex, npSetName } from "@/lib/names-places";
 import { coreIndex, formatters, setName, shippedLevels, type CoreLevel } from "@/lib/core-words";
 import { courses, href, i18n } from "@/lib/site";
 import { courseVocab, lessonCount } from "@/lib/vocab";
@@ -78,7 +79,7 @@ function WordTable({ words, locale, labels }: { words: LevelWord[]; locale: Loca
  * A level's sets of core words as a plain table, each linking to its word list (a plain HTML page): the
  * core words without JavaScript. Folded away once the page runs, like the lesson words' lists.
  */
-function SetTable({ course, level, labels }: { course: string; level: CoreLevel; labels: { sets: string; set: string; words: string; list: string } }) {
+function SetTable({ level, link, labels }: { level: Pick<CoreLevel, "sets">; link: (n: number) => string; labels: { sets: string; set: string; words: string; list: string } }) {
   return (
     <details data-vocab-list open className="mt-5">
       <summary className="cursor-pointer text-sm font-semibold text-ink-2 hover:text-ink">
@@ -101,7 +102,7 @@ function SetTable({ course, level, labels }: { course: string; level: CoreLevel;
                   {s.first} … {s.last}
                 </td>
                 <td>
-                  <a className="link" href={`/vocabulary/${course}/core/${setName(level.id, s.n)}.html`}>
+                  <a className="link" href={link(s.n)}>
                     {labels.list}
                   </a>
                 </td>
@@ -134,6 +135,13 @@ export default async function VocabularyPage({ params }: Params) {
   const { num, pct } = formatters(locale);
   const short = (id: string) => c.course.levels.find((l) => l.id === id)?.short ?? id.toUpperCase();
   const missing = index?.levels.filter((l) => !l.shipped).map((l) => short(l.id)) ?? [];
+  const npi = npIndex(c.path);
+  const setLabels = { sets: t("vocab.core.sets"), set: t("vocab.core.set"), words: t("vocab.core.range"), list: t("vocab.core.list") };
+  const np: NamesPlacesInfo = {
+    lists: NP_LISTS.filter((id) => npi?.lists[id]?.count).map((id) => ({ id, title: t(`vocab.np.${id}`), note: t(`vocab.np.${id}Note`, { language: learnName }), count: npi!.lists[id].count, sets: npi!.lists[id].sets })),
+    ...(npi?.coverage ? { coverage: t("vocab.np.coverage", { core: pct(npi.coverage.core), with: pct(npi.coverage.withNamesPlaces) }) } : {}),
+    tables: Object.fromEntries(NP_LISTS.filter((id) => npi?.lists[id]?.count).map((id) => [id, <SetTable key={id} level={npi!.lists[id]} link={(n) => `/vocabulary/${c.path}/names-places/${npSetName(id, n)}.html`} labels={setLabels} />])),
+  };
   const core: CoreInfo = {
     levels: shipped.map((l) => ({
       id: l.id,
@@ -145,7 +153,7 @@ export default async function VocabularyPage({ params }: Params) {
     })),
     ...(index && shipped.some((l) => l.id === "c2") ? { c2: t("vocab.core.c2", { n: num(index.c2.words), pct: pct(index.c2.coverage) }) } : {}),
     ...(missing.length && shipped.length ? { notShipped: t("vocab.core.notShipped", { levels: missing.join(", ") }) } : {}),
-    tables: Object.fromEntries(shipped.map((l) => [l.id, <SetTable key={l.id} course={c.path} level={l} labels={{ sets: t("vocab.core.sets"), set: t("vocab.core.set"), words: t("vocab.core.range"), list: t("vocab.core.list") }} />])),
+    tables: Object.fromEntries(shipped.map((l) => [l.id, <SetTable key={l.id} level={l} link={(n) => `/vocabulary/${c.path}/core/${setName(l.id, n)}.html`} labels={{ sets: t("vocab.core.sets"), set: t("vocab.core.set"), words: t("vocab.core.range"), list: t("vocab.core.list") }} />])),
   };
   return (
     <i18n.Messages locale={locale} ns={["vocab", "lingua.say", "exercise", "common"]}>
@@ -168,6 +176,7 @@ export default async function VocabularyPage({ params }: Params) {
             lessons={lessons}
             tables={Object.fromEntries(levels.map((l) => [l.id, <WordTable key={l.id} words={l.words} locale={locale} labels={labels} />]))}
             core={core}
+            np={np}
           />
         </div>
       </div>

@@ -6,6 +6,7 @@ import { LOCALE_META, type Locale } from "@lumenary/core/i18n";
 import { acceptedForms, answerKey, meaningKey, type VocabEntry } from "../../scripts/vocab-answers.mjs";
 import { courses } from "@/lib/site";
 import type { LevelWord } from "@/lib/vocab-round";
+import { NP_LISTS, npIndex, npSetFile, npSetPath } from "@/lib/names-places";
 import { PACKS_ORIGIN, type Pack, type PackManifest } from "@/lib/word-packs";
 
 /**
@@ -175,6 +176,14 @@ export function packManifest(): PackManifest {
       const bodies = l.sets.map((s) => JSON.stringify(coreSetFile(c.path, l.id, s.n)));
       const all = bodies.join("");
       packs.push({ id: `${c.path}/${l.id}`, course: c.path, level: l.id, files, bytes: Buffer.byteLength(all, "utf8"), hash: createHash("sha256").update(all, "utf8").digest("hex") });
+    }
+  // names and places: one pack per list (places, people's names) of each course
+  for (const c of courses.getCourses())
+    for (const list of NP_LISTS) {
+      const sets = npIndex(c.path)?.lists[list]?.sets ?? [];
+      if (!sets.length) continue;
+      const all = sets.map((s) => JSON.stringify(npSetFile(c.path, list, s.n))).join("");
+      packs.push({ id: `${c.path}/${list}`, course: c.path, level: list, files: sets.map((s) => npSetPath(c.path, list, s.n)), bytes: Buffer.byteLength(all, "utf8"), hash: createHash("sha256").update(all, "utf8").digest("hex") });
     }
   return { version: 1, origin: PACKS_ORIGIN, packs };
 }
