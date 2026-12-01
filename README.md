@@ -38,12 +38,16 @@ src/app/(root)/                   / : picks a language (remembered choice, brows
 src/app/[locale]/page.tsx         /<locale>/ : the front page, in every locale: what Lingua is, its courses, language pairs, the academy, tutors and classes, the owner's other projects
 src/app/[locale]/[course]/        /<locale>/<course>/ and …/<slug>/ : a course and its lessons, only in the course's teaching locale
 src/app/[locale]/about/           /<locale>/about/
+src/app/[locale]/progress/        /<locale>/progress/ : the learner's optional, private progress and achievements
+src/app/achievements.json/        /achievements.json : the courses as achievements need them (levels, lessons, exercises)
 src/app/[locale]/not-found.tsx    the not-found message in the reader's language
 src/app/global-not-found.tsx      404.html, for any address that matches no page
 src/app/sitemap.ts                /sitemap.xml, on https://lingua.lumenary.academy
 src/lib/site.ts                   the site put together from @lumenary/core: strings, course loader, routing, course pages
 src/lib/links.ts                  links to the rest of Lumenary Academy and to this repository
 src/lib/pairs.ts                  the planned language pairs
+src/lib/achievements.ts           the achievements (docs/achievements.md)
+src/components/Achievements.tsx   the progress page's contents and the unlock notice
 src/i18n/messages/<locale>.json   Lingua's own interface strings, in en, es, ar, hi, sw, zh-Hans
 tests/                            vitest suites
 ```
@@ -54,6 +58,10 @@ The front page ends with one plain section, "Tutors & classes" (`lingua.tutors.*
 
 **Promotion: the owner's rule of 22 November 2026.** On 19 November 2026 the owner ruled that the site carry no promotion beyond "Tutors & classes". On 22 November 2026 he reversed that: the site may link his other businesses, and must be blunt about it. So right after "Tutors & classes" the front page has one more plain section, "From the same owner" (`#same-owner`, `lingua.sameOwner.*`). Its disclosure says that Lumenary Academy's owner also runs these businesses, that some of them charge money, and that they are listed because they are his, not because anyone judged them the best of their kind. Then each project has one honest line and one link (`OWNER_PROJECTS` in `src/lib/links.ts`): Lumenary Prep (paid: $50 a course, the price in Prep's own catalogue), Peace Cat Games (free browser games) and Gideon Tax (paid IRS e-filing software). Gideon Tasks is not repeated there. The footer's Lingua column links the section once on every page ("Our other projects"). That is all of it: no pop-ups, no "best", and never inside a lesson, an exercise or a course page, which neither link nor name any of these projects. `tests/same-owner.test.ts` checks this.
 
+## Progress and achievements
+
+Progress tracking is optional and off by default. A learner who switches it on at "My progress" (`/<locale>/progress/`) has the lessons they open and the exercises they solve remembered in their own browser, and nowhere else: no account, nothing sent anywhere. The same page lets them download, import or delete it, and switching it off deletes it. With it come achievements: small milestones such as a first lesson, a hundred answers, or every exercise of level A1. They reward learning only: nothing commercial, no streaks, no rankings, no deadlines. When one is unlocked, a small notice says so politely and stays until dismissed. [docs/achievements.md](docs/achievements.md) lists them; the engine and the components are @lumenary/core's (`@lumenary/core/achievements`).
+
 ## How it uses @lumenary/core
 
 Nearly all the code is shared with the other Lumenary sites through [@lumenary/core](https://github.com/lumenary-academy/lumenary-core):
@@ -62,6 +70,7 @@ Nearly all the code is shared with the other Lumenary sites through [@lumenary/c
 - **Languages**: the six locales and the shared interface strings from `/i18n`; `src/lib/site.ts` lays Lingua's own strings over them with `createI18n`.
 - **Courses**: `createCourseLoader` reads `content/lingua`; `CourseOverview` and `CourseLessonPage` render a course and its lessons with the shared lesson components, `<Say>` and the exercise engine (`cats: false`: Lingua has no cat guides).
 - **Routing**: `createRouting` maps each course to its teaching locale; the layout passes the same description to the header's language menu.
+- **Progress and achievements**: `ProgressSettings`, `AchievementList` and `AchievementNotice` from `/achievements`, with Lingua's own list (`src/lib/achievements.ts`) and catalogue (`achievementCatalogue` from `/achievements/catalogue`). The course pages record lessons opened and exercises solved.
 
 `next.config.ts` lists the core in `transpilePackages` (it ships TypeScript) and, while it is linked from `../lumenary-core`, lets Turbopack read it (`turbopackAdditionalRoots`). `src/app/globals.css` imports Tailwind and the core's stylesheet and points Tailwind's `@source` at the core.
 
@@ -97,7 +106,8 @@ Every non-English interface string is an unreviewed machine draft. Most come fro
 - `lingua.notFound.title`, `lingua.notFound.text`, `lingua.notFound.home`
 - `lingua.tutors.title`, `lingua.tutors.text`, `lingua.tutors.owner`, `lingua.tutors.link` ("Gideon Tasks", "Gideon Solutions, LLC" and "Lumenary Academy" stay untranslated)
 - `lingua.sameOwner.title`, `lingua.sameOwner.disclosure`, `lingua.sameOwner.prep`, `lingua.sameOwner.games`, `lingua.sameOwner.tax`, `lingua.sameOwner.footer` ("Lumenary Academy" stays untranslated, and so do the project names, which are not in the catalogues: "Lumenary Prep", "Peace Cat Games", "Gideon Tax"; keep Prep's price, "$50", as it is)
-- in @lumenary/core: `footer.openSource`, `footer.sourceCode`, `footer.codeLicence`, `footer.contentLicence`
+- `nav.progress`, `nav.short.progress`, `achievements.titles.*`, `achievements.descriptions.*` (added on 1 December 2026, with the achievements)
+- in @lumenary/core: `footer.openSource`, `footer.sourceCode`, `footer.codeLicence`, `footer.contentLicence`; `achievements.*` (added in 0.2.0); `progress.*` (copied in 0.2.0 from Lumenary Scientia's own unreviewed drafts)
 
 Language names (Spanish, inglés, 西班牙语…) are not translated by hand: they come from the Unicode CLDR data built into Node.js (`Intl.DisplayNames`) when the site is built. The 404 page and the language-picking root page are in English, because they cannot know the reader's language; they link every locale's front page by its own name.
 

@@ -27,7 +27,7 @@ export const i18n = createI18n({
 export const courses = createCourseLoader({ root: path.join(process.cwd(), "content/lingua") });
 
 /** Paths that are pages of the site itself, so no course may take them as its id. */
-export const RESERVED_PATHS = ["about"];
+export const RESERVED_PATHS = ["about", "progress", "achievements.json"];
 
 /**
  * Each course's pages exist only in the locale it is taught in, so links from other locales point

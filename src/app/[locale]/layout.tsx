@@ -9,6 +9,7 @@ import { fontVariables } from "@lumenary/core/fonts";
 import { SiteFooter, SiteHeader, initScript, type NavItem } from "@lumenary/core/site";
 import { courses, href, i18n, routingConfig } from "@/lib/site";
 import { ACADEMY_URL, CODE_LICENCE_URL, CONTENT_LICENCE_URL, PREP_URL, SCIENTIA_URL, SITE_URL, SOURCE_URL } from "@/lib/links";
+import { LinguaAchievementNotice } from "@/components/Achievements";
 
 export const dynamicParams = false;
 
@@ -37,6 +38,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   const nav: NavItem[] = [
     { key: "courses", path: "", exact: true, also: all.map((c) => c.path) },
     { key: "about", path: "about" },
+    { key: "progress", path: "progress" },
   ];
   return (
     <html lang={locale} dir={LOCALE_META[locale].dir} className={fontVariables} suppressHydrationWarning>
@@ -44,7 +46,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
         <script dangerouslySetInnerHTML={{ __html: initScript }} />
       </head>
       <body className="min-h-screen">
-        <I18nProvider locale={locale} messages={pickMessages(messages, [...CORE_NAMESPACES, "lingua.notFound"])}>
+        <I18nProvider locale={locale} messages={pickMessages(messages, [...CORE_NAMESPACES, "lingua.notFound", "achievements.notice", "achievements.titles"])}>
           <a href="#main" className="sr-only z-50 rounded-full bg-ink px-4 py-2 text-paper focus:not-sr-only focus:fixed focus:start-4 focus:top-3">
             {t("nav.skip")}
           </a>
@@ -85,6 +87,8 @@ export default async function LocaleLayout({ children, params }: { children: Rea
             license={t("footer.license")}
             note={t("footer.noEndorsement")}
           />
+          {/* Unlocked achievements, announced politely; only while the learner has switched progress on. */}
+          <LinguaAchievementNotice href={href(locale, "progress")} />
         </I18nProvider>
       </body>
     </html>
