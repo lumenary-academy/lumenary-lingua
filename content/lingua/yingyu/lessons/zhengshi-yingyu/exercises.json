@@ -1,0 +1,396 @@
+{
+  "lesson": "zhengshi-yingyu",
+  "exercises": [
+    {
+      "id": "opening-professor",
+      "type": "choice",
+      "prompt": "你要给一位不认识的教授写第一封邮件，询问能否旁听她的课。哪一句最适合作为邮件正文的第一句？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "第一句直接说明来意。",
+        "正式，但不要过分谦卑或催促。"
+      ],
+      "solution": "**I am writing to ask whether I could attend your lectures as a guest.** 英语邮件开门见山，第一句就说明来意。*Sorry to disturb you…* 一上来先道歉，显得没有自信；*I want to attend your class* 对不认识的教授太直接；*Hey!* 太随意。",
+      "options": [
+        {
+          "id": "a",
+          "label": "I am writing to ask whether I could attend your lectures as a guest.",
+          "correct": true,
+          "feedback": "对！正式、清楚，第一句就说明了来意。"
+        },
+        {
+          "id": "b",
+          "label": "I am very sorry to disturb you, I am very sorry.",
+          "correct": false,
+          "feedback": "还差一点：一开头就反复道歉，读者还不知道你要做什么。先说明来意。"
+        },
+        {
+          "id": "c",
+          "label": "I want to attend your class.",
+          "correct": false,
+          "feedback": "还差一点：对不认识的教授，*I want…* 太直接了，像在提要求。用 *I am writing to ask whether I could…*"
+        },
+        {
+          "id": "d",
+          "label": "Hey! Can I come to your class?",
+          "correct": false,
+          "feedback": "还差一点：这对朋友很自然，对不认识的教授就太随意了。"
+        }
+      ]
+    },
+    {
+      "id": "polite-request",
+      "type": "text",
+      "lang": "en",
+      "prompt": "把这句命令改成客气的请求，用 *Could you* 开头：*Send me the report.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "用问句代替命令。",
+        "*Could you* + 动词原形……？"
+      ],
+      "solution": "**Could you send me the report?** 也可以加 *please*：*Could you please send me the report?* 或 *Could you send me the report, please?* 用问句代替命令，是英语最常用的礼貌办法。",
+      "answers": [
+        "Could you send me the report",
+        "Could you please send me the report",
+        "Could you send me the report, please",
+        "Could you send the report to me",
+        "Could you please send the report to me",
+        "Could you possibly send me the report",
+        "Could you send me the report please"
+      ],
+      "feedback": [
+        {
+          "match": "Could you sending me the report",
+          "message": "差不多了：*Could you* 后面接动词原形：*send*。"
+        },
+        {
+          "match": "Could you to send me the report",
+          "message": "差不多了：情态动词后面不加 *to*：*Could you send…*"
+        }
+      ]
+    },
+    {
+      "id": "teacher-li",
+      "type": "choice",
+      "prompt": "你在英国读大学，想给你的导师李老师写邮件。她是大学的教授。称呼怎么写？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "英语一般不用职务称呼人。",
+        "大学老师可以用 *Professor* 或 *Dr*。"
+      ],
+      "solution": "**Dear Professor Li,** 英语不用“老师”“经理”这样的职务称呼人，*Teacher Li* 不是英语的习惯说法。大学老师称 *Professor Li* 或 *Dr Li*；中小学老师称 *Ms Li* 或 *Mr Li*。",
+      "options": [
+        {
+          "id": "a",
+          "label": "Dear Teacher Li,",
+          "correct": false,
+          "feedback": "还差一点：*Teacher Li* 是“李老师”的直译，英语不这样称呼。用 *Professor Li* 或 *Dr Li*。"
+        },
+        {
+          "id": "b",
+          "label": "Dear Professor Li,",
+          "correct": true,
+          "feedback": "对！大学老师称 *Professor* 或 *Dr*。"
+        },
+        {
+          "id": "c",
+          "label": "Dear Li,",
+          "correct": false,
+          "feedback": "还差一点：只写姓不带头衔，在英语里显得生硬甚至不礼貌。加上 *Professor* 或 *Dr*。"
+        },
+        {
+          "id": "d",
+          "label": "Respected Madam Li,",
+          "correct": false,
+          "feedback": "还差一点：这是“尊敬的”的直译。英国、美国等地的邮件一律用 *Dear*。"
+        }
+      ]
+    },
+    {
+      "id": "formal-buy",
+      "type": "text",
+      "lang": "en",
+      "prompt": "给出 *buy* 的正式说法，完成句子：*Tickets may be ______ online.*（门票可在网上购买。）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "以 *p* 开头，来自法语。",
+        "这里要用过去分词，因为是被动语态 *may be …*。"
+      ],
+      "solution": "**purchased** → *Tickets may be purchased online.* *purchase* 是 *buy* 的正式说法，常见于通知、条款和商务信函。日常说 *You can buy tickets online* 就好。",
+      "answers": [
+        "purchased",
+        "Tickets may be purchased online"
+      ],
+      "feedback": [
+        {
+          "match": "purchase",
+          "message": "差不多了：*may be* 后面是被动语态，要用过去分词：*purchased*。"
+        },
+        {
+          "match": "bought",
+          "message": "差不多了：*bought* 语法正确，但这里要的是 *buy* 的正式说法：*purchased*。"
+        }
+      ]
+    },
+    {
+      "id": "sincerely-faithfully",
+      "type": "choice",
+      "prompt": "按照英国的传统书信格式，称呼写的是 *Dear Sir or Madam*，落款应该用什么？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "英国传统里，落款要和称呼配对。",
+        "不知道对方姓名时用的落款，和知道姓名时不同。"
+      ],
+      "solution": "**Yours faithfully,** 英国传统：称呼写了姓名（*Dear Ms Chen*）配 *Yours sincerely*，称呼是 *Dear Sir or Madam* 配 *Yours faithfully*。美国英语一般用 *Sincerely*。现在大多数工作邮件用 *Kind regards* 也完全可以。",
+      "options": [
+        {
+          "id": "a",
+          "label": "Yours faithfully,",
+          "correct": true,
+          "feedback": "对！*Dear Sir or Madam* 配 *Yours faithfully*。"
+        },
+        {
+          "id": "b",
+          "label": "Yours sincerely,",
+          "correct": false,
+          "feedback": "还差一点：英国传统里 *Yours sincerely* 配写了姓名的称呼，如 *Dear Ms Chen*。"
+        },
+        {
+          "id": "c",
+          "label": "Love,",
+          "correct": false,
+          "feedback": "还差一点：*Love* 只用于家人和亲密的朋友。"
+        },
+        {
+          "id": "d",
+          "label": "Waiting for your reply,",
+          "correct": false,
+          "feedback": "还差一点：这是“等待您的回复”的直译，不是落款，语气还像在催促。"
+        }
+      ]
+    },
+    {
+      "id": "look-forward-hearing",
+      "type": "text",
+      "lang": "en",
+      "prompt": "用 *hear* 的正确形式填空，完成邮件的结尾：*I look forward to ______ from you.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*look forward to* 里的 *to* 是介词。",
+        "介词后面用 *-ing*。"
+      ],
+      "solution": "**hearing** → *I look forward to hearing from you.* 这是正式邮件最常用的结尾之一。*to* 是介词，所以用 *hearing*。比 *I'm looking forward to…* 稍微正式一点。",
+      "answers": [
+        "hearing",
+        "I look forward to hearing from you"
+      ],
+      "feedback": [
+        {
+          "match": "hear",
+          "message": "还差一点：*look forward to* 的 *to* 是介词，后面用 *-ing*：*hearing*。"
+        },
+        {
+          "match": "heard",
+          "message": "还差一点：介词 *to* 后面用 *-ing*：*hearing*。"
+        }
+      ]
+    },
+    {
+      "id": "kindly-effect",
+      "type": "choice",
+      "prompt": "你给一位美国客户写邮件：*Please kindly reply by Friday.* 对方可能有什么感觉？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*kindly* 用在祈使句里，在英美英语中有特别的语气。",
+        "想想“请务必于周五前回复”的口吻。"
+      ],
+      "solution": "**可能觉得有点居高临下或不耐烦。** 在英美英语里，祈使句里的 *kindly* 常带着命令甚至责备的口吻。更好的说法是 *Could you reply by Friday?* 或 *I'd be grateful if you could reply by Friday.* 在印度英语和一些西非英语里，*kindly* 是普通的客气词，那是当地的用法。",
+      "options": [
+        {
+          "id": "a",
+          "label": "可能觉得有点居高临下或不耐烦",
+          "correct": true,
+          "feedback": "对！英美英语里祈使句的 *kindly* 常带命令口吻。"
+        },
+        {
+          "id": "b",
+          "label": "一定觉得特别客气、温暖",
+          "correct": false,
+          "feedback": "还差一点：*kindly* 看起来很客气，但在英美英语的祈使句里常显得居高临下。"
+        },
+        {
+          "id": "c",
+          "label": "看不懂这句话",
+          "correct": false,
+          "feedback": "还差一点：对方完全看得懂，问题在于语气。"
+        }
+      ]
+    },
+    {
+      "id": "im-afraid",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填一个词，客气地拒绝邀请：*Thank you for the invitation. I'm ______ I won't be able to attend.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "这个词在这里不是“害怕”的意思。",
+        "*I'm a…* = 恐怕，很遗憾。"
+      ],
+      "solution": "**afraid** → *I'm afraid I won't be able to attend.* *I'm afraid* 在这里是“恐怕、很遗憾”，用来缓和坏消息或拒绝，和“害怕”无关。填 *sorry* 也对：*I'm sorry I won't be able to attend.* 类似的说法还有 *Unfortunately, …* 和 *I'd love to, but…*",
+      "answers": [
+        "afraid",
+        "I'm afraid I won't be able to attend",
+        "I am afraid I won't be able to attend",
+        "I'm afraid I will not be able to attend",
+        "sorry",
+        "I'm sorry I won't be able to attend"
+      ],
+      "feedback": [
+        {
+          "match": "fear",
+          "message": "差不多了：词组是 *I'm afraid*，不是 *I'm fear*。"
+        }
+      ]
+    },
+    {
+      "id": "polite-intonation",
+      "type": "choice",
+      "prompt": "同事问你：*Can you help me with this report?* 你愿意帮忙。哪种回答听起来最友好？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "英语没有“吧”“啊”这样的语气词，友好要靠词语和语调。",
+        "很短的回答，配上下降的语调，可能显得冷淡。"
+      ],
+      "solution": "**Sure, no problem!（语调有起伏）** 只说一个 *Yes.*、语调一沉，在英语里容易显得冷淡。多加几个词、让音高有起伏，听起来就热情多了。*Yes, I can.* 语法正确，但更像在回答能力问题，而不是答应帮忙。",
+      "options": [
+        {
+          "id": "a",
+          "label": "Yes.（短促，语调一路往下沉）",
+          "correct": false,
+          "feedback": "还差一点：意思对，但又短又沉的 *Yes.* 在英语里可能显得不情愿。"
+        },
+        {
+          "id": "b",
+          "label": "Sure, no problem!（语调有起伏）",
+          "correct": true,
+          "feedback": "对！多几个词，语调有起伏，听起来很乐意帮忙。"
+        },
+        {
+          "id": "c",
+          "label": "Yes, I can.（平平地读）",
+          "correct": false,
+          "feedback": "还差一点：这像在回答“你有没有能力”，而且平平的语调不够热情。"
+        }
+      ]
+    },
+    {
+      "id": "find-attached",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填一个词：*Please find ______ my CV and a cover letter.*（随信附上我的简历和求职信。）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "附件的“附”。",
+        "以 *att-* 开头的过去分词。"
+      ],
+      "solution": "**attached** → *Please find attached my CV and a cover letter.* 这是正式邮件里说附件的固定说法。更随意的说法是 *I've attached my CV.* 美国英语里简历常叫 *résumé*（也写 *resume*）。",
+      "answers": [
+        "attached",
+        "enclosed",
+        "Please find attached my CV and a cover letter"
+      ],
+      "feedback": [
+        {
+          "match": "attach",
+          "message": "差不多了：这里用过去分词：*Please find attached…*"
+        },
+        {
+          "match": "atached",
+          "message": "差不多了：*attached* 有两个 t：*attached*。"
+        }
+      ]
+    },
+    {
+      "id": "sign-offs",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "你给合作公司的一位联系人写工作邮件，你们通过几次信。选出**所有**合适的落款。",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "大多数工作邮件用中性的落款。",
+        "太亲密或像催促的说法都不合适。"
+      ],
+      "solution": "合适的是 **Kind regards**、**Best regards** 和 **Best wishes**，它们适用于绝大多数工作邮件。*Love* 只给家人和亲密的朋友；*Waiting for your reply* 是不完整的句子，语气还像在催促。",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kind regards,",
+          "correct": true,
+          "feedback": "对：最常用的工作邮件落款之一。"
+        },
+        {
+          "id": "b",
+          "label": "Love,",
+          "correct": false,
+          "feedback": "不合适：*Love* 只用于家人和亲密的朋友。"
+        },
+        {
+          "id": "c",
+          "label": "Best regards,",
+          "correct": true,
+          "feedback": "对：中性、得体。"
+        },
+        {
+          "id": "d",
+          "label": "Waiting for your reply,",
+          "correct": false,
+          "feedback": "不合适：这不是落款，语气像在催促。想表达期待，在正文最后写 *I look forward to hearing from you.*"
+        },
+        {
+          "id": "e",
+          "label": "Best wishes,",
+          "correct": true,
+          "feedback": "对：友好而得体，英国用得尤其多。"
+        }
+      ]
+    },
+    {
+      "id": "was-wondering",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填一个词，让请求更委婉：*I was ______ if you could help me with my application.*（不知道您能不能帮我看看申请材料。）",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "过去进行时，让请求显得不那么直接。",
+        "*wonder* = 想知道，琢磨。"
+      ],
+      "solution": "**wondering** → *I was wondering if you could help me with my application.* 用过去进行时 *I was wondering*，说的却是现在的请求：时态往过去退一步，拉开距离，显得更委婉。它适合真正要麻烦别人的请求。",
+      "answers": [
+        "wondering",
+        "I was wondering if you could help me with my application"
+      ],
+      "feedback": [
+        {
+          "match": "wonder",
+          "message": "差不多了：*I was* 后面要用 *-ing*：*I was wondering*。"
+        },
+        {
+          "match": "thinking",
+          "message": "差不多了：*I was thinking* 后面一般不接 *if you could*。固定的委婉说法是 *I was wondering if…*"
+        }
+      ]
+    }
+  ]
+}

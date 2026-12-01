@@ -1,0 +1,223 @@
+{
+  "lesson": "lianjie-guandian",
+  "exercises": [
+    {
+      "id": "although-but",
+      "type": "text",
+      "lang": "en",
+      "prompt": "改正这句话：*Although it was raining, but we went out.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "中文的“虽然……但是”在英语里只用一个。",
+        "去掉 *although* 或 *but* 中的一个。"
+      ],
+      "solution": "**Although it was raining, we went out.** 或 **It was raining, but we went out.** 英语表示转折只用一个连接词。中文习惯“虽然”和“但是”成对出现，英语两个都用就重复了。",
+      "answers": ["Although it was raining, we went out", "Although it was raining we went out", "It was raining, but we went out", "It was raining but we went out", "We went out although it was raining", "Even though it was raining, we went out", "Though it was raining, we went out"],
+      "feedback": [
+        { "match": "Although it was raining, but we went out", "message": "还差一点：这正是原来的句子。*although* 和 *but* 只能留一个。" },
+        { "match": "Although it was raining, we went out but", "message": "还差一点：把 *but* 去掉就行：*Although it was raining, we went out.*" }
+      ]
+    },
+    {
+      "id": "because-so",
+      "type": "text",
+      "lang": "en",
+      "prompt": "改正这句话：*Because I was tired, so I went to bed early.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“因为……所以……”在英语里也只要一个。",
+        "保留 *because* 或者保留 *so*。"
+      ],
+      "solution": "**Because I was tired, I went to bed early.** 或 **I was tired, so I went to bed early.** 也可以把原因放在后面：*I went to bed early because I was tired.*",
+      "answers": ["Because I was tired, I went to bed early", "Because I was tired I went to bed early", "I was tired, so I went to bed early", "I was tired so I went to bed early", "I went to bed early because I was tired", "As I was tired, I went to bed early", "Since I was tired, I went to bed early"],
+      "feedback": [
+        { "match": "Because I was tired, so I went to bed early", "message": "还差一点：这正是原来的句子。*because* 和 *so* 只能留一个。" },
+        { "match": "Because of I was tired, I went to bed early", "message": "还差一点：*because of* 后面接名词。后面是句子时只用 *because*。" }
+      ]
+    },
+    {
+      "id": "despite-the-rain",
+      "type": "choice",
+      "prompt": "哪一句是正确的？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*despite* 后面接名词或 *-ing*，不加 *of*。",
+        "*although* 后面接句子。"
+      ],
+      "solution": "**Despite the rain, the match went ahead.** *despite* + 名词，不加 *of*。*Although the rain* 不对，因为 *although* 后面要接句子（*Although it was raining*）。*In spite the rain* 少了 *of*：*in spite of the rain*。",
+      "options": [
+        { "id": "a", "label": "Despite the rain, the match went ahead.", "correct": true, "feedback": "对！*despite* + 名词。" },
+        { "id": "b", "label": "Despite of the rain, the match went ahead.", "correct": false, "feedback": "还差一点：*despite* 后面不加 *of*。" },
+        { "id": "c", "label": "Although the rain, the match went ahead.", "correct": false, "feedback": "还差一点：*although* 后面要接句子，比如 *Although it was raining*。" },
+        { "id": "d", "label": "In spite the rain, the match went ahead.", "correct": false, "feedback": "还差一点：*in spite* 后面一定要有 *of*：*In spite of the rain*。" }
+      ]
+    },
+    {
+      "id": "comma-splice",
+      "type": "choice",
+      "prompt": "哪一句**没有**逗号连接句子（*comma splice*）的问题？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "逗号不能单独连接两个完整的句子。",
+        "*however* 不是连词，*so* 是。"
+      ],
+      "solution": "**The shop was closed, so we went home.** 逗号后面有连词 *so*，所以没问题。其他三句都是两个完整的句子只用逗号连接（*however* 和 *therefore* 不是连词，不能代替 *but* 和 *so*）。",
+      "options": [
+        { "id": "a", "label": "The shop was closed, we went home.", "correct": false, "feedback": "还差一点：两个完整的句子只用逗号连在了一起。加 *so*，或者改成句号。" },
+        { "id": "b", "label": "The shop was closed, so we went home.", "correct": true, "feedback": "对！逗号加连词 *so*，完全正确。" },
+        { "id": "c", "label": "The shop was closed, however we found a café.", "correct": false, "feedback": "还差一点：*however* 不是连词。改成 *The shop was closed. However, we found a café.*" },
+        { "id": "d", "label": "The shop was closed, therefore we went home.", "correct": false, "feedback": "还差一点：*therefore* 也不是连词。改成 *…closed; therefore, we went home.* 或用 *so*。" }
+      ]
+    },
+    {
+      "id": "even-if-rains",
+      "type": "text",
+      "lang": "en",
+      "prompt": "把这句话译成英语：**即使明天下雨，我也会去。**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“即使”说的是假设，不是事实。",
+        "*even if* + 现在时，主句用 *will*。"
+      ],
+      "solution": "**Even if it rains tomorrow, I'll go.**（或 *I will go*、*I'll still go*。）“即使”是假设，用 *even if*；“虽然”是事实，才用 *although*。*if* 后面说将来时用一般现在时：*it rains*，不说 *it will rain*。",
+      "answers": ["Even if it rains tomorrow, I'll go", "Even if it rains tomorrow, I will go", "Even if it rains tomorrow, I'll still go", "Even if it rains tomorrow, I will still go", "Even if it rains tomorrow I'll go", "Even if it rains tomorrow I will go", "Even if it rains tomorrow I'll still go", "Even if it rains tomorrow I will still go", "I'll go even if it rains tomorrow", "I will go even if it rains tomorrow", "I'll still go even if it rains tomorrow", "I will still go even if it rains tomorrow"],
+      "feedback": [
+        { "match": "Although it rains tomorrow, I'll go", "message": "还差一点：*although* 说的是事实（虽然）。假设（即使）用 *even if*。" },
+        { "match": "Even if it will rain tomorrow, I'll go", "message": "差不多了：*if* 后面说将来，用一般现在时：*Even if it rains tomorrow*。" },
+        { "match": "Even it rains tomorrow, I'll go", "message": "差不多了：别漏了 *if*：*Even if it rains tomorrow…*" }
+      ]
+    },
+    {
+      "id": "whereas-meaning",
+      "type": "choice",
+      "prompt": "*My brother loves spicy food, whereas I can't eat chilli at all.* 这里的 *whereas* 是什么意思？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "句子在比较两个人。",
+        "*whereas* 用来对比两件事。"
+      ],
+      "solution": "**“而”：对比两件事。** *whereas*（口语里也常用 *while*）把两个形成对比的事实放在一起：哥哥爱吃辣，**而**我一点辣都不能吃。它不表示原因，也不表示让步。",
+      "options": [
+        { "id": "a", "label": "而（对比两件事）", "correct": true, "feedback": "对！*whereas* 用来对比。" },
+        { "id": "b", "label": "因为", "correct": false, "feedback": "还差一点：句子没有说原因。哥哥爱吃辣不是我不能吃辣的原因。" },
+        { "id": "c", "label": "所以", "correct": false, "feedback": "还差一点：两件事之间没有因果关系，只是对比。" }
+      ]
+    },
+    {
+      "id": "however-sentence",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填一个连接词（意思是“然而”），开始第二句：*The hotel was very expensive. ______, the rooms were small and noisy.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "放在句首、后面加逗号的转折词。",
+        "*but* 一般不放在这个位置，尤其是正式写作里。"
+      ],
+      "solution": "**However** → *The hotel was very expensive. However, the rooms were small and noisy.* *however* 放在新句子的开头，后面加逗号。这里的转折是：价钱很贵，按理说房间应该不错，结果却又小又吵。*Yet* 和更正式的 *Nevertheless* 也可以。",
+      "answers": ["However", "Nevertheless", "Yet", "However, the rooms were small and noisy"],
+      "feedback": [
+        { "match": "But", "message": "差不多了：口语里可以用 *But* 开头，但正式写作里放在句首加逗号的是 *However*。" },
+        { "match": "Although", "message": "还差一点：*although* 后面接的从句不能单独成句。新句子开头用 *However*。" }
+      ]
+    },
+    {
+      "id": "because-of",
+      "type": "choice",
+      "prompt": "*The flight was delayed ______ the fog.* 空格里填什么？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "空格后面是名词短语，不是句子。",
+        "接名词用 *because of* 或 *due to*。"
+      ],
+      "solution": "**because of** → *The flight was delayed because of the fog.* 后面是名词 *the fog*，所以用 *because of*（或 *due to*）。如果后面是句子，才用 *because*：*because it was foggy*。",
+      "options": [
+        { "id": "a", "label": "because of", "correct": true, "feedback": "对！名词前面用 *because of*。" },
+        { "id": "b", "label": "because", "correct": false, "feedback": "还差一点：*because* 后面要接句子，如 *because it was foggy*。" },
+        { "id": "c", "label": "although", "correct": false, "feedback": "还差一点：雾是延误的原因，不是转折。而且 *although* 后面也要接句子。" },
+        { "id": "d", "label": "so", "correct": false, "feedback": "还差一点：*so* 引出结果，不引出原因。" }
+      ]
+    },
+    {
+      "id": "in-spite-of",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填三个词：*______ ______ ______ the bad weather, the flight left on time.*（尽管天气不好，航班还是准时起飞了。）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "和 *despite* 意思一样，但有三个词。",
+        "*in … of*"
+      ],
+      "solution": "**In spite of** → *In spite of the bad weather, the flight left on time.* *in spite of* 和 *despite* 意思一样，后面都接名词或 *-ing*。区别只在形式：*despite* 不加 *of*，*in spite of* 一定有 *of*。",
+      "answers": ["In spite of", "In spite of the bad weather, the flight left on time"],
+      "feedback": [
+        { "match": "Despite of the", "message": "还差一点：*despite* 后面不加 *of*。三个词的说法是 *In spite of*。" },
+        { "match": "Although of the", "message": "还差一点：*although* 后面接句子。接名词的三个词是 *In spite of*。" }
+      ]
+    },
+    {
+      "id": "paired-conjunctions",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "选出**所有**在英语里可以成对使用的连接词组合。",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "英语也有几对必须成对的连接词。",
+        "转折和因果只用一个。"
+      ],
+      "solution": "可以成对的是 **not only… but also**、**either… or** 和 **both… and**。*although… but* 和 *because… so* 在英语里只能二选一，这是中文母语者最常见的错误之一。",
+      "options": [
+        { "id": "a", "label": "not only… but also…", "correct": true, "feedback": "对：*not only… but also* 必须成对，就像“不但……而且”。" },
+        { "id": "b", "label": "although… but…", "correct": false, "feedback": "这个不行：*although* 和 *but* 只能用一个。" },
+        { "id": "c", "label": "either… or…", "correct": true, "feedback": "对：*either… or* 成对使用。" },
+        { "id": "d", "label": "because… so…", "correct": false, "feedback": "这个不行：*because* 和 *so* 只能用一个。" },
+        { "id": "e", "label": "both… and…", "correct": true, "feedback": "对：*both… and* 成对使用。" }
+      ]
+    },
+    {
+      "id": "despite-studying",
+      "type": "text",
+      "lang": "en",
+      "prompt": "用 *Despite* 开头，把两句合成一句：*She studied hard. She failed the exam.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*despite* 后面接名词或 *-ing*。",
+        "把 *She studied* 变成 *studying*。"
+      ],
+      "solution": "**Despite studying hard, she failed the exam.** *despite* 后面不能直接接句子，所以把 *she studied* 变成 *-ing*（*studying hard*）或名词（*her hard work*）。也可以说 *Despite having studied hard…* 或 *Despite the fact that she studied hard…*",
+      "answers": ["Despite studying hard, she failed the exam", "Despite studying hard she failed the exam", "Despite having studied hard, she failed the exam", "Despite having studied hard she failed the exam", "Despite her hard work, she failed the exam", "Despite her hard work she failed the exam", "Despite the fact that she studied hard, she failed the exam", "Despite the fact that she had studied hard, she failed the exam"],
+      "feedback": [
+        { "match": "Despite she studied hard, she failed the exam", "message": "还差一点：*despite* 后面不能直接接句子。用 *-ing*：*Despite studying hard…*" },
+        { "match": "Despite of studying hard, she failed the exam", "message": "差不多了：*despite* 后面不加 *of*：*Despite studying hard…*" },
+        { "match": "Despite studying hard, but she failed the exam", "message": "差不多了：有了 *despite*，就不要再加 *but*：*Despite studying hard, she failed the exam.*" }
+      ]
+    },
+    {
+      "id": "topic-sentence",
+      "type": "choice",
+      "prompt": "你要用英语写一段话，说明为什么你喜欢住在小城市。哪一句最适合作为段落的第一句？",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "英语段落的第一句通常就是主题句，直接说出这一段的观点。",
+        "避开从中文直译的套话。"
+      ],
+      "solution": "**I prefer living in a small city for two reasons: the pace of life and the cost.** 它开门见山，告诉读者这一段要讲什么、分几点讲。*Nowadays, with the development of society…* 是“如今，随着社会的发展”的直译套话，读者看完还不知道你的观点；*There are many things to say about cities* 太空泛。",
+      "options": [
+        { "id": "a", "label": "Nowadays, with the development of society, more and more people live in cities.", "correct": false, "feedback": "还差一点：这是“随着社会的发展，越来越多的人……”的直译套话，没有说出你的观点。" },
+        { "id": "b", "label": "I prefer living in a small city for two reasons: the pace of life and the cost.", "correct": true, "feedback": "对！开门见山，观点和结构一目了然。" },
+        { "id": "c", "label": "There are many things to say about cities.", "correct": false, "feedback": "还差一点：太空泛，读者不知道这一段要讲什么。" }
+      ]
+    }
+  ]
+}
