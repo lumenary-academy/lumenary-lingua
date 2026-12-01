@@ -2,16 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Atom, BookOpen, GraduationCap, Languages, Layers, Unlock, Volume2 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { LOCALE_META, languageName } from "@lumenary/core/i18n";
 import { DIVISIONS } from "@lumenary/core/brand";
-import { mdInline } from "@lumenary/core/markdown";
-import { courses, href, i18n } from "@/lib/site";
-import { PAIRS, courseFor } from "@/lib/pairs";
+import { href, i18n, pickerFor } from "@/lib/site";
+import { PICKER_ID, baseLanguage, sentenceParts } from "@/lib/picker";
+import { LearnPicker } from "@/components/LearnPicker";
 import { OWNER_PROJECTS, PREP_URL, SCIENTIA_URL, TUTORING_URL, academyPage } from "@/lib/links";
 
 /**
- * Each course's button speaks to its own learner, in the language the course is taught in, whatever
- * the interface language: a Spanish speaker sees "Aprende inglés" on an English page too.
+ * The picker's link to each course speaks to its own learner, in the language the course is taught in,
+ * whatever the interface language: a Spanish speaker sees "Aprende inglés" on an English page too.
+ * A course with no entry here gets "Open the course" in the reader's language.
  */
 const START: Record<string, string> = {
   english: "Learn English",
@@ -61,19 +61,22 @@ function Division({ Icon, accent, name, what, badge, text, action }: { Icon: Luc
   );
 }
 
-/** Lumenary Lingua's front page, in every locale: what Lingua is, its courses, its language pairs, the rest of Lumenary Academy, where to find a tutor or class, and the owner's other projects. */
+/**
+ * Lumenary Lingua's front page, in every locale: what Lingua is, a picker that leads to a course ("I
+ * want to learn … in …") with a link to the list of every course, how Lingua teaches, the rest of
+ * Lumenary Academy, where to find a tutor or class, and the owner's other projects. It no longer lists
+ * every course and pair itself: /<locale>/courses/ does.
+ */
 export default async function LinguaHome({ params }: { params: Promise<{ locale: string }> }) {
   const locale = await i18n.resolveLocale(params);
   const t = await i18n.getT(locale);
-  const all = courses.getCourses();
-  const name = (tag: string) => languageName(tag, locale);
-  const arrow = <ArrowRight size={16} className="rtl:rotate-180" aria-hidden="true" />;
   const how: [LucideIcon, string][] = [
     [Layers, t("lingua.howLevels")],
     [BookOpen, t("lingua.howLessons")],
     [Volume2, t("lingua.howListen")],
     [Unlock, t("lingua.howFree")],
   ];
+  const { languages, initial } = await pickerFor(locale, START);
 
   return (
     <>
@@ -86,127 +89,80 @@ export default async function LinguaHome({ params }: { params: Promise<{ locale:
             {DIVISIONS.lingua}
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-2">{t("lingua.lead")}</p>
-        </div>
-      </section>
-
-      <section id="courses" className="container-page scroll-mt-20 py-14 sm:py-16" aria-labelledby="courses-title">
-        <h2 id="courses-title" className="text-3xl font-semibold text-ink sm:text-4xl">
-          {t("lingua.coursesTitle")}
-        </h2>
-        <ul className="mt-8 grid gap-5 md:grid-cols-2">
-          {all.map(({ course, path, slugs }) => {
-            const first = course.levels[0]!.short;
-            const last = course.levels[course.levels.length - 1]!.short;
-            return (
-              <li key={path}>
-                <article className="card flex h-full flex-col p-6">
-                  <div className="flex items-center gap-3">
-                    <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-paper-2 text-ink">
-                      <Languages size={22} aria-hidden="true" />
-                    </span>
-                    {course.learn && <p className="eyebrow">{t("lingua.learn", { language: name(course.learn) })}</p>}
-                  </div>
-                  <div lang={course.locale} dir={LOCALE_META[course.locale].dir}>
-                    <h3 className="mt-5 text-2xl font-semibold text-ink">{course.title}</h3>
-                    <p className="mt-2 leading-relaxed text-ink-2" dangerouslySetInnerHTML={{ __html: mdInline(course.subtitle) }} />
-                  </div>
-                  <p className="mt-4 flex flex-wrap gap-2 text-sm">
-                    <span className="chip">{t("lingua.taughtIn", { language: name(course.locale) })}</span>
-                    <span className="chip">{t("lingua.levels", { from: first, to: last })}</span>
-                    <span className="chip">{t("lingua.lessons", { n: slugs.length })}</span>
-                  </p>
-                  <nav className="mt-4 flex flex-wrap gap-1.5" aria-label={course.ui.levels} lang={course.locale}>
-                    {course.levels.map((l) => (
-                      <Link key={l.id} href={href(locale, `${path}#${l.id}`)} title={l.title} className="chip border-sky/40 bg-sky-soft text-sky-ink hover:border-sky">
-                        {l.short}
-                      </Link>
-                    ))}
-                  </nav>
-                  <div className="mt-auto pt-6">
-                    <Link href={href(locale, path)} className="btn btn-primary">
-                      {START[course.id] ? <span lang={course.locale}>{START[course.id]}</span> : t("lingua.open")} {arrow}
-                    </Link>
-                  </div>
-                </article>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-
-      <section className="border-t border-line bg-paper-2/40" aria-labelledby="how-title">
-        <div className="container-page py-14 sm:py-16">
-          <h2 id="how-title" className="text-3xl font-semibold text-ink sm:text-4xl">
-            {t("lingua.howTitle")}
-          </h2>
-          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
-            {how.map(([Icon, text]) => (
-              <li key={text} className="card flex gap-4 p-5">
-                <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-paper-2 text-ink">
-                  <Icon size={20} aria-hidden="true" />
-                </span>
-                <p className="leading-relaxed text-ink-2">{text}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="container-page py-14 sm:py-16" aria-labelledby="pairs-title">
-        <h2 id="pairs-title" className="text-3xl font-semibold text-ink sm:text-4xl">
-          {t("lingua.pairsTitle")}
-        </h2>
-        <p className="mt-3 max-w-3xl leading-relaxed text-ink-2">{t("lingua.pairsLead")}</p>
-        <div className="card mt-8 overflow-x-auto">
-          <table className="w-full text-start text-sm">
-            <thead>
-              <tr className="border-b border-line text-ink-2">
-                <th scope="col" className="px-4 py-3 text-start font-semibold">
-                  {t("lingua.pairLearn")}
-                </th>
-                <th scope="col" className="px-4 py-3 text-start font-semibold">
-                  {t("lingua.pairVia")}
-                </th>
-                <th scope="col" className="px-4 py-3 text-start font-semibold">
-                  {t("lingua.pairStatus")}
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {PAIRS.map((pair) => {
-                const open = pair.via.map((via) => courseFor(all, pair.learn, via)).filter((c) => c !== undefined);
-                return (
-                  <tr key={`${pair.learn}:${pair.via.join(",")}`} className="border-b border-line last:border-b-0">
-                    <th scope="row" className="px-4 py-3 text-start font-semibold text-ink">
-                      {name(pair.learn)}
+          <section id="courses" className="card mt-10 max-w-3xl scroll-mt-20 p-5 sm:p-8" aria-labelledby="courses-title">
+            <h2 id="courses-title" className="sr-only">
+              {t("lingua.coursesTitle")}
+            </h2>
+            <LearnPicker
+              languages={languages}
+              initial={initial}
+              home={baseLanguage(locale)}
+              sentence={sentenceParts(t("lingua.picker.sentence"))}
+              labels={{ learn: t("lingua.pairLearn"), via: t("lingua.pairVia"), open: t("lingua.open"), coming: t("lingua.picker.coming") }}
+            />
+            {/* Without JavaScript the menus cannot follow each other: the same choices instead, as plain links. */}
+            <noscript>
+              <style>{`#${PICKER_ID}{display:none}`}</style>
+              <table className="w-full text-start">
+                <thead>
+                  <tr className="border-b border-line text-sm text-ink-2">
+                    <th scope="col" className="py-2 pe-4 text-start font-semibold">
+                      {t("lingua.pairLearn")}
                     </th>
-                    <td className="px-4 py-3">
-                      <span className="flex flex-wrap gap-1.5">
-                        {pair.via.map((via) => (
-                          <span key={via} className="chip">
-                            {name(via)}
-                          </span>
-                        ))}
-                      </span>
-                    </td>
-                    <td className="px-4 py-3">
-                      {open.length > 0 ? (
-                        open.map((c) => (
-                          <Link key={c.path} href={href(locale, c.path)} className="link font-semibold">
-                            {t("divisions.available")} · {t("lingua.levels", { from: c.course.levels[0]!.short, to: c.course.levels[c.course.levels.length - 1]!.short })}
-                          </Link>
-                        ))
-                      ) : (
-                        <span className="text-muted">{t("divisions.pending")}</span>
-                      )}
-                    </td>
+                    <th scope="col" className="py-2 text-start font-semibold">
+                      {t("lingua.pairVia")}
+                    </th>
                   </tr>
-                );
-              })}
-            </tbody>
-          </table>
+                </thead>
+                <tbody>
+                  {languages.map((l) => (
+                    <tr key={l.value} className="border-b border-line last:border-b-0">
+                      <th scope="row" className="py-2 pe-4 text-start align-top font-semibold text-ink">
+                        {l.label}
+                      </th>
+                      <td className="py-2">
+                        <ul className="flex flex-wrap gap-x-4 gap-y-1">
+                          {l.choices.map((c) => (
+                            <li key={c.value}>
+                              {c.course ? (
+                                <a href={c.course.href} className="link font-semibold">
+                                  {c.label}
+                                </a>
+                              ) : (
+                                <span className="text-muted">{c.label}</span>
+                              )}
+                            </li>
+                          ))}
+                        </ul>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </noscript>
+          </section>
+          <p className="mt-6">
+            <Link href={href(locale, "courses")} className="link font-semibold">
+              {t("lingua.picker.all")} <ArrowRight size={16} className="inline align-[-0.15em] rtl:rotate-180" aria-hidden="true" />
+            </Link>
+          </p>
         </div>
-        <p className="mt-4 text-sm text-muted">{t("lingua.planned")}</p>
+      </section>
+
+      <section className="container-page py-14 sm:py-16" aria-labelledby="how-title">
+        <h2 id="how-title" className="text-3xl font-semibold text-ink sm:text-4xl">
+          {t("lingua.howTitle")}
+        </h2>
+        <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+          {how.map(([Icon, text]) => (
+            <li key={text} className="card flex gap-4 p-5">
+              <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-paper-2 text-ink">
+                <Icon size={20} aria-hidden="true" />
+              </span>
+              <p className="leading-relaxed text-ink-2">{text}</p>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="border-t border-line bg-paper-2/40" aria-labelledby="academy-title">

@@ -1,4 +1,4 @@
-/** The site's routes: each course at /<teaching locale>/<id>/, the front, about and privacy pages in every locale, and the sitemap. */
+/** The site's routes: each course at /<teaching locale>/<id>/, the front, courses, about and privacy pages in every locale, and the sitemap. */
 import { describe, expect, it } from "vitest";
 import { LOCALES, negotiateLocale } from "@lumenary/core/i18n";
 import { createElement } from "react";
@@ -27,6 +27,7 @@ describe("routing", () => {
     expect(href("ar", "ingles/quien-eres")).toBe("/es/ingles/quien-eres/");
     expect(href("hi", "about")).toBe("/hi/about/");
     expect(href("sw", "privacy")).toBe("/sw/privacy/");
+    expect(href("fr", "courses")).toBe("/fr/courses/");
     expect(href("zh-Hans")).toBe("/zh-Hans/");
   });
   it("sends the language menu to the front page when a course is not taught in the language picked", () => {
@@ -38,6 +39,7 @@ describe("routing", () => {
       expect(routing.switchHref(locale, "spanish/")).toBe(`/${locale}/`);
       expect(routing.switchHref(locale, "english/sounds-and-greetings/")).toBe(`/${locale}/`);
       expect(routing.switchHref(locale, "about/")).toBe(`/${locale}/about/`);
+      expect(routing.switchHref(locale, "courses/")).toBe(`/${locale}/courses/`);
       expect(routing.switchHref(locale, "progress/")).toBe(`/${locale}/progress/`);
       expect(routing.switchHref(locale, "")).toBe(`/${locale}/`);
     }
@@ -101,7 +103,8 @@ describe("the sitemap", () => {
   it("lists every page once, on lingua.lumenary.academy", () => {
     expect(urls.every((u) => u.startsWith("https://lingua.lumenary.academy/") && u.endsWith("/"))).toBe(true);
     expect(new Set(urls).size).toBe(urls.length);
-    expect(urls.length).toBe(LINGUA_LOCALES.length * 3 + courses.getCourses().length + lessons);
+    expect(urls.length).toBe(LINGUA_LOCALES.length * 4 + courses.getCourses().length + lessons);
+    for (const l of LINGUA_LOCALES) expect(urls).toContain(`https://lingua.lumenary.academy/${l}/courses/`);
     for (const l of NEW) {
       expect(urls).toContain(`https://lingua.lumenary.academy/${l}/`);
       expect(urls).toContain(`https://lingua.lumenary.academy/${l}/about/`);

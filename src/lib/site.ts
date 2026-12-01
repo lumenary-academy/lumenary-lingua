@@ -4,8 +4,10 @@ import { createI18n } from "@lumenary/core/i18n/server";
 import { createCourseLoader, type CourseSite } from "@lumenary/core/course";
 import { createPageLoader } from "@lumenary/core/pages";
 import { createRouting, type RoutingConfig } from "@lumenary/core/routing";
+import { LOCALE_META, languageName, type Locale } from "@lumenary/core/i18n";
 import en from "@/i18n/messages/en.json";
 import { LINGUA_LOCALES } from "@/lib/locales";
+import { learnGroups, pickerMenus } from "@/lib/picker";
 
 /**
  * Lumenary Lingua, put together from @lumenary/core: its message catalogue (the shared strings plus
@@ -41,12 +43,12 @@ export const courses = createCourseLoader({ root: path.join(process.cwd(), "cont
 export const pages = createPageLoader({ root: path.join(process.cwd(), "content/pages") });
 
 /** Paths that are pages of the site itself, so no course may take them as its id. */
-export const RESERVED_PATHS = ["about", "privacy", "progress", "achievements.json"];
+export const RESERVED_PATHS = ["about", "courses", "privacy", "progress", "achievements.json"];
 
 /**
  * Each course's pages exist only in the locale it is taught in, so links from other locales point
  * there; the language menu (which lists the site's locales) sends a reader whose course is not taught
- * in the language they pick to that language's front page, which lists every course.
+ * in the language they pick to that language's front page, whose picker leads to every course.
  */
 export const routingConfig: RoutingConfig = {
   locales: LINGUA_LOCALES,
@@ -62,3 +64,20 @@ export const { href } = routing;
  * cards carry none. An optional reflection's note says it is not part of the lesson (the core's default).
  */
 export const courseSite: CourseSite = { courses, i18n, routing, cats: false, modes: false };
+
+/**
+ * The front page's picker in a locale (src/lib/picker.ts): its two menus, with the language names in
+ * the reader's language, built from the courses and the planned pairs. `start` labels a course's link
+ * in the language it is taught in.
+ */
+export async function pickerFor(locale: Locale, start?: Record<string, string>) {
+  return pickerMenus(learnGroups(courses.getCourses()), {
+    locale,
+    name: (tag) => languageName(tag, locale),
+    t: await i18n.getT(locale),
+    href: (path) => href(locale, path),
+    dir: (l) => LOCALE_META[l as Locale]?.dir ?? "ltr",
+    collation: LOCALE_META[locale].intl,
+    start,
+  });
+}
