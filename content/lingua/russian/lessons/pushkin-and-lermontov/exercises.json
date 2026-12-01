@@ -1,0 +1,268 @@
+{
+  "lesson": "pushkin-and-lermontov",
+  "exercises": [
+    {
+      "id": "ru-verse-which-metre-iamb",
+      "type": "choice",
+      "prompt": "Which metre is this line, written for the lesson? **Над ре́чкой ти́хо га́снет день.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Number the syllables: над is 1, ре́ is 2, чкой is 3 …",
+        "On which syllables do the stresses fall: odd or even?"
+      ],
+      "options": [
+        { "id": "a", "label": "ямб", "correct": true, "feedback": "Yes: the stresses fall on syllables 2, 4, 6 and 8 (над **ре́**чкой **ти́**хо **га́**снет **день**). Four iambs: iambic tetrameter." },
+        { "id": "b", "label": "хорей", "correct": false, "feedback": "Not yet: a trochee stresses the odd syllables, as in Ве́тер во́ет. Here the line starts on an unstressed syllable, над." },
+        { "id": "c", "label": "дактиль", "correct": false, "feedback": "Not yet: a dactyl has two unstressed syllables after each stress. Here a stress comes every second syllable." },
+        { "id": "d", "label": "анапест", "correct": false, "feedback": "Not yet: an anapaest has two unstressed syllables before each stress. Here there is only one." }
+      ],
+      "solution": "**Ямб.** над **ре́**чкой **ти́**хо **га́**снет **день**: syllables 2, 4, 6 and 8 are stressed, so the foot is da-DUM, four times: четырёхстопный ямб, the metre of both quotations in this lesson."
+    },
+    {
+      "id": "ru-verse-name-the-dactyl",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Name the metre of this line, in Russian: **Ти́хо над по́лем плыву́т облака́.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The line starts on a stress: ти́-хо-над, по́-лем-плы …",
+        "One stressed syllable, then two unstressed ones: DUM-da-da."
+      ],
+      "answers": [
+        "дактиль",
+        "четырёхстопный дактиль",
+        "четырехстопный дактиль"
+      ],
+      "feedback": [
+        { "match": "анапест", "message": "Not yet: an anapaest puts the stress at the end of its foot (da-da-DUM). This line starts on a stress: ти́хо." },
+        { "match": "амфибрахий", "message": "Almost: an amphibrach has its stress in the middle (da-DUM-da). Here the very first syllable is stressed, so the foot is DUM-da-da." },
+        { "match": "хорей", "message": "Almost: a trochee also starts on a stress, but it has only one unstressed syllable after it. Here there are two: ти́-хо-над." },
+        { "match": "дактил", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "четырёхстопный дактил", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "четырехстопный дактил", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Дактиль.** The stresses fall on syllables 1, 4, 7 and 10 (**ти́**хо над **по́**лем плы**ву́т** обла**ка́**): DUM-da-da, four times, a четырёхстопный дактиль."
+    },
+    {
+      "id": "ru-verse-onegin-pyrrhic",
+      "type": "choice",
+      "prompt": "In Pushkin's line **Когда́ не в шу́тку занемо́г**, which strong position carries no real stress?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The strong positions of an iamb are syllables 2, 4, 6 and 8. The preposition в is not a syllable.",
+        "Look at the long word занемо́г: it has one stress, on its last syllable."
+      ],
+      "options": [
+        { "id": "a", "label": "syllable 2, -гда́", "correct": false, "feedback": "Not yet: когда́ is stressed on its second syllable, so this strong position is filled." },
+        { "id": "b", "label": "syllable 4, шу́т-", "correct": false, "feedback": "Not yet: шу́тку is stressed on its first syllable, the fourth of the line." },
+        { "id": "c", "label": "syllable 6, за-", "correct": true, "feedback": "Yes: за- sits on a strong position, but занемо́г is stressed on its last syllable. That empty beat is a pyrrhic." },
+        { "id": "d", "label": "syllable 8, -мо́г", "correct": false, "feedback": "Not yet: the last syllable, -мо́г, is stressed. It gives the line its masculine ending." }
+      ],
+      "solution": "**Syllable 6.** ко **гда́** / не в **шу́т** / ку **за** / не **мо́г**: three real stresses in four strong positions. The empty one, a pyrrhic, falls most often on the sixth syllable in Russian iambic tetrameter."
+    },
+    {
+      "id": "ru-verse-golubom-agrees",
+      "type": "choice",
+      "prompt": "In Lermontov's **В тума́не мо́ря голубо́м**, which word does **голубо́м** agree with?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "What case is голубом? Which other word in the line is in that case?",
+        "моря is genitive; an adjective agreeing with it would end in -ого."
+      ],
+      "options": [
+        { "id": "a", "label": "тумане", "correct": true, "feedback": "Yes: голубом is masculine prepositional, like в тумане. In prose: в голубом тумане моря." },
+        { "id": "b", "label": "моря", "correct": false, "feedback": "Not yet: моря is genitive, so an adjective with it would be голубого. The ending -ом matches тумане." },
+        { "id": "c", "label": "парус, in the line before", "correct": false, "feedback": "Not yet: парус is nominative, and an adjective with it would be голубой. The ending -ом points to the prepositional." },
+        { "id": "d", "label": "None: it is an adverb", "correct": false, "feedback": "Not yet: the adverb would be голубо, and it would not fit after в тумане. The ending -ом shows an adjective in the prepositional." }
+      ],
+      "solution": "**тумане.** The poet has split noun and adjective, a freedom of verse; the ending -ом shows that голубом goes with в тумане, not with моря. In prose: **в голубом тумане моря**, \"in the blue mist of the sea\"."
+    },
+    {
+      "id": "ru-verse-prose-order-sail",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put Lermontov's words into the order of prose, changing no word: **в тумане моря голубом**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Find the adjective's noun by its case: голубом is prepositional.",
+        "In prose an adjective stands before its noun, and a genitive after it."
+      ],
+      "answers": [
+        "в голубом тумане моря"
+      ],
+      "feedback": [
+        { "match": "в тумане голубого моря", "message": "Not yet: that changes a word and the meaning, \"in the mist of the blue sea\". Keep голубом, which goes with тумане: в голубом тумане моря." },
+        { "match": "в голубом море тумана", "message": "Not yet: the mist belongs to the sea, not the other way round. Keep тумане and моря as they are: в голубом тумане моря." },
+        { "match": "в моря голубом тумане", "message": "Almost: in prose the genitive follows its noun. Put моря last: в голубом тумане моря." }
+      ],
+      "solution": "**в голубом тумане моря.** Adjective before noun (голубом тумане, both prepositional), and the genitive моря after it: \"in the blue mist of the sea\"."
+    },
+    {
+      "id": "ru-verse-odinokoy-today",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Give today's form of the adjective in **Беле́ет па́рус одино́кой**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "парус is masculine, and the adjective is in the nominative.",
+        "After к, write и, not ы."
+      ],
+      "answers": [
+        "одинокий"
+      ],
+      "feedback": [
+        { "match": "одинокая", "message": "Not yet: парус is masculine, so the adjective is masculine too. The old ending -ой stands for today's -ий: одинокий." },
+        { "match": "одинокой", "message": "That is Lermontov's spelling, kept for the rhyme. Today the masculine nominative ends in -ий after к: одинокий." },
+        { "match": "одинокый", "message": "Almost: after к Russian writes и, never ы: одинокий." }
+      ],
+      "solution": "**одинокий.** The period often wrote the unstressed masculine ending -ый/-ий as -ой, close to how it sounds; editors keep одинокой because it rhymes with далёкой two lines later."
+    },
+    {
+      "id": "ru-verse-fisherman-in-prose",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Rewrite in everyday Russian: **младой рыбак на бреге моря**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Two words are poetic: give their everyday forms, with the full vowels -оло- and -ере-.",
+        "The everyday word for shore has a special ending after на."
+      ],
+      "answers": [
+        "молодой рыбак на берегу моря"
+      ],
+      "feedback": [
+        { "match": "молодой рыбак на береге моря", "message": "Almost: after на, берег takes the special locative ending -у: на берегу." },
+        { "match": "младой рыбак на берегу моря", "message": "Almost: младой is the poetic, Slavonic form. In everyday Russian: молодой." },
+        { "match": "молодой рыбак на бреге моря", "message": "Almost: брег is poetic too. In prose: на берегу, with the locative ending -у." }
+      ],
+      "solution": "**молодой рыбак на берегу моря.** Младой → молодой and брег → берег restore the East Slavic full vowels; and in prose берег takes the locative -у after на (на берегу, as в лесу, на мосту), while the poetic брег keeps the ordinary -е."
+    },
+    {
+      "id": "ru-verse-poetic-pairs",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which poetic words are matched with the right everyday ones? Choose all that are.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Several pairs differ by a full vowel: -ла- and -оло-, -ре- and -ере-.",
+        "Two of the pairs are wrong: one is about the face, one about a place."
+      ],
+      "options": [
+        { "id": "a", "label": "глас — голос", "correct": true, "feedback": "Yes: voice, a pair like младой — молодой." },
+        { "id": "b", "label": "чело — лоб", "correct": true, "feedback": "Yes: the brow." },
+        { "id": "c", "label": "уста — глаза", "correct": false, "feedback": "Not quite: уста are the lips or the mouth. The poetic eyes are очи." },
+        { "id": "d", "label": "брег — берег", "correct": true, "feedback": "Yes: the shore, with -ре- for -ере-." },
+        { "id": "e", "label": "град — гора", "correct": false, "feedback": "Not quite: град is город, a city, with -ра- for -оро-. In everyday Russian, град is hail." }
+      ],
+      "solution": "**глас — голос, чело — лоб, брег — берег.** Уста are the lips or mouth (the eyes are очи), and град is город, a city."
+    },
+    {
+      "id": "ru-verse-poema-or-not",
+      "type": "choice",
+      "prompt": "Lermontov's «Парус» is twelve lines long. What kind of work is it?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "One of these words is a false friend of the English \"poem\".",
+        "A поэма tells a long story."
+      ],
+      "options": [
+        { "id": "a", "label": "стихотворение", "correct": true, "feedback": "Yes: a short poem is a стихотворение." },
+        { "id": "b", "label": "поэма", "correct": false, "feedback": "Not yet: a поэма is a long narrative poem, such as Pushkin's «Медный всадник». Twelve lines make a стихотворение." },
+        { "id": "c", "label": "роман в стихах", "correct": false, "feedback": "Not yet: that is a novel in verse, like «Евгений Онегин», eight chapters long." },
+        { "id": "d", "label": "рассказ", "correct": false, "feedback": "Not yet: a рассказ is a short story, in prose." }
+      ],
+      "solution": "**стихотворение.** A short poem is a стихотворение; a поэма is a long narrative poem; poetry in general is стихи or поэзия."
+    },
+    {
+      "id": "ru-verse-onegin-stanza-scheme",
+      "type": "choice",
+      "prompt": "Which is the rhyme scheme of the Onegin stanza? (Capitals: feminine rhymes; small letters: masculine.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It has fourteen lines: three quatrains of three different kinds, then a couplet.",
+        "Cross, then paired, then enclosing."
+      ],
+      "options": [
+        { "id": "a", "label": "AbAb CCdd EffE gg", "correct": true, "feedback": "Yes: a cross-rhymed quatrain, a paired one, an enclosing one and a closing couplet." },
+        { "id": "b", "label": "ABAB CDCD EFEF GG", "correct": false, "feedback": "Not yet: that is the English, Shakespearean sonnet, with three cross-rhymed quatrains. Pushkin varies the three quatrains." },
+        { "id": "c", "label": "ABBA ABBA CDC DCD", "correct": false, "feedback": "Not yet: that is the Italian sonnet. The Onegin stanza ends on a couplet." },
+        { "id": "d", "label": "aabb ccdd eeff gg", "correct": false, "feedback": "Not yet: only the second quatrain is paired. The first is cross-rhymed and the third enclosing." }
+      ],
+      "solution": "**AbAb CCdd EffE gg**: fourteen lines of iambic tetrameter. Pushkin's opening lines are its first A (пра́вил, feminine) and its first b (занемо́г, masculine)."
+    },
+    {
+      "id": "ru-verse-colour-verb-black",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Make a verb from **чёрный**, as Lermontov's белеет comes from белый, and say: **A forest shows black in the distance.** Use вдали and лес.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "белый → белеть → белеет. Do the same with чёрный (the ё becomes е, unstressed).",
+        "The verb can come first, as in белеет парус."
+      ],
+      "answers": [
+        "Вдали чернеет лес",
+        "Лес чернеет вдали",
+        "Вдали лес чернеет",
+        "Чернеет вдали лес"
+      ],
+      "feedback": [
+        { "match": "Вдали чёрный лес", "message": "Almost: that is \"a black forest in the distance\", with no verb. Make the colour itself the verb, as Lermontov does: вдали чернеет лес." },
+        { "match": "Вдали черный лес", "message": "Almost: that is \"a black forest in the distance\", with no verb. Make the colour itself the verb, as Lermontov does: вдали чернеет лес." },
+        { "match": "Вдали чернеется лес", "message": "Almost: colour verbs like белеть and чернеть take no -ся: вдали чернеет лес." },
+        { "match": "Вдали черняет лес", "message": "Almost: these verbs end in -еть, -еет: чернеть, чернеет." }
+      ],
+      "solution": "**Вдали чернеет лес.** Colour verbs in -еть (белеть, чернеть, зеленеть, краснеть) mean \"to show that colour\" or \"to turn that colour\". Starting with вдали and the verb puts the new thing, the forest, at the end."
+    },
+    {
+      "id": "ru-verse-ni-gorya",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **горе** into the right form: **Не зна́я ни забо́т, ни ___**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "забот is a genitive plural. Why genitive?",
+        "After a negated verb, ни… ни takes the genitive."
+      ],
+      "answers": [
+        "горя"
+      ],
+      "feedback": [
+        { "match": "горе", "message": "Almost: after a negated verb (не зная), ни… ни takes the genitive, like забот: ни горя." },
+        { "match": "горю", "message": "Not yet: горю is the dative (or \"I burn\"). The negated зная wants the genitive: горя." },
+        { "match": "горей", "message": "Not yet: горе has no plural in this sense. The genitive singular is горя." }
+      ],
+      "solution": "**горя.** Не зная ни забот, ни горя: the negation puts both objects in the genitive, забот (plural) and горя (singular). The rhyme мо́ря — го́ря is a feminine one."
+    },
+    {
+      "id": "ru-verse-scan-the-quatrain",
+      "type": "choice",
+      "prompt": "Scan the third line of the lesson's quatrain: **Не зна́я ни забо́т, ни го́ря.** Which strong position is empty?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Number the syllables: не 1, зна́ 2, я 3, ни 4 …",
+        "Which even-numbered syllable is a small unstressed word?"
+      ],
+      "options": [
+        { "id": "a", "label": "syllable 2, зна́", "correct": false, "feedback": "Not yet: зна́я is stressed on its first syllable, the second of the line." },
+        { "id": "b", "label": "syllable 4, ни", "correct": true, "feedback": "Yes: the first ни sits on a strong position without a stress. Here the pyrrhic falls on the second beat, not the third." },
+        { "id": "c", "label": "syllable 6, -бо́т", "correct": false, "feedback": "Not yet: забо́т is stressed on its last syllable, the sixth of the line." },
+        { "id": "d", "label": "syllable 8, го́", "correct": false, "feedback": "Not yet: го́ря is stressed on its first syllable, the eighth, and the unstressed ря makes the ending feminine." }
+      ],
+      "solution": "**Syllable 4.** не **зна́** / я **ни** / за **бо́т** / ни **го́** / ря: real stresses on 2, 6 and 8, and a pyrrhic on 4. Pyrrhics can fall on any beat but the last."
+    }
+  ]
+}

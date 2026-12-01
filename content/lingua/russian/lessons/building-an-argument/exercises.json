@@ -1,0 +1,291 @@
+{
+  "lesson": "building-an-argument",
+  "exercises": [
+    {
+      "id": "ru-argue-secondly",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Your first argument began with **Во-первых, …** Write the word that begins the second.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The same pattern: в- + the ordinal + -ых, with a hyphen.",
+        "второй: the second."
+      ],
+      "answers": [
+        "Во-вторых"
+      ],
+      "feedback": [
+        { "match": "Во вторых", "message": "Almost: these words are written with a hyphen: во-вторых." },
+        { "match": "Второе", "message": "That is heard in speech, but in writing the pair is во-первых, во-вторых." },
+        { "match": "В-вторых", "message": "Almost: before в, the preposition becomes во: во-вторых (but в-третьих)." }
+      ],
+      "solution": "**Во-вторых**, then **в-третьих**, and to close the list **наконец**. They are introductory words, set off by a comma: Во-вторых, взрослый умеет учиться."
+    },
+    {
+      "id": "ru-argue-odnako-comma",
+      "type": "choice",
+      "prompt": "Which sentence is punctuated correctly?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "At the start of a sentence, meaning \"but\", однако is a conjunction.",
+        "Inside the sentence, meaning \"however\", it is an introductory word."
+      ],
+      "options": [
+        { "id": "a", "label": "Однако у метода есть недостатки.", "correct": true, "feedback": "Yes: at the start, meaning \"but\", однако takes no comma." },
+        { "id": "b", "label": "У метода однако есть недостатки.", "correct": false, "feedback": "Not yet: inside the sentence, однако is an introductory word and needs commas on both sides: У метода, однако, есть недостатки." },
+        { "id": "c", "label": "У метода, однако есть недостатки.", "correct": false, "feedback": "Not yet: an introductory word is set off on both sides: У метода, однако, есть недостатки." },
+        { "id": "d", "label": "Однако: у метода есть недостатки.", "correct": false, "feedback": "Not yet: однако is not followed by a colon. At the start, meaning \"but\", it takes no punctuation at all." }
+      ],
+      "solution": "**Однако у метода есть недостатки.** Однако at the start = но, no comma. Inside the sentence = \"however\", an introductory word: У метода, однако, есть недостатки."
+    },
+    {
+      "id": "ru-argue-tem-ne-menee",
+      "type": "choice",
+      "prompt": "How do the rule books punctuate **Тем не менее метод работает**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Is тем не менее an introductory word, like во-первых, or part of the sentence, like поэтому?",
+        "Many people add a comma that the rules don't ask for."
+      ],
+      "options": [
+        { "id": "a", "label": "Тем не менее метод работает.", "correct": true, "feedback": "Yes: тем не менее is not an introductory word, so it takes no comma." },
+        { "id": "b", "label": "Тем не менее, метод работает.", "correct": false, "feedback": "Not yet: you will often see this comma, but the rule books treat тем не менее like поэтому, with no comma." },
+        { "id": "c", "label": "Тем, не менее, метод работает.", "correct": false, "feedback": "Not yet: тем не менее is one unit and is never split by commas." },
+        { "id": "d", "label": "Тем не менее — метод работает.", "correct": false, "feedback": "Not yet: no dash either. Тем не менее метод работает." }
+      ],
+      "solution": "**Тем не менее метод работает.** Like поэтому and зато, тем не менее is part of the sentence, not a comment on it, so it takes no comma of its own."
+    },
+    {
+      "id": "ru-argue-hedges",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these words soften a claim, rather than make it stronger? Choose all that do.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Three of them say \"probably\" or \"it seems\".",
+        "Two of them say \"without doubt\"."
+      ],
+      "options": [
+        { "id": "a", "label": "по-видимому", "correct": true, "feedback": "Yes: apparently." },
+        { "id": "b", "label": "вероятно", "correct": true, "feedback": "Yes: probably." },
+        { "id": "c", "label": "представляется, что", "correct": true, "feedback": "Yes: it would seem that, the author's careful view." },
+        { "id": "d", "label": "несомненно", "correct": false, "feedback": "Not quite: несомненно, undoubtedly, makes a claim stronger." },
+        { "id": "e", "label": "безусловно", "correct": false, "feedback": "Not quite: безусловно, certainly, makes a claim stronger." }
+      ],
+      "solution": "**по-видимому, вероятно, представляется, что.** Hedges let a careful writer claim exactly as much as the evidence supports. Несомненно and безусловно go the other way."
+    },
+    {
+      "id": "ru-argue-it-should-be-noted",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Begin an academic sentence impersonally: **It should be noted that…** (two words, a comma and что)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The verb is следовать in the third person singular, with no subject.",
+        "to note: отметить."
+      ],
+      "answers": [
+        "Следует отметить, что",
+        "Следует отметить что",
+        "Необходимо отметить, что",
+        "Необходимо отметить что",
+        "Стоит отметить, что",
+        "Стоит отметить что"
+      ],
+      "feedback": [
+        { "match": "Следует отмечать, что", "message": "Almost: one remark, one act: the perfective, Следует отметить, что…" },
+        { "match": "Следует отмечать что", "message": "Almost: one remark, one act: the perfective, Следует отметить, что…" },
+        { "match": "Я должен отметить, что", "message": "That is correct, but personal. Academic style prefers the impersonal: Следует отметить, что…" },
+        { "match": "Я должен отметить что", "message": "That is correct, but personal. Academic style prefers the impersonal: Следует отметить, что…" },
+        { "match": "Следует отметит, что", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Следует отметит что", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Необходимо отметит, что", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Необходимо отметит что", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Стоит отметит, что", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Стоит отметит что", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Следует отметить, что…** Impersonal phrases (следует, необходимо, нельзя не признать) let the writer step back. Note the comma before что."
+    },
+    {
+      "id": "ru-argue-verbal-noun",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Turn the verb into a verbal noun: **изучать язык → ___ языка**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The suffix is -ение.",
+        "The object goes into the genitive after the noun: языка."
+      ],
+      "answers": [
+        "изучение"
+      ],
+      "feedback": [
+        { "match": "изучания", "message": "Almost: the noun from изучать ends in -ение: изучение языка." },
+        { "match": "изучание", "message": "Almost: the suffix is -ение here: изучение языка." },
+        { "match": "изучения", "message": "Almost: that is the genitive. In the nominative: изучение языка." }
+      ],
+      "solution": "**изучение языка**, the study of a language. Verbal nouns turn actions into topics: использование, развитие, усвоение. Their object goes into the genitive."
+    },
+    {
+      "id": "ru-argue-nesmotrya",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Join the two sentences into one with **несмотря на то что**: **Он устал. Он продолжал работать.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "несмотря на то что introduces the concession: he was tired.",
+        "Don't add но: one connector is enough."
+      ],
+      "answers": [
+        "Несмотря на то что он устал, он продолжал работать",
+        "Несмотря на то что он устал он продолжал работать",
+        "Он продолжал работать, несмотря на то что устал",
+        "Он продолжал работать несмотря на то что устал",
+        "Он продолжал работать, несмотря на то что он устал",
+        "Он продолжал работать несмотря на то что он устал",
+        "Несмотря на то, что он устал, он продолжал работать",
+        "Он продолжал работать, несмотря на то, что устал",
+        "Он продолжал работать, несмотря на то, что он устал"
+      ],
+      "feedback": [
+        { "match": "Несмотря на то что он устал, но он продолжал работать", "message": "Almost: drop но. Несмотря на то что already sets up the contrast: Несмотря на то что он устал, он продолжал работать." },
+        { "match": "Несмотря на то что он устал но он продолжал работать", "message": "Almost: drop но. Несмотря на то что already sets up the contrast: Несмотря на то что он устал, он продолжал работать." },
+        { "match": "Несмотря на то что он устал, но продолжал работать", "message": "Almost: drop но, and give the main clause its subject: Несмотря на то что он устал, он продолжал работать." },
+        { "match": "Несмотря на то что он устал но продолжал работать", "message": "Almost: drop но, and give the main clause its subject: Несмотря на то что он устал, он продолжал работать." },
+        { "match": "Несмотря на он устал, он продолжал работать", "message": "Almost: before a clause, несмотря на needs то что: несмотря на то что он устал." },
+        { "match": "Несмотря на он устал он продолжал работать", "message": "Almost: before a clause, несмотря на needs то что: несмотря на то что он устал." },
+        { "match": "Несмотря на то что он устал, он продолжал работат", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Несмотря на то что он устал он продолжал работат", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Он продолжал работат, несмотря на то что устал", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Он продолжал работат несмотря на то что устал", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Он продолжал работат, несмотря на то что он устал", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Он продолжал работат несмотря на то что он устал", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Несмотря на то, что он устал, он продолжал работат", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Он продолжал работат, несмотря на то, что устал", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Он продолжал работат, несмотря на то, что он устал", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Несмотря на то что он устал, он продолжал работать.** Or the other way round: Он продолжал работать, несмотря на то что устал. A comma inside (несмотря на то, что) is also correct; но after the concession is not."
+    },
+    {
+      "id": "ru-argue-poskolku-means",
+      "type": "choice",
+      "prompt": "**Поскольку у взрослого есть опыт, он может анализировать грамматику.** What does **поскольку** mean here?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Why can the adult analyse grammar?",
+        "поскольку gives a reason, like так как."
+      ],
+      "options": [
+        { "id": "a", "label": "since, because", "correct": true, "feedback": "Yes: поскольку gives a reason the reader can accept, like так как." },
+        { "id": "b", "label": "as long as, while", "correct": false, "feedback": "Not yet: \"as long as\" is пока or если только. Поскольку gives the reason." },
+        { "id": "c", "label": "although", "correct": false, "feedback": "Not yet: \"although\" is хотя. Here the experience is the reason, not an obstacle." },
+        { "id": "d", "label": "so that", "correct": false, "feedback": "Not yet: \"so that\" is чтобы. Поскольку looks back to a cause." }
+      ],
+      "solution": "**since, because.** Поскольку and так как are the written reasons; потому что is more conversational and usually follows the main clause. A comma separates the clauses."
+    },
+    {
+      "id": "ru-argue-takim-obrazom",
+      "type": "choice",
+      "prompt": "In which sentence is **таким образом** the introductory \"thus, so\", which needs a comma?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "One sentence says how something was done.",
+        "The other sums up what has been shown."
+      ],
+      "options": [
+        { "id": "a", "label": "Таким образом, задача решена.", "correct": true, "feedback": "Yes: here таким образом sums up, \"thus\", and is set off by a comma." },
+        { "id": "b", "label": "Таким образом он и решил задачу.", "correct": false, "feedback": "Not yet: here it means \"in this way\", how he solved it. It is part of the sentence, so no comma." }
+      ],
+      "solution": "**Таким образом, задача решена.** Summing up, таким образом is an introductory word with a comma. Meaning \"in this way, by this means\", it is an ordinary adverbial phrase: Таким образом он и решил задачу."
+    },
+    {
+      "id": "ru-argue-whereas",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Fill the gap with the four-word connector for **whereas**: **Ребёнок усваивает грамматику незаметно, ___ взрослый её анализирует.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Literally: \"in that time as\".",
+        "It can also mean \"while\" in time."
+      ],
+      "answers": [
+        "в то время как",
+        "тогда как"
+      ],
+      "feedback": [
+        { "match": "пока", "message": "Almost: пока is \"while\" in time only. For the contrast \"whereas\", use в то время как." },
+        { "match": "а", "message": "That works in conversation! The task asks for the written four-word connector: в то время как." },
+        { "match": "в то время, как", "message": "Almost: no comma inside в то время как when it means \"whereas\"; the comma goes before it." }
+      ],
+      "solution": "**в то время как**: a contrast between two subjects, with a comma before it. Тогда как means the same and is a little more bookish."
+    },
+    {
+      "id": "ru-argue-predstavlyaetsya",
+      "type": "choice",
+      "prompt": "What does **Представляется, что этот вывод преждевременен** mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "представляется is reflexive, with no subject of its own.",
+        "In academic prose it offers the author's view, carefully."
+      ],
+      "options": [
+        { "id": "a", "label": "It would seem that this conclusion is premature.", "correct": true, "feedback": "Yes: представляется is a polite, impersonal \"it seems to me\"." },
+        { "id": "b", "label": "This conclusion is presented as premature.", "correct": false, "feedback": "Not yet: nobody presents anything. Представляется, что is a hedge: \"it would seem that\"." },
+        { "id": "c", "label": "Imagine that this conclusion is premature.", "correct": false, "feedback": "Not yet: \"imagine\" would be представьте. Представляется offers the author's view." },
+        { "id": "d", "label": "This conclusion introduces itself too early.", "correct": false, "feedback": "Not yet: a literal reading of представляться (to introduce oneself) doesn't fit here. It means \"it seems\"." }
+      ],
+      "solution": "**It would seem that this conclusion is premature.** Представляется, что… lets an author state a view without saying я: a hedge typical of Russian academic prose."
+    },
+    {
+      "id": "ru-argue-yavlyaetsya",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Rewrite in academic style, with **являться** instead of the dash: **Казань — столица Татарстана.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "являться takes the instrumental.",
+        "столица → столицей."
+      ],
+      "answers": [
+        "Казань является столицей Татарстана"
+      ],
+      "feedback": [
+        { "match": "Казань является столица Татарстана", "message": "Almost: являться takes the instrumental: является столицей." },
+        { "match": "Казань является столицы Татарстана", "message": "Almost: not the genitive but the instrumental: является столицей Татарстана." },
+        { "match": "Казань есть столица Татарстана", "message": "Almost: есть is not used this way today. In academic style: Казань является столицей Татарстана." },
+        { "match": "Казан является столицей Татарстана", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Казань является столицей Татарстана.** Являться + instrumental is the copula of definitions and official texts; in speech, the dash is enough: Казань — столица Татарстана."
+    },
+    {
+      "id": "ru-argue-essay-shape",
+      "type": "choice",
+      "prompt": "In the lesson's essay, what does the third paragraph, beginning **Однако нельзя не признать…**, do?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "нельзя не признать: one has to admit.",
+        "Then comes тем не менее."
+      ],
+      "options": [
+        { "id": "a", "label": "It admits a counter-argument and answers it.", "correct": true, "feedback": "Yes: the difficulties of adult learners, then тем не менее: they can be overcome." },
+        { "id": "b", "label": "It states the thesis.", "correct": false, "feedback": "Not yet: the thesis comes in the first paragraph, after с другой стороны." },
+        { "id": "c", "label": "It sums up the whole essay.", "correct": false, "feedback": "Not yet: the summing up comes last, with таким образом and следовательно." },
+        { "id": "d", "label": "It lists the arguments for the thesis.", "correct": false, "feedback": "Not yet: those are in the second paragraph, with во-первых, во-вторых and кроме того." }
+      ],
+      "solution": "**It admits a counter-argument and answers it.** Однако нельзя не признать… concedes; тем не менее… replies. An essay that faces the other side is more convincing than one that ignores it."
+    }
+  ]
+}
