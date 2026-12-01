@@ -1,0 +1,516 @@
+{
+  "lesson": "vishazi-rejeshi",
+  "exercises": [
+    {
+      "id": "ki-vishazi-rejeshi-nilimwona",
+      "type": "choice",
+      "prompt": "Tafsiri: **Mtu ambaye nilimwona jana ni mwalimu wangu.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*-m-* katika *nilimwona* ni yambwa (yeye). Je, Kiingereza kinairudia baada ya *who*?",
+        "Kwa watu tunatumia *who* au *that*, au tunaacha kiwakilishi."
+      ],
+      "solution": "**The man I saw yesterday is my teacher.** (au *The man who I saw…*, *The man that I saw…*). *who* tayari inasimama mahali pa *him*, kwa hiyo hatuongezi *him*. Na kwa sababu ni yambwa, kiwakilishi kinaweza kuachwa kabisa.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The man I saw yesterday is my teacher.*",
+          "correct": true,
+          "feedback": "Sahihi! Hakuna *him* ya ziada, na kiwakilishi cha yambwa kimeachwa."
+        },
+        {
+          "id": "b",
+          "label": "*The man who I saw him yesterday is my teacher.*",
+          "correct": false,
+          "feedback": "Umekaribia: *him* inatokana na *-m-* ya *nilimwona*. Katika Kiingereza, *who* tayari inasimama mahali pake: *the man who I saw*."
+        },
+        {
+          "id": "c",
+          "label": "*The man which I saw yesterday is my teacher.*",
+          "correct": false,
+          "feedback": "Umekaribia: *which* ni kwa vitu na wanyama. Kwa mtu: *who*, *that*, au acha kiwakilishi."
+        }
+      ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-anaishi-jirani",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Jaza kiwakilishi rejeshi: **The woman ______ lives next door is a doctor.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Je, tunazungumzia mtu au kitu?",
+        "Kiwakilishi hiki ni kiima cha *lives*, kwa hiyo hakiwezi kuachwa."
+      ],
+      "solution": "**who** (au **that**): *The woman who lives next door is a doctor.* Kwa watu tunatumia *who* au *that*. Hapa kiwakilishi ni kiima cha *lives*, kwa hiyo hakiwezi kuachwa.",
+      "answers": [
+        "who",
+        "that",
+        "The woman who lives next door is a doctor",
+        "The woman that lives next door is a doctor"
+      ],
+      "feedback": [
+        {
+          "match": "which",
+          "message": "Umekaribia: *which* ni kwa vitu na wanyama. Kwa mwanamke: *who* au *that*."
+        },
+        {
+          "match": "whose",
+          "message": "Umekaribia: *whose* inaonyesha umiliki (*whose car…*). Hapa unahitaji *who*."
+        },
+        {
+          "match": "whom",
+          "message": "Umekaribia: *whom* hutumika kwa yambwa tu katika Kiingereza rasmi. Hapa ni kiima: *who*."
+        }
+      ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-nilikuambia",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Jaza kiwakilishi rejeshi: **This is the book ______ I told you about.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Tunazungumzia kitu.",
+        "*what* haitumiki baada ya nomino."
+      ],
+      "solution": "**that** (au **which**): *This is the book that I told you about.* Kwa sababu ni yambwa, unaweza pia kukiacha kabisa: *This is the book I told you about.* Ona kihusishi *about* kinavyobaki mwishoni.",
+      "answers": [
+        "that",
+        "which",
+        "This is the book that I told you about",
+        "This is the book which I told you about",
+        "This is the book I told you about"
+      ],
+      "feedback": [
+        {
+          "match": "what",
+          "message": "Umekaribia: baada ya nomino, Kiingereza sanifu hakitumii *what*. Tumia *that* au *which*."
+        },
+        {
+          "match": "who",
+          "message": "Umekaribia: *who* ni kwa watu. Kwa kitabu: *that* au *which*."
+        },
+        {
+          "match": "where",
+          "message": "Bado: *where* ni kwa mahali. Kitabu ni kitu: *that* au *which*."
+        }
+      ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-nilichonunua",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri: **Kitabu nilichonunua ni kizuri sana.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*-cho-* ni o-rejeshi; kwa Kiingereza: *that*, *which*, au hakuna kiwakilishi.",
+        "Usirudie *it* baada ya *bought*."
+      ],
+      "solution": "**The book I bought is very good.** (au *The book that I bought…*, *The book which I bought…*). Kama *nilichonunua* kilivyo kifupi kuliko *ambacho nilinunua*, Kiingereza kinaweza kuacha kiwakilishi cha yambwa.",
+      "answers": [
+        "The book I bought is very good",
+        "The book I bought is really good",
+        "The book I bought is very nice",
+        "The book I bought is great",
+        "The book that I bought is very good",
+        "The book that I bought is really good",
+        "The book that I bought is very nice",
+        "The book that I bought is great",
+        "The book which I bought is very good",
+        "The book which I bought is really good",
+        "The book which I bought is very nice",
+        "The book which I bought is great"
+      ],
+      "feedback": [
+        {
+          "match": "The book that I bought it is very good",
+          "message": "Umekaribia: *it* ni ya ziada. *that* tayari inasimama mahali pa kitabu: *The book that I bought is very good*."
+        },
+        {
+          "match": "The book I bought it is very good",
+          "message": "Umekaribia: *it* ni ya ziada: *The book I bought is very good*."
+        },
+        {
+          "match": "The book what I bought is very good",
+          "message": "Umekaribia: tumia *that* au *which*, au acha kiwakilishi: *The book I bought is very good*."
+        },
+        {
+          "match": "The book I bought is very well",
+          "message": "Umekaribia: kwa kitabu tunahitaji kivumishi *good*, si kielezi *well*."
+        }
+      ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-whose",
+      "type": "choice",
+      "prompt": "Tafsiri: **Mwanafunzi ambaye baba yake ni daktari amepata ufadhili.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*ambaye … yake* inaonyesha umiliki.",
+        "Kiingereza kina neno moja kwa hilo."
+      ],
+      "solution": "**The student whose father is a doctor has got a scholarship.** *whose* inachukua nafasi ya *ambaye … yake*, na haibadiliki kwa mtu au kitu. (Kiingereza cha Marekani husema pia *has gotten*.)",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The student whose father is a doctor has got a scholarship.*",
+          "correct": true,
+          "feedback": "Sahihi! *whose* kwa umiliki."
+        },
+        {
+          "id": "b",
+          "label": "*The student who his father is a doctor has got a scholarship.*",
+          "correct": false,
+          "feedback": "Umekaribia: *who his* ni tafsiri ya *ambaye … yake*. Kiingereza kina neno moja: *whose*."
+        },
+        {
+          "id": "c",
+          "label": "*The student which father is a doctor has got a scholarship.*",
+          "correct": false,
+          "feedback": "Bado: *which* haionyeshi umiliki, na si kwa watu. Tumia *whose*."
+        }
+      ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-nilikozaliwa",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri: **Huu ndio mji nilikozaliwa.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*-ko-* ni mahali: *where*.",
+        "Kuzaliwa: *I was born*."
+      ],
+      "solution": "**This is the town where I was born.** Inakubalika pia *the town I was born in* (kihusishi mwishoni) na *city* au *village* badala ya *town*. Usiongeze *there* mwishoni.",
+      "answers": [
+        "This is the town where I was born",
+        "This is the town I was born in",
+        "This is the town that I was born in",
+        "This is the town which I was born in",
+        "This is the town in which I was born",
+        "This is the city where I was born",
+        "This is the city I was born in",
+        "This is the city that I was born in",
+        "This is the city which I was born in",
+        "This is the city in which I was born",
+        "This is the village where I was born",
+        "This is the village I was born in",
+        "This is the village that I was born in",
+        "This is the village which I was born in",
+        "This is the village in which I was born",
+        "This is the place where I was born",
+        "This is the place I was born in",
+        "This is the place that I was born in",
+        "This is the place which I was born in",
+        "This is the place in which I was born"
+      ],
+      "feedback": [
+        {
+          "match": "This is the town where I was born there",
+          "message": "Umekaribia: *where* tayari inamaanisha “mahali hapo”, kwa hiyo *there* ni ya ziada."
+        },
+        {
+          "match": "This is the town where I born",
+          "message": "Umekaribia sana: kuzaliwa ni *was born*: *where I was born*."
+        },
+        {
+          "match": "This is the town which I was born",
+          "message": "Umekaribia: kwa *which* unahitaji kihusishi (*which I was born in*), au tumia *where*."
+        },
+        {
+          "match": "This is the town when I was born",
+          "message": "Umekaribia: *when* ni kwa wakati. Kwa mahali: *where*."
+        }
+      ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-dada-mmoja",
+      "type": "choice",
+      "prompt": "Una dada mmoja tu. Tafsiri: **Dada yangu, ambaye anaishi Arusha, ni muuguzi.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Kishazi hiki kinaongeza habari tu; hakitaji ni dada yupi.",
+        "Kishazi chenye koma hakitumii *that*."
+      ],
+      "solution": "**My sister, who lives in Arusha, is a nurse.** Kwa sababu una dada mmoja tu, kishazi ni habari ya ziada: kinawekwa kati ya koma na kinatumia *who*, si *that*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*My sister, who lives in Arusha, is a nurse.*",
+          "correct": true,
+          "feedback": "Sahihi! Koma na *who* kwa habari ya ziada."
+        },
+        {
+          "id": "b",
+          "label": "*My sister, that lives in Arusha, is a nurse.*",
+          "correct": false,
+          "feedback": "Umekaribia: kishazi chenye koma hakitumii *that*. Tumia *who*."
+        },
+        {
+          "id": "c",
+          "label": "*My sister who lives in Arusha is a nurse.*",
+          "correct": false,
+          "feedback": "Umekaribia: bila koma, sentensi inaashiria kwamba una dada zaidi ya mmoja, na unazungumzia yule wa Arusha."
+        }
+      ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-kaka-kampala",
+      "type": "choice",
+      "prompt": "Rafiki yako anaandika: *My brother who lives in Kampala is an engineer.* (bila koma). Sentensi hii inaashiria nini?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Kishazi bila koma kinabainisha: kinatuambia ni yupi.",
+        "Kama kuna haja ya kubainisha, kuna zaidi ya mmoja."
+      ],
+      "solution": "**Ana kaka zaidi ya mmoja, na anazungumzia yule anayeishi Kampala.** Kishazi kinachobainisha (bila koma) kinatofautisha kaka huyu na wengine. Kwa koma (*My brother, who lives in Kampala, …*) ingemaanisha ana kaka mmoja tu.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ana kaka zaidi ya mmoja; huyu ni yule wa Kampala.",
+          "correct": true,
+          "feedback": "Sahihi! Bila koma, kishazi kinabainisha ni kaka yupi."
+        },
+        {
+          "id": "b",
+          "label": "Ana kaka mmoja tu, ambaye kwa njia anaishi Kampala.",
+          "correct": false,
+          "feedback": "Umekaribia: hiyo ingeandikwa kwa koma: *My brother, who lives in Kampala, is an engineer.*"
+        },
+        {
+          "id": "c",
+          "label": "Kaka yake anahamia Kampala hivi karibuni.",
+          "correct": false,
+          "feedback": "Bado: *lives* ni wakati uliopo sahili; anaishi huko sasa."
+        }
+      ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-lugha-tano",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Unganisha sentensi mbili kuwa moja kwa kishazi rejeshi: **I met a girl. She speaks five languages.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*She* ndiye *a girl*; badilisha *She* kuwa kiwakilishi rejeshi.",
+        "Usibakize *she* baada ya kiwakilishi rejeshi."
+      ],
+      "solution": "**I met a girl who speaks five languages.** (au *that speaks*). *who* inachukua nafasi ya *she*, kwa hiyo *she* inaondoka. Kiwakilishi hiki ni kiima cha *speaks*, kwa hiyo hakiwezi kuachwa.",
+      "answers": [
+        "I met a girl who speaks five languages",
+        "I met a girl that speaks five languages"
+      ],
+      "feedback": [
+        {
+          "match": "I met a girl who she speaks five languages",
+          "message": "Umekaribia: *who* tayari inasimama mahali pa *she*, kwa hiyo ondoa *she*: *who speaks five languages*."
+        },
+        {
+          "match": "I met a girl speaks five languages",
+          "message": "Umekaribia: kiwakilishi hiki ni kiima, kwa hiyo hakiwezi kuachwa: *a girl who speaks…*"
+        },
+        {
+          "match": "I met a girl which speaks five languages",
+          "message": "Umekaribia: msichana ni mtu: *who* au *that*."
+        },
+        {
+          "match": "I met a girl who speak five languages",
+          "message": "Umekaribia sana: *a girl* ni umoja, kwa hiyo *speaks*."
+        }
+      ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-kuacha-who",
+      "type": "choice",
+      "prompt": "Katika sentensi ipi unaweza kuacha *who* bila kubadilisha maana wala kuvunja sarufi?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Kiwakilishi kinaweza kuachwa kikiwa yambwa, yaani kukiwa na kiima kingine baada yake.",
+        "Vishazi vyenye koma havikubali kuacha kiwakilishi."
+      ],
+      "solution": "**The man who I met yesterday was very kind.** Baada ya *who* kuna kiima kingine (*I*), kwa hiyo *who* ni yambwa na inaweza kuachwa: *The man I met yesterday…*. Katika sentensi ya pili *who* ni kiima, na katika ya tatu kishazi kina koma.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The man who I met yesterday was very kind.*",
+          "correct": true,
+          "feedback": "Sahihi! *who* ni yambwa hapa: *The man I met yesterday…*"
+        },
+        {
+          "id": "b",
+          "label": "*The man who called you is waiting outside.*",
+          "correct": false,
+          "feedback": "Bado: *who* ni kiima cha *called*. Bila hiyo, sentensi ingekuwa *The man called you…*, maana tofauti."
+        },
+        {
+          "id": "c",
+          "label": "*My father, who is a farmer, grows coffee.*",
+          "correct": false,
+          "feedback": "Bado: kishazi chenye koma hakikubali kuacha kiwakilishi."
+        }
+      ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-niliyezungumza-naye",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri: **Huyu ndiye mtu niliyezungumza naye.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*kuzungumza na* ni *speak to* au *talk to*.",
+        "Kihusishi *to* kinabaki mwishoni, bila *him* au *her*."
+      ],
+      "solution": "**This is the person I spoke to.** (au *talked to*, *who I spoke to*). Kihusishi kinabaki mwishoni, peke yake. Kwa mtindo rasmi sana: *This is the person to whom I spoke.*",
+      "answers": [
+        "This is the person I spoke to",
+        "This is the person who I spoke to",
+        "This is the person that I spoke to",
+        "This is the person whom I spoke to",
+        "This is the person I talked to",
+        "This is the person who I talked to",
+        "This is the person that I talked to",
+        "This is the person whom I talked to",
+        "This is the person I spoke with",
+        "This is the person who I spoke with",
+        "This is the person that I spoke with",
+        "This is the person whom I spoke with",
+        "This is the person I talked with",
+        "This is the person who I talked with",
+        "This is the person that I talked with",
+        "This is the person whom I talked with",
+        "This is the person to whom I spoke",
+        "This is the person with whom I spoke",
+        "This is the man I spoke to",
+        "This is the man who I spoke to",
+        "This is the man that I spoke to",
+        "This is the man whom I spoke to",
+        "This is the man I talked to",
+        "This is the man who I talked to",
+        "This is the man that I talked to",
+        "This is the man whom I talked to",
+        "This is the man I spoke with",
+        "This is the man who I spoke with",
+        "This is the man that I spoke with",
+        "This is the man whom I spoke with",
+        "This is the man I talked with",
+        "This is the man who I talked with",
+        "This is the man that I talked with",
+        "This is the man whom I talked with",
+        "This is the man to whom I spoke",
+        "This is the man with whom I spoke",
+        "This is the woman I spoke to",
+        "This is the woman who I spoke to",
+        "This is the woman that I spoke to",
+        "This is the woman whom I spoke to",
+        "This is the woman I talked to",
+        "This is the woman who I talked to",
+        "This is the woman that I talked to",
+        "This is the woman whom I talked to",
+        "This is the woman I spoke with",
+        "This is the woman who I spoke with",
+        "This is the woman that I spoke with",
+        "This is the woman whom I spoke with",
+        "This is the woman I talked with",
+        "This is the woman who I talked with",
+        "This is the woman that I talked with",
+        "This is the woman whom I talked with",
+        "This is the woman to whom I spoke",
+        "This is the woman with whom I spoke"
+      ],
+      "feedback": [
+        {
+          "match": "This is the person I spoke to him",
+          "message": "Umekaribia: *him* ni ya ziada. Kihusishi kinabaki peke yake mwishoni: *the person I spoke to*."
+        },
+        {
+          "match": "This is the person I spoke",
+          "message": "Umekaribia sana: *speak* inahitaji *to* hapa: *the person I spoke to*."
+        },
+        {
+          "match": "This is the person I spoke with him",
+          "message": "Umekaribia: ondoa *him*: *the person I spoke with*."
+        }
+      ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-jambo-ambalo",
+      "type": "choice",
+      "prompt": "Tafsiri: **Alifaulu mtihani, jambo ambalo liliwashangaza wote.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*jambo ambalo* hurejelea wazo zima la sentensi iliyotangulia.",
+        "Baada ya koma, kiwakilishi kipi hurejelea sentensi nzima?"
+      ],
+      "solution": "**He passed the exam, which surprised everyone.** (au *She passed…*). *which* baada ya koma inaweza kurejelea wazo zima la sentensi iliyotangulia, kama *jambo ambalo*. *what* na *that* hazifai hapa.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*He passed the exam, which surprised everyone.*",
+          "correct": true,
+          "feedback": "Sahihi! *which* inarejelea tukio zima la kufaulu."
+        },
+        {
+          "id": "b",
+          "label": "*He passed the exam, what surprised everyone.*",
+          "correct": false,
+          "feedback": "Umekaribia: *what* haitumiki kurejelea sentensi iliyotangulia. Tumia *which*."
+        },
+        {
+          "id": "c",
+          "label": "*He passed the exam, that surprised everyone.*",
+          "correct": false,
+          "feedback": "Umekaribia: baada ya koma, *that* haitumiki kama kiwakilishi rejeshi. Tumia *which*."
+        }
+      ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-siku-tulipokutana",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Jaza: **I'll never forget the day ______ we met.** (Sitaisahau siku tulipokutana.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*-po-* hapa ni ya wakati.",
+        "Unaweza pia kutumia *that*, au kuacha pengo tupu katika mazungumzo."
+      ],
+      "solution": "**when**: *I'll never forget the day when we met.* Inakubalika pia *that* na *on which* (rasmi). Katika mazungumzo mara nyingi huachwa: *the day we met*.",
+      "answers": [
+        "when",
+        "that",
+        "on which",
+        "I'll never forget the day when we met",
+        "I'll never forget the day we met",
+        "I will never forget the day when we met",
+        "I will never forget the day we met"
+      ],
+      "feedback": [
+        {
+          "match": "where",
+          "message": "Umekaribia: *where* ni kwa mahali. Kwa siku (wakati): *when*."
+        },
+        {
+          "match": "which",
+          "message": "Umekaribia: kwa *which* unahitaji kihusishi: *on which*. Rahisi zaidi: *when*."
+        },
+        {
+          "match": "who",
+          "message": "Bado: *who* ni kwa watu. Kwa wakati: *when*."
+        }
+      ]
+    }
+  ]
+}
