@@ -1,0 +1,272 @@
+{
+  "lesson": "a-an-the",
+  "exercises": [
+    {
+      "id": "ag-vah-engineer-hai",
+      "type": "text",
+      "lang": "en",
+      "prompt": "अंग्रेज़ी में लिखिए (एक महिला के बारे में): **वह इंजीनियर है।**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "हिन्दी में पेशे से पहले कुछ नहीं लगता, पर अंग्रेज़ी में गिनी जा सकने वाली एकवचन संज्ञा अकेली नहीं आती।",
+        "*engineer* स्वर-ध्वनि (“इंजीनियर”) से शुरू होता है: *a* या *an*?"
+      ],
+      "solution": "**She is an engineer.** (*She's an engineer.*) पेशा बताते समय एकवचन संज्ञा से पहले *a/an* ज़रूरी है। *engineer* मन में देवनागरी में “इंजीनियर” है, यानी स्वर से शुरू, इसलिए *an*। हिन्दी में “वह” स्त्री और पुरुष दोनों के लिए है, पर यहाँ महिला की बात है, इसलिए *she*।",
+      "answers": [
+        "She is an engineer",
+        "She's an engineer"
+      ],
+      "feedback": [
+        { "match": "She is engineer", "message": "लगभग: हिन्दी में कुछ नहीं लगता, पर अंग्रेज़ी में यहाँ आर्टिकल ज़रूरी है: *She is an engineer*।" },
+        { "match": "She is a engineer", "message": "लगभग: *engineer* स्वर-ध्वनि से शुरू होता है (“इंजीनियर”), इसलिए *an*: *She is an engineer*।" },
+        { "match": "He is an engineer", "message": "लगभग: आर्टिकल बिल्कुल सही है! पर बात एक महिला की है, इसलिए *She is an engineer*।" },
+        { "match": "She is the engineer", "message": "लगभग: *the engineer* का मतलब होगा “वही इंजीनियर, जिसकी हम बात कर रहे थे”। सिर्फ़ पेशा बताने के लिए *an engineer*।" }
+      ]
+    },
+    {
+      "id": "ag-delhi-gaya",
+      "type": "choice",
+      "prompt": "ख़ाली जगह के लिए सही विकल्प चुनिए: *Last month I went to ___ Delhi to see my cousin.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "पहला सवाल: क्या यह कोई नाम है?",
+        "शहरों, राज्यों और ज़्यादातर देशों के नाम के साथ कोई आर्टिकल नहीं आता।"
+      ],
+      "solution": "**कुछ नहीं** → *Last month I went to Delhi.* शहरों के नाम के साथ कोई आर्टिकल नहीं आता, जैसे *Mumbai*, *Patna*, *Kerala* और *India* के साथ भी नहीं। *the* सिर्फ़ ख़ास तरह के नामों के साथ आता है: नदियाँ (*the Ganga*), पर्वतमालाएँ (*the Himalayas*), *the USA*, *the UK* जैसे देश।",
+      "options": [
+        { "id": "a", "label": "(कुछ नहीं)", "correct": true, "feedback": "बिल्कुल सही! शहर के नाम से पहले कोई आर्टिकल नहीं: *to Delhi*।" },
+        { "id": "b", "label": "the", "correct": false, "feedback": "अभी नहीं: *the* नदियों, पर्वतमालाओं और *the UK* जैसे नामों के साथ आता है, शहरों के साथ नहीं।" },
+        { "id": "c", "label": "a", "correct": false, "feedback": "अभी नहीं: *a* का मतलब है “कोई एक”, और दिल्ली तो एक ही है। नाम से पहले कुछ नहीं लगता।" }
+      ]
+    },
+    {
+      "id": "ag-zindagi-chhoti",
+      "type": "text",
+      "lang": "en",
+      "prompt": "अंग्रेज़ी में लिखिए: **ज़िंदगी छोटी होती है।**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“होती है” बताता है कि यह आम बात है, किसी ख़ास ज़िंदगी की नहीं।",
+        "आम अर्थ में *life* से पहले कुछ नहीं लगता।"
+      ],
+      "solution": "**Life is short.** यह एक आम बात है, इसलिए *life* से पहले कोई आर्टिकल नहीं। *love*, *money*, *time*, *nature* और *health* के साथ भी आम अर्थ में ऐसा ही होता है। *the* तभी, जब बात ख़ास हो: *The life of a farmer is hard.*",
+      "answers": [
+        "Life is short"
+      ],
+      "feedback": [
+        { "match": "The life is short", "message": "लगभग: आम बात में अंग्रेज़ी *life* से पहले *the* नहीं लगाती: *Life is short*।" },
+        { "match": "A life is short", "message": "लगभग: आम अर्थ में *life* अकेला आता है: *Life is short*।" },
+        { "match": "Life is small", "message": "लगभग: ज़िंदगी या समय के लिए “छोटी” = *short*; *small* आकार के लिए है: *Life is short*।" }
+      ]
+    },
+    {
+      "id": "ag-an-wale-shabd",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "**सभी** शब्द चुनिए जिनसे पहले **an** आएगा।",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "स्पेलिंग नहीं, पहली **ध्वनि** देखिए। शब्द को मन में देवनागरी में लिखिए।",
+        "तीन शब्द स्वर-ध्वनि से शुरू होते हैं: एक में *h* चुप है, और दो अक्षर-अक्षर बोले जाते हैं।"
+      ],
+      "solution": "**an hour** (“आवर”: *h* चुप), **an NGO** (“एन-जी-ओ”) और **an FIR** (“एफ़-आई-आर”)। बाक़ी तीन व्यंजन-ध्वनि से शुरू होते हैं: *a university* (“यूनिवर्सिटी”: य), *a European* (“यूरोपियन”: य) और *a one-rupee coin* (“वन”: व)। लिखे हुए स्वर-अक्षर (*u*, *E*, *o*) धोखा देते हैं; फ़ैसला ध्वनि करती है।",
+      "options": [
+        { "id": "a", "label": "___ hour", "correct": true, "feedback": "हाँ: *h* बोला नहीं जाता, “आवर”, इसलिए *an hour*।" },
+        { "id": "b", "label": "___ university", "correct": false, "feedback": "नहीं: “यूनिवर्सिटी” य-ध्वनि से शुरू होता है, जो व्यंजन है: *a university*।" },
+        { "id": "c", "label": "___ NGO", "correct": true, "feedback": "हाँ: *N* को “एन” बोलते हैं, स्वर से शुरू: *an NGO*।" },
+        { "id": "d", "label": "___ European city", "correct": false, "feedback": "नहीं: “यूरोपियन” भी य-ध्वनि से शुरू होता है: *a European city*।" },
+        { "id": "e", "label": "___ FIR", "correct": true, "feedback": "हाँ: *F* को “एफ़” बोलते हैं, स्वर से शुरू: *an FIR*।" },
+        { "id": "f", "label": "___ one-rupee coin", "correct": false, "feedback": "नहीं: *one* “वन” बोला जाता है, व-ध्वनि से: *a one-rupee coin*।" }
+      ]
+    },
+    {
+      "id": "ag-the-wale-naam",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "**सभी** नाम चुनिए जिनसे पहले **the** आता है।",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "नदियाँ, पर्वतमालाएँ, महासागर, मशहूर इमारतें, और बहुवचन या *States/Kingdom* वाले देश *the* लेते हैं।",
+        "राज्य, अकेला पहाड़ और *Lake* वाली झील *the* नहीं लेते।"
+      ],
+      "solution": "*the* लेते हैं: **the Netherlands** (बहुवचन नाम), **the Himalayas** (पर्वतमाला), **the Indian Ocean** (महासागर) और **the Taj Mahal** (मशहूर इमारत)। बिना आर्टिकल: *Kerala* (राज्य), *Mount Everest* (अकेला पहाड़, नाम में *Mount*) और *Dal Lake* (झील)।",
+      "options": [
+        { "id": "a", "label": "Netherlands", "correct": true, "feedback": "हाँ: बहुवचन नाम वाला देश: *the Netherlands*।" },
+        { "id": "b", "label": "Kerala", "correct": false, "feedback": "नहीं: राज्यों के नाम से पहले कुछ नहीं: *Kerala*।" },
+        { "id": "c", "label": "Himalayas", "correct": true, "feedback": "हाँ: पर्वतमाला: *the Himalayas*।" },
+        { "id": "d", "label": "Mount Everest", "correct": false, "feedback": "नहीं: अकेला पहाड़, और नाम में *Mount* है: *Mount Everest*।" },
+        { "id": "e", "label": "Indian Ocean", "correct": true, "feedback": "हाँ: महासागर: *the Indian Ocean*।" },
+        { "id": "f", "label": "Dal Lake", "correct": false, "feedback": "नहीं: झीलों के नाम से पहले कुछ नहीं: *Dal Lake*, *Lake Chilika*।" },
+        { "id": "g", "label": "Taj Mahal", "correct": true, "feedback": "हाँ: मशहूर इमारत: *the Taj Mahal*।" }
+      ]
+    },
+    {
+      "id": "ag-bay-of-bengal",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ख़ाली जगह भरिए: **The Ganga flows into ___ Bay of Bengal.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "सागर, महासागर और खाड़ी के नाम किस तरह के हैं?",
+        "नाम में *of* भी है।"
+      ],
+      "solution": "**the** → *The Ganga flows into the Bay of Bengal.* खाड़ी, सागर और महासागर के नाम *the* लेते हैं (*the Arabian Sea*, *the Indian Ocean*), और *of* वाले नाम भी (*the Bay of Bengal*, *the University of Delhi*)। नदी के नाम से पहले भी *the* है: *The Ganga*।",
+      "answers": [
+        "the",
+        "The Ganga flows into the Bay of Bengal"
+      ],
+      "feedback": [
+        { "match": "a", "message": "अभी नहीं: बंगाल की खाड़ी एक ही है, और सब जानते हैं कि कौन-सी। ऐसे नामों के साथ *the*: *the Bay of Bengal*।" },
+        { "match": "The Ganga flows into Bay of Bengal", "message": "लगभग: *of* वाले नाम और खाड़ियाँ *the* लेती हैं: *into the Bay of Bengal*।" },
+        { "match": "Ganga flows into the Bay of Bengal", "message": "लगभग: भारत में नदी का नाम अक्सर बिना *the* के आता है, पर इस वाक्य में ख़ाली जगह के लिए बस *the* लिखना है: *The Ganga flows into the Bay of Bengal.*" }
+      ]
+    },
+    {
+      "id": "ag-school-ya-the-school",
+      "type": "choice",
+      "prompt": "आप बेटे की टीचर से मिलने स्कूल गईं, पढ़ने नहीं। ख़ाली जगह भरिए: *Yesterday I went to ___ school to meet my son's teacher.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "आप स्कूल के असली काम (पढ़ाई) के लिए गईं, या उस इमारत में किसी से मिलने?",
+        "जगह का काम = कुछ नहीं; ख़ास इमारत = *the*।"
+      ],
+      "solution": "**the** → *I went to the school to meet my son's teacher.* आप वहाँ पढ़ने नहीं, उस ख़ास इमारत में किसी से मिलने गईं, इसलिए *the school*। बच्चे जब पढ़ने जाते हैं, तब *go to school*, बिना आर्टिकल। यही फ़र्क़ *in hospital* (मरीज़) और *to the hospital* (मिलने) में है।",
+      "options": [
+        { "id": "a", "label": "(कुछ नहीं)", "correct": false, "feedback": "अभी नहीं: *go to school* का मतलब है पढ़ने जाना। आप तो मिलने गई थीं, इसलिए *the school*।" },
+        { "id": "b", "label": "the", "correct": true, "feedback": "बिल्कुल सही! ख़ास इमारत, किसी से मिलने: *the school*।" },
+        { "id": "c", "label": "a", "correct": false, "feedback": "अभी नहीं: *a school* का मतलब होगा “कोई एक स्कूल”, पर यह आपके बेटे का जाना-पहचाना स्कूल है।" }
+      ]
+    },
+    {
+      "id": "ag-ek-hi-school",
+      "type": "text",
+      "lang": "en",
+      "prompt": "वाक्य पूरा कीजिए (= हम दोनों **एक ही** स्कूल में पढ़ते थे): **We went to ______ school.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "हिन्दी का “एक ही” यहाँ गिनती नहीं, “वही” बताता है।",
+        "दो शब्द चाहिए: एक आर्टिकल और “वही” वाला शब्द।"
+      ],
+      "solution": "**the same** → *We went to the same school.* हिन्दी का “एक ही” यहाँ “वही” के अर्थ में है, और अंग्रेज़ी में इसके लिए *the same* है। *same* से पहले हमेशा *the* आता है: *the same day*, *the same colour*। (*We studied at the same school* भी बिल्कुल ठीक है।)",
+      "answers": [
+        "the same",
+        "We went to the same school"
+      ],
+      "feedback": [
+        { "match": "one", "message": "लगभग: *one school* सुनकर लगेगा कि आप स्कूलों की गिनती कर रहे हैं। “एक ही” = *the same*।" },
+        { "match": "same", "message": "लगभग: *same* से पहले हमेशा *the* आता है: *the same school*।" },
+        { "match": "a same", "message": "लगभग: *same* के साथ *a* नहीं, हमेशा *the*: *the same school*।" },
+        { "match": "the one", "message": "लगभग: “एक ही” यहाँ “वही” है: *the same school*।" }
+      ]
+    },
+    {
+      "id": "ag-kutte-wafadar",
+      "type": "choice",
+      "prompt": "“**कुत्ते वफ़ादार होते हैं।**” इसका सबसे स्वाभाविक अंग्रेज़ी रूप कौन-सा है?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“होते हैं” बताता है कि यह आम बात है, किन्हीं ख़ास कुत्तों की नहीं।",
+        "आम बात में बहुवचन संज्ञा से पहले कुछ नहीं लगता।"
+      ],
+      "solution": "**Dogs are loyal.** आम बात में बहुवचन संज्ञा अकेली आती है। *The dogs are loyal* का मतलब होगा “ये (ख़ास) कुत्ते वफ़ादार हैं”, जैसे *The dogs in our lane…*। *A dog is loyal* भी व्याकरण के हिसाब से ठीक है (कोई भी कुत्ता), पर रोज़ की बोलचाल में बहुवचन ज़्यादा स्वाभाविक है।",
+      "options": [
+        { "id": "a", "label": "Dogs are loyal.", "correct": true, "feedback": "बिल्कुल सही! आम बात, बहुवचन, कोई आर्टिकल नहीं।" },
+        { "id": "b", "label": "The dogs are loyal.", "correct": false, "feedback": "अभी नहीं: *the dogs* का मतलब है कुछ ख़ास कुत्ते, जिन्हें हम दोनों जानते हैं। आम बात के लिए *Dogs are loyal*।" },
+        { "id": "c", "label": "A dogs are loyal.", "correct": false, "feedback": "अभी नहीं: *a* सिर्फ़ एकवचन के साथ आता है, *dogs* के साथ नहीं।" },
+        { "id": "d", "label": "Dog is loyal.", "correct": false, "feedback": "अभी नहीं: गिनी जा सकने वाली एकवचन संज्ञा अकेली नहीं आती। आम बात के लिए बहुवचन: *Dogs are loyal*।" }
+      ]
+    },
+    {
+      "id": "ag-kuchh-dost",
+      "type": "choice",
+      "prompt": "आप नए शहर में हैं, पर ख़ुश हैं: “**यहाँ मेरे कुछ दोस्त हैं, इसलिए अकेलापन नहीं लगता।**” सही वाक्य चुनिए।",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "भाव अच्छा है: दोस्त हैं, कमी नहीं।",
+        "*friends* गिने जा सकते हैं: *few* या *little*? और *a* के साथ या बिना?"
+      ],
+      "solution": "**I have a few friends here, so I don't feel lonely.** *a few* = “कुछ”, अच्छे भाव में। *few friends* (बिना *a*) का मतलब होगा “बहुत कम दोस्त”, यानी कमी और अफ़सोस। *little* और *a little* न गिने जा सकने वाले शब्दों के साथ आते हैं (*a little milk*), *friends* के साथ नहीं।",
+      "options": [
+        { "id": "a", "label": "I have a few friends here, so I don't feel lonely.", "correct": true, "feedback": "बहुत बढ़िया! *a few*: कुछ दोस्त हैं, और यह अच्छी बात है।" },
+        { "id": "b", "label": "I have few friends here, so I don't feel lonely.", "correct": false, "feedback": "अभी नहीं: बिना *a* के *few* का मतलब है “बहुत कम”, जो वाक्य के दूसरे हिस्से से मेल नहीं खाता।" },
+        { "id": "c", "label": "I have a little friends here, so I don't feel lonely.", "correct": false, "feedback": "अभी नहीं: *a little* न गिने जा सकने वाले शब्दों के लिए है (*a little time*)। दोस्त गिने जाते हैं: *a few friends*।" }
+      ]
+    },
+    {
+      "id": "ag-bahut-kam-samay",
+      "type": "text",
+      "lang": "en",
+      "prompt": "वाक्य पूरा कीजिए (= जल्दी करो, **बहुत कम** समय बचा है): **Hurry up! We have very ______ time.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*time* गिना नहीं जाता, इसलिए *few* नहीं।",
+        "भाव कमी का है, इसलिए *a* नहीं लगेगा।"
+      ],
+      "solution": "**little** → *Hurry up! We have very little time.* *time* न गिना जाने वाला शब्द है, इसलिए *little*; और भाव कमी का है (“बहुत कम”), इसलिए *a* नहीं। *a little time* का मतलब होता “थोड़ा समय है”, अच्छे भाव में। बोलचाल में *We don't have much time* भी बहुत आम है।",
+      "answers": [
+        "little",
+        "Hurry up! We have very little time",
+        "Hurry up, we have very little time",
+        "We have very little time"
+      ],
+      "feedback": [
+        { "match": "a little", "message": "लगभग: *a little* अच्छे भाव में “थोड़ा” है, और *very* के बाद *a* नहीं आता। कमी के लिए: *very little*।" },
+        { "match": "few", "message": "लगभग: *few* गिने जा सकने वाले शब्दों के लिए है (*few people*)। *time* के साथ *little*।" },
+        { "match": "less", "message": "लगभग: *less* तुलना के लिए है (*less time than yesterday*)। यहाँ *very little*।" }
+      ]
+    },
+    {
+      "id": "ag-the-both",
+      "type": "text",
+      "lang": "en",
+      "prompt": "इस वाक्य को ठीक कीजिए: *The both brothers are doctors.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“दोनों” के लिए *both* अकेला काफ़ी है।",
+        "*the* आ सकता है, पर *both* के **बाद**, पहले नहीं।"
+      ],
+      "solution": "**Both brothers are doctors.** *Both the brothers are doctors* और *Both of the brothers are doctors* भी ठीक हैं: *the* *both* के बाद आ सकता है, पहले नहीं। “वे दोनों” के लिए *Both of them are doctors* या *They are both doctors*।",
+      "answers": [
+        "Both brothers are doctors",
+        "Both the brothers are doctors",
+        "Both of the brothers are doctors",
+        "The brothers are both doctors",
+        "The two brothers are both doctors"
+      ],
+      "feedback": [
+        { "match": "The both brothers are doctors", "message": "अभी नहीं: यह वही वाक्य है। *both* से पहले *the* नहीं आता: *Both brothers are doctors*।" },
+        { "match": "Both brothers are doctor", "message": "लगभग: दो भाई हैं, इसलिए *doctors*: *Both brothers are doctors*।" },
+        { "match": "Both the brother are doctors", "message": "लगभग: *both* के बाद बहुवचन चाहिए: *Both the brothers are doctors*।" }
+      ]
+    },
+    {
+      "id": "ag-go-to-bed-kyon",
+      "type": "choice",
+      "prompt": "फ़राह के ब्लॉग में लिखा है: *I go to bed early.* यहाँ *bed* से पहले कोई आर्टिकल क्यों नहीं है?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*go to school* और *go to the school* का फ़र्क़ याद कीजिए।",
+        "फ़राह बिस्तर की बात कर रही है या सोने की?"
+      ],
+      "solution": "**क्योंकि *go to bed* का मतलब है सोने जाना, किसी ख़ास बिस्तर की बात नहीं।** *school*, *hospital*, *work* और *home* की तरह *bed* के साथ भी कोई आर्टिकल नहीं, जब हम उसके असली काम की बात करते हैं। किसी ख़ास बिस्तर की बात हो, तो *the*: *My phone is under the bed.* *bed* गिना जाने वाला शब्द है (*two beds*), और ब्लॉग अनौपचारिक है, पर यह नियम हर तरह की अंग्रेज़ी में एक-सा है।",
+      "options": [
+        { "id": "a", "label": "क्योंकि *go to bed* का मतलब है सोने जाना, किसी ख़ास बिस्तर की बात नहीं।", "correct": true, "feedback": "बिल्कुल सही! जगह या चीज़ का असली काम (सोना), इसलिए कोई आर्टिकल नहीं।" },
+        { "id": "b", "label": "क्योंकि *bed* न गिना जाने वाला शब्द है।", "correct": false, "feedback": "अभी नहीं: *bed* गिना जाता है: *a bed*, *two beds*। वजह है उसका काम: सोना।" },
+        { "id": "c", "label": "क्योंकि ब्लॉग अनौपचारिक है, और अनौपचारिक अंग्रेज़ी में आर्टिकल छूट जाते हैं।", "correct": false, "feedback": "अभी नहीं: *go to bed* हर तरह की अंग्रेज़ी में ऐसा ही है, औपचारिक हो या अनौपचारिक।" }
+      ]
+    }
+  ]
+}
