@@ -1,0 +1,296 @@
+{
+  "lesson": "causative-verbs",
+  "exercises": [
+    {
+      "id": "hn-caus-sikhana-teach",
+      "type": "choice",
+      "prompt": "Which verb means **to teach**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Teaching is making someone learn: it is the causative of the verb for 'to learn'.",
+        "The causative shortens the stem vowel and adds -आ."
+      ],
+      "options": [
+        { "id": "a", "label": "सीखना", "correct": false, "feedback": "Not yet: सीखना, with a long ई, is 'to learn'. Its causative has a short ि." },
+        { "id": "b", "label": "सिखाना", "correct": true, "feedback": "Yes: सीखना 'to learn' → सिखाना 'to make learn', to teach." },
+        { "id": "c", "label": "समझना", "correct": false, "feedback": "Not yet: समझना is 'to understand'. Its causative समझाना means 'to explain'." },
+        { "id": "d", "label": "दिखाना", "correct": false, "feedback": "Not yet: दिखाना, from देखना, is 'to show'." }
+      ],
+      "solution": "**सिखाना.** It is the causative of सीखना, 'to learn': the long ई shortens to ि and -आ is added. पढ़ाना, from पढ़ना, also means 'to teach', especially a subject in a class."
+    },
+    {
+      "id": "hn-caus-baal-katvaye",
+      "type": "choice",
+      "prompt": "You have just come back from the barber's. How do you say **I had my hair cut**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Someone else did the cutting, for you: you need the -वा verb.",
+        "With ने the verb agrees with बाल, which is masculine plural."
+      ],
+      "options": [
+        { "id": "a", "label": "मैंने बाल कटवाए।", "correct": true, "feedback": "Yes: कटवाना, 'to have cut', agreeing with बाल (m pl)." },
+        { "id": "b", "label": "मैंने बाल काटे।", "correct": false, "feedback": "Not yet: काटना means you did the cutting yourself." },
+        { "id": "c", "label": "मैंने बाल कटवाया।", "correct": false, "feedback": "Almost: the right verb, but बाल is plural here, so the verb is plural: कटवाए." },
+        { "id": "d", "label": "मेरे बाल कटे।", "correct": false, "feedback": "Not yet: the intransitive कटना only says the hair got cut; it does not say you had it done." }
+      ],
+      "solution": "**मैंने बाल कटवाए।** कटना (be cut) → काटना (cut) → कटवाना (have cut). With ने, the verb agrees with its object, बाल, masculine plural. The barber, if you name him, takes से: मैंने नाई से बाल कटवाए."
+    },
+    {
+      "id": "hn-caus-darzi-se",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing postposition in Devanagari: *मैंने दर्ज़ी ___ कमीज़ सिलवाई।* (I had the tailor make a shirt.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The tailor is the middle agent: the one who does the work for you.",
+        "With -वा verbs, the middle agent takes the same postposition as in मुझसे."
+      ],
+      "answers": [
+        "से"
+      ],
+      "feedback": [
+        { "match": "को", "message": "Not yet: को marks the person who eats or learns with खिलाना or सिखाना. The middle agent of a -वा verb takes से." },
+        { "match": "ने", "message": "Not yet: ने already belongs to मैंने, the one who wanted the shirt. The tailor takes से." },
+        { "match": "के द्वारा", "message": "Almost: द्वारा names the doer of a passive. With a -वा verb, the middle agent takes से." }
+      ],
+      "solution": "**से**: *मैंने दर्ज़ी से कमीज़ सिलवाई।* A -वा verb has three people: the one who wants it done (मैंने), the middle agent who does it (दर्ज़ी से) and the thing done (कमीज़, which the verb agrees with: सिलवाई)."
+    },
+    {
+      "id": "hn-caus-khilaya",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "*दादी ने बच्चों को खाना ___।* (Grandmother fed the children.) Type the perfective of **खिलाना** in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With ने, the verb agrees with an object that has no को.",
+        "बच्चों has को; खाना (food) has none, and it is masculine singular."
+      ],
+      "answers": [
+        "खिलाया",
+        "खिला दिया"
+      ],
+      "feedback": [
+        { "match": "खाया", "message": "Not yet: खाया means 'ate'. Grandmother made the children eat: the causative खिलाया." },
+        { "match": "खिलाई", "message": "Almost: the verb agrees with खाना, which is masculine: खिलाया." },
+        { "match": "खिलाए", "message": "Almost: बच्चों has को, so the verb does not agree with it. It agrees with खाना (m sg): खिलाया." },
+        { "match": "खिलाये", "message": "Almost: बच्चों has को, so the verb does not agree with it. It agrees with खाना (m sg): खिलाया." },
+        { "match": "खिलाईं", "message": "Almost: the verb does not agree with दादी (ने blocks that) but with खाना, masculine singular: खिलाया." }
+      ],
+      "solution": "**खिलाया**: *दादी ने बच्चों को खाना खिलाया।* खाना (to eat) → खिलाना (to feed): the vowel shortens and ल is added. With ने the verb ignores दादी and बच्चों को and agrees with खाना, masculine singular."
+    },
+    {
+      "id": "hn-caus-dikhaiye",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "*मुझे अपनी तस्वीरें ___।* (Please show me your pictures.) Type the respectful imperative of **दिखाना** in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Showing is making someone see: the causative of देखना.",
+        "The respectful imperative ends in -इए, as in बताइए."
+      ],
+      "answers": [
+        "दिखाइए",
+        "दिखाइये",
+        "दिखाएँ",
+        "दिखाएं",
+        "दिखायें",
+        "दिखाइएगा",
+        "दिखाइयेगा"
+      ],
+      "feedback": [
+        { "match": "देखिए", "message": "Not yet: देखिए means 'look'. To show is दिखाना: दिखाइए." },
+        { "match": "देखिये", "message": "Not yet: देखिए means 'look'. To show is दिखाना: दिखाइए." },
+        { "match": "दिखाओ", "message": "Almost: दिखाओ is the familiar तुम form, fine with a friend. The respectful आप form is दिखाइए." },
+        { "match": "दिखा", "message": "Almost: दिखा alone is the intimate तू form. The respectful form is दिखाइए." }
+      ],
+      "solution": "**दिखाइए**: *मुझे अपनी तस्वीरें दिखाइए।* देखना (see) → दिखाना (show), and the respectful imperative adds -इए. दिखाएँ (polite subjunctive) and दिखाइएगा (for later) are also respectful. The person shown takes को: मुझे."
+    },
+    {
+      "id": "hn-caus-banaya-banvaya",
+      "type": "choice",
+      "prompt": "Asha says **मैंने केक बनवाया।** What did she do?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "बनाना is 'to make'. What does -वा add?",
+        "The -वा verb brings in someone else to do the work."
+      ],
+      "options": [
+        { "id": "a", "label": "She had the cake made, for example by a bakery.", "correct": true, "feedback": "Yes: बनवाना is 'to have made': someone else did the baking for her." },
+        { "id": "b", "label": "She baked the cake herself.", "correct": false, "feedback": "Not yet: that would be मैंने केक बनाया." },
+        { "id": "c", "label": "The cake turned out well.", "correct": false, "feedback": "Not yet: that would use the intransitive बनना: केक अच्छा बना." },
+        { "id": "d", "label": "She helped someone make a cake.", "correct": false, "feedback": "Not yet: helping is हाथ बँटाना or मदद करना. बनवाया means she got someone else to make it." }
+      ],
+      "solution": "**She had the cake made.** बनना (be made) → बनाना (make) → बनवाना (have made). With ने, बनवाया agrees with केक (m). The baker, if named, would take से: मैंने बेकरी वाले से केक बनवाया."
+    },
+    {
+      "id": "hn-caus-rangvayenge",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "*दिवाली से पहले हम दीवारें ___।* (We'll have the walls painted before Diwali.) Type the future of **रंगवाना** for हम in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "रंगना is 'to paint, to dye'; रंगवाना is 'to have painted'.",
+        "The future agrees with the subject, हम: -एँगे (or -एँगी if all of 'us' are women)."
+      ],
+      "answers": [
+        "रंगवाएँगे",
+        "रंगवाएंगे",
+        "रङ्गवाएँगे",
+        "रंगवायेंगे",
+        "रङ्गवाएंगे",
+        "रङ्गवायेंगे",
+        "रंगवाएँगी",
+        "रंगवाएंगी",
+        "रङ्गवाएँगी",
+        "रंगवायेंगी",
+        "रङ्गवाएंगी",
+        "रङ्गवायेंगी",
+        "रंगवा लेंगे",
+        "रङ्गवा लेंगे",
+        "रंगवा लेंगी",
+        "रङ्गवा लेंगी"
+      ],
+      "feedback": [
+        { "match": "रंगेंगे", "message": "Not yet: रंगेंगे says you will paint the walls yourselves. To have them painted: रंगवाएँगे." },
+        { "match": "रङ्गेंगे", "message": "Not yet: रंगेंगे says you will paint the walls yourselves. To have them painted: रंगवाएँगे." },
+        { "match": "रंगेंगी", "message": "Not yet: रंगेंगी says you will paint the walls yourselves. To have them painted: रंगवाएँगी." },
+        { "match": "रङ्गेंगी", "message": "Not yet: रंगेंगी says you will paint the walls yourselves. To have them painted: रंगवाएँगी." }
+      ],
+      "solution": "**रंगवाएँगे**: *दिवाली से पहले हम दीवारें रंगवाएँगे।* The future agrees with the subject, not the object: हम takes -एँगे, or -एँगी for a group of women. With the vector लेना, रंगवा लेंगे is also natural. The painter could be added with से: पेंटर से रंगवाएँगे."
+    },
+    {
+      "id": "hn-caus-nai-se-katvaye",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Rewrite so that **you** are the subject, the one who had it done: *नाई ने मेरे बाल काटे।* (The barber cut my hair.) Start with मैंने and type it in Devanagari.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Use कटवाना; the barber becomes the middle agent, with से.",
+        "With ने the verb agrees with बाल (m pl). Your own hair, when you are the subject, is अपने बाल, or simply बाल."
+      ],
+      "answers": [
+        "मैंने नाई से बाल कटवाए",
+        "मैंने नाई से बाल कटवाये",
+        "मैंने नाई से अपने बाल कटवाए",
+        "मैंने नाई से अपने बाल कटवाये",
+        "मैंने बाल नाई से कटवाए",
+        "मैंने बाल नाई से कटवाये",
+        "मैंने अपने बाल नाई से कटवाए",
+        "मैंने अपने बाल नाई से कटवाये"
+      ],
+      "feedback": [
+        { "match": "मैंने नाई से बाल कटवाया", "message": "Almost: with ने the verb agrees with बाल, masculine plural: कटवाए." },
+        { "match": "मैंने नाई से अपने बाल कटवाया", "message": "Almost: with ने the verb agrees with बाल, masculine plural: कटवाए." },
+        { "match": "मैंने नाई को बाल कटवाए", "message": "Almost: the middle agent of a -वा verb takes से: नाई से." },
+        { "match": "मैंने नाई को बाल कटवाये", "message": "Almost: the middle agent of a -वा verb takes से: नाई से." },
+        { "match": "मैंने नाई से मेरे बाल कटवाए", "message": "Almost: when you are the subject, your own things take अपना: अपने बाल (or just बाल)." },
+        { "match": "मैंने नाई से मेरे बाल कटवाये", "message": "Almost: when you are the subject, your own things take अपना: अपने बाल (or just बाल)." },
+        { "match": "मैंने नाई से बाल काटे", "message": "Not yet: काटे says you cut the hair yourself. The causative is कटवाए." }
+      ],
+      "solution": "**मैंने नाई से बाल कटवाए।** The barber, who did the work, becomes the middle agent with से; you become the subject with ने; the verb, now कटवाना, agrees with बाल (m pl). अपने बाल is also right, since things belonging to the subject take अपना."
+    },
+    {
+      "id": "hn-caus-sulaya",
+      "type": "choice",
+      "prompt": "What does **माँ ने बच्चे को सुलाया।** mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "सुलाना is the causative of सोना, 'to sleep'.",
+        "बच्चे को is the one who is made to sleep."
+      ],
+      "options": [
+        { "id": "a", "label": "Mother put the child to sleep.", "correct": true, "feedback": "Yes: सुलाना, 'to make sleep', with the child in the को form." },
+        { "id": "b", "label": "The child slept next to Mother.", "correct": false, "feedback": "Not yet: then the child would be the subject: बच्चा माँ के पास सोया." },
+        { "id": "c", "label": "Mother woke the child.", "correct": false, "feedback": "Not yet: waking someone is जगाना or उठाना." }
+      ],
+      "solution": "**Mother put the child to sleep.** सोना → सुलाना: ओ shortens to ु and ल is added, as in खाना → खिलाना. The only object, बच्चे को, has को, so the verb stays masculine singular: सुलाया."
+    },
+    {
+      "id": "hn-caus-naukri-dilai",
+      "type": "choice",
+      "prompt": "Your friend says about his uncle: **उन्होंने मुझे नौकरी दिलाई।** What did the uncle do?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "दिलाना is the causative of देना, 'to give'.",
+        "It means getting something for someone: by paying, or by putting in a word."
+      ],
+      "options": [
+        { "id": "a", "label": "He helped my friend get a job.", "correct": true, "feedback": "Yes: दिलाना is 'to get for someone', often by putting in a word." },
+        { "id": "b", "label": "He gave my friend a job in his own company.", "correct": false, "feedback": "Not yet: that would be उन्होंने मुझे नौकरी दी. दिलाई implies someone else gave the job." },
+        { "id": "c", "label": "He showed my friend a job advertisement.", "correct": false, "feedback": "Not yet: showing is दिखाना: उन्होंने मुझे विज्ञापन दिखाया." },
+        { "id": "d", "label": "My friend got the uncle a job.", "correct": false, "feedback": "Not yet: the uncle is the subject (उन्होंने) and मुझे is the friend who received the job." }
+      ],
+      "solution": "**He helped my friend get a job.** देना → दिलाना, 'to cause to be given': someone else gave the job, and the uncle made it happen. The verb agrees with नौकरी (f): दिलाई. Compare पापा ने मुझे नई साइकिल दिलाई, 'Dad bought me a new bicycle'."
+    },
+    {
+      "id": "hn-caus-ilaj-kara",
+      "type": "choice",
+      "prompt": "A neighbour tells you: **मैं दिल्ली में अपना इलाज करा रहा हूँ।** What is he doing?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "इलाज is medical treatment.",
+        "कराना is 'to have done'; अपना says whose treatment it is."
+      ],
+      "options": [
+        { "id": "a", "label": "He is getting medical treatment in Delhi.", "correct": true, "feedback": "Yes: इलाज कराना is to have yourself treated, by doctors." },
+        { "id": "b", "label": "He is treating patients in Delhi.", "correct": false, "feedback": "Not yet: a doctor treating patients would say मैं मरीज़ों का इलाज करता हूँ, with करना." },
+        { "id": "c", "label": "He is looking for a doctor in Delhi.", "correct": false, "feedback": "Not yet: that would be डॉक्टर ढूँढ रहा हूँ. इलाज करा रहा हूँ says the treatment is already happening." }
+      ],
+      "solution": "**He is getting medical treatment in Delhi.** इलाज करना is what doctors do; इलाज कराना (or करवाना) is what the patient does: having the treatment done. Other set phrases with कराना: टिकट बुक कराना, दाख़िला कराना, परिचय कराना."
+    },
+    {
+      "id": "hn-caus-sikhai",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "*आपको हिंदी किसने ___?* (Who taught you Hindi?) Type the perfective of **सिखाना** in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With ने, the verb agrees with the object that has no को.",
+        "आपको has को; हिंदी does not, and it is feminine."
+      ],
+      "answers": [
+        "सिखाई",
+        "सिखाई थी",
+        "पढ़ाई",
+        "पढ़ाई थी"
+      ],
+      "feedback": [
+        { "match": "सिखाया", "message": "Almost: the verb agrees with हिंदी, which is feminine: सिखाई." },
+        { "match": "सीखी", "message": "Not yet: सीखी means 'learnt'. Someone made you learn: सिखाई." },
+        { "match": "सिखाए", "message": "Almost: आपको has को, so the verb does not agree with आप. It agrees with हिंदी (f): सिखाई." },
+        { "match": "सिखाये", "message": "Almost: आपको has को, so the verb does not agree with आप. It agrees with हिंदी (f): सिखाई." }
+      ],
+      "solution": "**सिखाई**: *आपको हिंदी किसने सिखाई?* With ने, the verb agrees with हिंदी (f), not with the person taught (आपको) or the teacher (किसने). पढ़ाई, from पढ़ाना, 'to teach (a subject)', is also right."
+    },
+    {
+      "id": "hn-caus-bus-roki",
+      "type": "choice",
+      "prompt": "Choose the verb: *ड्राइवर ने बस स्टेशन पर ___।* (The driver stopped the bus at the station.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "रुकना (to stop, by itself) and रोकना (to stop something) are a pair.",
+        "With ने, the transitive verb agrees with its object, बस, which is feminine."
+      ],
+      "options": [
+        { "id": "a", "label": "रोकी", "correct": true, "feedback": "Yes: the transitive रोकना, agreeing with बस (f)." },
+        { "id": "b", "label": "रुकी", "correct": false, "feedback": "Not yet: रुकना is intransitive and never takes ने: बस स्टेशन पर रुकी, 'the bus stopped'." },
+        { "id": "c", "label": "रोका", "correct": false, "feedback": "Almost: the right verb, but with ने it agrees with बस, which is feminine: रोकी." },
+        { "id": "d", "label": "रुकवाई", "correct": false, "feedback": "Not yet: रुकवाना means getting someone else to stop it, as a passenger might ask the driver. The driver did it himself." }
+      ],
+      "solution": "**रोकी.** रुकना → रोकना is one of the pairs where the stem vowel changes. Only the transitive takes ने, and it agrees with its object: ड्राइवर ने बस रोकी. A passenger, by contrast, might say मैंने बस रुकवाई, 'I got the bus stopped'."
+    }
+  ]
+}

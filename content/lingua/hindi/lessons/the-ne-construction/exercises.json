@@ -1,0 +1,358 @@
+{
+  "lesson": "the-ne-construction",
+  "exercises": [
+    {
+      "id": "hn-ne-maine-roti",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Put **खाना** *khānā* in the simple past (one word). Type it in Devanagari or in romanisation.\n\nमैंने रोटी ___ । *Maĩne roṭī ___.* (I ate a roti.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "With ने, the verb does not look at the speaker. What does it look at?",
+        "रोटी is feminine."
+      ],
+      "answers": [
+        "खाई",
+        "khāī",
+        "khai",
+        "khaaee",
+        "khaaii"
+      ],
+      "feedback": [
+        { "match": "खाया", "message": "Almost: with ने the verb agrees with रोटी, which is feminine: खाई." },
+        { "match": "khāyā", "message": "Almost: with ने the verb agrees with roṭī, which is feminine: khāī." },
+        { "match": "khaya", "message": "Almost: with ने the verb agrees with roṭī, which is feminine: khāī." },
+        { "match": "khaayaa", "message": "Almost: with ने the verb agrees with roṭī, which is feminine: khāī." },
+        { "match": "खाती", "message": "Not yet: -ती is the habitual. The perfective of खाना is खाया / खाई, and रोटी is feminine: खाई." },
+        { "match": "खाई थी", "message": "Almost: खाई थी is 'had eaten'. The simple past is just खाई." },
+        { "match": "खाया था", "message": "Not yet: two things to change. The simple past needs no था, and रोटी is feminine: खाई." }
+      ],
+      "solution": "**खाई** *khāī*: मैंने रोटी खाई। The doer has ने, so the verb agrees with the object, रोटी (feminine): -ई. A man and a woman both say it this way."
+    },
+    {
+      "id": "hn-ne-maine-aam",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Put **खाना** in the simple past. You are the speaker, man or woman: here it makes no difference. Type it in Devanagari or in romanisation.\n\nमैंने एक आम ___ । *Maĩne ek ām ___.* (I ate a mango.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The verb agrees with the thing eaten.",
+        "आम (mango) is masculine."
+      ],
+      "answers": [
+        "खाया",
+        "khāyā",
+        "khaya",
+        "khaayaa"
+      ],
+      "feedback": [
+        { "match": "खाई", "message": "Not yet: with ने the verb agrees with आम, which is masculine, whoever is speaking: खाया." },
+        { "match": "khāī", "message": "Not yet: with ने the verb agrees with ām, which is masculine, whoever is speaking: khāyā." },
+        { "match": "khai", "message": "Not yet: with ने the verb agrees with ām, which is masculine, whoever is speaking: khāyā." },
+        { "match": "khaaee", "message": "Not yet: with ने the verb agrees with ām, which is masculine, whoever is speaking: khāyā." },
+        { "match": "khaaii", "message": "Not yet: with ने the verb agrees with ām, which is masculine, whoever is speaking: khāyā." },
+        { "match": "खाए", "message": "Almost: खाए is plural. One mango: खाया." },
+        { "match": "खाये", "message": "Almost: खाए is plural. One mango: खाया." },
+        { "match": "khāe", "message": "Almost: khāe is plural. One mango: khāyā." },
+        { "match": "khae", "message": "Almost: khāe is plural. One mango: khāyā." },
+        { "match": "khaye", "message": "Almost: khāe is plural. One mango: khāyā." },
+        { "match": "khaae", "message": "Almost: khāe is plural. One mango: khāyā." },
+        { "match": "khaaye", "message": "Almost: khāe is plural. One mango: khāyā." }
+      ],
+      "solution": "**खाया** *khāyā*: मैंने एक आम खाया। The verb agrees with आम (masculine singular), so a woman says exactly the same."
+    },
+    {
+      "id": "hn-ne-ladki-do-aam",
+      "type": "choice",
+      "prompt": "लड़की ने दो आम ___ । *Laṛkī ne do ām ___.* (The girl ate two mangoes.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Who has ने? Then the verb looks at the other noun.",
+        "Two mangoes: masculine plural."
+      ],
+      "options": [
+        { "id": "a", "label": "खाए (khāe)", "correct": true, "feedback": "Yes: masculine plural, agreeing with दो आम." },
+        { "id": "b", "label": "खाई (khāī)", "correct": false, "feedback": "Not yet: खाई would agree with the girl, but she has ने. The verb looks at the mangoes: खाए." },
+        { "id": "c", "label": "खाया (khāyā)", "correct": false, "feedback": "Almost: masculine is right, but there are two mangoes: खाए." },
+        { "id": "d", "label": "खाईं (khāī̃)", "correct": false, "feedback": "Not yet: feminine plural. आम is masculine: खाए." }
+      ],
+      "solution": "**खाए**: लड़की ने दो आम खाए। The girl is marked with ने, so the verb agrees with दो आम, masculine plural: -ए."
+    },
+    {
+      "id": "hn-ne-unhone",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Write **वे + ने** as one word. Type it in Devanagari or in romanisation.\n\n___ खाना खाया। *___ khānā khāyā.* (They ate.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Pronouns change before ने: मैं becomes मैंने, वह becomes उसने.",
+        "The plural वे has a longer form, with a nasal ओं in it."
+      ],
+      "answers": [
+        "उन्होंने",
+        "unhõne",
+        "unhonne"
+      ],
+      "feedback": [
+        { "match": "वे ने", "message": "Not yet: pronouns change before ने. वे + ने = उन्होंने." },
+        { "match": "वेने", "message": "Not yet: pronouns change before ने. वे + ने = उन्होंने." },
+        { "match": "उनने", "message": "Almost: you may hear उनने in some regions; standard Hindi says उन्होंने." },
+        { "match": "उसने", "message": "Not yet: उसने is singular (वह + ने). For वे: उन्होंने." },
+        { "match": "उन्हें", "message": "Not yet: उन्हें means 'to them' or 'them'. With ने: उन्होंने." }
+      ],
+      "solution": "**उन्होंने** *unhõne*: उन्होंने खाना खाया। The ने forms are मैंने, तूने, तुमने, आपने, इसने, उसने, हमने, इन्होंने, उन्होंने."
+    },
+    {
+      "id": "hn-ne-ko-dekha",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Put **देखना** *dekhnā* in the simple past. Type it in Devanagari or in romanisation.\n\nमैंने उस लड़की को ___ । *Maĩne us laṛkī ko ___.* (I saw that girl.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The doer has ने, and the object has को.",
+        "When no noun is free of a postposition, the verb takes its default form."
+      ],
+      "answers": [
+        "देखा",
+        "dekhā",
+        "dekha",
+        "dekhaa"
+      ],
+      "feedback": [
+        { "match": "dekhī", "message": "Not yet: with को the girl is marked too, so the verb doesn't agree with her. It takes the masculine singular: dekhā." },
+        { "match": "dekhi", "message": "Not yet: with को the girl is marked too, so the verb doesn't agree with her. It takes the masculine singular: dekhā." },
+        { "match": "dekhee", "message": "Not yet: with को the girl is marked too, so the verb doesn't agree with her. It takes the masculine singular: dekhā." },
+        { "match": "dekhii", "message": "Not yet: with को the girl is marked too, so the verb doesn't agree with her. It takes the masculine singular: dekhā." },
+        { "match": "dekhe", "message": "Not yet: with को no noun is left to agree with, so the verb is masculine singular: dekhā." },
+        { "match": "देख रहा था", "message": "Not yet: that is the past progressive, 'was looking'. For 'saw', the perfective: देखा." }
+      ],
+      "solution": "**देखा** *dekhā*: मैंने उस लड़की को देखा। ने marks the doer and को marks the object, so the verb falls back to masculine singular. Without को, with a thing: मैंने एक फ़िल्म देखी."
+    },
+    {
+      "id": "hn-ne-chai-pi",
+      "type": "choice",
+      "prompt": "Which sentence means **I drank tea**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "पीना has an object here, so in the perfective the doer takes ने.",
+        "चाय is feminine, and पीना's perfective is irregular: पिया, पी."
+      ],
+      "options": [
+        { "id": "a", "label": "मैंने चाय पी। (Maĩne chāy pī.)", "correct": true, "feedback": "Yes: ने on the doer, and पी agrees with चाय (feminine)." },
+        { "id": "b", "label": "मैंने चाय पिया। (Maĩne chāy piyā.)", "correct": false, "feedback": "Almost: ने is right, but चाय is feminine: पी." },
+        { "id": "c", "label": "मैं चाय पी। (Maĩ chāy pī.)", "correct": false, "feedback": "Not yet: पीना takes an object here, so in the perfective the doer needs ने: मैंने." },
+        { "id": "d", "label": "मैंने चाय पीती। (Maĩne chāy pītī.)", "correct": false, "feedback": "Not yet: पीती is the habitual participle. The perfective is पी." }
+      ],
+      "solution": "**मैंने चाय पी।** पीना has the irregular perfective पिया, पी, पिए, पीं, and with ने it agrees with चाय (feminine). Milk is masculine: मैंने दूध पिया।"
+    },
+    {
+      "id": "hn-ne-lai",
+      "type": "choice",
+      "prompt": "Which sentence means **She brought fruit**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "लाना is the verb with an object that never takes ने.",
+        "Without ने, the verb agrees with the subject."
+      ],
+      "options": [
+        { "id": "a", "label": "वह फल लाई। (Vah phal lāī.)", "correct": true, "feedback": "Yes: no ने with लाना, so the verb agrees with her: लाई." },
+        { "id": "b", "label": "उसने फल लाया। (Usne phal lāyā.)", "correct": false, "feedback": "Not yet: लाना never takes ने, even though it has an object." },
+        { "id": "c", "label": "उसने फल लाई। (Usne phal lāī.)", "correct": false, "feedback": "Not yet: लाना never takes ने. Say वह फल लाई." },
+        { "id": "d", "label": "वह फल लाया। (Vah phal lāyā.)", "correct": false, "feedback": "Almost: no ने is right, but then the verb agrees with the subject, a woman: लाई." }
+      ],
+      "solution": "**वह फल लाई।** लाना (to bring) began as ले आना, 'take and come', and like आना it never takes ने. So the verb agrees with the subject: लाया for a man, लाई for a woman."
+    },
+    {
+      "id": "hn-ne-ghar-gai",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Translate, using **घर** *ghar* for 'home': **She went home.** Type it in Devanagari or in romanisation.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Does जाना have an object?",
+        "Without ने, the verb agrees with the subject; जाना's perfective is irregular."
+      ],
+      "answers": [
+        "वह घर गई",
+        "वह घर गयी",
+        "वो घर गई",
+        "वो घर गयी",
+        "vah ghar gaī",
+        "vah ghar gai",
+        "vah ghar gaee",
+        "vah ghar gaii",
+        "vo ghar gaī",
+        "vo ghar gai",
+        "vo ghar gaee",
+        "vo ghar gaii",
+        "वह घर चली गई",
+        "वह घर चली गयी",
+        "वो घर चली गई",
+        "वो घर चली गयी",
+        "vah ghar chalī gaī",
+        "vah ghar chali gai",
+        "vah ghar chalee gaee",
+        "vah ghar chalii gaii",
+        "vo ghar chalī gaī",
+        "vo ghar chali gai",
+        "vo ghar chalee gaee",
+        "vo ghar chalii gaii"
+      ],
+      "feedback": [
+        { "match": "उसने घर गई", "message": "Not yet: जाना has no object, so it never takes ने: वह घर गई." },
+        { "match": "उसने घर गयी", "message": "Not yet: जाना has no object, so it never takes ने: वह घर गई." },
+        { "match": "उसने घर गया", "message": "Not yet: जाना never takes ने, and without ने the verb agrees with 'she': वह घर गई." },
+        { "match": "वह घर गया", "message": "Almost: no ने is right, but the verb agrees with 'she': गई." },
+        { "match": "vah ghar gayā", "message": "Almost: no ने is right, but the verb agrees with 'she': gaī." },
+        { "match": "vah ghar gaya", "message": "Almost: no ने is right, but the verb agrees with 'she': gaī." },
+        { "match": "vah ghar gayaa", "message": "Almost: no ने is right, but the verb agrees with 'she': gaī." },
+        { "match": "वह घर में गई", "message": "Almost: after a verb of motion, 'home' needs no postposition: वह घर गई." },
+        { "match": "वह घर में गयी", "message": "Almost: after a verb of motion, 'home' needs no postposition: वह घर गई." }
+      ],
+      "solution": "**वह घर गई।** *Vah ghar gaī.* जाना has no object, so there is no ने, and the verb agrees with the subject: गई for a woman. वो is the everyday spoken form of वह, and वह घर चली गई (a compound verb, met at B1) is accepted too."
+    },
+    {
+      "id": "hn-ne-kiya",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Put **करना** *karnā* in the simple past. Type it in Devanagari or in romanisation.\n\nहमने बहुत काम ___ । *Hamne bahut kām ___.* (We did a lot of work.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "करना has an irregular perfective.",
+        "काम is masculine singular."
+      ],
+      "answers": [
+        "किया",
+        "kiyā",
+        "kiya",
+        "kiyaa"
+      ],
+      "feedback": [
+        { "match": "करा", "message": "Almost: करा is heard in everyday speech in some places; standard Hindi says किया." },
+        { "match": "करी", "message": "Almost: करी is heard in speech, but standard Hindi says किया, and काम is masculine anyway." },
+        { "match": "की", "message": "Not yet: की is feminine. काम is masculine: किया." },
+        { "match": "किए", "message": "Almost: किए is plural. काम here is one masculine noun: किया." },
+        { "match": "किये", "message": "Almost: किए is plural. काम here is one masculine noun: किया." },
+        { "match": "करते थे", "message": "Not yet: that is the past habitual, 'used to do'. For 'did', the perfective: किया." }
+      ],
+      "solution": "**किया** *kiyā*: हमने बहुत काम किया। करना has the irregular perfective किया, की, किए, कीं; with ने it agrees with काम (masculine singular)."
+    },
+    {
+      "id": "hn-ne-ram-ko-kitab",
+      "type": "choice",
+      "prompt": "उसने राम को एक किताब ___ । *Usne Rām ko ek kitāb ___.* (She gave Ram a book.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Find the first noun with no postposition after it.",
+        "को is on Ram, the one who receives. What about किताब?"
+      ],
+      "options": [
+        { "id": "a", "label": "दी (dī)", "correct": true, "feedback": "Yes: किताब has no postposition, so the verb agrees with it: feminine दी." },
+        { "id": "b", "label": "दिया (diyā)", "correct": false, "feedback": "Almost: masculine singular is for when the object itself has को. Here को is on Ram, the receiver; किताब is free, and feminine." },
+        { "id": "c", "label": "दिए (die)", "correct": false, "feedback": "Not yet: दिए is masculine plural. There is one book, and it is feminine." },
+        { "id": "d", "label": "दीं (dī̃)", "correct": false, "feedback": "Almost: feminine is right, but it is one book: दी." }
+      ],
+      "solution": "**दी**: उसने राम को एक किताब दी। ने marks the doer and को marks the receiver, but किताब has no postposition, so it is the noun the verb agrees with: दी (feminine singular)."
+    },
+    {
+      "id": "hn-ne-have-read",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Translate, using **यह किताब** *yah kitāb* and the present perfect (with है): **I have read this book.** Type it in Devanagari or in romanisation.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "पढ़ना has an object, so the doer takes ने.",
+        "Both the verb and है agree with किताब (feminine singular)."
+      ],
+      "answers": [
+        "मैंने यह किताब पढ़ी है",
+        "मैंने ये किताब पढ़ी है",
+        "maĩne yah kitāb paṛhī hai",
+        "mainne yah kitab parhi hai",
+        "mainne yah kitab padhi hai",
+        "mainne yah kitaab padhee hai",
+        "mainne yah kitaab parhii hai",
+        "maĩne ye kitāb paṛhī hai",
+        "mainne ye kitab parhi hai",
+        "mainne ye kitab padhi hai",
+        "mainne ye kitaab padhee hai",
+        "mainne ye kitaab parhii hai",
+        "यह किताब मैंने पढ़ी है",
+        "ये किताब मैंने पढ़ी है",
+        "yah kitāb maĩne paṛhī hai",
+        "yah kitab mainne parhi hai",
+        "yah kitab mainne padhi hai",
+        "yah kitaab mainne padhee hai",
+        "yah kitaab mainne parhii hai",
+        "ye kitāb maĩne paṛhī hai",
+        "ye kitab mainne parhi hai",
+        "ye kitab mainne padhi hai",
+        "ye kitaab mainne padhee hai",
+        "ye kitaab mainne parhii hai"
+      ],
+      "feedback": [
+        { "match": "मैं यह किताब पढ़ी है", "message": "Almost: पढ़ना has an object, so in the perfective the doer takes ने: मैंने यह किताब पढ़ी है." },
+        { "match": "maĩne yah kitāb paṛhā hai", "message": "Almost: with ने the verb agrees with kitāb, which is feminine: paṛhī hai." },
+        { "match": "mainne yah kitab parha hai", "message": "Almost: with ने the verb agrees with kitāb, which is feminine: paṛhī hai." },
+        { "match": "mainne yah kitab padha hai", "message": "Almost: with ने the verb agrees with kitāb, which is feminine: paṛhī hai." },
+        { "match": "mainne yah kitaab padhaa hai", "message": "Almost: with ने the verb agrees with kitāb, which is feminine: paṛhī hai." },
+        { "match": "mainne yah kitaab parhaa hai", "message": "Almost: with ने the verb agrees with kitāb, which is feminine: paṛhī hai." },
+        { "match": "मैंने यह किताब पढ़ी", "message": "Almost: that is 'I read this book'. For 'have read', add है: पढ़ी है." },
+        { "match": "मैंने यह किताब पढ़ी थी", "message": "Not yet: थी makes it 'had read'. For 'have read', use है: पढ़ी है." },
+        { "match": "maĩne yah kitāb paṛhī hū̃", "message": "Not yet: with ने the auxiliary agrees with the book, not with 'I': paṛhī hai." },
+        { "match": "mainne yah kitab parhi hun", "message": "Not yet: with ने the auxiliary agrees with the book, not with 'I': paṛhī hai." },
+        { "match": "mainne yah kitab padhi hun", "message": "Not yet: with ने the auxiliary agrees with the book, not with 'I': paṛhī hai." },
+        { "match": "mainne yah kitaab padhee hoon", "message": "Not yet: with ने the auxiliary agrees with the book, not with 'I': paṛhī hai." },
+        { "match": "mainne yah kitaab parhii huun", "message": "Not yet: with ने the auxiliary agrees with the book, not with 'I': paṛhī hai." }
+      ],
+      "solution": "**मैंने यह किताब पढ़ी है।** *Maĩne yah kitāb paṛhī hai.* ने on the doer; पढ़ी and है both agree with किताब. In speech, ये is often used for यह, and putting the book first, यह किताब मैंने पढ़ी है, is just as natural."
+    },
+    {
+      "id": "hn-ne-samajhna",
+      "type": "choice",
+      "prompt": "Which verb can be used **with or without** ने in the perfective, both correctly?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Two of these never take ने; one always does with an object.",
+        "Think of 'I understood'."
+      ],
+      "options": [
+        { "id": "a", "label": "समझना (samajhnā)", "correct": true, "feedback": "Yes: मैं समझा and मैंने समझा are both correct." },
+        { "id": "b", "label": "खाना (khānā)", "correct": false, "feedback": "Not yet: with an object, खाना takes ने in the perfective: मैंने खाना खाया." },
+        { "id": "c", "label": "जाना (jānā)", "correct": false, "feedback": "Not yet: जाना has no object and never takes ने: मैं गया." },
+        { "id": "d", "label": "लाना (lānā)", "correct": false, "feedback": "Not yet: लाना never takes ने: वह फल लाया." }
+      ],
+      "solution": "**समझना**: मैं समझा (a woman: मैं समझी) and मैंने समझा both mean 'I understood'."
+    },
+    {
+      "id": "hn-ne-which-needs",
+      "type": "choice",
+      "prompt": "In Hindi, which of these sentences needs ने?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ने needs two things: a verb with an object, and the perfective.",
+        "The habitual, the progressive and the future never take ने."
+      ],
+      "options": [
+        { "id": "a", "label": "I ate a mango.", "correct": true, "feedback": "Yes: a verb with an object, in the perfective: मैंने आम खाया." },
+        { "id": "b", "label": "I eat mangoes.", "correct": false, "feedback": "Not yet: this is the habitual, which never takes ने: मैं आम खाता हूँ / खाती हूँ." },
+        { "id": "c", "label": "I was eating a mango.", "correct": false, "feedback": "Not yet: the past progressive has no ने: मैं आम खा रहा था / खा रही थी." },
+        { "id": "d", "label": "I will eat a mango.", "correct": false, "feedback": "Not yet: the future has no ने: मैं आम खाऊँगा / खाऊँगी." }
+      ],
+      "solution": "**I ate a mango**: मैंने आम खाया। Only the perfective of a verb with an object brings in ने. In every other tense, the doer is plain and the verb agrees with it."
+    }
+  ]
+}

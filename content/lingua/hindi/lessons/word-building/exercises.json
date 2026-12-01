@@ -1,0 +1,256 @@
+{
+  "lesson": "word-building",
+  "exercises": [
+    {
+      "id": "hn-word-vidyalaya",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Join by sandhi: **विद्या + आलय** (a school, \"abode of learning\"). Type the word in Devanagari.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The first word ends in आ and the second begins with आ.",
+        "In दीर्घ sandhi two like vowels merge into one long vowel, as in हिम + आलय = हिमालय."
+      ],
+      "answers": [
+        "विद्यालय"
+      ],
+      "feedback": [
+        { "match": "विद्याआलय", "message": "Almost: at the joint, आ + आ merge into a single आ (दीर्घ sandhi). Write it once." },
+        { "match": "विद्या आलय", "message": "Almost: sandhi makes one word, and आ + आ merge into a single आ." }
+      ],
+      "solution": "**विद्यालय.** दीर्घ sandhi: like vowels merge into one long vowel, अ/आ + अ/आ = आ. The same joint gives हिमालय, पुस्तकालय and न्यायालय."
+    },
+    {
+      "id": "hn-word-suryoday",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Join by sandhi: **सूर्य + उदय** (sunrise). Type the word in Devanagari.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "सूर्य ends in the inherent अ, and उदय begins with उ.",
+        "In गुण sandhi, अ + उ fuse into a new vowel, as in पर + उपकार = परोपकार."
+      ],
+      "answers": [
+        "सूर्योदय"
+      ],
+      "feedback": [
+        { "match": "सूर्यउदय", "message": "Almost: अ + उ don't stand side by side; they fuse into ओ (गुण sandhi)." },
+        { "match": "सूर्य उदय", "message": "Almost: sandhi makes one word, and अ + उ fuse into ओ." }
+      ],
+      "solution": "**सूर्योदय.** गुण sandhi: अ/आ + उ = ओ, as in परोपकार and महोत्सव; अ/आ + इ = ए, as in नरेंद्र. Sunset is सूर्यास्त (सूर्य + अस्त, दीर्घ sandhi)."
+    },
+    {
+      "id": "hn-word-sajjan",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Join by sandhi: **सत् + जन** (a good person, a gentleman). Type the word in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A final त् takes on the sound of a following ज.",
+        "Compare उत् + लेख = उल्लेख: the त् becomes the next consonant."
+      ],
+      "answers": [
+        "सज्जन"
+      ],
+      "feedback": [
+        { "match": "सतजन", "message": "Almost: the त् doesn't stay; before ज it becomes ज्, giving a doubled ज्ज." },
+        { "match": "सत्जन", "message": "Almost: the त् doesn't stay; before ज it becomes ज्, giving a doubled ज्ज." }
+      ],
+      "solution": "**सज्जन.** Consonant sandhi: त् becomes like a following ज or ल (सज्जन, उल्लेख), and a stop before a nasal becomes nasal (जगत् + नाथ = जगन्नाथ)."
+    },
+    {
+      "id": "hn-word-manoranjan",
+      "type": "choice",
+      "prompt": "How does **मनोरंजन** (entertainment) split?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The first part is a Sanskrit word ending in a visarga ः.",
+        "Before a voiced consonant, अः becomes ओ."
+      ],
+      "options": [
+        { "id": "a", "label": "मनः + रंजन", "correct": true, "feedback": "Yes: visarga sandhi. अः before the voiced र becomes ओ: मनोरंजन, \"delighting the mind\"." },
+        { "id": "b", "label": "मनो + रंजन", "correct": false, "feedback": "Almost: मनो is what the joint looks like, but the word underneath is मनः; ओ is the sandhi result." },
+        { "id": "c", "label": "मन + ओरंजन", "correct": false, "feedback": "Not yet: there is no word ओरंजन. Look for a visarga at the end of the first part." },
+        { "id": "d", "label": "मान + रंजन", "correct": false, "feedback": "Not yet: मान (honour) has a long आ; the first part here is मनः, mind." }
+      ],
+      "solution": "**मनः + रंजन.** Visarga sandhi: अः before a voiced consonant becomes ओ (मनोरंजन, मनोबल), इः and उः become र् (निर्धन, दुर्बल), and before त the visarga becomes स् (नमः + ते = नमस्ते)."
+    },
+    {
+      "id": "hn-word-neelkanth",
+      "type": "choice",
+      "prompt": "When **नीलकंठ** means Shiva, \"the one whose throat is blue\", which समास is it?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The compound names neither the throat nor the colour, but a third: someone who has them.",
+        "Read as plain \"a blue throat\", it would be a different kind."
+      ],
+      "options": [
+        { "id": "a", "label": "बहुव्रीहि", "correct": true, "feedback": "Yes: a बहुव्रीहि names a third thing that has what the parts describe: the one whose throat is blue." },
+        { "id": "b", "label": "कर्मधारय", "correct": false, "feedback": "Almost: read as \"a blue throat\" (adjective + noun), नीलकंठ is कर्मधारय. Meaning Shiva, it points beyond its parts." },
+        { "id": "c", "label": "द्वंद्व", "correct": false, "feedback": "Not yet: द्वंद्व joins two equal members with \"and\", like माता-पिता." },
+        { "id": "d", "label": "द्विगु", "correct": false, "feedback": "Not yet: द्विगु starts with a number, like चौराहा or त्रिभुज." }
+      ],
+      "solution": "**बहुव्रीहि.** The same compound can be कर्मधारय (a blue throat) or बहुव्रीहि (the blue-throated one: Shiva, or the bird called the Indian roller). Others: दशानन (Ravana), लंबोदर (Ganesh)."
+    },
+    {
+      "id": "hn-word-chauraha",
+      "type": "choice",
+      "prompt": "Which समास is **चौराहा** (crossroads, \"four ways\")?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look at the first part: चौ is a form of चार.",
+        "One kind of compound always begins with a number."
+      ],
+      "options": [
+        { "id": "a", "label": "द्विगु", "correct": true, "feedback": "Yes: a द्विगु begins with a number and names a group: four ways, a crossroads." },
+        { "id": "b", "label": "द्वंद्व", "correct": false, "feedback": "Not yet: द्वंद्व joins equal members with \"and\" (भाई-बहन). चौराहा begins with a number." },
+        { "id": "c", "label": "अव्ययीभाव", "correct": false, "feedback": "Not yet: अव्ययीभाव compounds are adverbs (प्रतिदिन). चौराहा is a noun." },
+        { "id": "d", "label": "बहुव्रीहि", "correct": false, "feedback": "Not yet: चौराहा names the meeting of four ways itself, not a third thing that has four ways." }
+      ],
+      "solution": "**द्विगु.** Other द्विगु compounds: त्रिभुज (triangle), सप्ताह (week, seven days), पंचवटी (a grove of five trees)."
+    },
+    {
+      "id": "hn-word-rajputra-vigrah",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Give the विग्रह of the तत्पुरुष compound **राजपुत्र**: the phrase it packs, with its hidden postposition. Type it in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In a तत्पुरुष the second word is the head, and a postposition hides between the two.",
+        "The first part, राज, appears in its full form राजा."
+      ],
+      "answers": [
+        "राजा का पुत्र",
+        "राजा का बेटा"
+      ],
+      "feedback": [
+        { "match": "राजा पुत्र", "message": "Almost: the विग्रह names the hidden postposition. Which one says \"the king's\"?" },
+        { "match": "राजा और पुत्र", "message": "Not yet: that would be a द्वंद्व (king and son). In a तत्पुरुष the first part qualifies the second: the king's son." }
+      ],
+      "solution": "**राजा का पुत्र.** तत्पुरुष compounds hide a postposition: देशभक्ति = देश की भक्ति, रसोईघर = रसोई के लिए घर, हस्तलिखित = हाथ से लिखा. Writing the विग्रह is how you show which kind a compound is."
+    },
+    {
+      "id": "hn-word-anuchit",
+      "type": "choice",
+      "prompt": "How is **अनुचित** (improper) built?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "उचित means proper.",
+        "Before a vowel, the negative prefix अ- takes the form अन्-."
+      ],
+      "options": [
+        { "id": "a", "label": "अन् + उचित", "correct": true, "feedback": "Yes: the negative अन्- before the vowel of उचित: \"not proper\"." },
+        { "id": "b", "label": "अनु + चित", "correct": false, "feedback": "Not yet: अनु- means \"after\", as in अनुवाद and अनुकरण. Here the word is उचित, proper, negated." },
+        { "id": "c", "label": "अ + नुचित", "correct": false, "feedback": "Not yet: there is no word नुचित. Before a vowel the prefix is अन्-." },
+        { "id": "d", "label": "अनु + उचित", "correct": false, "feedback": "Not yet: अनु + उचित would merge the two उ sounds into a long ऊ. Here the first part is the negative prefix." }
+      ],
+      "solution": "**अन् + उचित.** The negative prefix is अ- before a consonant (असंभव, अज्ञान) and अन्- before a vowel (अनादर, अनुचित). अनु-, \"after\", is a different prefix: अनुवाद, अनुसार, अनुकूल."
+    },
+    {
+      "id": "hn-word-samajik",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Make the adjective **social** from समाज with the suffix -इक. Type it in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Before -इक, the first vowel of the word is strengthened.",
+        "अ becomes आ, as in वर्ष → वार्षिक."
+      ],
+      "answers": [
+        "सामाजिक"
+      ],
+      "feedback": [
+        { "match": "समाजी", "message": "Not yet: समाजी is used in a few set phrases, but the standard adjective is formed with -इक, with the first vowel strengthened." }
+      ],
+      "solution": "**सामाजिक.** -इक strengthens the first vowel: अ → आ (समाज → सामाजिक, वर्ष → वार्षिक), इ/ई/ए → ऐ (नीति → नैतिक, इतिहास → ऐतिहासिक), उ/ऊ/ओ → औ (भूगोल → भौगोलिक). *समाजिक* is a common slip."
+    },
+    {
+      "id": "hn-word-beimaan",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Give the opposite of **ईमानदार** (honest), using a Perso-Arabic prefix instead of the suffix. Type it in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ईमानदार is ईमान (integrity) + -दार (having). Drop the suffix.",
+        "The Persian prefix for \"without\" is the one in बेघर and बेचैन."
+      ],
+      "answers": [
+        "बेईमान"
+      ],
+      "feedback": [
+        { "match": "बेईमानदार", "message": "Almost: the prefix replaces the suffix. \"Without integrity\" is prefix + ईमान, with no -दार." },
+        { "match": "ग़ैरईमानदार", "message": "Not yet: ग़ैर- makes \"non-\" words like ग़ैरक़ानूनी. With ईमान, Hindi uses the prefix for \"without\"." },
+        { "match": "गैरईमानदार", "message": "Not yet: ग़ैर- makes \"non-\" words like ग़ैरक़ानूनी. With ईमान, Hindi uses the prefix for \"without\"." },
+        { "match": "बेइमान", "message": "Almost: the ई of ईमान stays long: बेईमान." },
+        { "match": "अईमानदार", "message": "Not yet: अ- is a Sanskrit prefix; ईमान is Arabic, and its opposite is built with a Persian prefix." }
+      ],
+      "solution": "**बेईमान.** बे- means \"without\": बेघर, बेचैन, बेईमान. The pair ईमानदार / बेईमान shows how Persian affixes work together: -दार \"having\", बे- \"without\"."
+    },
+    {
+      "id": "hn-word-saadgi",
+      "type": "choice",
+      "prompt": "Which is the abstract noun of **सादा** (simple), \"simplicity\"?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "सादा is a Persian word, so look for a Persian suffix.",
+        "Compare ताज़ा → ताज़गी and ज़िंदा → ज़िंदगी."
+      ],
+      "options": [
+        { "id": "a", "label": "सादगी", "correct": true, "feedback": "Yes: -गी makes abstract nouns from Persian adjectives in -आ: सादा → सादगी, ताज़ा → ताज़गी." },
+        { "id": "b", "label": "सादता", "correct": false, "feedback": "Not yet: -ता goes with Sanskrit words (सरलता, simplicity). सादा takes the Persian -गी." },
+        { "id": "c", "label": "सादत्व", "correct": false, "feedback": "Not yet: -त्व is Sanskrit (व्यक्तित्व), and doesn't attach to सादा." },
+        { "id": "d", "label": "सादाई", "correct": false, "feedback": "Not yet: -आई makes Hindi nouns like सफ़ाई or ऊँचाई, but not from सादा." }
+      ],
+      "solution": "**सादगी.** Suffixes tend to match the word's layer: Persian सादा takes -गी (सादगी); its Sanskrit synonym सरल takes -ता (सरलता)."
+    },
+    {
+      "id": "hn-word-nyayalaya",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Join **न्याय + आलय** to make the formal word for a court of law. Type it in Devanagari.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "न्याय ends in the inherent अ, and आलय begins with आ.",
+        "अ + आ merge into one आ, as in विद्यालय."
+      ],
+      "answers": [
+        "न्यायालय"
+      ],
+      "feedback": [
+        { "match": "न्यायआलय", "message": "Almost: अ + आ merge into a single आ at the joint." },
+        { "match": "अदालत", "message": "Almost: अदालत is the everyday word for a court, from Arabic. The task asks for the Sanskrit compound with -आलय." }
+      ],
+      "solution": "**न्यायालय.** -आलय (abode, place) makes many formal place words: विद्यालय, पुस्तकालय, कार्यालय, न्यायालय. सर्वोच्च न्यायालय is the Supreme Court."
+    },
+    {
+      "id": "hn-word-coinage",
+      "type": "choice",
+      "prompt": "Which of these coined Sanskrit-based words has become **everyday** Hindi?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Three of them live mostly in exam papers and official forms.",
+        "Think of where students go after school."
+      ],
+      "options": [
+        { "id": "a", "label": "विश्वविद्यालय", "correct": true, "feedback": "Yes: विश्वविद्यालय (university) won so completely that few people think of it as coined." },
+        { "id": "b", "label": "संगणक", "correct": false, "feedback": "Not yet: संगणक appears in exams and official texts, but people say कंप्यूटर." },
+        { "id": "c", "label": "अंतरजाल", "correct": false, "feedback": "Not yet: अंतरजाल is rare; everyone says इंटरनेट." },
+        { "id": "d", "label": "कूटशब्द", "correct": false, "feedback": "Not yet: कूटशब्द appears on official forms, but in speech it is पासवर्ड." }
+      ],
+      "solution": "**विश्वविद्यालय.** Coinages have had different fates: some became everyday (विश्वविद्यालय), some became names (दूरदर्शन), some stayed on paper (संगणक). Both the coined word and the loan are Hindi, in different registers."
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "lesson": "family-gender-and-agreement",
+  "exercises": [
+    {
+      "id": "hn-fam-uski-bahan",
+      "type": "choice",
+      "prompt": "What does उसकी बहन *uskī bahan* mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A Hindi possessive agrees with the thing owned, not with the owner.",
+        "बहन is feminine, so the possessive ends in -ई whoever the owner is."
+      ],
+      "options": [
+        { "id": "a", "label": "his sister or her sister", "correct": true, "feedback": "Yes: उसकी agrees with बहन; the owner can be a man or a woman." },
+        { "id": "b", "label": "her sister only", "correct": false, "feedback": "Almost: the -ई of उसकी comes from बहन, not from the owner. It can just as well be his sister." },
+        { "id": "c", "label": "his sister only", "correct": false, "feedback": "Almost: it can be his sister, but also her sister. The ending only tells you that बहन is feminine." },
+        { "id": "d", "label": "their sister", "correct": false, "feedback": "Not yet: \"their\" is उनकी (उनका, उनके)." }
+      ],
+      "solution": "**His sister or her sister.** उसका, उसकी, उसके agree with the noun after them: उसका भाई (his or her brother), उसकी बहन (his or her sister). The context tells you whose."
+    },
+    {
+      "id": "hn-fam-my-sister",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type **my sister** in Hindi, in Devanagari or in romanisation.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"My\" comes from मैं, and comes before the noun.",
+        "बहन is feminine, so \"my\" takes the feminine ending."
+      ],
+      "answers": [
+        "मेरी बहन",
+        "merī bahan",
+        "meri bahan",
+        "meree bahan",
+        "merii bahan"
+      ],
+      "feedback": [
+        { "match": "मैं बहन", "message": "Not yet: मैं is \"I\". \"My\" is मेरा, and with a feminine noun मेरी: मेरी बहन." },
+        { "match": "maĩ bahan", "message": "Not yet: *maĩ* is \"I\". \"My\" is *merā*, and with a feminine noun *merī*: *merī bahan*." },
+        { "match": "main bahan", "message": "Not yet: *maĩ* is \"I\". \"My\" is *merā*, and with a feminine noun *merī*: *merī bahan*." },
+        { "match": "बहन मेरी", "message": "Almost: the possessive comes before the noun: मेरी बहन." },
+        { "match": "bahan merī", "message": "Almost: the possessive comes before the noun: *merī bahan*." },
+        { "match": "bahan meri", "message": "Almost: the possessive comes before the noun: *merī bahan*." },
+        { "match": "bahan meree", "message": "Almost: the possessive comes before the noun: *merī bahan*." },
+        { "match": "bahan merii", "message": "Almost: the possessive comes before the noun: *merī bahan*." }
+      ],
+      "solution": "**मेरी बहन** *merī bahan*. The possessive agrees with बहन, which is feminine, so a man and a woman both say मेरी बहन. Compare मेरा भाई, my brother."
+    },
+    {
+      "id": "hn-fam-two-books",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "One book is एक किताब. Complete: **two books**, दो ___. Type the missing word in Devanagari or in romanisation.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "किताब is a feminine noun that doesn't end in -ई.",
+        "Such nouns add -एँ in the plural, written ें after a consonant."
+      ],
+      "answers": [
+        "किताबें",
+        "kitābẽ",
+        "kitaben",
+        "kitaabein",
+        "kitaaben"
+      ],
+      "feedback": [
+        { "match": "kitābõ", "message": "Almost: *-õ* is the plural before a postposition (lesson 6). After दो, on its own, the plural is *kitābẽ*." },
+        { "match": "kitabon", "message": "Almost: *-õ* is the plural before a postposition (lesson 6). After दो, on its own, the plural is *kitābẽ*." },
+        { "match": "kitaabon", "message": "Almost: *-õ* is the plural before a postposition (lesson 6). After दो, on its own, the plural is *kitābẽ*." }
+      ],
+      "solution": "**किताबें** *kitābẽ*. Feminine nouns that don't end in -ई add -एँ: किताब → किताबें, बहन → बहनें. Feminine nouns in -ई take -इयाँ: लड़की → लड़कियाँ."
+    },
+    {
+      "id": "hn-fam-big-house",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Translate: **a big house**. Type it in Devanagari or in romanisation.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Big\" is बड़ा, with the flap ड़; it agrees with the noun.",
+        "घर is masculine, and the adjective comes before it."
+      ],
+      "answers": [
+        "बड़ा घर",
+        "एक बड़ा घर",
+        "बड़ा मकान",
+        "एक बड़ा मकान",
+        "baṛā ghar",
+        "bara ghar",
+        "bada ghar",
+        "badaa ghar",
+        "baraa ghar",
+        "ek baṛā ghar",
+        "ek bara ghar",
+        "ek bada ghar",
+        "ek badaa ghar",
+        "ek baraa ghar",
+        "baṛā makān",
+        "bara makan",
+        "bada makan",
+        "badaa makaan",
+        "baraa makaan",
+        "ek baṛā makān",
+        "ek bara makan",
+        "ek bada makan",
+        "ek badaa makaan",
+        "ek baraa makaan"
+      ],
+      "feedback": [
+        { "match": "घर बड़ा", "message": "Almost: the adjective comes before the noun: बड़ा घर. (घर बड़ा है means \"the house is big\".)" },
+        { "match": "ghar baṛā", "message": "Almost: the adjective comes before the noun: *baṛā ghar*. (*Ghar baṛā hai* means \"the house is big\".)" },
+        { "match": "ghar bara", "message": "Almost: the adjective comes before the noun: *baṛā ghar*. (*Ghar baṛā hai* means \"the house is big\".)" },
+        { "match": "ghar bada", "message": "Almost: the adjective comes before the noun: *baṛā ghar*. (*Ghar baṛā hai* means \"the house is big\".)" },
+        { "match": "ghar badaa", "message": "Almost: the adjective comes before the noun: *baṛā ghar*. (*Ghar baṛā hai* means \"the house is big\".)" },
+        { "match": "ghar baraa", "message": "Almost: the adjective comes before the noun: *baṛā ghar*. (*Ghar baṛā hai* means \"the house is big\".)" },
+        { "match": "बड़ा कमरा", "message": "Not yet: कमरा is a room. A house is घर: बड़ा घर." },
+        { "match": "baṛā kamrā", "message": "Not yet: *kamrā* is a room. A house is *ghar*: *baṛā ghar*." },
+        { "match": "bara kamra", "message": "Not yet: *kamrā* is a room. A house is *ghar*: *baṛā ghar*." },
+        { "match": "bada kamra", "message": "Not yet: *kamrā* is a room. A house is *ghar*: *baṛā ghar*." },
+        { "match": "badaa kamraa", "message": "Not yet: *kamrā* is a room. A house is *ghar*: *baṛā ghar*." },
+        { "match": "baraa kamraa", "message": "Not yet: *kamrā* is a room. A house is *ghar*: *baṛā ghar*." }
+      ],
+      "solution": "**बड़ा घर** *baṛā ghar* (मकान *makān* is another word for a house). घर is masculine, so बड़ा keeps its -आ; with a feminine noun it would be बड़ी: बड़ी किताब. Hindi needs no *a*, though एक can be added."
+    },
+    {
+      "id": "hn-fam-masculine-in-i",
+      "type": "choice",
+      "prompt": "Which of these nouns is **masculine**, although it ends in ई?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Most nouns in -ई are feminine, but not all.",
+        "Think of what you drink."
+      ],
+      "options": [
+        { "id": "a", "label": "पानी *pānī* (water)", "correct": true, "feedback": "Yes: पानी is masculine: ठंडा पानी, cold water." },
+        { "id": "b", "label": "लड़की *laṛkī* (girl)", "correct": false, "feedback": "Not yet: लड़की is feminine, a marked noun in -ई." },
+        { "id": "c", "label": "रोटी *roṭī* (flatbread)", "correct": false, "feedback": "Not yet: रोटी is feminine: गरम रोटी." },
+        { "id": "d", "label": "बेटी *beṭī* (daughter)", "correct": false, "feedback": "Not yet: बेटी is feminine." }
+      ],
+      "solution": "**पानी** is masculine, like आदमी (man) and हाथी (elephant). Such nouns don't change in the plural, but their adjectives are masculine: ठंडा पानी, अच्छा आदमी. Learn every noun with its gender."
+    },
+    {
+      "id": "hn-fam-two-brothers",
+      "type": "choice",
+      "prompt": "What does मेरे दो भाई हैं। mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Word for word: \"my two brothers are\".",
+        "Hindi has no verb \"to have\" for relatives."
+      ],
+      "options": [
+        { "id": "a", "label": "I have two brothers.", "correct": true, "feedback": "Yes: \"my two brothers are\" is how Hindi says it." },
+        { "id": "b", "label": "My two brothers are here.", "correct": false, "feedback": "Almost: there is no \"here\" in it. \"My two brothers are\" means \"I have two brothers\"." },
+        { "id": "c", "label": "My brother is two.", "correct": false, "feedback": "Not yet: मेरे and हैं are plural, and दो counts the brothers." },
+        { "id": "d", "label": "I am two brothers.", "correct": false, "feedback": "Not yet: there is no मैं. मेरे is \"my\"." }
+      ],
+      "solution": "**I have two brothers.** For relatives, Hindi says \"my … are\": मेरे दो भाई हैं, मेरी एक बहन है. मेरे is plural because भाई is plural here (it doesn't change its form)."
+    },
+    {
+      "id": "hn-fam-i-have-two-sisters",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Say **I have two sisters.** Type it in Devanagari or in romanisation.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Say \"my two sisters are\".",
+        "बहन is feminine, so \"my\" ends in -ई, and the plural of बहन is बहनें."
+      ],
+      "answers": [
+        "मेरी दो बहनें हैं",
+        "merī do bahnẽ haĩ",
+        "meri do bahnen hain",
+        "meree do bahnein hain",
+        "merii do bahnen hain",
+        "meri do bahanen hain",
+        "meree do bahanein hain",
+        "merii do bahanen hain"
+      ],
+      "feedback": [
+        { "match": "मेरे पास दो बहनें हैं", "message": "Almost: मेरे पास is for things you have. For relatives, Hindi says \"my two sisters are\": मेरी दो बहनें हैं." },
+        { "match": "mere pās do bahnẽ haĩ", "message": "Almost: *mere pās* is for things you have. For relatives, Hindi says \"my two sisters are\": *merī do bahnẽ haĩ*." },
+        { "match": "mere pas do bahnen hain", "message": "Almost: *mere pās* is for things you have. For relatives, Hindi says \"my two sisters are\": *merī do bahnẽ haĩ*." },
+        { "match": "mere paas do bahnein hain", "message": "Almost: *mere pās* is for things you have. For relatives, Hindi says \"my two sisters are\": *merī do bahnẽ haĩ*." },
+        { "match": "mere paas do bahnen hain", "message": "Almost: *mere pās* is for things you have. For relatives, Hindi says \"my two sisters are\": *merī do bahnẽ haĩ*." },
+        { "match": "mere pas do bahanen hain", "message": "Almost: *mere pās* is for things you have. For relatives, Hindi says \"my two sisters are\": *merī do bahnẽ haĩ*." },
+        { "match": "mere paas do bahanein hain", "message": "Almost: *mere pās* is for things you have. For relatives, Hindi says \"my two sisters are\": *merī do bahnẽ haĩ*." },
+        { "match": "mere paas do bahanen hain", "message": "Almost: *mere pās* is for things you have. For relatives, Hindi says \"my two sisters are\": *merī do bahnẽ haĩ*." },
+        { "match": "मैं दो बहनें हूँ", "message": "Not yet: that says \"I am two sisters\". Start with \"my\": मेरी दो बहनें हैं." },
+        { "match": "मैं दो बहनें हूं", "message": "Not yet: that says \"I am two sisters\". Start with \"my\": मेरी दो बहनें हैं." },
+        { "match": "maĩ do bahnẽ hū̃", "message": "Not yet: that says \"I am two sisters\". Start with \"my\": *merī do bahnẽ haĩ*." },
+        { "match": "main do bahnen hun", "message": "Not yet: that says \"I am two sisters\". Start with \"my\": *merī do bahnẽ haĩ*." },
+        { "match": "main do bahnein hoon", "message": "Not yet: that says \"I am two sisters\". Start with \"my\": *merī do bahnẽ haĩ*." },
+        { "match": "main do bahnen huun", "message": "Not yet: that says \"I am two sisters\". Start with \"my\": *merī do bahnẽ haĩ*." },
+        { "match": "main do bahanen hun", "message": "Not yet: that says \"I am two sisters\". Start with \"my\": *merī do bahnẽ haĩ*." },
+        { "match": "main do bahanein hoon", "message": "Not yet: that says \"I am two sisters\". Start with \"my\": *merī do bahnẽ haĩ*." },
+        { "match": "main do bahanen huun", "message": "Not yet: that says \"I am two sisters\". Start with \"my\": *merī do bahnẽ haĩ*." }
+      ],
+      "solution": "**मेरी दो बहनें हैं।** *Merī do bahnẽ haĩ.* मेरी agrees with बहनें (feminine), बहनें is the plural, and हैं agrees with \"two sisters\". The speaker can be a man or a woman."
+    },
+    {
+      "id": "hn-fam-mothers-brother",
+      "type": "choice",
+      "prompt": "What do you call your **mother's brother**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Hindi names uncles by the side of the family.",
+        "The mother's side has मामा and मौसी."
+      ],
+      "options": [
+        { "id": "a", "label": "मामा *māmā*", "correct": true, "feedback": "Yes: मामा is your mother's brother, and मामी his wife." },
+        { "id": "b", "label": "चाचा *chāchā*", "correct": false, "feedback": "Not yet: चाचा is your father's younger brother." },
+        { "id": "c", "label": "ताऊ *tāū*", "correct": false, "feedback": "Not yet: ताऊ is your father's elder brother." },
+        { "id": "d", "label": "मौसा *mausā*", "correct": false, "feedback": "Almost: मौसा is on your mother's side, but he is the husband of your मौसी, your mother's sister." }
+      ],
+      "solution": "**मामा** *māmā*. Father's side: चाचा (younger brother), ताऊ (elder brother), बुआ (sister) and फूफा (her husband). Mother's side: मामा (brother), मौसी (sister) and मौसा (her husband)."
+    },
+    {
+      "id": "hn-fam-girls-are-good",
+      "type": "choice",
+      "prompt": "Which sentence means **The girls are good**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Feminine adjectives end in -ई, one or several.",
+        "Several girls take the plural verb."
+      ],
+      "options": [
+        { "id": "a", "label": "लड़कियाँ अच्छी हैं।", "correct": true, "feedback": "Yes: plural noun, feminine adjective in -ई, plural verb." },
+        { "id": "b", "label": "लड़कियाँ अच्छे हैं।", "correct": false, "feedback": "Almost: -ए is the masculine plural. Feminine adjectives keep -ई in the plural: अच्छी." },
+        { "id": "c", "label": "लड़कियाँ अच्छी है।", "correct": false, "feedback": "Almost: several girls take हैं, with the nasal dot." },
+        { "id": "d", "label": "लड़की अच्छी हैं।", "correct": false, "feedback": "Not yet: लड़की is one girl. Several are लड़कियाँ." }
+      ],
+      "solution": "**लड़कियाँ अच्छी हैं।** *Laṛkiyā̃ achchhī haĩ.* The feminine adjective is अच्छी for one girl or several; only the noun (लड़कियाँ) and the verb (हैं) show the plural. Boys: लड़के अच्छे हैं।"
+    },
+    {
+      "id": "hn-fam-fathers-mother",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the word for your **father's mother**, in Devanagari or in romanisation.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Grandparents on the father's side begin with द.",
+        "The woman's word ends in -ई."
+      ],
+      "answers": [
+        "दादी",
+        "दादी जी",
+        "dādī",
+        "dadi",
+        "daadee",
+        "daadii",
+        "dādī jī",
+        "dadi ji",
+        "daadee jee",
+        "daadii jii"
+      ],
+      "feedback": [
+        { "match": "नानी", "message": "Not yet: नानी is your mother's mother. Your father's mother is दादी." },
+        { "match": "nānī", "message": "Not yet: *nānī* is your mother's mother. Your father's mother is *dādī*." },
+        { "match": "nani", "message": "Not yet: *nānī* is your mother's mother. Your father's mother is *dādī*." },
+        { "match": "naanee", "message": "Not yet: *nānī* is your mother's mother. Your father's mother is *dādī*." },
+        { "match": "naanii", "message": "Not yet: *nānī* is your mother's mother. Your father's mother is *dādī*." },
+        { "match": "माँ", "message": "Not yet: माँ is mother. Your father's mother is दादी." },
+        { "match": "मां", "message": "Not yet: माँ is mother. Your father's mother is दादी." },
+        { "match": "mā̃", "message": "Not yet: *mā̃* is mother. Your father's mother is *dādī*." },
+        { "match": "man", "message": "Not yet: *mā̃* is mother. Your father's mother is *dādī*." },
+        { "match": "maan", "message": "Not yet: *mā̃* is mother. Your father's mother is *dādī*." }
+      ],
+      "solution": "**दादी** *dādī*; her husband is दादा. On the mother's side: नाना and नानी. English *grandmother* covers both दादी and नानी."
+    },
+    {
+      "id": "hn-fam-red-car",
+      "type": "choice",
+      "prompt": "गाड़ी (car) is feminine. Which phrase means **a red car**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Only adjectives that end in -आ change.",
+        "\"Red\" is लाल."
+      ],
+      "options": [
+        { "id": "a", "label": "लाल गाड़ी", "correct": true, "feedback": "Yes: लाल doesn't end in -आ, so it never changes." },
+        { "id": "b", "label": "लाली गाड़ी", "correct": false, "feedback": "Almost: only adjectives in -आ take -ई. लाल stays लाल." },
+        { "id": "c", "label": "लाला गाड़ी", "correct": false, "feedback": "Not yet: लाल has no -आ ending to change." },
+        { "id": "d", "label": "लाले गाड़ी", "correct": false, "feedback": "Not yet: लाल is invariable, and -ए is masculine plural anyway." }
+      ],
+      "solution": "**लाल गाड़ी** *lāl gāṛī*. Adjectives not ending in -आ never change: लाल गाड़ी, लाल कमरा; सुंदर लड़का, सुंदर लड़की. Compare बड़ी गाड़ी, where बड़ा does change."
+    },
+    {
+      "id": "hn-fam-her-name",
+      "type": "choice",
+      "prompt": "Tom talks about his sister Emma: ___ नाम एमा है। (Her name is Emma.) Which word fits?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The possessive agrees with the thing owned, here नाम.",
+        "नाम is masculine and singular."
+      ],
+      "options": [
+        { "id": "a", "label": "उसका", "correct": true, "feedback": "Yes: उसका agrees with नाम, which is masculine." },
+        { "id": "b", "label": "उसकी", "correct": false, "feedback": "Almost: Emma is a woman, but the possessive agrees with नाम, a masculine word: उसका नाम." },
+        { "id": "c", "label": "उसके", "correct": false, "feedback": "Not yet: उसके is for a plural or respected masculine noun. नाम here is one name: उसका." },
+        { "id": "d", "label": "उनकी", "correct": false, "feedback": "Not yet: उनकी is \"their\" (or respectful), and feminine. Here: उसका नाम." }
+      ],
+      "solution": "**उसका नाम** *uskā nām*, her name. The ending follows नाम (masculine), not Emma. The same word means \"his name\": उसका नाम रोहन है।"
+    },
+    {
+      "id": "hn-fam-chacheri-bahan",
+      "type": "choice",
+      "prompt": "Priya says of Neha: मेरी चचेरी बहन. Who is Neha?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Cousins are called brothers and sisters.",
+        "चचेरा comes from चाचा."
+      ],
+      "options": [
+        { "id": "a", "label": "The daughter of Priya's चाचा (her father's younger brother)", "correct": true, "feedback": "Yes: a cousin on the father's side, through his younger brother." },
+        { "id": "b", "label": "Priya's own sister", "correct": false, "feedback": "Almost: she is called a sister, as cousins usually are, but चचेरी says she is the daughter of Priya's चाचा." },
+        { "id": "c", "label": "The daughter of Priya's मामा", "correct": false, "feedback": "Not yet: a मामा's daughter is a ममेरी बहन." },
+        { "id": "d", "label": "Priya's aunt", "correct": false, "feedback": "Not yet: an aunt would be चाची, बुआ, मामी or मौसी. बहन means sister." }
+      ],
+      "solution": "**Her चाचा's daughter.** Cousins are भाई and बहन, and the first word says whose child they are: चचेरा (of a चाचा), ममेरा (of a मामा), फुफेरा (of a बुआ), मौसेरा (of a मौसी)."
+    }
+  ]
+}

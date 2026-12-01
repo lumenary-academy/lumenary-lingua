@@ -1,0 +1,322 @@
+{
+  "lesson": "greetings-and-vowels",
+  "exercises": [
+    {
+      "id": "hn-vow-thank-you-formal",
+      "type": "choice",
+      "prompt": "Which of these is the slightly more formal way to say **thank you**, the one you see on signs and hear in speeches?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Two of the options mean \"thank you\"; both are correct Hindi.",
+        "The formal one comes from Sanskrit; the everyday one is shared with Urdu."
+      ],
+      "options": [
+        { "id": "a", "label": "धन्यवाद *dhanyavād*", "correct": true, "feedback": "Yes: धन्यवाद, from Sanskrit, is the slightly more formal \"thank you\"." },
+        { "id": "b", "label": "शुक्रिया *shukriyā*", "correct": false, "feedback": "Almost: शुक्रिया also means \"thank you\" and is just as correct, but it is the everyday word, shared with Urdu." },
+        { "id": "c", "label": "नमस्ते *namaste*", "correct": false, "feedback": "Not yet: नमस्ते is \"hello\" or \"goodbye\"." },
+        { "id": "d", "label": "फिर मिलेंगे *phir milẽge*", "correct": false, "feedback": "Not yet: फिर मिलेंगे is \"see you\", literally \"we'll meet again\"." }
+      ],
+      "solution": "**धन्यवाद** *dhanyavād* comes from Sanskrit and sounds a little more formal; **शुक्रिया** *shukriyā*, from Arabic through Persian and shared with Urdu, is the everyday word. Both are standard Hindi, and neither is better than the other."
+    },
+    {
+      "id": "hn-vow-ask-a-woman",
+      "type": "choice",
+      "prompt": "You meet your neighbour, an older woman. How do you ask her how she is?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "With an older person, use the respectful आप.",
+        "The word for \"how\" agrees with the person you ask: one form for a man, another for a woman."
+      ],
+      "options": [
+        { "id": "a", "label": "आप कैसी हैं?", "correct": true, "feedback": "Yes: आप for respect, and कैसी because you are asking a woman." },
+        { "id": "b", "label": "आप कैसे हैं?", "correct": false, "feedback": "Almost: कैसे is the form for asking a man. To a woman, say कैसी." },
+        { "id": "c", "label": "मैं ठीक हूँ।", "correct": false, "feedback": "Not yet: that is the answer, \"I'm fine\"." },
+        { "id": "d", "label": "आप कैसी हूँ?", "correct": false, "feedback": "Almost: हूँ goes only with मैं, \"I\". With आप the verb is हैं." }
+      ],
+      "solution": "**आप कैसी हैं?** *Āp kaisī haĩ?* आप is the respectful *you*; कैसी is \"how\" when you ask a woman (कैसे to a man); हैं is the form of \"to be\" that goes with आप, at the end of the sentence."
+    },
+    {
+      "id": "hn-vow-i-am-fine",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Someone asks you आप कैसे हैं? Answer: **I'm fine.** Type it in Devanagari or in romanisation.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*I* is मैं *maĩ*, and *fine* is ठीक *ṭhīk*.",
+        "The verb comes last. The form of \"to be\" that goes with मैं is हूँ *hū̃*."
+      ],
+      "answers": [
+        "मैं ठीक हूँ",
+        "मैं ठीक हूं",
+        "ठीक हूँ",
+        "ठीक हूं",
+        "मैं अच्छा हूँ",
+        "मैं अच्छा हूं",
+        "मैं अच्छी हूँ",
+        "मैं अच्छी हूं",
+        "maĩ ṭhīk hū̃",
+        "main thik hun",
+        "main theek hoon",
+        "main thiik huun",
+        "maĩ achchhā hū̃",
+        "main achchha hun",
+        "main achchhaa hoon",
+        "main achchhaa huun",
+        "maĩ achchhī hū̃",
+        "main achchhi hun",
+        "main achchhee hoon",
+        "main achchhii huun",
+        "ṭhīk hū̃",
+        "thik hun",
+        "theek hoon",
+        "thiik huun"
+      ],
+      "feedback": [
+        { "match": "आप ठीक हैं", "message": "Not yet: आप ठीक हैं means \"you are fine\". Speaking of yourself, start with मैं: मैं ठीक हूँ." },
+        { "match": "āp ṭhīk haĩ", "message": "Not yet: *āp ṭhīk haĩ* means \"you are fine\". Speaking of yourself, start with *maĩ*: *maĩ ṭhīk hū̃*." },
+        { "match": "ap thik hain", "message": "Not yet: *āp ṭhīk haĩ* means \"you are fine\". Speaking of yourself, start with *maĩ*: *maĩ ṭhīk hū̃*." },
+        { "match": "aap theek hain", "message": "Not yet: *āp ṭhīk haĩ* means \"you are fine\". Speaking of yourself, start with *maĩ*: *maĩ ṭhīk hū̃*." },
+        { "match": "aap thiik hain", "message": "Not yet: *āp ṭhīk haĩ* means \"you are fine\". Speaking of yourself, start with *maĩ*: *maĩ ṭhīk hū̃*." },
+        { "match": "maĩ ṭhīk hai", "message": "Almost: *hai* goes with \"he\", \"she\" or \"it\". With *maĩ* the verb is *hū̃*: *maĩ ṭhīk hū̃*." },
+        { "match": "main thik hai", "message": "Almost: *hai* goes with \"he\", \"she\" or \"it\". With *maĩ* the verb is *hū̃*: *maĩ ṭhīk hū̃*." },
+        { "match": "main theek hai", "message": "Almost: *hai* goes with \"he\", \"she\" or \"it\". With *maĩ* the verb is *hū̃*: *maĩ ṭhīk hū̃*." },
+        { "match": "main thiik hai", "message": "Almost: *hai* goes with \"he\", \"she\" or \"it\". With *maĩ* the verb is *hū̃*: *maĩ ṭhīk hū̃*." }
+      ],
+      "solution": "**मैं ठीक हूँ।** *Maĩ ṭhīk hū̃.* Word for word \"I fine am\": the verb comes last. ठीक is the same for everyone, and in a quick reply people often drop मैं, since हूँ already means \"am\": ठीक हूँ। मैं अच्छा हूँ। (a man) or मैं अच्छी हूँ। (a woman), \"I'm good\", is accepted too."
+    },
+    {
+      "id": "hn-vow-polite-yes",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Say a polite **yes**, in two words. Type it in Devanagari or in romanisation.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Yes* on its own is हाँ *hā̃*.",
+        "Add the word of respect that also goes after names."
+      ],
+      "answers": [
+        "जी हाँ",
+        "जी हां",
+        "हाँ जी",
+        "हां जी",
+        "jī hā̃",
+        "ji han",
+        "jee haan",
+        "jii haan",
+        "hā̃ jī",
+        "han ji",
+        "haan jee",
+        "haan jii"
+      ],
+      "feedback": [
+        { "match": "जी नहीं", "message": "Not yet: जी नहीं is a polite \"no\". For \"yes\": जी हाँ." },
+        { "match": "jī nahī̃", "message": "Not yet: *jī nahī̃* is a polite \"no\". For \"yes\": *jī hā̃*." },
+        { "match": "ji nahin", "message": "Not yet: *jī nahī̃* is a polite \"no\". For \"yes\": *jī hā̃*." },
+        { "match": "jee naheen", "message": "Not yet: *jī nahī̃* is a polite \"no\". For \"yes\": *jī hā̃*." },
+        { "match": "jii nahiin", "message": "Not yet: *jī nahī̃* is a polite \"no\". For \"yes\": *jī hā̃*." }
+      ],
+      "solution": "**जी हाँ** *jī hā̃* (or **हाँ जी** *hā̃ jī*). जी is the word of respect: after a name (वर्मा जी), on its own as a polite \"yes\", and before or after हाँ and नहीं to soften them."
+    },
+    {
+      "id": "hn-vow-ki-sign",
+      "type": "choice",
+      "prompt": "In कि, the sign ि stands to the **left** of क. How is कि said?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Writing order and speaking order are not the same for this one sign.",
+        "It is the short *i* of *sit*."
+      ],
+      "options": [
+        { "id": "a", "label": "*ki*", "correct": true, "feedback": "Yes: the sign is written first but said after the consonant." },
+        { "id": "b", "label": "*ik*", "correct": false, "feedback": "Not yet: ि is written before its consonant, but said after it." },
+        { "id": "c", "label": "*kī*", "correct": false, "feedback": "Almost: long *ī* is the sign ी, written after the consonant: की." },
+        { "id": "d", "label": "*ka*", "correct": false, "feedback": "Not yet: *ka* is क alone, with its inherent vowel." }
+      ],
+      "solution": "**ki.** The short-*i* sign ि is the one vowel sign written to the left of its consonant, yet it is said after it: कि *ki*, किताब *kitāb*, दिन *din*. Before a cluster it goes before the whole cluster: प्रिया *Priyā*."
+    },
+    {
+      "id": "hn-vow-mile",
+      "type": "choice",
+      "prompt": "Which of these words means **a mile**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Two of the words differ only in the length of their vowel.",
+        "Look for the long *ī*, the sign ी written after the consonant."
+      ],
+      "options": [
+        { "id": "a", "label": "मिल *mil*", "correct": false, "feedback": "Not yet: with a short *i*, मिल means \"meet!\" (or \"a mill\")." },
+        { "id": "b", "label": "मील *mīl*", "correct": true, "feedback": "Yes: मील, with the long *ī*, is a mile." },
+        { "id": "c", "label": "मेल *mel*", "correct": false, "feedback": "Not yet: मेल, with *e*, means a meeting, harmony (and also mail)." },
+        { "id": "d", "label": "माल *māl*", "correct": false, "feedback": "Not yet: माल, with *ā*, means goods." }
+      ],
+      "solution": "**मील** *mīl* is a mile; **मिल** *mil*, with a short *i*, is \"meet!\" or \"a mill\". In Hindi the length of a vowel can change the word: सुना *sunā* (heard) and सूना *sūnā* (empty), पिता *pitā* (father) and पीता *pītā* (drinks)."
+    },
+    {
+      "id": "hn-vow-nam-said",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Read नाम (*name*) aloud, then type how it is said, in romanisation. (Typing it in Devanagari is accepted too.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "न is *na*, the sign ा makes it *nā*, and म is *ma*.",
+        "Is the inherent *a* of the last letter heard?"
+      ],
+      "answers": [
+        "नाम",
+        "nām",
+        "nam",
+        "naam"
+      ],
+      "feedback": [
+        { "match": "nāma", "message": "Almost: the inherent *a* at the end of a word is silent. नाम is said *nām*." },
+        { "match": "nama", "message": "Almost: the inherent *a* at the end of a word is silent. नाम is said *nām*." },
+        { "match": "naama", "message": "Almost: the inherent *a* at the end of a word is silent. नाम is said *nām*." }
+      ],
+      "solution": "**nām.** Letter by letter नाम is *nā-ma*, but the inherent *a* at the end of a word is silent, as in घर *ghar* and कमल *kamal*. The course's romanisation always writes the word as it is said."
+    },
+    {
+      "id": "hn-vow-kamra-said",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Read कमरा (*room*) aloud, then type how it is said, in romanisation. (Typing it in Devanagari is accepted too.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Letter by letter: क *ka*, म *ma*, रा *rā*.",
+        "One inherent *a* in the middle of the word is silent: which one?"
+      ],
+      "answers": [
+        "कमरा",
+        "kamrā",
+        "kamra",
+        "kamraa"
+      ],
+      "feedback": [
+        { "match": "kamarā", "message": "Almost: the *a* of म, in the middle of the word, is silent: *kam-rā*." },
+        { "match": "kamara", "message": "Almost: the *a* of म, in the middle of the word, is silent: *kam-rā*." },
+        { "match": "kamaraa", "message": "Almost: the *a* of म, in the middle of the word, is silent: *kam-rā*." },
+        { "match": "kmarā", "message": "Almost: the first *a*, of क, is heard. It is the *a* of म that drops: *kamrā*." },
+        { "match": "kmara", "message": "Almost: the first *a*, of क, is heard. It is the *a* of म that drops: *kamrā*." },
+        { "match": "kmaraa", "message": "Almost: the first *a*, of क, is heard. It is the *a* of म that drops: *kamrā*." }
+      ],
+      "solution": "**kamrā.** The inherent *a* of म stands between two syllables with vowels, *ka* and *rā*, and drops: *kam-rā*. The same happens in अपना *apnā* and बोलता *boltā*."
+    },
+    {
+      "id": "hn-vow-see-you",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "You are leaving a friend. Say **see you**, literally \"we'll meet again\", in two words. Type it in Devanagari or in romanisation.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The first word means \"again\": फिर *phir*.",
+        "The second means \"(we) will meet\"; its middle syllable is nasal."
+      ],
+      "answers": [
+        "फिर मिलेंगे",
+        "phir milẽge",
+        "phir milenge",
+        "phir mileinge"
+      ],
+      "feedback": [
+        { "match": "नमस्ते", "message": "Almost: नमस्ते is a fine goodbye too, but this exercise asks for \"we'll meet again\": फिर मिलेंगे." },
+        { "match": "namaste", "message": "Almost: *namaste* is a fine goodbye too, but this exercise asks for \"we'll meet again\": *phir milẽge*." }
+      ],
+      "solution": "**फिर मिलेंगे** *phir milẽge*: फिर \"again\", मिलेंगे \"(we) will meet\". The dot over ें makes the *e* nasal, *ẽ*. नमस्ते also works as a goodbye at any time of day."
+    },
+    {
+      "id": "hn-vow-hai-sound",
+      "type": "choice",
+      "prompt": "How is है *hai* (is) usually pronounced in standard Hindi?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The romanisation *ai* stands for the vowel ऐ.",
+        "In standard Hindi it is usually a single long vowel, not a glide."
+      ],
+      "options": [
+        { "id": "a", "label": "like English *high*", "correct": false, "feedback": "Not yet: *ai* in the romanisation is not the *i* of *high*. In standard Hindi it is a single vowel." },
+        { "id": "b", "label": "like the *e* of *bed*, made longer", "correct": true, "feedback": "Yes: ऐ in है is a long, open *e*." },
+        { "id": "c", "label": "like English *hay*", "correct": false, "feedback": "Not yet: that is closer to ए *e*, a pure long vowel as in के." },
+        { "id": "d", "label": "like English *he*", "correct": false, "feedback": "Not yet: that would be ही *hī*." }
+      ],
+      "solution": "**Like the *e* of *bed*, made longer.** In standard Hindi, ऐ is usually one long open vowel, and औ (as in और *aur*) is like the *o* of British *off*. Before य, and in some regions, they are said as real glides, as in भैया *bhaiyā*."
+    },
+    {
+      "id": "hn-vow-ru-sign",
+      "type": "choice",
+      "prompt": "Which of these is *rū*, the last syllable of शुरू *shurū* (beginning)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "र takes the signs for *u* and *ū* at its side, not below.",
+        "The long *ū* has the longer, curled stroke."
+      ],
+      "options": [
+        { "id": "a", "label": "रु", "correct": false, "feedback": "Almost: रु is short *ru*, as at the end of गुरु *guru*." },
+        { "id": "b", "label": "रू", "correct": true, "feedback": "Yes: रू is *rū*." },
+        { "id": "c", "label": "रि", "correct": false, "feedback": "Not yet: रि is *ri*, with the sign written before र." },
+        { "id": "d", "label": "री", "correct": false, "feedback": "Not yet: री is *rī*, with a long *ī*." }
+      ],
+      "solution": "**रू** *rū*. On most consonants the signs ु and ू hang below (कु, कू), but र takes them at its side: रु *ru*, रू *rū*. Compare गुरु *guru* and शुरू *shurū*."
+    },
+    {
+      "id": "hn-vow-silent-middle",
+      "type": "choice",
+      "prompt": "In which word is the inherent *a* of the **middle** letter silent?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Say each word slowly, letter by letter, then as one word.",
+        "The middle *a* drops when there is a syllable with a vowel on each side of it."
+      ],
+      "options": [
+        { "id": "a", "label": "कमरा (room)", "correct": true, "feedback": "Yes: *ka-ma-rā* is said *kamrā*; the *a* of म is silent." },
+        { "id": "b", "label": "कमल (lotus)", "correct": false, "feedback": "Not yet: in कमल the middle *a* is heard, *kamal*; only the final one is silent." },
+        { "id": "c", "label": "नमस्ते (hello)", "correct": false, "feedback": "Not yet: नमस्ते is *na-ma-ste*, and every *a* in it is heard." }
+      ],
+      "solution": "**कमरा** *kamrā*. Its middle *a* has a vowel on each side (*ka* before, *rā* after), so it drops. In कमल nothing with a vowel follows the middle letter (the final *a* is silent), so the middle *a* stays: *kamal*."
+    },
+    {
+      "id": "hn-vow-theek-hai-english",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What does ठीक है *ṭhīk hai* mean? Type it in English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ठीक means \"fine\", and है means \"is\".",
+        "It is what you say to agree to a plan, in one or two English words."
+      ],
+      "answers": [
+        "OK",
+        "okay",
+        "all right",
+        "alright",
+        "fine",
+        "it's fine",
+        "it is fine",
+        "that's fine",
+        "that is fine",
+        "it's OK",
+        "it's okay",
+        "that's OK",
+        "that's okay",
+        "it's all right",
+        "that's all right",
+        "OK, fine",
+        "okay, fine",
+        "fine, OK",
+        "fine, okay"
+      ],
+      "solution": "**OK**, **all right** (literally \"it is fine\"). ठीक है is how you agree to a plan, accept an answer or end a conversation: अच्छा, ठीक है। \"Right, OK.\""
+    }
+  ]
+}

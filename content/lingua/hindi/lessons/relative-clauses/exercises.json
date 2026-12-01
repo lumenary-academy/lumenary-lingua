@@ -1,0 +1,269 @@
+{
+  "lesson": "relative-clauses",
+  "exercises": [
+    {
+      "id": "hn-rel-who-is-jo",
+      "type": "choice",
+      "prompt": "Which word translates the relative *who* in *the man **who** helped me*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "This *who* doesn't ask anything; it links a clause to a noun.",
+        "Hindi's relative words begin with ज."
+      ],
+      "options": [
+        { "id": "a", "label": "जो (here in its form जिस)", "correct": true, "feedback": "Yes: the relative *who, which* is जो, here जिस before आदमी ने: जिस आदमी ने मेरी मदद की, वह …" },
+        { "id": "b", "label": "कौन", "correct": false, "feedback": "Not yet: कौन asks a question, \"who?\". The relative *who* is जो." },
+        { "id": "c", "label": "क्या", "correct": false, "feedback": "Not yet: क्या asks \"what?\" or makes a yes/no question. The relative is जो." },
+        { "id": "d", "label": "किसने", "correct": false, "feedback": "Not yet: किसने asks \"who (did it)?\". The relative form with ने is जिसने, or जिस आदमी ने." }
+      ],
+      "solution": "**जो.** Question words begin with क (कौन, क्या, कहाँ, कब); relative words begin with ज (जो, जहाँ, जब) and are answered by व- or त- words (वह, वहाँ, तब)."
+    },
+    {
+      "id": "hn-rel-boy-standing-there",
+      "type": "choice",
+      "prompt": "Which is the natural Hindi for **The boy who is standing there is my brother**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Hindi likes to start with the relative clause.",
+        "Then a pointing word picks the noun up again."
+      ],
+      "options": [
+        { "id": "a", "label": "जो लड़का वहाँ खड़ा है, वह मेरा भाई है।", "correct": true, "feedback": "Yes: relative clause first with जो, then the main clause with वह: the most natural order." },
+        { "id": "b", "label": "कौन लड़का वहाँ खड़ा है, वह मेरा भाई है।", "correct": false, "feedback": "Not yet: कौन asks a question. The relative is जो: जो लड़का वहाँ खड़ा है, वह …" },
+        { "id": "c", "label": "लड़का कौन वहाँ खड़ा है मेरा भाई है।", "correct": false, "feedback": "Not yet: this copies English word order with a question word. Hindi says जो लड़का वहाँ खड़ा है, वह मेरा भाई है." },
+        { "id": "d", "label": "वह लड़का वहाँ खड़ा है, जो मेरा भाई है।", "correct": false, "feedback": "Not yet: the clauses are swapped. This says \"That boy is standing there, the one who is my brother\"." }
+      ],
+      "solution": "**जो लड़का वहाँ खड़ा है, वह मेरा भाई है।** Literally \"which boy is standing there, he is my brother\": the relative clause with जो comes first and वह answers it."
+    },
+    {
+      "id": "hn-rel-jis-aadmi-ne",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word in Devanagari: ___ आदमी ने मेरी मदद की, वह डॉक्टर था। (The man who helped me was a doctor.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A postposition, ने, follows the noun आदमी.",
+        "Before a noun with a postposition, जो takes its oblique form, like वह → उस."
+      ],
+      "answers": [
+        "जिस"
+      ],
+      "feedback": [
+        { "match": "जो", "message": "Almost: before a noun followed by a postposition (here ने), जो takes its oblique form: जिस आदमी ने." },
+        { "match": "जिसने", "message": "Almost: जिसने stands alone, without a noun. With आदमी ने, write just जिस." },
+        { "match": "किस", "message": "Not yet: किस is the question form (\"which man?\"). The relative is जिस." }
+      ],
+      "solution": "**जिस**: जिस आदमी ने मेरी मदद की, वह डॉक्टर था. जो has an oblique form, जिस (plural जिन), used before a noun that has a postposition: जिस आदमी ने, जिस कमरे में, जिन लोगों को."
+    },
+    {
+      "id": "hn-rel-jisne-banaya",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word in Devanagari: ___ यह खाना बनाया है, उसे बहुत-बहुत धन्यवाद। (Many thanks to the person who made this food.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Inside the relative clause, the person is the subject of बनाया है, a transitive perfective.",
+        "So the relative needs ने, written as one word with जो's oblique stem."
+      ],
+      "answers": [
+        "जिसने"
+      ],
+      "feedback": [
+        { "match": "जो", "message": "Not yet: inside its clause, the relative is the subject of बनाया है, which needs ने: जिसने." },
+        { "match": "जिसको", "message": "Not yet: को marks the person something is done to or for. The maker is the subject of बनाया, with ने: जिसने." },
+        { "match": "जिन्होंने", "message": "Almost: that is right for a respected person or for several people, but then the partner would be उन्हें. With उसे, use जिसने." },
+        { "match": "किसने", "message": "Not yet: किसने asks \"who made it?\". The relative is जिसने." }
+      ],
+      "solution": "**जिसने**: जिसने यह खाना बनाया है, उसे बहुत-बहुत धन्यवाद. The case of जो is set by its role in its own clause (subject of a transitive perfective: ने), and the case of the partner by its role in the main clause (उसे, \"to him/her\")."
+    },
+    {
+      "id": "hn-rel-jiski-gaadi",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word in Devanagari: ___ गाड़ी बाहर खड़ी है, वह मेरा दोस्त है। (The one whose car is parked outside is my friend.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You need *whose*: the possessive of जो, built like उसका.",
+        "Like every का-word, it agrees with the thing owned: गाड़ी is feminine."
+      ],
+      "answers": [
+        "जिसकी"
+      ],
+      "feedback": [
+        { "match": "जो", "message": "Not yet: you need *whose*, the possessive of जो: जिसकी." },
+        { "match": "किसकी", "message": "Not yet: किसकी asks \"whose?\". The relative possessive is जिसकी." }
+      ],
+      "solution": "**जिसकी**: जिसकी गाड़ी बाहर खड़ी है, वह मेरा दोस्त है. जिसका works like उसका: it agrees with the thing owned (गाड़ी, feminine), not with the owner."
+    },
+    {
+      "id": "hn-rel-jinhen-hindi-aati",
+      "type": "choice",
+      "prompt": "Which means **Those who know Hindi can read this book**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Know a language\" can be हिंदी आना, with a dative subject.",
+        "So the relative must be in the dative too, in the plural."
+      ],
+      "options": [
+        { "id": "a", "label": "जिन्हें हिंदी आती है, वे यह किताब पढ़ सकते हैं।", "correct": true, "feedback": "Yes: with हिंदी आना the knower is in the dative, so the relative is जिन्हें; the partner वे is the subject of पढ़ सकते हैं." },
+        { "id": "b", "label": "जो हिंदी आते हैं, वे यह किताब पढ़ सकते हैं।", "correct": false, "feedback": "Not yet: with आना, the language is the subject and the person is in the dative: जिन्हें हिंदी आती है. (With जानना you could say जो हिंदी जानते हैं.)" },
+        { "id": "c", "label": "जिन्होंने हिंदी आती है, वे यह किताब पढ़ सकते हैं।", "correct": false, "feedback": "Not yet: ने belongs with transitive perfectives. With हिंदी आना, the person is in the dative: जिन्हें." },
+        { "id": "d", "label": "कौन हिंदी जानते हैं, वे यह किताब पढ़ सकते हैं।", "correct": false, "feedback": "Not yet: कौन asks a question. The relative is जो: जो हिंदी जानते हैं, वे …" }
+      ],
+      "solution": "**जिन्हें हिंदी आती है, वे यह किताब पढ़ सकते हैं।** The relative takes the case its own clause needs: the dative subject of हिंदी आना (जिन्हें), while वे is the ordinary subject of the main clause."
+    },
+    {
+      "id": "hn-rel-jahan-chah",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Complete the proverb, typing the missing word in Devanagari: ___ चाह, वहाँ राह। (Where there's a will, there's a way.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "वहाँ (there) answers a relative word of place.",
+        "Relative words begin with ज."
+      ],
+      "answers": [
+        "जहाँ",
+        "जहां"
+      ],
+      "feedback": [
+        { "match": "कहाँ", "message": "Not yet: कहाँ asks \"where?\". The relative partner of वहाँ is जहाँ." },
+        { "match": "कहां", "message": "Not yet: कहाँ asks \"where?\". The relative partner of वहाँ is जहाँ." },
+        { "match": "यहाँ", "message": "Not yet: यहाँ means \"here\". The relative partner of वहाँ is जहाँ." },
+        { "match": "यहां", "message": "Not yet: यहाँ means \"here\". The relative partner of वहाँ is जहाँ." }
+      ],
+      "solution": "**जहाँ**: जहाँ चाह, वहाँ राह, literally \"where the wish, there the road\". The pairs work like जो … वह: जहाँ … वहाँ, जब … तब, जैसा … वैसा, जितना … उतना."
+    },
+    {
+      "id": "hn-rel-jitna-utna",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word in Devanagari: जितना पढ़ोगे, ___ सीखोगे। (The more you read, the more you'll learn.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "जितना needs its correlative partner.",
+        "The partner begins with उ, like उस and उधर."
+      ],
+      "answers": [
+        "उतना",
+        "उतना ही"
+      ],
+      "feedback": [
+        { "match": "इतना", "message": "Almost: इतना means \"this much\". The partner of जितना is उतना." },
+        { "match": "जितना", "message": "Not yet: जितना opens the pair; the second half needs its partner, उतना." },
+        { "match": "कितना", "message": "Not yet: कितना asks \"how much?\". The partner of जितना is उतना." }
+      ],
+      "solution": "**उतना** (or **उतना ही**): जितना पढ़ोगे, उतना सीखोगे. जितना … उतना means \"as much … so much\", the Hindi for *the more … the more*."
+    },
+    {
+      "id": "hn-rel-jab-tab",
+      "type": "choice",
+      "prompt": "Complete: जब मैं छोटा था, ___ हम गाँव में रहते थे। (When I was little, we lived in a village.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "जब is a relative word of time.",
+        "Its partner begins with त."
+      ],
+      "options": [
+        { "id": "a", "label": "तब", "correct": true, "feedback": "Yes: जब … तब, \"when … then\". In speech तब is often dropped or replaced by तो." },
+        { "id": "b", "label": "वहाँ", "correct": false, "feedback": "Not yet: वहाँ is the partner of जहाँ (place). For जब (time), use तब." },
+        { "id": "c", "label": "उतना", "correct": false, "feedback": "Not yet: उतना is the partner of जितना (amount). For जब, use तब." },
+        { "id": "d", "label": "कब", "correct": false, "feedback": "Not yet: कब asks \"when?\". The partner of जब is तब." }
+      ],
+      "solution": "**तब**: जब मैं छोटा था, तब हम गाँव में रहते थे. (A woman says छोटी थी.) तब may be dropped, or replaced by तो, especially in speech."
+    },
+    {
+      "id": "hn-rel-jo-bhi-aaye",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing words in Devanagari: ___ आए, उसे चाय पूछना। (Whoever comes, offer them tea.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Whoever* is the relative word + a small word meaning \"also, even\".",
+        "The verb आए is a subjunctive: anyone at all might come."
+      ],
+      "answers": [
+        "जो भी",
+        "जो कोई",
+        "जो कोई भी"
+      ],
+      "feedback": [
+        { "match": "जो", "message": "Almost: जो alone is \"the one who\". For \"whoever\", add भी: जो भी." },
+        { "match": "कौन", "message": "Not yet: कौन asks \"who?\". For \"whoever\", say जो भी." },
+        { "match": "कोई भी", "message": "Almost: कोई भी is \"anyone\". To link it to उसे, use the relative: जो भी." }
+      ],
+      "solution": "**जो भी** (or **जो कोई**, **जो कोई भी**): जो भी आए, उसे चाय पूछना. भी turns relative words into -ever words: जो भी, जहाँ भी, जब भी."
+    },
+    {
+      "id": "hn-rel-ve-andar",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word in Devanagari: जिन लोगों के पास टिकट हैं, ___ अंदर जा सकते हैं। (People who have tickets can go in.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The correlative points back to जिन लोगों.",
+        "It is the subject of जा सकते हैं, so it is in the direct case, plural."
+      ],
+      "answers": [
+        "वे",
+        "वो"
+      ],
+      "feedback": [
+        { "match": "वह", "message": "Almost: लोग is plural, so the correlative is plural too: वे (in speech often वो)." },
+        { "match": "उन्हें", "message": "Not yet: उन्हें is \"to them\". The correlative is the subject of जा सकते हैं, in the direct case: वे." },
+        { "match": "जो", "message": "Not yet: जो opens the relative clause. The main clause needs its partner: वे." }
+      ],
+      "solution": "**वे** (in speech also **वो**): जिन लोगों के पास टिकट हैं, वे अंदर जा सकते हैं. जिन is oblique because of के पास in the relative clause; वे is direct because it is the subject of the main clause."
+    },
+    {
+      "id": "hn-rel-jo-kuchh-meaning",
+      "type": "choice",
+      "prompt": "What does जो कुछ तुमने कहा, वह सच है। mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "कुछ means \"something, anything\".",
+        "जो कुछ is a relative: \"whatever, all that\"."
+      ],
+      "options": [
+        { "id": "a", "label": "Everything you said is true.", "correct": true, "feedback": "Yes: जो कुछ … वह is \"all that … it\": everything you said, that is true." },
+        { "id": "b", "label": "Did you say something true?", "correct": false, "feedback": "Not yet: there is no question here. जो कुछ is a relative, \"whatever, all that\"." },
+        { "id": "c", "label": "You said something, but is it true?", "correct": false, "feedback": "Not yet: वह सच है states a fact. The sentence agrees: everything you said is true." },
+        { "id": "d", "label": "Say something that is true.", "correct": false, "feedback": "Not yet: कहा is a perfective, not a command. The sentence means: everything you said is true." }
+      ],
+      "solution": "**Everything you said is true.** जो कुछ means \"whatever, all that\", and वह picks it up in the main clause. Notice ने: तुमने कहा, because कहना is transitive."
+    },
+    {
+      "id": "hn-rel-jaisa-vaisa",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word in Devanagari: जैसा तुम कहोगे, ___ ही होगा। (It will be just as you say.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "जैसा means \"as, the way that\" and needs its partner.",
+        "The partner begins with व, like वह and वहाँ."
+      ],
+      "answers": [
+        "वैसा"
+      ],
+      "feedback": [
+        { "match": "ऐसा", "message": "Almost: ऐसा means \"like this\". The partner of जैसा is वैसा." },
+        { "match": "जैसा", "message": "Not yet: जैसा opens the pair; the main clause needs its partner, वैसा." },
+        { "match": "कैसा", "message": "Not yet: कैसा asks \"what kind?\". The partner of जैसा is वैसा." }
+      ],
+      "solution": "**वैसा**: जैसा तुम कहोगे, वैसा ही होगा. जैसा … वैसा means \"as … so\"; ही adds \"just, exactly\". The four families line up: ऐसा (like this), वैसा (like that), कैसा? (what like?), जैसा (as)."
+    }
+  ]
+}
