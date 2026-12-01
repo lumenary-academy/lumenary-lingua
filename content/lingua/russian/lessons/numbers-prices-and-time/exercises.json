@@ -22,7 +22,7 @@
         { "match": "шесть", "message": "Not yet: шесть is 6. Seven is семь." },
         { "match": "shest'", "message": "Not yet: шесть is 6. Seven is семь." }
       ],
-      "solution": "**семь**, 7. With 5, 6, 9 and 10 (пять, шесть, де́вять, де́сять) it ends in a soft sign."
+      "solution": "**семь**, 7. Like 5, 6, 8, 9 and 10 (пять, шесть, во́семь, де́вять, де́сять), it ends in a soft sign."
     },
     {
       "id": "ru-numbers-which-is-fifteen",
@@ -186,7 +186,11 @@
         "Ско́лько сто́ит",
         "Сколько стоит",
         "Skól'ko stóit",
-        "Skol'ko stoit"
+        "Skol'ko stoit",
+        "Ско́лько сто́ит э́то",
+        "Сколько стоит это",
+        "Skól'ko stóit éto",
+        "Skol'ko stoit eto"
       ],
       "feedback": [
         { "match": "Сколько это стоят", "message": "Almost: сто́ят is for several things. For one scarf: Ско́лько э́то сто́ит?" },
@@ -195,10 +199,13 @@
         { "match": "Kak mnogo eto stoit", "message": "Almost: *how much* is one word, ско́лько: Ско́лько э́то сто́ит?" },
         { "match": "Сколко это стоит", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
         { "match": "Сколко стоит", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Сколко стоит это", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
         { "match": "Skólko éto stóit", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
         { "match": "Skolko eto stoit", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
         { "match": "Skólko stóit", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
-        { "match": "Skolko stoit", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." }
+        { "match": "Skolko stoit", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Skólko stóit éto", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Skolko stoit eto", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." }
       ],
       "solution": "**Ско́лько э́то сто́ит?** For several things: Ско́лько сто́ят …? The answer is simply the price: Ты́сяча рубле́й."
     },
@@ -240,7 +247,15 @@
         "Сейча́с три часа́",
         "Сейчас три часа",
         "Seychás tri chasá",
-        "Seychas tri chasa"
+        "Seychas tri chasa",
+        "3 часа́",
+        "3 часа",
+        "3 chasá",
+        "3 chasa",
+        "Сейча́с 3 часа́",
+        "Сейчас 3 часа",
+        "Seychás 3 chasá",
+        "Seychas 3 chasa"
       ],
       "feedback": [
         { "match": "Три часов", "message": "Almost: часо́в is for 5 and above. After 3, it is часа́: Три часа́." },
