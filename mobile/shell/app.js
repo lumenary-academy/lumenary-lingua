@@ -19,7 +19,7 @@
   };
 
   /* Links. The site's own pages are in the app, so a link to lingua.lumenary.academy opens the bundled
-     copy, offline. Any other web address (Lumenary Scientia, Prep, the source code, …) opens in the
+     copy, offline. Any other web address (Lumenary Scientia, the source code, …) opens in the
      system browser; mailto: and the like go to the system as they are. */
   var SITE = "lingua.lumenary.academy";
   document.addEventListener(
