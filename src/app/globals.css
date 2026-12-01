@@ -71,3 +71,42 @@
   ) {
   font-family: var(--font-serif);
 }
+
+/*
+ * The vocabulary page's word lists (src/app/[locale]/[course]/vocabulary/page.tsx): plain rows, styled
+ * here rather than by classes on every cell, since a level can list hundreds of words. The first cell is
+ * the word, with its reading or region in <small>; the second its meaning.
+ */
+.vocab-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.vocab-table th {
+  padding: 0.5rem 1rem 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-align: start;
+}
+.vocab-table td {
+  padding: 0.5rem 1rem 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-2);
+  vertical-align: top;
+  text-align: start;
+}
+[dir="rtl"] .vocab-table :is(th, td) {
+  padding: 0.5rem 0 0.5rem 1rem;
+}
+.vocab-table td:first-child {
+  color: var(--ink);
+  font-weight: 600;
+}
+.vocab-table small {
+  display: block;
+  color: var(--ink-2);
+  font-size: 0.85rem;
+  font-weight: 400;
+}

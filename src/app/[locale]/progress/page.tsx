@@ -16,7 +16,7 @@ export default async function ProgressPage({ params }: { params: Promise<{ local
   const catalogue = achievementCatalogue(courses);
   const list = courses.getCourses().map((c) => ({ key: c.path, title: c.course.title, lang: c.course.locale, href: href(locale, c.path) }));
   return (
-    <i18n.Messages locale={locale} ns={["progress", "achievements"]}>
+    <i18n.Messages locale={locale} ns={["progress", "achievements", "vocab.progressWords"]}>
       <PageHeader title={t("progress.title")} lead={t("progress.lead")} />
       <div className="container-page max-w-4xl py-10">
         <LinguaProgress catalogue={catalogue} courses={list} />

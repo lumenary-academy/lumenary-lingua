@@ -1,0 +1,492 @@
+"use client";
+
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
+import { BookOpen, Check, PenLine, RotateCcw, Sparkles, X } from "lucide-react";
+import { checkText } from "@lumenary/core/exercises";
+import { useI18n } from "@lumenary/core/i18n/client";
+import { Say } from "@lumenary/core/lesson/client";
+import { loadVocab, recordWrite } from "@/lib/vocab-progress";
+import { meaningKey, pickRound, readChoices, requeue, vocabKey, writeAnswers, type LevelWord, type Mode, type VocabLevelFile } from "@/lib/vocab-round";
+
+export interface VocabLevelInfo {
+  id: string;
+  short: string;
+  title: string;
+  count: number;
+}
+export interface VocabLessonInfo {
+  slug: string;
+  title: string;
+  level: string;
+  count: number;
+}
+
+interface Scope {
+  level: string;
+  /** A lesson's own round; otherwise the whole level. */
+  lesson?: string;
+  title: string;
+}
+
+/** Each level's words, loaded once per visit, one level at a time. */
+const loaded = new Map<string, Promise<VocabLevelFile>>();
+function loadLevel(course: string, level: string): Promise<VocabLevelFile> {
+  const url = `/vocabulary/${course}/${level}.json`;
+  let p = loaded.get(url);
+  if (!p) {
+    p = fetch(url).then((r) => {
+      if (!r.ok) throw new Error(String(r.status));
+      return r.json() as Promise<VocabLevelFile>;
+    });
+    p.catch(() => loaded.delete(url));
+    loaded.set(url, p);
+  }
+  return p;
+}
+
+/**
+ * The vocabulary page's practice: a Read and a Write button for each level (and, with ?lesson=<slug>, for
+ * one lesson), and the round they start. The level list and its word tables are rendered on the server,
+ * so without JavaScript the page is a plain list of words; the buttons appear once the page runs.
+ */
+export function VocabPractice({
+  course,
+  learn,
+  learnName,
+  levels,
+  lessons,
+  tables,
+}: {
+  course: string;
+  learn: string;
+  /** The language learned, named in the page's language ("Spanish", "inglés"). */
+  learnName: string;
+  levels: VocabLevelInfo[];
+  lessons: VocabLessonInfo[];
+  /** Each level's word list, a table rendered on the server. */
+  tables: Record<string, React.ReactNode>;
+}) {
+  const { t, n } = useI18n();
+  const [ready, setReady] = useState(false);
+  const [lesson, setLesson] = useState<VocabLessonInfo | null>(null);
+  const [round, setRound] = useState<{ scope: Scope; mode: Mode; key: number } | null>(null);
+  // Words missed during this visit come back sooner, in this round and the next.
+  const missed = useRef(new Set<string>());
+  const panel = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    setReady(true);
+    const slug = new URLSearchParams(window.location.search).get("lesson");
+    const found = lessons.find((l) => l.slug === slug && l.count >= 4);
+    if (found) setLesson(found);
+  }, [lessons]);
+
+  const start = (scope: Scope, mode: Mode) => {
+    setRound({ scope, mode, key: Date.now() });
+    requestAnimationFrame(() => panel.current?.scrollIntoView({ block: "start" }));
+  };
+
+  const buttons = (scope: Scope, count: number) =>
+    ready &&
+    (count >= 4 ? (
+      <div className="mt-4 flex flex-wrap gap-2">
+        <button type="button" className="btn btn-primary btn-sm" onClick={() => start(scope, "read")} aria-describedby={`${scope.lesson ?? scope.level}-read-help`}>
+          <BookOpen size={14} aria-hidden="true" /> {t("vocab.read")}
+        </button>
+        <button type="button" className="btn btn-primary btn-sm" onClick={() => start(scope, "write")} aria-describedby={`${scope.lesson ?? scope.level}-write-help`}>
+          <PenLine size={14} aria-hidden="true" /> {t("vocab.write")}
+        </button>
+        <span id={`${scope.lesson ?? scope.level}-read-help`} className="sr-only">
+          {t("vocab.readHelp")}
+        </span>
+        <span id={`${scope.lesson ?? scope.level}-write-help`} className="sr-only">
+          {t("vocab.writeHelp")}
+        </span>
+      </div>
+    ) : (
+      <p className="mt-4 text-sm text-muted">{t("vocab.tooFew")}</p>
+    ));
+
+  return (
+    <div className="space-y-8">
+      {ready && (
+        <ul className="grid gap-2 text-sm text-ink-2 sm:grid-cols-2">
+          <li className="flex gap-2">
+            <BookOpen size={16} className="mt-0.5 shrink-0 text-muted" aria-hidden="true" />
+            <span>
+              <strong className="text-ink">{t("vocab.read")}</strong>: {t("vocab.readHelp")}
+            </span>
+          </li>
+          <li className="flex gap-2">
+            <PenLine size={16} className="mt-0.5 shrink-0 text-muted" aria-hidden="true" />
+            <span>
+              <strong className="text-ink">{t("vocab.write")}</strong>: {t("vocab.writeHelp")}
+            </span>
+          </li>
+        </ul>
+      )}
+      <div ref={panel} className="scroll-mt-24">
+        {round && (
+          <Round
+            key={round.key}
+            course={course}
+            learn={learn}
+            learnName={learnName}
+            scope={round.scope}
+            mode={round.mode}
+            missed={missed.current}
+            onAgain={() => start(round.scope, round.mode)}
+            onExit={() => {
+              const id = round.scope.lesson ? "vocab-lesson" : `vocab-${round.scope.level}`;
+              setRound(null);
+              requestAnimationFrame(() => document.getElementById(id)?.focus());
+            }}
+          />
+        )}
+      </div>
+      {lesson && (
+        <section className="card p-5" aria-labelledby="vocab-lesson">
+          <h2 id="vocab-lesson" tabIndex={-1} className="text-xl font-semibold text-ink outline-none">
+            {t("vocab.lessonRound", { title: lesson.title })}
+          </h2>
+          <p className="mt-1 text-sm text-muted">{t("vocab.words", { n: n(lesson.count) })}</p>
+          {buttons({ level: lesson.level, lesson: lesson.slug, title: t("vocab.lessonRound", { title: lesson.title }) }, lesson.count)}
+        </section>
+      )}
+      <ol className="space-y-6">
+        {levels.map((l) => (
+          <li key={l.id}>
+            <section id={l.id} className="card scroll-mt-24 p-5" aria-labelledby={`vocab-${l.id}`}>
+              <p className="eyebrow">{l.short}</p>
+              <h2 id={`vocab-${l.id}`} tabIndex={-1} className="mt-1 text-2xl font-semibold text-ink outline-none">
+                {l.title}
+              </h2>
+              <p className="mt-1 text-sm text-muted">{t("vocab.words", { n: n(l.count) })}</p>
+              {buttons({ level: l.id, title: t("vocab.levelRound", { level: l.short }) }, l.count)}
+              {tables[l.id]}
+            </section>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
+type Verdict = { ok: true } | { ok: false; accents?: boolean };
+
+/** One round: up to ten words, read or written, a missed word coming back once a few words later. */
+function Round({
+  course,
+  learn,
+  learnName,
+  scope,
+  mode,
+  missed,
+  onAgain,
+  onExit,
+}: {
+  course: string;
+  learn: string;
+  learnName: string;
+  scope: Scope;
+  mode: Mode;
+  missed: Set<string>;
+  onAgain: () => void;
+  onExit: () => void;
+}) {
+  const { t, n, locale } = useI18n();
+  const id = useId();
+  const [pool, setPool] = useState<LevelWord[] | null>(null);
+  // the whole level, which Read's other meanings come from even in a lesson's round
+  const [level, setLevel] = useState<LevelWord[]>([]);
+  const [failed, setFailed] = useState(false);
+  const [queue, setQueue] = useState<LevelWord[]>([]);
+  const [at, setAt] = useState(0);
+  const [verdict, setVerdict] = useState<Verdict | null>(null);
+  const [answered, setAnswered] = useState(false);
+  const [picked, setPicked] = useState<string | null>(null);
+  const [typed, setTyped] = useState("");
+  // first tries, by word, for the score; the words that came back already
+  const [first, setFirst] = useState<Map<LevelWord, boolean>>(new Map());
+  const [again, setAgain] = useState<Set<LevelWord>>(new Set());
+  const heading = useRef<HTMLHeadingElement>(null);
+  const prompt = useRef<HTMLParagraphElement>(null);
+  const input = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    loadLevel(course, scope.level)
+      .then((file) => {
+        const words = scope.lesson ? file.words.filter((w) => w.s.includes(scope.lesson!)) : file.words;
+        setPool(words);
+        setLevel(file.words);
+        setQueue(pickRound(words, { mode, course, missed, records: loadVocab() }));
+      })
+      .catch(() => setFailed(true));
+  }, [course, scope, mode, missed]);
+
+  const word = queue[at];
+  const done = pool !== null && at >= queue.length;
+  const choices = useMemo(() => (word && mode === "read" ? readChoices(word, level) : []), [word, level, mode]);
+
+  // Each new word, and the summary, take the focus, so a screen reader reads them: in Write, the answer
+  // box, which the meaning describes.
+  useEffect(() => {
+    if (done) heading.current?.focus();
+    else if (word) (mode === "write" ? input.current : prompt.current)?.focus();
+  }, [word, at, done, mode]);
+
+  const regionName = useCallback(
+    (code: string) => {
+      try {
+        return new Intl.DisplayNames([locale], { type: "region" }).of(code) ?? code;
+      } catch {
+        return code;
+      }
+    },
+    [locale],
+  );
+
+  if (failed)
+    return (
+      <div className="card space-y-3 p-5" role="alert">
+        <p>{t("vocab.error")}</p>
+        <button type="button" className="btn btn-ghost btn-sm" onClick={onExit}>
+          {t("vocab.back")}
+        </button>
+      </div>
+    );
+  if (!pool)
+    return (
+      <p className="card p-5 text-muted" role="status">
+        {t("common.loading")}
+      </p>
+    );
+
+  const title = `${mode === "read" ? t("vocab.read") : t("vocab.write")} · ${scope.title}`;
+
+  if (done) {
+    const total = first.size;
+    const right = [...first.values()].filter(Boolean).length;
+    const toReview = [...first].filter(([, ok]) => !ok).map(([w]) => w);
+    return (
+      <section className="card space-y-4 p-5" aria-labelledby={`${id}-done`}>
+        <p className="eyebrow">{title}</p>
+        <h2 id={`${id}-done`} ref={heading} tabIndex={-1} className="text-2xl font-semibold text-ink outline-none">
+          {t("vocab.done", { right: n(right), total: n(total) })}
+        </h2>
+        {toReview.length > 0 && (
+          <div>
+            <h3 className="font-semibold text-ink">{t("vocab.missed")}</h3>
+            <ul className="mt-2 space-y-1">
+              {toReview.map((w) => (
+                <li key={`${w.w}|${w.m}`}>
+                  <WordText word={w} regionName={regionName} /> — {w.m}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        <div className="flex flex-wrap gap-2">
+          <button type="button" className="btn btn-primary btn-sm" onClick={onAgain}>
+            <RotateCcw size={14} aria-hidden="true" /> {t("vocab.again")}
+          </button>
+          <button type="button" className="btn btn-ghost btn-sm" onClick={onExit}>
+            {t("vocab.back")}
+          </button>
+        </div>
+      </section>
+    );
+  }
+  if (!word) return null;
+
+  const key = vocabKey(course, word.w);
+  const finish = (ok: boolean) => {
+    setVerdict(ok ? { ok: true } : { ok: false });
+    setAnswered(true);
+    if (!first.has(word)) setFirst(new Map(first).set(word, ok));
+    if (ok) missed.delete(key);
+    else {
+      missed.add(key);
+      setQueue(requeue(queue, at, word, again));
+      setAgain(new Set(again).add(word));
+    }
+    if (mode === "write") recordWrite(key, ok);
+  };
+  const next = () => {
+    setAt(at + 1);
+    setVerdict(null);
+    setAnswered(false);
+    setPicked(null);
+    setTyped("");
+  };
+  const check = () => {
+    if (answered) return next();
+    if (mode === "read") {
+      if (picked === null) return;
+      finish(meaningKey(picked) === meaningKey(word.m));
+    } else {
+      if (!typed.trim()) return;
+      const v = checkText(typed, writeAnswers(word));
+      if (v === "accents") setVerdict({ ok: false, accents: true });
+      else finish(v === "right");
+    }
+  };
+  // The kind "not yet" line, with the answer where the translation puts it.
+  const [wrongBefore, wrongAfter = ""] = t("vocab.wrong", { answer: "\u0000" }).split("\u0000");
+  // The answer as shown after a miss: the word, and in Write every other word with the same meaning (a region's form).
+  const alike = mode === "write" ? level.filter((x) => x !== word && meaningKey(x.m) === meaningKey(word.m) && x.w !== word.w) : [];
+
+  return (
+    <section className="card space-y-5 p-5" aria-labelledby={`${id}-title`}>
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 id={`${id}-title`} className="text-lg font-semibold text-ink">
+          {title}
+        </h2>
+        <p className="text-sm text-muted">{t("vocab.counter", { n: n(at + 1), total: n(queue.length) })}</p>
+      </div>
+      <form
+        className="space-y-4"
+        onSubmit={(e) => {
+          e.preventDefault();
+          check();
+        }}
+      >
+        {mode === "read" ? (
+          <>
+            <p ref={prompt} tabIndex={-1} className="outline-none">
+              <span className="block text-sm text-muted">{t("vocab.readPrompt")}</span>
+              <span className="mt-1 block text-3xl font-semibold text-ink" dir="auto">
+                <Say lang={word.l}>{word.w}</Say>
+              </span>
+              {(word.r || word.ro) && (
+                <span className="mt-1 block text-ink-2" dir="auto">
+                  {word.r && <span lang={learn}>{word.r}</span>} {word.ro && <span className="italic">{word.ro}</span>}
+                </span>
+              )}
+              {word.g && <span className="chip mt-2">{regionName(word.g)}</span>}
+            </p>
+            <fieldset>
+              <legend className="sr-only">{t("vocab.readPrompt")}</legend>
+              <div className="grid gap-2">
+                {choices.map((c) => {
+                  const right = answered && meaningKey(c) === meaningKey(word.m);
+                  const wrong = answered && picked === c && !right;
+                  return (
+                    <label
+                      key={c}
+                      className={`flex cursor-pointer items-start gap-3 rounded-xl border-[1.5px] px-4 py-3 ${right ? "border-good bg-good-soft" : wrong ? "border-warn bg-warn-soft" : picked === c ? "border-sky" : "border-line-2"}`}
+                    >
+                      <input type="radio" name={`${id}-choice`} className="mt-1 accent-[var(--sky)]" checked={picked === c} disabled={answered} onChange={() => setPicked(c)} />
+                      <span className="flex-1">{c}</span>
+                      {right && <Check size={18} className="shrink-0 text-good" aria-label={t("exercise.correct")} />}
+                      {wrong && <X size={18} className="shrink-0 text-warn" aria-hidden="true" />}
+                    </label>
+                  );
+                })}
+              </div>
+            </fieldset>
+          </>
+        ) : (
+          <>
+            <p ref={prompt} tabIndex={-1} className="outline-none">
+              <span className="block text-sm text-muted">{t("vocab.meaning")}</span>
+              <span id={`${id}-meaning`} className="mt-1 block text-2xl font-semibold text-ink">
+                {word.m}
+              </span>
+            </p>
+            <div className="flex flex-wrap items-end gap-2">
+              <div className="min-w-0 flex-1">
+                <label htmlFor={`${id}-answer`} className="block text-sm font-semibold text-ink-2">
+                  {t("vocab.writePrompt", { language: learnName })}
+                </label>
+                <input
+                  ref={input}
+                  id={`${id}-answer`}
+                  aria-describedby={`${id}-meaning`}
+                  className="input mt-1 w-full max-w-md"
+                  lang={learn}
+                  dir="auto"
+                  autoCapitalize="off"
+                  autoCorrect="off"
+                  autoComplete="off"
+                  spellCheck={false}
+                  readOnly={answered}
+                  value={typed}
+                  onChange={(e) => {
+                    setTyped(e.target.value);
+                    if (verdict && !verdict.ok) setVerdict(null);
+                  }}
+                />
+              </div>
+            </div>
+          </>
+        )}
+        <div aria-live="polite" role="status">
+          {verdict && (
+            <div className={`flex gap-3 rounded-xl px-4 py-3 text-sm ${verdict.ok ? "bg-good-soft text-good" : "bg-warn-soft text-warn"}`}>
+              {verdict.ok ? <Check size={18} className="mt-0.5 shrink-0" aria-hidden="true" /> : <Sparkles size={18} className="mt-0.5 shrink-0" aria-hidden="true" />}
+              <div className="space-y-1">
+                {verdict.ok ? (
+                  <p className="font-semibold">{t("exercise.correct")}</p>
+                ) : verdict.accents ? (
+                  <p className="font-semibold">{t("exercise.accents")}</p>
+                ) : (
+                  <p className="font-semibold">
+                    {wrongBefore}
+                    <span className="text-ink">
+                      {mode === "read" ? (
+                        word.m
+                      ) : (
+                        <>
+                          <WordText word={word} regionName={regionName} />
+                          {alike.map((x) => (
+                            <span key={x.w}>
+                              {" · "}
+                              <WordText word={x} regionName={regionName} />
+                            </span>
+                          ))}
+                        </>
+                      )}
+                    </span>
+                    {wrongAfter}
+                  </p>
+                )}
+                {verdict.ok && (
+                  <p className="text-ink-2">
+                    <WordText word={word} regionName={regionName} /> — {word.m}
+                  </p>
+                )}
+              </div>
+            </div>
+          )}
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <button type="submit" className="btn btn-primary btn-sm" disabled={!answered && (mode === "read" ? picked === null : !typed.trim())}>
+            {answered ? t("vocab.next") : t("exercise.check")}
+          </button>
+          <button type="button" className="btn btn-ghost btn-sm" onClick={onExit}>
+            {t("vocab.stop")}
+          </button>
+        </div>
+      </form>
+    </section>
+  );
+}
+
+/** A word as an answer: the word, its reading and romanisation, and its region. */
+function WordText({ word, regionName }: { word: LevelWord; regionName: (code: string) => string }) {
+  return (
+    <>
+      <span lang={word.l} dir="auto" className="font-semibold">
+        {word.w}
+      </span>
+      {(word.r || word.ro) && (
+        <span dir="auto">
+          {" "}
+          ({[word.r, word.ro].filter(Boolean).join(", ")})
+        </span>
+      )}
+      {word.g && <span> [{regionName(word.g)}]</span>}
+    </>
+  );
+}

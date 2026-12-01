@@ -1,0 +1,152 @@
+/**
+ * Vocabulary practice in the browser, the pure part (no React, no storage): the words of a level as
+ * the page loads them, how a round is chosen, Read's four meanings, Write's accepted answers, and the
+ * learner's record of each word in their optional progress.
+ */
+
+/** One word of a level, as /vocabulary/<course>/<level>.json lists it. */
+export interface LevelWord {
+  /** The word or phrase, as the lesson writes it. */
+  w: string;
+  /** Its meaning, in the language the course is taught in. */
+  m: string;
+  /** Its language tag (es, pt-BR, zh-CN …), for reading it aloud and for the `lang` attribute. */
+  l: string;
+  /** Its reading in kana (Japanese). */
+  r?: string;
+  /** Its romanisation: pinyin, romaji, a transliteration. */
+  ro?: string;
+  /** The region it belongs to, when the lesson gives a form for each (BR, PT, GB, US, TW …). */
+  g?: string;
+  /** The lessons it comes from (their slugs). */
+  s: string[];
+  /** Other ways Write accepts it: its own widened forms and every word of the course with the same meaning. */
+  a?: string[];
+}
+
+export interface VocabLevelFile {
+  version: 1;
+  course: string;
+  learn: string;
+  level: string;
+  words: LevelWord[];
+}
+
+export type Mode = "read" | "write";
+
+/** How many words a round asks. */
+export const ROUND_SIZE = 10;
+
+/**
+ * Where a word's practice is kept in the learner's progress: `vocab:<course>/<word>`. Exercise ids are
+ * kebab-case (letters, digits and hyphens), so no key with a colon can ever be one; and these keys live in
+ * a map of their own (`vocab`), never in `exercises` (tests/vocab.test.ts).
+ */
+export const VOCAB_PREFIX = "vocab:";
+export const vocabKey = (course: string, word: string) => `${VOCAB_PREFIX}${course}/${word.normalize("NFC")}`;
+
+/** One word's record: how often it was written right, and tried, and whether the last try missed. */
+export interface VocabRecord {
+  right: number;
+  tries: number;
+  missed: boolean;
+  updatedAt: string;
+}
+export type VocabRecords = Record<string, VocabRecord>;
+
+/** The records after one checked Write answer (pure). */
+export function withVocabAttempt(records: VocabRecords | undefined, key: string, right: boolean, now: string): VocabRecords {
+  const prev = records?.[key] ?? { right: 0, tries: 0, missed: false, updatedAt: "" };
+  return { ...records, [key]: { right: prev.right + (right ? 1 : 0), tries: prev.tries + 1, missed: !right, updatedAt: now } };
+}
+
+/** A meaning as compared: case, spacing and a final full stop aside. */
+export const meaningKey = (m: string) =>
+  m
+    .normalize("NFC")
+    .trim()
+    .replace(/[.!?。．！？…]+$/u, "")
+    .replace(/\s+/g, " ")
+    .toLocaleLowerCase();
+
+/** A seeded random number generator (mulberry32), for tests; the page uses Math.random. */
+export function seeded(seed: number): () => number {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+export function shuffle<T>(xs: readonly T[], random: () => number): T[] {
+  const out = [...xs];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [out[i], out[j]] = [out[j]!, out[i]!];
+  }
+  return out;
+}
+
+/**
+ * The words of a round, at most `size`. Words the learner missed (in this visit, or last time in their
+ * saved progress) come first, then words never written right, then the rest, the least practised
+ * first; each group shuffled. Write never asks one meaning twice in a round, and Read never one word.
+ */
+export function pickRound(pool: readonly LevelWord[], opts: { mode: Mode; course: string; size?: number; missed?: ReadonlySet<string>; records?: VocabRecords; random?: () => number }): LevelWord[] {
+  const { mode, course, size = ROUND_SIZE, missed = new Set(), records = {}, random = Math.random } = opts;
+  const rank = (w: LevelWord) => {
+    const key = vocabKey(course, w.w);
+    const rec = records[key];
+    if (missed.has(key) || rec?.missed) return 0;
+    if (!rec || rec.right === 0) return 1;
+    return 2 + rec.right;
+  };
+  const ordered = shuffle(pool, random)
+    .map((w, i) => ({ w, i, r: rank(w) }))
+    .sort((x, y) => x.r - y.r || x.i - y.i)
+    .map((x) => x.w);
+  const seen = new Set<string>();
+  const out: LevelWord[] = [];
+  for (const w of ordered) {
+    const k = mode === "write" ? meaningKey(w.m) : w.w;
+    if (seen.has(k)) continue;
+    seen.add(k);
+    out.push(w);
+    if (out.length >= size) break;
+  }
+  return out;
+}
+
+/**
+ * Read's choices for a word: its meaning and three others from the same level, in random order. None of
+ * the others is the same meaning (or the meaning of the same word elsewhere), and no two are alike.
+ * Fewer than four when the level has too few distinct meanings.
+ */
+export function readChoices(word: LevelWord, pool: readonly LevelWord[], random: () => number = Math.random): string[] {
+  const own = new Set(pool.filter((x) => x.w === word.w).map((x) => meaningKey(x.m)));
+  own.add(meaningKey(word.m));
+  const others: string[] = [];
+  const taken = new Set(own);
+  for (const x of shuffle(pool, random)) {
+    const k = meaningKey(x.m);
+    if (taken.has(k)) continue;
+    taken.add(k);
+    others.push(x.m);
+    if (others.length === 3) break;
+  }
+  return shuffle([word.m, ...others], random);
+}
+
+/** Everything Write accepts for a word: the word, and its other forms. */
+export const writeAnswers = (word: LevelWord) => [word.w, ...(word.a ?? [])];
+
+/** A round's next queue after a miss: the word comes back once, three words later (or at the end). */
+export function requeue<T>(queue: readonly T[], at: number, item: T, again: ReadonlySet<T>): T[] {
+  if (again.has(item)) return [...queue];
+  const out = [...queue];
+  out.splice(Math.min(out.length, at + 4), 0, item);
+  return out;
+}
