@@ -70,6 +70,38 @@ describe("Lingua's message catalogues", () => {
   }
 });
 
+describe("counts, in each language's own order", () => {
+  // A count is a whole string with a {n}, never a number glued to a word in code, so each language puts
+  // the number where it goes: before the noun in most, after it in Swahili (masomo 36, maneno 147), and
+  // as "noun: n" where the noun's form would change with the number (Russian, Arabic, French and
+  // Portuguese words). The picker's card and the courses page show `lingua.lessons`; the vocabulary page
+  // shows `vocab.words` under each level, each lesson round and each list of names and places.
+  const counts: Record<string, [lessons: string, words: string]> = {
+    en: ["{n} lessons", "{n} words"],
+    es: ["{n} lecciones", "{n} palabras"],
+    ar: ["{n} درسًا", "عدد الكلمات: {n}"],
+    hi: ["{n} पाठ", "{n} शब्द"],
+    sw: ["masomo {n}", "Maneno {n}"],
+    "zh-Hans": ["{n} 课", "{n} 个词"],
+    fr: ["{n} leçons", "Mots : {n}"],
+    pt: ["{n} lições", "Palavras: {n}"],
+    bn: ["{n}টি পাঠ", "{n}টি শব্দ"],
+    ru: ["Уроков: {n}", "Слов: {n}"],
+    id: ["{n} pelajaran", "{n} kata"],
+  };
+  it("covers every locale", () => expect(Object.keys(counts).sort()).toEqual([...LINGUA_LOCALES].sort()));
+  for (const [locale, [lessons, words]] of Object.entries(counts))
+    it(`${locale}: ${lessons}; ${words}`, () => {
+      const flat = flatten(json<Tree>(`src/i18n/messages/${locale}.json`));
+      expect(flat.get("lingua.lessons")).toBe(lessons);
+      expect(flat.get("vocab.words")).toBe(words);
+    });
+  it("Swahili never puts a number before the thing it counts", () => {
+    const sw = flatten(json<Tree>("src/i18n/messages/sw.json"));
+    for (const [k, v] of sw) expect(v, k).not.toMatch(/\{\w+\} (masomo|maneno|neno|lugha|kozi|viwango|makundi|jozi|majibu|mazoezi)\b/iu);
+  });
+});
+
 describe("the site's code", () => {
   const sources = fs
     .readdirSync(path.join(ROOT, "src"), { recursive: true, encoding: "utf8" })
