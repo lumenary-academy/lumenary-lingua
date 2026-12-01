@@ -1,0 +1,335 @@
+{
+  "lesson": "alphabet-and-greetings",
+  "exercises": [
+    {
+      "id": "ru-alphabet-false-friends",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these Cyrillic letters are **false friends**: they look like English letters but stand for a different sound? Choose all that apply.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Five letters look and sound much like English: А, К, М, О, Т.",
+        "Seven look English but are not: В, Е, Н, Р, С, У, Х."
+      ],
+      "options": [
+        { "id": "a", "label": "Р", "correct": true, "feedback": "Yes: Р looks like *P* but is *r*, as in рестора́н, *restorán*." },
+        { "id": "b", "label": "Н", "correct": true, "feedback": "Yes: Н looks like *H* but is *n*, as in нет, *net*." },
+        { "id": "c", "label": "К", "correct": false, "feedback": "Not this one: К is a true friend, *k*, as in кот, *kot*." },
+        { "id": "d", "label": "В", "correct": true, "feedback": "Yes: В looks like *B* but is *v*, as in вот, *vot*." },
+        { "id": "e", "label": "М", "correct": false, "feedback": "Not this one: М is *m*, just as it looks, as in ма́ма." },
+        { "id": "f", "label": "С", "correct": true, "feedback": "Yes: С looks like *C* but is always *s*, as in сестра́, *sestrá*." }
+      ],
+      "solution": "**Р, Н, В and С** are false friends: Р is *r*, Н is *n*, В is *v* and С is *s*. The other three false friends are Е (*ye* or *e*), У (*u*) and Х (*kh*). К and М are true friends: they look and sound much as in English."
+    },
+    {
+      "id": "ru-alphabet-read-moskva",
+      "type": "choice",
+      "prompt": "How is **Москва́** (Moscow) written in the course's Latin letters?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Take it letter by letter: М, о, с, к, в, а.",
+        "С is *s* and В is *v*: two false friends."
+      ],
+      "options": [
+        { "id": "a", "label": "Moskvá", "correct": true, "feedback": "Yes: М *m*, о *o*, с *s*, к *k*, в *v*, а *a*, with the stress on the last syllable." },
+        { "id": "b", "label": "Mockbá", "correct": false, "feedback": "Not yet: С is *s* (not *c*) and В is *v* (not *b*): two false friends." },
+        { "id": "c", "label": "Moskbá", "correct": false, "feedback": "Almost: В is *v*, not *b*. The letter for *b* is Б." },
+        { "id": "d", "label": "Móskva", "correct": false, "feedback": "Almost: the letters are right, but the stress is on the last syllable: Москва́, *Moskvá*." }
+      ],
+      "solution": "**Moskvá.** Москва́ uses three true friends (М, о, к, а) and two false friends: С is *s* and В is *v*. The stress mark shows that the last syllable is stressed."
+    },
+    {
+      "id": "ru-alphabet-read-restoran",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Read this word aloud, letter by letter, and type what it means in English: **рестора́н**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Р is *r*, е after a consonant is *e*, с is *s*, т is *t*, о is *o*, а is *a*, н is *n*.",
+        "The word is borrowed from French, as it is in English."
+      ],
+      "answers": [
+        "restaurant",
+        "a restaurant",
+        "the restaurant"
+      ],
+      "solution": "**Restaurant.** Рестора́н reads *restorán*: Р *r*, е *e*, с *s*, т *t*, о *o*, р *r*, а *a*, н *n*. Many words for modern things are international and easy to recognise once you can read the letters: метро́ (metro), банк (bank), парк (park), до́ктор (doctor)."
+    },
+    {
+      "id": "ru-alphabet-which-letter-ts",
+      "type": "choice",
+      "prompt": "Which letter stands for the sound *ts*, as at the end of English *cats*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look in the fourth group of the alphabet, the sounds English writes with two letters.",
+        "Its example word is центр, *tsentr*, centre."
+      ],
+      "options": [
+        { "id": "a", "label": "Ц", "correct": true, "feedback": "Yes: Ц is *ts*, as in центр, *tsentr*." },
+        { "id": "b", "label": "Ч", "correct": false, "feedback": "Not yet: Ч is *ch*, as in чай, *chay*." },
+        { "id": "c", "label": "Щ", "correct": false, "feedback": "Not yet: Щ is a long, soft *sh*, as in борщ." },
+        { "id": "d", "label": "С", "correct": false, "feedback": "Not yet: С is a plain *s*, as in сестра́." }
+      ],
+      "solution": "**Ц** is *ts*: центр, *tsentr*. Its neighbours are easy to confuse at first: Ч is *ch* (чай), Ш is *sh* (шко́ла) and Щ is a long, soft *sh* (борщ, ещё)."
+    },
+    {
+      "id": "ru-greet-hello-polite",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "You meet your new neighbour, an older woman you don't know. Greet her with the polite word for *hello* that works at any time of day.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Приве́т is only for friends. You need the long polite greeting.",
+        "It wishes her good health, and its first в is silent: *Zdrávstvuyte*."
+      ],
+      "answers": [
+        "Здра́вствуйте",
+        "Здравствуйте",
+        "Zdrávstvuyte",
+        "Zdravstvuyte"
+      ],
+      "feedback": [
+        { "match": "Приве́т", "message": "Not yet: приве́т is for friends, family and children. To a neighbour you don't know, use the polite Здра́вствуйте." },
+        { "match": "Привет", "message": "Not yet: приве́т is for friends, family and children. To a neighbour you don't know, use the polite Здра́вствуйте." },
+        { "match": "Privét", "message": "Not yet: приве́т is for friends, family and children. To a neighbour you don't know, use the polite Здра́вствуйте." },
+        { "match": "Privet", "message": "Not yet: приве́т is for friends, family and children. To a neighbour you don't know, use the polite Здра́вствуйте." },
+        { "match": "Здра́ствуйте", "message": "Almost: the first в is silent, but it is written: здра́-в-ствуйте." },
+        { "match": "Здраствуйте", "message": "Almost: the first в is silent, but it is written: здра́-в-ствуйте." },
+        { "match": "Zdrástvuyte", "message": "Almost: the first в is silent, but it is written: здра́-в-ствуйте." },
+        { "match": "Zdrastvuyte", "message": "Almost: the first в is silent, but it is written: здра́-в-ствуйте." },
+        { "match": "До́брый день", "message": "That is polite and correct in the daytime, but it doesn't work in the evening. Which greeting works at any hour?" },
+        { "match": "Добрый день", "message": "That is polite and correct in the daytime, but it doesn't work in the evening. Which greeting works at any hour?" },
+        { "match": "Dóbryy den'", "message": "That is polite and correct in the daytime, but it doesn't work in the evening. Which greeting works at any hour?" },
+        { "match": "Dobryy den'", "message": "That is polite and correct in the daytime, but it doesn't work in the evening. Which greeting works at any hour?" }
+      ],
+      "solution": "**Здра́вствуйте!** (*Zdrávstvuyte!*) It is polite and works at any time of day, to one person or to several. Remember to write the first в, even though you don't say it."
+    },
+    {
+      "id": "ru-greet-bye-friend",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Say the short, friendly *Bye!* to a friend.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is the friendly partner of приве́т.",
+        "Two syllables, stressed on the second: *Poká*."
+      ],
+      "answers": [
+        "Пока́",
+        "Пока",
+        "Poká",
+        "Poka"
+      ],
+      "feedback": [
+        { "match": "До свида́ния", "message": "That is correct Russian, but polite and a little formal. To a friend, the short word is Пока́." },
+        { "match": "До свидания", "message": "That is correct Russian, but polite and a little formal. To a friend, the short word is Пока́." },
+        { "match": "Do svidániya", "message": "That is correct Russian, but polite and a little formal. To a friend, the short word is Пока́." },
+        { "match": "Do svidaniya", "message": "That is correct Russian, but polite and a little formal. To a friend, the short word is Пока́." }
+      ],
+      "solution": "**Пока́!** (*Poká!*) It is for friends, family and children; to anyone else, say До свида́ния."
+    },
+    {
+      "id": "ru-greet-thanks-reply",
+      "type": "choice",
+      "prompt": "You hand someone the salt and they say **Спаси́бо!** Which reply means *You're welcome*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One word in the list does three jobs: *please*, *you're welcome* and *here you are*.",
+        "Не́ за что would also do, but it isn't in the list."
+      ],
+      "options": [
+        { "id": "a", "label": "Пожа́луйста.", "correct": true, "feedback": "Yes: пожа́луйста is also *you're welcome*, and *please*, and *here you are*." },
+        { "id": "b", "label": "Здра́вствуйте.", "correct": false, "feedback": "Not yet: здра́вствуйте is *hello*." },
+        { "id": "c", "label": "Пока́.", "correct": false, "feedback": "Not yet: пока́ is *bye*, to a friend." },
+        { "id": "d", "label": "Извини́те.", "correct": false, "feedback": "Not yet: извини́те is *excuse me* or *sorry*." }
+      ],
+      "solution": "**Пожа́луйста.** After спаси́бо, the usual replies are пожа́луйста (*you're welcome*) and не́ за что (*don't mention it*)."
+    },
+    {
+      "id": "ru-greet-how-are-things",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Ask a friend **How are things?** in Russian.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Two words: *how* and *things*, with no verb.",
+        "The word for *how* is как; *things* is дела́, stressed at the end."
+      ],
+      "answers": [
+        "Как дела́",
+        "Как дела",
+        "Kak delá",
+        "Kak dela",
+        "Как у тебя́ дела́",
+        "Как у тебя дела",
+        "Kak u tebyá delá",
+        "Kak u tebya dela",
+        "Как твои́ дела́",
+        "Как твои дела",
+        "Kak tvoí delá",
+        "Kak tvoi dela"
+      ],
+      "feedback": [
+        { "match": "Как дела́ есть", "message": "Almost: Russian leaves out *are* in the present. Just Как дела́?" },
+        { "match": "Как дела есть", "message": "Almost: Russian leaves out *are* in the present. Just Как дела́?" },
+        { "match": "Kak delá yest'", "message": "Almost: Russian leaves out *are* in the present. Just Как дела́?" },
+        { "match": "Kak dela yest'", "message": "Almost: Russian leaves out *are* in the present. Just Как дела́?" },
+        { "match": "Kak dela est'", "message": "Almost: Russian leaves out *are* in the present. Just Как дела́?" }
+      ],
+      "solution": "**Как дела́?** (*Kak delá?*) Literally \"how things?\": Russian has no *are* here. It is a real question, asked of people you know."
+    },
+    {
+      "id": "ru-greet-fine-thanks",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Answer **Fine, thank you.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Fine* is хорошо́; *thank you* is спаси́бо.",
+        "Put a comma between them, as in English."
+      ],
+      "answers": [
+        "Хорошо́, спаси́бо",
+        "Хорошо, спасибо",
+        "Хорошо спасибо",
+        "Khoroshó, spasíbo",
+        "Khoroshó spasíbo",
+        "Khorosho, spasibo",
+        "Khorosho spasibo",
+        "Horosho, spasibo",
+        "Horosho spasibo",
+        "Спаси́бо, хорошо́",
+        "Спасибо, хорошо",
+        "Спасибо хорошо",
+        "Spasíbo, khoroshó",
+        "Spasíbo khoroshó",
+        "Spasibo, khorosho",
+        "Spasibo khorosho",
+        "Spasibo, horosho",
+        "Spasibo horosho",
+        "Норма́льно, спаси́бо",
+        "Нормально, спасибо",
+        "Нормально спасибо",
+        "Normál'no, spasíbo",
+        "Normál'no spasíbo",
+        "Normal'no, spasibo",
+        "Normal'no spasibo",
+        "Спаси́бо, норма́льно",
+        "Спасибо, нормально",
+        "Спасибо нормально",
+        "Spasíbo, normál'no",
+        "Spasíbo normál'no",
+        "Spasibo, normal'no",
+        "Spasibo normal'no"
+      ],
+      "solution": "**Хорошо́, спаси́бо.** (*Khoroshó, spasíbo.*) Спаси́бо, хорошо́ is just as natural. Норма́льно (*all right*) and Отли́чно (*great*) are other answers, and you can go on with А у вас? or А у тебя́?",
+      "feedback": [
+        { "match": "Нормално, спасибо", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Нормално спасибо", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Спасибо, нормално", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Спасибо нормално", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Normálno, spasíbo", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Normálno spasíbo", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Normalno, spasibo", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Normalno spasibo", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Spasíbo, normálno", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Spasíbo normálno", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Spasibo, normalno", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Spasibo normalno", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." }
+      ]
+    },
+    {
+      "id": "ru-greet-good-evening",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Walking into a shop at seven in the evening, say **Good evening!**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Good* here is до́брый; *evening* is ве́чер.",
+        "The adjective comes first, as in English."
+      ],
+      "answers": [
+        "До́брый ве́чер",
+        "Добрый вечер",
+        "Dóbryy vécher",
+        "Dobryy vecher"
+      ],
+      "feedback": [
+        { "match": "До́брое ве́чер", "message": "Almost: до́брое goes with у́тро (До́брое у́тро). With ве́чер and день it is до́брый: До́брый ве́чер." },
+        { "match": "Доброе вечер", "message": "Almost: до́брое goes with у́тро (До́брое у́тро). With ве́чер and день it is до́брый: До́брый ве́чер." },
+        { "match": "Dóbroye vécher", "message": "Almost: до́брое goes with у́тро (До́брое у́тро). With ве́чер and день it is до́брый: До́брый ве́чер." },
+        { "match": "Dobroye vecher", "message": "Almost: до́брое goes with у́тро (До́брое у́тро). With ве́чер and день it is до́брый: До́брый ве́чер." },
+        { "match": "Dobroe vecher", "message": "Almost: до́брое goes with у́тро (До́брое у́тро). With ве́чер and день it is до́брый: До́брый ве́чер." },
+        { "match": "До́брый день", "message": "Not yet: that is *good afternoon*, for the daytime. In the evening, say До́брый ве́чер." },
+        { "match": "Добрый день", "message": "Not yet: that is *good afternoon*, for the daytime. In the evening, say До́брый ве́чер." },
+        { "match": "Dóbryy den'", "message": "Not yet: that is *good afternoon*, for the daytime. In the evening, say До́брый ве́чер." },
+        { "match": "Dobryy den'", "message": "Not yet: that is *good afternoon*, for the daytime. In the evening, say До́брый ве́чер." }
+      ],
+      "solution": "**До́брый ве́чер!** (*Dóbryy vécher!*) The word for *good* changes its ending with the noun: до́брый день, до́брый ве́чер, but до́брое у́тро. Lesson 4 explains why."
+    },
+    {
+      "id": "ru-stress-native-texts",
+      "type": "choice",
+      "prompt": "Which statement about the stress marks (as in молоко́) is true?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Think about where you would see them: a newspaper, a dictionary, a sign?",
+        "This course shows them from A1 to B1 only."
+      ],
+      "options": [
+        { "id": "a", "label": "Ordinary Russian texts leave them out; dictionaries and learners' books show them.", "correct": true, "feedback": "Yes: Russian readers know where the stress falls, so books, newspapers and signs don't mark it." },
+        { "id": "b", "label": "They are part of the spelling, so every Russian word is written with one.", "correct": false, "feedback": "Not yet: they are a help for learners. Russian print leaves them out." },
+        { "id": "c", "label": "They show a long vowel, as in Hindi or Arabic.", "correct": false, "feedback": "Not yet: they show which syllable is stressed, said louder and longer than the others." },
+        { "id": "d", "label": "You must type them in the exercises.", "correct": false, "feedback": "Not yet: you never need to type them; an answer without them is right." }
+      ],
+      "solution": "**Ordinary Russian texts leave them out.** This course marks the stressed vowel from A1 to B1, as learners' books and dictionaries do, and drops the marks from B2, as Russian print does. ё never needs a mark: it is always stressed."
+    },
+    {
+      "id": "ru-alphabet-soft-sign",
+      "type": "choice",
+      "prompt": "What does the letter **ь** (the soft sign) do, as in день (day)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "It has no sound of its own.",
+        "Compare брат (*brother*) and брать (*to take*)."
+      ],
+      "options": [
+        { "id": "a", "label": "It makes the consonant before it soft, and has no sound of its own.", "correct": true, "feedback": "Yes: in день the н is soft; the next lesson shows what soft means." },
+        { "id": "b", "label": "It is a vowel, said like the *i* in *bit*.", "correct": false, "feedback": "Not yet: ь is not a vowel and has no sound of its own." },
+        { "id": "c", "label": "It shows that the word is a plural.", "correct": false, "feedback": "Not yet: день is one day. Ь works on the sound of the consonant before it." },
+        { "id": "d", "label": "It is only an old spelling and is never written today.", "correct": false, "feedback": "Not yet: ь is very common in modern Russian, and leaving it out can change the word." }
+      ],
+      "solution": "**It softens the consonant before it** and has no sound of its own: день, *den'*; брать, *brat'*. In the course's Latin letters it is an apostrophe. Its rare partner Ъ, the hard sign, marks a small break before е, ё, ю or я, as in подъе́зд."
+    },
+    {
+      "id": "ru-translit-pozhaluysta",
+      "type": "choice",
+      "prompt": "Which is the course's Latin-letter spelling of **Пожа́луйста**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Ж is *zh* and й is *y* in the course's scheme.",
+        "The stress mark stays on its vowel: the second syllable."
+      ],
+      "options": [
+        { "id": "a", "label": "Pozháluysta", "correct": true, "feedback": "Yes: П *p*, о *o*, ж *zh*, а *á*, л *l*, у *u*, й *y*, с *s*, т *t*, а *a*." },
+        { "id": "b", "label": "Pojáluista", "correct": false, "feedback": "Almost: in this course ж is *zh* and й is *y*." },
+        { "id": "c", "label": "Pazhálsta", "correct": false, "feedback": "Almost: that is roughly how it sounds in quick speech, but the course's Latin letters follow the spelling." },
+        { "id": "d", "label": "Pozhalúysta", "correct": false, "feedback": "Almost: the letters are right, but the stress is on the second syllable: пожа́луйста." }
+      ],
+      "solution": "**Pozháluysta.** The course's Latin letters follow the spelling letter by letter (ж *zh*, й *y*) and keep the stress mark. In quick speech the word often sounds like *pazhálsta*: the next lesson explains what happens to unstressed о."
+    }
+  ]
+}
