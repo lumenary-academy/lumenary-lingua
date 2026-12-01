@@ -1,0 +1,217 @@
+{
+  "lesson": "jingdian-wenxue",
+  "exercises": [
+    {
+      "id": "wherefore",
+      "type": "choice",
+      "prompt": "朱丽叶说：*O Romeo, Romeo, wherefore art thou Romeo?* 这里的 **wherefore** 是什么意思？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "她并不知道罗密欧就在楼下，所以不是在找他。",
+        "她烦恼的是罗密欧的家族。"
+      ],
+      "solution": "**why（为什么）**。朱丽叶问的是：你为什么偏偏是罗密欧，是我家仇人的儿子？“在哪里”是 *where*，“到哪里去”是 *whither*。",
+      "options": [
+        { "id": "a", "label": "where（在哪里）", "correct": false, "feedback": "还差一点：这是最常见的误读。*wherefore* 是“为什么”。" },
+        { "id": "b", "label": "why（为什么）", "correct": true, "feedback": "对！她问的是为什么他偏偏姓蒙太古。" },
+        { "id": "c", "label": "therefore（因此）", "correct": false, "feedback": "还差一点：*wherefore* 偶尔也有“因此”的意思，但这里是疑问句，问的是“为什么”。" },
+        { "id": "d", "label": "whither（到哪里去）", "correct": false, "feedback": "还差一点：*whither* 才是“到哪里去”。" }
+      ]
+    },
+    {
+      "id": "thou-not-nin",
+      "type": "choice",
+      "prompt": "在莎士比亚的时代，用 *thou* 称呼一个人，通常表示什么？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "当时礼貌的单数说法是 *you*。",
+        "王后对儿子哈姆雷特用的是哪一个？"
+      ],
+      "solution": "**亲近，或者居高临下，有时是侮辱。** *you* 是对上级和陌生人的礼貌说法，*thou* 用于亲人、孩子、下人，也用来骂人。今天的读者在祈祷文里见到 *thou*，容易以为它像“您”一样表示尊敬，其实正好相反。",
+      "options": [
+        { "id": "a", "label": "尊敬，相当于中文的“您”", "correct": false, "feedback": "还差一点：这是从祈祷文得来的印象。当时礼貌的说法是 *you*。" },
+        { "id": "b", "label": "亲近，或者居高临下，有时是侮辱", "correct": true, "feedback": "对！*thou* 的感情色彩要看语境：可以亲昵，也可以轻蔑。" },
+        { "id": "c", "label": "对方是复数", "correct": false, "feedback": "还差一点：*thou* 是单数。复数主语是 *ye* 或 *you*。" }
+      ]
+    },
+    {
+      "id": "i-know-not",
+      "type": "text",
+      "lang": "en",
+      "prompt": "用现代英语改写：**I know not.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "现代英语的否定句需要助动词。",
+        "用 *do* 的否定形式。"
+      ],
+      "solution": "**I don't know.**（或 *I do not know*。）早期现代英语可以直接在主要动词后面加 *not*；现代英语要借助 *do*。",
+      "answers": ["I don't know", "I do not know"],
+      "feedback": [
+        { "match": "I not know", "message": "还差一点：现代英语要加助动词 *do*：*I don't know*。" },
+        { "match": "I doesn't know", "message": "差不多了：主语是 *I*，用 *don't*：*I don't know*。" }
+      ]
+    },
+    {
+      "id": "thou-hast",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*Thou hast thy father much offended.* 把开头的 **Thou hast** 换成现代英语。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*thou* 是单数的“你”。",
+        "*hast* 是 *have* 配 *thou* 的形式。"
+      ],
+      "solution": "**You have**：*You have offended your father very much.* *thou hast* 就是 *you have*，*thou art* 是 *you are*，*thou dost* 是 *you do*。",
+      "answers": ["you have", "you've"],
+      "feedback": [
+        { "match": "you has", "message": "差不多了：*you* 配 *have*，不是 *has*。" },
+        { "match": "you had", "message": "还差一点：*hast* 是现在时，对应 *have*，不是过去时 *had*。" }
+      ]
+    },
+    {
+      "id": "shall-not-want",
+      "type": "choice",
+      "prompt": "《诗篇》第二十三篇：*The LORD is my shepherd; I shall not want.* 这里的 **I shall not want** 是什么意思？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*want* 在这里用的是旧义。",
+        "《傲慢与偏见》第一句的 *in want of* 也是这个意思。"
+      ],
+      "solution": "**我必不至缺乏。** *want* 的旧义是“缺少”（今天还有 *for want of*、*in want of* 这样的说法）。这句话说的是信靠：有牧者照看，什么都不缺；而不是“我什么都不想要”。",
+      "options": [
+        { "id": "a", "label": "我什么都不缺。", "correct": true, "feedback": "对！*want* 是旧义“缺少”。" },
+        { "id": "b", "label": "我什么都不想要。", "correct": false, "feedback": "还差一点：这是现代意思。在 1611 年的英语里，*want* 常常是“缺少”。" },
+        { "id": "c", "label": "我不会再许愿了。", "correct": false, "feedback": "还差一点：这句话和许愿无关，说的是有人照看、什么都不缺。" }
+      ]
+    },
+    {
+      "id": "austen-irony",
+      "type": "choice",
+      "prompt": "*It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.* 这个开头应该怎么读？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "看下一句：这个“真理”存在于谁的脑子里？",
+        "*universally acknowledged* 是哲学论文式的大话，用在了什么事情上？"
+      ],
+      "solution": "**它是反讽。** 叙述者用哲学式的庄重语气，描写的却是邻里街坊的想法：有钱的单身汉一来，各家的母亲就想把女儿嫁给他。真正“需要”的不是他，而是她们。",
+      "options": [
+        { "id": "a", "label": "奥斯汀真诚地陈述一条社会规律：有钱的男人都需要妻子。", "correct": false, "feedback": "还差一点：这是按字面读了。下一句就揭示出，这只是街坊们一厢情愿的想法。" },
+        { "id": "b", "label": "这是反讽：用庄重的语气写街坊的盘算，真正想要什么的是那些母亲。", "correct": true, "feedback": "对！字面和用意之间的落差，就是反讽。" },
+        { "id": "c", "label": "这是一句法律条文，规定有钱人必须结婚。", "correct": false, "feedback": "还差一点：它借用了庄重的语气，但不是法律，而是小说叙述者的调侃。" }
+      ]
+    },
+    {
+      "id": "antithesis-dickens",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*It was the best of times, it was the worst of times…* 把相反的意思放在结构相同的两部分里，这种修辞叫什么？写出英语术语（一个词）。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "中文叫“对比”或“对偶”。",
+        "以 *anti-* 开头。"
+      ],
+      "solution": "**antithesis**（对照）。*best* 对 *worst*，*wisdom* 对 *foolishness*，结构平行，意思相反。同一句里每个分句都以 *it was the* 开头，那叫 **anaphora**（首语重复，中文修辞里近于排比）。",
+      "answers": ["antithesis"],
+      "feedback": [
+        { "match": "anaphora", "message": "差不多了：*anaphora* 也在这句里（每个分句都以 *it was the* 开头），但题目问的是相反意思的对照：*antithesis*。" },
+        { "match": "antitheses", "message": "差不多了：*antitheses* 是复数。这里写单数 *antithesis*。" },
+        { "match": "contrast", "message": "差不多了：意思对，但修辞学的术语是 *antithesis*。" }
+      ]
+    },
+    {
+      "id": "pentameter-syllables",
+      "type": "text",
+      "lang": "en",
+      "prompt": "一行规则的**五步抑扬格**有几个音节？用英语单词或数字回答。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*penta-* 是“五”，每个音步有两个音节。",
+        "一轻一重，重复五次。"
+      ],
+      "solution": "**ten（10 个）**。五个音步，每个音步一轻一重：*shall I | com-PARE | thee TO | a SUM | mer's DAY*。*To be, or not to be, that is the question* 有十一个音节，末尾多出一个轻音节，是一种常见的变格。",
+      "answers": ["ten", "10"],
+      "feedback": [
+        { "match": "five", "message": "差不多了：五是音步的数目。每个音步有两个音节，所以一共是十个。" },
+        { "match": "5", "message": "差不多了：五是音步的数目。每个音步有两个音节，所以一共是十个。" },
+        { "match": "eleven", "message": "差不多了：*To be, or not to be* 那一行确实有十一个音节，但那是变格。规则的一行是十个。" }
+      ]
+    },
+    {
+      "id": "shakespeare-1616",
+      "type": "choice",
+      "prompt": "莎士比亚于 1616 年去世。同一年去世的中国剧作家是谁？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "他是明代人，代表作是《牡丹亭》。",
+        "他的家乡在江西临川。"
+      ],
+      "solution": "**汤显祖**（1550–1616），《牡丹亭》的作者。两人从未听说过对方，却在同一年去世，常被并称为东西方戏剧的两座高峰。",
+      "options": [
+        { "id": "a", "label": "关汉卿", "correct": false, "feedback": "还差一点：关汉卿是元代剧作家，比莎士比亚早三百多年。" },
+        { "id": "b", "label": "汤显祖", "correct": true, "feedback": "对！汤显祖和莎士比亚都在 1616 年去世。" },
+        { "id": "c", "label": "曹雪芹", "correct": false, "feedback": "还差一点：曹雪芹是十八世纪的小说家，写的是《红楼梦》。" }
+      ]
+    },
+    {
+      "id": "marley-dead",
+      "type": "choice",
+      "prompt": "*Marley was dead: to begin with. There is no doubt whatever about that.* 狄更斯为什么这样开头？",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "这是一个鬼故事。",
+        "叙述者好像预料到读者会提出疑问。"
+      ],
+      "solution": "**像讲故事的人一样，先把整个故事赖以成立的事实钉死。** 马利的鬼魂后来要来拜访斯克鲁奇；如果读者不确信马利已经死了，鬼魂出场就没有分量。*to begin with*（首先）和 *no doubt whatever*（毫无疑问）让叙述带上了口头讲述的味道。",
+      "options": [
+        { "id": "a", "label": "用说话的口吻先确立一个事实：后面的鬼故事全靠它成立。", "correct": true, "feedback": "对！叙述者像在炉边讲故事，先把最关键的事实说定。" },
+        { "id": "b", "label": "告诉读者，这本书讲的是马利的葬礼。", "correct": false, "feedback": "还差一点：葬礼几乎没写。主角是斯克鲁奇，马利的死只是故事的前提。" },
+        { "id": "c", "label": "说明叙述者不太确定马利是否真的死了。", "correct": false, "feedback": "还差一点：正好相反，*There is no doubt whatever* 是在强调毫无疑问。" }
+      ]
+    },
+    {
+      "id": "scrooge-sinner",
+      "type": "text",
+      "lang": "en",
+      "prompt": "狄更斯用一串形容词描写斯克鲁奇：*a squeezing, wrenching, grasping, scraping, clutching, covetous, old ______!* 最后那个名词是什么？",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "一个带道德评判的词：罪人。",
+        "以 *s* 开头，以 *-er* 结尾。"
+      ],
+      "solution": "**sinner**（罪人）：*a squeezing, wrenching, grasping, scraping, clutching, covetous, old sinner!* 一长串描写“攥紧、抓取”的形容词之后，落在一个朴素的道德名词上。大声读出来，那些硬辅音本身就在表现吝啬。",
+      "answers": ["sinner"],
+      "feedback": [
+        { "match": "miser", "message": "差不多了：*miser*（守财奴）意思很贴切，但狄更斯用的是带道德色彩的 *sinner*。" },
+        { "match": "man", "message": "差不多了：原文的名词更有分量：*sinner*（罪人）。" }
+      ]
+    },
+    {
+      "id": "suffer-allow",
+      "type": "choice",
+      "prompt": "钦定版《圣经》：*Suffer the little children to come unto me* (Mark 10:14)。这里的 **suffer** 是什么意思？",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "后面跟着“某人 + *to* + 动词”。",
+        "耶稣是在叫门徒不要拦着孩子。"
+      ],
+      "solution": "**允许，让**。*suffer* 的旧义是“容许”（今天形容词 *insufferable* 还保留着这层意思：让人无法容忍的）。这句话是“让小孩子到我这里来”，和受苦无关。",
+      "options": [
+        { "id": "a", "label": "让孩子们受苦", "correct": false, "feedback": "还差一点：这是现代意思。在这里，*suffer* 是旧义“容许”。" },
+        { "id": "b", "label": "允许孩子们", "correct": true, "feedback": "对！*suffer* = *allow*，所以是“让小孩子到我这里来”。" },
+        { "id": "c", "label": "教导孩子们", "correct": false, "feedback": "还差一点：*suffer* 没有“教导”的意思。看后面的结构：*suffer* + 人 + *to come*。" }
+      ]
+    }
+  ]
+}
