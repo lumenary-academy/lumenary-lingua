@@ -1,0 +1,331 @@
+{
+  "lesson": "falsos-amigos",
+  "exercises": [
+    {
+      "id": "ptes-falsos-esquisito",
+      "type": "choice",
+      "prompt": "Tu anfitriona brasileña prueba un plato nuevo y dice: *Hum… que gosto esquisito.* ¿Qué opina?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Esquisito* no es un elogio.",
+        "Piensa en «raro», «extraño»."
+      ],
+      "solution": "**Que el plato tiene un sabor raro.** *Esquisito* significa «raro, extraño»: *um barulho esquisito*, *uma pessoa esquisita*. Para alabar una comida se dice *Que delícia!* o *Está ótimo!*.",
+      "options": [
+        { "id": "a", "label": "Que tiene un sabor raro.", "correct": true, "feedback": "¡Exacto! *Esquisito* = raro, extraño." },
+        { "id": "b", "label": "Que está exquisito.", "correct": false, "feedback": "Todavía no: es el falso amigo clásico. *Esquisito* es «raro»; «exquisito» sería *delicioso* o *uma delícia*." },
+        { "id": "c", "label": "Que está demasiado caliente.", "correct": false, "feedback": "Todavía no: eso sería *está muito quente*. *Esquisito* es «raro»." }
+      ]
+    },
+    {
+      "id": "ptes-falsos-polvo",
+      "type": "choice",
+      "prompt": "En un restaurante de Lisboa lees en la carta: *Polvo à lagareiro*. ¿Qué es?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Es un plato de fiesta en Portugal, con mucho aceite de oliva.",
+        "El polvo del suelo, en portugués, es *pó*."
+      ],
+      "solution": "**Pulpo asado.** *Polvo* es «pulpo», y el *polvo à lagareiro* se asa con mucho aceite de oliva y patatas. Lo que en español es «polvo» se dice *pó* (o *poeira*, el polvo que se acumula).",
+      "options": [
+        { "id": "a", "label": "Pulpo asado con aceite de oliva.", "correct": true, "feedback": "¡Muy bien! *Polvo* = pulpo." },
+        { "id": "b", "label": "Un plato con especias en polvo.", "correct": false, "feedback": "Todavía no: «en polvo» se dice *em pó* (*leite em pó*). *Polvo* es el pulpo." },
+        { "id": "c", "label": "Pollo asado.", "correct": false, "feedback": "Todavía no: el pollo es *o frango*. *Polvo* es el pulpo." }
+      ]
+    },
+    {
+      "id": "ptes-falsos-embaracada",
+      "type": "choice",
+      "prompt": "Una compañera de Oporto te cuenta: *Fiquei tão embaraçada na reunião!* ¿Qué le pasó?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Piensa en el español «embarazoso», no en «embarazada».",
+        "*Ficar* + adjetivo = quedarse, ponerse."
+      ],
+      "solution": "**Pasó apuro, se sintió cohibida o avergonzada en la reunión.** *Embaraçada* es «en un apuro, incómoda», como en *uma situação embaraçosa*. La mujer que espera un bebé está *grávida*.",
+      "options": [
+        { "id": "a", "label": "Pasó mucho apuro, se sintió avergonzada.", "correct": true, "feedback": "¡Eso es! *Embaraçada* = cohibida, en un apuro." },
+        { "id": "b", "label": "Supo en la reunión que está embarazada.", "correct": false, "feedback": "Todavía no: «embarazada» es *grávida*. *Embaraçada* es «en un apuro», como el español «embarazoso»." },
+        { "id": "c", "label": "Se enfadó mucho.", "correct": false, "feedback": "Todavía no: enfadarse sería *zangar-se* (Portugal) o *ficar bravo* (Brasil). *Embaraçada* es «en un apuro»." }
+      ]
+    },
+    {
+      "id": "ptes-falsos-gravida",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Das la gran noticia. Traduce: **Estoy embarazada de cinco meses.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Embarazada» no es *embaraçada*.",
+        "La palabra es *grávida*, con tilde en la primera a."
+      ],
+      "solution": "**Estou grávida de cinco meses.** «Embarazada» es *grávida* en Brasil y en Portugal. *Embaraçada* significa «en un apuro, cohibida».",
+      "answers": [
+        "Estou grávida de cinco meses",
+        "Eu estou grávida de cinco meses",
+        "Estou grávida de 5 meses",
+        "Eu estou grávida de 5 meses"
+      ],
+      "feedback": [
+        { "match": "Estou embaraçada de cinco meses", "message": "Todavía no: *embaraçada* es «en un apuro, cohibida». «Embarazada» se dice *grávida*." },
+        { "match": "Estou embarazada de cinco meses", "message": "Todavía no: «embarazada» se dice *grávida*: *Estou grávida de cinco meses*." },
+        { "match": "Sou grávida de cinco meses", "message": "Casi: es un estado, así que va con *estar*: *Estou grávida*." },
+        { "match": "Estou grávida de cinco mêses", "message": "Casi: *meses* no lleva tilde." }
+      ]
+    },
+    {
+      "id": "ptes-falsos-copo-de-agua",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "En un restaurante. Traduce: **Un vaso de agua, por favor.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "En portugués, el *vaso* es para las flores.",
+        "El vaso para beber es *o copo*."
+      ],
+      "solution": "**Um copo de água, por favor.** El vaso para beber es *o copo*; *o vaso* es la maceta o el jarrón (y, en Brasil, también el inodoro). En Brasil se oye mucho *um copo d'água*.",
+      "answers": [
+        "Um copo de água, por favor",
+        "Um copo de água por favor",
+        "Um copo d'água, por favor",
+        "Um copo d'água por favor",
+        "Um copo de água",
+        "Um copo d'água",
+        "Queria um copo de água, por favor",
+        "Queria um copo de água por favor",
+        "Eu queria um copo de água, por favor",
+        "Me dá um copo de água, por favor",
+        "Me dá um copo d'água, por favor",
+        "Pode me dar um copo de água, por favor",
+        "Pode dar-me um copo de água, por favor",
+        "Por favor, um copo de água"
+      ],
+      "feedback": [
+        { "match": "Um vaso de água, por favor", "message": "Todavía no: *vaso* es una maceta o un jarrón. El vaso para beber es *um copo*." },
+        { "match": "Um vaso de agua, por favor", "message": "Todavía no: el vaso para beber es *um copo*, y el agua, *água*, con tilde." },
+        { "match": "Uma taça de água, por favor", "message": "Casi: *taça* es una copa (de vino, de champán). Para el agua: *um copo de água*." }
+      ]
+    },
+    {
+      "id": "ptes-falsos-sobrenome",
+      "type": "text",
+      "lang": "pt-BR",
+      "prompt": "Rellenas un formulario en Brasil y te lo preguntan en voz alta. Responde en portugués de Brasil: **Mi apellido es García.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En Brasil, *apelido* es el apodo.",
+        "El apellido, en Brasil, es *o sobrenome*."
+      ],
+      "solution": "**Meu sobrenome é García.** En Brasil, el apellido es *o sobrenome* y *o apelido* es el apodo. En Portugal es al revés: *o apelido* es el apellido y el apodo es *a alcunha*.",
+      "answers": [
+        "Meu sobrenome é García",
+        "O meu sobrenome é García",
+        "Meu sobrenome é Garcia",
+        "O meu sobrenome é Garcia"
+      ],
+      "feedback": [
+        { "match": "Meu apelido é García", "message": "Casi: en Portugal sería correcto, pero en Brasil *apelido* es el apodo. Allí: *Meu sobrenome é García*." },
+        { "match": "O meu apelido é García", "message": "Casi: así se dice en Portugal. En Brasil, *apelido* es el apodo: *Meu sobrenome é García*." },
+        { "match": "Meu apellido é García", "message": "Casi: *apellido* no existe en portugués. En Brasil, *sobrenome*." },
+        { "match": "Mi sobrenome é García", "message": "Casi: «mi» es *meu*: *Meu sobrenome é García*." }
+      ]
+    },
+    {
+      "id": "ptes-falsos-escritorio-fecha",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Traduce: **La oficina cierra a las seis.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En portugués, la *oficina* es un taller. La oficina donde se trabaja es *o escritório*.",
+        "«Cerrar» es *fechar*, y «a las seis», *às seis*."
+      ],
+      "solution": "**O escritório fecha às seis.** La oficina de trabajo es *o escritório* (la *oficina* es el taller), «cerrar» es *fechar* y «a las seis», *às seis* (*a + as*). *Fechar* no tiene nada que ver con «la fecha», que es *a data*.",
+      "answers": [
+        "O escritório fecha às seis",
+        "O escritório fecha às 6",
+        "O escritório fecha às seis horas",
+        "O escritório fecha às 6 horas",
+        "O escritório fecha às 6h",
+        "O escritório fecha às 18h",
+        "O escritório fecha às dezoito horas",
+        "O escritório fecha às seis da tarde",
+        "O escritório encerra às seis",
+        "O escritório encerra às 6"
+      ],
+      "feedback": [
+        { "match": "A oficina fecha às seis", "message": "Casi: *a oficina* es el taller (mecánico). La oficina donde se trabaja es *o escritório*." },
+        { "match": "O escritório cierra às seis", "message": "Casi: «cerrar» es *fechar*: *O escritório fecha às seis*." },
+        { "match": "O escritório fecha a las seis", "message": "Casi: «a las» es *às*: *às seis*." },
+        { "match": "O escritório fecha as seis", "message": "Casi: delante de la hora va *às*, con acento grave (*a + as*)." }
+      ]
+    },
+    {
+      "id": "ptes-falsos-lembrei",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Le escribes a un amigo que vive lejos: **Ayer me acordé de ti.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Acordar* es despertar.",
+        "«Acordarse de» es *lembrar-se de* (en Brasil, también *lembrar de*). «Ayer» es *ontem*."
+      ],
+      "solution": "**Ontem lembrei-me de ti** (Portugal) u **Ontem lembrei de você** / **Ontem me lembrei de você** (Brasil). *Acordar* es «despertar», así que *Ontem acordei de ti* no tiene sentido. Con *tu* va *ti*; con *você*, *você*.",
+      "answers": [
+        "Ontem lembrei-me de ti",
+        "Ontem lembrei-me de você",
+        "Ontem eu lembrei-me de ti",
+        "Lembrei-me de ti ontem",
+        "Ontem lembrei de você",
+        "Ontem eu lembrei de você",
+        "Ontem me lembrei de você",
+        "Ontem eu me lembrei de você",
+        "Lembrei de você ontem",
+        "Me lembrei de você ontem",
+        "Eu me lembrei de você ontem",
+        "Ontem lembrei de ti",
+        "Ontem me lembrei de ti",
+        "Ontem, lembrei-me de ti",
+        "Ontem, lembrei de você",
+        "Ontem, me lembrei de você"
+      ],
+      "feedback": [
+        { "match": "Ontem acordei de ti", "message": "Todavía no: *acordar* es «despertar». «Acordarse de» es *lembrar-se de*: *Ontem lembrei-me de ti*." },
+        { "match": "Ontem me acordei de você", "message": "Todavía no: *acordar* es «despertar». Para recordar: *Ontem me lembrei de você*." },
+        { "match": "Ontem acordei-me de ti", "message": "Todavía no: en el portugués de hoy, «acordarse» se dice *lembrar-se*: *Ontem lembrei-me de ti*." }
+      ]
+    },
+    {
+      "id": "ptes-falsos-um-pouco",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "A un amigo que tiene prisa: **Espérame un rato.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Rato* es el animal.",
+        "«Un rato» es *um pouco*, *um pouquinho*, *um momento* o, en Portugal, *um bocado*."
+      ],
+      "solution": "**Me espera um pouco** (Brasil) o **Espera-me um bocado** (Portugal); también *Espera um pouco*, *um pouquinho* o *um momento*. *Rato* es el ratón o la rata.",
+      "answers": [
+        "Espera um pouco",
+        "Espere um pouco",
+        "Me espera um pouco",
+        "Me espere um pouco",
+        "Espera-me um pouco",
+        "Espera um pouquinho",
+        "Me espera um pouquinho",
+        "Espera-me um pouquinho",
+        "Espera um bocado",
+        "Espera-me um bocado",
+        "Espera um bocadinho",
+        "Espera-me um bocadinho",
+        "Espera um momento",
+        "Espere um momento",
+        "Me espera um momento",
+        "Espera-me um momento",
+        "Espera um minuto",
+        "Me espera um minutinho",
+        "Espera um tempinho",
+        "Me espera um tempinho"
+      ],
+      "feedback": [
+        { "match": "Espera um rato", "message": "Todavía no: *rato* es un ratón o una rata. «Un rato» es *um pouco*, *um momento* o, en Portugal, *um bocado*." },
+        { "match": "Espera-me um rato", "message": "Todavía no: *rato* es el animal. Di *Espera-me um bocado* o *Espera-me um pouco*." },
+        { "match": "Me espera um rato", "message": "Todavía no: *rato* es el animal. Di *Me espera um pouco* o *um pouquinho*." },
+        { "match": "Espérame um pouco", "message": "Casi: el pronombre va separado: *Me espera um pouco* (Brasil) o *Espera-me um pouco* (Portugal)." }
+      ]
+    },
+    {
+      "id": "ptes-falsos-rua-comprida",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Traduce: **una calle larga y estrecha**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En portugués, *larga* significa «ancha».",
+        "Lo largo es *comprido* (o *longo*). «Estrecha» es *estreita*."
+      ],
+      "solution": "**uma rua comprida e estreita.** *Largo* significa «ancho», así que *uma rua larga e estreita* sería «ancha y estrecha» a la vez. Para la longitud: *comprido* (o *longo*).",
+      "answers": [
+        "uma rua comprida e estreita",
+        "uma rua longa e estreita",
+        "rua comprida e estreita",
+        "uma rua estreita e comprida",
+        "uma rua estreita e longa"
+      ],
+      "feedback": [
+        { "match": "uma rua larga e estreita", "message": "Todavía no: *larga* es «ancha»: ¡ancha y estrecha a la vez! Para «larga», *comprida*." },
+        { "match": "uma calle comprida e estreita", "message": "Casi: «calle» es *rua*." },
+        { "match": "uma rua comprida e estrecha", "message": "Casi: «estrecha» es *estreita*." },
+        { "match": "uma rua comprida y estreita", "message": "Casi: «y» es *e*." }
+      ]
+    },
+    {
+      "id": "ptes-falsos-brasil-portugal",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Algunos falsos amigos cambian de un país a otro. ¿Qué afirmaciones son **ciertas**? Marca **todas**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Apelido* y *cachorro* no significan lo mismo en Brasil que en Portugal.",
+        "En Portugal, el perro adulto es *o cão*."
+      ],
+      "solution": "**Ciertas: a, b y e.** En Brasil, *cachorro* es cualquier perro (la cría es *filhote*); en Portugal es la cría, y el perro es *o cão*. En Portugal, *apelido* es el apellido y el apodo es *a alcunha*; en Brasil, *apelido* es el apodo y el apellido, *sobrenome*.",
+      "options": [
+        { "id": "a", "label": "En Brasil, *cachorro* es cualquier perro, cachorro o adulto.", "correct": true, "feedback": "Sí: un *cachorro* brasileño puede tener doce años. La cría es *filhote*." },
+        { "id": "b", "label": "En Portugal, *apelido* es el apellido.", "correct": true, "feedback": "Sí: en un formulario de Portugal, *Apelido* pide tu apellido." },
+        { "id": "c", "label": "En Brasil, *apelido* es el apellido.", "correct": false, "feedback": "Todavía no: en Brasil, *apelido* es el apodo. El apellido es *sobrenome*." },
+        { "id": "d", "label": "En Portugal, a un perro adulto se le suele llamar *cachorro*.", "correct": false, "feedback": "Todavía no: en Portugal, *cachorro* es la cría. El perro adulto es *o cão*." },
+        { "id": "e", "label": "En Portugal, el apodo es *a alcunha*.", "correct": true, "feedback": "Sí: *alcunha* es el apodo en Portugal." }
+      ]
+    },
+    {
+      "id": "ptes-falsos-traducciones",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "¿Qué equivalencias son **correctas**? Marca **todas**.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Tres de ellas son falsos amigos bien traducidos; dos son la trampa misma.",
+        "Piensa en lo que se pide en un restaurante y en lo que se hace con una pregunta."
+      ],
+      "solution": "**sobremesa = postre, salsa = perejil, presunto = jamón.** Para «la cena» se dice *o jantar* (*a cena* es una escena) y para contestar una pregunta, *responder* (*contestar* es rebatir o impugnar).",
+      "options": [
+        { "id": "a", "label": "*sobremesa* = postre", "correct": true, "feedback": "Sí: *O que tem de sobremesa?* = ¿Qué hay de postre?" },
+        { "id": "b", "label": "*salsa* = perejil", "correct": true, "feedback": "Sí: la salsa de la comida es *molho*." },
+        { "id": "c", "label": "*presunto* = jamón", "correct": true, "feedback": "Sí: *presunto* es el jamón; «presunto» (supuesto) sería *suposto*." },
+        { "id": "d", "label": "*cena* = la comida de la noche", "correct": false, "feedback": "Todavía no: *a cena* es una escena. La comida de la noche es *o jantar*." },
+        { "id": "e", "label": "*contestar* = responder a una pregunta", "correct": false, "feedback": "Todavía no: *contestar* es rebatir o impugnar (*contestar uma multa*). Para una pregunta, *responder*." }
+      ]
+    },
+    {
+      "id": "ptes-falsos-pega-a-bola",
+      "type": "choice",
+      "prompt": "En un parque de Brasil, un niño le grita a su hermana: *Pega a bola e vamos brincar!* ¿Qué le dice?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Pegar* es coger, agarrar.",
+        "*Brincar* es jugar, como juegan los niños."
+      ],
+      "solution": "**«¡Coge la pelota y vamos a jugar!»** *Pegar* es coger o agarrar (golpear sería *bater*), y *brincar* es jugar como juegan los niños (saltar sería *pular* o *saltar*). Fíjate también en *vamos brincar*, sin «a».",
+      "options": [
+        { "id": "a", "label": "¡Coge la pelota y vamos a jugar!", "correct": true, "feedback": "¡Perfecto! *Pegar* = coger; *brincar* = jugar." },
+        { "id": "b", "label": "¡Golpea la pelota y vamos a saltar!", "correct": false, "feedback": "Todavía no: golpear es *bater* y saltar, *pular*. *Pegar* = coger; *brincar* = jugar." },
+        { "id": "c", "label": "¡Pega la pelota con cola y vamos a bromear!", "correct": false, "feedback": "Casi: *pegar* puede ser «pegar con cola» y *brincar*, «bromear», pero en un parque, con una pelota: «coge la pelota y vamos a jugar»." }
+      ]
+    }
+  ]
+}

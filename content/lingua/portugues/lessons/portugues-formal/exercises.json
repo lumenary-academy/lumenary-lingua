@@ -1,0 +1,296 @@
+{
+  "lesson": "portugues-formal",
+  "exercises": [
+    {
+      "id": "ptes-formal-saudacao-pt",
+      "type": "choice",
+      "prompt": "Escribes una carta formal a una empresa de Portugal y no sabes a quién va dirigida. ¿Cuál es el saludo más habitual allí?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "options": [
+        { "id": "a", "label": "Exmos. Senhores,", "correct": true, "feedback": "¡Eso es! En Portugal, *Exmos. Senhores* es el saludo corriente de una carta formal a una empresa." },
+        { "id": "b", "label": "Prezados Senhores,", "correct": false, "feedback": "Casi: es el saludo habitual en Brasil. En Portugal se escribe sobre todo *Exmos. Senhores*." },
+        { "id": "c", "label": "Queridos senhores,", "correct": false, "feedback": "Todavía no: *querido* es afectuoso, igual que en español. No sirve para una carta formal." },
+        { "id": "d", "label": "Olá, pessoal,", "correct": false, "feedback": "Todavía no: es un saludo informal, como «Hola a todos»." }
+      ],
+      "hints": [
+        "Es una abreviatura de *Excelentíssimos*.",
+        "En Portugal, esa fórmula no se reserva a las autoridades: sirve para cualquier carta formal."
+      ],
+      "solution": "**Exmos. Senhores,**\n\n*Exmos.* abrevia *Excelentíssimos*. En Portugal es el saludo normal de una carta formal, también a una empresa o a un particular (*Exmo. Senhor*, *Exma. Senhora*). En Brasil, el equivalente es *Prezados Senhores*, y *Excelentíssimo* se reserva a las altas autoridades."
+    },
+    {
+      "id": "ptes-formal-despedidas-br",
+      "type": "choice",
+      "prompt": "Terminas un correo formal a una empresa de Brasil. ¿Qué despedidas sirven? Marca **todas**.",
+      "difficulty": "core",
+      "mode": "H",
+      "multiple": true,
+      "options": [
+        { "id": "a", "label": "Atenciosamente,", "correct": true, "feedback": "Sí: es el cierre formal por excelencia en Brasil." },
+        { "id": "b", "label": "Cordialmente,", "correct": true, "feedback": "Sí: algo más cálido que *Atenciosamente*, y muy habitual en los correos de trabajo." },
+        { "id": "c", "label": "Beijos,", "correct": false, "feedback": "Todavía no: «besos» es para la familia y los amigos." },
+        { "id": "d", "label": "Valeu,", "correct": false, "feedback": "Todavía no: *Valeu* es un «gracias» muy coloquial, entre amigos." }
+      ],
+      "hints": [
+        "Dos son formales; dos son de mensajes entre amigos.",
+        "Una de las correctas se parece al español «atentamente», pero no es igual."
+      ],
+      "solution": "**Atenciosamente** y **Cordialmente.**\n\n*Atenciosamente* es el cierre formal estándar en Brasil (no *Atentamente*); *Cordialmente* es igual de correcto y un poco más cercano. Para una autoridad superior se usa *Respeitosamente*. *Beijos* y *Valeu* son de la conversación entre amigos."
+    },
+    {
+      "id": "ptes-formal-segue-anexo",
+      "type": "text",
+      "prompt": "Traduce al portugués de Brasil, para un correo formal:\n\n**Adjunto le envío mi currículum.**",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt-BR",
+      "answers": [
+        "Segue em anexo o meu currículo",
+        "Segue em anexo meu currículo",
+        "Segue anexo o meu currículo",
+        "Segue anexo meu currículo",
+        "Em anexo, segue o meu currículo",
+        "Em anexo, segue meu currículo",
+        "Em anexo segue o meu currículo",
+        "Em anexo segue meu currículo",
+        "Envio em anexo o meu currículo",
+        "Envio em anexo meu currículo",
+        "Encaminho em anexo o meu currículo",
+        "Encaminho em anexo meu currículo",
+        "Segue em anexo o currículo",
+        "Envio em anexo o currículo"
+      ],
+      "feedback": [
+        { "match": "Adjunto envio o meu currículo", "message": "Todavía no: en portugués *adjunto* significa «ayudante, adjunto» (*o diretor-adjunto*). Para los archivos adjuntos: *Segue em anexo…*" },
+        { "match": "Adjunto meu currículo", "message": "Todavía no: *adjunto* no se usa así en portugués. Prueba con *Segue em anexo meu currículo*." },
+        { "match": "Segue em anexo o meu currículum", "message": "Casi: en portugués se escribe *currículo*." },
+        { "match": "Segue em anexo o meu curriculo", "message": "Casi: *currículo* lleva tilde en la *í*." }
+      ],
+      "hints": [
+        "La fórmula más habitual empieza por el verbo *seguir*.",
+        "*Segue em anexo* + lo que adjuntas; «currículum» es *currículo*."
+      ],
+      "solution": "**Segue em anexo o meu currículo.**\n\nEl portugués no usa *adjunto* para los archivos: dice *Segue em anexo…* (literalmente, «sigue adjunto»), *Envio em anexo…* o, en Brasil, *Encaminho em anexo…*. El verbo concuerda con lo que se adjunta: *Seguem em anexo os documentos*. Con o sin artículo ante *meu*, las dos formas son correctas en Brasil."
+    },
+    {
+      "id": "ptes-formal-seguem",
+      "type": "text",
+      "prompt": "Completa con el verbo *seguir* en presente:\n\n*___ em anexo as faturas solicitadas.*",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "Seguem"
+      ],
+      "feedback": [
+        { "match": "Segue", "message": "Casi: es la fórmula correcta, pero el sujeto (*as faturas*) es plural: *Seguem*." },
+        { "match": "Siguen", "message": "Casi: la idea es esa, pero en portugués el verbo es *seguir*, sin diptongo: *seguem*." },
+        { "match": "Seguen", "message": "Casi: la tercera persona del plural termina en *-em*: *seguem*." }
+      ],
+      "hints": [
+        "¿Qué es lo que «sigue» adjunto? Mira si es singular o plural.",
+        "La tercera persona del plural de *seguir* es *seguem*."
+      ],
+      "solution": "**Seguem em anexo as faturas solicitadas.**\n\nEn *Segue em anexo…*, el sujeto es lo que se adjunta, que va detrás del verbo; por eso el verbo concuerda con él: *Segue em anexo a fatura*, *Seguem em anexo as faturas*. *Em anexo* no cambia; *anexo* sin *em* sí concuerda: *Seguem anexas as faturas*."
+    },
+    {
+      "id": "ptes-formal-aguardo-br",
+      "type": "choice",
+      "prompt": "¿Cuál de estas fórmulas es propia de **Brasil**?",
+      "difficulty": "core",
+      "mode": "H",
+      "options": [
+        { "id": "a", "label": "Fico no aguardo de seu retorno.", "correct": true, "feedback": "¡Muy bien! *Fico no aguardo* y *o retorno* (la respuesta) son típicos de los correos brasileños." },
+        { "id": "b", "label": "Fico a aguardar a sua resposta.", "correct": false, "feedback": "Todavía no: *ficar a* + infinitivo es la construcción de Portugal. En Brasil, *Fico no aguardo* o *Aguardo sua resposta*." },
+        { "id": "c", "label": "Sem outro assunto de momento,", "correct": false, "feedback": "Todavía no: es una fórmula de Portugal. En Brasil se escribe *Sem mais para o momento*." },
+        { "id": "d", "label": "Com os melhores cumprimentos,", "correct": false, "feedback": "Todavía no: es el cierre formal típico de Portugal. En Brasil, *Atenciosamente*." }
+      ],
+      "hints": [
+        "Tres de las cuatro son fórmulas de Portugal.",
+        "*Estar a* + infinitivo (*estou a aguardar*) es la construcción portuguesa; Brasil prefiere otras."
+      ],
+      "solution": "**Fico no aguardo de seu retorno.**\n\nEn Brasil: *Fico no aguardo de seu retorno*, *Sem mais para o momento*, *Atenciosamente*. En Portugal: *Fico a aguardar a sua resposta*, *Sem outro assunto de momento*, *Com os melhores cumprimentos*. Los dos países entienden las dos series, pero cada una suena «de casa» en su lado del Atlántico."
+    },
+    {
+      "id": "ptes-formal-aguardar-pt",
+      "type": "text",
+      "prompt": "Traduce al portugués de **Portugal**, para el final de una carta a una empresa:\n\n**Quedo a la espera de su respuesta.**",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt-PT",
+      "answers": [
+        "Fico a aguardar a sua resposta",
+        "Fico a aguardar a vossa resposta",
+        "Fico a aguardar resposta",
+        "Fico a aguardar a resposta de V. Ex.ª",
+        "Fico à espera da sua resposta",
+        "Fico à espera da vossa resposta",
+        "Aguardo a sua resposta",
+        "Aguardo a vossa resposta",
+        "Aguardo resposta"
+      ],
+      "feedback": [
+        { "match": "Fico no aguardo da sua resposta", "message": "Casi: es la fórmula de Brasil. En Portugal, *Fico a aguardar a sua resposta*." },
+        { "match": "Fico no aguardo de seu retorno", "message": "Casi: es la fórmula de Brasil. En Portugal, *Fico a aguardar a sua resposta*." },
+        { "match": "Fico aguardando a sua resposta", "message": "Casi: el gerundio es la construcción de Brasil. En Portugal, *ficar a* + infinitivo: *Fico a aguardar*." },
+        { "match": "Quedo à espera da sua resposta", "message": "Casi: «quedar» en este sentido es *ficar*: *Fico à espera da sua resposta*." }
+      ],
+      "hints": [
+        "«Quedar» en este sentido es *ficar*.",
+        "En Portugal: *ficar a* + infinitivo (*aguardar*); el posesivo lleva artículo: *a sua resposta*."
+      ],
+      "solution": "**Fico a aguardar a sua resposta.**\n\nEn Portugal, *ficar a* + infinitivo; a una empresa (un «ustedes»), también *a vossa resposta*. *Aguardo a sua resposta* y *Fico à espera da sua resposta* son igual de correctas. En Brasil se diría *Fico no aguardo de seu retorno*."
+    },
+    {
+      "id": "ptes-formal-vossa-excelencia",
+      "type": "choice",
+      "prompt": "Completa la frase:\n\n*Vossa Excelência ___ toda a razão.*",
+      "difficulty": "core",
+      "mode": "H",
+      "options": [
+        { "id": "a", "label": "tem", "correct": true, "feedback": "¡Eso es! *Vossa Excelência* concuerda en tercera persona del singular, como *o senhor*." },
+        { "id": "b", "label": "tendes", "correct": false, "feedback": "Todavía no: aunque diga *Vossa*, la fórmula no va con la forma de *vós*. El verbo va en tercera persona: *tem*." },
+        { "id": "c", "label": "tens", "correct": false, "feedback": "Todavía no: *tens* es la forma de *tu*, la contraria del tratamiento formal." },
+        { "id": "d", "label": "têm", "correct": false, "feedback": "Casi: es tercera persona, pero del plural. Con una sola persona, *tem*. *Têm* iría con *Vossas Excelências*." }
+      ],
+      "hints": [
+        "Piensa en *o senhor tem razão*.",
+        "Los tratamientos como *Vossa Excelência* concuerdan en tercera persona, aunque digan *Vossa*."
+      ],
+      "solution": "**Vossa Excelência tem toda a razão.**\n\nLos tratamientos (*Vossa Excelência*, *Vossa Senhoria*) llevan el verbo y el posesivo en tercera persona: *Vossa Excelência tem*, *a sua decisão*. Es lo mismo que pasa en español con *usted* (que viene de *vuestra merced*)."
+    },
+    {
+      "id": "ptes-formal-doutor-pt",
+      "type": "choice",
+      "prompt": "En Portugal recibes una carta dirigida a *Exmo. Senhor Dr. Rui Matos*. ¿Qué puedes deducir de *Dr.*?",
+      "difficulty": "core",
+      "mode": "H",
+      "options": [
+        { "id": "a", "label": "Que tiene un título universitario, sin saber cuál.", "correct": true, "feedback": "¡Muy bien! En Portugal, *Doutor* es el tratamiento de cualquier licenciado." },
+        { "id": "b", "label": "Que es médico.", "correct": false, "feedback": "Todavía no: puede serlo, pero en Portugal *Dr.* se da a cualquier persona con licenciatura: un economista, una abogada, un profesor." },
+        { "id": "c", "label": "Que tiene un doctorado.", "correct": false, "feedback": "Todavía no: no hace falta un doctorado. En Portugal basta una licenciatura." },
+        { "id": "d", "label": "Que es abogado.", "correct": false, "feedback": "Casi: así es a menudo en Brasil, donde *Dr.* se da por tradición a abogados y médicos. En Portugal es más amplio." }
+      ],
+      "hints": [
+        "En Portugal, el tratamiento de *Doutor* no depende de la profesión.",
+        "Basta un grado universitario."
+      ],
+      "solution": "**Que tiene un título universitario.**\n\nEn Portugal, *Senhor Doutor* / *Senhora Doutora* (*Dr.*, *Dr.ª*) se da a quien tiene una licenciatura, sea cual sea; los ingenieros reciben *Engenheiro/Engenheira*. En Brasil, *Dr.* se da por tradición a abogados, médicos y dentistas, y a quien tiene un doctorado."
+    },
+    {
+      "id": "ptes-formal-venho-por-este-meio",
+      "type": "text",
+      "prompt": "Completa la fórmula de **Portugal** con dos palabras:\n\n*Venho por ___ ___ solicitar uma certidão de nascimento.*",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt-PT",
+      "answers": [
+        "este meio"
+      ],
+      "feedback": [
+        { "match": "meio desta", "message": "Casi: *Venho por meio desta* es la fórmula de Brasil. En Portugal: *Venho por este meio*." },
+        { "match": "medio de", "message": "Casi: «medio» es *meio* en portugués, y la fórmula portuguesa es *por este meio*." },
+        { "match": "la presente", "message": "Casi: es la fórmula española («por la presente»). En Portugal: *Venho por este meio*." }
+      ],
+      "hints": [
+        "«Medio» en portugués es *meio*.",
+        "La fórmula portuguesa es «por + este + medio»."
+      ],
+      "solution": "**Venho por este meio solicitar uma certidão de nascimento.**\n\nEs la primera frase típica de una carta formal en Portugal, el equivalente de «por la presente». En Brasil se escribe *Venho, por meio desta, solicitar…* (*desta* = *desta carta*; en un correo, también *por meio deste*)."
+    },
+    {
+      "id": "ptes-formal-prefeitura",
+      "type": "choice",
+      "prompt": "Vives en una ciudad de **Brasil** y necesitas una licencia de obras del gobierno municipal. ¿A qué institución escribes?",
+      "difficulty": "core",
+      "mode": "H",
+      "options": [
+        { "id": "a", "label": "à Prefeitura", "correct": true, "feedback": "¡Eso es! En Brasil, la *Prefeitura* es el gobierno municipal, con el *prefeito* (alcalde) a la cabeza." },
+        { "id": "b", "label": "à Câmara Municipal", "correct": false, "feedback": "Casi: en Portugal sería la respuesta correcta, pero en Brasil la *Câmara Municipal* es el concejo, el órgano legislativo, que no expide licencias." },
+        { "id": "c", "label": "à Junta de Freguesia", "correct": false, "feedback": "Todavía no: las *Juntas de Freguesia* existen en Portugal, no en Brasil." },
+        { "id": "d", "label": "ao Procon", "correct": false, "feedback": "Todavía no: el *Procon* defiende a los consumidores; no tramita licencias de obras." }
+      ],
+      "hints": [
+        "En Brasil, el alcalde se llama *prefeito*.",
+        "Ojo: el mismo nombre de institución puede significar cosas distintas en cada país."
+      ],
+      "solution": "**à Prefeitura.**\n\nEn Brasil, la *Prefeitura* es el gobierno municipal y la *Câmara Municipal* es el órgano legislativo (los *vereadores*). En Portugal, en cambio, la *Câmara Municipal* es el ayuntamiento, el gobierno del municipio, presidido por el *presidente da Câmara*."
+    },
+    {
+      "id": "ptes-formal-gostaria",
+      "type": "text",
+      "prompt": "Reescribe la frase en registro formal, empezando por *Gostaria de saber se*:\n\n*Quero saber se vocês têm vagas.*",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "Gostaria de saber se têm vagas",
+        "Gostaria de saber se vocês têm vagas",
+        "Gostaria de saber se os senhores têm vagas",
+        "Gostaria de saber se a empresa tem vagas",
+        "Gostaria de saber se há vagas",
+        "Gostaria de saber se existem vagas",
+        "Gostaria de saber se têm vagas disponíveis",
+        "Gostaria de saber se há vagas disponíveis",
+        "Gostaria de saber se existem vagas disponíveis",
+        "Gostaria de saber se a empresa tem vagas disponíveis",
+        "Gostaria de saber se tem vagas",
+        "Gostaria de saber se tem vagas disponíveis"
+      ],
+      "feedback": [
+        { "match": "Gostaria saber se têm vagas", "message": "Casi: *gostar* siempre lleva *de*, también en condicional: *Gostaria de saber*." },
+        { "match": "Gostaria de saber se tienen vagas", "message": "Casi: el verbo es *ter*: *têm*, con acento circunflejo en el plural." },
+        { "match": "Gostaria de saber se tem vagas vocês", "message": "Casi: con *vocês*, el verbo va en plural y delante: *se vocês têm vagas*." },
+        { "match": "Gostaria de saber se hay vagas", "message": "Casi: «hay» se dice *há* (o *tem*, en Brasil): *se há vagas*." }
+      ],
+      "hints": [
+        "*Gostaria de* + infinitivo es el «me gustaría» formal.",
+        "Puedes conservar *vocês têm*, sustituirlo por *os senhores têm* o usar *há* / *existem*."
+      ],
+      "solution": "**Gostaria de saber se têm vagas.**\n\n*Gostaria de saber* suaviza el *quero saber*. Para el resto, hay varias opciones formales: *se os senhores têm vagas*, *se a empresa tem vagas*, *se há vagas*. En Portugal, en una carta a una empresa, lo más natural es el verbo sin pronombre: *se têm vagas*. Recuerda que *gostar* lleva siempre *de*."
+    },
+    {
+      "id": "ptes-formal-ao-cuidado",
+      "type": "text",
+      "prompt": "¿Cómo se escribe en el encabezado de una carta **A la atención de** (Sr. Rui Matos)? Vale la forma de Portugal o la de Brasil.",
+      "difficulty": "core",
+      "mode": "H",
+      "lang": "pt",
+      "answers": [
+        "Ao cuidado de",
+        "Aos cuidados de",
+        "A/C",
+        "À atenção de"
+      ],
+      "feedback": [
+        { "match": "A la atenção de", "message": "Casi: el artículo femenino portugués es *a*, y se contrae con la preposición: *à atenção de*. Aunque lo más habitual es *Ao cuidado de* (Portugal) o *Aos cuidados de* (Brasil)." },
+        { "match": "Ao cuidado do", "message": "Casi: la fórmula termina en *de*: *Ao cuidado de Sr. Rui Matos*; si quieres contraer con el artículo, escribe el nombre completo detrás: *ao cuidado do Sr. Rui Matos*." }
+      ],
+      "hints": [
+        "Literalmente: «al cuidado de».",
+        "Portugal usa el singular (*ao cuidado de*) y Brasil, sobre todo, el plural (*aos cuidados de*)."
+      ],
+      "solution": "**Ao cuidado de** (Portugal) o **Aos cuidados de** (Brasil), abreviado *A/C*.\n\nSe escribe en el encabezado o en el sobre, antes del nombre de la persona que debe recibir la carta dentro de una empresa. En Portugal también se ve *À atenção de*."
+    },
+    {
+      "id": "ptes-formal-sem-outro-assunto",
+      "type": "choice",
+      "prompt": "¿Qué fórmulas equivalen al español «Sin otro particular,»? Marca **todas**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "multiple": true,
+      "options": [
+        { "id": "a", "label": "Sem outro assunto de momento,", "correct": true, "feedback": "Sí: es la fórmula de Portugal." },
+        { "id": "b", "label": "Sem mais para o momento,", "correct": true, "feedback": "Sí: es la fórmula de Brasil." },
+        { "id": "c", "label": "Sem outro particular,", "correct": false, "feedback": "Todavía no: es un calco del español; en portugués no se usa." },
+        { "id": "d", "label": "Sem mais demora,", "correct": false, "feedback": "Todavía no: significa «sin más demora», «inmediatamente»." }
+      ],
+      "hints": [
+        "Hay una fórmula de Portugal y otra de Brasil.",
+        "Desconfía de la que copia palabra por palabra la fórmula española."
+      ],
+      "solution": "**Sem outro assunto de momento** (Portugal) y **Sem mais para o momento** (Brasil).\n\nLas dos anuncian el final de una carta formal, justo antes de la despedida: *Sem outro assunto de momento, fico a aguardar a vossa resposta. Com os melhores cumprimentos.* *Sem outro particular* es un calco del español."
+    }
+  ]
+}

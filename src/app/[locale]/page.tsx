@@ -19,6 +19,7 @@ const START: Record<string, string> = {
   german: "Learn German",
   hindi: "Learn Hindi",
   ingles: "Aprende inglés",
+  portugues: "Aprende portugués",
   angrezi: "अंग्रेज़ी सीखें",
   anglais: "Apprendre l’anglais",
   faransiya: "تعلّم الفرنسية",

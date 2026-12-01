@@ -12,6 +12,7 @@ Lumenary Lingua is the language division of [Lumenary Academy](https://lumenary.
 | Japanese, taught in English (`content/lingua/japanese/`) | English | A1 to C2, 36 lessons | `/en/japanese/` |
 | अंग्रेज़ी (हिन्दी में), English taught in Hindi (`content/lingua/angrezi/`) | Hindi | A1 to C2, 36 lessons | `/hi/angrezi/` |
 | Inglés, enseñado en español (`content/lingua/ingles/`) | Spanish | A1 to C2, 36 lessons | `/es/ingles/` |
+| Portugués, enseñado en español (`content/lingua/portugues/`) | Spanish | A1 to C2, 36 lessons | `/es/portugues/` |
 | English, taught in English (`content/lingua/english/`) | English | A1 to C2, 36 lessons | `/en/english/` |
 | French, taught in English (`content/lingua/french/`) | English | A1 to C2, 36 lessons | `/en/french/` |
 | German, taught in English (`content/lingua/german/`) | English | A1 to C2, 36 lessons | `/en/german/` |

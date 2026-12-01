@@ -1,0 +1,273 @@
+{
+  "lesson": "estilo-y-registro",
+  "exercises": [
+    {
+      "id": "ptes-registro-peticion-mas-formal",
+      "type": "choice",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "¿Cuál es la versión **más formal** de esta petición, escrita en Portugal?",
+      "options": [
+        { "id": "a", "label": "Agradecia que me fizesse chegar o relatório até sexta-feira.", "correct": true, "feedback": "¡Muy bien! Imperfecto de cortesía (*agradecia*), subjuntivo, trato de usted implícito y una perífrasis elegante (*fazer chegar*)." },
+        { "id": "b", "label": "Pode enviar-me o relatório até sexta-feira?", "correct": false, "feedback": "Casi: es correcta y cortés, el registro neutro de un correo de trabajo, pero no la más formal." },
+        { "id": "c", "label": "Podes mandar-me o relatório até sexta?", "correct": false, "feedback": "Todavía no: *podes* es de *tu*, el trato entre colegas de confianza." },
+        { "id": "d", "label": "Manda-me o relatório até sexta, ok?", "correct": false, "feedback": "Todavía no: imperativo con *tu* y *ok?*: es un mensaje entre amigos." }
+      ],
+      "hints": [
+        "Fíjate en el tratamiento (*tu* o usted) y en el tiempo del verbo principal.",
+        "Cuanto más indirecta es la petición, más formal."
+      ],
+      "solution": "La escala va de *Manda-me… ok?* (íntimo) a *Podes mandar-me…?* (informal), *Pode enviar-me…?* (neutro) y **Agradecia que me fizesse chegar o relatório até sexta-feira** (formal). En Portugal, el imperfecto *agradecia* funciona como el condicional *agradecería* del español; en Brasil se diría más bien *Agradeceria se o senhor pudesse me enviar…*"
+    },
+    {
+      "id": "ptes-registro-mesoclise-inicio",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Completa este aviso oficial portugués: *___ amanhã, às 18 horas, a assembleia geral de sócios.*",
+      "options": [
+        { "id": "a", "label": "Realizar-se-á", "correct": true, "feedback": "¡Eso es! El verbo abre la frase, no hay atractor y el futuro pide mesóclise: el pronombre entre *realizar* y *-á*." },
+        { "id": "b", "label": "Realizará-se", "correct": false, "feedback": "Todavía no: con el futuro y el condicional nunca hay énclisis. El pronombre se mete dentro del verbo: *realizar-se-á*." },
+        { "id": "c", "label": "Se realizará", "correct": false, "feedback": "Casi: es lo que diría un brasileño, incluso por escrito, pero la norma europea no admite el pronombre al principio de la frase." },
+        { "id": "d", "label": "Realizar-á-se", "correct": false, "feedback": "Todavía no: el pronombre va entre el infinitivo y la terminación, no al final: *realizar-se-á*." }
+      ],
+      "hints": [
+        "En Portugal, ¿puede una frase empezar por un pronombre átono?",
+        "El futuro se parte por la *r* del infinitivo: *realizar* + *á*."
+      ],
+      "solution": "**Realizar-se-á**: en la norma europea el pronombre no abre la frase y el futuro no admite énclisis, así que se mete dentro del verbo (mesóclise). En Brasil, lo natural sería *Será realizada amanhã…* o *A assembleia se realizará amanhã…*"
+    },
+    {
+      "id": "ptes-registro-mesoclise-dir-lhe",
+      "type": "text",
+      "lang": "pt-PT",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Reescribe la frase con mesóclise, como en un documento formal portugués:\n\n*O advogado (dirá + lhe) toda a verdade.*",
+      "answers": [
+        "O advogado dir-lhe-á toda a verdade"
+      ],
+      "feedback": [
+        { "match": "O advogado dirá-lhe toda a verdade", "message": "Todavía no: con el futuro no hay énclisis. El pronombre se mete dentro: *dir-lhe-á*." },
+        { "match": "O advogado dizer-lhe-á toda a verdade", "message": "Casi: *dizer* tiene un futuro irregular (*direi, dirá*), y la mesóclise se hace sobre esa raíz: *dir-lhe-á*." },
+        { "match": "O advogado lhe dirá toda a verdade", "message": "Casi: así se escribiría en Brasil, pero aquí se pide la mesóclise de la norma europea: *dir-lhe-á*." }
+      ],
+      "hints": [
+        "*O advogado* es el sujeto, no un atractor: el pronombre no va delante.",
+        "Raíz irregular del futuro de *dizer*: *dir-*."
+      ],
+      "solution": "**O advogado dir-lhe-á toda a verdade.** Se parte *dirá* en *dir-* + *-á* y se mete *lhe* entre guiones. El sujeto *o advogado* no atrae el pronombre; *Ninguém lhe dirá*, en cambio, sí."
+    },
+    {
+      "id": "ptes-registro-encontra-lo-emos",
+      "type": "text",
+      "lang": "pt-PT",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "Traduce al portugués formal europeo, con mesóclise y sin sujeto: *«Lo encontraremos.»*",
+      "answers": [
+        "Encontrá-lo-emos"
+      ],
+      "feedback": [
+        { "match": "Encontrar-o-emos", "message": "Casi: detrás de la *r* del infinitivo, *o* se convierte en *lo* y la *r* cae: *encontrá-lo-emos*." },
+        { "match": "Encontraremos-lo", "message": "Todavía no: con el futuro no hay énclisis; el pronombre se mete dentro del verbo: *encontrá-lo-emos*." },
+        { "match": "Encontra-lo-emos", "message": "Casi: falta la tilde. Al caer la *r*, la *a* final de *encontrá-* queda tónica y la lleva." },
+        { "match": "O encontraremos", "message": "Todavía no: es el orden del habla brasileña; en la norma europea una frase no empieza por pronombre. Aquí se pide la mesóclise." }
+      ],
+      "hints": [
+        "*encontrar* + *o* + *-emos*.",
+        "Como en *comprá-lo*: la *r* cae, *o* pasa a *lo* y la vocal anterior lleva tilde."
+      ],
+      "solution": "**Encontrá-lo-emos.** *Encontrar* + *o* da *encontrá-lo* (la *r* cae, el pronombre toma la forma *lo*, la *a* lleva tilde), y la terminación *-emos* va detrás. En Brasil, por escrito: *Nós o encontraremos* o *Vamos encontrá-lo*."
+    },
+    {
+      "id": "ptes-registro-atractor-nao",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Completa la cláusula de un contrato portugués: *Não ___ qualquer alteração sem o acordo escrito das partes.*",
+      "options": [
+        { "id": "a", "label": "se fará", "correct": true, "feedback": "¡Muy bien! *Não* es un atractor: el pronombre va delante del verbo y la mesóclise desaparece." },
+        { "id": "b", "label": "far-se-á", "correct": false, "feedback": "Casi: la mesóclise solo aparece donde habría énclisis. Tras *não*, el pronombre va delante: *não se fará*." },
+        { "id": "c", "label": "fará-se", "correct": false, "feedback": "Todavía no: con el futuro nunca hay énclisis, y además *não* atrae el pronombre." },
+        { "id": "d", "label": "se far-á", "correct": false, "feedback": "Todavía no: esa forma no existe; el futuro de *fazer* es *fará*." }
+      ],
+      "hints": [
+        "¿Qué palabra abre la frase? ¿Atrae el pronombre?",
+        "Con atractor, próclise: pronombre + verbo."
+      ],
+      "solution": "**Não se fará qualquer alteração…** La negación atrae el pronombre, en Portugal como en Brasil, así que no hay mesóclise. Compara: *Far-se-á a alteração* (sin atractor) / *Não se fará a alteração* (con atractor)."
+    },
+    {
+      "id": "ptes-registro-habla-brasilena",
+      "type": "choice",
+      "multiple": true,
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "¿Qué frases son normales en una **conversación espontánea** en Brasil, entre personas de cualquier nivel de estudios? Elige todas las que correspondan.",
+      "options": [
+        { "id": "a", "label": "Me empresta o carregador?", "correct": true, "feedback": "Sí: la próclise al principio de la frase es lo normal en el habla brasileña." },
+        { "id": "b", "label": "Vi ele ontem na padaria.", "correct": true, "feedback": "Sí: *ele* como complemento es general en el habla; por escrito se diría *Eu o vi*." },
+        { "id": "c", "label": "Tem um restaurante bom aqui perto.", "correct": true, "feedback": "Sí: *ter* existencial es lo normal al hablar; por escrito, *Há um bom restaurante…*" },
+        { "id": "d", "label": "Emprestar-me-ás o carregador?", "correct": false, "feedback": "Todavía no: la mesóclise es muy rara en Brasil y, en una conversación, sonaría cómica." },
+        { "id": "e", "label": "Vê-lo-ei amanhã.", "correct": false, "feedback": "Todavía no: mesóclise de escrito muy formal; un brasileño diría *Vou ver ele amanhã* o *Vou vê-lo amanhã*." }
+      ],
+      "hints": [
+        "Piensa en dónde pone el pronombre el habla brasileña.",
+        "La mesóclise casi no existe en Brasil, ni siquiera en la escritura."
+      ],
+      "solution": "Son del habla espontánea brasileña **Me empresta o carregador?**, **Vi ele ontem na padaria** y **Tem um restaurante bom aqui perto**: no son errores, sino el registro hablado. Las dos con mesóclise (*Emprestar-me-ás*, *Vê-lo-ei*) pertenecen a la escritura formal portuguesa."
+    },
+    {
+      "id": "ptes-registro-vi-ele-escrito",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Pasa a la escritura formal esta frase del habla brasileña: *Vi ele ontem.*",
+      "answers": [
+        "Eu o vi ontem",
+        "Vi-o ontem",
+        "Eu vi-o ontem"
+      ],
+      "feedback": [
+        { "match": "Vi ele ontem", "message": "Todavía no: es la frase del habla. Por escrito, el complemento es el pronombre átono *o*." },
+        { "match": "Eu vi ele ontem", "message": "Casi: has añadido el sujeto, pero *ele* como complemento sigue siendo del habla. Usa *o*: *Eu o vi ontem*." },
+        { "match": "O vi ontem", "message": "Casi: la norma escrita no empieza la frase por un pronombre átono. Con sujeto: *Eu o vi ontem*; sin él: *Vi-o ontem*." },
+        { "match": "Lo vi ontem", "message": "Todavía no: es el pronombre español. En portugués, *o*: *Eu o vi ontem*." }
+      ],
+      "hints": [
+        "El complemento directo masculino átono es *o*.",
+        "Sin sujeto, la norma no deja el pronombre al principio; con *eu* delante, sí puede ir antes del verbo en Brasil."
+      ],
+      "solution": "**Eu o vi ontem** (escrito formal brasileño) o **Vi-o ontem** (norma europea, y también correcto en Brasil). *Vi ele* es perfectamente normal al hablar en Brasil, pero no se escribe en un registro formal."
+    },
+    {
+      "id": "ptes-registro-ha-pessoas",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Pasa a la escritura formal, con el verbo *haver*: *Tem muita gente esperando na fila.*",
+      "answers": [
+        "Há muitas pessoas esperando na fila",
+        "Há muita gente esperando na fila",
+        "Há muitas pessoas à espera na fila",
+        "Há muita gente à espera na fila",
+        "Há muitas pessoas a esperar na fila",
+        "Há muita gente a esperar na fila",
+        "Há muitas pessoas aguardando na fila",
+        "Há muita gente aguardando na fila"
+      ],
+      "feedback": [
+        { "match": "Hão muitas pessoas esperando na fila", "message": "Todavía no: *haver* existencial es impersonal y no tiene plural: *há*, como el español *hay*." },
+        { "match": "Têm muitas pessoas esperando na fila", "message": "Todavía no: *ter* existencial es del habla, y además no lleva plural. Por escrito: *Há muitas pessoas…*" },
+        { "match": "Hay muitas pessoas esperando na fila", "message": "Casi: es la forma española. En portugués, *há*." }
+      ],
+      "hints": [
+        "*Ter* existencial es del habla; la escritura usa *haver*.",
+        "*Haver* existencial no concuerda: siempre *há*."
+      ],
+      "solution": "**Há muitas pessoas esperando na fila** (o *Há muita gente…*; en Portugal, *a esperar* o *à espera*). En la escritura formal, el existencial es *haver*, invariable como el español *hay*."
+    },
+    {
+      "id": "ptes-registro-desconocido-oporto",
+      "type": "choice",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "En una calle de Oporto quieres preguntar por la estación a un señor de unos setenta años. ¿Qué dices?",
+      "options": [
+        { "id": "a", "label": "Desculpe, o senhor sabe onde fica a estação?", "correct": true, "feedback": "¡Muy bien! *O senhor* con el verbo en tercera persona es el trato respetuoso habitual en Portugal." },
+        { "id": "b", "label": "Desculpe, você sabe onde fica a estação?", "correct": false, "feedback": "Casi: en Brasil sería normal, pero en Portugal *você* dicho a alguien directamente puede sonar distante o poco educado." },
+        { "id": "c", "label": "Desculpa, tu sabes onde fica a estação?", "correct": false, "feedback": "Todavía no: *tu* es para la familia, los amigos y la gente joven, no para un desconocido mayor." },
+        { "id": "d", "label": "Desculpai, vós sabeis onde fica a estação?", "correct": false, "feedback": "Todavía no: el *vós* vive en la liturgia y en la oratoria solemne; en la calle sonaría a teatro." }
+      ],
+      "hints": [
+        "En Portugal, ¿cómo se trata a una persona mayor que no conoces?",
+        "Si dudas, el verbo solo también vale: *Sabe onde fica…?*"
+      ],
+      "solution": "**Desculpe, o senhor sabe onde fica a estação?** También es muy natural sin pronombre: *Desculpe, sabe onde fica a estação?* En Portugal se evita el *você* directo con desconocidos; el *tu* queda para la confianza y el *vós*, para la liturgia y los discursos solemnes."
+    },
+    {
+      "id": "ptes-registro-vos-estais",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "En la oración del padrenuestro se dice *Pai nosso, que ___ nos céus*. Escribe la forma del verbo *estar* que corresponde a *vós* (la del español «estáis»).",
+      "answers": [
+        "estais"
+      ],
+      "feedback": [
+        { "match": "estáis", "message": "Casi: es la forma española. En portugués no lleva tilde: *estais*." },
+        { "match": "está", "message": "Todavía no: es la forma de *você*, *ele* o *tu* con verbo en tercera persona. La oración usa el *vós*: *estais*." },
+        { "match": "estás", "message": "Todavía no: es la forma de *tu*. Algunas traducciones modernas la usan, pero la del *vós* es *estais*." }
+      ],
+      "hints": [
+        "Es casi igual que en español.",
+        "Fíjate en la tilde: el portugués escribe *-ais* sin ella."
+      ],
+      "solution": "**estais**: *vós estais*, como el español «vosotros estáis», pero sin tilde. Otras formas del *vós* que oirás en la liturgia y en la oratoria: *sois*, *tendes*, *ides*; y el imperativo *ide*, *vinde*, *ouvi*."
+    },
+    {
+      "id": "ptes-registro-desligamento",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Un comunicado de una empresa brasileña dice: *A empresa anunciou o desligamento de 300 colaboradores.* ¿Qué ha pasado?",
+      "options": [
+        { "id": "a", "label": "La empresa va a despedir a 300 empleados.", "correct": true, "feedback": "¡Eso es! *Desligamento* y *colaboradores* son eufemismos de empresa: despidos y empleados." },
+        { "id": "b", "label": "La empresa va a contratar a 300 colaboradores externos.", "correct": false, "feedback": "Todavía no: *desligar* es «desconectar»; aquí, separar a alguien de la empresa." },
+        { "id": "c", "label": "Se va a cortar la luz en las oficinas de 300 empleados.", "correct": false, "feedback": "Todavía no: *desligar* también es «apagar», pero *desligamento de colaboradores* es lenguaje de recursos humanos." },
+        { "id": "d", "label": "300 empleados se van a jubilar.", "correct": false, "feedback": "Casi: es una salida de la empresa, pero la jubilación sería *aposentadoria* (BR) o *reforma* (PT)." }
+      ],
+      "hints": [
+        "*Desligar* = desconectar. ¿Qué significa desconectar a una persona de su empresa?",
+        "Pregúntate a quién protege el eufemismo."
+      ],
+      "solution": "**La empresa va a despedir a 300 empleados.** *Desligamento* (BR) suaviza *demissão*; en Portugal se diría *despedimento*, y el eufemismo sería *redução de efetivos*. Es un eufemismo que protege a quien habla, no a los afectados."
+    },
+    {
+      "id": "ptes-registro-faleceu",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "Escribe el verbo, en pretérito perfeito, que se usa en las esquelas y en el lenguaje cuidadoso en lugar de *morreu*: *O avô da Joana ___ ontem, aos 91 anos.*",
+      "answers": [
+        "faleceu"
+      ],
+      "feedback": [
+        { "match": "morreu", "message": "Casi: es correcto, pero directo. En una esquela o al dar la noticia con tacto se prefiere otro verbo, primo del español «fallecer»." },
+        { "match": "falleceu", "message": "Casi: en portugués se escribe con una sola *l*: *faleceu*." },
+        { "match": "falleció", "message": "Todavía no: es la forma española. En portugués: *faleceu*." },
+        { "match": "faleceo", "message": "Casi: el pretérito de los verbos en *-er* termina en *-eu*: *faleceu*." }
+      ],
+      "hints": [
+        "Es el «fallecer» del español.",
+        "Pretérito perfeito de un verbo en *-er*: *-eu*."
+      ],
+      "solution": "**faleceu**, de *falecer* (una sola *l*). Es el verbo de las esquelas y de las noticias dichas con respeto, en Brasil y en Portugal. Al dar el pésame: *Meus sentimentos* (BR) / *Os meus sentimentos* (PT)."
+    },
+    {
+      "id": "ptes-registro-peticiones-con-tacto",
+      "type": "choice",
+      "multiple": true,
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "Estás en Lisboa y necesitas un favor de un compañero de trabajo con quien no tienes confianza. ¿Qué peticiones suenan corteses y naturales? Elige todas las que correspondan.",
+      "options": [
+        { "id": "a", "label": "Queria pedir-lhe um favor, se não for incómodo.", "correct": true, "feedback": "Sí: imperfecto de cortesía, *lhe* de usted y una disculpa anticipada." },
+        { "id": "b", "label": "Será que me podia ajudar com este relatório?", "correct": true, "feedback": "Sí: *será que…?* convierte la petición en una pregunta abierta; muy natural en Portugal y en Brasil." },
+        { "id": "c", "label": "Se faz favor, pode ver isto quando tiver um minuto?", "correct": true, "feedback": "Sí: *se faz favor* es el «por favor» corriente de Portugal, y *quando tiver um minuto* suaviza aún más." },
+        { "id": "d", "label": "Ajuda-me já com isto.", "correct": false, "feedback": "Todavía no: imperativo con *tu* y *já* (ahora mismo): suena a orden, incluso entre amigos." },
+        { "id": "e", "label": "Você tem de me ajudar.", "correct": false, "feedback": "Todavía no: el *você* directo puede sonar distante en Portugal, y *tem de* es una obligación, no una petición." }
+      ],
+      "hints": [
+        "Busca el imperfecto de cortesía, las preguntas abiertas y las fórmulas de Portugal.",
+        "Desconfía del imperativo y de las obligaciones."
+      ],
+      "solution": "Son corteses **Queria pedir-lhe um favor, se não for incómodo**, **Será que me podia ajudar com este relatório?** y **Se faz favor, pode ver isto quando tiver um minuto?** *Ajuda-me já com isto* es una orden, y *Você tem de me ajudar* une un trato que en Portugal suena distante con una obligación."
+    }
+  ]
+}
