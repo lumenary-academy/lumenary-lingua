@@ -1,0 +1,406 @@
+{
+  "lesson": "uandishi-sahihi",
+  "exercises": [
+    {
+      "id": "ki-uandishi-sahihi-because",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Badilisha msemo mrefu kwa neno moja: **The meeting was cancelled due to the fact that the manager was ill.** Andika neno moja tu.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ni kiunganishi cha sababu.",
+        "Kiswahili: “kwa sababu”."
+      ],
+      "solution": "**because**: *The meeting was cancelled because the manager was ill.* Zinakubalika pia *since* na *as*. Maneno matano (*due to the fact that*) yamekuwa moja, na maana haijapotea.",
+      "answers": [
+        "because",
+        "since",
+        "as"
+      ],
+      "feedback": [
+        {
+          "match": "due to",
+          "message": "Umekaribia: *due to* hufuatwa na nomino (*due to illness*), si sentensi. Kabla ya sentensi kamili, tumia *because*."
+        },
+        {
+          "match": "because of",
+          "message": "Umekaribia: *because of* hufuatwa na nomino. Hapa sentensi kamili inafuata, kwa hiyo ni *because*."
+        },
+        {
+          "match": "The meeting was cancelled because the manager was ill",
+          "message": "Umekaribia: sentensi ni kamilifu! Zoezi linaomba neno moja tu: *because*."
+        }
+      ]
+    },
+    {
+      "id": "ki-uandishi-sahihi-return-back",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Ondoa marudio katika sentensi hii, na uiandike upya: **Please return back the form by Friday.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Re-* katika *return* tayari ina maana ya “kurudi”.",
+        "Neno moja linatakiwa kuondolewa."
+      ],
+      "solution": "**Please return the form by Friday.** *Return* tayari ina maana ya “rudisha”, kwa hiyo *back* inarudia maana. Ukipenda neno *back*, sema *Please send the form back by Friday.*",
+      "answers": [
+        "Please return the form by Friday",
+        "Please send the form back by Friday",
+        "Please send back the form by Friday",
+        "Please give the form back by Friday",
+        "Please hand the form back by Friday",
+        "Please hand in the form by Friday",
+        "Please submit the form by Friday"
+      ],
+      "feedback": [
+        {
+          "match": "Please return back the form by Friday",
+          "message": "Bado: hii ndiyo sentensi ya awali. Ondoa neno *back*."
+        },
+        {
+          "match": "Please return the form back by Friday",
+          "message": "Umekaribia: *back* bado ipo. Ondoa *back*: *Please return the form by Friday.*"
+        },
+        {
+          "match": "Please return form by Friday",
+          "message": "Umekaribia: usisahau kibainishi: *return the form*."
+        }
+      ]
+    },
+    {
+      "id": "ki-uandishi-sahihi-comma-splice",
+      "type": "choice",
+      "prompt": "Rasimu inasema: *I finished the report, I sent it to the manager.* Ni marekebisho gani **si** sahihi?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Njia tatu sahihi ni nukta, kiunganishi, au nukta-mkato.",
+        "Tafuta jibu ambalo bado linaunganisha sentensi mbili kamili kwa koma tu."
+      ],
+      "solution": "***I finished the report, then I sent it to the manager.*** *Then* ni kielezi, si kiunganishi, kwa hiyo koma bado inaunganisha sentensi mbili kamili. Marekebisho sahihi: nukta (*…report. I sent…*), kiunganishi (*…report, and I sent…*) au nukta-mkato (*…report; I sent…*). Pia *…report and then sent it…* ni sahihi.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I finished the report. I sent it to the manager.*",
+          "correct": false,
+          "feedback": "Bado: sentensi hii ni sahihi, kwa sababu nukta inatenganisha sentensi mbili. Tafuta isiyo sahihi."
+        },
+        {
+          "id": "b",
+          "label": "*I finished the report, and I sent it to the manager.*",
+          "correct": false,
+          "feedback": "Bado: sentensi hii ni sahihi, kwa sababu kiunganishi *and* kinaunganisha sentensi mbili. Tafuta isiyo sahihi."
+        },
+        {
+          "id": "c",
+          "label": "*I finished the report, then I sent it to the manager.*",
+          "correct": true,
+          "feedback": "Vizuri sana, umeipata! *Then* ni kielezi, si kiunganishi, kwa hiyo koma bado ni dhaifu mno kuunganisha sentensi mbili kamili."
+        },
+        {
+          "id": "d",
+          "label": "*I finished the report; I sent it to the manager.*",
+          "correct": false,
+          "feedback": "Bado: sentensi hii ni sahihi, kwa sababu nukta-mkato inaunganisha sentensi mbili kamili zenye uhusiano. Tafuta isiyo sahihi."
+        }
+      ]
+    },
+    {
+      "id": "ki-uandishi-sahihi-its",
+      "type": "choice",
+      "prompt": "Chagua neno sahihi: *The school has changed ____ name.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Je, unaweza kusema *it is* mahali hapa?",
+        "Umiliki wa *it* hauna ritifaa."
+      ],
+      "solution": "**its**: *The school has changed its name.* *It's* ni ufupisho wa *it is* au *it has* tu. Umiliki (*his*, *her*, *its*, *their*) hauna ritifaa kamwe.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*its*",
+          "correct": true,
+          "feedback": "Sahihi! Umiliki wa *it* ni *its*, bila ritifaa."
+        },
+        {
+          "id": "b",
+          "label": "*it's*",
+          "correct": false,
+          "feedback": "Umekaribia: *it's* ni *it is* au *it has*. *The school has changed it is name* haina maana."
+        },
+        {
+          "id": "c",
+          "label": "*its'*",
+          "correct": false,
+          "feedback": "Bado: umbo hili halipo katika Kiingereza."
+        }
+      ]
+    },
+    {
+      "id": "ki-uandishi-sahihi-teachers-room",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Chumba kinatumiwa na walimu wote wa shule. Andika kwa usahihi: **the teachers room** (weka ritifaa mahali pake).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Wamiliki ni wengi, na neno tayari linaishia kwa *-s*.",
+        "Ritifaa huja baada ya *-s* ya wingi."
+      ],
+      "solution": "**the teachers' room.** Kwa wamiliki wengi ambao neno lao linaishia kwa *-s*, ritifaa huja baada ya *-s*: *the teachers' room*, *the students' union*. *The teacher's room* ni chumba cha mwalimu mmoja tu.",
+      "answers": [
+        "the teachers' room",
+        "teachers' room",
+        "the staff room",
+        "the staffroom"
+      ],
+      "feedback": [
+        {
+          "match": "the teacher's room",
+          "message": "Umekaribia: hii ni chumba cha mwalimu mmoja. Kwa walimu wengi: *the teachers' room*."
+        },
+        {
+          "match": "the teachers room",
+          "message": "Umekaribia: ritifaa inakosekana. Kwa wamiliki wengi: *the teachers' room*."
+        },
+        {
+          "match": "the teachers's room",
+          "message": "Umekaribia sana: baada ya *-s* ya wingi tunaweka ritifaa tu, bila *s* nyingine: *the teachers' room*."
+        }
+      ]
+    },
+    {
+      "id": "ki-uandishi-sahihi-juma-peter",
+      "type": "choice",
+      "prompt": "*Juma told Peter that he had won the scholarship.* Tatizo la sentensi hii ni nini?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Kuna wanaume wawili katika sentensi.",
+        "*He* anamhusu nani?"
+      ],
+      "solution": "**Haijulikani *he* ni nani: Juma au Peter.** Watu wawili wa jinsia moja wanapotajwa, *he* au *she* inaweza kuwa na utata. Rekebisha kwa kurudia jina, au kwa nukuu: *Juma told Peter, “You've won the scholarship!”*",
+      "options": [
+        {
+          "id": "a",
+          "label": "Haijulikani *he* ni nani: Juma au Peter.",
+          "correct": true,
+          "feedback": "Sahihi! Kiwakilishi kina wamiliki wawili wanaowezekana."
+        },
+        {
+          "id": "b",
+          "label": "*Told* inahitaji *to*: *told to Peter*.",
+          "correct": false,
+          "feedback": "Bado: *tell* huchukua yambwa moja kwa moja: *told Peter*. Tatizo ni *he*."
+        },
+        {
+          "id": "c",
+          "label": "*Had won* inapaswa kuwa *won*.",
+          "correct": false,
+          "feedback": "Umekaribia: *had won* ni sahihi katika usemi wa taarifa. Tatizo ni *he*."
+        }
+      ]
+    },
+    {
+      "id": "ki-uandishi-sahihi-cooking",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Fanya orodha iwe na ulinganifu: **She enjoys reading, swimming and ______ (cook).**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Angalia umbo la vitenzi viwili vya kwanza.",
+        "Vyote viwili vinaishia kwa *-ing*."
+      ],
+      "solution": "**cooking**: *She enjoys reading, swimming and cooking.* Vitu vitatu vya orodha moja vina umbo lilelile (*-ing*). Pia *enjoy* yenyewe hufuatwa na *-ing*.",
+      "answers": [
+        "cooking",
+        "She enjoys reading, swimming and cooking",
+        "She enjoys reading, swimming, and cooking"
+      ],
+      "feedback": [
+        {
+          "match": "to cook",
+          "message": "Umekaribia: *to cook* inavunja ulinganifu, na *enjoy* hufuatwa na *-ing*. Andika *cooking*."
+        },
+        {
+          "match": "cook",
+          "message": "Umekaribia: viwili vya kwanza vina *-ing*: *cooking*."
+        },
+        {
+          "match": "cookings",
+          "message": "Umekaribia sana: *cooking* hapa haina wingi."
+        }
+      ]
+    },
+    {
+      "id": "ki-uandishi-sahihi-dangling",
+      "type": "choice",
+      "prompt": "Ni sentensi ipi haina kishazi kilichopotea (*dangling modifier*)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Kiima cha kishazi chenye *-ing* mwanzoni ni kiima cha sentensi kuu.",
+        "Ni nani hasa alikuwa akitembea?"
+      ],
+      "solution": "***While I was walking to the market, it started to rain.*** Katika sentensi nyingine, kiima cha *walking* kinakuwa *the rain* au *my phone*, ambavyo havitembei. Kurekebisha, weka kiima sahihi ndani ya kishazi au katika sentensi kuu.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Walking to the market, the rain started.*",
+          "correct": false,
+          "feedback": "Umekaribia: kwa sarufi, ni mvua iliyokuwa ikitembea! Kiima cha *walking* lazima kiwe mtu."
+        },
+        {
+          "id": "b",
+          "label": "*While I was walking to the market, it started to rain.*",
+          "correct": true,
+          "feedback": "Sahihi! Kiima (*I*) kiko wazi katika kishazi."
+        },
+        {
+          "id": "c",
+          "label": "*Walking to the market, my phone rang.*",
+          "correct": false,
+          "feedback": "Umekaribia: simu haitembei. Andika *As I was walking to the market, my phone rang.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-uandishi-sahihi-now",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Badilisha msemo mrefu kwa neno moja: **At this point in time, we have no vacancies.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Msemo *at this point in time* una maana ya “sasa hivi”.",
+        "Neno lina herufi tatu."
+      ],
+      "solution": "**Now**: *We have no vacancies now*, au *At the moment, we have no vacancies.* Zinakubalika pia *currently* na *at present*. Msemo mrefu hauongezi maana yoyote.",
+      "answers": [
+        "now",
+        "currently",
+        "presently",
+        "Now, we have no vacancies",
+        "Now we have no vacancies",
+        "We have no vacancies now",
+        "We currently have no vacancies",
+        "Currently, we have no vacancies",
+        "Currently we have no vacancies",
+        "At present, we have no vacancies",
+        "At the moment, we have no vacancies"
+      ],
+      "feedback": [
+        {
+          "match": "At this time",
+          "message": "Umekaribia: ni fupi zaidi, lakini zoezi linaomba neno moja: *now* au *currently*."
+        },
+        {
+          "match": "today",
+          "message": "Umekaribia: *today* ni “leo” tu. Neno lenye maana ya “sasa hivi” ni *now*."
+        }
+      ]
+    },
+    {
+      "id": "ki-uandishi-sahihi-semicolon",
+      "type": "choice",
+      "prompt": "Ni sentensi ipi inatumia nukta-mkato (;) kwa usahihi?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Nukta-mkato hutenganisha sentensi mbili kamili zenye uhusiano.",
+        "Angalia kama pande zote mbili za alama zinaweza kusimama peke yake."
+      ],
+      "solution": "***The road was flooded; we took the train instead.*** Pande zote mbili ni sentensi kamili zenye uhusiano wa karibu. *Although it rained; we played* si sahihi kwa sababu kishazi cha *although* hakiwezi kusimama peke yake, na kabla ya orodha tunatumia nukta pacha, si nukta-mkato.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Although it rained; we played football.*",
+          "correct": false,
+          "feedback": "Bado: *Although it rained* si sentensi kamili. Hapa tunahitaji koma: *Although it rained, we played football.*"
+        },
+        {
+          "id": "b",
+          "label": "*The road was flooded; we took the train instead.*",
+          "correct": true,
+          "feedback": "Sahihi! Sentensi mbili kamili zenye uhusiano wa karibu."
+        },
+        {
+          "id": "c",
+          "label": "*We need three things; time, money and patience.*",
+          "correct": false,
+          "feedback": "Umekaribia: kabla ya orodha au maelezo tunatumia nukta pacha: *We need three things: time, money and patience.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-uandishi-sahihi-decide",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Badilisha *make a decision* kwa kitenzi kimoja: **The committee will make a decision next week.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Nomino *decision* imetoka katika kitenzi gani?",
+        "Andika sentensi nzima."
+      ],
+      "solution": "**The committee will decide next week.** Kitenzi *decide* kinafanya kazi ya maneno matatu (*make a decision*). Kumbuka kwamba *make a decision* si kosa; ni ndefu kidogo tu.",
+      "answers": [
+        "The committee will decide next week",
+        "The committee is going to decide next week",
+        "The committee will decide",
+        "decide"
+      ],
+      "feedback": [
+        {
+          "match": "The committee will decided next week",
+          "message": "Umekaribia sana: baada ya *will* tunatumia umbo la msingi: *will decide*."
+        },
+        {
+          "match": "The committee will decides next week",
+          "message": "Umekaribia sana: baada ya *will* kitenzi hakichukui *-s*: *will decide*."
+        },
+        {
+          "match": "The committee will do a decision next week",
+          "message": "Bado: *do a decision* si msemo wa Kiingereza (ni *make a decision*), na zoezi linaomba kitenzi kimoja: *decide*."
+        }
+      ]
+    },
+    {
+      "id": "ki-uandishi-sahihi-discuss",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Ondoa neno lisilohitajika na uandike sentensi upya: **We would like to discuss about the next phase.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Discuss* huchukua yambwa moja kwa moja.",
+        "Tofauti na *talk*, ambayo huhitaji *about*."
+      ],
+      "solution": "**We would like to discuss the next phase.** *Discuss* haihitaji *about*; ni *talk about* inayohitaji. Kwa hiyo sema *discuss the plan* au *talk about the plan*, lakini si *discuss about the plan*.",
+      "answers": [
+        "We would like to discuss the next phase",
+        "We'd like to discuss the next phase",
+        "We would like to talk about the next phase",
+        "We'd like to talk about the next phase"
+      ],
+      "feedback": [
+        {
+          "match": "We would like to discuss about the next phase",
+          "message": "Bado: hii ndiyo sentensi ya awali. Ondoa *about*."
+        },
+        {
+          "match": "We would like to discuss on the next phase",
+          "message": "Umekaribia: *discuss* haichukui kihusishi chochote: *discuss the next phase*."
+        },
+        {
+          "match": "We would like to discuss next phase",
+          "message": "Umekaribia sana: usisahau kibainishi: *the next phase*."
+        }
+      ]
+    }
+  ]
+}

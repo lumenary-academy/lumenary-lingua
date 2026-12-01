@@ -1,0 +1,400 @@
+{
+  "lesson": "mtindo-na-rejista",
+  "exercises": [
+    {
+      "id": "ki-mtindo-na-rejista-mkurugenzi",
+      "type": "choice",
+      "prompt": "Unamwandikia mkurugenzi wa shirika usilomfahamu, kumwomba akuongezee siku mbili za kuwasilisha ripoti. Ni sentensi ipi inafaa zaidi?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Msomaji ni mtu wa cheo cha juu ambaye hamfahamiani.",
+        "Tafuta sentensi isiyo na ufupisho, yenye ombi la upole."
+      ],
+      "solution": "**I would be grateful for a two-day extension.** Kwa mtu wa cheo usiyemfahamu, rejista rasmi inafaa: hakuna ufupisho, ombi linabebwa na *I would be grateful*. *Can I have two more days?* inafaa kwa mwenzako, na *2 more days pls* kwa rafiki wa karibu tu.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I would be grateful for a two-day extension.*",
+          "correct": true,
+          "feedback": "Sahihi! Rasmi, ya upole na wazi."
+        },
+        {
+          "id": "b",
+          "label": "*Can I have two more days?*",
+          "correct": false,
+          "feedback": "Umekaribia: ni ya adabu, lakini ni ya kirafiki mno kwa mkurugenzi usiyemfahamu. Inafaa kwa mwenzako kazini."
+        },
+        {
+          "id": "c",
+          "label": "*2 more days pls*",
+          "correct": false,
+          "feedback": "Bado: hii ni rejista ya ndani, ya ujumbe kwa rafiki wa karibu."
+        }
+      ]
+    },
+    {
+      "id": "ki-mtindo-na-rejista-commence",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tangazo rasmi la chuo linahitaji neno la asili ya Kilatini lenye maana ya *start*. Jaza: **The ceremony will ______ at 10 a.m.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Neno lenyewe ni refu kidogo, na linaanza kwa *com-*.",
+        "Lilikuwa katika jedwali la maneno mafupi na maneno marefu."
+      ],
+      "solution": "**commence**: *The ceremony will commence at 10 a.m.* Ni rasmi, linalofaa matangazo ya sherehe. Katika mazungumzo ya kawaida tungesema *start* au *begin*.",
+      "answers": [
+        "commence",
+        "The ceremony will commence at 10 a.m",
+        "The ceremony will commence at 10 am"
+      ],
+      "feedback": [
+        {
+          "match": "begin",
+          "message": "Umekaribia: *begin* ni sahihi kabisa, lakini ni la asili ya Kijerumani. Neno rasmi zaidi, la Kilatini, ni *commence*."
+        },
+        {
+          "match": "start",
+          "message": "Umekaribia: *start* ni sahihi, lakini zoezi linaomba neno rasmi zaidi: *commence*."
+        },
+        {
+          "match": "comence",
+          "message": "Umekaribia sana: *commence* ina *m* mbili."
+        },
+        {
+          "match": "commerce",
+          "message": "Umekaribia: *commerce* ni “biashara”. Kitenzi cha kuanza ni *commence*."
+        }
+      ]
+    },
+    {
+      "id": "ki-mtindo-na-rejista-require",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Andika sentensi hii kwa rejista rasmi zaidi, ukibadilisha *need* na *more*: **We need more information.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*need* ina mwenzake wa Kilatini unaoanza kwa *re-*.",
+        "*more* inaweza kuwa *additional* au *further*."
+      ],
+      "solution": "**We require additional information.** Au *We require further information*. Kumbuka kwamba *information* haina wingi: hatusemi *informations*. Na kumbuka ushauri wa somo: katika barua pepe nyingi, *We need more information* inatosha kabisa.",
+      "answers": [
+        "We require additional information",
+        "We require further information",
+        "We would require additional information",
+        "We would require further information",
+        "Additional information is required",
+        "Further information is required"
+      ],
+      "feedback": [
+        {
+          "match": "We require additional informations",
+          "message": "Umekaribia sana: *information* haina wingi katika Kiingereza sanifu: *additional information*."
+        },
+        {
+          "match": "We require more information",
+          "message": "Umekaribia: *require* ni sahihi. Sasa badilisha pia *more* kwa *additional* au *further*."
+        },
+        {
+          "match": "We need additional information",
+          "message": "Umekaribia: *additional* ni sahihi. Sasa badilisha pia *need* kwa *require*."
+        }
+      ]
+    },
+    {
+      "id": "ki-mtindo-na-rejista-cant-make-it",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Mwandikie rafiki yako, kwa Kiingereza cha mazungumzo, kwamba hutaweza kuja. Jaza neno moja: **Sorry, I ______ make it tonight!**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*make it* hapa ni “kufika, kuweza kuhudhuria”.",
+        "Katika rejista hii, ufupisho ni wa kawaida."
+      ],
+      "solution": "**can't**: *Sorry, I can't make it tonight!* Hii ni rejista isiyo rasmi, ya kirafiki. Rasmi zaidi ingekuwa *I regret that I will be unable to attend this evening.*",
+      "answers": [
+        "can't",
+        "cannot",
+        "can not",
+        "Sorry, I can't make it tonight",
+        "Sorry I can't make it tonight"
+      ],
+      "feedback": [
+        {
+          "match": "don't",
+          "message": "Umekaribia: hapa tunahitaji uwezo: *can't make it*."
+        },
+        {
+          "match": "will not",
+          "message": "Umekaribia: *will not* inaweza kusikika kama hutaki kuja. Kusema huwezi: *can't make it*."
+        },
+        {
+          "match": "am unable to",
+          "message": "Umekaribia: ni sahihi, lakini ni rasmi mno kwa rafiki, na zoezi linaomba neno moja: *can't*."
+        }
+      ]
+    },
+    {
+      "id": "ki-mtindo-na-rejista-let-go",
+      "type": "choice",
+      "prompt": "Gazeti linaandika: *The company has let 40 workers go.* Maana yake ni nini?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Hii ni tasfida ya mahali pa kazi.",
+        "Fikiri: wafanyakazi hao bado wana kazi?"
+      ],
+      "solution": "**Wafanyakazi 40 wamefukuzwa kazi.** *Let someone go* ni tasfida ya *dismiss* au *fire*. Ni laini kuliko maneno ya moja kwa moja, lakini habari yenyewe ni ngumu kwa wahusika.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Wafanyakazi 40 wamefukuzwa kazi.",
+          "correct": true,
+          "feedback": "Sahihi! Tasfida hii hulainisha habari ya kupoteza kazi."
+        },
+        {
+          "id": "b",
+          "label": "Wafanyakazi 40 wamepewa likizo.",
+          "correct": false,
+          "feedback": "Bado: likizo ni *leave* au *holiday*. *Let go* hapa ni kuachishwa kazi kabisa."
+        },
+        {
+          "id": "c",
+          "label": "Wafanyakazi 40 wameruhusiwa kwenda nyumbani mapema leo.",
+          "correct": false,
+          "feedback": "Umekaribia: neno kwa neno *let go* ni “kuacha kwenda”, lakini katika muktadha wa kazi ni kuachishwa kazi."
+        }
+      ]
+    },
+    {
+      "id": "ki-mtindo-na-rejista-not-ideal",
+      "type": "choice",
+      "prompt": "Mhandisi wa Uingereza anaangalia daraja dogo lililojengwa vibaya na anasema kwa utulivu: *Well, it's not ideal.* Anamaanisha nini zaidi?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Kumbuka upole wa kupunguza uzito wa maneno (*understatement*).",
+        "Maneno ni madogo; hali ni kubwa."
+      ],
+      "solution": "**Kuna tatizo kubwa.** Kwa *understatement*, Mwingereza hupunguza uzito wa maneno yake: *not ideal* inaweza kumaanisha “ni mbaya sana”. Sauti na muktadha ndivyo vinavyosema ukweli.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kuna tatizo kubwa.",
+          "correct": true,
+          "feedback": "Sahihi! *Not ideal* mara nyingi ni njia ya upole ya kusema “ni mbaya sana”."
+        },
+        {
+          "id": "b",
+          "label": "Daraja ni zuri, lina kasoro ndogo sana tu.",
+          "correct": false,
+          "feedback": "Umekaribia: maneno yanasikika hivyo, lakini kwa upole wa Kiingereza cha Uingereza mara nyingi yanamaanisha zaidi ya hapo."
+        },
+        {
+          "id": "c",
+          "label": "Hajui la kusema.",
+          "correct": false,
+          "feedback": "Bado: anajua vizuri anachosema; anachagua kusema kwa upole."
+        }
+      ]
+    },
+    {
+      "id": "ki-mtindo-na-rejista-died",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Andika kitenzi cha moja kwa moja, kisicho tasfida, chenye maana sawa na *passed away* (wakati uliopita).",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Kiswahili: “amefariki dunia” ni tasfida ya “amekufa”.",
+        "Kitenzi cha msingi ni *die*; unahitaji wakati uliopita."
+      ],
+      "solution": "**died**. *Passed away* ni tasfida ya upole ya *died*, kama “amefariki dunia” kwa “amekufa”. Katika ripoti za kitaalamu, za kitabibu au za habari, *died* hutumika zaidi kwa sababu ni wazi.",
+      "answers": [
+        "died",
+        "has died",
+        "have died"
+      ],
+      "feedback": [
+        {
+          "match": "dead",
+          "message": "Umekaribia: *dead* ni kivumishi (“amekufa, yuko maiti”). Kitenzi cha wakati uliopita ni *died*."
+        },
+        {
+          "match": "die",
+          "message": "Umekaribia: hiki ni kitenzi cha msingi. Wakati uliopita ni *died*."
+        },
+        {
+          "match": "dies",
+          "message": "Umekaribia: unahitaji wakati uliopita, kama *passed away*: *died*."
+        }
+      ]
+    },
+    {
+      "id": "ki-mtindo-na-rejista-ripoti",
+      "type": "choice",
+      "prompt": "Ni sentensi ipi inafaa zaidi katika ripoti rasmi ya utafiti?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Angalia ufupisho na vitenzi ambatani.",
+        "Rejista rasmi huepuka misemo ya mazungumzo."
+      ],
+      "solution": "**The results do not support this hypothesis.** Haina ufupisho, na kitenzi *support* ni cha kitaaluma. *don't back up* ina ufupisho na kitenzi ambatani cha mazungumzo, na *kinda* ni misimu.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The results don't really back up this idea.*",
+          "correct": false,
+          "feedback": "Umekaribia: maana ni sawa, lakini *don't* na *back up* ni za mazungumzo."
+        },
+        {
+          "id": "b",
+          "label": "*The results do not support this hypothesis.*",
+          "correct": true,
+          "feedback": "Sahihi! Hakuna ufupisho, na msamiati ni wa kitaaluma."
+        },
+        {
+          "id": "c",
+          "label": "*The results kinda show this idea is wrong.*",
+          "correct": false,
+          "feedback": "Bado: *kinda* ni misimu, na *show this idea is wrong* ni kali kupita ushahidi."
+        }
+      ]
+    },
+    {
+      "id": "ki-mtindo-na-rejista-rafiki",
+      "type": "choice",
+      "prompt": "Rafiki yako wa Australia amekutumia ujumbe: *Hey, are you free on Saturday?* Ni jibu lipi linasikika la kawaida zaidi kwa rafiki?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Hii ni rejista isiyo rasmi.",
+        "Jibu moja linasikika kama barua ya ofisini."
+      ],
+      "solution": "**Yeah, I think so! What's up?** Kwa rafiki, ufupisho na maswali mafupi ni ya kawaida. *I am in receipt of your message* na *Kindly be informed* ni za barua rasmi au za ofisini; kwa rafiki zinasikika kama mzaha au kama baridi.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Yeah, I think so! What's up?*",
+          "correct": true,
+          "feedback": "Vizuri sana! Rejista ya kirafiki inayolingana na swali."
+        },
+        {
+          "id": "b",
+          "label": "*I am in receipt of your message. I shall be available.*",
+          "correct": false,
+          "feedback": "Umekaribia: sarufi ni sahihi, lakini rejista ni ya barua rasmi. Kwa rafiki inasikika kama mwanasheria."
+        },
+        {
+          "id": "c",
+          "label": "*Kindly be informed that I am free.*",
+          "correct": false,
+          "feedback": "Umekaribia: Afrika Mashariki inafaa katika barua ya ofisini, lakini kwa rafiki wa Australia inasikika rasmi mno."
+        }
+      ]
+    },
+    {
+      "id": "ki-mtindo-na-rejista-get-back",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Andika kwa Kiingereza cha mazungumzo sentensi hii rasmi: **I shall revert to you at the earliest.** Anza kwa *I'll get…*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Kitenzi ambatani *get back to* kina maana ya “kukujibu baadaye”.",
+        "Malizia kwa neno moja linalomaanisha “karibuni, mapema”."
+      ],
+      "solution": "**I'll get back to you soon.** Inakubalika pia *I'll get back to you shortly* na *I'll get back to you as soon as I can*. *Revert* kwa maana ya “kujibu” ni ya kawaida katika Kiingereza cha kibiashara cha Afrika Mashariki na India; mahali pengine watu husema *get back to you* au *reply*.",
+      "answers": [
+        "I'll get back to you soon",
+        "I will get back to you soon",
+        "I'll get back to you shortly",
+        "I'll get back to you as soon as I can",
+        "I'll get back to you as soon as possible",
+        "I'll get back to you ASAP",
+        "I'll get back to you later",
+        "I'll get back to you"
+      ],
+      "feedback": [
+        {
+          "match": "I'll get back you soon",
+          "message": "Umekaribia sana: kitenzi ni *get back to (someone)*: *I'll get back to you soon*."
+        },
+        {
+          "match": "I'll revert back to you soon",
+          "message": "Bado: *revert* bado ni rasmi, na *back* inarudia maana ya *re-*. Jaribu *I'll get back to you soon*."
+        }
+      ]
+    },
+    {
+      "id": "ki-mtindo-na-rejista-wageni",
+      "type": "choice",
+      "prompt": "Unafungua hotuba fupi katika mkutano wa kimataifa mjini Arusha, wenye wageni kutoka nchi nyingi. Ni ufunguzi upi unaeleweka na kukubalika zaidi kimataifa?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Tafsiri ya neno kwa neno ya “Waheshimiwa” na “Ndugu wananchi” haifanyi kazi vizuri.",
+        "Tafuta misemo ya kawaida ya Kiingereza kwa wageni wa heshima."
+      ],
+      "solution": "**Distinguished guests, ladies and gentlemen, good morning.** Huu ndio ufunguzi wa kawaida wa hotuba rasmi ya kimataifa. *Honourables* si neno la kawaida la kuwaita watu (ingawa wabunge huitwa *the Honourable…*), na *Dear citizens* inafaa tu kiongozi anapolihutubia taifa lake.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Distinguished guests, ladies and gentlemen, good morning.*",
+          "correct": true,
+          "feedback": "Sahihi! Rasmi, ya heshima na inayoeleweka kila mahali."
+        },
+        {
+          "id": "b",
+          "label": "*Honourables, dear citizens, good morning.*",
+          "correct": false,
+          "feedback": "Umekaribia: hii ni tafsiri ya neno kwa neno ya “Waheshimiwa, ndugu wananchi”. Kwa wageni wa kimataifa, *Distinguished guests, ladies and gentlemen* ni ya kawaida zaidi."
+        },
+        {
+          "id": "c",
+          "label": "*Hey guys, good morning!*",
+          "correct": false,
+          "feedback": "Bado: *Hey guys* ni ya kirafiki mno kwa mkutano rasmi wa kimataifa."
+        }
+      ]
+    },
+    {
+      "id": "ki-mtindo-na-rejista-postpone",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Badilisha kitenzi ambatani *put off* kwa kitenzi kimoja rasmi: **The meeting has been ______ until next week.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Kiswahili: “kimeahirishwa”.",
+        "Neno linaanza kwa *post-* na liko katika umbo la *past participle*."
+      ],
+      "solution": "**postponed**: *The meeting has been postponed until next week.* *Put off* na *postpone* zina maana moja (kuahirisha); ya kwanza ni ya mazungumzo, ya pili ni rasmi.",
+      "answers": [
+        "postponed",
+        "deferred",
+        "The meeting has been postponed until next week",
+        "The meeting has been deferred until next week"
+      ],
+      "feedback": [
+        {
+          "match": "postpone",
+          "message": "Umekaribia sana: baada ya *has been* tunahitaji *past participle*: *postponed*."
+        },
+        {
+          "match": "posponed",
+          "message": "Umekaribia sana: *postponed* ina *t* baada ya *pos-*."
+        },
+        {
+          "match": "cancelled",
+          "message": "Bado: *cancelled* ni “kimefutwa”. Kuahirisha ni *postponed*."
+        }
+      ]
+    }
+  ]
+}
