@@ -6,9 +6,10 @@
  */
 import { describe, expect, it } from "vitest";
 import { checkAchievements, evaluate, factsOf, type AchievementCatalogue } from "@lumenary/core/achievements/engine";
-import { CORE_MESSAGES, LOCALES, makeT } from "@lumenary/core/i18n";
+import { CORE_MESSAGES, makeT } from "@lumenary/core/i18n";
 import { emptyProgress, withAttempt, type ProgressStore } from "@lumenary/core/progress";
 import { ACHIEVEMENTS, CATALOGUE_URL, LEVELS } from "@/lib/achievements";
+import { LINGUA_LOCALES } from "@/lib/locales";
 import { courses, i18n } from "@/lib/site";
 import { GET } from "@/app/achievements.json/route";
 import sitemap from "@/app/sitemap";
@@ -32,6 +33,14 @@ const SHIPPED = [
   "course-explored",
   "course-complete",
   "courses-2",
+  "first-word",
+  "words-50",
+  "words-250",
+  "words-1000",
+  "words-read-100",
+  "vocab-level",
+  "vocab-course",
+  "vocab-courses-2",
 ];
 
 const at = "2026-12-01T10:00:00.000Z";
@@ -41,13 +50,16 @@ describe("the achievements", () => {
     expect(ACHIEVEMENTS.map((a) => a.id)).toEqual(SHIPPED);
     expect(checkAchievements(ACHIEVEMENTS)).toEqual([]);
   });
-  it("are listed under groups the core names", () => {
+  it("are listed under groups the core names, and Lingua's own words", () => {
     const t = makeT(CORE_MESSAGES);
-    for (const g of new Set(ACHIEVEMENTS.map((a) => a.group))) expect(t(`achievements.groups.${g}`), g).not.toBe(`achievements.groups.${g}`);
+    const own = new Set(["words"]);
+    for (const g of new Set(ACHIEVEMENTS.map((a) => a.group))) if (!own.has(g)) expect(t(`achievements.groups.${g}`), g).not.toBe(`achievements.groups.${g}`);
+    expect(t("achievements.groups.words")).toBe("achievements.groups.words");
   });
-  for (const locale of LOCALES)
-    it(`have a title and a description in ${locale}`, async () => {
+  for (const locale of LINGUA_LOCALES)
+    it(`have a title, a description and a group heading in ${locale}`, async () => {
       const t = makeT(await i18n.getMessages(locale));
+      for (const g of new Set(ACHIEVEMENTS.map((a) => a.group))) expect(t(`achievements.groups.${g}`), `${locale}: ${g}`).not.toBe(`achievements.groups.${g}`);
       for (const { id } of ACHIEVEMENTS)
         for (const kind of ["titles", "descriptions"]) {
           const key = `achievements.${kind}.${id}`;
@@ -100,17 +112,22 @@ describe("what achievements say", () => {
     /\bdon[’']t lose\b/i,
     /\bdaily\b/i,
     /\bevery day\b/i,
+    /\bin a row\b/i,
+    /\bconsecutive/i,
+    /\bfast/i,
+    /\bquick/i,
+    /\btimer/i,
   ];
-  const strings = async (locale: (typeof LOCALES)[number]) => {
+  const strings = async (locale: (typeof LINGUA_LOCALES)[number]) => {
     const t = makeT(await i18n.getMessages(locale));
-    const own = ACHIEVEMENTS.flatMap(({ id }) => [t(`achievements.titles.${id}`), t(`achievements.descriptions.${id}`)]);
+    const own = [...ACHIEVEMENTS.flatMap(({ id }) => [t(`achievements.titles.${id}`), t(`achievements.descriptions.${id}`)]), t("achievements.groups.words")];
     const shared = ["title", "lead", "off", "count", "unlocked", "unlockedOn", "locked", "progress", "notice.one", "notice.many", "notice.more", "notice.see", "notice.dismiss"].map((k) => t(`achievements.${k}`));
     return [...own, ...shared];
   };
   it("is never commercial or competitive (English)", async () => {
     for (const s of await strings("en")) for (const word of DENY) expect(s, String(word)).not.toMatch(word);
   });
-  for (const locale of LOCALES)
+  for (const locale of LINGUA_LOCALES)
     it(`names no product, price or brand in ${locale}`, async () => {
       for (const s of await strings(locale)) expect(s).not.toMatch(/[$€£₹¥]|Gideon|Prep|Tasks|Peace Cat|Keep\b|Lumenary/);
     });

@@ -12,7 +12,7 @@ import { courseIds, courseVocab as extracted, readCourse, stringify, tablesOf, v
 import { bracketed, looseForms } from "../scripts/vocab-answers.mjs";
 import { courses } from "@/lib/site";
 import { MIN_ROUND, courseVocab, levelFile } from "@/lib/vocab";
-import { VOCAB_PREFIX, meaningKey, pickRound, readChoices, requeue, seeded, vocabKey, withVocabAttempt, writeAnswers, type LevelWord } from "@/lib/vocab-round";
+import { VOCAB_PREFIX, meaningKey, parseVocabKey, pickRound, readChoices, readKey, requeue, seeded, vocabKey, withVocabAttempt, writeAnswers, type LevelWord } from "@/lib/vocab-round";
 import { generateStaticParams as vocabularyPages } from "@/app/[locale]/[course]/vocabulary/page";
 import { GET, generateStaticParams as wordFiles } from "@/app/vocabulary/[course]/[file]/route";
 import { ROOT, dirs, exists, json } from "./helpers";
@@ -229,6 +229,21 @@ describe("the learner's word records", () => {
     r = withVocabAttempt(r, "vocab:spanish/hola", true, "3");
     expect(r["vocab:spanish/hola"]).toEqual({ right: 2, tries: 3, missed: false, updatedAt: "3" });
   });
+  it("remember the levels a word was answered right in, and only right answers", () => {
+    let r = withVocabAttempt(undefined, "vocab:spanish/hola", false, "1", "a1");
+    expect(r["vocab:spanish/hola"]!.in).toBeUndefined();
+    r = withVocabAttempt(r, "vocab:spanish/hola", true, "2", "a1");
+    r = withVocabAttempt(r, "vocab:spanish/hola", true, "3", "b1");
+    r = withVocabAttempt(r, "vocab:spanish/hola", true, "4", "a1");
+    expect(r["vocab:spanish/hola"]!.in).toEqual(["a1", "b1"]);
+  });
+  it("keep Read apart from Write, in the same map, under keys of their own", () => {
+    expect(readKey("spanish", "hola")).toBe("vocab-read:spanish/hola");
+    expect(readKey("spanish", "hola").startsWith(VOCAB_PREFIX)).toBe(false);
+    expect(parseVocabKey(vocabKey("ingles", "and/or"))).toEqual({ mode: "write", course: "ingles", word: "and/or" });
+    expect(parseVocabKey(readKey("spanish", "hola"))).toEqual({ mode: "read", course: "spanish", word: "hola" });
+    expect(parseVocabKey("greet")).toBeNull();
+  });
 
   describe("in the browser's progress store", () => {
     const storage = new Map<string, string>();
@@ -240,14 +255,16 @@ describe("the learner's word records", () => {
       });
     });
     it("are kept only with progress switched on, under `vocab`, never among the exercises", async () => {
-      const { recordWrite, loadVocab } = await import("@/lib/vocab-progress");
-      recordWrite(vocabKey("spanish", "hola"), true);
+      const { recordWord, loadVocab } = await import("@/lib/vocab-progress");
+      recordWord(vocabKey("spanish", "hola"), true, "a1");
       expect(storage.size).toBe(0);
       storage.set("lumenary:progress:enabled", "1");
-      recordWrite(vocabKey("spanish", "hola"), true);
+      recordWord(vocabKey("spanish", "hola"), true, "a1");
+      recordWord(readKey("spanish", "hola"), false, "a1");
       const saved = JSON.parse(storage.get("lumenary:progress:v1")!);
       expect(saved.exercises).toEqual({});
-      expect(saved.vocab[vocabKey("spanish", "hola")]).toMatchObject({ right: 1, tries: 1 });
+      expect(saved.vocab[vocabKey("spanish", "hola")]).toMatchObject({ right: 1, tries: 1, in: ["a1"] });
+      expect(saved.vocab[readKey("spanish", "hola")]).toMatchObject({ right: 0, tries: 1, missed: true });
       expect(loadVocab()[vocabKey("spanish", "hola")]!.right).toBe(1);
     });
   });
