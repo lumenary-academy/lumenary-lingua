@@ -1,0 +1,340 @@
+{
+  "lesson": "translation-pitfalls",
+  "exercises": [
+    {
+      "id": "hn-trans-two-sisters",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Translate into Hindi: **I have two sisters.** Type it in Devanagari.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Relatives are not things you hold in your hand: which construction goes with family?",
+        "The possessive agrees with बहनें, which is feminine plural."
+      ],
+      "answers": [
+        "मेरी दो बहनें हैं"
+      ],
+      "feedback": [
+        { "match": "मेरे पास दो बहनें हैं", "message": "Almost: मेरे पास is for things you hold or own. Family takes the possessive, agreeing with बहनें: मेरी." },
+        { "match": "मुझे दो बहनें हैं", "message": "Not yet: मुझे … है is for illnesses and feelings (मुझे ज़ुकाम है). Family takes the possessive: मेरी." }
+      ],
+      "solution": "**मेरी दो बहनें हैं।** English *have* splits three ways in Hindi: things you hold take के पास (मेरे पास एक साइकिल है), family, body and qualities take का/की/के (मेरी दो बहनें हैं), illnesses and feelings take को (मुझे ज़ुकाम है)."
+    },
+    {
+      "id": "hn-trans-its-raining",
+      "type": "choice",
+      "prompt": "How do you say **It's raining** in Hindi?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Hindi has no empty *it* for the weather.",
+        "In Hindi, the rain itself \"is happening\"."
+      ],
+      "options": [
+        { "id": "a", "label": "बारिश हो रही है।", "correct": true, "feedback": "Yes: the rain is the subject, and होना says it is happening. No *it* is needed." },
+        { "id": "b", "label": "यह बारिश कर रहा है।", "correct": false, "feedback": "Not yet: this translates *it* and *do*, which Hindi doesn't need. Rain doesn't \"do\" rain; it happens: बारिश हो रही है." },
+        { "id": "c", "label": "वह बारिश है।", "correct": false, "feedback": "Not yet: that says \"that is rain\", pointing at something." },
+        { "id": "d", "label": "यह बरस रहा है।", "correct": false, "feedback": "Almost: बरसना does mean \"to rain\", but its subject is the rain or the clouds (बादल बरस रहे हैं), never an empty यह. The everyday phrase is बारिश हो रही है." }
+      ],
+      "solution": "**बारिश हो रही है।** Weather, time and situations have no dummy subject in Hindi: ठंड है (it's cold), देर हो गई (it's late), लगता है कि … (it seems that …)."
+    },
+    {
+      "id": "hn-trans-a-question",
+      "type": "choice",
+      "prompt": "In a meeting you want to say **I have a question.** Which is the most natural Hindi?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A question is not an object you hold, nor an illness.",
+        "Treat it like something that belongs to you, as with family or an appointment."
+      ],
+      "options": [
+        { "id": "a", "label": "मेरा एक सवाल है।", "correct": true, "feedback": "Yes: the question is \"mine\". You could also say मुझे कुछ पूछना है।" },
+        { "id": "b", "label": "मेरे पास एक सवाल है।", "correct": false, "feedback": "Almost: you will hear it, but it is English *have* translated word for word. मेरे पास is for things you hold." },
+        { "id": "c", "label": "मुझे एक सवाल है।", "correct": false, "feedback": "Not yet: मुझे … है is for illnesses and feelings (मुझे बुख़ार है), not for a question." },
+        { "id": "d", "label": "मैंने एक सवाल है।", "correct": false, "feedback": "Not yet: ने goes with a transitive verb in the perfective, and there is none here." }
+      ],
+      "solution": "**मेरा एक सवाल है।** Ask what is had: a thing (के पास), family or something that belongs to you (का), an illness or feeling (को). मुझे कुछ पूछना है (I need to ask something) is just as natural."
+    },
+    {
+      "id": "hn-trans-cancelled",
+      "type": "choice",
+      "prompt": "You message your colleagues: **The meeting has been cancelled.** Which is the most natural Hindi for a message?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Hindi often turns an English passive into an intransitive verb.",
+        "रद्द करना is \"to cancel\"; रद्द होना is \"to be or get cancelled\"."
+      ],
+      "options": [
+        { "id": "a", "label": "मीटिंग रद्द हो गई है।", "correct": true, "feedback": "Yes: the intransitive रद्द होना is how Hindi naturally says it in conversation and messages." },
+        { "id": "b", "label": "मीटिंग रद्द कर दी गई है।", "correct": false, "feedback": "Almost: correct Hindi, and right on an official notice. In a message to colleagues the intransitive रद्द हो गई है is more natural." },
+        { "id": "c", "label": "मीटिंग प्रबंधन द्वारा रद्द की गई है।", "correct": false, "feedback": "Almost: grammatical, but द्वारा and the passive make it notice-Hindi. In a message, say मीटिंग रद्द हो गई है, or name the doer with ने." },
+        { "id": "d", "label": "मीटिंग ने रद्द किया है।", "correct": false, "feedback": "Not yet: ने marks the doer, so this says the meeting did the cancelling." }
+      ],
+      "solution": "**मीटिंग रद्द हो गई है।** English loves the passive; Hindi prefers the active (मैनेजर ने मीटिंग रद्द कर दी) or an intransitive verb (रद्द हो गई). Keep किया गया and द्वारा for notices and news."
+    },
+    {
+      "id": "hn-trans-delhi",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Translate into Hindi, using the progressive for a near plan: **I'm going to Delhi tomorrow.** Type it in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The progressive is जा रहा हूँ or जा रही हूँ.",
+        "Does a destination after जाना need a postposition in Hindi?"
+      ],
+      "answers": [
+        "मैं कल दिल्ली जा रहा हूँ",
+        "मैं कल दिल्ली जा रहा हूं",
+        "मैं कल दिल्ली जा रही हूँ",
+        "मैं कल दिल्ली जा रही हूं",
+        "कल मैं दिल्ली जा रहा हूँ",
+        "कल मैं दिल्ली जा रहा हूं",
+        "कल मैं दिल्ली जा रही हूँ",
+        "कल मैं दिल्ली जा रही हूं",
+        "कल दिल्ली जा रहा हूँ",
+        "कल दिल्ली जा रहा हूं",
+        "कल दिल्ली जा रही हूँ",
+        "कल दिल्ली जा रही हूं",
+        "मैं दिल्ली कल जा रहा हूँ",
+        "मैं दिल्ली कल जा रहा हूं",
+        "मैं दिल्ली कल जा रही हूँ",
+        "मैं दिल्ली कल जा रही हूं"
+      ],
+      "feedback": [
+        { "match": "मैं कल दिल्ली में जा रहा हूँ", "message": "Not yet: में means \"in, inside\". A destination after जाना takes no postposition: दिल्ली जा रहा हूँ." },
+        { "match": "मैं कल दिल्ली में जा रहा हूं", "message": "Not yet: में means \"in, inside\". A destination after जाना takes no postposition: दिल्ली जा रहा हूँ." },
+        { "match": "मैं कल दिल्ली में जा रही हूँ", "message": "Not yet: में means \"in, inside\". A destination after जाना takes no postposition: दिल्ली जा रही हूँ." },
+        { "match": "मैं कल दिल्ली में जा रही हूं", "message": "Not yet: में means \"in, inside\". A destination after जाना takes no postposition: दिल्ली जा रही हूँ." },
+        { "match": "मैं कल दिल्ली को जा रहा हूँ", "message": "Almost: दिल्ली को is old-fashioned or regional. Standard Hindi uses no postposition: दिल्ली जा रहा हूँ." },
+        { "match": "मैं कल दिल्ली को जा रहा हूं", "message": "Almost: दिल्ली को is old-fashioned or regional. Standard Hindi uses no postposition: दिल्ली जा रहा हूँ." },
+        { "match": "मैं कल दिल्ली को जा रही हूँ", "message": "Almost: दिल्ली को is old-fashioned or regional. Standard Hindi uses no postposition: दिल्ली जा रही हूँ." },
+        { "match": "मैं कल दिल्ली को जा रही हूं", "message": "Almost: दिल्ली को is old-fashioned or regional. Standard Hindi uses no postposition: दिल्ली जा रही हूँ." }
+      ],
+      "solution": "**मैं कल दिल्ली जा रहा हूँ।** / **मैं कल दिल्ली जा रही हूँ।** The place you go to stands bare after जाना and आना: घर आओ, बाज़ार गई, स्कूल पहुँचे. To a person, use के पास or के यहाँ: डॉक्टर के पास, मौसी के यहाँ."
+    },
+    {
+      "id": "hn-trans-uski-behan",
+      "type": "choice",
+      "prompt": "What does *रीना ने उसकी बहन को फ़ोन किया।* mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ने marks Rina as the one who rang.",
+        "Which word would Hindi use if the sister were Rina's own?"
+      ],
+      "options": [
+        { "id": "a", "label": "Rina rang someone else's sister.", "correct": true, "feedback": "Yes: उसकी points to another person. Rina's own sister would be अपनी बहन." },
+        { "id": "b", "label": "Rina rang her own sister.", "correct": false, "feedback": "Not yet: for the subject's own sister Hindi says अपनी बहन. उसकी means someone else's." },
+        { "id": "c", "label": "Rina's sister rang her.", "correct": false, "feedback": "Not yet: ने marks Rina as the one who did the ringing, and को marks the person rung." },
+        { "id": "d", "label": "Rina was rung by her sister.", "correct": false, "feedback": "Not yet: ने is not a passive. Rina is the one who rang." }
+      ],
+      "solution": "**Rina rang someone else's sister.** अपना points back to the subject; उसका points elsewhere. English *her sister* covers both, so a translator adds *own*, or a name, only where a reader might be confused."
+    },
+    {
+      "id": "hn-trans-own-book",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Translate into Hindi, with the perfective of लेना: **Ram took his own book.** Type it in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "लेना is transitive, so the perfective needs ने and agrees with the object.",
+        "For the subject's own thing, Hindi uses a special possessive."
+      ],
+      "answers": [
+        "राम ने अपनी किताब ली",
+        "राम ने अपनी किताब ले ली"
+      ],
+      "feedback": [
+        { "match": "राम ने उसकी किताब ली", "message": "Not yet: उसकी would be someone else's book. For the subject's own, use अपना, agreeing with किताब: अपनी." },
+        { "match": "राम ने उसकी किताब ले ली", "message": "Not yet: उसकी would be someone else's book. For the subject's own, use अपना, agreeing with किताब: अपनी." },
+        { "match": "राम अपनी किताब ली", "message": "Almost: लेना is transitive, so its perfective needs ने: राम ने …" },
+        { "match": "राम ने अपनी किताब लिया", "message": "Almost: with ने the verb agrees with the object, किताब, which is feminine: ली." }
+      ],
+      "solution": "**राम ने अपनी किताब ली।** (or ले ली). अपनी refers back to राम and agrees with किताब; ली agrees with किताब too, because of ने. With उसकी the book would belong to someone else."
+    },
+    {
+      "id": "hn-trans-cousin",
+      "type": "choice",
+      "prompt": "*वह मेरा ममेरा भाई है।* How would you translate this for a reader in London?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ममेरा comes from मामा, the mother's brother.",
+        "International English has one word for all cousins and adds the side only when it matters."
+      ],
+      "options": [
+        { "id": "a", "label": "He is my cousin on my mother's side.", "correct": true, "feedback": "Yes: ममेरा भाई is the son of your mother's brother, a cousin on your mother's side." },
+        { "id": "b", "label": "He is my brother.", "correct": false, "feedback": "Not yet: भाई here is a cousin, and ममेरा names the side: your mother's brother's son." },
+        { "id": "c", "label": "He is my cousin brother.", "correct": false, "feedback": "Almost: that is how Indian English says it, and it is right in India. For a reader in London, *cousin*, with the side if it matters." },
+        { "id": "d", "label": "He is my mother's brother.", "correct": false, "feedback": "Not yet: the mother's brother is मामा. ममेरा भाई is his son." }
+      ],
+      "solution": "**He is my cousin on my mother's side** (or simply *my cousin*). Hindi names each side: चचेरा, ममेरा, फुफेरा, मौसेरा भाई or बहन. Translating *my cousin* into Hindi, you must find out which one."
+    },
+    {
+      "id": "hn-trans-water-please",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Make a polite spoken request **without कृपया**, using थोड़ा and the polite imperative of देना: **Please give me some water.** Type it in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In speech, the polite verb form carries the *please*.",
+        "The polite imperative of देना is दीजिए; दे दीजिए and दीजिएगा are softer still."
+      ],
+      "answers": [
+        "मुझे थोड़ा पानी दीजिए",
+        "मुझे थोड़ा पानी दीजिये",
+        "थोड़ा पानी दीजिए",
+        "थोड़ा पानी दीजिये",
+        "मुझे थोड़ा पानी दे दीजिए",
+        "मुझे थोड़ा पानी दे दीजिये",
+        "थोड़ा पानी दे दीजिए",
+        "थोड़ा पानी दे दीजिये",
+        "मुझे थोड़ा पानी दीजिएगा",
+        "मुझे थोड़ा पानी दीजियेगा",
+        "थोड़ा पानी दीजिएगा",
+        "थोड़ा पानी दीजियेगा",
+        "मुझे थोड़ा-सा पानी दीजिए",
+        "मुझे थोड़ा-सा पानी दीजिये",
+        "थोड़ा-सा पानी दीजिए",
+        "थोड़ा-सा पानी दीजिये",
+        "मुझे थोड़ा-सा पानी दे दीजिए",
+        "मुझे थोड़ा-सा पानी दे दीजिये",
+        "थोड़ा-सा पानी दे दीजिए",
+        "थोड़ा-सा पानी दे दीजिये",
+        "मुझे थोड़ा सा पानी दीजिए",
+        "मुझे थोड़ा सा पानी दीजिये",
+        "थोड़ा सा पानी दीजिए",
+        "थोड़ा सा पानी दीजिये",
+        "मुझे थोड़ा सा पानी दे दीजिए",
+        "मुझे थोड़ा सा पानी दे दीजिये",
+        "थोड़ा सा पानी दे दीजिए",
+        "थोड़ा सा पानी दे दीजिये"
+      ],
+      "feedback": [
+        { "match": "कृपया मुझे थोड़ा पानी दीजिए", "message": "Almost: correct written Hindi, but the task is a spoken request without कृपया: the polite दीजिए already says *please*." },
+        { "match": "कृपया मुझे थोड़ा पानी दीजिये", "message": "Almost: correct written Hindi, but the task is a spoken request without कृपया: the polite दीजिए already says *please*." },
+        { "match": "कृपया थोड़ा पानी दीजिए", "message": "Almost: correct written Hindi, but the task is a spoken request without कृपया: the polite दीजिए already says *please*." },
+        { "match": "कृपया थोड़ा पानी दीजिये", "message": "Almost: correct written Hindi, but the task is a spoken request without कृपया: the polite दीजिए already says *please*." },
+        { "match": "मुझे थोड़ा पानी दो", "message": "Almost: दो is the familiar तुम form. To a waiter or a stranger, use दीजिए." },
+        { "match": "थोड़ा पानी दो", "message": "Almost: दो is the familiar तुम form. To a waiter or a stranger, use दीजिए." }
+      ],
+      "solution": "**मुझे थोड़ा पानी दीजिए।** (or दे दीजिए, दीजिएगा). कृपया belongs to writing and announcements; in speech the polite verb and softeners like ज़रा and थोड़ा do the work."
+    },
+    {
+      "id": "hn-trans-out-of-station",
+      "type": "choice",
+      "prompt": "A colleague in Delhi writes: *Sir is out of station till Monday.* You rewrite it for an overseas client. Which is best?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Out of station* is Indian English for being away from one's town.",
+        "Choose the wording an international reader will understand at once."
+      ],
+      "options": [
+        { "id": "a", "label": "He is away until Monday.", "correct": true, "feedback": "Yes: clear to any reader. *Out of town* would do too." },
+        { "id": "b", "label": "He is outside the station until Monday.", "correct": false, "feedback": "Not yet: this makes it sound as if he is standing outside a railway station." },
+        { "id": "c", "label": "He has gone to the station until Monday.", "correct": false, "feedback": "Not yet: *station* here has nothing to do with trains; it means his home town." },
+        { "id": "d", "label": "Sir is out of station till Monday.", "correct": false, "feedback": "Almost: in India this is normal and clear. An overseas reader may be puzzled, so choose the international wording." }
+      ],
+      "solution": "**He is away until Monday.** Indian English is a variety with its own norms (*prepone*, *out of station*, *do the needful*); a translator writing for readers elsewhere picks the international equivalent. Neither is wrong."
+    },
+    {
+      "id": "hn-trans-ek-kaam-karo",
+      "type": "choice",
+      "prompt": "*एक काम करो, कल आ जाओ।* What is the best English?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "एक काम करो introduces a suggestion.",
+        "Which English phrase introduces a suggestion?"
+      ],
+      "options": [
+        { "id": "a", "label": "Tell you what, come tomorrow.", "correct": true, "feedback": "Yes: एक काम करो introduces a plan or a suggestion, like *tell you what* or *here's what you do*." },
+        { "id": "b", "label": "Do one work, come tomorrow.", "correct": false, "feedback": "Not yet: that is a word-for-word calque. The phrase introduces a suggestion." },
+        { "id": "c", "label": "Do a job and come tomorrow.", "correct": false, "feedback": "Not yet: nobody is being asked to do a job; एक काम करो just introduces the suggestion." },
+        { "id": "d", "label": "Work once, then come tomorrow.", "correct": false, "feedback": "Not yet: this translates the words and loses the meaning." }
+      ],
+      "solution": "**Tell you what, come tomorrow.** Idioms are translated by function: एक काम करो introduces a suggestion, दिमाग़ मत खाओ is *stop pestering me*, क्या बात है! is *brilliant!*"
+    },
+    {
+      "id": "hn-trans-book-you-gave",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Translate with the जो clause first, using आप and दी थी: **The book you gave me is very good.** Type it in Devanagari.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Start with जो किताब …, and pick it up in the main clause with वह.",
+        "With ने the verb agrees with किताब, which is feminine."
+      ],
+      "answers": [
+        "जो किताब आपने मुझे दी थी, वह बहुत अच्छी है",
+        "जो किताब आपने मुझे दी थी वह बहुत अच्छी है",
+        "जो किताब आपने मुझे दी थी, वो बहुत अच्छी है",
+        "जो किताब आपने मुझे दी थी वो बहुत अच्छी है",
+        "आपने मुझे जो किताब दी थी, वह बहुत अच्छी है",
+        "आपने मुझे जो किताब दी थी वह बहुत अच्छी है",
+        "आपने मुझे जो किताब दी थी, वो बहुत अच्छी है",
+        "आपने मुझे जो किताब दी थी वो बहुत अच्छी है"
+      ],
+      "feedback": [
+        { "match": "वह किताब जो आपने मुझे दी थी, बहुत अच्छी है", "message": "Almost: that is the English order, heard but heavier. Start with the जो clause and pick it up with वह." },
+        { "match": "वह किताब जो आपने मुझे दी थी बहुत अच्छी है", "message": "Almost: that is the English order, heard but heavier. Start with the जो clause and pick it up with वह." },
+        { "match": "जो किताब आपने मुझे दिया था, वह बहुत अच्छी है", "message": "Almost: with ने the verb agrees with the object, किताब, which is feminine: दी थी." },
+        { "match": "जो किताब आपने मुझे दिया था वह बहुत अच्छी है", "message": "Almost: with ने the verb agrees with the object, किताब, which is feminine: दी थी." }
+      ],
+      "solution": "**जो किताब आपने मुझे दी थी, वह बहुत अच्छी है।** Hindi puts the relative clause first and picks it up with वह. A participle is shorter still: आपकी दी हुई किताब बहुत अच्छी है।"
+    },
+    {
+      "id": "hn-trans-five-years",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Translate with the progressive: **I have been living here for five years.** Type it in Devanagari.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The living is still going on, so Hindi uses the present, not the perfect.",
+        "\"For five years (until now)\" is पाँच साल से."
+      ],
+      "answers": [
+        "मैं यहाँ पाँच साल से रह रहा हूँ",
+        "मैं यहां पांच साल से रह रहा हूं",
+        "मैं यहाँ पाँच साल से रह रही हूँ",
+        "मैं यहां पांच साल से रह रही हूं",
+        "मैं पाँच साल से यहाँ रह रहा हूँ",
+        "मैं पांच साल से यहां रह रहा हूं",
+        "मैं पाँच साल से यहाँ रह रही हूँ",
+        "मैं पांच साल से यहां रह रही हूं",
+        "मैं यहाँ पाँच सालों से रह रहा हूँ",
+        "मैं यहां पांच सालों से रह रहा हूं",
+        "मैं यहाँ पाँच सालों से रह रही हूँ",
+        "मैं यहां पांच सालों से रह रही हूं",
+        "मैं पाँच सालों से यहाँ रह रहा हूँ",
+        "मैं पांच सालों से यहां रह रहा हूं",
+        "मैं पाँच सालों से यहाँ रह रही हूँ",
+        "मैं पांच सालों से यहां रह रही हूं"
+      ],
+      "feedback": [
+        { "match": "मैं यहाँ पाँच साल रहा हूँ", "message": "Not yet: the perfect says the five years are over. For something still going on, use the present with से: पाँच साल से रह रहा हूँ." },
+        { "match": "मैं यहां पांच साल रहा हूं", "message": "Not yet: the perfect says the five years are over. For something still going on, use the present with से: पाँच साल से रह रहा हूँ." },
+        { "match": "मैं यहाँ पाँच साल रही हूँ", "message": "Not yet: the perfect says the five years are over. For something still going on, use the present with से: पाँच साल से रह रही हूँ." },
+        { "match": "मैं यहां पांच साल रही हूं", "message": "Not yet: the perfect says the five years are over. For something still going on, use the present with से: पाँच साल से रह रही हूँ." },
+        { "match": "मैं यहाँ पाँच साल के लिए रह रहा हूँ", "message": "Not yet: के लिए means \"for a planned period\", so this says you are staying for five years. For \"up to now\", use से." },
+        { "match": "मैं यहां पांच साल के लिए रह रहा हूं", "message": "Not yet: के लिए means \"for a planned period\", so this says you are staying for five years. For \"up to now\", use से." },
+        { "match": "मैं यहाँ पाँच साल के लिये रह रहा हूँ", "message": "Not yet: के लिए means \"for a planned period\", so this says you are staying for five years. For \"up to now\", use से." },
+        { "match": "मैं यहां पांच साल के लिये रह रहा हूं", "message": "Not yet: के लिए means \"for a planned period\", so this says you are staying for five years. For \"up to now\", use से." },
+        { "match": "मैं यहाँ पाँच साल के लिए रह रही हूँ", "message": "Not yet: के लिए means \"for a planned period\", so this says you are staying for five years. For \"up to now\", use से." },
+        { "match": "मैं यहां पांच साल के लिए रह रही हूं", "message": "Not yet: के लिए means \"for a planned period\", so this says you are staying for five years. For \"up to now\", use से." },
+        { "match": "मैं यहाँ पाँच साल के लिये रह रही हूँ", "message": "Not yet: के लिए means \"for a planned period\", so this says you are staying for five years. For \"up to now\", use से." },
+        { "match": "मैं यहां पांच साल के लिये रह रही हूं", "message": "Not yet: के लिए means \"for a planned period\", so this says you are staying for five years. For \"up to now\", use से." }
+      ],
+      "solution": "**मैं यहाँ पाँच साल से रह रहा हूँ।** / **मैं यहाँ पाँच साल से रह रही हूँ।** English uses the perfect for a situation still going on; Hindi uses the present with से (the habitual रहता हूँ / रहती हूँ is also natural). मैं यहाँ पाँच साल रहा would mean the five years are over."
+    }
+  ]
+}
