@@ -194,6 +194,8 @@ export const NO_FILTER: CourseFilter = { learn: "", via: "" };
 export const COURSES_FILTER_ID = "courses-filter";
 /** The id of the courses page's matrix view, which the page shows after the list when the browser runs no JavaScript. */
 export const COURSES_MATRIX_ID = "courses-matrix";
+/** The id of the courses page's "All languages" view, which the page shows after the matrix when the browser runs no JavaScript. */
+export const COURSES_LANGUAGES_ID = "courses-languages";
 
 /** One entry of the courses page: a course (`course`, its path) or a planned pair with no course yet. */
 export interface PairEntry {
@@ -242,16 +244,20 @@ export function filterQuery(filter: CourseFilter): string {
 /** A translation's {placeholders} filled in the browser, which is handed the page's strings rather than the catalogues. */
 export const fill = (template: string, vars: Record<string, string | number>) => template.replace(/\{(\w+)\}/g, (m, key: string) => (key in vars ? String(vars[key]) : m));
 
-/** The courses page's two views: the list (the default) and the pairs matrix. */
-export type CoursesView = "list" | "matrix";
+/** The courses page's three views: the list (the default), the pairs matrix, and the world's most spoken languages. */
+export const COURSES_VIEWS = ["list", "matrix", "languages"] as const;
+export type CoursesView = (typeof COURSES_VIEWS)[number];
 
-/** The view an address asks for: `?view=matrix`, else the list. */
-export const viewFromQuery = (search: string): CoursesView => (new URLSearchParams(search).get("view") === "matrix" ? "matrix" : "list");
+/** The view an address asks for: `?view=matrix` or `?view=languages`, else the list. */
+export const viewFromQuery = (search: string): CoursesView => {
+  const asked = new URLSearchParams(search).get("view");
+  return COURSES_VIEWS.find((v) => v === asked) ?? "list";
+};
 
 /** The address's query for the filters and the view: "?learn=pt&via=es&view=matrix", "" for the unfiltered list. */
 export const coursesQuery = (filter: CourseFilter, view: CoursesView) => {
   const query = filterQuery(filter);
-  return view === "matrix" ? `${query ? `${query}&` : "?"}view=matrix` : query;
+  return view === "list" ? query : `${query ? `${query}&` : "?"}view=${view}`;
 };
 
 /** A course as a cell of the pairs matrix links it. */

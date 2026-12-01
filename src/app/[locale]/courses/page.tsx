@@ -7,9 +7,11 @@ import { DIVISIONS } from "@lumenary/core/brand";
 import { mdInline } from "@lumenary/core/markdown";
 import { PageHeader } from "@lumenary/core/ui";
 import { courses, href, i18n, matrixFor, matrixLabels, orderNote } from "@/lib/site";
-import { COURSES_FILTER_ID, COURSES_MATRIX_ID, learnGroups, pairLanguages } from "@/lib/picker";
+import { COURSES_FILTER_ID, COURSES_LANGUAGES_ID, COURSES_MATRIX_ID, learnGroups, pairLanguages } from "@/lib/picker";
+import { TOP_COUNT, worldLanguages } from "@/lib/languages";
 import { CoursesBrowser, type BrowserGroup } from "@/components/CoursesBrowser";
 import { OrderNote } from "@/components/OrderNote";
+import { AllLanguages } from "@/components/AllLanguages";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const t = await i18n.getT(await i18n.resolveLocale(params));
@@ -48,10 +50,11 @@ function CourseCard({ loaded: { course, path, slugs }, locale, t }: { loaded: Lo
 /**
  * /<locale>/courses/: every course, under the language it teaches, and the planned pairs that have no
  * course yet, with two filters, the language learned and the language it is taught in, and a switch
- * to the pairs matrix (src/components/CoursesBrowser.tsx; `?learn=pt&via=es&view=matrix` sets them).
+ * to the pairs matrix or to the world's 100 most spoken languages (src/components/CoursesBrowser.tsx;
+ * `?learn=pt&via=es&view=matrix` or `?view=languages` sets them).
  * The front page's picker leads to one course; this lists them all, for a reader who wants to browse,
- * for search engines, and for a browser without JavaScript, which shows the whole list and then the
- * matrix, without the filters. It reads the courses and src/lib/pairs.ts (through src/lib/picker.ts),
+ * for search engines, and for a browser without JavaScript, which shows the whole list, then the
+ * matrix, then all languages, without the filters. It reads the courses and src/lib/pairs.ts (through src/lib/picker.ts),
  * so a course that is added appears here, in the filters and in the matrix by itself.
  */
 export default async function CoursesPage({ params }: { params: Promise<{ locale: string }> }) {
@@ -77,7 +80,7 @@ export default async function CoursesPage({ params }: { params: Promise<{ locale
       <div className="container-page py-10 sm:py-14">
         {/* Without JavaScript the filters and the switch cannot work: the whole list, as it is built, and then the matrix. */}
         <noscript>
-          <style>{`#${COURSES_FILTER_ID}{display:none}#${COURSES_MATRIX_ID}{display:block !important;margin-top:2.5rem}`}</style>
+          <style>{`#${COURSES_FILTER_ID}{display:none}#${COURSES_MATRIX_ID},#${COURSES_LANGUAGES_ID}{display:block !important;margin-top:2.5rem}`}</style>
         </noscript>
         <CoursesBrowser
           groups={groups}
@@ -86,6 +89,22 @@ export default async function CoursesPage({ params }: { params: Promise<{ locale
           matrix={matrixFor(locale)}
           matrixLabels={matrixLabels(t)}
           note={<OrderNote {...orderNote(locale, t)} />}
+          languages={
+            <AllLanguages
+              languages={worldLanguages(courses.getCourses(), locale)}
+              link={(which, tag) => `${href(locale, "courses")}?${which}=${tag}`}
+              labels={{
+                title: t("lingua.languages.title", { n: TOP_COUNT }),
+                lead: t("lingua.languages.lead"),
+                language: t("lingua.languages.language"),
+                learn: t("lingua.languages.learn"),
+                via: t("lingua.languages.via"),
+                available: t("lingua.matrix.available"),
+                coming: t("lingua.matrix.coming"),
+                pending: t("lingua.languages.pending"),
+              }}
+            />
+          }
           labels={{
             title: t("lingua.filter.title"),
             learn: t("lingua.pairLearn"),
@@ -101,6 +120,7 @@ export default async function CoursesPage({ params }: { params: Promise<{ locale
             view: t("lingua.matrix.view"),
             list: t("lingua.matrix.list"),
             matrix: t("lingua.matrix.matrix"),
+            languages: t("lingua.languages.view"),
           }}
         />
         <p className="mt-8 text-sm text-muted">{t("lingua.planned")}</p>

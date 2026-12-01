@@ -63,7 +63,8 @@ describe("the speakers", () => {
   it("are read only to order lists: nothing on the site shows them", () => {
     const sources = fs.readdirSync(`${ROOT}/src`, { recursive: true, encoding: "utf8" }).filter((f) => /\.tsx?$/.test(f));
     const using = (re: RegExp) => sources.filter((f) => re.test(fs.readFileSync(`${ROOT}/src/${f}`, "utf8"))).sort();
-    expect(using(/speakers\.json/)).toEqual(["lib/speakers.ts"]);
+    // languages.ts reads the 100 for the "All languages" view, in their order, with their names; never their figures.
+    expect(using(/speakers\.json/)).toEqual(["lib/languages.ts", "lib/speakers.ts"]);
     // The picker orders the site's lists; pairs.ts orders the build queue (docs only, never shown).
     expect(using(/@\/lib\/speakers"/)).toEqual(["lib/pairs.ts", "lib/picker.ts"]);
   });

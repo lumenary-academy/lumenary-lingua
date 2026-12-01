@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useId, useState, type ReactNode } from "react";
-import { ChevronDown, Clock, Languages, List, RotateCcw, Table2 } from "lucide-react";
-import { COURSES_FILTER_ID, COURSES_MATRIX_ID, NO_FILTER, coursesQuery, fill, filterCount, filterFromQuery, matchesFilter, viewFromQuery, type CourseFilter, type CoursesView, type PairEntry, type PairsMatrixData } from "@/lib/picker";
+import { ChevronDown, Clock, Globe, Languages, List, RotateCcw, Table2 } from "lucide-react";
+import { COURSES_FILTER_ID, COURSES_LANGUAGES_ID, COURSES_MATRIX_ID, COURSES_VIEWS, NO_FILTER, coursesQuery, fill, filterCount, filterFromQuery, matchesFilter, viewFromQuery, type CourseFilter, type CoursesView, type PairEntry, type PairsMatrixData } from "@/lib/picker";
 import { PairsMatrix, type MatrixLabels } from "@/components/PairsMatrix";
 
 /** A language to learn on the courses page, with its courses (each card rendered by the page) and its planned pairs. */
@@ -17,10 +17,12 @@ export interface BrowserGroup {
 /**
  * The courses page's list, and its two filters: "Language you learn" and "Taught in", each "All
  * languages" or one language, every option with the number of courses it would show; and a switch
- * between the list (the default) and the pairs matrix (src/components/PairsMatrix.tsx), which keeps
- * the rows and columns the filters choose. The page renders every course and planned pair when the
- * site is built, the list and then the matrix, which is what a browser without JavaScript shows (the
- * page hides the filters and the switch then); here both follow the filters, which start from the
+ * between the list (the default), the pairs matrix (src/components/PairsMatrix.tsx), which keeps
+ * the rows and columns the filters choose, and "All languages", the world's 100 most spoken
+ * (src/components/AllLanguages.tsx, rendered by the page; the filters do not apply to it, so they are
+ * hidden there). The page renders every course and planned pair when the site is built, the list,
+ * the matrix and all languages, which is what a browser without JavaScript shows (the page hides the
+ * filters and the switch then); here both follow the filters, which start from the
  * address (`?learn=pt&via=es&view=matrix`) and write each choice back to it. The choices come from the
  * courses and the planned pairs (src/lib/picker.ts), so a new course needs no edit here.
  */
@@ -32,6 +34,7 @@ export function CoursesBrowser({
   labels,
   matrixLabels,
   note,
+  languages,
   initial = NO_FILTER,
   initialView = "list",
 }: {
@@ -57,10 +60,13 @@ export function CoursesBrowser({
     view: string;
     list: string;
     matrix: string;
+    languages: string;
   };
   matrixLabels: MatrixLabels;
   /** The line saying the languages are listed by number of speakers, and why (src/components/OrderNote.tsx): under the filters, over the list and the matrix. */
   note?: ReactNode;
+  /** The "All languages" view, as the page renders it. */
+  languages?: ReactNode;
   /** The filters and the view the page starts with, before the address is read: none, and the list. */
   initial?: CourseFilter;
   initialView?: CoursesView;
@@ -133,7 +139,7 @@ export function CoursesBrowser({
   return (
     <>
       <div id={COURSES_FILTER_ID} className="card mb-4 p-5 sm:p-6">
-        <form role="search" aria-label={labels.title} onSubmit={(e) => e.preventDefault()} className="flex flex-wrap items-end gap-4">
+        <form role="search" aria-label={labels.title} onSubmit={(e) => e.preventDefault()} hidden={view === "languages"} className="flex flex-wrap items-end gap-4">
           {menu("learn")}
           {menu("via")}
           <button type="button" onClick={() => choose(NO_FILTER)} className="btn btn-ghost">
@@ -142,14 +148,14 @@ export function CoursesBrowser({
           </button>
         </form>
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-          <p role="status" aria-live="polite" className="text-sm font-semibold text-ink-2">
+          <p role="status" aria-live="polite" className={`text-sm font-semibold text-ink-2${view === "languages" ? " invisible" : ""}`}>
             {fill(labels.count, { n: courses, total })}
             {coming > 0 && ` · ${fill(labels.planned, { n: coming })}`}
           </p>
-          <div role="group" aria-label={labels.view} className="inline-flex gap-1 rounded-full border border-line-2 p-1">
-            {(["list", "matrix"] as const).map((v) => (
+          <div role="group" aria-label={labels.view} className="inline-flex max-w-full flex-wrap gap-1 rounded-[1.375rem] border border-line-2 p-1">
+            {COURSES_VIEWS.map((v) => (
               <button key={v} type="button" aria-pressed={view === v} onClick={() => show(v)} className={`btn btn-sm ${view === v ? "btn-primary" : "text-ink-2 hover:bg-paper-2"}`}>
-                {v === "list" ? <List size={16} aria-hidden="true" /> : <Table2 size={16} aria-hidden="true" />}
+                {v === "list" ? <List size={16} aria-hidden="true" /> : v === "matrix" ? <Table2 size={16} aria-hidden="true" /> : <Globe size={16} aria-hidden="true" />}
                 {labels[v]}
               </button>
             ))}
@@ -157,7 +163,7 @@ export function CoursesBrowser({
         </div>
       </div>
       <div className="mb-10">{note}</div>
-      {shown.length === 0 && <p className="py-6 leading-relaxed text-ink-2">{labels.none}</p>}
+      {shown.length === 0 && view !== "languages" && <p className="py-6 leading-relaxed text-ink-2">{labels.none}</p>}
       <div hidden={view !== "list"}>
         {shown.map(({ learn, name, entries }) => {
           const open = entries.filter((e) => e.card);
@@ -198,6 +204,12 @@ export function CoursesBrowser({
         <h2 className="mb-6 text-2xl font-semibold text-ink sm:text-3xl">{matrixLabels.title}</h2>
         <PairsMatrix matrix={matrix} labels={matrixLabels} filter={filter} />
       </div>
+      {/* The same for the world's languages, after the matrix. */}
+      {languages && (
+        <div id={COURSES_LANGUAGES_ID} className={view === "languages" ? undefined : "hidden"}>
+          {languages}
+        </div>
+      )}
     </>
   );
 }
