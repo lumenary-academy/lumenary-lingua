@@ -1,0 +1,330 @@
+{
+  "lesson": "bei-and-topic-first",
+  "exercises": [
+    {
+      "id": "ce-bei-cake",
+      "type": "choice",
+      "prompt": "Which sentence means **My cake was eaten by my little brother**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Receiver + 被 + doer + verb + something more.",
+        "The cake comes first; the brother follows 被."
+      ],
+      "options": [
+        { "id": "a", "label": "我的蛋糕被弟弟吃了。", "correct": true, "feedback": "Yes: receiver + 被 + doer + verb + 了." },
+        { "id": "b", "label": "弟弟被我的蛋糕吃了。", "correct": false, "feedback": "Not yet: this says the cake ate your brother! The receiver comes before 被." },
+        { "id": "c", "label": "我的蛋糕被弟弟吃。", "correct": false, "feedback": "Almost: the verb can't end a 被 sentence alone. Add 了." },
+        { "id": "d", "label": "被弟弟我的蛋糕吃了。", "correct": false, "feedback": "Not yet: the receiver comes first, then 被 + doer." }
+      ],
+      "solution": "**我的蛋糕被弟弟吃了。** *Wǒ de dàngāo bèi dìdi chī le.* Compare the 把 version, 弟弟把我的蛋糕吃了 (my brother ate my cake): the same event, seen from the other side."
+    },
+    {
+      "id": "ce-bei-sold-out",
+      "type": "choice",
+      "prompt": "At the cinema, which is the most natural way to say **The tickets are sold out**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Tickets can't sell anything, so nobody will misunderstand.",
+        "Neutral events usually need no 被."
+      ],
+      "options": [
+        { "id": "a", "label": "票卖完了。", "correct": true, "feedback": "Yes: topic first, no marker. This is how people say it." },
+        { "id": "b", "label": "票被卖完了。", "correct": false, "feedback": "Not quite: grammatical, but 被 makes it sound as if something unwelcome was done to the tickets. Leave it out." },
+        { "id": "c", "label": "卖完了票。", "correct": false, "feedback": "Not yet: without a subject this sounds incomplete. Put the tickets first." }
+      ],
+      "solution": "**票卖完了。** *Piào màiwán le.* Neutral passives are usually expressed by putting the thing first, with no 被: 信写好了, 饭做好了, 问题解决了."
+    },
+    {
+      "id": "ce-bei-jiao-needs-doer",
+      "type": "choice",
+      "prompt": "Which sentence is **not** correct?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Colloquial 叫 and 让 work like 被, with one difference.",
+        "They must be followed by a doer."
+      ],
+      "options": [
+        { "id": "a", "label": "我的伞被吹坏了。", "correct": false, "feedback": "This one is fine: 被 can stand without a doer." },
+        { "id": "b", "label": "我的伞让风吹坏了。", "correct": false, "feedback": "This one is fine: 让 is followed by a doer, 风." },
+        { "id": "c", "label": "我的伞叫吹坏了。", "correct": true, "feedback": "Yes, this is the incorrect one: 叫 needs a doer after it." },
+        { "id": "d", "label": "我的伞被风吹坏了。", "correct": false, "feedback": "This one is fine: 被 + doer + verb + result." }
+      ],
+      "solution": "**我的伞叫吹坏了** is not correct. 叫 and 让 must be followed by a doer: 我的伞叫风吹坏了. 被 alone can drop the doer: 我的伞被吹坏了."
+    },
+    {
+      "id": "ce-bei-elected",
+      "type": "choice",
+      "prompt": "What does 她被选为班长 mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "选 = to choose, elect; 为 = as.",
+        "Not every 被 sentence is bad news."
+      ],
+      "options": [
+        { "id": "a", "label": "She chose the class representative.", "correct": false, "feedback": "Not yet: 被 shows that she is the one chosen." },
+        { "id": "b", "label": "She was elected class representative.", "correct": true, "feedback": "Yes: a welcome event with 被." },
+        { "id": "c", "label": "She lost her job as class representative.", "correct": false, "feedback": "Not yet: 选为 means \"choose as\", so she gained the role." }
+      ],
+      "solution": "**She was elected class representative.** Traditionally 被 marks unwelcome events, but it is now common for neutral and official ones: 被选为, 被评为 (be rated as), 被录取 (be admitted)."
+    },
+    {
+      "id": "ce-bei-topic-read",
+      "type": "choice",
+      "prompt": "What does 这本书我看过 mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "这本书 is the topic: what we are talking about.",
+        "The comment is 我看过, I have read (it)."
+      ],
+      "options": [
+        { "id": "a", "label": "This book has read me.", "correct": false, "feedback": "Not yet: the book is the topic, not the doer. 我 is the one who read." },
+        { "id": "b", "label": "I've read this book.", "correct": true, "feedback": "Yes: topic (this book), comment (I've read it)." },
+        { "id": "c", "label": "I want to read this book.", "correct": false, "feedback": "Not yet: 过 shows experience: \"have read\"." }
+      ],
+      "solution": "**I've read this book.** The object 这本书 is placed first as the topic. Chinese does this often, especially for something already being discussed or contrasted with something else."
+    },
+    {
+      "id": "ce-bei-negative",
+      "type": "choice",
+      "prompt": "Which sentence correctly says **I wasn't chosen**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "As with 把, the negative goes before the marker.",
+        "没 + 被 + verb + result."
+      ],
+      "options": [
+        { "id": "a", "label": "我被没选上。", "correct": false, "feedback": "Not yet: 没 goes before 被." },
+        { "id": "b", "label": "我没被选上。", "correct": true, "feedback": "Yes: 没 before 被." },
+        { "id": "c", "label": "我不被选上了。", "correct": false, "feedback": "Not yet: for something that didn't happen, use 没, and drop 了." }
+      ],
+      "solution": "**我没被选上。** *Wǒ méi bèi xuǎnshang.* Negatives and modal verbs come before 被, exactly as they come before 把."
+    },
+    {
+      "id": "ce-bei-english-spoken",
+      "type": "choice",
+      "prompt": "A sign in a shop window says *English spoken here*. Which Chinese is most natural?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Many English passives become active sentences in Chinese.",
+        "\"Here (we) speak English.\""
+      ],
+      "options": [
+        { "id": "a", "label": "英语在这里被说。", "correct": false, "feedback": "Not yet: this is a word-for-word copy of the English and doesn't sound like Chinese." },
+        { "id": "b", "label": "这里说英语。", "correct": true, "feedback": "Yes: \"here speak English\", no passive needed." },
+        { "id": "c", "label": "这里被说英语。", "correct": false, "feedback": "Not yet: 被 needs a receiver of the action, and the place isn't one." }
+      ],
+      "solution": "**这里说英语。** *Zhèlǐ shuō Yīngyǔ.* English often uses a passive when the doer is \"people in general\"; Chinese uses an active sentence with no subject, or 有人 (someone)."
+    },
+    {
+      "id": "ce-bei-umbrella",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Say: **My umbrella was wrecked by the wind.** (umbrella = 伞 *sǎn*; wind = 风 *fēng*; blow and break = 吹坏 *chuīhuài*). Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Receiver + 被 + doer + verb + result + 了.",
+        "我的伞 + 被风 + 吹坏了."
+      ],
+      "answers": [
+        "我的伞被风吹坏了",
+        "wǒ de sǎn bèi fēng chuīhuài le",
+        "wǒ de sǎn bèi fēng chuī huài le",
+        "wo3 de san3 bei4 feng1 chui1huai4 le",
+        "wo3 de san3 bei4 feng1 chui1 huai4 le",
+        "wo3 de5 san3 bei4 feng1 chui1huai4 le5",
+        "wo3 de5 san3 bei4 feng1 chui1 huai4 le5",
+        "我的伞叫风吹坏了",
+        "wǒ de sǎn jiào fēng chuīhuài le",
+        "wǒ de sǎn jiào fēng chuī huài le",
+        "wo3 de san3 jiao4 feng1 chui1huai4 le",
+        "wo3 de san3 jiao4 feng1 chui1 huai4 le",
+        "wo3 de5 san3 jiao4 feng1 chui1huai4 le5",
+        "wo3 de5 san3 jiao4 feng1 chui1 huai4 le5",
+        "我的伞让风吹坏了",
+        "wǒ de sǎn ràng fēng chuīhuài le",
+        "wǒ de sǎn ràng fēng chuī huài le",
+        "wo3 de san3 rang4 feng1 chui1huai4 le",
+        "wo3 de san3 rang4 feng1 chui1 huai4 le",
+        "wo3 de5 san3 rang4 feng1 chui1huai4 le5",
+        "wo3 de5 san3 rang4 feng1 chui1 huai4 le5",
+        "我的雨伞被风吹坏了",
+        "wǒ de yǔsǎn bèi fēng chuīhuài le",
+        "wǒ de yǔ sǎn bèi fēng chuī huài le",
+        "wo3 de yu3san3 bei4 feng1 chui1huai4 le",
+        "wo3 de yu3 san3 bei4 feng1 chui1 huai4 le",
+        "wo3 de5 yu3san3 bei4 feng1 chui1huai4 le5",
+        "wo3 de5 yu3 san3 bei4 feng1 chui1 huai4 le5"
+      ],
+      "feedback": [
+        { "match": "我的伞被风吹坏", "message": "Almost: end with 了 to show it has happened: 我的伞被风吹坏了." },
+        { "match": "风被我的伞吹坏了", "message": "Almost: the receiver (the umbrella) comes first, and the doer (the wind) after 被." }
+      ],
+      "solution": "**我的伞被风吹坏了。** *Wǒ de sǎn bèi fēng chuīhuài le.* An unwelcome event, so 被 fits well. Colloquially, 叫风 or 让风 can replace 被风."
+    },
+    {
+      "id": "ce-bei-letter-written",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Say, without 被: **The letter has been written.** (letter = 信 *xìn*). Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Put the letter first as the topic.",
+        "Write + done = 写好, then 了."
+      ],
+      "answers": [
+        "信写好了",
+        "xìn xiěhǎo le",
+        "xìn xiě hǎo le",
+        "xìnxiěhǎole",
+        "xin4 xie3hao3 le",
+        "xin4 xie3 hao3 le",
+        "xin4xie3hao3le",
+        "xin4 xie3hao3 le5",
+        "xin4 xie3 hao3 le5",
+        "xin4xie3hao3le5",
+        "信写完了",
+        "xìn xiěwán le",
+        "xìn xiě wán le",
+        "xìnxiěwánle",
+        "xin4 xie3wan2 le",
+        "xin4 xie3 wan2 le",
+        "xin4xie3wan2le",
+        "xin4 xie3wan2 le5",
+        "xin4 xie3 wan2 le5",
+        "xin4xie3wan2le5",
+        "那封信写好了",
+        "nà fēng xìn xiěhǎo le",
+        "nà fēng xìn xiě hǎo le",
+        "na4 feng1 xin4 xie3hao3 le",
+        "na4 feng1 xin4 xie3 hao3 le",
+        "na4 feng1 xin4 xie3hao3 le5",
+        "na4 feng1 xin4 xie3 hao3 le5",
+        "这封信写好了",
+        "zhè fēng xìn xiěhǎo le",
+        "zhè fēng xìn xiě hǎo le",
+        "zhe4 feng1 xin4 xie3hao3 le",
+        "zhe4 feng1 xin4 xie3 hao3 le",
+        "zhe4 feng1 xin4 xie3hao3 le5",
+        "zhe4 feng1 xin4 xie3 hao3 le5"
+      ],
+      "feedback": [
+        { "match": "信被写好了", "message": "That's understandable, but this exercise asks for the version without 被, which is more natural for a neutral event: 信写好了." }
+      ],
+      "solution": "**信写好了。** *Xìn xiěhǎo le.* A letter can't write anything, so nobody misunderstands, and Chinese needs no passive marker. 信写完了 (finished writing) is also fine."
+    },
+    {
+      "id": "ce-bei-beijing-twice",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Put Beijing first as the topic, and say: **I've been to Beijing twice.** Type characters or pinyin.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Topic: 北京. Comment: I have been (去过) twice (两次).",
+        "北京 + 我去过两次."
+      ],
+      "answers": [
+        "北京我去过两次",
+        "Běijīng wǒ qùguo liǎng cì",
+        "běi jīng wǒ qù guo liǎng cì",
+        "bei3jing1 wo3 qu4guo liang3 ci4",
+        "bei3 jing1 wo3 qu4 guo liang3 ci4",
+        "bei3jing1 wo3 qu4guo5 liang3 ci4",
+        "bei3 jing1 wo3 qu4 guo5 liang3 ci4",
+        "Běijīng wǒ qùguò liǎng cì",
+        "běi jīng wǒ qù guò liǎng cì",
+        "bei3jing1 wo3 qu4guo4 liang3 ci4",
+        "bei3 jing1 wo3 qu4 guo4 liang3 ci4",
+        "北京，我去过两次",
+        "北京,我去过两次",
+        "北京, 我去过两次",
+        "北京我去过两回",
+        "Běijīng wǒ qùguo liǎng huí",
+        "běi jīng wǒ qù guo liǎng huí",
+        "bei3jing1 wo3 qu4guo liang3 hui2",
+        "bei3 jing1 wo3 qu4 guo liang3 hui2",
+        "bei3jing1 wo3 qu4guo5 liang3 hui2",
+        "bei3 jing1 wo3 qu4 guo5 liang3 hui2"
+      ],
+      "feedback": [
+        { "match": "我去过北京两次", "message": "That's correct Chinese! This exercise asks you to put Beijing first as the topic: 北京我去过两次." },
+        { "match": "北京我去过二次", "message": "Almost: with a measure word like 次, use 两, not 二: 两次." }
+      ],
+      "solution": "**北京我去过两次。** *Běijīng wǒ qùguo liǎng cì.* With Beijing as the topic, you could go on to contrast it: 上海一次也没去过 (but I've never been to Shanghai)."
+    },
+    {
+      "id": "ce-bei-praised",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Say: **I was praised by the teacher.** (to praise = 表扬 *biǎoyáng*). Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A welcome event can take 被 too.",
+        "我 + 被老师 + 表扬了."
+      ],
+      "answers": [
+        "我被老师表扬了",
+        "wǒ bèi lǎoshī biǎoyáng le",
+        "wǒ bèi lǎo shī biǎo yáng le",
+        "wo3 bei4 lao3shi1 biao3yang2 le",
+        "wo3 bei4 lao3 shi1 biao3 yang2 le",
+        "wo3 bei4 lao3shi1 biao3yang2 le5",
+        "wo3 bei4 lao3 shi1 biao3 yang2 le5",
+        "老师表扬了我",
+        "lǎoshī biǎoyángle wǒ",
+        "lǎo shī biǎo yáng le wǒ",
+        "lǎoshībiǎoyánglewǒ",
+        "lao3shi1 biao3yang2le wo3",
+        "lao3 shi1 biao3 yang2 le wo3",
+        "lao3shi1biao3yang2lewo3",
+        "lao3shi1 biao3yang2le5 wo3",
+        "lao3 shi1 biao3 yang2 le5 wo3",
+        "lao3shi1biao3yang2le5wo3",
+        "老师表扬我了",
+        "lǎoshī biǎoyáng wǒ le",
+        "lǎo shī biǎo yáng wǒ le",
+        "lao3shi1 biao3yang2 wo3 le",
+        "lao3 shi1 biao3 yang2 wo3 le",
+        "lao3shi1 biao3yang2 wo3 le5",
+        "lao3 shi1 biao3 yang2 wo3 le5"
+      ],
+      "feedback": [
+        { "match": "我被老师表扬", "message": "Almost: add 了 at the end. A 被 sentence needs something after the verb." }
+      ],
+      "solution": "**我被老师表扬了。** *Wǒ bèi lǎoshī biǎoyáng le.* The active 老师表扬了我 (the teacher praised me) says the same thing."
+    },
+    {
+      "id": "ce-bei-elephant",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate into natural English: 大象鼻子很长。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Topic: elephants. Comment: (their) trunks are long.",
+        "English needs *have* or a possessive."
+      ],
+      "answers": [
+        "Elephants have long trunks",
+        "An elephant has a long trunk",
+        "Elephants' trunks are long",
+        "The elephant has a long trunk",
+        "An elephant's trunk is long",
+        "The elephant's trunk is long",
+        "Elephants have very long trunks",
+        "An elephant has a very long trunk"
+      ],
+      "solution": "**Elephants have long trunks.** Chinese lines up a topic (大象) and a comment that has its own subject (鼻子很长). English reshapes it with *have* or *'s*. 他个子很高 (he's tall) works the same way."
+    }
+  ]
+}

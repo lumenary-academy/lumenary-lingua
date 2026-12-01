@@ -1,0 +1,230 @@
+{
+  "lesson": "the-analects",
+  "exercises": [
+    {
+      "id": "ce-analects-who-wrote",
+      "type": "choice",
+      "prompt": "Who put the *Analects* together?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Many passages begin 子曰, \"the Master said\".",
+        "Someone else is reporting what the Master said."
+      ],
+      "options": [
+        { "id": "a", "label": "Confucius himself, late in life", "correct": false, "feedback": "Not yet: the book reports Confucius in the third person, \"the Master said\"." },
+        { "id": "b", "label": "His disciples and their followers, over several generations", "correct": true, "feedback": "Yes: it was compiled from remembered sayings after his death." },
+        { "id": "c", "label": "An emperor's scholars, a thousand years later", "correct": false, "feedback": "Not yet: the text existed long before; later scholars wrote commentaries on it." },
+        { "id": "d", "label": "Zhu Xi, in the Song dynasty", "correct": false, "feedback": "Not yet: Zhu Xi wrote the most influential commentary, not the text." }
+      ],
+      "solution": "**His disciples and their followers.** The *Analects* gathers sayings and conversations remembered by those around Confucius, edited over generations. Zhu Xi's later commentary became the official reading for the examinations."
+    },
+    {
+      "id": "ce-analects-books",
+      "type": "integer",
+      "prompt": "How many books (篇) make up the *Analects*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Each is named after its first words, such as 学而 and 为政.",
+        "It is a round number between ten and thirty."
+      ],
+      "answer": 20,
+      "solution": "**20.** Twenty short books, each named after its opening words (学而, 为政, 八佾 …), with some five hundred passages in all."
+    },
+    {
+      "id": "ce-analects-yue",
+      "type": "choice",
+      "prompt": "In 不亦说乎, how is 说 read, and what does it mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Is it not … ?\" What fits: speaking, or something pleasant?",
+        "The meaning was later written with 忄 (heart) instead of 讠 (speech)."
+      ],
+      "options": [
+        { "id": "a", "label": "*shuō*, to speak", "correct": false, "feedback": "Not yet: \"is it not speaking?\" makes little sense here." },
+        { "id": "b", "label": "*yuè*, pleased, glad", "correct": true, "feedback": "Yes: 说 here stands for what is now written 悦." },
+        { "id": "c", "label": "*shuì*, to persuade", "correct": false, "feedback": "A real classical reading, but not the meaning here." }
+      ],
+      "solution": "**yuè, \"glad\".** Classical texts often use one character for several related words. This 说 was later given its own character, 悦 (as in 喜悦, joy). 说 can also be read *shuì*, \"to persuade\" (游说)."
+    },
+    {
+      "id": "ce-analects-zhi",
+      "type": "choice",
+      "prompt": "In 学而时习之, what is 之?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "习 is a verb: practise. Practise what?",
+        "之 can be a pronoun object."
+      ],
+      "options": [
+        { "id": "a", "label": "A possessive, like 的", "correct": false, "feedback": "Not here: 之 is like 的 only between two nouns, and here it follows a verb." },
+        { "id": "b", "label": "A pronoun: it, what has been learned", "correct": true, "feedback": "Yes: 习之 = practise it." },
+        { "id": "c", "label": "A question particle", "correct": false, "feedback": "Not yet: the question particle at the end of the line is 乎." },
+        { "id": "d", "label": "\"To go\"", "correct": false, "feedback": "之 can mean \"to go\" in some classical texts, but not after 习 here." }
+      ],
+      "solution": "**A pronoun object.** 习之 is \"practise it\", that is, what one has learned. Between two nouns, 之 works like 的 (e.g. 君子之道, the way of the noble person)."
+    },
+    {
+      "id": "ce-analects-yi-le",
+      "type": "choice",
+      "prompt": "Which classical particle is closest to modern 了, marking a change or completion?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It often ends a sentence: 可以为师矣.",
+        "It sounds like the word for \"already\", 已, but is written differently."
+      ],
+      "options": [
+        { "id": "a", "label": "也 *yě*", "correct": false, "feedback": "Not yet: 也 closes a judgement, like 是……的." },
+        { "id": "b", "label": "矣 *yǐ*", "correct": true, "feedback": "Yes: 矣 marks a new situation, like sentence-final 了." },
+        { "id": "c", "label": "乎 *hū*", "correct": false, "feedback": "Not yet: 乎 marks questions and exclamations." },
+        { "id": "d", "label": "者 *zhě*", "correct": false, "feedback": "Not yet: 者 means \"the one who\"." }
+      ],
+      "solution": "**矣 *yǐ*.** Roughly modern 了: 可以为师矣, \"(such a person) can be a teacher\". 也 closes a statement of what something is, 乎 a question, and 者 means \"the one who …\"."
+    },
+    {
+      "id": "ce-analects-junzi",
+      "type": "choice",
+      "prompt": "How does the *Analects* mainly use 君子?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The word literally meant \"a ruler's son\".",
+        "Confucius gave it a new emphasis."
+      ],
+      "options": [
+        { "id": "a", "label": "A person of noble birth", "correct": false, "feedback": "That was the older sense. Confucius shifted it." },
+        { "id": "b", "label": "A person of cultivated moral character", "correct": true, "feedback": "Yes: nobility of character, not of birth." },
+        { "id": "c", "label": "A government official", "correct": false, "feedback": "Many 君子 served as officials, but the word is about character." },
+        { "id": "d", "label": "A wealthy merchant", "correct": false, "feedback": "Not yet: the book often contrasts the 君子's concern for rightness (义) with a concern for profit." }
+      ],
+      "solution": "**A person of cultivated character.** 君子 first meant a ruler's son; Confucius made it an ideal anyone could pursue through learning and conduct. Its opposite is the 小人, the petty person."
+    },
+    {
+      "id": "ce-analects-xia-wen",
+      "type": "choice",
+      "prompt": "A senior engineer asks a new intern how to use an app, and a colleague praises her: 她真是不耻下问。 What is he praising?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "耻: to be ashamed of. 下问: to ask downwards.",
+        "Think of who is asking whom."
+      ],
+      "options": [
+        { "id": "a", "label": "Her willingness to ask someone junior without embarrassment", "correct": true, "feedback": "Yes: 不耻下问, not ashamed to ask those of lower rank or less learning." },
+        { "id": "b", "label": "Her habit of never asking questions", "correct": false, "feedback": "Not yet: the idiom praises asking." },
+        { "id": "c", "label": "Her strictness with juniors", "correct": false, "feedback": "Not yet: it is about humility, not strictness." },
+        { "id": "d", "label": "Her shyness", "correct": false, "feedback": "Not yet: she is the opposite of shy here." }
+      ],
+      "solution": "**Her humility in asking a junior.** 不耻下问 (from 公冶长) praises someone who is not ashamed to learn from those below them. It is a compliment, used in educated speech and writing."
+    },
+    {
+      "id": "ce-analects-wengu",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Which four-character idiom from the *Analects* means **review the old and learn something new**? Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "温 here means \"to review\" (literally \"to warm up\").",
+        "温故 + 知新."
+      ],
+      "answers": [
+        "温故知新",
+        "wēn gù zhī xīn",
+        "wen1 gu4 zhi1 xin1",
+        "温故而知新",
+        "wēn gù ér zhī xīn",
+        "wen1 gu4 er2 zhi1 xin1"
+      ],
+      "solution": "**温故知新** *wēn gù zhī xīn*, from 为政 (where it reads 温故而知新). 故 is \"the old\", 新 \"the new\". It is a favourite with teachers before exams."
+    },
+    {
+      "id": "ce-analects-golden",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate into English: 己所不欲，勿施于人。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "己: oneself. 所不欲: what (one) does not want. 勿: do not. 施于人: impose on others.",
+        "It is a principle of reciprocity, phrased negatively."
+      ],
+      "answers": [
+        "What you do not want for yourself, do not impose on others",
+        "What you do not want for yourself, do not do to others",
+        "Do not do to others what you do not want done to yourself",
+        "Do not do to others what you would not want done to you",
+        "Don't do to others what you don't want done to you",
+        "Don't do to others what you wouldn't want done to you",
+        "Do not impose on others what you do not wish for yourself",
+        "Do not impose on others what you yourself do not desire",
+        "What you do not wish for yourself, do not do to others",
+        "What you don't want done to you, don't do to others",
+        "Do not do unto others what you would not have them do unto you"
+      ],
+      "solution": "**\"What you do not want for yourself, do not impose on others.\"** Many wordings are possible. Notice the negative form: it says what not to do."
+    },
+    {
+      "id": "ce-analects-yue-word",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Classical 曰 means \"to say\". Give its everyday modern equivalent, one character. Type the character or its pinyin.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "子曰 = 孔子说.",
+        "It has the speech radical 讠."
+      ],
+      "answers": [
+        "说",
+        "shuō",
+        "shuo1"
+      ],
+      "solution": "**说** *shuō*. 子曰 is 孔子说. Reading classical Chinese means turning words like 曰, 吾 and 勿 into 说, 我 and 不要."
+    },
+    {
+      "id": "ce-analects-modern",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Classical 勿 means \"do not\". Give its everyday modern equivalent (two characters). Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is a prohibition: \"don't …\".",
+        "不 + another character, or one word meaning \"don't\"."
+      ],
+      "answers": [
+        "不要",
+        "búyào",
+        "bú yào",
+        "bu2yao4",
+        "bu2 yao4",
+        "别",
+        "bié",
+        "bie2"
+      ],
+      "solution": "**不要** *búyào* (or 别 *bié*). 勿施于人 is 不要强加给别人. You still see 勿 on signs: 请勿吸烟, please do not smoke."
+    },
+    {
+      "id": "ce-analects-sishu",
+      "type": "choice",
+      "prompt": "Until 1905, the *Analects* was one of the Four Books (四书) for what?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Candidates studied them for years.",
+        "They led to official posts."
+      ],
+      "options": [
+        { "id": "a", "label": "The imperial civil-service examinations", "correct": true, "feedback": "Yes: from the fourteenth century until the exams were abolished in 1905." },
+        { "id": "b", "label": "Temple ceremonies only", "correct": false, "feedback": "Not yet: the Four Books were the core of education and the exams." },
+        { "id": "c", "label": "Teaching children to write characters", "correct": false, "feedback": "Not yet: children began with simpler primers; the Four Books came later." }
+      ],
+      "solution": "**The imperial examinations.** With Zhu Xi's commentaries, the Four Books were the basis of the civil-service examinations from the Yuan dynasty until 1905."
+    }
+  ]
+}

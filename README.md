@@ -7,12 +7,14 @@ Lumenary Lingua is the language division of [Lumenary Academy](https://lumenary.
 | Course | Taught in | Levels | Pages |
 | --- | --- | --- | --- |
 | Spanish, taught in English (`content/lingua/spanish/`) | English | A1 to C2, 36 lessons | `/en/spanish/` |
+| Chinese, taught in English (`content/lingua/chinese/`) | English | A1 to C2, 36 lessons | `/en/chinese/` |
 | अंग्रेज़ी (हिन्दी में), English taught in Hindi (`content/lingua/angrezi/`) | Hindi | A1 to C2, 36 lessons | `/hi/angrezi/` |
 | Inglés, enseñado en español (`content/lingua/ingles/`) | Spanish | A1 to C2, 36 lessons | `/es/ingles/` |
 | English, taught in English (`content/lingua/english/`) | English | A1 to C2, 36 lessons | `/en/english/` |
 | French, taught in English (`content/lingua/french/`) | English | A1 to C2, 36 lessons | `/en/french/` |
 | 英语（中文讲授） (`content/lingua/yingyu/`) | Chinese (Simplified) | A1 to C2, 36 lessons | `/zh-Hans/yingyu/` |
 | الإنجليزية بالعربية (`content/lingua/injiliziya/`) | Arabic | A1 to C2, 36 lessons | `/ar/injiliziya/` |
+| الفرنسية بالعربية (`content/lingua/faransiya/`) | Arabic | A1 to C2, 36 lessons | `/ar/faransiya/` |
 
 Each course follows the six levels of the Common European Framework of Reference for Languages, six lessons per level. English, taught in English, is the one course taught in the language it teaches: it is for people who already read a little English, or who want to learn English through English. Its A1 and A2 lessons explain everything in very plain English (short sentences, the most common words, many examples), and the explanations grow richer level by level. Every lesson was drafted with AI assistance and is awaiting review by a human teacher of the language, as the site says on every course page. More language pairs are planned; the front page lists them.
 
@@ -77,7 +79,7 @@ Nearly all the code is shared with the other Lumenary sites through [@lumenary/c
 
 - **Design and chrome**: `@lumenary/core/styles.css`, `/katex` and `/fonts` in the layout; `SiteHeader` (wordmark "Lumenary Lingua", Courses, About, language menu, theme switch) and `SiteFooter` from `/site`.
 - **Languages**: the locales, their metadata and the shared interface strings from `/i18n`; Lingua is served in eleven of them (`src/lib/locales.ts`, passed to `createI18n({ served })` and to the routing), and `src/lib/site.ts` lays Lingua's own strings over the shared ones with `createI18n`.
-- **Courses**: `createCourseLoader` reads `content/lingua`; `CourseOverview` and `CourseLessonPage` render a course and its lessons with the shared lesson components, `<Say>` and the exercise engine (`cats: false`: Lingua has no cat guides).
+- **Courses**: `createCourseLoader` reads `content/lingua`; `CourseOverview` and `CourseLessonPage` render a course and its lessons with the shared lesson components, `<Say>` and the exercise engine (`cats: false`: Lingua has no cat guides; `modes: false`: no human, formal or computational badges, which mean nothing in a language course).
 - **Routing**: `createRouting` maps each course to its teaching locale; the layout passes the same description to the header's language menu.
 - **Progress and achievements**: `ProgressSettings`, `AchievementList` and `AchievementNotice` from `/achievements`, with Lingua's own list (`src/lib/achievements.ts`) and catalogue (`achievementCatalogue` from `/achievements/catalogue`). The course pages record lessons opened and exercises solved.
 
@@ -117,7 +119,7 @@ Every non-English interface string is an unreviewed machine draft. Most come fro
 - `lingua.sameOwner.title`, `lingua.sameOwner.disclosure`, `lingua.sameOwner.prep`, `lingua.sameOwner.games`, `lingua.sameOwner.tax`, `lingua.sameOwner.footer` ("Lumenary Academy" stays untranslated, and so do the project names, which are not in the catalogues: "Lumenary Prep", "Peace Cat Games", "Gideon Tax"; keep Prep's price, "$50", as it is)
 - `nav.progress`, `nav.short.progress`, `achievements.titles.*`, `achievements.descriptions.*` (added on 1 December 2026, with the achievements)
 - `lingua.privacy`, the footer's link to the privacy page (added on 1 December 2026; the page itself is in English only)
-- in @lumenary/core: `footer.openSource`, `footer.sourceCode`, `footer.codeLicence`, `footer.contentLicence`; `achievements.*` (added in 0.2.0); `progress.*` (copied in 0.2.0 from Lumenary Scientia's own unreviewed drafts)
+- in @lumenary/core: `footer.openSource`, `footer.sourceCode`, `footer.codeLicence`, `footer.contentLicence`; `achievements.*` (added in 0.2.0); `progress.*` (copied in 0.2.0 from Lumenary Scientia's own unreviewed drafts); `blocks.reflectionNoteLesson` (added in 0.3.1: the note inside an optional reflection, "not part of the lesson" where Lumenary Math's said "not part of the mathematics")
 
 **French, Portuguese, Bengali, Russian and Indonesian** (added on 1 December 2026, with @lumenary/core 0.3.0): every string in `src/i18n/messages/{fr,pt,bn,ru,id}.json`, and every shared string in @lumenary/core's catalogues for the same five, is a new machine draft that no one has reviewed. So is @lumenary/core's `language.draftNote` (the language menu's note) in every locale. The catalogues have no plural syntax, so each string with a number is built to read correctly for any number. Please check these first:
 

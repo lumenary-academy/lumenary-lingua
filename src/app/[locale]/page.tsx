@@ -18,8 +18,10 @@ const START: Record<string, string> = {
   french: "Learn French",
   ingles: "Aprende inglés",
   angrezi: "अंग्रेज़ी सीखें",
+  faransiya: "تعلّم الفرنسية",
   injiliziya: "تعلّم الإنجليزية",
   spanish: "Learn Spanish",
+  chinese: "Learn Chinese",
   yingyu: "学英语",
 };
 

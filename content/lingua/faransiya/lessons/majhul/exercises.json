@@ -1,0 +1,434 @@
+{
+  "lesson": "majhul",
+  "exercises": [
+    {
+      "id": "fa-majhul-pont",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم إلى الفرنسية: **بُني الجسر سنة 1990.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "المبني للمجهول: *être* في *passé composé* (*a été*)، ثم اسم مفعول *construire*.",
+        "«سنة 1990» بالفرنسية *en 1990*."
+      ],
+      "solution": "**Le pont a été construit en 1990.** ثلاث كلمات للفعل: *a* و*été* و*construit*. ويصحّ أيضًا بـ*on*: *On a construit le pont en 1990*.",
+      "answers": [
+        "Le pont a été construit en 1990",
+        "En 1990, le pont a été construit",
+        "On a construit le pont en 1990",
+        "Le pont a été bâti en 1990",
+        "Le pont fut construit en 1990"
+      ],
+      "feedback": [
+        {
+          "match": "Le pont est construit en 1990",
+          "message": "قريب: *est construit* مضارع. الحدث في الماضي: *Le pont a été construit en 1990*."
+        },
+        {
+          "match": "Le pont a construit en 1990",
+          "message": "قريب: هكذا يصير الجسر هو الباني! ينقصها *été*: *Le pont a été construit*."
+        },
+        {
+          "match": "Le pont été construit en 1990",
+          "message": "قريب جدًا: ينقصها المساعد *a*: *Le pont a été construit*."
+        }
+      ]
+    },
+    {
+      "id": "fa-majhul-accord",
+      "type": "choice",
+      "prompt": "أكمل: *Ces maisons ont été ______ en 1950.* (بُنيت هذه البيوت سنة 1950.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "اسم المفعول في المبني للمجهول يطابق نائب الفاعل كالصفة.",
+        "*maisons* مؤنث جمع."
+      ],
+      "solution": "**construites.** نائب الفاعل *ces maisons* مؤنث جمع، فيأخذ اسم المفعول *-es*: *construites*، كما تقول العربية «بُنيت البيوت». والمطابقة هنا تُسمع: /kɔ̃stʁɥit/.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*construites*",
+          "correct": true,
+          "feedback": "أحسنت! مؤنث جمع، كـ*maisons*."
+        },
+        {
+          "id": "b",
+          "label": "*construit*",
+          "correct": false,
+          "feedback": "ليس بعد: اسم المفعول يطابق *ces maisons* (مؤنث جمع): *construites*."
+        },
+        {
+          "id": "c",
+          "label": "*construits*",
+          "correct": false,
+          "feedback": "قريب: الجمع صحيح، لكن *maison* مؤنثة: *construites*."
+        }
+      ]
+    },
+    {
+      "id": "fa-majhul-de-tous",
+      "type": "choice",
+      "prompt": "أكمل بالأشيع: *Cette chanteuse est aimée ______ tous.* (هذه المغنية يحبها الجميع.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*aimer* فعل شعور.",
+        "مع المشاعر والحالات يأتي الفاعل عادةً بعد حرف آخر غير *par*."
+      ],
+      "solution": "**de.** بعد أفعال الشعور (*aimer*، *respecter*، *détester*) والحالات (*entouré*، *couvert*) يأتي الفاعل غالبًا بعد *de*: *aimée de tous*. وستسمع *par* أحيانًا، لكن *de* أشيع هنا.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*de*",
+          "correct": true,
+          "feedback": "أحسنت! *aimée de tous*."
+        },
+        {
+          "id": "b",
+          "label": "*par*",
+          "correct": false,
+          "feedback": "قريب: *par* للأفعال عادةً. مع الشعور الأشيع *de*: *aimée de tous*."
+        },
+        {
+          "id": "c",
+          "label": "*à*",
+          "correct": false,
+          "feedback": "ليس بعد: *à* لا تُدخل الفاعل في المبني للمجهول. مع الشعور: *de*."
+        }
+      ]
+    },
+    {
+      "id": "fa-majhul-on-parle",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "حوّل الجملة إلى الأسلوب المحكي بـ*on*: *Ici, l'arabe et le français sont parlés.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*on* + الفعل مبنيًا للمعلوم، مثل *il*.",
+        "ومع أسماء اللغات بعد *parler* تُحذف الأداة عادةً: *parler arabe*."
+      ],
+      "solution": "**Ici, on parle arabe et français.** *on* مع الفعل مبنيًا للمعلوم أطبع في الكلام من المبني للمجهول. ويصحّ أيضًا مع الأداة: *on parle l'arabe et le français*، أو بتأخير *ici*.",
+      "answers": [
+        "Ici, on parle arabe et français",
+        "Ici on parle arabe et français",
+        "On parle arabe et français ici",
+        "Ici, on parle l'arabe et le français",
+        "Ici on parle l'arabe et le français",
+        "On parle l'arabe et le français ici"
+      ],
+      "feedback": [
+        {
+          "match": "Ici, on parlent arabe et français",
+          "message": "قريب جدًا: *on* يأخذ تصريف المفرد الغائب، مثل *il*: *on parle*."
+        },
+        {
+          "match": "Ici, on est parlé arabe et français",
+          "message": "قريب: مع *on* يُبنى الفعل للمعلوم، بلا *être*: *on parle*."
+        }
+      ]
+    },
+    {
+      "id": "fa-majhul-on-dit",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم إلى الفرنسية المحكية: **يُقال إن المدينة ستتغيّر.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«يُقال» في الفرنسية المحكية تكون غالبًا بـ*on*.",
+        "*On dit que…* ثم المستقبل، القريب أو البسيط."
+      ],
+      "solution": "**On dit que la ville va changer.** «يُقال» تُترجم عادةً بـ*On dit que*، والمستقبل قريبًا (*va changer*) أو بسيطًا (*changera*). وتصحّ أيضًا *Il paraît que…* (يبدو أن، سمعتُ أن). أما *Il est dit que* فنادرة جدًا.",
+      "answers": [
+        "On dit que la ville va changer",
+        "On dit que la ville changera",
+        "Il paraît que la ville va changer",
+        "Il paraît que la ville changera",
+        "On raconte que la ville va changer",
+        "On raconte que la ville changera"
+      ],
+      "feedback": [
+        {
+          "match": "Il est dit que la ville va changer",
+          "message": "صحيحة في القواعد لكنها نادرة جدًا. الطبيعي: *On dit que la ville va changer*."
+        },
+        {
+          "match": "On dit que la ville va être changée",
+          "message": "قريب: المدينة هي التي تتغيّر، فـ*changer* لازم هنا: *la ville va changer*."
+        },
+        {
+          "match": "On dit la ville va changer",
+          "message": "قريب جدًا: لا تُحذف *que* في الفرنسية: *On dit que la ville va changer*."
+        }
+      ]
+    },
+    {
+      "id": "fa-majhul-ca-se-dit",
+      "type": "choice",
+      "prompt": "تقول لك صديقتك إن كلمة ما فظّة. كيف تقول «هذا لا يُقال»؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "القواعد العامة والعادات تُقال كثيرًا بفعل ضميري.",
+        "*se dire*: يُقال."
+      ],
+      "solution": "**Ça ne se dit pas.** الفعل الضميري (*se dire*) بمعنى المجهول يصف قاعدة أو عادة: *Ça ne se dit pas*، *Ça ne se fait pas*. أما *Ça n'est pas dit* فتعني «لم يُذكر هذا».",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Ça ne se dit pas.*",
+          "correct": true,
+          "feedback": "أحسنت! فعل ضميري بمعنى المجهول، لقاعدة عامة."
+        },
+        {
+          "id": "b",
+          "label": "*Ça ne dit pas.*",
+          "correct": false,
+          "feedback": "ليس بعد: هكذا يصير *ça* هو القائل: «هذا لا يقول». ينقصها *se*: *Ça ne se dit pas*."
+        },
+        {
+          "id": "c",
+          "label": "*Ça n'est pas dit.*",
+          "correct": false,
+          "feedback": "قريب: معناها «لم يُذكر هذا» أو «لم يُقَل». للقاعدة العامة: *Ça ne se dit pas*."
+        }
+      ]
+    },
+    {
+      "id": "fa-majhul-telephone",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **سُرق هاتفي.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ثلاث طرق ممكنة: *on*، أو المبني للمجهول، أو *se faire* + المصدر.",
+        "انتبه: *voler* بمعنى «سرق» يحتاج إلى مفعول به، وإلا صار «طار»."
+      ],
+      "solution": "**On m'a volé mon téléphone.** ويصحّ أيضًا *Je me suis fait voler mon téléphone* و*Mon téléphone a été volé*، ويُقال *portable* في فرنسا و*cellulaire* في كيبيك. أما *Mon téléphone a volé* فمعناها «طار هاتفي»!",
+      "answers": [
+        "On m'a volé mon téléphone",
+        "Je me suis fait voler mon téléphone",
+        "Mon téléphone a été volé",
+        "On m'a volé mon portable",
+        "Je me suis fait voler mon portable",
+        "Mon portable a été volé",
+        "On m'a volé mon cellulaire",
+        "Mon cellulaire a été volé",
+        "On a volé mon téléphone",
+        "On a volé mon portable"
+      ],
+      "feedback": [
+        {
+          "match": "Mon téléphone a volé",
+          "message": "ليس بعد، وإن كانت طريفة: معناها «طار هاتفي». قل *On m'a volé mon téléphone* أو *Mon téléphone a été volé*."
+        },
+        {
+          "match": "Je me suis faite voler mon téléphone",
+          "message": "قريب جدًا: في *se faire* + المصدر لا يتغيّر *fait*: *Je me suis fait voler mon téléphone*."
+        },
+        {
+          "match": "Mon téléphone est volé",
+          "message": "قريب: الحدث في الماضي: *Mon téléphone a été volé*."
+        }
+      ]
+    },
+    {
+      "id": "fa-majhul-faire-reparer",
+      "type": "choice",
+      "prompt": "سيارتك عند الميكانيكي. كيف تقول إنك **تجعله يصلحها**؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "إن قلت *Je répare ma voiture* فأنت الذي تصلحها بيدك.",
+        "*faire* + المصدر: تجعل غيرك يفعل."
+      ],
+      "solution": "**Je fais réparer ma voiture.** *faire* + المصدر لما يفعله لك غيرك. أما *Je répare ma voiture* فتعني أنك تصلحها بنفسك. و*se faire* + المصدر لما يخصّ جسدك أو لما يقع لك: *Je me fais couper les cheveux*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Je fais réparer ma voiture.*",
+          "correct": true,
+          "feedback": "أحسنت! *faire* + المصدر: الميكانيكي يصلحها لك."
+        },
+        {
+          "id": "b",
+          "label": "*Je répare ma voiture.*",
+          "correct": false,
+          "feedback": "ليس بعد: هكذا تصلحها أنت بيدك. ليصلحها غيرك: *Je fais réparer ma voiture*."
+        },
+        {
+          "id": "c",
+          "label": "*Je me fais réparer ma voiture.*",
+          "correct": false,
+          "feedback": "قريب: *se faire* لما يخصّ جسدك (*se faire couper les cheveux*). للسيارة: *Je fais réparer ma voiture*."
+        }
+      ]
+    },
+    {
+      "id": "fa-majhul-ne-a-tunis",
+      "type": "choice",
+      "prompt": "ما الصحيح في الجملة *Je suis né à Tunis.*؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "هل لـ*naître* مفعول به يمكن أن يصير نائب فاعل؟",
+        "تذكّر الأفعال التي تأخذ *être* في *passé composé*."
+      ],
+      "solution": "**إنها *passé composé* لفعل لازم، مبنية للمعلوم.** *naître* فعل لازم يأخذ *être* في *passé composé*، مثل *arriver* و*partir*. فهي تشبه المبني للمجهول في الشكل فقط، كما تشبهه «وُلد» العربية. ولا يُقال *J'ai né* ولا *J'ai été né*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "إنها *passé composé* لفعل لازم، مبنية للمعلوم.",
+          "correct": true,
+          "feedback": "أحسنت! *naître* يأخذ *être*، مثل *arriver*."
+        },
+        {
+          "id": "b",
+          "label": "إنها مبنية للمجهول، مثل «وُلد».",
+          "correct": false,
+          "feedback": "قريب في الشكل، لكن *naître* لازم لا مفعول له. *je suis né* ماضٍ مبني للمعلوم، مثل *je suis arrivé*."
+        },
+        {
+          "id": "c",
+          "label": "إنها خطأ، والصواب *J'ai été né à Tunis*.",
+          "correct": false,
+          "feedback": "ليس بعد: *J'ai été né* خطأ. الصواب *Je suis né à Tunis*."
+        }
+      ]
+    },
+    {
+      "id": "fa-majhul-tamma",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم بالمبني للمجهول: **تمّ افتتاح المكتبة الجديدة أمس.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "لا مقابل لـ«تمّ» في الفرنسية: اجعل *la nouvelle bibliothèque* نائب فاعل.",
+        "«افتتح» رسميًا: *inaugurer*، واسم المفعول يطابق *bibliothèque* (مؤنث)."
+      ],
+      "solution": "**La nouvelle bibliothèque a été inaugurée hier.** «تمّ + المصدر» يصير مبنيًا للمجهول عاديًا، واسم المفعول يطابق *bibliothèque*: *inaugurée*. ويصحّ *ouverte* مكان *inaugurée*، و*Hier* في أول الجملة.",
+      "answers": [
+        "La nouvelle bibliothèque a été inaugurée hier",
+        "Hier, la nouvelle bibliothèque a été inaugurée",
+        "La nouvelle bibliothèque a été ouverte hier",
+        "Hier, la nouvelle bibliothèque a été ouverte",
+        "Hier la nouvelle bibliothèque a été inaugurée",
+        "Hier la nouvelle bibliothèque a été ouverte"
+      ],
+      "feedback": [
+        {
+          "match": "Il a été fait l'ouverture de la nouvelle bibliothèque hier",
+          "message": "قريب: هذه ترجمة حرفية لـ«تمّ». الفرنسية تقول ببساطة: *La nouvelle bibliothèque a été inaugurée hier*."
+        },
+        {
+          "match": "La nouvelle bibliothèque a été inauguré hier",
+          "message": "قريب جدًا: اسم المفعول يطابق *bibliothèque* المؤنثة: *inaugurée*."
+        },
+        {
+          "match": "On a inauguré la nouvelle bibliothèque hier",
+          "message": "صحيحة وطبيعية جدًا! لكن التمرين يطلب المبني للمجهول: *La nouvelle bibliothèque a été inaugurée hier*."
+        }
+      ]
+    },
+    {
+      "id": "fa-majhul-futur",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "حوّل إلى المبني للمجهول: *On publiera les résultats lundi.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الزمن يحمله *être*: الفعل الأصلي مستقبل، فـ*être* في المستقبل.",
+        "*les résultats* مذكر جمع: *ils seront…*، واسم المفعول يطابقه."
+      ],
+      "solution": "**Les résultats seront publiés lundi.** *publiera* مستقبل، فيصير *seront* (مستقبل *être* مع الجمع)، ثم *publiés* مطابقًا لـ*les résultats*.",
+      "answers": [
+        "Les résultats seront publiés lundi",
+        "Lundi, les résultats seront publiés"
+      ],
+      "feedback": [
+        {
+          "match": "Les résultats sont publiés lundi",
+          "message": "قريب: الزمن الأصلي مستقبل، فـ*être* في المستقبل: *seront publiés*."
+        },
+        {
+          "match": "Les résultats seront publié lundi",
+          "message": "قريب جدًا: اسم المفعول يطابق *les résultats* (مذكر جمع): *publiés*."
+        },
+        {
+          "match": "Les résultats vont publier lundi",
+          "message": "ليس بعد: هكذا تصير النتائج هي الناشرة. المبني للمجهول: *Les résultats seront publiés lundi*."
+        }
+      ]
+    },
+    {
+      "id": "fa-majhul-on-m-a-telephone",
+      "type": "choice",
+      "prompt": "كيف تقول «اتُّصل بي أمس»؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*téléphoner* يتعدّى بـ*à*: *téléphoner à quelqu'un*.",
+        "المفعول غير المباشر لا يصير نائب فاعل في الفرنسية."
+      ],
+      "solution": "**On m'a téléphoné hier.** *téléphoner à* لا يُبنى للمجهول، لأن مفعوله غير مباشر. فيُستعمل *on*: *On m'a téléphoné*. وكذلك *On m'a répondu*، *On lui a parlé*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*On m'a téléphoné hier.*",
+          "correct": true,
+          "feedback": "أحسنت! *on* هو الحلّ مع الأفعال التي تتعدّى بـ*à*."
+        },
+        {
+          "id": "b",
+          "label": "*J'ai été téléphoné hier.*",
+          "correct": false,
+          "feedback": "ليس بعد: *téléphoner à* لا يُبنى للمجهول. قل *On m'a téléphoné hier*."
+        },
+        {
+          "id": "c",
+          "label": "*Je suis téléphoné hier.*",
+          "correct": false,
+          "feedback": "ليس بعد: *téléphoner* لا يُبنى للمجهول، ولا يأخذ *être*. قل *On m'a téléphoné hier*."
+        }
+      ]
+    },
+    {
+      "id": "fa-majhul-argan",
+      "type": "choice",
+      "prompt": "في قراءة زيت الأركان: ما الفرق بين الزيت الغذائي والزيت التجميلي؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ابحث عن *Pour l'huile alimentaire, elles sont légèrement grillées…*",
+        "و*L'huile cosmétique, elle, est produite à partir d'amandes non grillées.*"
+      ],
+      "solution": "**بذور الزيت الغذائي تُحمَّص قليلًا قبل العصر، وبذور الزيت التجميلي لا تُحمَّص.** يقول النص: *elles sont légèrement grillées avant d'être pressées*، و*L'huile cosmétique… est produite à partir d'amandes non grillées*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "بذور الزيت الغذائي تُحمَّص قليلًا، وبذور الزيت التجميلي لا تُحمَّص.",
+          "correct": true,
+          "feedback": "أحسنت! *légèrement grillées* للغذائي، و*non grillées* للتجميلي."
+        },
+        {
+          "id": "b",
+          "label": "الزيت الغذائي تصنعه التعاونيات، والتجميلي تصنعه المصانع.",
+          "correct": false,
+          "feedback": "ليس بعد: لا يفرّق النص بينهما بمن يصنعهما، بل بالتحميص: *grillées* أو *non grillées*."
+        },
+        {
+          "id": "c",
+          "label": "ثمار الزيت الغذائي تُجنى في الصيف، وثمار التجميلي في الشتاء.",
+          "correct": false,
+          "feedback": "ليس بعد: الثمار كلها *récoltés en été*. الفرق في تحميص البذور."
+        }
+      ]
+    }
+  ]
+}
