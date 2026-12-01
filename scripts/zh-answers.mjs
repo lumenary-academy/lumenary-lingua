@@ -2,8 +2,9 @@
  * Typed answers in Chinese (the Chinese course, content/lingua/chinese): every accepted answer of a
  * `text` exercise whose `lang` is Chinese is widened to the ways a learner may fairly type it.
  *
- * - Characters: with or without a final full-width 。 ？ ！ (the core already ignores . ? ! at the end),
- *   and with an ASCII comma for a full-width ，.
+ * - Characters: as written, and with an ASCII comma (with or without a space) for a full-width ，.
+ *   @lumenary/core (0.3.1 and later) already ignores a final 。？！ or . ? !, so answers are stored
+ *   without one.
  * - Pinyin with tone marks, as written (words joined: nǐ hǎo, xīngqīyī), one syllable at a time
  *   (xīng qī yī), and, for short answers, all run together (nǐhǎo).
  * - Pinyin with tone numbers, the same three ways (ni3 hao3, xing1 qi1 yi1, ni3hao3), with the
@@ -136,13 +137,14 @@ function pinyinVariants(answer) {
   return [...out];
 }
 
-/** The variants of an answer in characters. */
+/** The variants of an answer in characters, without the end punctuation the core ignores. */
 function hanVariants(answer) {
-  const core = answer.trim().replace(/[。！？.!?]+$/u, "");
-  const forms = new Set([core]);
-  if (core.includes("，")) forms.add(core.replace(/，/g, ","));
-  const out = new Set();
-  for (const f of forms) for (const end of ["", "。", "？", "！"]) out.add(f + end);
+  const bare = answer.trim().replace(/[。．！？.!?…]+$/u, "");
+  const out = new Set([bare]);
+  if (bare.includes("，")) {
+    out.add(bare.replace(/，/g, ","));
+    out.add(bare.replace(/，/g, ", "));
+  }
   return [...out];
 }
 
@@ -151,7 +153,7 @@ const looksPinyin = (a) => /^[\p{L}'’\s,，.!?;:-]+$/u.test(a) && !HAN.test(a)
 
 /** Every accepted form of one answer (the answer itself first). */
 export function variantsOf(answer) {
-  if (HAN.test(answer)) return [answer, ...hanVariants(answer).filter((v) => v !== answer)];
+  if (HAN.test(answer)) return hanVariants(answer);
   if (looksPinyin(answer)) {
     const v = pinyinVariants(answer);
     if (v) return [answer, ...v.filter((x) => x !== answer)];
@@ -160,6 +162,8 @@ export function variantsOf(answer) {
 }
 
 const norm = (s) => s.normalize("NFC").trim().replace(/\s+/g, " ").toLocaleLowerCase();
+/** Two answers the core reads alike (as its normalizeText does) are one answer. */
+const key = (s) => norm(s).replace(/^[¿¡"'\s]+|[.!?…"'\s。．？！]+$/g, "");
 
 /** A list of answers widened to every variant, without duplicates (compared as the core compares them, roughly). */
 export function expandAnswers(answers) {
@@ -167,7 +171,7 @@ export function expandAnswers(answers) {
   const out = [];
   for (const a of answers)
     for (const v of variantsOf(a)) {
-      const k = norm(v).replace(/^[¿¡"'\s]+|[.!?…"'\s]+$/g, "");
+      const k = key(v);
       if (seen.has(k)) continue;
       seen.add(k);
       out.push(v);
@@ -177,12 +181,12 @@ export function expandAnswers(answers) {
 
 /** Feedback widened the same way; a variant that is also an accepted answer is dropped. */
 export function expandFeedback(feedback, answers) {
-  const accepted = new Set(answers.map((a) => norm(a).replace(/^[¿¡"'\s]+|[.!?…"'\s]+$/g, "")));
+  const accepted = new Set(answers.map(key));
   const seen = new Set();
   const out = [];
   for (const f of feedback)
     for (const v of variantsOf(f.match)) {
-      const k = norm(v).replace(/^[¿¡"'\s]+|[.!?…"'\s]+$/g, "");
+      const k = key(v);
       if (accepted.has(k) || seen.has(k)) continue;
       seen.add(k);
       out.push({ match: v, message: f.message });

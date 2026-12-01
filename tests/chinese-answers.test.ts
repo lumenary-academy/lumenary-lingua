@@ -3,6 +3,7 @@
  * characters and in pinyin, with tone marks or tone numbers, and the files hold the expanded lists.
  */
 import { describe, expect, it } from "vitest";
+import { checkText } from "@lumenary/core/exercises";
 import { expandAnswers, expandFile, isChinese, variantsOf } from "../scripts/zh-answers.mjs";
 import { dirs, exists, read } from "./helpers";
 
@@ -11,8 +12,9 @@ const HAN = /\p{Script=Han}/u;
 const MARKED = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/;
 
 describe("Chinese answer variants", () => {
-  it("accept characters with or without a full-width full stop", () => {
-    expect(variantsOf("你好")).toEqual(expect.arrayContaining(["你好", "你好。", "你好？", "你好！"]));
+  it("keep characters as written, without the end punctuation the core ignores, and with an ASCII comma", () => {
+    expect(variantsOf("你好。")).toEqual(["你好"]);
+    expect(variantsOf("我叫王丽，你呢？")).toEqual(["我叫王丽，你呢", "我叫王丽,你呢", "我叫王丽, 你呢"]);
   });
   it("accept pinyin with tone marks, one syllable at a time, and tone numbers", () => {
     expect(expandAnswers(["xīngqīyī"])).toEqual(expect.arrayContaining(["xīngqīyī", "xīng qī yī", "xing1qi1yi1", "xing1 qi1 yi1"]));
@@ -21,6 +23,12 @@ describe("Chinese answer variants", () => {
   it("write the neutral tone as 5 or leave it bare, and ü as ü or v", () => {
     expect(expandAnswers(["xièxie"])).toEqual(expect.arrayContaining(["xie4xie", "xie4xie5"]));
     expect(expandAnswers(["nǚ'ér"])).toEqual(expect.arrayContaining(["nü3er2", "nv3er2"]));
+  });
+  it("let the core accept what a learner types on a Chinese or an ASCII keyboard", () => {
+    const answers = expandAnswers(["我是学生。", "wǒ shì xuésheng"]);
+    for (const typed of ["我是学生", "我是学生。", "我是学生！", "wǒ shì xuésheng", "Wǒ shì xué sheng.", "wo3 shi4 xue2sheng", "wo3 shi4 xue2 sheng5"]) expect(checkText(typed, answers), typed).toBe("right");
+    expect(checkText("wo shi xuesheng", answers), "tone marks left out").toBe("accents");
+    expect(checkText("wǒ shì xuéshēng", expandAnswers(["wǒ shì lǎoshī"]))).toBe("wrong");
   });
   it("are idempotent", () => {
     const once = expandAnswers(["我是学生。", "wǒ shì xuésheng", "Xī'ān"]);
