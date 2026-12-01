@@ -1,0 +1,454 @@
+{
+  "lesson": "pouvoir-et-devoir",
+  "exercises": [
+    {
+      "id": "an-pouvoir-et-devoir-can-swim",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Je sais nager.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Une compétence se dit avec un modal, pas avec *know*.",
+        "Après le modal, la base verbale sans *to*."
+      ],
+      "solution": "***I can swim.*** L’anglais emploie *can* pour une compétence, là où le français dit « savoir ». *I know how to swim* est correct aussi, mais moins courant.",
+      "answers": [
+        "I can swim",
+        "I know how to swim",
+        "I am able to swim",
+        "I'm able to swim"
+      ],
+      "feedback": [
+        {
+          "match": "I know swim",
+          "message": "Pas encore : « savoir faire » se dit avec *can* : *I can swim*."
+        },
+        {
+          "match": "I know to swim",
+          "message": "Presque : il faudrait *I know how to swim*, mais le plus naturel est *I can swim*."
+        },
+        {
+          "match": "I can to swim",
+          "message": "Presque : après *can*, pas de *to* : *I can swim*."
+        }
+      ]
+    },
+    {
+      "id": "an-pouvoir-et-devoir-dont-have-to",
+      "type": "choice",
+      "prompt": "Vous invitez une amie et vous lui dites gentiment : **Tu n’es pas obligée de venir.** Que dites-vous ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ce n’est pas une interdiction : elle est libre.",
+        "*mustn't* interdit ; *don't have to* libère."
+      ],
+      "solution": "***You don't have to come.*** « Ce n’est pas obligatoire » se dit *don't have to* (ou *don't need to*). *You mustn't come* voudrait dire « il est interdit que tu viennes ».",
+      "options": [
+        {
+          "id": "a",
+          "label": "*You mustn't come.*",
+          "correct": false,
+          "feedback": "Pas encore : *mustn't* exprime une interdiction : « tu ne dois surtout pas venir ». Pour la liberté : *You don't have to come*."
+        },
+        {
+          "id": "b",
+          "label": "*You don't have to come.*",
+          "correct": true,
+          "feedback": "Exactement ! *Don't have to* : ce n’est pas obligatoire."
+        },
+        {
+          "id": "c",
+          "label": "*You don't must come.*",
+          "correct": false,
+          "feedback": "Pas encore : *must* ne prend jamais *do*. Et le sens voulu est *You don't have to come*."
+        },
+        {
+          "id": "d",
+          "label": "*You haven't come.*",
+          "correct": false,
+          "feedback": "Pas encore : c’est un *present perfect* : « tu n’es pas venue »."
+        }
+      ]
+    },
+    {
+      "id": "an-pouvoir-et-devoir-mustnt-smoke",
+      "type": "choice",
+      "prompt": "Sur un panneau dans un hôpital, il est écrit **Interdiction de fumer**. Que dit un employé ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "C’est une interdiction."
+      ],
+      "solution": "***You mustn't smoke here.*** *Mustn't* exprime l’interdiction. On entend aussi *You can't smoke here* ou *You're not allowed to smoke here*, très courants aux États-Unis.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*You mustn't smoke here.*",
+          "correct": true,
+          "feedback": "Exactement ! *Mustn't* : c’est interdit."
+        },
+        {
+          "id": "b",
+          "label": "*You don't have to smoke here.*",
+          "correct": false,
+          "feedback": "Pas encore : cela voudrait dire « vous n’êtes pas obligé de fumer ici »… comme si c’était une option !"
+        },
+        {
+          "id": "c",
+          "label": "*You don't need smoke here.*",
+          "correct": false,
+          "feedback": "Pas encore : *don't need to* veut dire « ce n’est pas nécessaire », pas « c’est interdit »."
+        }
+      ]
+    },
+    {
+      "id": "an-pouvoir-et-devoir-had-to",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Hier, j’ai dû travailler tard.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Must* n’a pas de passé.",
+        "Au passé, l’obligation se dit *had to*."
+      ],
+      "solution": "***Yesterday I had to work late.*** *Must* n’a pas de forme passée : on emploie *had to*. On peut placer *yesterday* au début ou à la fin.",
+      "answers": [
+        "Yesterday I had to work late",
+        "Yesterday, I had to work late",
+        "I had to work late yesterday"
+      ],
+      "feedback": [
+        {
+          "match": "Yesterday I must work late",
+          "message": "Presque : *must* n’a pas de passé. Dites *I had to work late*."
+        },
+        {
+          "match": "Yesterday I musted work late",
+          "message": "Pas encore : *must* n’a pas de passé. Au passé : *had to*."
+        },
+        {
+          "match": "Yesterday I have had to work late",
+          "message": "Presque : avec *yesterday*, le *past simple* : *I had to work late*."
+        },
+        {
+          "match": "Yesterday I had to working late",
+          "message": "Presque : après *had to*, la base verbale : *work*."
+        }
+      ]
+    },
+    {
+      "id": "an-pouvoir-et-devoir-be-able-to",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Je pourrai t’aider demain.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Deux modaux ne se suivent pas : *will* + *can* est impossible.",
+        "Au futur, *can* devient *be able to*."
+      ],
+      "solution": "***I'll be able to help you tomorrow.*** *Can* n’a pas de futur : on dit *will be able to*. *I can help you tomorrow* est aussi très naturel, pour une possibilité décidée maintenant.",
+      "answers": [
+        "I'll be able to help you tomorrow",
+        "I will be able to help you tomorrow",
+        "I can help you tomorrow",
+        "Tomorrow I'll be able to help you",
+        "Tomorrow I can help you"
+      ],
+      "feedback": [
+        {
+          "match": "I will can help you tomorrow",
+          "message": "Presque : deux modaux ne se suivent pas. Dites *I'll be able to help you tomorrow*."
+        },
+        {
+          "match": "I'll can help you tomorrow",
+          "message": "Presque : deux modaux ne se suivent pas. Dites *I'll be able to help you tomorrow*."
+        },
+        {
+          "match": "I could help you tomorrow",
+          "message": "Presque : *could* exprime ici une simple éventualité (« je pourrais »). Pour « je pourrai » : *I'll be able to help you tomorrow*."
+        }
+      ]
+    },
+    {
+      "id": "an-pouvoir-et-devoir-should",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Donnez un conseil en anglais : **Tu devrais voir un médecin.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Tu devrais » = *you should*.",
+        "Pas de *to* après *should*."
+      ],
+      "solution": "***You should see a doctor.*** *Should* + base verbale : c’est l’équivalent de « tu devrais ». *You ought to see a doctor* est un peu plus formel ; *You should go to the doctor* est aussi très courant.",
+      "answers": [
+        "You should see a doctor",
+        "You ought to see a doctor",
+        "You should go to the doctor",
+        "You should go to a doctor",
+        "You should go and see a doctor",
+        "You should go see a doctor",
+        "You should consult a doctor",
+        "You should see a GP"
+      ],
+      "feedback": [
+        {
+          "match": "You should to see a doctor",
+          "message": "Presque : après *should*, pas de *to* : *You should see a doctor*."
+        },
+        {
+          "match": "You must see a doctor",
+          "message": "Presque : *must* est plus fort qu’un conseil. « Tu devrais » se dit *You should see a doctor*."
+        },
+        {
+          "match": "You would should see a doctor",
+          "message": "Pas encore : un seul modal : *You should see a doctor*."
+        },
+        {
+          "match": "You should see a medicine",
+          "message": "Presque : *medicine* est le médicament ou la discipline. Le médecin : *a doctor*."
+        }
+      ]
+    },
+    {
+      "id": "an-pouvoir-et-devoir-she-can",
+      "type": "choice",
+      "prompt": "Complétez : *Fatima ___ speak three languages.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Les modaux ne prennent jamais de *-s*."
+      ],
+      "solution": "***can*** : les modaux ne prennent pas de *-s* à la troisième personne et ne sont jamais suivis de *to*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*can*",
+          "correct": true,
+          "feedback": "Exactement ! *She can speak*, sans *-s*."
+        },
+        {
+          "id": "b",
+          "label": "*cans*",
+          "correct": false,
+          "feedback": "Pas encore : un modal ne prend jamais de *-s*."
+        },
+        {
+          "id": "c",
+          "label": "*can to*",
+          "correct": false,
+          "feedback": "Pas encore : pas de *to* après un modal."
+        },
+        {
+          "id": "d",
+          "label": "*does can*",
+          "correct": false,
+          "feedback": "Pas encore : un modal ne se combine pas avec *do*."
+        }
+      ]
+    },
+    {
+      "id": "an-pouvoir-et-devoir-can-you-drive",
+      "type": "choice",
+      "prompt": "Traduisez : **Est-ce que tu sais conduire ?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La question se fait en inversant le modal et le sujet."
+      ],
+      "solution": "***Can you drive?*** La question avec un modal se fait par inversion, sans *do*. Et « savoir » une compétence se dit *can*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Do you can drive?*",
+          "correct": false,
+          "feedback": "Pas encore : un modal fait sa question tout seul : *Can you drive?*"
+        },
+        {
+          "id": "b",
+          "label": "*Can you drive?*",
+          "correct": true,
+          "feedback": "Exactement ! Inversion, sans *do*."
+        },
+        {
+          "id": "c",
+          "label": "*Do you know drive?*",
+          "correct": false,
+          "feedback": "Pas encore : « savoir conduire » se dit *can drive*."
+        },
+        {
+          "id": "d",
+          "label": "*You can drive?*",
+          "correct": false,
+          "feedback": "Presque : à l’oral, avec une intonation montante, on l’entend pour s’étonner. Mais la question normale est *Can you drive?*"
+        }
+      ]
+    },
+    {
+      "id": "an-pouvoir-et-devoir-would-you-mind",
+      "type": "choice",
+      "prompt": "Un voisin vous demande : *Would you mind closing the door?* Vous acceptez volontiers. Que répondez-vous ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La question demande littéralement : « Est-ce que ça vous dérange ? »"
+      ],
+      "solution": "***No, not at all.*** *Would you mind…?* signifie « ça vous dérangerait de… ? ». Pour accepter, on répond donc « non, pas du tout ». Répondre *Yes* voudrait dire que ça vous dérange.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*No, not at all.*",
+          "correct": true,
+          "feedback": "Exactement ! « Non, ça ne me dérange pas du tout. »"
+        },
+        {
+          "id": "b",
+          "label": "*Yes, I would.*",
+          "correct": false,
+          "feedback": "Pas encore : cela voudrait dire « oui, ça me dérangerait »… donc un refus !"
+        },
+        {
+          "id": "c",
+          "label": "*Yes, I mind.*",
+          "correct": false,
+          "feedback": "Pas encore : *I mind* veut dire « ça me dérange »."
+        }
+      ]
+    },
+    {
+      "id": "an-pouvoir-et-devoir-owe",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Je te dois dix euros.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Devoir » de l’argent n’est pas une obligation : c’est un autre verbe.",
+        "Le verbe commence par *ow-*."
+      ],
+      "solution": "***I owe you ten euros.*** « Devoir » de l’argent se dit *owe*, un verbe ordinaire. *Must* et *have to* expriment une obligation, pas une dette.",
+      "answers": [
+        "I owe you ten euros",
+        "I owe you 10 euros",
+        "I owe you €10",
+        "I owe you 10 €",
+        "I owe you ten euro",
+        "I owe you 10 euro"
+      ],
+      "feedback": [
+        {
+          "match": "I must you ten euros",
+          "message": "Pas encore : *must* exprime une obligation. Une dette se dit avec *owe* : *I owe you ten euros*."
+        },
+        {
+          "match": "I have to you ten euros",
+          "message": "Pas encore : une dette se dit avec *owe* : *I owe you ten euros*."
+        },
+        {
+          "match": "I owe to you ten euros",
+          "message": "Presque : *owe* se construit sans *to* ici : *I owe you ten euros*."
+        }
+      ]
+    },
+    {
+      "id": "an-pouvoir-et-devoir-managed",
+      "type": "choice",
+      "prompt": "Traduisez : **La route était fermée, mais nous avons pu rentrer.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Il s’agit d’une réussite précise, malgré une difficulté.",
+        "*Could* décrit plutôt une capacité générale."
+      ],
+      "solution": "***The road was closed, but we managed to get home.*** Pour une réussite ponctuelle dans le passé, on emploie *managed to* ou *were able to*. *Could* décrit plutôt une capacité générale (*I could swim when I was five*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The road was closed, but we managed to get home.*",
+          "correct": true,
+          "feedback": "Exactement ! *Managed to* : une réussite précise malgré la difficulté."
+        },
+        {
+          "id": "b",
+          "label": "*The road was closed, but we could get home.*",
+          "correct": false,
+          "feedback": "Presque : *could* décrit une capacité générale. Pour une réussite ponctuelle : *managed to* ou *were able to*."
+        },
+        {
+          "id": "c",
+          "label": "*The road was closed, but we can get home.*",
+          "correct": false,
+          "feedback": "Pas encore : *can* est au présent."
+        }
+      ]
+    },
+    {
+      "id": "an-pouvoir-et-devoir-supposed-to",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Je suis censé travailler aujourd’hui.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "« Être censé » = *be supposed to*.",
+        "N’oubliez pas le *-d* de *supposed*."
+      ],
+      "solution": "***I'm supposed to work today.*** « Être censé » se dit *be supposed to* + base verbale. À l’oral, le *d* de *supposed* se fond dans le *t* de *to*, mais il s’écrit toujours.",
+      "answers": [
+        "I'm supposed to work today",
+        "I am supposed to work today",
+        "I'm supposed to be working today",
+        "I am supposed to be working today"
+      ],
+      "feedback": [
+        {
+          "match": "I'm suppose to work today",
+          "message": "Presque : à l’écrit, il faut le *-d* : *I'm supposed to work today*."
+        },
+        {
+          "match": "I am censed to work today",
+          "message": "Pas encore : « censé » se traduit par *supposed* : *I'm supposed to work today*."
+        },
+        {
+          "match": "I must work today",
+          "message": "Presque : *must* exprime une obligation ferme. « Être censé » se dit *be supposed to*."
+        }
+      ]
+    },
+    {
+      "id": "an-pouvoir-et-devoir-may-be",
+      "type": "choice",
+      "prompt": "*Maybe she's ill.* Complétez pour dire la même chose : *She ___ ill.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le modal de la possibilité, puis le verbe *be*."
+      ],
+      "solution": "***may be*** : en deux mots, le modal *may* + le verbe *be*. *Maybe* en un mot est un adverbe (« peut-être ») et ne peut pas remplacer le verbe.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*may be*",
+          "correct": true,
+          "feedback": "Exactement ! *She may be ill* : elle est peut-être malade."
+        },
+        {
+          "id": "b",
+          "label": "*maybe*",
+          "correct": false,
+          "feedback": "Presque : *maybe* est un adverbe ; il manque le verbe. Il faut *may be*, en deux mots."
+        },
+        {
+          "id": "c",
+          "label": "*mays be*",
+          "correct": false,
+          "feedback": "Pas encore : un modal ne prend jamais de *-s*."
+        }
+      ]
+    }
+  ]
+}

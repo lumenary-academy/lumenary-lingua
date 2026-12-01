@@ -1,0 +1,545 @@
+{
+  "lesson": "faux-amis",
+  "exercises": [
+    {
+      "id": "an-faux-amis-currently",
+      "type": "choice",
+      "prompt": "Traduisez : **Actuellement, je vis à Genève.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*actually* ressemble à « actuellement », mais veut dire « en fait ».",
+        "Cherchez le mot qui veut dire « en ce moment »."
+      ],
+      "solution": "***I'm currently living in Geneva.*** « Actuellement » se dit *currently*, *at the moment* ou *at present*. *Actually* veut dire « en fait » : *I'm actually living in Geneva* sonnerait comme une correction (« en réalité, je vis à Genève »).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I'm currently living in Geneva.*",
+          "correct": true,
+          "feedback": "Exactement ! *currently* = « actuellement »."
+        },
+        {
+          "id": "b",
+          "label": "*I'm actually living in Geneva.*",
+          "correct": false,
+          "feedback": "Pas encore : *actually* veut dire « en fait, en réalité ». Votre interlocuteur croirait que vous corrigez une erreur."
+        },
+        {
+          "id": "c",
+          "label": "*I'm eventually living in Geneva.*",
+          "correct": false,
+          "feedback": "Pas encore : *eventually* veut dire « finalement, à la longue »."
+        },
+        {
+          "id": "d",
+          "label": "*I'm actual living in Geneva.*",
+          "correct": false,
+          "feedback": "Pas encore : *actual* est un adjectif qui veut dire « réel, véritable »."
+        }
+      ]
+    },
+    {
+      "id": "an-faux-amis-borrowed-library",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **J’ai emprunté ce livre à la bibliothèque.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "La bibliothèque, où l’on emprunte, est un vrai piège : ce n’est pas *bookshop*.",
+        "« Emprunter à » se dit *borrow from*."
+      ],
+      "solution": "***I borrowed this book from the library.*** Une *library* est une bibliothèque. « Emprunter quelque chose à quelqu’un ou à un lieu » se dit *borrow something from*. On accepte aussi *that book* et, en anglais britannique, *I got this book out of the library*.",
+      "answers": [
+        "I borrowed this book from the library",
+        "I borrowed that book from the library",
+        "I've borrowed this book from the library",
+        "I have borrowed this book from the library",
+        "I got this book from the library",
+        "I got this book out of the library",
+        "I took this book out of the library",
+        "I checked this book out of the library",
+        "I checked out this book from the library"
+      ],
+      "feedback": [
+        {
+          "match": "I borrowed this book from the bookshop",
+          "message": "Pas encore : on n’emprunte pas dans une *bookshop* (une librairie). La bibliothèque se dit *library*."
+        },
+        {
+          "match": "I borrowed this book at the library",
+          "message": "Presque : avec *borrow*, on dit *from* : *I borrowed this book from the library*."
+        },
+        {
+          "match": "I borrowed this book to the library",
+          "message": "Presque : « emprunter à » se dit *borrow from*, pas *to* : *from the library*."
+        },
+        {
+          "match": "I borrowed this book from the bibliotheque",
+          "message": "Presque : la bibliothèque se dit *library* en anglais."
+        }
+      ]
+    },
+    {
+      "id": "an-faux-amis-bookshop-corner",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Il y a une librairie au coin de la rue.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Une librairie, où l’on achète des livres : *bookshop* (britannique) ou *bookstore* (américain, canadien).",
+        "Et attention au mot « coin » : en anglais, *coin* est une pièce de monnaie."
+      ],
+      "solution": "***There's a bookshop on the corner.*** « Librairie » se dit *bookshop* ou *bookstore* ; « coin (de rue) » se dit *corner*, avec *on* ou *at*. On peut ajouter *of the street*.",
+      "answers": [
+        "There's a bookshop on the corner",
+        "There is a bookshop on the corner",
+        "There's a bookstore on the corner",
+        "There is a bookstore on the corner",
+        "There's a bookshop on the corner of the street",
+        "There is a bookshop on the corner of the street",
+        "There's a bookstore on the corner of the street",
+        "There is a bookstore on the corner of the street",
+        "There's a bookshop at the corner",
+        "There is a bookshop at the corner",
+        "There's a bookstore at the corner",
+        "There is a bookstore at the corner",
+        "There's a bookshop at the corner of the street",
+        "There is a bookshop at the corner of the street",
+        "There's a bookstore at the corner of the street",
+        "There is a bookstore at the corner of the street"
+      ],
+      "feedback": [
+        {
+          "match": "There's a library on the corner",
+          "message": "Pas encore : *library* veut dire « bibliothèque ». La librairie se dit *bookshop* ou *bookstore*."
+        },
+        {
+          "match": "There is a library on the corner",
+          "message": "Pas encore : *library* veut dire « bibliothèque ». La librairie se dit *bookshop* ou *bookstore*."
+        },
+        {
+          "match": "There's a bookshop at the coin of the street",
+          "message": "Presque : *coin* veut dire « pièce de monnaie ». Le coin de la rue se dit *the corner*."
+        },
+        {
+          "match": "There is a bookshop in the corner of the street",
+          "message": "Presque : *in the corner* désigne le coin d’une pièce. Pour une rue : *on the corner* ou *at the corner*."
+        },
+        {
+          "match": "There's a bookshop in the corner of the street",
+          "message": "Presque : *in the corner* désigne le coin d’une pièce. Pour une rue : *on the corner* ou *at the corner*."
+        }
+      ]
+    },
+    {
+      "id": "an-faux-amis-possibly",
+      "type": "choice",
+      "prompt": "Traduisez : **Je pourrais éventuellement passer demain.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Éventuellement » veut dire « peut-être, le cas échéant ».",
+        "*eventually* veut dire « finalement, à la longue » : ce n’est pas le bon."
+      ],
+      "solution": "***I could possibly come by tomorrow.*** « Éventuellement » se dit *possibly*, *perhaps* ou *if necessary*. *Eventually* veut dire « finalement, à la longue » : *I could eventually come by* n’a pas de sens ici.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I could possibly come by tomorrow.*",
+          "correct": true,
+          "feedback": "Exactement ! *possibly* = « éventuellement, peut-être »."
+        },
+        {
+          "id": "b",
+          "label": "*I could eventually come by tomorrow.*",
+          "correct": false,
+          "feedback": "Pas encore : *eventually* veut dire « finalement, au bout d’un long moment »."
+        },
+        {
+          "id": "c",
+          "label": "*I could actually come by tomorrow.*",
+          "correct": false,
+          "feedback": "Pas encore : *actually* veut dire « en fait » ; la phrase voudrait dire « en fait, je pourrais passer demain »."
+        },
+        {
+          "id": "d",
+          "label": "*I could finally come by tomorrow.*",
+          "correct": false,
+          "feedback": "Pas encore : *finally* veut dire « enfin, finalement », pas « peut-être »."
+        }
+      ]
+    },
+    {
+      "id": "an-faux-amis-eventually-found",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Nous avons fini par trouver l’hôtel.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Finir par » : c’est justement le sens de *eventually*.",
+        "Un récit au passé : *past simple* (*find, found, found*)."
+      ],
+      "solution": "***We eventually found the hotel.*** *Eventually* traduit très bien « finir par » : le résultat arrive après un long moment. On dit aussi *In the end, we found the hotel* ou *We finally found the hotel*.",
+      "answers": [
+        "We eventually found the hotel",
+        "Eventually we found the hotel",
+        "Eventually, we found the hotel",
+        "We found the hotel eventually",
+        "We finally found the hotel",
+        "Finally we found the hotel",
+        "Finally, we found the hotel",
+        "In the end we found the hotel",
+        "In the end, we found the hotel",
+        "We found the hotel in the end",
+        "At last we found the hotel",
+        "At last, we found the hotel"
+      ],
+      "feedback": [
+        {
+          "match": "We finished by finding the hotel",
+          "message": "Presque : c’est un calque de « finir par ». En anglais : *We eventually found the hotel*."
+        },
+        {
+          "match": "We finished to find the hotel",
+          "message": "Pas encore : c’est un calque de « finir par ». Dites *We eventually found the hotel*."
+        },
+        {
+          "match": "We possibly found the hotel",
+          "message": "Pas encore : *possibly* veut dire « peut-être ». Pour « finir par » : *eventually*."
+        },
+        {
+          "match": "We eventually finded the hotel",
+          "message": "Presque : *find* est irrégulier : *found*."
+        }
+      ]
+    },
+    {
+      "id": "an-faux-amis-sensitive",
+      "type": "choice",
+      "prompt": "Traduisez : **Elle est très sensible : elle pleure facilement.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En anglais, *sensible* veut dire « raisonnable »."
+      ],
+      "solution": "***She's very sensitive.*** Le français « sensible » se dit *sensitive*. *She's very sensible* voudrait dire « elle est très raisonnable », ce qui ne colle pas avec les larmes faciles.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*She's very sensitive.*",
+          "correct": true,
+          "feedback": "Exactement ! « sensible » = *sensitive*."
+        },
+        {
+          "id": "b",
+          "label": "*She's very sensible.*",
+          "correct": false,
+          "feedback": "Pas encore : *sensible* veut dire « raisonnable, sensée »."
+        },
+        {
+          "id": "c",
+          "label": "*She's very sensual.*",
+          "correct": false,
+          "feedback": "Pas encore : *sensual* veut dire « sensuelle », un tout autre sens."
+        },
+        {
+          "id": "d",
+          "label": "*She's very sensational.*",
+          "correct": false,
+          "feedback": "Pas encore : *sensational* veut dire « sensationnelle, extraordinaire »."
+        }
+      ]
+    },
+    {
+      "id": "an-faux-amis-sensible-decision",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **C’est une décision raisonnable.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le faux ami *sensible* est ici le bon mot !",
+        "*reasonable* et *wise* conviennent aussi."
+      ],
+      "solution": "***That's a sensible decision.*** Voici *sensible* dans son vrai sens : « raisonnable, sensé ». On accepte aussi *It's a sensible decision*, *a reasonable decision* ou *a wise decision*.",
+      "answers": [
+        "That's a sensible decision",
+        "That is a sensible decision",
+        "It's a sensible decision",
+        "It is a sensible decision",
+        "That's a reasonable decision",
+        "That is a reasonable decision",
+        "It's a reasonable decision",
+        "It is a reasonable decision",
+        "That's a wise decision",
+        "That is a wise decision",
+        "It's a wise decision",
+        "It is a wise decision"
+      ],
+      "feedback": [
+        {
+          "match": "That's a sensitive decision",
+          "message": "Pas encore : *sensitive* veut dire « sensible, délicat ». Une décision sensée est *sensible* : *That's a sensible decision*."
+        },
+        {
+          "match": "It's a sensitive decision",
+          "message": "Pas encore : *a sensitive decision* serait une décision délicate. Pour « raisonnable » : *a sensible decision*."
+        },
+        {
+          "match": "It's a raisonable decision",
+          "message": "Presque : en anglais, on écrit *reasonable*, avec *ea*."
+        },
+        {
+          "match": "That's a raisonable decision",
+          "message": "Presque : en anglais, on écrit *reasonable*, avec *ea*."
+        }
+      ]
+    },
+    {
+      "id": "an-faux-amis-attended",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **J’ai assisté à la réunion hier.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*assist* veut dire « aider ». Pour « assister à » une réunion, cherchez un autre verbe, qui ressemble à « attendre »…",
+        "*yesterday* : moment terminé, *past simple*."
+      ],
+      "solution": "***I attended the meeting yesterday.*** « Assister à » une réunion se dit *attend* (sans préposition), ou plus simplement *be at* ou *go to*. Avec *yesterday*, le *past simple* s’impose.",
+      "answers": [
+        "I attended the meeting yesterday",
+        "Yesterday I attended the meeting",
+        "Yesterday, I attended the meeting",
+        "I was at the meeting yesterday",
+        "Yesterday I was at the meeting",
+        "Yesterday, I was at the meeting",
+        "I went to the meeting yesterday",
+        "Yesterday I went to the meeting",
+        "Yesterday, I went to the meeting"
+      ],
+      "feedback": [
+        {
+          "match": "I assisted at the meeting yesterday",
+          "message": "Pas encore : *assist* veut dire « aider ». Pour « assister à » : *I attended the meeting yesterday*."
+        },
+        {
+          "match": "I assisted the meeting yesterday",
+          "message": "Pas encore : *assist* veut dire « aider ». Pour « assister à » : *I attended the meeting yesterday*."
+        },
+        {
+          "match": "I assisted to the meeting yesterday",
+          "message": "Pas encore : c’est un calque de « assister à ». Dites *I attended the meeting yesterday*."
+        },
+        {
+          "match": "I attended to the meeting yesterday",
+          "message": "Presque : *attend* se construit sans préposition : *I attended the meeting*. (*attend to* veut dire « s’occuper de ».)"
+        },
+        {
+          "match": "I have attended the meeting yesterday",
+          "message": "Presque : avec *yesterday*, moment terminé, le *past simple* : *I attended*."
+        }
+      ]
+    },
+    {
+      "id": "an-faux-amis-assist-you",
+      "type": "choice",
+      "prompt": "À l’accueil d’un hôtel à Londres, une affiche dit : *Our staff will be happy to assist you.* Qu’est-ce que cela veut dire ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*assist* est un faux ami : il ne veut pas dire « assister à »."
+      ],
+      "solution": "***Notre personnel se fera un plaisir de vous aider.*** *Assist* veut dire « aider », dans un registre soutenu, typique des hôtels et des administrations. Dans la conversation, on dirait *help*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Notre personnel se fera un plaisir de vous aider.",
+          "correct": true,
+          "feedback": "Exactement ! *assist* = « aider » (soutenu)."
+        },
+        {
+          "id": "b",
+          "label": "Notre personnel se fera un plaisir d’assister à vos réunions.",
+          "correct": false,
+          "feedback": "Pas encore : « assister à » se dirait *attend*."
+        },
+        {
+          "id": "c",
+          "label": "Notre personnel se fera un plaisir de vous attendre.",
+          "correct": false,
+          "feedback": "Pas encore : « attendre » se dirait *wait for*."
+        },
+        {
+          "id": "d",
+          "label": "Notre personnel se fera un plaisir de vous regarder.",
+          "correct": false,
+          "feedback": "Pas encore : « regarder » se dirait *watch* ou *look at*."
+        }
+      ]
+    },
+    {
+      "id": "an-faux-amis-disappointment",
+      "type": "choice",
+      "prompt": "Le film était décevant. Comment dites-vous : **Quelle déception !**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*deception* veut dire « tromperie »."
+      ],
+      "solution": "***What a disappointment!*** « Déception » se dit *disappointment*, et « déçu », *disappointed*. *Deception* veut dire « tromperie, supercherie » : *What a deception!* laisserait entendre qu’on vous a menti.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*What a disappointment!*",
+          "correct": true,
+          "feedback": "Exactement ! « déception » = *disappointment*."
+        },
+        {
+          "id": "b",
+          "label": "*What a deception!*",
+          "correct": false,
+          "feedback": "Pas encore : *deception* veut dire « tromperie ». On croirait qu’on vous a menti !"
+        },
+        {
+          "id": "c",
+          "label": "*What a deceit!*",
+          "correct": false,
+          "feedback": "Pas encore : *deceit* veut aussi dire « tromperie, malhonnêteté »."
+        },
+        {
+          "id": "d",
+          "label": "*What a disappointing!*",
+          "correct": false,
+          "feedback": "Presque : *disappointing* est un adjectif (« décevant »). Après *What a…*, il faut le nom : *disappointment*."
+        }
+      ]
+    },
+    {
+      "id": "an-faux-amis-pretending",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduisez en anglais : **Il ne dort pas, il fait semblant.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*pretend* ressemble à « prétendre », mais veut dire « faire semblant ».",
+        "En ce moment : le présent en *-ing* (*He isn't sleeping, he's…*)."
+      ],
+      "solution": "***He isn't sleeping, he's pretending.*** *Pretend* veut dire « faire semblant ». On dit aussi *He's not asleep, he's pretending*. « Prétendre » (affirmer) se dirait *claim*.",
+      "answers": [
+        "He isn't sleeping, he's pretending",
+        "He's not sleeping, he's pretending",
+        "He is not sleeping, he is pretending",
+        "He isn't sleeping, he is pretending",
+        "He's not sleeping, he is pretending",
+        "He is not sleeping, he's pretending",
+        "He isn't asleep, he's pretending",
+        "He's not asleep, he's pretending",
+        "He is not asleep, he is pretending",
+        "He isn't sleeping; he's pretending",
+        "He's not asleep; he's pretending",
+        "He isn't sleeping, he's just pretending",
+        "He's not asleep, he's just pretending",
+        "He's not sleeping, he's just pretending"
+      ],
+      "feedback": [
+        {
+          "match": "He isn't sleeping, he's claiming",
+          "message": "Pas encore : *claim* veut dire « prétendre, affirmer ». « Faire semblant » se dit *pretend*."
+        },
+        {
+          "match": "He doesn't sleep, he pretends",
+          "message": "Presque : en ce moment, on emploie le présent en *-ing* : *He isn't sleeping, he's pretending*."
+        },
+        {
+          "match": "He isn't sleeping, he's making semblance",
+          "message": "Pas encore : c’est un calque de « faire semblant ». Dites *he's pretending*."
+        },
+        {
+          "match": "He isn't sleeping, he does as if",
+          "message": "Pas encore : c’est un calque. « Faire semblant » se dit *pretend* : *he's pretending*."
+        }
+      ]
+    },
+    {
+      "id": "an-faux-amis-claims",
+      "type": "choice",
+      "prompt": "Traduisez : **Il prétend être médecin.** (il l’affirme, mais vous en doutez)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*pretend* veut dire « faire semblant », pas « affirmer ».",
+        "Cherchez le verbe qui veut dire « affirmer, soutenir »."
+      ],
+      "solution": "***He claims to be a doctor.*** « Prétendre » au sens d’« affirmer » se dit *claim*. *He pretends to be a doctor* voudrait dire « il fait semblant d’être médecin », comme un enfant qui joue au docteur.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*He claims to be a doctor.*",
+          "correct": true,
+          "feedback": "Exactement ! *claim* = « prétendre, affirmer »."
+        },
+        {
+          "id": "b",
+          "label": "*He pretends to be a doctor.*",
+          "correct": false,
+          "feedback": "Pas encore : *pretend* veut dire « faire semblant ». On imagine un enfant qui joue au docteur."
+        },
+        {
+          "id": "c",
+          "label": "*He demands to be a doctor.*",
+          "correct": false,
+          "feedback": "Pas encore : *demand* veut dire « exiger »."
+        },
+        {
+          "id": "d",
+          "label": "*He pretends being a doctor.*",
+          "correct": false,
+          "feedback": "Pas encore : *pretend* est un faux ami, et il se construit avec *to*."
+        }
+      ]
+    },
+    {
+      "id": "an-faux-amis-location",
+      "type": "choice",
+      "prompt": "Une amie montre la photo d’un café au bord du lac, à Montréal : *What a great location!* Que veut-elle dire ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*location* est un faux ami : il ne parle pas de louer."
+      ],
+      "solution": "***Quel emplacement formidable !*** *Location* veut dire « emplacement, lieu, endroit ». La location (le fait de louer) se dit *rental* ou, au Royaume-Uni pour une voiture, *hire* : *car rental*, *car hire*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Quel emplacement formidable !",
+          "correct": true,
+          "feedback": "Exactement ! *location* = « emplacement, lieu »."
+        },
+        {
+          "id": "b",
+          "label": "Quelle belle location !",
+          "correct": false,
+          "feedback": "Pas encore : la location (le fait de louer) se dit *rental*."
+        },
+        {
+          "id": "c",
+          "label": "Quel loyer intéressant !",
+          "correct": false,
+          "feedback": "Pas encore : le loyer se dit *rent*."
+        },
+        {
+          "id": "d",
+          "label": "Quelle bonne idée de sortie !",
+          "correct": false,
+          "feedback": "Pas encore : *location* désigne un lieu, pas une sortie."
+        }
+      ]
+    }
+  ]
+}

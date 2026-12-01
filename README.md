@@ -22,6 +22,7 @@ Lumenary Lingua is the language division of [Lumenary Academy](https://lumenary.
 | 英语（中文讲授） (`content/lingua/yingyu/`) | Chinese (Simplified) | A1 to C2, 36 lessons | `/zh-Hans/yingyu/` |
 | الإنجليزية بالعربية (`content/lingua/injiliziya/`) | Arabic | A1 to C2, 36 lessons | `/ar/injiliziya/` |
 | Kiingereza kwa Kiswahili, English taught in Swahili (`content/lingua/kiingereza/`) | Swahili | A1 to C2, 36 lessons | `/sw/kiingereza/` |
+| Anglais, enseigné en français, English taught in French (`content/lingua/anglais/`) | French | A1 to C2, 36 lessons | `/fr/anglais/` |
 | الفرنسية بالعربية (`content/lingua/faransiya/`) | Arabic | A1 to C2, 36 lessons | `/ar/faransiya/` |
 
 Each course follows the six levels of the Common European Framework of Reference for Languages, six lessons per level. English, taught in English, is the one course taught in the language it teaches: it is for people who already read a little English, or who want to learn English through English. Its A1 and A2 lessons explain everything in very plain English (short sentences, the most common words, many examples), and the explanations grow richer level by level. Every lesson was drafted with AI assistance and is awaiting review by a human teacher of the language, as the site says on every course page. More language pairs are planned; the front page lists them.
