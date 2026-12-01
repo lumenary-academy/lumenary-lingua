@@ -100,7 +100,7 @@ Every non-English interface string is an unreviewed machine draft. Most come fro
 - `nav.courses`, `nav.short.courses`
 - `lingua.eyebrow`, `lingua.coursesTitle`, `lingua.learn`, `lingua.taughtIn`
 - `lingua.howTitle`, `lingua.howLevels`, `lingua.howLessons`, `lingua.howListen`, `lingua.howFree` (reworded on 22 November 2026: it now says "no third-party ads", not "no advertising")
-- `lingua.pairsTitle`, `lingua.pairsLead`, `lingua.pairLearn`, `lingua.pairVia`, `lingua.pairStatus` (`lingua.pairsLead` was reworded on 1 December 2026, when the third pair opened: "The first three pairs are open")
+- `lingua.pairsTitle`, `lingua.pairsLead`, `lingua.pairLearn`, `lingua.pairVia`, `lingua.pairStatus` (`lingua.pairsLead` and `lingua.about.what` were reworded on 1 December 2026 to name no count and no list of courses, so a new course never needs them changed)
 - `lingua.academyTitle`, `lingua.here`, `lingua.visitAcademy`, `lingua.footerMission`
 - `lingua.scientiaText` (added on 22 November 2026: the Lumenary Scientia card on the front page, copied from @lumenary/core's `divisions.scientiaText` drafts with "no advertising" changed to "no third-party ads"; the core string itself still says "no advertising")
 - `lingua.about.title`, `lingua.about.lead`, `lingua.about.what`, `lingua.about.free`, `lingua.about.review`, `lingua.about.reflection`, `lingua.about.source` (`lingua.about.free` was reworded on 22 November 2026: it now says "no third-party ads", not "no advertising"; `lingua.about.what` on 1 December 2026, to name English taught in English)
