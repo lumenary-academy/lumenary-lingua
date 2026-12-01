@@ -1,19 +1,30 @@
 # Achievements
 
-Lumenary Lingua's achievements are small milestones read from the learner's own progress. They count only learning: lessons opened, exercises solved, levels and courses worked through. There is nothing commercial in them (no tutors, classes, paid courses, purchases, sign-ups, sharing or inviting), and nothing that pressures: no streaks, no rankings, no deadlines, nothing to lose.
+Lumenary Lingua's achievements are small milestones read from the learner's own progress. They count only learning: lessons opened, exercises solved, words practised, levels and courses worked through. There is nothing commercial in them (no tutors, classes, paid courses, purchases, sign-ups, sharing or inviting), and nothing that pressures: no streaks, no rankings, no deadlines, nothing to lose.
 
 They are part of progress tracking, which is off by default. A learner switches it on at `/<locale>/progress/` ("My progress" in the header); everything then stays in their browser (`localStorage`), and nothing is sent anywhere. Switching it off, or deleting saved progress, deletes the achievements too. The apps for iOS and Android carry the same pages, so they work there too, offline.
 
 The engine, the list, the unlock notice and the switch come from [@lumenary/core](https://github.com/lumenary-academy/lumenary-core) (`@lumenary/core/achievements`; its `docs/achievements.md` describes how they work). This site adds:
 
 - `src/lib/achievements.ts`: the list below. Ids are frozen: never rename or reuse one, because learners' browsers store them. `tests/achievements.test.ts` pins the list, checks every title and description exists in every locale, and checks the wording against a list of commercial and competitive words.
-- `src/app/achievements.json/route.ts`: the catalogue (each course's levels and lessons, and how many exercises each lesson has), written to `/achievements.json` by the static export.
+- `src/app/achievements.json/route.ts` (`src/lib/catalogue.ts`): the catalogue (each course's levels and lessons, and how many exercises each lesson has; and, as the site's own data, how many words each course and each level teaches), written to `/achievements.json` by the static export.
 - `src/app/[locale]/progress/page.tsx` and `src/components/Achievements.tsx`: the progress page (the switch, lessons opened and exercises solved in each course, the achievements) and the notice in the layout.
 
 ## What is recorded
 
 - **Lessons opened**: a course's lesson page records `"<course>/<slug>"` (`spanish/sounds-and-greetings`) when it opens.
 - **Exercises solved**: each exercise, by id, with the lessons it was solved in. An exercise counts towards a lesson, level or course only where it was solved there.
+- **Words practised**: in the vocabulary practice, each word answered, under `vocab` in the same store (see the README's "Vocabulary practice"): in Write keyed `vocab:<course>/<word>`, in Read `vocab-read:<course>/<word>`, with right answers, tries, and `in`, the levels it was answered right in.
+
+### How the words are counted
+
+The "Words" achievements read those records through @lumenary/core's `custom` measure (`src/lib/achievements.ts`):
+
+- **A word is a course's word**: its key is the course and the word. The same word in two courses (English taught in English and English taught in French both teach "hello") counts once in each, so twice in the totals.
+- **Written correctly** means right at least once in Write, whatever came before or after: a word missed and then written right counts; a word only ever missed does not.
+- **`words-read-100`** counts Read's records alone, words whose meaning was chosen right at least once. Read and Write never count for each other.
+- **A level** (`vocab-level`) counts the words written right in that level's practice (a level's round or one of its lessons' rounds), against the level's distinct words. **A course** (`vocab-course`) counts every word of the course written right, against the course's distinct words; a word met in two levels counts once there. Both totals come from the lessons' committed `vocab.json` (`vocabTotals` in `src/lib/vocab.ts`), served in `/achievements.json`, so they are right before a learner opens a level; a level with fewer than four words, too few for a round, is left out. Words written on 1 December 2026 before levels were recorded count towards the word totals and the whole course, but not towards a level.
+- **`vocab-courses-2`** counts courses with any word answered, in Read or Write, right or not.
 
 "A course" below is any one course: the progress shown for "Level A1 practised" is the course nearest to it.
 
@@ -38,5 +49,13 @@ The engine, the list, the unlock notice and the switch come from [@lumenary/core
 | Courses | `course-explored` | The whole course | Open every lesson of a course. |
 | Courses | `course-complete` | A course from start to finish | Solve every exercise in a course, from A1 to C2. |
 | Courses | `courses-2` | A second course | Open a lesson in two different courses. |
+| Words | `first-word` | First word | Write your first word correctly. |
+| Words | `words-50` | Fifty words | Write fifty different words correctly. |
+| Words | `words-250` | Two hundred and fifty words | Write two hundred and fifty different words correctly. |
+| Words | `words-1000` | A thousand words | Write a thousand different words correctly. |
+| Words | `words-read-100` | A hundred meanings | In Read, choose the right meaning for a hundred different words. |
+| Words | `vocab-level` | Every word of a level | Write every word of one level of a course correctly. |
+| Words | `vocab-course` | Every word of a course | Write every word of a course correctly, from A1 to C2. |
+| Words | `vocab-courses-2` | Words in two courses | Practise words in two different courses. |
 
-The titles and descriptions are `achievements.titles.<id>` and `achievements.descriptions.<id>` in `src/i18n/messages/<locale>.json`. Their non-English versions are unreviewed machine drafts, like the rest of the interface (see the README).
+The titles and descriptions are `achievements.titles.<id>` and `achievements.descriptions.<id>` in `src/i18n/messages/<locale>.json`, and the heading "Words" is Lingua's own `achievements.groups.words` (the other headings are @lumenary/core's). Their non-English versions are unreviewed machine drafts, like the rest of the interface (see the README).

@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { acceptedByMeaning, answerKey, meaningKey, type VocabEntry } from "../../scripts/vocab-answers.mjs";
 import { courses } from "@/lib/site";
+import type { VocabTotals } from "@/lib/achievements";
 import type { LevelWord, VocabLevelFile } from "@/lib/vocab-round";
 
 /**
@@ -82,4 +83,26 @@ export function levelFile(coursePath: string, levelId: string): VocabLevelFile {
 /** How many words a lesson's own round has (its words, each once). */
 export function lessonCount(coursePath: string, slug: string): number {
   return new Set(lessonWords(coursePath, slug).map((w) => w.word)).size;
+}
+
+/**
+ * How many words each course teaches, for the vocabulary achievements (the catalogue's `site` data): per
+ * level, its distinct words as Write keys them (`vocabKey`); per course, its distinct words, a word met
+ * in two levels once. Only levels with a round count (at least `MIN_ROUND` words), since a level too
+ * small for one cannot be practised.
+ */
+export function vocabTotals(): VocabTotals {
+  const vocab: VocabTotals["vocab"] = {};
+  for (const c of courses.getCourses()) {
+    const levels: Record<string, number> = {};
+    const all = new Set<string>();
+    for (const level of courseVocab(c.path)) {
+      const words = new Set(level.words.map((w) => w.w.normalize("NFC")));
+      if (words.size < MIN_ROUND) continue;
+      levels[level.id] = words.size;
+      for (const w of words) all.add(w);
+    }
+    if (all.size > 0) vocab[c.path] = { levels, words: all.size };
+  }
+  return { vocab };
 }

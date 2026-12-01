@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { achievementCatalogue } from "@lumenary/core/achievements/catalogue";
 import { PageHeader } from "@lumenary/core/ui";
 import { LinguaProgress } from "@/components/Achievements";
+import { linguaCatalogue } from "@/lib/catalogue";
 import { courses, href, i18n } from "@/lib/site";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function ProgressPage({ params }: { params: Promise<{ locale: string }> }) {
   const locale = await i18n.resolveLocale(params);
   const t = await i18n.getT(locale);
-  const catalogue = achievementCatalogue(courses);
+  const catalogue = linguaCatalogue();
   const list = courses.getCourses().map((c) => ({ key: c.path, title: c.course.title, lang: c.course.locale, href: href(locale, c.path) }));
   return (
     <i18n.Messages locale={locale} ns={["progress", "achievements", "vocab.progressWords"]}>

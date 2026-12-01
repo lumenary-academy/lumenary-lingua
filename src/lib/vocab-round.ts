@@ -44,20 +44,44 @@ export const ROUND_SIZE = 10;
  */
 export const VOCAB_PREFIX = "vocab:";
 export const vocabKey = (course: string, word: string) => `${VOCAB_PREFIX}${course}/${word.normalize("NFC")}`;
+/**
+ * Where a word's Read practice is kept, in the same `vocab` map: `vocab-read:<course>/<word>`. It never
+ * starts with `vocab:`, so Read never changes what Write records, ranks or counts.
+ */
+export const READ_PREFIX = "vocab-read:";
+export const readKey = (course: string, word: string) => `${READ_PREFIX}${course}/${word.normalize("NFC")}`;
 
-/** One word's record: how often it was written right, and tried, and whether the last try missed. */
+/** A record's course and word, from its key (`vocab:` or `vocab-read:`); null for any other key. */
+export function parseVocabKey(key: string): { mode: Mode; course: string; word: string } | null {
+  const mode: Mode | null = key.startsWith(VOCAB_PREFIX) ? "write" : key.startsWith(READ_PREFIX) ? "read" : null;
+  if (!mode) return null;
+  const rest = key.slice((mode === "write" ? VOCAB_PREFIX : READ_PREFIX).length);
+  const slash = rest.indexOf("/");
+  return slash > 0 ? { mode, course: rest.slice(0, slash), word: rest.slice(slash + 1) } : null;
+}
+
+/**
+ * One word's record: how often it was answered right, and tried, and whether the last try missed; and
+ * `in`, the levels whose practice it was answered right in (recorded since the vocabulary achievements;
+ * older records have none, and count for no level).
+ */
 export interface VocabRecord {
   right: number;
   tries: number;
   missed: boolean;
   updatedAt: string;
+  in?: string[];
 }
 export type VocabRecords = Record<string, VocabRecord>;
 
-/** The records after one checked Write answer (pure). */
-export function withVocabAttempt(records: VocabRecords | undefined, key: string, right: boolean, now: string): VocabRecords {
+/** The records after one checked answer (pure); a right one adds the level it was practised in to `in`. */
+export function withVocabAttempt(records: VocabRecords | undefined, key: string, right: boolean, now: string, level?: string): VocabRecords {
   const prev = records?.[key] ?? { right: 0, tries: 0, missed: false, updatedAt: "" };
-  return { ...records, [key]: { right: prev.right + (right ? 1 : 0), tries: prev.tries + 1, missed: !right, updatedAt: now } };
+  const levels = new Set(prev.in ?? []);
+  if (right && level) levels.add(level);
+  const next: VocabRecord = { right: prev.right + (right ? 1 : 0), tries: prev.tries + 1, missed: !right, updatedAt: now };
+  if (levels.size > 0) next.in = [...levels];
+  return { ...records, [key]: next };
 }
 
 /** A meaning as compared: case, spacing and a final full stop aside. */
