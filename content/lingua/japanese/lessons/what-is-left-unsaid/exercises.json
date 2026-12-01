@@ -1,0 +1,292 @@
+{
+  "lesson": "what-is-left-unsaid",
+  "exercises": [
+    {
+      "id": "ja-unsaid-iku",
+      "type": "choice",
+      "prompt": "Two friends: 「行く？」「行く。」 Who is going, in each line?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A question to a friend is usually about the friend.",
+        "The answer is about the person answering."
+      ],
+      "options": [
+        { "id": "a", "label": "\"Are you going?\" \"I am.\"", "correct": true, "feedback": "Yes: the context supplies \"you\" in the question and \"I\" in the answer." },
+        { "id": "b", "label": "\"Is he going?\" \"He is.\"", "correct": false, "feedback": "Not yet: without any mention of a third person, a question to a friend is about the friend." },
+        { "id": "c", "label": "\"Am I going?\" \"You are.\"", "correct": false, "feedback": "Not yet: you would hardly ask a friend whether you yourself are going." },
+        { "id": "d", "label": "The sentences are incomplete and cannot be understood.", "correct": false, "feedback": "Not yet: they are complete, natural Japanese. The subject is supplied by the context." }
+      ],
+      "solution": "**\"Are you going?\" \"I am.\"** Japanese needs a verb, not a subject. Adding あなたは or 私は here would sound emphatic, as if contrasting you with someone else."
+    },
+    {
+      "id": "ja-unsaid-tanaka",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Diary entry from the lesson: 昨日、駅で田中さんに会った。久しぶりだったので、少し話した。元気そうだった。来月、結婚するらしい。お祝いを送ろうと思う。 Who is getting married? Type the name, in kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the ending of 結婚するらしい.",
+        "らしい reports something heard about someone else."
+      ],
+      "answers": [
+        "田中さん",
+        "たなかさん",
+        "田中",
+        "たなか"
+      ],
+      "feedback": [
+        { "match": "私", "message": "Not yet: らしい marks hearsay about someone else, so it is not the writer. The writer's own plan is the last sentence, お祝いを送ろうと思う." },
+        { "match": "わたし", "message": "Not yet: らしい marks hearsay about someone else, so it is not the writer. The writer's own plan is the last sentence, お祝いを送ろうと思う." }
+      ],
+      "solution": "**田中さん.** らしい (\"apparently, I hear\") reports something about someone else, and the only other person in the entry is Tanaka. The writer is the subject of 会った and of 送ろうと思う, a statement of one's own intention."
+    },
+    {
+      "id": "ja-unsaid-sou",
+      "type": "choice",
+      "prompt": "In the same diary entry, who 元気そうだった (looked well)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "〜そう describes an appearance, seen from outside.",
+        "You do not usually describe your own appearance this way."
+      ],
+      "options": [
+        { "id": "a", "label": "The writer", "correct": false, "feedback": "Not yet: 〜そう is how something looks from outside; a writer would not usually say this of themselves." },
+        { "id": "b", "label": "Tanaka", "correct": true, "feedback": "Yes: the writer saw Tanaka, and Tanaka looked well." },
+        { "id": "c", "label": "The station", "correct": false, "feedback": "Not yet: 元気 describes a person's health and spirits, not a place." },
+        { "id": "d", "label": "It cannot be known", "correct": false, "feedback": "Not yet: the grammar gives a clear clue. Look at 〜そう." }
+      ],
+      "solution": "**Tanaka.** 〜そうだ of appearance (\"looks …\") describes what the writer saw. Clues like 〜そう, らしい, 〜がる, honorifics and giving verbs (くれる, あげる) tell you who the subject is when no one names it."
+    },
+    {
+      "id": "ja-unsaid-chotto",
+      "type": "choice",
+      "prompt": "You invite a colleague to dinner on Friday. She answers: 金曜日はちょっと…。 What is she telling you?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The sentence is left open.",
+        "What would the missing part be?"
+      ],
+      "options": [
+        { "id": "a", "label": "She can come for a little while.", "correct": false, "feedback": "Not yet: ちょっと literally means \"a little\", but trailing off like this is a refusal." },
+        { "id": "b", "label": "Friday doesn't suit her: a polite no.", "correct": true, "feedback": "Yes: ちょっと…, left open, is one of the commonest gentle refusals." },
+        { "id": "c", "label": "She wants you to choose a smaller restaurant.", "correct": false, "feedback": "Not yet: the ちょっと refers to Friday, the time you suggested." },
+        { "id": "d", "label": "She didn't hear you.", "correct": false, "feedback": "Not yet: she answered about Friday, so she heard." }
+      ],
+      "solution": "**A polite no.** 〜はちょっと… leaves the refusal unspoken: \"Friday is a bit … (difficult)\". A kind reply helps her: そうですか、じゃあ、また今度。 or ほかの日はどうですか。"
+    },
+    {
+      "id": "ja-unsaid-samui",
+      "type": "choice",
+      "prompt": "A guest sitting near an open window says: ちょっと寒いんですけど…。 What is the most helpful response?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The sentence states a problem and leaves the request unspoken.",
+        "Offer what the guest has not asked for in so many words."
+      ],
+      "options": [
+        { "id": "a", "label": "そうですね、今日は寒いですね。", "correct": false, "feedback": "Almost: that is polite, but it misses the unspoken request." },
+        { "id": "b", "label": "あ、窓、閉めましょうか。", "correct": true, "feedback": "Yes: you complete the sentence by offering what is needed." },
+        { "id": "c", "label": "けど、何ですか。", "correct": false, "feedback": "Not yet: asking for the rest of the sentence would sound blunt; the situation already tells you." },
+        { "id": "d", "label": "私は寒くないです。", "correct": false, "feedback": "Not yet: that answers a statement the guest did not really make." }
+      ],
+      "solution": "**あ、窓、閉めましょうか。** ちょっと寒いんですけど… states the problem and leaves the request open; the listener completes it with an offer. This is 察し: understanding what is meant from what is not said."
+    },
+    {
+      "id": "ja-unsaid-kedo",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Complete the soft, open request with the right connective: ペンを忘れてしまったんです＿＿… (so the listener can offer to lend one). Type kana.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A sentence left open often ends in \"but …\".",
+        "Polite: が; conversational: けど."
+      ],
+      "answers": [
+        "が",
+        "けど",
+        "けれど",
+        "けれども"
+      ],
+      "feedback": [
+        { "match": "から", "message": "Almost: から (so …) is possible, but the usual way to leave a request open is が or けど." }
+      ],
+      "solution": "**が** or **けど** (also けれど, けれども): ペンを忘れてしまったんですが… The problem is stated, the favour is left unspoken, and the listener can offer: よかったら、これ、使ってください。 Remember that this が and けど often introduce background rather than meaning \"but\"."
+    },
+    {
+      "id": "ja-unsaid-aizuchi",
+      "type": "choice",
+      "prompt": "In a meeting, the client says はい、はい、ええ while you explain your proposal. What do these responses most likely mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "They are 相づち.",
+        "Agreement has to be checked separately."
+      ],
+      "options": [
+        { "id": "a", "label": "\"Yes, we accept your proposal.\"", "correct": false, "feedback": "Not yet: 相づち do not signal agreement. Check the decision at the end." },
+        { "id": "b", "label": "\"I'm listening; go on.\"", "correct": true, "feedback": "Yes: 相づち keep the conversation flowing and show attention." },
+        { "id": "c", "label": "\"Please hurry up.\"", "correct": false, "feedback": "Not yet: frequent responses are normal, polite listening, not impatience." },
+        { "id": "d", "label": "\"I disagree.\"", "correct": false, "feedback": "Not yet: they say nothing about agreement either way." }
+      ],
+      "solution": "**\"I'm listening.\"** 相づち (はい, ええ, うん, なるほど, そうなんですか) show attention. To know whether the client agrees, ask at the end: では、この方向で進めてよろしいでしょうか。"
+    },
+    {
+      "id": "ja-unsaid-hee",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "A colleague tells you she ran a full marathon last weekend. Type a 相づち that shows interested surprise. Type kana or kanji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A short sound of surprise works.",
+        "Or a polite \"is that so?\" or \"really?\"."
+      ],
+      "answers": [
+        "へえ",
+        "へえー",
+        "へー",
+        "えー",
+        "えっ",
+        "そうなんですか",
+        "本当ですか",
+        "ほんとうですか",
+        "すごいですね",
+        "すごい",
+        "そうなんだ",
+        "本当に",
+        "ほんとうに"
+      ],
+      "feedback": [
+        { "match": "はい", "message": "Almost: はい shows you are listening, but not surprise. Try へえ, or そうなんですか." }
+      ],
+      "solution": "**へえ** or **そうなんですか** (also 本当ですか, すごいですね). Then keep listening with short responses: うんうん, なるほど, 大変でしたね."
+    },
+    {
+      "id": "ja-unsaid-enryo-sign",
+      "type": "choice",
+      "prompt": "A sign in a museum says: 撮影はご遠慮ください. What does it mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "遠慮 is holding back.",
+        "It is polite in form; what is it in substance?"
+      ],
+      "options": [
+        { "id": "a", "label": "Please take photographs without hesitation.", "correct": false, "feedback": "Not yet: \"without hesitation\" would be ご遠慮なく. Here you are asked to hold back." },
+        { "id": "b", "label": "Please do not take photographs.", "correct": true, "feedback": "Yes: a polite request in form, a rule in substance." },
+        { "id": "c", "label": "Photographs are for sale.", "correct": false, "feedback": "Not yet: 撮影 is taking photographs, not selling them." },
+        { "id": "d", "label": "Ask permission before taking photographs.", "correct": false, "feedback": "Not yet: the sign does not offer permission; it asks you not to." }
+      ],
+      "solution": "**Please do not take photographs.** ご遠慮ください, \"please hold back from\", is a polite prohibition, common on signs: おタバコはご遠慮ください, no smoking. Its opposite, ご遠慮なく or 遠慮しないで, means \"help yourself\"."
+    },
+    {
+      "id": "ja-unsaid-enryo",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Type the word for holding back out of consideration for others, such as refusing an offer once before accepting it. Type kana or kanji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A host says 〜しないで to tell you to help yourself.",
+        "It begins えん…"
+      ],
+      "answers": [
+        "遠慮",
+        "えんりょ"
+      ],
+      "feedback": [
+        { "match": "察し", "message": "Not yet: 察し is understanding what someone means without being told. Holding back is 遠慮." },
+        { "match": "さっし", "message": "Not yet: 察し is understanding what someone means without being told. Holding back is 遠慮." }
+      ],
+      "solution": "**遠慮** (えんりょ). 遠慮しないで (don't hold back) and ご遠慮なく invite you to help yourself; ご遠慮ください on a sign asks you not to do something."
+    },
+    {
+      "id": "ja-unsaid-matakondo",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "A friend can't come to your party. End the conversation kindly with \"another time, then\". Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "また, again, + a word for \"next time\".",
+        "Add ね for warmth, if you like."
+      ],
+      "answers": [
+        "また今度",
+        "またこんど",
+        "また今度ね",
+        "またこんどね",
+        "じゃあ、また今度ね",
+        "じゃあまた今度ね",
+        "じゃあ,また今度ね",
+        "じゃあ, また今度ね",
+        "じゃあ、またこんどね",
+        "じゃあまたこんどね",
+        "じゃあ,またこんどね",
+        "じゃあ, またこんどね",
+        "じゃあ、また今度",
+        "じゃあまた今度",
+        "じゃあ,また今度",
+        "じゃあ, また今度",
+        "じゃあ、またこんど",
+        "じゃあまたこんど",
+        "じゃあ,またこんど",
+        "じゃあ, またこんど",
+        "また今度お願いします",
+        "またこんどおねがいします",
+        "また今度おねがいします",
+        "またこんどお願いします",
+        "また次の機会に",
+        "またつぎのきかいに",
+        "また次のきかいに",
+        "またつぎの機会に"
+      ],
+      "feedback": [
+        { "match": "さようなら", "message": "Not yet: さようなら sounds final. Leave the door open: また今度ね." }
+      ],
+      "solution": "**また今度ね** (or じゃあ、また今度; more politely, また次の機会に). It accepts the refusal gracefully and leaves the door open. Said by the person refusing, また今度 can itself be a soft no."
+    },
+    {
+      "id": "ja-unsaid-honne",
+      "type": "choice",
+      "prompt": "Which statement about 本音 and 建前 is most accurate?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Think of \"We must have lunch some time\" in English.",
+        "Is having a word for something the same as doing it more?"
+      ],
+      "options": [
+        { "id": "a", "label": "They show that Japanese people do not mean what they say.", "correct": false, "feedback": "Not yet: this is a stereotype. Every society distinguishes public statements from private feelings." },
+        { "id": "b", "label": "Every society separates a public stance from private feelings; Japanese has convenient names for the two, and people in Japan discuss and criticise 建前 too.", "correct": true, "feedback": "Yes: the words name something universal, and they are debated in Japan itself." },
+        { "id": "c", "label": "建前 is simply lying.", "correct": false, "feedback": "Not yet: 建前 is often the voice of a role, understood as such by everyone present." },
+        { "id": "d", "label": "Only older Japanese people use 建前.", "correct": false, "feedback": "Not yet: polite formulas are used by people of all ages, everywhere." }
+      ],
+      "solution": "**Every society has both.** 本音 is what one really thinks, 建前 the stance one states in public or in a role. English speakers use 建前 too (\"Fine, thanks\" on a bad day). Many Japanese people find 建前 tiring, and phrases like 本音を言うと and ぶっちゃけ are common."
+    },
+    {
+      "id": "ja-unsaid-kuuki",
+      "type": "choice",
+      "prompt": "What does 空気を読む mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "空気 is air, or atmosphere.",
+        "English has a similar idiom with \"the room\"."
+      ],
+      "options": [
+        { "id": "a", "label": "To check the weather forecast", "correct": false, "feedback": "Not yet: 空気 here is the mood of a group, not the weather." },
+        { "id": "b", "label": "To sense the mood of a group and act accordingly", "correct": true, "feedback": "Yes: much like \"reading the room\" in English." },
+        { "id": "c", "label": "To read aloud in a quiet voice", "correct": false, "feedback": "Not yet: 読む here means \"read\" in the sense of interpreting a situation." },
+        { "id": "d", "label": "To speak frankly whatever the situation", "correct": false, "feedback": "Not yet: that is almost the opposite." }
+      ],
+      "solution": "**To sense the mood of a group.** 空気を読む is a real social skill, close to English \"reading the room\". It also has costs: it puts the burden on the listener and can silence disagreement, and many in Japan criticise it. When unsure, asking politely is always acceptable: 念のため確認させていただきたいのですが…"
+    }
+  ]
+}
