@@ -1,0 +1,432 @@
+{
+  "lesson": "muqarana-wa-amr",
+  "exercises": [
+    {
+      "id": "fa-muqarana-wa-amr-que-moi",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **أختي أطول مني.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "«أطول» = *plus grand* (للناس)، والصفة تتبع الأخت المؤنثة.",
+        "«من» بعد المقارنة *que*، وبعدها الضمير المستقل *moi*."
+      ],
+      "solution": "**Ma sœur est plus grande que moi.** الصفة *grande* بـ*e* لأن الأخت مؤنثة، و«من» بعد المقارنة *que*، لا *de*، وبعدها *moi*.",
+      "answers": [
+        "Ma sœur est plus grande que moi"
+      ],
+      "feedback": [
+        {
+          "match": "Ma sœur est plus grande de moi",
+          "message": "قريب: «من» بعد المقارنة لا تُترجم *de*، بل *que*: *plus grande que moi*."
+        },
+        {
+          "match": "Ma sœur est plus grand que moi",
+          "message": "قريب جدًا: الصفة تتبع الأخت المؤنثة: *plus grande*."
+        },
+        {
+          "match": "Ma sœur est plus grande que je",
+          "message": "قريب جدًا: بعد *que* في المقارنة يأتي الضمير المستقل *moi*، لا *je*."
+        }
+      ]
+    },
+    {
+      "id": "fa-muqarana-wa-amr-aussi",
+      "type": "choice",
+      "prompt": "تريد أن تقول: «ليلى ذكية مثل أختها». أيّ جملة صحيحة؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هذه مقارنة بالتساوي، مع صفة.",
+        "مع الصفة *aussi … que*، ومع الاسم والفعل *autant*."
+      ],
+      "solution": "**Leïla est aussi intelligente que sa sœur.** للتساوي مع الصفة *aussi … que*، والصفة *intelligente* بالتأنيث لأنها تعود على ليلى. أما *autant* فمع الأسماء والأفعال، و*plus* للتفضيل («أذكى من»).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Leïla est aussi intelligente que sa sœur.*",
+          "correct": true,
+          "feedback": "أحسنت! *aussi* + صفة + *que* للتساوي."
+        },
+        {
+          "id": "b",
+          "label": "*Leïla est autant intelligente que sa sœur.*",
+          "correct": false,
+          "feedback": "ليس بعد: *autant* مع الاسم والفعل. مع الصفة قل *aussi intelligente que*."
+        },
+        {
+          "id": "c",
+          "label": "*Leïla est plus intelligente que sa sœur.*",
+          "correct": false,
+          "feedback": "ليس بعد: هذه «أذكى من أختها». للتساوي قل *aussi intelligente que*."
+        }
+      ]
+    },
+    {
+      "id": "fa-muqarana-wa-amr-meilleur",
+      "type": "choice",
+      "prompt": "أكمل: **Ce gâteau est ______ que l'autre.** (هذا الكعك أفضل من الآخر.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الكلمة تصف اسمًا (*gâteau*)، فهي صفة.",
+        "هل تقول *Ce gâteau est bon* أم *Ce gâteau est bien*؟"
+      ],
+      "solution": "**meilleur**: *Ce gâteau est meilleur que l'autre.* المقارنة من *bon* (صفة) هي *meilleur*، لا *plus bon*. أما *mieux* فمن *bien*، وتصف فعلًا.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*meilleur*",
+          "correct": true,
+          "feedback": "أحسنت! *bon* ← *meilleur*، للاسم."
+        },
+        {
+          "id": "b",
+          "label": "*mieux*",
+          "correct": false,
+          "feedback": "ليس بعد: *mieux* تصف فعلًا (*il chante mieux*). هنا الكلمة تصف *gâteau*: *meilleur*."
+        },
+        {
+          "id": "c",
+          "label": "*plus bon*",
+          "correct": false,
+          "feedback": "ليس بعد: *bon* لا يقبل *plus*. صيغته الخاصة *meilleur*."
+        }
+      ]
+    },
+    {
+      "id": "fa-muqarana-wa-amr-mieux",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل بكلمة واحدة: **Nadia parle anglais ______ que moi.** (تتكلم نادية الإنجليزية أفضل مني.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الكلمة تصف الفعل *parle*، فهي ظرف.",
+        "*Elle parle bien* ← المقارنة؟"
+      ],
+      "solution": "**mieux**: *Nadia parle mieux anglais que moi.* الكلمة تصف الفعل *parler*، والمقارنة من *bien* هي *mieux*، وتأتي عادةً بعد الفعل مباشرة. ويصحّ أيضًا *Nadia parle anglais mieux que moi*.",
+      "answers": [
+        "mieux",
+        "Nadia parle anglais mieux que moi",
+        "Nadia parle mieux anglais que moi",
+        "Nadia parle mieux l'anglais que moi",
+        "Nadia parle l'anglais mieux que moi"
+      ],
+      "feedback": [
+        {
+          "match": "meilleur",
+          "message": "قريب: *meilleur* صفة للاسم. هنا الكلمة تصف الفعل *parle*، فهي *mieux*."
+        },
+        {
+          "match": "plus bien",
+          "message": "قريب: *bien* لا يقبل *plus*. صيغته الخاصة *mieux*."
+        },
+        {
+          "match": "meilleure",
+          "message": "قريب: *meilleure* صفة لاسم مؤنث. لكن الكلمة هنا تصف الفعل: *mieux*."
+        }
+      ]
+    },
+    {
+      "id": "fa-muqarana-wa-amr-casablanca",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **أكبر مدينة في المغرب هي الدار البيضاء.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«أكبر مدينة»: *la plus grande ville* (*grande* من الصفات التي تأتي قبل الاسم).",
+        "«في المغرب» بعد التفضيل: *du Maroc*."
+      ],
+      "solution": "**La plus grande ville du Maroc est Casablanca.** ويصحّ *Casablanca est la plus grande ville du Maroc*. والتفضيل *la plus grande*، و«في» بعده *de*، مع *le Maroc* تصير *du Maroc*.",
+      "answers": [
+        "La plus grande ville du Maroc est Casablanca",
+        "La ville la plus grande du Maroc est Casablanca",
+        "Casablanca est la plus grande ville du Maroc",
+        "Casablanca est la ville la plus grande du Maroc"
+      ],
+      "feedback": [
+        {
+          "match": "La plus grande ville dans le Maroc est Casablanca",
+          "message": "قريب: بعد التفضيل تقول الفرنسية *de* مكان «في»: *du Maroc*."
+        },
+        {
+          "match": "La plus grande ville de le Maroc est Casablanca",
+          "message": "قريب جدًا: *de* + *le* تصير *du*: *du Maroc*."
+        },
+        {
+          "match": "La plus grand ville du Maroc est Casablanca",
+          "message": "قريب جدًا: *ville* مؤنثة، فالصفة *grande*."
+        }
+      ]
+    },
+    {
+      "id": "fa-muqarana-wa-amr-plus-de",
+      "type": "choice",
+      "prompt": "أكمل: **Il y a ______ habitants à Casablanca qu'à Rabat.** (السكان في الدار البيضاء أكثر منهم في الرباط.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "المقارنة هنا مع **اسم** (*habitants*).",
+        "مع الاسم: *plus de* + الاسم، وتُختصر *de* أمام حرف علة."
+      ],
+      "solution": "**plus d'**: *Il y a plus d'habitants à Casablanca qu'à Rabat.* مع الاسم *plus de*، وتصير *d'* أمام *habitants* لأن الـ*h* صامتة. ولا تأتي أداة التعريف بعدها.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*plus d'*",
+          "correct": true,
+          "feedback": "أحسنت! *plus de* + الاسم، و*d'* أمام حرف العلة."
+        },
+        {
+          "id": "b",
+          "label": "*plus*",
+          "correct": false,
+          "feedback": "ليس بعد: مع الاسم لا بدّ من *de*: *plus d'habitants*."
+        },
+        {
+          "id": "c",
+          "label": "*plus des*",
+          "correct": false,
+          "feedback": "قريب: بعد *plus* لا تأتي أداة التعريف: *plus d'habitants*، لا *plus des*."
+        }
+      ]
+    },
+    {
+      "id": "fa-muqarana-wa-amr-parle",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "تطلب من صديقك أن يرفع صوته. أكمل بصيغة الأمر من *parler*: **______ plus fort, s'il te plaît !**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "أنت تخاطب صديقًا: صيغة *tu* من غير ضمير.",
+        "مع أفعال *-er* تسقط الـ*s* من الأمر."
+      ],
+      "solution": "**Parle**: *Parle plus fort, s'il te plaît !* (تكلّم بصوت أعلى من فضلك!) من *tu parles* نحذف الضمير والـ*s*، لأن الفعل من مجموعة *-er*.",
+      "answers": [
+        "Parle",
+        "Parle plus fort, s'il te plaît",
+        "Parle plus fort, s'il te plait"
+      ],
+      "feedback": [
+        {
+          "match": "Parles",
+          "message": "قريب جدًا: مع أفعال *-er* تسقط الـ*s* في الأمر: *Parle !* والنطق واحد."
+        },
+        {
+          "match": "Tu parles",
+          "message": "قريب: في الأمر يُحذف الضمير: *Parle !*"
+        },
+        {
+          "match": "Parlez",
+          "message": "قريب: *Parlez* لـ*vous*. أنت تخاطب صديقًا بـ*tu* (*s'il te plaît*): *Parle*."
+        }
+      ]
+    },
+    {
+      "id": "fa-muqarana-wa-amr-prenez",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أنت طبيب تكلّم مريضًا بالغًا لا تعرفه. قل له **بصيغة الأمر**: «خذ هذا الدواء مرتين في اليوم.»",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الطبيب يخاطب المريض بـ*vous*: *vous prenez* ← الأمر؟",
+        "«دواء» *un médicament*، و«مرتين في اليوم» *deux fois par jour*."
+      ],
+      "solution": "**Prenez ce médicament deux fois par jour.** صيغة الأمر مع *vous*: *Prenez*. وستسمع الأطباء يقولون أيضًا *Vous prenez ce médicament…* بالمضارع، وهو طبيعي، لكن التمرين يطلب الأمر.",
+      "answers": [
+        "Prenez ce médicament deux fois par jour",
+        "Prenez ce médicament 2 fois par jour",
+        "Prenez ce médicament deux fois par jour, s'il vous plaît"
+      ],
+      "feedback": [
+        {
+          "match": "Prends ce médicament deux fois par jour",
+          "message": "قريب: *Prends* صيغة *tu*. الطبيب يخاطب مريضًا لا يعرفه بـ*vous*: *Prenez*."
+        },
+        {
+          "match": "Vous prenez ce médicament deux fois par jour",
+          "message": "صحيحة في الكلام، والأطباء يقولونها كثيرًا، لكن التمرين يطلب صيغة الأمر: *Prenez ce médicament…*"
+        },
+        {
+          "match": "Prenez ce médicament deux fois dans le jour",
+          "message": "قريب: «في اليوم» هنا *par jour*: *deux fois par jour*."
+        }
+      ]
+    },
+    {
+      "id": "fa-muqarana-wa-amr-n-oublie-pas",
+      "type": "choice",
+      "prompt": "تقول لأخيك الصغير قبل أن يخرج: «لا تنسَ تذكرتك!» أيّ جملة صحيحة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الأمر المنفي: *ne … pas* حول فعل الأمر.",
+        "*oublier* من أفعال *-er*، و*ne* تُختصر أمام حرف العلة."
+      ],
+      "solution": "**N'oublie pas ton billet !** *ne … pas* حول فعل الأمر، و*ne* تصير *n'* أمام حرف علة، والـ*s* تسقط لأن الفعل من مجموعة *-er*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*N'oublie pas ton billet !*",
+          "correct": true,
+          "feedback": "أحسنت! *n'* + فعل الأمر + *pas*."
+        },
+        {
+          "id": "b",
+          "label": "*N'oublies pas ton billet !*",
+          "correct": false,
+          "feedback": "قريب جدًا: مع أفعال *-er* تسقط الـ*s* من الأمر، في المثبت والمنفي: *N'oublie pas*."
+        },
+        {
+          "id": "c",
+          "label": "*Pas oublie ton billet !*",
+          "correct": false,
+          "feedback": "ليس بعد: في الكتابة لا بدّ من *ne* قبل الفعل: *N'oublie pas ton billet !*"
+        },
+        {
+          "id": "d",
+          "label": "*Ne oublie pas ton billet !*",
+          "correct": false,
+          "feedback": "قريب جدًا: *ne* تُختصر أمام حرف العلة: *N'oublie pas*."
+        }
+      ]
+    },
+    {
+      "id": "fa-muqarana-wa-amr-mal-tete",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "في الصيدلية، قل: **عندي صداع.** (حرفيًا: رأسي يؤلمني)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الفرنسية تقول حرفيًا «عندي ألم في الرأس».",
+        "*J'ai mal à…* ثم الرأس *la tête*."
+      ],
+      "solution": "**J'ai mal à la tête.** بالفرنسية «عندي ألم في الرأس»، لا «رأسي يؤلمني». وعلى المنوال نفسه: *J'ai mal au ventre*، *J'ai mal aux dents*.",
+      "answers": [
+        "J'ai mal à la tête"
+      ],
+      "feedback": [
+        {
+          "match": "Ma tête a mal",
+          "message": "ليس بعد: هذه ترجمة حرفية لـ«رأسي يؤلمني». قل *J'ai mal à la tête.*"
+        },
+        {
+          "match": "J'ai mal de tête",
+          "message": "قريب: مع *mal* تأتي *à*: *J'ai mal à la tête.*"
+        },
+        {
+          "match": "J'ai mal à tête",
+          "message": "قريب جدًا: لا تنسَ أداة التعريف: *à la tête*."
+        }
+      ]
+    },
+    {
+      "id": "fa-muqarana-wa-amr-au-dos",
+      "type": "choice",
+      "prompt": "أكمل: **J'ai mal ______ dos.** (ظهري يؤلمني.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*le dos* مذكر.",
+        "*à* + *le* تصير كلمة واحدة."
+      ],
+      "solution": "**au**: *J'ai mal au dos.* فـ*à* + *le* تصير *au*، و*à* + *les* تصير *aux* (*J'ai mal aux dents*). أما *à la* فتبقى كما هي (*à la tête*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*au*",
+          "correct": true,
+          "feedback": "أحسنت! *à + le* ← *au*: *J'ai mal au dos.*"
+        },
+        {
+          "id": "b",
+          "label": "*à le*",
+          "correct": false,
+          "feedback": "قريب: *à* و*le* تندمجان دائمًا: *au dos*."
+        },
+        {
+          "id": "c",
+          "label": "*à la*",
+          "correct": false,
+          "feedback": "ليس بعد: *dos* مذكر (*le dos*)، فلا *la*. قل *au dos*."
+        }
+      ]
+    },
+    {
+      "id": "fa-muqarana-wa-amr-pharmacie",
+      "type": "choice",
+      "prompt": "في حوار سلمى في جنيف: أين الصيدلية؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ارجع إلى جواب العابر.",
+        "ابحث عن *en face de*."
+      ],
+      "solution": "**مقابل مكتب البريد**، بعد أن تمشي إلى الأمام حتى إشارة المرور وتنعطف يسارًا: *Allez tout droit jusqu'au feu, puis tournez à gauche. La pharmacie est en face de la poste.*",
+      "options": [
+        {
+          "id": "a",
+          "label": "مقابل مكتب البريد، بعد الانعطاف يسارًا عند الإشارة",
+          "correct": true,
+          "feedback": "أحسنت! *en face de la poste*."
+        },
+        {
+          "id": "b",
+          "label": "بجانب المصرف، بعد الانعطاف يمينًا",
+          "correct": false,
+          "feedback": "ليس بعد: العابر قال *tournez à gauche* (يسارًا)، و*en face de la poste* (مقابل البريد)."
+        },
+        {
+          "id": "c",
+          "label": "عند زاوية الشارع الأول",
+          "correct": false,
+          "feedback": "ليس بعد: العابر قال *Allez tout droit jusqu'au feu*: إلى الأمام حتى الإشارة، ثم يسارًا."
+        }
+      ]
+    },
+    {
+      "id": "fa-muqarana-wa-amr-sois",
+      "type": "choice",
+      "prompt": "تقول جدّة لحفيدها قبل زيارة الجيران: «كن مهذّبًا!» أكمل: **______ sage !**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الفعل *être*، وهو من الأفعال الشاذة في الأمر.",
+        "صيغة *tu*: تبدأ بـ*so-*."
+      ],
+      "solution": "**Sois sage !** الأمر من *être*: *sois* (مع *tu*)، *soyons*، *soyez*. ولا يُبنى من المضارع *tu es*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Sois*",
+          "correct": true,
+          "feedback": "أحسنت! *Sois sage !*: أمر *être* مع *tu*."
+        },
+        {
+          "id": "b",
+          "label": "*Es*",
+          "correct": false,
+          "feedback": "ليس بعد: *tu es* مضارع. *être* شاذ في الأمر: *Sois sage !*"
+        },
+        {
+          "id": "c",
+          "label": "*Soyez*",
+          "correct": false,
+          "feedback": "قريب: *Soyez* صيغة *vous*. الجدّة تخاطب حفيدها بـ*tu*: *Sois*."
+        },
+        {
+          "id": "d",
+          "label": "*Être*",
+          "correct": false,
+          "feedback": "ليس بعد: المصدر يُستعمل للأمر في اللافتات والوصفات. للكلام مع الطفل: *Sois sage !*"
+        }
+      ]
+    }
+  ]
+}
