@@ -1,0 +1,247 @@
+{
+  "lesson": "dapei",
+  "exercises": [
+    {
+      "id": "dp-heavy-rain",
+      "type": "choice",
+      "prompt": "“昨天下了一整天大雨。”哪一句最自然？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "中文的“大”不一定对应 *big*。",
+        "表示雨、雪、交通“量大”，英语用一个表示“重”的词。"
+      ],
+      "solution": "**There was heavy rain all day yesterday.** 雨的“大”用 *heavy*，“小”用 *light*。*big rain* 每个词都对，搭配却不对；*strong rain* 也不是常见说法。",
+      "options": [
+        { "id": "a", "label": "There was heavy rain all day yesterday.", "correct": true, "feedback": "对！*heavy rain* 是标准搭配。" },
+        { "id": "b", "label": "There was big rain all day yesterday.", "correct": false, "feedback": "还差一点：这是中文“大雨”的直译。英语说 *heavy rain*。" },
+        { "id": "c", "label": "There was strong rain all day yesterday.", "correct": false, "feedback": "还差一点：*strong* 常配 *wind*，雨用 *heavy*。" },
+        { "id": "d", "label": "The rain was very big all day yesterday.", "correct": false, "feedback": "还差一点：雨不说 *big*。可以说 *It rained heavily all day yesterday.*" }
+      ]
+    },
+    {
+      "id": "dp-turn-on-light",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“能帮我开一下灯吗？”填空（两个词）：**Could you ______ the light, please?**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "中文的“开”在这里不是 *open*。",
+        "电器的开关用 *turn* 或 *switch* 加一个小词。"
+      ],
+      "solution": "**turn on**（也可以说 *switch on*）。*Could you turn on the light?* 也可以把小词放到后面：*Could you turn the light on?* 关灯是 *turn off / switch off*。*open the light* 在菲律宾英语里是通行说法，但国际上最稳妥的是 *turn on*。",
+      "answers": ["turn on", "switch on", "put on"],
+      "feedback": [
+        { "match": "open", "message": "还差一点：中文说“开灯”，英语的灯不“打开”，而是 *turn on* 或 *switch on*。" },
+        { "match": "turn up", "message": "差不多了：*turn up* 是“调高”（音量、暖气）。开灯用 *turn on*。" },
+        { "match": "open up", "message": "还差一点：灯用 *turn on* 或 *switch on*。" }
+      ]
+    },
+    {
+      "id": "dp-take-medicine",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“别忘了吃药。”填一个词：**Don't forget to ______ your medicine.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "中文用“吃”，英语用一个表示“拿、服用”的动词。",
+        "吃药片也用这个词：*___ a pill*。"
+      ],
+      "solution": "**take.** 英语说 *take medicine*、*take a pill*、*take two tablets a day*。*eat medicine* 是中文“吃药”的直译，母语者听得懂，但不这么说。",
+      "answers": ["take"],
+      "feedback": [
+        { "match": "eat", "message": "还差一点：英语的药不是“吃”的，而是 *take*：*take your medicine*。" },
+        { "match": "drink", "message": "还差一点：即使是药水，也一般说 *take*。" },
+        { "match": "have", "message": "差不多了：*have* 偶尔也能听到，但最常见、最稳妥的是 *take*。" }
+      ]
+    },
+    {
+      "id": "dp-make-do",
+      "type": "choice",
+      "prompt": "补全句子：**Before writing her thesis, she ______ a lot of research on bilingual children.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*research* 是一种工作、一项任务。",
+        "完成任务、工作，一般用 *do*。"
+      ],
+      "solution": "**did.** *do research* 是固定搭配，更正式的说法是 *conduct research* 或 *carry out research*。不说 *make a research*，而且 *research* 是不可数名词，不加 *a*，也不说 *researches*。",
+      "options": [
+        { "id": "a", "label": "did", "correct": true, "feedback": "对！*do research*。" },
+        { "id": "b", "label": "made", "correct": false, "feedback": "还差一点：*research* 和 *do*、*conduct*、*carry out* 搭配，不和 *make* 搭配。" },
+        { "id": "c", "label": "took", "correct": false, "feedback": "还差一点：*take* 不和 *research* 搭配。用 *did*。" },
+        { "id": "d", "label": "had", "correct": false, "feedback": "还差一点：*have research* 不是常见搭配。用 *did*。" }
+      ]
+    },
+    {
+      "id": "dp-make-decision",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填一个动词：**We need to ______ a decision by Friday.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "做决定产生了一个结果。",
+        "美国英语几乎只用一个动词；英国英语还有第二种说法。"
+      ],
+      "solution": "**make**：*make a decision* 在各地都通用。英国英语也说 *take a decision*，同样正确。中文“做决定”的“做”不对应 *do*。",
+      "answers": ["make", "take", "reach", "come to"],
+      "feedback": [
+        { "match": "do", "message": "还差一点：中文说“做决定”，英语是 *make a decision*（英国英语也说 *take a decision*）。" },
+        { "match": "decide", "message": "差不多了：*decide* 本身就是“决定”，后面不再接 *a decision*。这里填 *make*。" }
+      ]
+    },
+    {
+      "id": "dp-natural-pairs",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "标出**所有**自然的英语搭配。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*heavy* 表示量大，*strong* 表示力量强、浓度高。",
+        "有三个是自然的。"
+      ],
+      "solution": "自然的是 **strong coffee**、**heavy traffic** 和 **thick fog**。茶和咖啡“浓”用 *strong*；交通“堵”用 *heavy*；雾“浓”用 *thick* 或 *dense*。*big wind* 应该说 *strong wind*，*heavy coffee* 不是常见搭配。",
+      "options": [
+        { "id": "a", "label": "strong coffee", "correct": true, "feedback": "对：浓咖啡是 *strong coffee*。" },
+        { "id": "b", "label": "heavy traffic", "correct": true, "feedback": "对：交通拥堵是 *heavy traffic*。" },
+        { "id": "c", "label": "big wind", "correct": false, "feedback": "还差一点：大风是 *strong wind* 或 *high winds*。" },
+        { "id": "d", "label": "thick fog", "correct": true, "feedback": "对：浓雾是 *thick fog* 或 *dense fog*。" },
+        { "id": "e", "label": "heavy coffee", "correct": false, "feedback": "还差一点：咖啡浓用 *strong*。" }
+      ]
+    },
+    {
+      "id": "dp-discuss",
+      "type": "text",
+      "lang": "en",
+      "prompt": "改正这句话：*We discussed about the plan at the meeting.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "中文说“讨论**关于**……”，英语的 *discuss* 后面不加介词。",
+        "直接去掉多余的那个词。"
+      ],
+      "solution": "**We discussed the plan at the meeting.** *discuss* 直接接宾语。名词形式才带介词：*We had a discussion about the plan.*",
+      "answers": [
+        "We discussed the plan at the meeting",
+        "We had a discussion about the plan at the meeting",
+        "At the meeting we discussed the plan",
+        "At the meeting, we discussed the plan"
+      ],
+      "feedback": [
+        { "match": "We discussed on the plan at the meeting", "message": "还差一点：*discuss* 后面什么介词都不加：*discussed the plan*。" },
+        { "match": "We discussed about the plan at the meeting", "message": "还差一点：句子没有改动。去掉 *about*：*We discussed the plan…*。" },
+        { "match": "We discuss the plan at the meeting", "message": "差不多了：介词去对了，但原句是过去时，要用 *discussed*。" }
+      ]
+    },
+    {
+      "id": "dp-absolutely-freezing",
+      "type": "choice",
+      "prompt": "补全句子：**Put your coat on. It's ______ freezing outside!**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*freezing* 本身就是“冷极了”，是极端形容词。",
+        "极端形容词不用 *very* 修饰。"
+      ],
+      "solution": "**absolutely.** *freezing* 已经是极端的意思，要用 *absolutely*、*completely* 或 *really* 修饰。普通形容词才用 *very*：*very cold*。",
+      "options": [
+        { "id": "a", "label": "absolutely", "correct": true, "feedback": "对！*absolutely freezing*。" },
+        { "id": "b", "label": "very", "correct": false, "feedback": "还差一点：*very* 修饰普通形容词，如 *very cold*。*freezing* 要用 *absolutely* 或 *really*。" },
+        { "id": "c", "label": "a little", "correct": false, "feedback": "还差一点：“冷极了”和“有点”放在一起自相矛盾。" }
+      ]
+    },
+    {
+      "id": "dp-gain-knowledge",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“广泛阅读是学习知识的好办法。”填一个动词：**Reading widely is a good way to ______ knowledge.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "中文的“学习知识”，英语一般不用 *learn* 搭配 *knowledge*。",
+        "想一个表示“获得”的动词。"
+      ],
+      "solution": "**gain**，也可以用 *acquire*（更正式）或 *build*。*learn* 后面接具体的技能和内容（*learn Spanish*、*learn the rules*），*knowledge* 则常和 *gain*、*acquire*、*build*、*expand*、*deepen* 搭配（后两个通常要加 *your*：*expand your knowledge*）。",
+      "answers": ["gain", "acquire", "build", "build up"],
+      "feedback": [
+        { "match": "learn", "message": "差不多了：中文说“学习知识”，英语更常说 *gain knowledge* 或 *acquire knowledge*。" },
+        { "match": "study", "message": "还差一点：*study* 后面接学科或材料，不接 *knowledge*。试试 *gain*。" },
+        { "match": "get", "message": "差不多了：*get knowledge* 听得懂，但不够地道。*gain* 或 *acquire* 更好。" }
+      ]
+    },
+    {
+      "id": "dp-shower-varieties",
+      "type": "choice",
+      "prompt": "关于 *have a shower* 和 *take a shower*，哪种说法准确？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "这是英美用法的差异，不是对错的差异。",
+        "两边的人都听得懂对方的说法。"
+      ],
+      "solution": "**两种都对：英国英语常说 *have a shower*，美国英语常说 *take a shower*。** *have / take a break*、*have / take a look* 也一样。选一种用，并在同一篇文章里保持一致即可。",
+      "options": [
+        { "id": "a", "label": "两种都对：英国英语常说 have，美国英语常说 take。", "correct": true, "feedback": "对！这是地区差异，没有高下之分。" },
+        { "id": "b", "label": "只有 take a shower 是对的。", "correct": false, "feedback": "还差一点：*have a shower* 在英国、澳大利亚等地非常普遍，完全正确。" },
+        { "id": "c", "label": "只有 have a shower 是对的。", "correct": false, "feedback": "还差一点：*take a shower* 在美国、加拿大最常用，完全正确。" },
+        { "id": "d", "label": "have a shower 是“洗澡”，take a shower 是“拿走淋浴喷头”。", "correct": false, "feedback": "还差一点：两者意思相同，都是“洗澡、冲澡”。" }
+      ]
+    },
+    {
+      "id": "dp-deeply-grateful",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“我们非常感激你们的支持。”填一个以 **d** 开头的副词：**We are d______ grateful for your support.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "这个副词也常和 *sorry*、*moved* 搭配。",
+        "它的形容词是 *deep*。"
+      ],
+      "solution": "**deeply.** *deeply grateful*（非常感激）、*deeply sorry*（深表歉意）、*deeply moved*（深受感动）都是固定搭档。中文“深表感谢”的“深”在这里正好对得上。",
+      "answers": ["deeply"],
+      "feedback": [
+        { "match": "deep", "message": "差不多了：修饰形容词要用副词 *deeply*。" },
+        { "match": "deeply grateful", "message": "差不多了：空格后面已经有 *grateful*，空格里只需要填副词 *deeply*。" }
+      ]
+    },
+    {
+      "id": "dp-on-phone",
+      "type": "choice",
+      "prompt": "“他总是在玩手机。”哪一句最自然？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "英语的 *play* 后面一般接游戏、球类或乐器。",
+        "英语常用一个介词短语表示“在用手机”。"
+      ],
+      "solution": "**He's always on his phone.** *be on your phone* 就是“在看手机、玩手机”。如果确实在玩游戏，可以说 *He's always playing games on his phone*。*play his phone* 是中文“玩手机”的直译。",
+      "options": [
+        { "id": "a", "label": "He's always on his phone.", "correct": true, "feedback": "对！*be on your phone* 是最自然的说法。" },
+        { "id": "b", "label": "He's always playing his phone.", "correct": false, "feedback": "还差一点：*play* 不直接接 *phone*。说 *He's always on his phone.*" },
+        { "id": "c", "label": "He always plays with mobile.", "correct": false, "feedback": "还差一点：这是直译，而且 *mobile* 前少了 *his*。说 *He's always on his phone.*" }
+      ]
+    },
+    {
+      "id": "dp-check-collocation",
+      "type": "choice",
+      "prompt": "你拿不准该说 *make a mistake* 还是 *commit a mistake*。下面哪种办法最可靠？",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "只看中文释义，看不出搭配。",
+        "要看的是真实英语里哪种说法更常见、在什么语境里用。"
+      ],
+      "solution": "**在学习词典里查 *mistake* 的搭配和例句，再用语料库比较两种说法的频率。** 你会发现 *make a mistake* 常见得多；*commit* 多和 *crime*、*error* 一类的词搭配。英汉词典的一个中文释义只能告诉你意思，告诉不了你搭配。",
+      "options": [
+        { "id": "a", "label": "在学习词典里查搭配和例句，再用语料库比较频率。", "correct": true, "feedback": "对！词典和语料库结合起来最可靠。" },
+        { "id": "b", "label": "查英汉词典里 commit 的中文意思是不是“犯”。", "correct": false, "feedback": "还差一点：中文释义只告诉你意思，告诉不了你哪种搭配更常用。" },
+        { "id": "c", "label": "看哪个词更长、更正式，就用哪个。", "correct": false, "feedback": "还差一点：搭配不是看正式程度，而是看实际使用。*make a mistake* 在正式文体里也完全合适。" }
+      ]
+    }
+  ]
+}
