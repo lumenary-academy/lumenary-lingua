@@ -1,0 +1,241 @@
+{
+  "lesson": "tajarib",
+  "exercises": [
+    {
+      "id": "ij-have-you-ever",
+      "type": "choice",
+      "prompt": "تسأل صديقًا عن تجربة في حياته، من غير تحديد وقت: «هل سبق أن زرت المغرب؟»",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "التجارب بلا زمن محدد: المضارع التام.",
+        "*Have you ever…?*"
+      ],
+      "solution": "**Have you ever been to Morocco?** للسؤال عن تجربة في الحياة نستعمل المضارع التام مع *ever*. ونقول *been to* لمكان زرته ورجعت منه.",
+      "options": [
+        { "id": "a", "label": "*Have you ever been to Morocco?*", "correct": true, "feedback": "أحسنت! المضارع التام مع *ever*." },
+        { "id": "b", "label": "*Did you ever went to Morocco?*", "correct": false, "feedback": "ليس بعد: بعد *did* يأتي الفعل مجردًا، والأنسب هنا المضارع التام: *Have you ever been to Morocco?*" },
+        { "id": "c", "label": "*Are you ever been to Morocco?*", "correct": false, "feedback": "قريب: المضارع التام يُبنى بـ*have*، لا بـ*are*: *Have you ever been…?*" }
+      ]
+    },
+    {
+      "id": "ij-past-participle-eat",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اكتب التصريف الثالث للفعل *eat*: **I have never ___ camel meat.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الماضي *ate*، والتصريف الثالث مختلف.",
+        "ينتهي بـ*-en*."
+      ],
+      "solution": "**eaten**: *I have never eaten camel meat.* الصيغ الثلاث: *eat*، *ate*، *eaten*. وبعد *have* و*has* يأتي التصريف الثالث دائمًا.",
+      "answers": ["eaten", "I have never eaten camel meat", "I've never eaten camel meat"],
+      "feedback": [
+        { "match": "ate", "message": "قريب: *ate* هو الماضي البسيط. بعد *have* نحتاج إلى التصريف الثالث: *eaten*." },
+        { "match": "eated", "message": "قريب: *eat* فعل شاذ. تصريفه الثالث *eaten*." },
+        { "match": "eat", "message": "ليس بعد: بعد *have* يأتي التصريف الثالث: *eaten*." }
+      ]
+    },
+    {
+      "id": "ij-has-seen",
+      "type": "choice",
+      "prompt": "أكمل: *My sister ___ that film three times.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*my sister* = *she*.",
+        "مع *he* و*she* و*it* نقول *has*، ثم التصريف الثالث."
+      ],
+      "solution": "**has seen**: *My sister has seen that film three times.* مع المفرد الغائب نستعمل *has*، وبعدها التصريف الثالث *seen*.",
+      "options": [
+        { "id": "a", "label": "*have seen*", "correct": false, "feedback": "قريب: مع *my sister* (*she*) نقول *has*." },
+        { "id": "b", "label": "*has seen*", "correct": true, "feedback": "أحسنت! *has* + *seen*." },
+        { "id": "c", "label": "*has saw*", "correct": false, "feedback": "قريب: *saw* هو الماضي البسيط. التصريف الثالث *seen*." }
+      ]
+    },
+    {
+      "id": "ij-since-2019",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **أسكن في مانشستر منذ 2019.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "السكن بدأ في الماضي وما زال مستمرًا: المضارع التام.",
+        "2019 نقطة بداية، فتحتاج إلى *since*."
+      ],
+      "solution": "**I've lived in Manchester since 2019.** العربية تقول «أسكن» بالمضارع، أما الإنجليزية فتستعمل المضارع التام لما بدأ في الماضي ولم ينتهِ. و*since* لأن 2019 نقطة بداية. ويصحّ *I have been living…* أيضًا.",
+      "answers": [
+        "I've lived in Manchester since 2019",
+        "I have lived in Manchester since 2019",
+        "I've been living in Manchester since 2019",
+        "I have been living in Manchester since 2019"
+      ],
+      "feedback": [
+        { "match": "I live in Manchester since 2019", "message": "قريب: هذا ترتيب الجملة العربية بالمضارع. ما بدأ ولم ينتهِ يحتاج إلى المضارع التام: *I've lived in Manchester since 2019*." },
+        { "match": "I am living in Manchester since 2019", "message": "قريب: مع *since* نحتاج إلى المضارع التام: *I've lived in Manchester since 2019*." },
+        { "match": "I've lived in Manchester for 2019", "message": "قريب جدًا: 2019 نقطة بداية، فنقول *since 2019*." }
+      ]
+    },
+    {
+      "id": "ij-for-or-since",
+      "type": "choice",
+      "prompt": "أكمل: *I've known Omar ___ ten years.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*ten years* مدة أم نقطة بداية؟",
+        "*for* للمدة، و*since* لنقطة البداية."
+      ],
+      "solution": "**for**: *I've known Omar for ten years.* *ten years* مدة، فنقول *for*. أما مع نقطة بداية فنقول *since*: *since 2015*. و«منذ» العربية تقابل الكلمتين.",
+      "options": [
+        { "id": "a", "label": "*for*", "correct": true, "feedback": "أحسنت! مع المدة: *for*." },
+        { "id": "b", "label": "*since*", "correct": false, "feedback": "قريب: *since* لنقطة البداية (*since 2015*). مع المدة نقول *for ten years*." },
+        { "id": "c", "label": "*from*", "correct": false, "feedback": "ليس بعد: مع المضارع التام والمدة نقول *for*." }
+      ]
+    },
+    {
+      "id": "ij-been-or-gone",
+      "type": "choice",
+      "prompt": "يسأل زبون عن زميلك أحمد، وأحمد في المصرف الآن وسيعود بعد قليل. أكمل: *Sorry, Ahmed has ___ to the bank.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "هل رجع أحمد، أم هو هناك الآن؟",
+        "*been to* = ذهب ورجع؛ *gone to* = ذهب وهو هناك."
+      ],
+      "solution": "**gone**: *Ahmed has gone to the bank.* أي إنه هناك الآن. أما *has been to the bank* فمعناها أنه ذهب ورجع.",
+      "options": [
+        { "id": "a", "label": "*been*", "correct": false, "feedback": "قريب: *has been to the bank* معناها أنه ذهب ورجع. وهو الآن هناك: *has gone*." },
+        { "id": "b", "label": "*gone*", "correct": true, "feedback": "أحسنت! ذهب وهو هناك الآن: *has gone*." },
+        { "id": "c", "label": "*went*", "correct": false, "feedback": "ليس بعد: *went* هو الماضي البسيط. بعد *has* نحتاج إلى التصريف الثالث." }
+      ]
+    },
+    {
+      "id": "ij-last-year",
+      "type": "choice",
+      "prompt": "أيّ الجمل صحيحة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ابحث عن كلمة تدل على زمن منتهٍ.",
+        "مع *last year* نستعمل الماضي البسيط."
+      ],
+      "solution": "**I visited London last year.** *last year* زمن منتهٍ محدد، فنستعمل الماضي البسيط. أما المضارع التام فلا يأتي مع زمن منتهٍ: نقول *I have visited London* بلا تحديد.",
+      "options": [
+        { "id": "a", "label": "*I have visited London last year.*", "correct": false, "feedback": "قريب: *last year* زمن منتهٍ، فلا يأتي معه المضارع التام. قل *I visited London last year*." },
+        { "id": "b", "label": "*I visited London last year.*", "correct": true, "feedback": "أحسنت! زمن منتهٍ: الماضي البسيط." },
+        { "id": "c", "label": "*I have visit London last year.*", "correct": false, "feedback": "ليس بعد: الصيغة ناقصة، ومع *last year* نستعمل الماضي البسيط: *I visited London last year*." }
+      ]
+    },
+    {
+      "id": "ij-here-for-two-hours",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **أنا هنا منذ ساعتين.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الحالة بدأت قبل ساعتين ومستمرة: المضارع التام من *be*.",
+        "التصريف الثالث لـ*be* هو *been*، و«ساعتان» مدة."
+      ],
+      "solution": "**I've been here for two hours.** المضارع التام من *be* هو *have been*، و«ساعتان» مدة فنقول *for*. أما *I am here since two hours* فترجمة حرفية.",
+      "answers": ["I've been here for two hours", "I have been here for two hours"],
+      "feedback": [
+        { "match": "I am here since two hours", "message": "قريب: هذه ترجمة حرفية. الإنجليزية تقول *I've been here for two hours*." },
+        { "match": "I am here for two hours", "message": "قريب: معناها «سأبقى هنا ساعتين». لما بدأ ولم ينتهِ: *I've been here for two hours*." },
+        { "match": "I've been here since two hours", "message": "قريب جدًا: مع المدة نقول *for*: *for two hours*." }
+      ]
+    },
+    {
+      "id": "ij-just-arrived",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل بكلمة واحدة (بمعنى «للتوّ»): **I've ___ arrived at the station.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "كلمة قصيرة تأتي بين *have* والتصريف الثالث.",
+        "تبدأ بـ*j*."
+      ],
+      "solution": "**just**: *I've just arrived at the station.* أي وصلت قبل لحظات. و*just* تأتي بين *have* والتصريف الثالث. وفي الإنجليزية الأمريكية يقال أيضًا *I just arrived*.",
+      "answers": ["just", "I've just arrived at the station", "I have just arrived at the station"],
+      "feedback": [
+        { "match": "already", "message": "قريب: *already* تعني «بالفعل، قبل المتوقع». «للتوّ» هي *just*." },
+        { "match": "now", "message": "قريب: المعنى قريب، لكن مع المضارع التام نقول *I've just arrived*." }
+      ]
+    },
+    {
+      "id": "ij-not-yet",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **لم أنتهِ بعد.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "النفي في المضارع التام: *haven't* + التصريف الثالث.",
+        "«بعد» = *yet*، في آخر الجملة."
+      ],
+      "solution": "**I haven't finished yet.** النفي بـ*haven't*، و*yet* في آخر الجملة. ويصحّ *I have not finished yet*. وفي الإنجليزية الأمريكية يقال أيضًا *I didn't finish yet*.",
+      "answers": ["I haven't finished yet", "I have not finished yet", "I didn't finish yet", "I'm not finished yet", "I am not finished yet", "I haven't finished it yet", "I have not finished it yet"],
+      "feedback": [
+        { "match": "I not finished yet", "message": "قريب: ينقصها *haven't*: *I haven't finished yet*." },
+        { "match": "I haven't finished already", "message": "قريب: في النفي نقول *yet*، لا *already*: *I haven't finished yet*." },
+        { "match": "I haven't yet finish", "message": "قريب: بعد *haven't* يأتي التصريف الثالث *finished*، و*yet* في آخر الجملة عادةً." }
+      ]
+    },
+    {
+      "id": "ij-never-not",
+      "type": "choice",
+      "prompt": "أيّ الجمل صحيحة بمعنى «لم أرَ الثلج قطّ»؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*never* نفي بنفسها.",
+        "لا تجمع *never* مع *not*."
+      ],
+      "solution": "**I've never seen snow.** *never* تحمل النفي، فلا نضيف إليها *not*. ويصحّ أيضًا *I haven't ever seen snow*، لكن الأولى أشيع.",
+      "options": [
+        { "id": "a", "label": "*I've never seen snow.*", "correct": true, "feedback": "أحسنت! *never* وحدها تكفي للنفي." },
+        { "id": "b", "label": "*I haven't never seen snow.*", "correct": false, "feedback": "قريب: نفيان في جملة واحدة. احذف *not*: *I've never seen snow*." },
+        { "id": "c", "label": "*I never have see snow.*", "correct": false, "feedback": "ليس بعد: الترتيب *have* + *never* + التصريف الثالث: *I've never seen snow*." }
+      ]
+    },
+    {
+      "id": "ij-how-long",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اسأل زميلتك: **منذ متى تعملين هنا؟**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«منذ متى» = *How long*.",
+        "ثم المضارع التام في صيغة السؤال: *have you* + التصريف الثالث."
+      ],
+      "solution": "**How long have you worked here?** نسأل عمّا بدأ ولم ينتهِ بـ*How long* والمضارع التام. ويصحّ أيضًا *How long have you been working here?*",
+      "answers": ["How long have you worked here", "How long have you been working here", "How long have you been here"],
+      "feedback": [
+        { "match": "How long do you work here", "message": "قريب: هذا سؤال عن عدد ساعات العمل. لما بدأ ولم ينتهِ: *How long have you worked here?*" },
+        { "match": "Since when do you work here", "message": "قريب: هذه ترجمة حرفية لـ«منذ متى». الأشيع: *How long have you worked here?*" },
+        { "match": "How long you have worked here", "message": "قريب جدًا: في السؤال تأتي *have* قبل *you*: *How long have you worked here?*" }
+      ]
+    },
+    {
+      "id": "ij-shes-been",
+      "type": "choice",
+      "prompt": "في الجملة *She's been to Japan twice*، ما أصل *'s*؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "انظر إلى الكلمة التي بعدها.",
+        "*been* تصريف ثالث، وقبله يأتي *have* أو *has*."
+      ],
+      "solution": "**has**: *She has been to Japan twice.* *'s* قد تكون *is* أو *has*، والكلمة التي بعدها تحسم الأمر: التصريف الثالث (*been*) يعني *has*. أما *She's tired* فأصلها *She is tired*.",
+      "options": [
+        { "id": "a", "label": "*is*", "correct": false, "feedback": "قريب: *'s* تكون *is* في مثل *She's tired*. لكن بعدها هنا *been*، وهو تصريف ثالث، فهي *has*." },
+        { "id": "b", "label": "*has*", "correct": true, "feedback": "أحسنت! قبل التصريف الثالث: *has*." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "lesson": "shart",
+  "exercises": [
+    {
+      "id": "ij-if-it-rains",
+      "type": "choice",
+      "prompt": "اختر: *If it ______ tomorrow, we'll stay at home.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هذا شرط أول: احتمال حقيقي في المستقبل.",
+        "تذكّر القاعدة الذهبية: ماذا لا يأتي بعد *if*؟"
+      ],
+      "solution": "**rains**: في الشرط الأول يأتي بعد *if* المضارع البسيط، و*will* في الجواب: *If it rains tomorrow, we'll stay at home.*",
+      "options": [
+        { "id": "a", "label": "*rains*", "correct": true, "feedback": "أحسنت! بعد *if* يأتي المضارع، ولو كان المعنى مستقبلًا." },
+        { "id": "b", "label": "*will rain*", "correct": false, "feedback": "قريب: المعنى مستقبل فعلًا، لكن *will* لا تأتي بعد *if*: *If it rains*." },
+        { "id": "c", "label": "*rained*", "correct": false, "feedback": "ليس بعد: *rained* للشرط الثاني المتخيَّل، والجواب هنا *we'll*، أي شرط أول." }
+      ]
+    },
+    {
+      "id": "ij-if-you-study",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل بالفعل *study*: **If you ______ every day, you'll pass the exam.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الفاعل *you*، والفعل بعد *if* في المضارع البسيط.",
+        "لا تضف *will* ولا *-s*."
+      ],
+      "solution": "**study** ← *If you study every day, you'll pass the exam.* المضارع البسيط بعد *if*، و*will* في الجواب.",
+      "answers": ["study", "If you study every day, you'll pass the exam", "If you study every day you'll pass the exam"],
+      "feedback": [
+        { "match": "will study", "message": "قريب: لا *will* بعد *if*: *If you study every day*." },
+        { "match": "studies", "message": "قريب: *-s* للغائب المفرد فقط، والفاعل هنا *you*: *study*." },
+        { "match": "studied", "message": "قريب: *studied* للشرط الثاني. والجواب *you'll pass*، أي شرط أول: *study*." }
+      ]
+    },
+    {
+      "id": "ij-water-boils",
+      "type": "choice",
+      "prompt": "حقيقة علمية: *If you heat water to 100 degrees Celsius, it ______.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هذه حقيقة ثابتة دائمًا: شرط صفري.",
+        "في الشرط الصفري يأتي الفعلان في المضارع البسيط."
+      ],
+      "solution": "**boils**: الشرط الصفري للحقائق الثابتة، والفعلان فيه بالمضارع البسيط: *If you heat water to 100 degrees Celsius, it boils.*",
+      "options": [
+        { "id": "a", "label": "*boils*", "correct": true, "feedback": "أحسنت! حقيقة ثابتة: المضارع في الجملتين." },
+        { "id": "b", "label": "*boiled*", "correct": false, "feedback": "ليس بعد: الحقيقة العلمية صحيحة دائمًا، فلا تأتي في الماضي." },
+        { "id": "c", "label": "*would boil*", "correct": false, "feedback": "ليس بعد: *would* للتخيّل، والماء يغلي فعلًا عند 100 درجة." }
+      ]
+    },
+    {
+      "id": "ij-law-kana-indi-waqt",
+      "type": "choice",
+      "prompt": "ترجم: **لو كان عندي وقت لساعدتك.** (والحقيقة أنه ليس عندي وقت.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«لو» للشرط المتخيَّل: أيّ نوع من الشروط الإنجليزية يقابلها؟",
+        "الشرط الثاني: *if* + الماضي البسيط، و*would* في الجواب."
+      ],
+      "solution": "**If I had time, I would help you.** «لو» تقابل الشرط الثاني. أما *If I have time, I will help you* فتقابل «إذا كان عندي وقت فسأساعدك»، وهي احتمال حقيقي.",
+      "options": [
+        { "id": "a", "label": "*If I had time, I would help you.*", "correct": true, "feedback": "أحسنت! «لو» = الشرط الثاني." },
+        { "id": "b", "label": "*If I have time, I will help you.*", "correct": false, "feedback": "قريب: هذه جملة صحيحة لكنها تقابل «إذا»، أي احتمالًا حقيقيًا. «لو» تحتاج الشرط الثاني." },
+        { "id": "c", "label": "*If I would have time, I would help you.*", "correct": false, "feedback": "ليس بعد: *would* لا تأتي في جزء الشرط: *If I had time*." }
+      ]
+    },
+    {
+      "id": "ij-law-kuntu-makanak",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **لو كنتُ مكانك لقبلت العرض.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«لو كنتُ مكانك» عبارة ثابتة: *If I were you*.",
+        "«لقبلت»: *I would accept*، أو مختصرة *I'd accept*. و«العرض»: *the offer*."
+      ],
+      "solution": "**If I were you, I would accept the offer.** أو *I'd accept*. ويُقال أيضًا *If I was you* في الكلام غير الرسمي، أما *were* فهي الأشيع في هذه العبارة.",
+      "answers": [
+        "If I were you, I would accept the offer",
+        "If I were you I would accept the offer",
+        "If I were you, I'd accept the offer",
+        "If I were you I'd accept the offer",
+        "If I was you, I would accept the offer",
+        "If I was you I would accept the offer",
+        "If I was you, I'd accept the offer",
+        "If I was you I'd accept the offer",
+        "I would accept the offer if I were you",
+        "I'd accept the offer if I were you",
+        "I would accept the offer if I was you",
+        "I'd accept the offer if I was you"
+      ],
+      "feedback": [
+        { "match": "If I am you, I will accept the offer", "message": "قريب: هذا تخيّل، فأنت لست هو. استعمل الشرط الثاني: *If I were you, I would accept the offer*." },
+        { "match": "If I were you, I will accept the offer", "message": "قريب: في جواب الشرط الثاني *would*: *I would accept the offer*." },
+        { "match": "If I were you, I would accepted the offer", "message": "قريب: بعد *would* تأتي الصيغة المجردة: *accept*." }
+      ]
+    },
+    {
+      "id": "ij-if-she-lived",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل بالفعل *live* (والحقيقة أنها تسكن بعيدًا): **If she ______ closer, we would see her more often.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الجواب فيه *would*: أيّ شرط هذا؟",
+        "في الشرط الثاني يأتي بعد *if* الماضي البسيط."
+      ],
+      "solution": "**lived** ← *If she lived closer, we would see her more often.* الفعل ماضٍ في الشكل، لكن المعنى حاضر متخيَّل.",
+      "answers": ["lived", "If she lived closer, we would see her more often", "If she lived closer we would see her more often"],
+      "feedback": [
+        { "match": "lives", "message": "قريب: *lives* للشرط الأول. والجواب *would see*، فهو شرط ثانٍ: *lived*." },
+        { "match": "would live", "message": "قريب: *would* لا تأتي في جزء الشرط: *If she lived*." },
+        { "match": "had lived", "message": "قريب: *had lived* للماضي المتخيَّل، وستدرسه في المستوى التالي. هنا الحاضر: *lived*." }
+      ]
+    },
+    {
+      "id": "ij-unless-hurry",
+      "type": "choice",
+      "prompt": "ستفوتك الحافلة ما لم تسرع. أكمل: *You'll miss the bus ______ you hurry.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«ما لم» = «إلا إذا» = *if … not*.",
+        "أيّ أداة تحمل معنى النفي في داخلها؟"
+      ],
+      "solution": "**unless** = *if you don't*: *You'll miss the bus unless you hurry* = *You'll miss the bus if you don't hurry.*",
+      "options": [
+        { "id": "a", "label": "*unless*", "correct": true, "feedback": "أحسنت! *unless* = إلا إذا." },
+        { "id": "b", "label": "*if*", "correct": false, "feedback": "ليس بعد: *if you hurry* تجعل المعنى «ستفوتك الحافلة إذا أسرعت»، وهذا عكس المقصود." },
+        { "id": "c", "label": "*in case*", "correct": false, "feedback": "ليس بعد: *in case* للاحتياط، لا لمعنى «إلا إذا»." }
+      ]
+    },
+    {
+      "id": "ij-unless-rewrite",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أعد كتابة الجملة بـ*unless*: **If you don't hurry, you'll be late.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*unless* تحمل النفي في داخلها، فاحذف *don't*.",
+        "ابدأ بـ*Unless you…*"
+      ],
+      "solution": "**Unless you hurry, you'll be late.** أو *You'll be late unless you hurry*. لا تجمع *unless* مع *don't*: فـ*unless you don't hurry* تعني العكس.",
+      "answers": [
+        "Unless you hurry, you'll be late",
+        "Unless you hurry you'll be late",
+        "Unless you hurry, you will be late",
+        "Unless you hurry you will be late",
+        "You'll be late unless you hurry",
+        "You will be late unless you hurry"
+      ],
+      "feedback": [
+        { "match": "Unless you don't hurry, you'll be late", "message": "قريب: *unless* فيها النفي، فاحذف *don't*: *Unless you hurry, you'll be late*." },
+        { "match": "Unless you will hurry, you'll be late", "message": "قريب: لا *will* بعد *unless*، كما بعد *if*: *Unless you hurry*." }
+      ]
+    },
+    {
+      "id": "ij-in-case-jacket",
+      "type": "choice",
+      "prompt": "خذ سترة الآن تحسّبًا لبرد المساء. أكمل: *Take a jacket ______ it gets cold later.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "تأخذ السترة الآن، سواء برد الجو أم لم يبرد.",
+        "أيّ أداة معناها «تحسّبًا لـ»؟"
+      ],
+      "solution": "**in case**: تأخذ السترة الآن احتياطًا لشيء قد يحدث. ولو قلت *if it gets cold* لكان المعنى أن تأخذها عند البرد فقط.",
+      "options": [
+        { "id": "a", "label": "*in case*", "correct": true, "feedback": "أحسنت! *in case* = تحسّبًا." },
+        { "id": "b", "label": "*unless*", "correct": false, "feedback": "ليس بعد: *unless it gets cold* تعني «إلا إذا برد الجو»، وهذا لا يناسب السترة." },
+        { "id": "c", "label": "*as long as*", "correct": false, "feedback": "ليس بعد: *as long as* = بشرط أن. أنت لا تشترط البرد لتأخذ السترة." }
+      ]
+    },
+    {
+      "id": "ij-talab-muhadhdhab",
+      "type": "choice",
+      "prompt": "تكتب إلى زميل في العمل وتريد ملفًا منه. أيّ الطلبات ألطف؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الطلب المباشر قد يبدو أمرًا.",
+        "التركيب الشرطي يجعل الطلب لطيفًا يمكن رفضه."
+      ],
+      "solution": "**If you could send me the file, that would be great.** التركيب الشرطي يلطّف الطلب، كما تفعل «لو سمحت» في العربية. أما *Send me the file* فأمر، و*You will send me the file* أشدّ منه.",
+      "options": [
+        { "id": "a", "label": "*If you could send me the file, that would be great.*", "correct": true, "feedback": "أحسنت! طلب مهذب لطيف." },
+        { "id": "b", "label": "*Send me the file.*", "correct": false, "feedback": "قريب: مفهوم، لكنه أمر مباشر قد يبدو جافًّا مع زميل." },
+        { "id": "c", "label": "*You will send me the file.*", "correct": false, "feedback": "ليس بعد: هذه تبدو أمرًا صارمًا، كأنك المدير." }
+      ]
+    },
+    {
+      "id": "ij-sahhih-if-will",
+      "type": "text",
+      "lang": "en",
+      "prompt": "صحّح الجملة: **If I will see Karim, I will tell him.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "إحدى الكلمتين *will* زائدة.",
+        "بعد *if* المضارع البسيط."
+      ],
+      "solution": "**If I see Karim, I will tell him.** أو *I'll tell him*. تبقى *will* في الجواب فقط.",
+      "answers": [
+        "If I see Karim, I will tell him",
+        "If I see Karim I will tell him",
+        "If I see Karim, I'll tell him",
+        "If I see Karim I'll tell him",
+        "I will tell Karim if I see him",
+        "I'll tell Karim if I see him"
+      ],
+      "feedback": [
+        { "match": "If I see Karim, I tell him", "message": "قريب: الآن ينقص الجواب *will*: *I will tell him*." },
+        { "match": "If I saw Karim, I will tell him", "message": "قريب: *saw* للشرط الثاني مع *would*. للاحتمال الحقيقي: *If I see Karim, I'll tell him*." }
+      ]
+    },
+    {
+      "id": "ij-wont-want",
+      "type": "choice",
+      "prompt": "أيّ الكلمتين تُنطق /wəʊnt/، بصوت «أو» طويل؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "إحداهما اختصار *will not*.",
+        "الأخرى فعل معناه «يريد»، وصوتها قصير مفتوح."
+      ],
+      "solution": "**won't** (لن) تُنطق /wəʊnt/، و*want* (يريد) تُنطق /wɒnt/ في بريطانيا و/wɑːnt/ في أمريكا. فـ*I won't go* = لن أذهب، و*I want to go* = أريد أن أذهب.",
+      "options": [
+        { "id": "a", "label": "*won't*", "correct": true, "feedback": "أحسنت! *won't* = *will not*، بصوت «أو» طويل." },
+        { "id": "b", "label": "*want*", "correct": false, "feedback": "ليس بعد: *want* صوتها قصير مفتوح /wɒnt/، ومعناها «يريد»." }
+      ]
+    }
+  ]
+}

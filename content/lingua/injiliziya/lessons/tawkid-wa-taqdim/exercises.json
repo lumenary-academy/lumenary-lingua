@@ -1,0 +1,425 @@
+{
+  "lesson": "tawkid-wa-taqdim",
+  "exercises": [
+    {
+      "id": "ij-never-have-i",
+      "type": "choice",
+      "prompt": "أيّ الجمل صحيحة؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "بعد ظرف منفي في أول الجملة، يأتي الفعل المساعد قبل الفاعل، كما في السؤال.",
+        "الفعل المساعد هنا *have*، والفاعل *I*."
+      ],
+      "solution": "**Never have I seen such a view.** حين تبدأ الجملة بـ*Never* ينقلب ترتيب الفعل المساعد والفاعل: *have I*. ولو بقيت *Never* في موضعها لقلنا *I have never seen such a view* بلا قلب.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Never have I seen such a view.*",
+          "correct": true,
+          "feedback": "أحسنت! الظرف المنفي في الأول، ثم الفعل المساعد، ثم الفاعل."
+        },
+        {
+          "id": "b",
+          "label": "*Never I have seen such a view.*",
+          "correct": false,
+          "feedback": "ليس بعد: هذا ترتيب الجملة العادية. بعد *Never* المقدَّمة يأتي *have* قبل *I*."
+        },
+        {
+          "id": "c",
+          "label": "*Never I saw such a view.*",
+          "correct": false,
+          "feedback": "ليس بعد: بعد *Never* في أول الجملة لا بد من القلب، فتصير *Never did I see such a view*."
+        },
+        {
+          "id": "d",
+          "label": "*Never seen I have such a view.*",
+          "correct": false,
+          "feedback": "ليس بعد: ينقلب الفعل المساعد والفاعل فقط، ويبقى الفعل الرئيسي بعدهما: *Never have I seen*."
+        }
+      ]
+    },
+    {
+      "id": "ij-rewrite-never",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أعد كتابة الجملة لتبدأ بـ*Never*: **I have never heard such nonsense.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "انقل *Never* إلى أول الجملة.",
+        "ثم الفعل المساعد *have*، ثم الفاعل *I*، ثم *heard*."
+      ],
+      "solution": "**Never have I heard such nonsense.** ويصحّ أيضًا *Never before have I heard such nonsense* لمزيد من التوكيد. والمعنى: «لم أسمع قط كلامًا فارغًا كهذا».",
+      "answers": [
+        "Never have I heard such nonsense",
+        "Never before have I heard such nonsense",
+        "Never in my life have I heard such nonsense"
+      ],
+      "feedback": [
+        {
+          "match": "Never I have heard such nonsense",
+          "message": "قريب: بقي الترتيب عاديًا. بعد *Never* المقدَّمة يأتي *have* قبل *I*: *Never have I heard…*"
+        },
+        {
+          "match": "Never I heard such nonsense",
+          "message": "قريب: تحتاج إلى القلب، والفعل المساعد هنا *have*: *Never have I heard such nonsense*."
+        },
+        {
+          "match": "Never did I hear such nonsense",
+          "message": "صحيحة نحويًا، لكنها حوّلت الزمن إلى الماضي البسيط. حافظ على المضارع التام: *Never have I heard…*"
+        }
+      ]
+    },
+    {
+      "id": "ij-had-i-known",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أعد كتابة الجملة بلا *if*، وابدأها بـ*Had*: **If I had known about the delay, I would have taken the train.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "احذف *if* وقدّم *had* على الفاعل.",
+        "بعد *Had I* يبقى التصريف الثالث *known*، ويبقى الشطر الثاني كما هو."
+      ],
+      "solution": "**Had I known about the delay, I would have taken the train.** حذفنا *if* وقلبنا *I had* إلى *Had I*. وهذا الأسلوب رسمي قليلًا، ويقابل في العربية «لو كنت أعلم بالتأخير لأخذت القطار».",
+      "answers": [
+        "Had I known about the delay, I would have taken the train",
+        "Had I known about the delay I would have taken the train",
+        "Had I known about the delay, I'd have taken the train",
+        "Had I known about the delay I'd have taken the train"
+      ],
+      "feedback": [
+        {
+          "match": "Had I knew about the delay, I would have taken the train",
+          "message": "قريب: بعد *Had* يأتي التصريف الثالث، *known* لا *knew*."
+        },
+        {
+          "match": "Had I know about the delay, I would have taken the train",
+          "message": "قريب: بعد *Had* يأتي التصريف الثالث، *known* لا *know*."
+        },
+        {
+          "match": "If had I known about the delay, I would have taken the train",
+          "message": "ليس بعد: حين نقلب الترتيب نحذف *if* تمامًا: *Had I known…*"
+        }
+      ]
+    },
+    {
+      "id": "ij-cleft-salma",
+      "type": "choice",
+      "prompt": "الجملة الأصلية: *Salma found the keys.* أيّ جملة تُبرز أن **سلمى**، لا غيرها، هي التي وجدت المفاتيح؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الجزء المُبرَز يقع بين *It was* و*who/that*.",
+        "ابحث عن الجملة التي تضع *Salma* في هذا الموضع، بلا ضمير زائد."
+      ],
+      "solution": "**It was Salma who found the keys.** في الجملة المشطورة بـ*it* يقع الجزء المُبرَز بعد *It was* مباشرة. أما *It was the keys that Salma found* و*What Salma found was the keys* فتُبرزان المفاتيح لا سلمى.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*It was Salma who found the keys.*",
+          "correct": true,
+          "feedback": "أحسنت! سلمى في موضع الإبراز: «سلمى هي التي وجدت المفاتيح»."
+        },
+        {
+          "id": "b",
+          "label": "*It was the keys that Salma found.*",
+          "correct": false,
+          "feedback": "ليس بعد: هذه تُبرز المفاتيح: «المفاتيح هي ما وجدته سلمى»."
+        },
+        {
+          "id": "c",
+          "label": "*What Salma found was the keys.*",
+          "correct": false,
+          "feedback": "ليس بعد: هذه أيضًا تُبرز *the keys*، لأنها في آخر الجملة بعد *was*."
+        },
+        {
+          "id": "d",
+          "label": "*It was Salma who she found the keys.*",
+          "correct": false,
+          "feedback": "قريب: الفكرة صحيحة، لكن *who* يقوم مقام الفاعل، فلا نكرّر *she*: *It was Salma who found the keys*."
+        }
+      ]
+    },
+    {
+      "id": "ij-what-i-need",
+      "type": "text",
+      "lang": "en",
+      "prompt": "حوّل الجملة إلى جملة مشطورة تبدأ بـ*What*: **I need a long holiday.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*What I need* ثم فعل *be*، ثم ما تريد إبرازه.",
+        "الفعل *is* لأن الكلام عن الحاضر."
+      ],
+      "solution": "**What I need is a long holiday.** ما تريد إبرازه (*a long holiday*) يأتي في آخر الجملة، حيث يقع النبر الطبيعي. وتقابلها في العربية «ما أحتاج إليه هو إجازة طويلة».",
+      "answers": [
+        "What I need is a long holiday",
+        "What I really need is a long holiday",
+        "What I need is a long vacation"
+      ],
+      "feedback": [
+        {
+          "match": "What I need it is a long holiday",
+          "message": "قريب: لا تضف *it*. الجملة *What I need* هي نفسها الفاعل: *What I need is a long holiday*."
+        },
+        {
+          "match": "What I need a long holiday",
+          "message": "قريب: ينقصها فعل *be*: *What I need is a long holiday*."
+        },
+        {
+          "match": "What I need is long holiday",
+          "message": "قريب جدًا: لا تنسَ أداة التنكير: *a long holiday*."
+        }
+      ]
+    },
+    {
+      "id": "ij-did-call",
+      "type": "choice",
+      "prompt": "قال لك صديقك: *You didn't call me!* وأنت متأكد أنك اتصلت. بماذا تردّ مؤكِّدًا؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*do* التوكيدية تأتي في الماضي على صورة *did*.",
+        "بعد *did* يأتي الفعل في صيغته المجردة."
+      ],
+      "solution": "**But I did call you!** نضيف *did* ونشدّد عليها بالصوت، ويأتي بعدها الفعل المجرد *call*. وهي تقابل «بلى، لقد اتصلت بك!».",
+      "options": [
+        {
+          "id": "a",
+          "label": "*But I did call you!*",
+          "correct": true,
+          "feedback": "أحسنت! *did* + الصيغة المجردة، مع نبر قوي على *did*."
+        },
+        {
+          "id": "b",
+          "label": "*But I did called you!*",
+          "correct": false,
+          "feedback": "قريب: بعد *did* يأتي الفعل المجرد: *call* لا *called*."
+        },
+        {
+          "id": "c",
+          "label": "*But I do called you!*",
+          "correct": false,
+          "feedback": "ليس بعد: الحدث في الماضي، فنستعمل *did*، وبعدها الفعل المجرد *call*."
+        },
+        {
+          "id": "d",
+          "label": "*But I am calling you!*",
+          "correct": false,
+          "feedback": "ليس بعد: هذه تعني «أنا أتصل بك الآن»، لا توكيدًا لاتصال مضى."
+        }
+      ]
+    },
+    {
+      "id": "ij-not-only",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أعد كتابة الجملة لتبدأ بـ*Not only*: **She speaks Arabic, and she also writes poetry in it.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "بعد *Not only* يأتي فعل مساعد ثم الفاعل. الفعل *speaks* في المضارع البسيط، فما الفعل المساعد المناسب؟",
+        "*Not only does she speak Arabic, but she also…*"
+      ],
+      "solution": "**Not only does she speak Arabic, but she also writes poetry in it.** ينقلب الترتيب في الشطر الأول فقط (*does she speak*)، أما الشطر الثاني فترتيبه عادي (*she also writes*). وتقابلها «لا تتكلم العربية فحسب، بل تكتب بها الشعر أيضًا».",
+      "answers": [
+        "Not only does she speak Arabic, but she also writes poetry in it",
+        "Not only does she speak Arabic but she also writes poetry in it",
+        "Not only does she speak Arabic, but she writes poetry in it too",
+        "Not only does she speak Arabic, she also writes poetry in it",
+        "Not only does she speak Arabic, but also writes poetry in it",
+        "Not only does she speak Arabic but also writes poetry in it",
+        "Not only does she speak Arabic but she writes poetry in it too",
+        "Not only does she speak Arabic she also writes poetry in it"
+      ],
+      "feedback": [
+        {
+          "match": "Not only she speaks Arabic, but she also writes poetry in it",
+          "message": "قريب: بعد *Not only* المقدَّمة لا بد من القلب. ولا فعل مساعد هنا، فأضف *does*: *Not only does she speak…*"
+        },
+        {
+          "match": "Not only does she speaks Arabic, but she also writes poetry in it",
+          "message": "قريب جدًا: بعد *does* يأتي الفعل المجرد: *speak* لا *speaks*."
+        },
+        {
+          "match": "Not only does she speak Arabic, but does she also write poetry in it",
+          "message": "قريب: القلب في الشطر الأول فقط. الشطر الثاني ترتيبه عادي: *but she also writes poetry in it*."
+        }
+      ]
+    },
+    {
+      "id": "ij-no-sooner",
+      "type": "choice",
+      "prompt": "أيّ الجمل صحيحة بمعنى «ما إن جلسنا حتى رنّ الهاتف»؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*No sooner* تأتي مع كلمة المقارنة نفسها التي تأتي بعد *sooner* في *sooner than*.",
+        "و*Hardly* هي التي تأتي مع *when*."
+      ],
+      "solution": "**No sooner had we sat down than the phone rang.** بعد *No sooner* يأتي القلب (*had we*)، ثم *than* لأن *sooner* صيغة مقارنة. أما *when* فتأتي مع *Hardly* و*Scarcely*: *Hardly had we sat down when the phone rang*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*No sooner had we sat down than the phone rang.*",
+          "correct": true,
+          "feedback": "أحسنت! قلب بعد *No sooner*، ثم *than*."
+        },
+        {
+          "id": "b",
+          "label": "*No sooner had we sat down when the phone rang.*",
+          "correct": false,
+          "feedback": "قريب: *when* تأتي مع *Hardly*. أما *No sooner* فتأتي مع *than*."
+        },
+        {
+          "id": "c",
+          "label": "*No sooner we had sat down than the phone rang.*",
+          "correct": false,
+          "feedback": "ليس بعد: بعد *No sooner* المقدَّمة لا بد من القلب: *had we sat down*."
+        },
+        {
+          "id": "d",
+          "label": "*No sooner had we sat down then the phone rang.*",
+          "correct": false,
+          "feedback": "قريب جدًا: الكلمة هي *than* (للمقارنة)، لا *then* (ثم)."
+        }
+      ]
+    },
+    {
+      "id": "ij-only-omar",
+      "type": "choice",
+      "prompt": "أيّ الجمل صحيحة؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "إذا قيّدت *only* الفاعل نفسه، فهل هناك ظرف مقدَّم يستدعي القلب؟",
+        "*Only after…* ظرف مقدَّم، فيستدعي القلب في الجملة الرئيسية."
+      ],
+      "solution": "**Only Omar knew the answer.** هنا *Only Omar* هو الفاعل نفسه، فلا قلب. أما *Only after the meeting* فظرف مقدَّم، فالصواب معه *Only after the meeting did I understand the problem*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Only Omar knew the answer.*",
+          "correct": true,
+          "feedback": "أحسنت! *Only* تقيّد الفاعل، فيبقى الترتيب عاديًا."
+        },
+        {
+          "id": "b",
+          "label": "*Only after the meeting I understood the problem.*",
+          "correct": false,
+          "feedback": "ليس بعد: *Only after the meeting* ظرف مقدَّم، فينقلب ما بعده: *did I understand*."
+        },
+        {
+          "id": "c",
+          "label": "*Only after the meeting understood I the problem.*",
+          "correct": false,
+          "feedback": "ليس بعد: في الإنجليزية الحديثة يُقلب الفعل المساعد لا الرئيسي، فنضيف *did*: *did I understand*."
+        }
+      ]
+    },
+    {
+      "id": "ij-should-you-need",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اجعل هذه الجملة أكثر رسمية، وابدأها بـ*Should*: **If you need any help, please call us.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "احذف *if*، وضع *Should* قبل الفاعل.",
+        "بعد *Should you* يأتي الفعل المجرد *need*."
+      ],
+      "solution": "**Should you need any help, please call us.** تشيع هذه الصيغة في الرسائل الرسمية، وفيها احتمال أضعف وأدب أكثر من *If you need*.",
+      "answers": [
+        "Should you need any help, please call us",
+        "Should you need any help please call us",
+        "Should you need any help, please contact us",
+        "Should you need any help please contact us"
+      ],
+      "feedback": [
+        {
+          "match": "Should you needed any help, please call us",
+          "message": "قريب: بعد *should* يأتي الفعل المجرد: *need*."
+        },
+        {
+          "match": "If should you need any help, please call us",
+          "message": "ليس بعد: حين نبدأ بـ*Should* نحذف *if*."
+        },
+        {
+          "match": "Should you to need any help, please call us",
+          "message": "قريب: لا تأتي *to* بعد *should*: *Should you need…*"
+        }
+      ]
+    },
+    {
+      "id": "ij-under-no-circumstances",
+      "type": "choice",
+      "prompt": "أين تتوقع أن تقرأ: *Under no circumstances should this door be left open.*؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "قلب الترتيب بعد عبارة منفية أسلوب رسمي.",
+        "من يكتب «يُمنع منعًا باتًا…» في العربية؟"
+      ],
+      "solution": "**على لافتة أو في تعليمات رسمية.** عبارات مثل *Under no circumstances* و*On no account* و*At no time* مع القلب تكثر في اللافتات والعقود والتعليمات. أما بين الأصدقاء فيُقال ببساطة *Please don't leave the door open*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "على لافتة أو في تعليمات رسمية",
+          "correct": true,
+          "feedback": "أحسنت! هذا أسلوب رسمي يناسب اللافتات والتعليمات."
+        },
+        {
+          "id": "b",
+          "label": "في رسالة نصية بين صديقين",
+          "correct": false,
+          "feedback": "ليس بعد: بين الأصدقاء تبدو هذه الجملة متكلفة أو مضحكة. يكفي *Please don't leave the door open*."
+        },
+        {
+          "id": "c",
+          "label": "في حديث عابر مع جار",
+          "correct": false,
+          "feedback": "ليس بعد: القلب بعد النفي نادر في الحديث العادي، وهو للكتابة الرسمية غالبًا."
+        }
+      ]
+    },
+    {
+      "id": "ij-innama-jitu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم مع الحفاظ على التوكيد، بجملة مشطورة أو بطريقة أخرى: **إنما جئتُ لأراكَ أنت.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«إنما» هنا للقصر: جئت من أجلك وحدك.",
+        "جرّب *It's you…* أو *I only came…*"
+      ],
+      "solution": "**It's you I came to see.** ويصحّ *It was you I came to see* و*It's you that I came to see*، أو بلا جملة مشطورة: *I only came to see you* و*I came just to see you*. أما *I came to see you* وحدها فصحيحة لكنها تُسقط التوكيد الذي في «إنما».",
+      "answers": [
+        "It's you I came to see",
+        "It is you I came to see",
+        "It's you that I came to see",
+        "It is you that I came to see",
+        "It's you who I came to see",
+        "It was you I came to see",
+        "It was you that I came to see",
+        "It was you who I came to see",
+        "I only came to see you",
+        "I came only to see you",
+        "I came just to see you",
+        "I just came to see you"
+      ],
+      "feedback": [
+        {
+          "match": "I came to see you",
+          "message": "قريب: الترجمة صحيحة، لكن أين التوكيد؟ جرّب *It's you I came to see* أو *I only came to see you*."
+        },
+        {
+          "match": "Only I came to see you",
+          "message": "قريب: هنا تقيّد *only* الفاعل، فيصير المعنى «لم يأتِ أحد غيري». قل *I only came to see you* أو *It's you I came to see*."
+        }
+      ]
+    }
+  ]
+}

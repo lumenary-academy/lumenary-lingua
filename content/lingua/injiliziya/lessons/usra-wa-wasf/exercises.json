@@ -1,0 +1,246 @@
+{
+  "lesson": "usra-wa-wasf",
+  "exercises": [
+    {
+      "id": "ij-khali",
+      "type": "choice",
+      "prompt": "كيف تقول **خالي** بالإنجليزية في الحديث العادي؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الخال أخو الأم. هل تفرّق الإنجليزية بين أخي الأب وأخي الأم؟",
+        "كلمة واحدة تجمع «العم» و«الخال»."
+      ],
+      "solution": "**my uncle**. الإنجليزية لا تفرّق بين العم والخال: كلاهما *uncle*. وإن أردت التحديد قلت *my mother's brother* أو *my uncle on my mother's side*.",
+      "options": [
+        { "id": "a", "label": "*my uncle*", "correct": true, "feedback": "أحسنت! *uncle* للعم والخال معًا." },
+        { "id": "b", "label": "*my aunt*", "correct": false, "feedback": "ليس بعد: *aunt* للعمة والخالة. الخال رجل: *uncle*." },
+        { "id": "c", "label": "*my cousin*", "correct": false, "feedback": "ليس بعد: *cousin* ابن الخال أو ابن العم، لا الخال نفسه." }
+      ]
+    },
+    {
+      "id": "ij-indi-ukhtan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **عندي أختان.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "«عندي» = *I have* (أو *I've got*).",
+        "لا مثنى في الإنجليزية: بعد *two* يُجمع الاسم."
+      ],
+      "solution": "**I have two sisters.** أو *I've got two sisters*. الامتلاك بالفعل *have*، و«أختان» جمع عادي بعد العدد: *two sisters*.",
+      "answers": ["I have two sisters", "I've got two sisters", "I have got two sisters", "I have 2 sisters", "I've got 2 sisters"],
+      "feedback": [
+        { "match": "I have two sister", "message": "قريب: بعد *two* يُجمع الاسم: *two sisters*." },
+        { "match": "I has two sisters", "message": "قريب: مع *I* يُستعمل *have*، و*has* مع *he* و*she* و*it*." },
+        { "match": "I have sisters two", "message": "قريب: العدد قبل الاسم: *two sisters*." },
+        { "match": "Two sisters", "message": "قريب: ينقصها الفاعل والفعل: *I have two sisters*." }
+      ]
+    },
+    {
+      "id": "ij-indahu-sayyara",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **عنده سيارة.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "مع *he* لا يُستعمل *have* بل صيغة أخرى.",
+        "ولا تنسَ *a* قبل *car*."
+      ],
+      "solution": "**He has a car.** أو *He's got a car*. مع *he* و*she* و*it* يصير *have* هو *has*، وتأتي *a* قبل الاسم المفرد.",
+      "answers": ["He has a car", "He's got a car", "He has got a car"],
+      "feedback": [
+        { "match": "He have a car", "message": "قريب: مع *he* يُستعمل *has*: *He has a car*." },
+        { "match": "He has car", "message": "قريب جدًا: تنقصها *a*: *He has a car*." },
+        { "match": "He is a car", "message": "ليس بعد: *He is a car* معناها «هو سيارة»! للامتلاك: *He has a car*." }
+      ]
+    },
+    {
+      "id": "ij-bayt-kabir",
+      "type": "choice",
+      "prompt": "أيّ ترجمة صحيحة لـ**بيت كبير**؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "أين تأتي الصفة في الإنجليزية: قبل الاسم أم بعده؟",
+        "والصفة الإنجليزية لا تتغير أبدًا."
+      ],
+      "solution": "**a big house**. في الإنجليزية تأتي الصفة قبل الاسم، عكس العربية «بيت كبير».",
+      "options": [
+        { "id": "a", "label": "*a big house*", "correct": true, "feedback": "أحسنت! الصفة قبل الاسم." },
+        { "id": "b", "label": "*a house big*", "correct": false, "feedback": "ليس بعد: هذا ترتيب العربية. في الإنجليزية الصفة أولًا: *a big house*." },
+        { "id": "c", "label": "*a house is big*", "correct": false, "feedback": "قريب: *The house is big* جملة صحيحة معناها «البيت كبير». أما «بيت كبير» فهي *a big house*." }
+      ]
+    },
+    {
+      "id": "ij-sayyarat-hamra",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **سيارات حمراء**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الصفة قبل الاسم.",
+        "الجمع على الاسم وحده، والصفة لا تُجمع."
+      ],
+      "solution": "**red cars**. الصفة *red* قبل الاسم ولا تتغير، والجمع على *cars* وحدها. ولا حاجة إلى *a* مع الجمع.",
+      "answers": ["red cars", "some red cars"],
+      "feedback": [
+        { "match": "reds cars", "message": "قريب: الصفة لا تُجمع في الإنجليزية: *red cars*." },
+        { "match": "cars red", "message": "قريب: الصفة قبل الاسم: *red cars*." },
+        { "match": "red car", "message": "قريب: «سيارات» جمع: *red cars*." },
+        { "match": "a red cars", "message": "قريب: لا *a* مع الجمع: *red cars*." }
+      ]
+    },
+    {
+      "id": "ij-sayyarat-umar",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **سيارة عمر**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "في الإنجليزية يأتي المالك أولًا.",
+        "*Omar* + *'s* + *car*."
+      ],
+      "solution": "**Omar's car**. الإنجليزية تقلب ترتيب الإضافة العربية: المالك أولًا، ثم *'s*، ثم الشيء. ولا تأتي *the* قبل *car*.",
+      "answers": ["Omar's car"],
+      "feedback": [
+        { "match": "the car of Omar", "message": "قريب: مفهومة، لكنها غير طبيعية مع الأشخاص. قل *Omar's car*." },
+        { "match": "Omar car", "message": "قريب جدًا: تنقصها *'s*: *Omar's car*." },
+        { "match": "Omars car", "message": "قريب جدًا: تنقصها الفاصلة العليا: *Omar's car*." },
+        { "match": "Omar's the car", "message": "قريب: لا *the* بعد *'s*: *Omar's car*." },
+        { "match": "car Omar's", "message": "قريب: المالك أولًا: *Omar's car*." }
+      ]
+    },
+    {
+      "id": "ij-salma-wa-akhuha",
+      "type": "choice",
+      "prompt": "أكمل: *Salma and ___ brother are students.* (سلمى وأخوها طالبان.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ضمير الملكية يتبع المالك. مَن المالك هنا؟",
+        "سلمى امرأة."
+      ],
+      "solution": "**her**: *Salma and her brother*. ضمير الملكية يتبع المالك، كما في العربية «أخوها». فالأخ رجل، لكن المالكة سلمى.",
+      "options": [
+        { "id": "a", "label": "*her*", "correct": true, "feedback": "أحسنت! المالكة سلمى: *her brother*." },
+        { "id": "b", "label": "*his*", "correct": false, "feedback": "ليس بعد: الأخ رجل، لكن الضمير يتبع المالكة سلمى: *her brother*." },
+        { "id": "c", "label": "*its*", "correct": false, "feedback": "ليس بعد: *its* لغير العاقل. لسلمى *her*." }
+      ]
+    },
+    {
+      "id": "ij-umar-wa-ukhtuhu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **عمر وأخته**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«أخته» = ضمير الملكية + *sister*.",
+        "المالك عمر، وهو رجل."
+      ],
+      "solution": "**Omar and his sister**. الضمير يتبع المالك عمر: *his*، ولو كانت الأخت امرأة.",
+      "answers": ["Omar and his sister"],
+      "feedback": [
+        { "match": "Omar and her sister", "message": "قريب: الأخت امرأة، لكن المالك عمر: *his sister*." },
+        { "match": "Omar and sister", "message": "قريب: ينقصها ضمير الملكية: *Omar and his sister*." },
+        { "match": "Omar and the sister", "message": "قريب: «أخته» تحتاج إلى ضمير الملكية: *his sister*." }
+      ]
+    },
+    {
+      "id": "ij-these-cousins",
+      "type": "choice",
+      "prompt": "تشير إلى صورة في يدك: *___ are my cousins.* (هؤلاء أبناء عمّي.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الصورة قريبة منك، والأشخاص جمع.",
+        "*this* للمفرد القريب، و*those* للجمع البعيد."
+      ],
+      "solution": "**These**: *These are my cousins.* *these* للجمع القريب، و*this* للمفرد القريب، و*that* و*those* للبعيد.",
+      "options": [
+        { "id": "a", "label": "*These*", "correct": true, "feedback": "أحسنت! جمع قريب: *these*." },
+        { "id": "b", "label": "*This*", "correct": false, "feedback": "ليس بعد: *this* للمفرد. وهم جمع: *these*." },
+        { "id": "c", "label": "*That*", "correct": false, "feedback": "ليس بعد: *that* للمفرد البعيد." }
+      ]
+    },
+    {
+      "id": "ij-cousin",
+      "type": "choice",
+      "prompt": "أيّ كلمة إنجليزية تعني «ابن الخالة» و«بنت العم» معًا؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "كلمة واحدة تقابل ثماني عبارات عربية.",
+        "*nephew* و*niece* أبناء الإخوة والأخوات."
+      ],
+      "solution": "**cousin**. تجمع أبناء الأعمام والأخوال والعمات والخالات وبناتهم، ولا تدل على الذكر أو الأنثى. أما *nephew* فابن الأخ أو الأخت، و*niece* بنت الأخ أو الأخت.",
+      "options": [
+        { "id": "a", "label": "*cousin*", "correct": true, "feedback": "أحسنت! *cousin* لكل أبناء العمومة والخؤولة." },
+        { "id": "b", "label": "*nephew*", "correct": false, "feedback": "ليس بعد: *nephew* ابن الأخ أو ابن الأخت." },
+        { "id": "c", "label": "*niece*", "correct": false, "feedback": "ليس بعد: *niece* بنت الأخ أو بنت الأخت." }
+      ]
+    },
+    {
+      "id": "ij-bayt-walidayya",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **بيت والديّ**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«والداي» = *my parents*، وهو جمع ينتهي بـ*s*.",
+        "إذا انتهى المالك الجمع بـ*s*، تُكتب الفاصلة العليا وحدها بعده."
+      ],
+      "solution": "**my parents' house**. المالك *my parents* جمع ينتهي بـ*s*، فتُضاف إليه الفاصلة العليا وحدها: *parents'*.",
+      "answers": ["my parents' house"],
+      "feedback": [
+        { "match": "my parents house", "message": "قريب جدًا: تنقصها الفاصلة العليا بعد *parents*: *my parents' house*." },
+        { "match": "my parents's house", "message": "قريب: بعد الجمع المنتهي بـ*s* تكفي الفاصلة العليا: *my parents' house*." },
+        { "match": "my parent's house", "message": "قريب: *my parent's* لوالد واحد. لكليهما: *my parents' house*." },
+        { "match": "the house of my parents", "message": "قريب: مفهومة، لكن الأكثر طبيعية *my parents' house*." }
+      ]
+    },
+    {
+      "id": "ij-akhi-muhandis",
+      "type": "choice",
+      "prompt": "أيّ جملة صحيحة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "كم مرة يُذكر الفاعل في الجملة الإنجليزية؟",
+        "ولا تنسَ الفعل *is* و*an*."
+      ],
+      "solution": "**My brother is an engineer.** الفاعل *My brother* يُذكر مرة واحدة، فلا حاجة إلى *he* بعده، ثم الفعل *is*، ثم *an* قبل المهنة.",
+      "options": [
+        { "id": "a", "label": "*My brother is an engineer.*", "correct": true, "feedback": "أحسنت! فاعل واحد، وفعل، وأداة تنكير." },
+        { "id": "b", "label": "*My brother he is an engineer.*", "correct": false, "feedback": "ليس بعد: الفاعل *My brother* مذكور، فلا حاجة إلى *he*." },
+        { "id": "c", "label": "*My brother engineer.*", "correct": false, "feedback": "ليس بعد: ينقصها الفعل *is* وأداة التنكير *an*." }
+      ]
+    },
+    {
+      "id": "ij-uyun-bunniyya",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **عيناها بنّيتان.** (استعمل *has*.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "قل بالإنجليزية «عندها عينان بنيتان».",
+        "*She has* + الصفة + الاسم."
+      ],
+      "solution": "**She has brown eyes.** أو *She's got brown eyes*. الإنجليزية تصف العينين والشعر بـ*have*، والصفة *brown* قبل الاسم ولا تُجمع.",
+      "answers": ["She has brown eyes", "She's got brown eyes", "She has got brown eyes", "Her eyes are brown"],
+      "feedback": [
+        { "match": "She has eyes brown", "message": "قريب: الصفة قبل الاسم: *brown eyes*." },
+        { "match": "She has browns eyes", "message": "قريب: الصفة لا تُجمع: *brown eyes*." },
+        { "match": "She have brown eyes", "message": "قريب: مع *she* يُستعمل *has*." },
+        { "match": "She has brown eye", "message": "قريب: العينان اثنتان، فالاسم جمع: *eyes*." }
+      ]
+    }
+  ]
+}

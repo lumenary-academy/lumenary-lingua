@@ -1,0 +1,241 @@
+{
+  "lesson": "arqam-wa-waqt",
+  "exercises": [
+    {
+      "id": "ij-wahid-wa-ishrun",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اكتب العدد **21** بالحروف الإنجليزية.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "في الإنجليزية تأتي العشرات قبل الآحاد.",
+        "«عشرون» *twenty*، و«واحد» *one*، وبينهما شرطة."
+      ],
+      "solution": "**twenty-one**: العشرات أولًا ثم الآحاد، بلا *and*، وبينهما شرطة. والعربية تقول «واحد وعشرون» بالترتيب المعاكس.",
+      "answers": ["twenty-one", "twenty one"],
+      "feedback": [
+        { "match": "one and twenty", "message": "قريب: هذا ترتيب العربية. في الإنجليزية العشرات أولًا: *twenty-one*." },
+        { "match": "one twenty", "message": "قريب: في الإنجليزية العشرات أولًا: *twenty-one*." },
+        { "match": "twentyone", "message": "قريب جدًا: يُفصل بين الجزأين بشرطة: *twenty-one*." },
+        { "match": "twenty and one", "message": "قريب: لا *and* بين العشرات والآحاد: *twenty-one*." }
+      ]
+    },
+    {
+      "id": "ij-arbaun",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اكتب العدد **40** بالحروف.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "تشبه *four*، لكن انتبه إلى حرف ينقص منها.",
+        "تنتهي بـ*-ty*: *f_rty*."
+      ],
+      "solution": "**forty**، بلا *u*. أما *four* (4) و*fourteen* (14) ففيهما *u*. وهذا من أشهر أخطاء الكتابة، حتى عند الناطقين بالإنجليزية.",
+      "answers": ["forty"],
+      "feedback": [
+        { "match": "fourty", "message": "قريب جدًا: *forty* تُكتب بلا *u*، مع أن *four* فيها *u*." },
+        { "match": "fourteen", "message": "ليس بعد: *fourteen* هي 14. العدد 40 هو *forty*." },
+        { "match": "40", "message": "هو العدد نفسه! لكن اكتبه بالحروف: *forty*." }
+      ]
+    },
+    {
+      "id": "ij-thirteen-nabr",
+      "type": "choice",
+      "prompt": "في أيّ الكلمتين يقع النبر على المقطع **الأخير**؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الأعداد بين 13 و19 تنتهي بـ*-teen*.",
+        "في *-teen* ياء طويلة واضحة."
+      ],
+      "solution": "**thirteen**: *thir-TEEN*، النبر على *-teen* الطويلة. أما *thirty* فالنبر على أولها: *THIR-ty*. وهذا هو الفرق الذي يساعدك على التمييز بينهما في السمع.",
+      "options": [
+        { "id": "a", "label": "*thirteen*", "correct": true, "feedback": "أحسنت! *thir-TEEN*." },
+        { "id": "b", "label": "*thirty*", "correct": false, "feedback": "ليس بعد: *thirty* منبورة في أولها: *THIR-ty*." }
+      ]
+    },
+    {
+      "id": "ij-khamsat-kutub",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **خمسة كتب**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "«كتاب» *book*.",
+        "بعد كل عدد أكبر من واحد يُجمع الاسم بـ*-s*."
+      ],
+      "solution": "**five books**. بعد كل عدد أكبر من واحد يُجمع الاسم في الإنجليزية، سواء أكان العدد 2 أم 5 أم 11 أم 100.",
+      "answers": ["five books", "5 books"],
+      "feedback": [
+        { "match": "five book", "message": "قريب: بعد العدد 5 يُجمع الاسم: *five books*." },
+        { "match": "five of books", "message": "قريب: لا حاجة إلى *of*: *five books*." }
+      ]
+    },
+    {
+      "id": "ij-ahada-ashara-taliban",
+      "type": "choice",
+      "prompt": "أيّ ترجمة صحيحة لـ**أحد عشر طالبًا**؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "في العربية يكون المعدود مفردًا بعد أحد عشر. وفي الإنجليزية؟",
+        "القاعدة الإنجليزية واحدة لكل عدد أكبر من واحد."
+      ],
+      "solution": "**eleven students**. في العربية نقول «أحد عشر طالبًا» بالمفرد، أما الإنجليزية فتجمع الاسم بعد كل عدد أكبر من واحد.",
+      "options": [
+        { "id": "a", "label": "*eleven students*", "correct": true, "feedback": "أحسنت! الاسم مجموع بعد العدد." },
+        { "id": "b", "label": "*eleven student*", "correct": false, "feedback": "ليس بعد: هذا مفرد كما في العربية. في الإنجليزية يُجمع: *eleven students*." },
+        { "id": "c", "label": "*student eleven*", "correct": false, "feedback": "ليس بعد: العدد يأتي قبل الاسم، والاسم مجموع: *eleven students*." }
+      ]
+    },
+    {
+      "id": "ij-jam-person",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ما الجمع المعتاد لكلمة *person* (شخص)؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "جمعها غير قياسي، كجمع التكسير.",
+        "هي الكلمة نفسها التي تعني «ناس»، وفيها *p* مرتين."
+      ],
+      "solution": "**people**: *one person, two people*. ومن الجموع غير القياسية أيضًا *men* و*women* و*children*.",
+      "answers": ["people"],
+      "feedback": [
+        { "match": "persons", "message": "قريب: *persons* موجودة في لغة القانون والإعلانات الرسمية، لكن الجمع المعتاد *people*." },
+        { "match": "peoples", "message": "قريب: *people* جمع بنفسها، فلا يُضاف إليها *s* في هذا المعنى." },
+        { "match": "pepole", "message": "قريب جدًا: تُكتب *people*: *peo-ple*." }
+      ]
+    },
+    {
+      "id": "ij-illa-rub",
+      "type": "choice",
+      "prompt": "الساعة **7:45**. كيف تقولها بالطريقة التقليدية؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "بعد النصف نعدّ الدقائق الباقية حتى الساعة التالية.",
+        "كما نقول بالعربية «الثامنة إلا ربعًا»."
+      ],
+      "solution": "**quarter to eight**: بعد النصف تُستعمل *to* مع الساعة التالية، كما نقول «الثامنة إلا ربعًا». ويصحّ أيضًا بالطريقة الرقمية *seven forty-five*.",
+      "options": [
+        { "id": "a", "label": "*quarter to eight*", "correct": true, "feedback": "أحسنت! ربع ساعة قبل الثامنة." },
+        { "id": "b", "label": "*quarter past seven*", "correct": false, "feedback": "ليس بعد: *quarter past seven* هي 7:15." },
+        { "id": "c", "label": "*quarter to seven*", "correct": false, "feedback": "ليس بعد: *quarter to seven* هي 6:45." }
+      ]
+    },
+    {
+      "id": "ij-nisf",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اكتب الوقت **8:30** بالطريقة التقليدية.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«النصف» *half*، و«بعد» *past*.",
+        "*half past* + الساعة التي مضت."
+      ],
+      "solution": "**half past eight**. وبالطريقة الرقمية *eight thirty*. ويصحّ أن تبدأ بـ*It's*.",
+      "answers": ["half past eight", "It's half past eight", "It is half past eight", "half past 8"],
+      "feedback": [
+        { "match": "half past nine", "message": "قريب: مع *past* تُذكر الساعة التي مضت: *half past eight*." },
+        { "match": "eight and half", "message": "قريب: هذا ترتيب العربية «الثامنة والنصف». بالإنجليزية: *half past eight*." },
+        { "match": "eight and a half", "message": "قريب: هذا ترتيب العربية «الثامنة والنصف». بالإنجليزية: *half past eight*." },
+        { "match": "eight thirty", "message": "قريب: *eight thirty* صحيحة، لكنها الطريقة الرقمية. المطلوب هنا الطريقة التقليدية: *half past eight*." }
+      ]
+    },
+    {
+      "id": "ij-on-monday",
+      "type": "choice",
+      "prompt": "أكمل: *See you ___ Monday!*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "أيّ حرف جر يُستعمل مع الأيام؟",
+        "*at* للساعة، و*in* للشهر والسنة."
+      ],
+      "solution": "**on**: *See you on Monday!* تُستعمل *on* مع الأيام والتواريخ، و*at* مع الساعات، و*in* مع الشهور والسنين.",
+      "options": [
+        { "id": "a", "label": "*on*", "correct": true, "feedback": "أحسنت! *on* مع الأيام." },
+        { "id": "b", "label": "*in*", "correct": false, "feedback": "ليس بعد: «في» العربية تُغري بـ*in*، لكن مع الأيام *on*." },
+        { "id": "c", "label": "*at*", "correct": false, "feedback": "ليس بعد: *at* للساعة المحددة، مثل *at 7 o'clock*." }
+      ]
+    },
+    {
+      "id": "ij-in-june",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اكتب حرف الجر الناقص: **My birthday is ___ June.** (عيد ميلادي في يونيو.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*June* شهر، والشهر أطول من اليوم.",
+        "لما هو أطول من اليوم تُستعمل…"
+      ],
+      "solution": "**in**: *My birthday is in June.* مع الشهور والسنين والفصول *in*. لكن مع التاريخ الكامل *on*: *My birthday is on 12 June*.",
+      "answers": ["in", "My birthday is in June"],
+      "feedback": [
+        { "match": "on", "message": "قريب: *on* مع اليوم والتاريخ. مع الشهر وحده *in*." },
+        { "match": "at", "message": "ليس بعد: *at* للساعة المحددة. مع الشهر *in*." }
+      ]
+    },
+    {
+      "id": "ij-umri-thalathun",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **عمري ثلاثون عامًا.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الإنجليزية تستعمل *to be* مع العمر، لا *have*.",
+        "ابدأ بـ*I'm…*، ويمكنك أن تختم بـ*years old*."
+      ],
+      "solution": "**I'm thirty.** أو *I'm thirty years old*، أو *I am thirty*. ولا يُقال *I have thirty years*، فالعمر في الإنجليزية يُعبَّر عنه بـ*to be*.",
+      "answers": ["I'm thirty", "I am thirty", "I'm thirty years old", "I am thirty years old", "I'm 30", "I am 30", "I'm 30 years old", "I am 30 years old"],
+      "feedback": [
+        { "match": "I have thirty years", "message": "قريب: هذه ترجمة حرفية لـ«عندي ثلاثون سنة». بالإنجليزية: *I'm thirty*." },
+        { "match": "I have 30 years", "message": "قريب: هذه ترجمة حرفية لـ«عندي ثلاثون سنة». بالإنجليزية: *I'm 30*." },
+        { "match": "My age is thirty", "message": "قريب: الجملة مفهومة، لكن الشائع أن تقول *I'm thirty*." },
+        { "match": "I'm thirty years", "message": "قريب جدًا: إما *I'm thirty* وإما *I'm thirty years old*." }
+      ]
+    },
+    {
+      "id": "ij-tarikh-amriki",
+      "type": "choice",
+      "prompt": "وصلتك رسالة من زميلة في الولايات المتحدة فيها موعد: **03/05/2026**. متى الموعد؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "في التاريخ الأمريكي بالأرقام، أيّهما يأتي أولًا: اليوم أم الشهر؟",
+        "تُكتب في أمريكا *March 5, 2026*."
+      ],
+      "solution": "**الخامس من مارس**. في الولايات المتحدة يأتي الشهر أولًا ثم اليوم، فـ03/05 تعني *March 5*. أما في بريطانيا وأكثر البلاد فتعني «الثالث من مايو». ولذلك يحسن أن تكتب اسم الشهر بالحروف في المواعيد المهمة.",
+      "options": [
+        { "id": "a", "label": "الخامس من مارس", "correct": true, "feedback": "أحسنت! في أمريكا: الشهر ثم اليوم." },
+        { "id": "b", "label": "الثالث من مايو", "correct": false, "feedback": "ليس بعد: هكذا يُقرأ في بريطانيا وأكثر البلاد. أما في أمريكا فالشهر أولًا: 5 مارس." }
+      ]
+    },
+    {
+      "id": "ij-khamsat-junayhat",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اكتب بالحروف كيف يُقرأ السعر **£5**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "رمز العملة يُكتب قبل العدد، لكنه يُقرأ بعده.",
+        "*£* هو *pound*، ويُجمع بعد العدد."
+      ],
+      "solution": "**five pounds**. الرمز *£* يُكتب قبل العدد ويُقرأ بعده، والاسم مجموع لأن العدد أكبر من واحد.",
+      "answers": ["five pounds", "5 pounds", "It's five pounds", "It is five pounds"],
+      "feedback": [
+        { "match": "pounds five", "message": "قريب: يُكتب الرمز أولًا، لكن يُقرأ العدد أولًا: *five pounds*." },
+        { "match": "five pound", "message": "قريب: قد تسمع *five pound* في الحديث العامي في بعض أنحاء بريطانيا، لكن الصيغة المعتادة *five pounds*." },
+        { "match": "pound five", "message": "قريب: يُقرأ العدد أولًا والاسم مجموعًا: *five pounds*." }
+      ]
+    }
+  ]
+}
