@@ -1,0 +1,492 @@
+{
+  "lesson": "family-gender-and-agreement",
+  "exercises": [
+    {
+      "id": "pten-os-meus-pais-are-parents",
+      "type": "choice",
+      "prompt": "*Os meus pais moram no Porto.* Who lives in Porto?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Pai* is father, *mãe* is mother. What does the masculine plural cover?",
+        "A masculine plural can include both sexes."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "My parents",
+          "correct": true,
+          "feedback": "Yes: *os pais* are a father and a mother, the parents."
+        },
+        {
+          "id": "b",
+          "label": "My relatives",
+          "correct": false,
+          "feedback": "Not yet: relatives are *os parentes*, a false friend. *Os pais* are your parents."
+        },
+        {
+          "id": "c",
+          "label": "My country",
+          "correct": false,
+          "feedback": "Not yet: \"country\" is *o país*, with an accent and two syllables. *Os pais* are your parents."
+        }
+      ],
+      "solution": "**My parents.** *Os pais* is the plural of *o pai*, and like other masculine plurals it covers both sexes: father and mother. Watch the near-twins: *os parentes* (relatives) and *o país* (country, said \"pa-EES\")."
+    },
+    {
+      "id": "pten-masculine-nouns-in-a",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these nouns are **masculine**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Not every word in *-a* is feminine, and not every word in *-o* is masculine.",
+        "Many words in *-ma* from Greek are masculine; *-ção* and *-dade* are always feminine."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "dia (day)",
+          "correct": true,
+          "feedback": "Yes: *o dia*, masculine despite the *-a*."
+        },
+        {
+          "id": "b",
+          "label": "problema (problem)",
+          "correct": true,
+          "feedback": "Yes: *o problema*, like most Greek words in *-ma*."
+        },
+        {
+          "id": "c",
+          "label": "mapa (map)",
+          "correct": true,
+          "feedback": "Yes: *o mapa*."
+        },
+        {
+          "id": "d",
+          "label": "mão (hand)",
+          "correct": false,
+          "feedback": "Not this one: *a mão* is feminine."
+        },
+        {
+          "id": "e",
+          "label": "cidade (city)",
+          "correct": false,
+          "feedback": "Not this one: words in *-dade* are feminine: *a cidade*."
+        },
+        {
+          "id": "f",
+          "label": "lição (lesson)",
+          "correct": false,
+          "feedback": "Not this one: words in *-ção* are feminine: *a lição*."
+        }
+      ],
+      "solution": "**o dia, o problema, o mapa.** These everyday exceptions are worth learning with their article, along with *o sistema*, *o programa* and *o tema*. On the other side, *a mão* and *a foto* are feminine, and every word in *-ção*, *-são*, *-dade* and *-agem* is feminine."
+    },
+    {
+      "id": "pten-plural-of-animal",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write the plural, with its article: *o animal* (the animal).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Words in *-l* don't simply add *-s*.",
+        "*-al* becomes *-ais*, and the article becomes *os*."
+      ],
+      "answers": [
+        "os animais",
+        "animais"
+      ],
+      "feedback": [
+        {
+          "match": "os animals",
+          "message": "Almost: Portuguese never adds *-s* straight after *-l*. *-al* becomes *-ais*: *os animais*."
+        },
+        {
+          "match": "os animales",
+          "message": "Almost: that is the Spanish plural. In Portuguese, *-al* becomes *-ais*: *os animais*."
+        },
+        {
+          "match": "os animaes",
+          "message": "Almost: *-al* becomes *-ais*, with an *i*: *os animais*."
+        },
+        {
+          "match": "o animais",
+          "message": "Almost: the article agrees too: *os animais*."
+        }
+      ],
+      "solution": "**os animais.** Words in *-l* change the *l* to *-is*: *-al → -ais* (*animal, animais*; *real, reais*), *-el → -éis* (*papel, papéis*), *-ol → -óis* (*espanhol, espanhóis*), *-ul → -uis* (*azul, azuis*)."
+    },
+    {
+      "id": "pten-plural-of-pao",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write the plural, with its article: *o pão* (the bread, the loaf).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Words in *-ão* have three possible plurals: *-ões*, *-ães* and *-ãos*.",
+        "*Pão* belongs with *cão* (dog) and *alemão*."
+      ],
+      "answers": [
+        "os pães",
+        "pães"
+      ],
+      "feedback": [
+        {
+          "match": "os pãos",
+          "message": "Almost: *pão* is one of the words in *-ães*: *os pães*. (*-ãos* is for *mão*, *irmão*, *cidadão*.)"
+        },
+        {
+          "match": "os pões",
+          "message": "Almost: most words in *-ão* take *-ões*, but *pão* takes *-ães*: *os pães*."
+        },
+        {
+          "match": "os pãoes",
+          "message": "Not yet: the plural replaces *-ão*; it does not add to it: *os pães*."
+        }
+      ],
+      "solution": "**os pães.** Words in *-ão* make their plural in three ways: most take *-ões* (*lição, lições*), some *-ães* (*pão, pães*; *cão, cães*; *alemão, alemães*), and some *-ãos* (*mão, mãos*; *irmão, irmãos*). Learn each with its plural."
+    },
+    {
+      "id": "pten-plural-of-licao",
+      "type": "choice",
+      "prompt": "What is the plural of *a lição* (the lesson)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Most words in *-ão*, and all words in *-ção*, take the same plural ending.",
+        "It is the ending of *aviões* (planes) and *limões* (lemons)."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "as lições",
+          "correct": true,
+          "feedback": "Yes: words in *-ção* take *-ções*."
+        },
+        {
+          "id": "b",
+          "label": "as liçães",
+          "correct": false,
+          "feedback": "Not yet: *-ães* is for a few words like *pães* and *cães*. Words in *-ção* take *-ções*."
+        },
+        {
+          "id": "c",
+          "label": "as liçãos",
+          "correct": false,
+          "feedback": "Not yet: *-ãos* is for a few words like *mãos* and *irmãos*. Words in *-ção* take *-ções*."
+        },
+        {
+          "id": "d",
+          "label": "as liçãoes",
+          "correct": false,
+          "feedback": "Not yet: the plural replaces *-ão* with *-ões*: *as lições*."
+        }
+      ],
+      "solution": "**as lições.** Every word in *-ção* (*a estação, as estações*: station; *a canção, as canções*: song) takes *-ões*, as do most words in *-ão*. That is why *-ões* is the best guess for a new word."
+    },
+    {
+      "id": "pten-plural-of-homem",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write the plural, with its article: *o homem* (the man).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Words in *-m* change the *m* before adding *-s*.",
+        "Portuguese never writes *ms*: *-m* becomes *-ns*."
+      ],
+      "answers": [
+        "os homens",
+        "homens"
+      ],
+      "feedback": [
+        {
+          "match": "os homems",
+          "message": "Almost: Portuguese never writes *ms*. *-m* becomes *-ns*: *os homens*."
+        },
+        {
+          "match": "os homem",
+          "message": "Almost: the noun needs its plural too: *os homens*."
+        },
+        {
+          "match": "os homemes",
+          "message": "Not yet: *-m* simply becomes *-ns*: *os homens*."
+        }
+      ],
+      "solution": "**os homens.** *-m* becomes *-ns*: *o jardim, os jardins*; *o jovem, os jovens*; *bom, bons*. The sound hardly changes: the nasal vowel stays, with an *s* after it."
+    },
+    {
+      "id": "pten-the-new-houses",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write in Portuguese: **the new houses**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*A casa* is feminine. Article, noun and adjective all agree in the plural.",
+        "The adjective usually goes after the noun: *novo* becomes *novas*."
+      ],
+      "answers": [
+        "as casas novas",
+        "as novas casas"
+      ],
+      "feedback": [
+        {
+          "match": "as casas novos",
+          "message": "Almost: the adjective agrees with *casas*, which is feminine: *novas*."
+        },
+        {
+          "match": "os casas novas",
+          "message": "Almost: *casa* is feminine, so the article is *as*: *as casas novas*."
+        },
+        {
+          "match": "as casa novas",
+          "message": "Almost: the noun needs its plural too: *as casas novas*."
+        },
+        {
+          "match": "as casas nova",
+          "message": "Almost: the adjective is plural too: *as casas novas*."
+        },
+        {
+          "match": "as novas casa",
+          "message": "Almost: the noun needs its plural too: *as novas casas*."
+        }
+      ],
+      "solution": "**as casas novas.** Article, noun and adjective agree: *a casa nova, as casas novas*; *o carro novo, os carros novos*. *As novas casas* is also correct, with the adjective before the noun: it suggests \"the latest houses\" more than \"newly built\"."
+    },
+    {
+      "id": "pten-my-mother",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write in Portuguese: **my mother**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Mãe* is feminine, so the possessive is feminine.",
+        "Portugal puts the article in front; in Brazil it is optional. Both are accepted."
+      ],
+      "answers": [
+        "a minha mãe",
+        "minha mãe"
+      ],
+      "feedback": [
+        {
+          "match": "o meu mãe",
+          "message": "Almost: the possessive agrees with *mãe*, which is feminine: *a minha mãe*."
+        },
+        {
+          "match": "meu mãe",
+          "message": "Almost: the possessive agrees with *mãe*, which is feminine: *minha mãe*."
+        },
+        {
+          "match": "a meu mãe",
+          "message": "Almost: *mãe* is feminine, so *minha*: *a minha mãe*."
+        },
+        {
+          "match": "o minha mãe",
+          "message": "Almost: the article is feminine too: *a minha mãe*."
+        }
+      ],
+      "solution": "**a minha mãe** (usual in Portugal) or **minha mãe** (common in Brazil). The possessive agrees with the person or thing owned: *o meu pai, a minha mãe, os meus avós, as minhas irmãs*, whoever is speaking."
+    },
+    {
+      "id": "pten-her-car-in-brazil",
+      "type": "choice",
+      "prompt": "Ana has a car. In Brazil, how would you usually say **her car**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In Brazil, *seu carro* is heard first as \"your car\".",
+        "\"Her\" is *de* + *ela*, placed after the noun."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "o carro dela",
+          "correct": true,
+          "feedback": "Yes: *dela* (*de* + *ela*) after the noun makes it clearly hers."
+        },
+        {
+          "id": "b",
+          "label": "o seu carro",
+          "correct": false,
+          "feedback": "Not quite: in Brazil *seu* is understood first as \"your\" (to *você*). For \"her car\", *o carro dela* is clear."
+        },
+        {
+          "id": "c",
+          "label": "o carro dele",
+          "correct": false,
+          "feedback": "Not yet: *dele* is *de* + *ele*, \"his\". For Ana: *o carro dela*."
+        },
+        {
+          "id": "d",
+          "label": "a carro dela",
+          "correct": false,
+          "feedback": "Almost: the article agrees with *carro*, which is masculine: *o carro dela*."
+        }
+      ],
+      "solution": "**o carro dela.** *Dele, dela, deles, delas* follow the noun and agree with the owner: *o carro dela* (Ana's), *a casa dele* (his house). *Seu/sua* agree with the thing owned and could mean your, his, her or their; Brazil uses them mainly for \"your\", and Portugal uses *dele/dela* whenever it must be clear."
+    },
+    {
+      "id": "pten-a-man-and-his-house",
+      "type": "choice",
+      "prompt": "Paulo is talking about his house (*casa*, feminine). What does he say for **my house**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The possessive agrees with the thing owned, not with the owner.",
+        "*Casa* is feminine."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "a minha casa",
+          "correct": true,
+          "feedback": "Yes: *casa* is feminine, so *a minha casa*, whoever owns it."
+        },
+        {
+          "id": "b",
+          "label": "o meu casa",
+          "correct": false,
+          "feedback": "Not yet: Paulo is a man, but the possessive agrees with *casa*: *a minha casa*."
+        },
+        {
+          "id": "c",
+          "label": "a meu casa",
+          "correct": false,
+          "feedback": "Almost: the possessive must be feminine too: *a minha casa*."
+        },
+        {
+          "id": "d",
+          "label": "o minha casa",
+          "correct": false,
+          "feedback": "Almost: the article must agree with *casa* too: *a minha casa*."
+        }
+      ],
+      "solution": "**a minha casa** (or, in Brazil, often *minha casa*). Possessives agree with the noun they go with. A woman says *o meu carro*, and a man says *a minha casa*."
+    },
+    {
+      "id": "pten-lisbon-is-bigger-than-porto",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write in Portuguese: **Lisbon is bigger than Porto.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"Bigger\" has its own form, without *mais*.",
+        "\"Than\" is *(do) que*; and the city is *o Porto*, with an article."
+      ],
+      "answers": [
+        "Lisboa é maior do que o Porto",
+        "Lisboa é maior que o Porto"
+      ],
+      "feedback": [
+        {
+          "match": "Lisboa é mais grande do que o Porto",
+          "message": "Almost: *grande* has its own comparative: *maior*. *Lisboa é maior do que o Porto.*"
+        },
+        {
+          "match": "Lisboa é mais grande que o Porto",
+          "message": "Almost: *grande* has its own comparative: *maior*. *Lisboa é maior que o Porto.*"
+        },
+        {
+          "match": "Lisboa é maior do que Porto",
+          "message": "Almost: the city takes the article, *o Porto*: *Lisboa é maior do que o Porto*."
+        },
+        {
+          "match": "Lisboa é maior que Porto",
+          "message": "Almost: the city takes the article, *o Porto*: *Lisboa é maior que o Porto*."
+        },
+        {
+          "match": "Lisboa é mais maior do que o Porto",
+          "message": "Almost: *maior* already means \"bigger\", so no *mais*: *Lisboa é maior do que o Porto*."
+        }
+      ],
+      "solution": "**Lisboa é maior do que o Porto** (or *maior que*). *Grande, bom, mau* and *pequeno* have their own comparatives: *maior, melhor, pior, menor* (Portugal also says *mais pequeno*). *O Porto*, like *o Rio* and *o Recife*, keeps its article."
+    },
+    {
+      "id": "pten-my-room-is-smaller",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which are correct ways to say **My room is smaller than yours** (*quarto*: room)? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"Smaller\" is *menor* everywhere; Portugal also says *mais pequeno*.",
+        "*Menor* already contains \"more\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "O meu quarto é menor que o teu.",
+          "correct": true,
+          "feedback": "Yes: *menor*, understood everywhere, with *tu* (*o teu*)."
+        },
+        {
+          "id": "b",
+          "label": "Meu quarto é menor do que o seu.",
+          "correct": true,
+          "feedback": "Yes: the usual Brazilian sentence, with *você* (*o seu*) and no article before *meu*."
+        },
+        {
+          "id": "c",
+          "label": "O meu quarto é mais pequeno que o teu.",
+          "correct": true,
+          "feedback": "Yes: in Portugal *mais pequeno* is everyday and correct."
+        },
+        {
+          "id": "d",
+          "label": "O meu quarto é mais menor que o teu.",
+          "correct": false,
+          "feedback": "Not this one: *menor* already means \"smaller\"; *mais menor* doubles it."
+        },
+        {
+          "id": "e",
+          "label": "O meu quarto é pequeno que o teu.",
+          "correct": false,
+          "feedback": "Not this one: a comparison needs *menor* (or *mais pequeno*) before *que*."
+        }
+      ],
+      "solution": "**a, b and c.** *Menor* is the comparative of *pequeno* in both countries; Portugal also says *mais pequeno*, while Brazil keeps to *menor*. *Que* and *do que* are both correct. With *tu* it is *o teu*; with *você*, *o seu*."
+    },
+    {
+      "id": "pten-my-sister-is-tall-and-nice",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write in Portuguese: **My sister is tall and nice.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Use *ser* for lasting characteristics.",
+        "Both adjectives agree with *irmã*, which is feminine; \"nice, friendly\" is *simpático*."
+      ],
+      "answers": [
+        "A minha irmã é alta e simpática",
+        "Minha irmã é alta e simpática"
+      ],
+      "feedback": [
+        {
+          "match": "A minha irmã é alto e simpático",
+          "message": "Almost: both adjectives agree with *irmã*: *alta e simpática*."
+        },
+        {
+          "match": "A minha irmã é alta e simpático",
+          "message": "Almost: *simpático* agrees too: *simpática*."
+        },
+        {
+          "match": "Minha irmã é alto e simpático",
+          "message": "Almost: both adjectives agree with *irmã*: *alta e simpática*."
+        },
+        {
+          "match": "O meu irmã é alta e simpática",
+          "message": "Almost: the possessive agrees with *irmã*: *a minha irmã*."
+        }
+      ],
+      "solution": "**A minha irmã é alta e simpática** (*Minha irmã…* in much of Brazil). *Ser* describes lasting traits, and every word agrees with *irmã*: *a minha*, *alta*, *simpática*. For a brother: *O meu irmão é alto e simpático*."
+    }
+  ]
+}

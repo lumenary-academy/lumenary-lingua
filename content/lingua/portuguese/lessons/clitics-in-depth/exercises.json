@@ -1,0 +1,485 @@
+{
+  "lesson": "clitics-in-depth",
+  "exercises": [
+    {
+      "id": "pten-clitic-joana-deu-me-in-portugal",
+      "type": "choice",
+      "prompt": "In **Portugal**, which is the usual way to say and write *Joana gave me the book*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Is there an attractor before the verb? A plain subject is not one.",
+        "In an affirmative main clause, European Portuguese puts the pronoun after the verb."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "A Joana deu-me o livro.",
+          "correct": true,
+          "feedback": "Yes. A subject does not attract the pronoun in Portugal, so it follows the verb, with a hyphen."
+        },
+        {
+          "id": "b",
+          "label": "A Joana me deu o livro.",
+          "correct": false,
+          "feedback": "Not yet for Portugal: this is the usual Brazilian order, in speech and in writing. In Portugal: *A Joana deu-me o livro.*"
+        },
+        {
+          "id": "c",
+          "label": "Me deu a Joana o livro.",
+          "correct": false,
+          "feedback": "Not yet: a clitic does not open a sentence in European Portuguese, and the subject would not move after the verb here."
+        },
+        {
+          "id": "d",
+          "label": "A Joana deu o livro-me.",
+          "correct": false,
+          "feedback": "Not yet: the pronoun attaches to the verb, never to a noun: *deu-me o livro*."
+        }
+      ],
+      "solution": "***A Joana deu-me o livro.*** In European Portuguese the pronoun follows the verb in an affirmative main clause, even after a subject. Brazil usually writes and says *A Joana me deu o livro*."
+    },
+    {
+      "id": "pten-clitic-european-attractors",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "In **European Portuguese**, which of these, placed before the verb, pull the pronoun in front of it? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Attractors are negations, subordinating and relative words, question words, some adverbs and quantified subjects.",
+        "Coordinating words and plain subjects leave the pronoun after the verb."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "não",
+          "correct": true,
+          "feedback": "Yes: *Não te esqueças.*"
+        },
+        {
+          "id": "b",
+          "label": "que",
+          "correct": true,
+          "feedback": "Yes: *Disse que me ligava.*"
+        },
+        {
+          "id": "c",
+          "label": "também",
+          "correct": true,
+          "feedback": "Yes: *Também me parece.*"
+        },
+        {
+          "id": "d",
+          "label": "ninguém",
+          "correct": true,
+          "feedback": "Yes: *Ninguém me avisou.*"
+        },
+        {
+          "id": "e",
+          "label": "e",
+          "correct": false,
+          "feedback": "Not this one: *e* coordinates and does not attract: *Cheguei e sentei-me.*"
+        },
+        {
+          "id": "f",
+          "label": "mas",
+          "correct": false,
+          "feedback": "Not this one: *Tentei, mas enganei-me.*"
+        },
+        {
+          "id": "g",
+          "label": "a plain subject such as *o Pedro*",
+          "correct": false,
+          "feedback": "Not this one: in Portugal *O Pedro viu-me*. (Brazil usually writes *O Pedro me viu*.)"
+        }
+      ],
+      "solution": "Attractors: **não, que, também, ninguém** (and *nunca, se, quando, quem, já, só, todos*…). *E, mas* and a plain subject do not attract: *O Pedro viu-me e sorriu*."
+    },
+    {
+      "id": "pten-clitic-nao-te-disse",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "In **Portugal**, to a friend (*tu*), write: **I didn't tell you.** Use *dizer* in the pretérito perfeito.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Não* is an attractor.",
+        "The pronoun for *tu* is *te*, and the preterite of *dizer* for *eu* is *disse*."
+      ],
+      "answers": [
+        "Não te disse",
+        "Eu não te disse"
+      ],
+      "feedback": [
+        {
+          "match": "Não disse-te",
+          "message": "Almost: *não* attracts the pronoun before the verb: *Não te disse.*"
+        },
+        {
+          "match": "Eu não disse-te",
+          "message": "Almost: *não* attracts the pronoun before the verb: *Eu não te disse.*"
+        },
+        {
+          "match": "Não lhe disse",
+          "message": "That is correct Portuguese for *você* or *o senhor* (\"I didn't tell him / her / you\"), but the prompt says *tu*: *Não te disse.*"
+        }
+      ],
+      "solution": "***Não te disse.*** The negation *não* pulls the pronoun before the verb in both varieties. Without it, Portugal would say *Disse-te*."
+    },
+    {
+      "id": "pten-clitic-dir-lhe-ei",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Rewrite in the most formal register, with the **futuro simples** and **mesoclisis**:\n\n*Vou dizer-lhe a verdade.* → *______ a verdade.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The future of *dizer* for *eu* is *direi*; split it into its stem and its ending.",
+        "Stem *dir-*, pronoun, ending *-ei*, joined by two hyphens."
+      ],
+      "answers": [
+        "Dir-lhe-ei",
+        "Dir-lhe-ei a verdade"
+      ],
+      "feedback": [
+        {
+          "match": "Direi-lhe",
+          "message": "Not yet: the future never takes a pronoun at the end. Put it inside: *Dir-lhe-ei.*"
+        },
+        {
+          "match": "Lhe direi",
+          "message": "Almost: Brazilian writing allows *Eu lhe direi*, but no written sentence begins with a clitic, and the prompt asks for mesoclisis: *Dir-lhe-ei.*"
+        },
+        {
+          "match": "Dizer-lhe-ei",
+          "message": "Almost: the future of *dizer* is built on the short stem *dir-*: *Dir-lhe-ei.*"
+        }
+      ],
+      "solution": "***Dir-lhe-ei** a verdade.* The future was built from the infinitive stem plus endings, so a pronoun can go between them: *dir-* + *lhe* + *-ei*. In everyday speech: *Vou dizer-lhe* (Portugal) or *Vou lhe dizer* (Brazil)."
+    },
+    {
+      "id": "pten-clitic-fa-lo-ia",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write **faria + o** (\"I would do it\") as one formal word with mesoclisis.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The conditional of *fazer* is built on the short stem *far-*.",
+        "Before *o*, the *-r* falls and *o* becomes *lo*; the stressed *a* takes an accent."
+      ],
+      "answers": [
+        "fá-lo-ia"
+      ],
+      "feedback": [
+        {
+          "match": "far-lo-ia",
+          "message": "Almost: before *lo* the *-r* falls, and the *a* takes an accent: *fá-lo-ia*."
+        },
+        {
+          "match": "far-o-ia",
+          "message": "Almost: after *-r* the pronoun *o* becomes *lo*, and the *r* falls: *fá-lo-ia*."
+        },
+        {
+          "match": "fazê-lo-ia",
+          "message": "Almost: the conditional of *fazer* is built on *far-*, not on *fazer*: *fá-lo-ia*."
+        },
+        {
+          "match": "faria-o",
+          "message": "Not yet: the conditional never takes a pronoun at the end. Put it inside: *fá-lo-ia*."
+        }
+      ],
+      "solution": "***Fá-lo-ia.*** Stem *far-* + *o* → *fá-lo* (the *-r* falls, *o* becomes *lo*, the *a* takes an acute accent), then the ending *-ia*. Likewise *fá-lo-ei* (I will do it), *di-lo-ia* (I would say it)."
+    },
+    {
+      "id": "pten-clitic-compound-tenses",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these are normal somewhere in the Portuguese-speaking world, in speech or in writing? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In a compound tense, the pronoun goes with *ter* or, in Brazil, before the participle.",
+        "One position is impossible in every variety."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ele tinha-me avisado.",
+          "correct": true,
+          "feedback": "Yes: the European order, also found in formal Brazilian writing."
+        },
+        {
+          "id": "b",
+          "label": "Ele não me tinha avisado.",
+          "correct": true,
+          "feedback": "Yes: *não* attracts the pronoun before *tinha*."
+        },
+        {
+          "id": "c",
+          "label": "Ele tinha me avisado.",
+          "correct": true,
+          "feedback": "Yes: the Brazilian order, normal in speech and common in writing."
+        },
+        {
+          "id": "d",
+          "label": "Ele tinha avisado-me.",
+          "correct": false,
+          "feedback": "Not this one: a pronoun never follows the participle, in any variety."
+        }
+      ],
+      "solution": "*Tinha-me avisado* (Portugal), *não me tinha avisado* (both), *tinha me avisado* (Brazil). Never *tinha avisado-me*: the participle does not take a clitic."
+    },
+    {
+      "id": "pten-clitic-dei-lho",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "In **Portugal**, replace *o livro* with a pronoun and fuse it with *lhe*:\n\n*Dei-lhe o livro.* → ______",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*O livro* becomes *o*; the indirect pronoun comes first.",
+        "*Lhe* + *o* fuse into one syllable."
+      ],
+      "answers": [
+        "Dei-lho"
+      ],
+      "feedback": [
+        {
+          "match": "Dei-lhe-o",
+          "message": "Almost: the two pronouns fuse: *lhe* + *o* = *lho*: *Dei-lho.*"
+        },
+        {
+          "match": "Dei-o",
+          "message": "Almost: that drops the person who received it. Keep both and fuse them: *Dei-lho.*"
+        },
+        {
+          "match": "Dei-lha",
+          "message": "Almost: *livro* is masculine, so *lho*: *Dei-lho.* (*Lha* would replace a feminine noun, such as *a carta*.)"
+        }
+      ],
+      "solution": "***Dei-lho.*** (I gave it to him / her / you.) *Lhe* + *o* = *lho*, as *me* + *o* = *mo* and *te* + *o* = *to*. Brazil would say *Dei o livro para ele* or simply *Dei para ele*."
+    },
+    {
+      "id": "pten-clitic-devolvo-to",
+      "type": "choice",
+      "prompt": "A friend in Lisbon says: *Devolvo-**to** amanhã.* What is *to*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Two pronouns have fused: an indirect one and a direct one.",
+        "The friend is talking to you, with *tu*, about something you lent."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "*te* + *o*: \"I'll give it back to you tomorrow.\"",
+          "correct": true,
+          "feedback": "Yes. *Te* (to you) + *o* (it) = *to*."
+        },
+        {
+          "id": "b",
+          "label": "The subject pronoun *tu*",
+          "correct": false,
+          "feedback": "Not yet: a subject is not attached to the verb with a hyphen. *To* is two object pronouns fused."
+        },
+        {
+          "id": "c",
+          "label": "A short form of *tudo*",
+          "correct": false,
+          "feedback": "Not yet: *tudo* (everything) is never shortened this way. *To* = *te* + *o*."
+        },
+        {
+          "id": "d",
+          "label": "*te* + *os*: \"I'll give them back to you.\"",
+          "correct": false,
+          "feedback": "Almost: *te* + *os* would be *tos*. Here it is singular: *to*."
+        }
+      ],
+      "solution": "***To* = *te* + *o***: *Devolvo-to amanhã* (I'll give it back to you tomorrow). A Brazilian friend would more likely say *Te devolvo amanhã*."
+    },
+    {
+      "id": "pten-clitic-null-object",
+      "type": "choice",
+      "prompt": "A Brazilian friend says: *Comprei o livro, mas ainda não li.* What is happening in *ainda não li*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "What did the friend not read? Is it said?",
+        "Brazilian speech often leaves out a third-person object that is clear from context."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "A null object: *o livro* is understood, and spoken Brazilian Portuguese leaves the pronoun out.",
+          "correct": true,
+          "feedback": "Yes. Formal writing would add it: *mas ainda não o li*."
+        },
+        {
+          "id": "b",
+          "label": "A mistake: the friend forgot a word.",
+          "correct": false,
+          "feedback": "Not yet: this is regular spoken usage in Brazil, not a slip. Formal writing would say *ainda não o li*."
+        },
+        {
+          "id": "c",
+          "label": "*Li* is a noun meaning \"reading\".",
+          "correct": false,
+          "feedback": "Not yet: *li* is the preterite of *ler* for *eu*."
+        },
+        {
+          "id": "d",
+          "label": "It means the friend reads no books.",
+          "correct": false,
+          "feedback": "Not yet: it is about this book: \"I haven't read it yet\"."
+        }
+      ],
+      "solution": "**A null object.** In Brazilian conversation a third-person object that is clear from context is often not said: *Comprei o livro, mas ainda não li* = *mas ainda não o li* (written) = European *mas ainda não o li*."
+    },
+    {
+      "id": "pten-clitic-eu-vi-ela-to-written",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Rewrite this spoken Brazilian sentence for **formal writing**, with an object pronoun:\n\n*Eu vi ela ontem.* (I saw her yesterday.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The written direct-object pronoun for *ela* is *a*.",
+        "In Brazilian writing it goes before the verb after the subject; in Portugal, after the verb."
+      ],
+      "answers": [
+        "Eu a vi ontem",
+        "Vi-a ontem",
+        "Eu vi-a ontem",
+        "Ontem eu a vi",
+        "Ontem vi-a"
+      ],
+      "feedback": [
+        {
+          "match": "Eu lhe vi ontem",
+          "message": "Not yet: *lhe* as a direct object is spoken usage in parts of Brazil; the written norm keeps *lhe* for indirect objects: *Eu a vi ontem.*"
+        },
+        {
+          "match": "Eu o vi ontem",
+          "message": "Almost: the person is a woman (*ela*), so the feminine pronoun: *Eu a vi ontem.*"
+        },
+        {
+          "match": "Eu vi ela ontem",
+          "message": "Not yet: *ele, ela* as objects belong to speech. The written form is *Eu a vi ontem* (Brazil) or *Vi-a ontem* (Portugal)."
+        }
+      ],
+      "solution": "***Eu a vi ontem*** (Brazilian writing) or ***Vi-a ontem*** (European). Spoken Brazilian Portuguese uses *ele, ela* as objects; writing in both countries uses *o, a, os, as*."
+    },
+    {
+      "id": "pten-clitic-vou-te-ligar-brazil",
+      "type": "text",
+      "lang": "pt-BR",
+      "prompt": "In **Brazil**, in conversation, to a friend you call *você*: **I'm going to call you tomorrow.** Use *ligar*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Ir* + infinitive for the near future: *vou ligar*.",
+        "In Brazilian speech the pronoun goes before the main verb, with no hyphen; or name the person with *para*."
+      ],
+      "answers": [
+        "Vou te ligar amanhã",
+        "Eu vou te ligar amanhã",
+        "Amanhã vou te ligar",
+        "Amanhã eu vou te ligar",
+        "Vou ligar para você amanhã",
+        "Eu vou ligar para você amanhã",
+        "Vou ligar pra você amanhã",
+        "Eu vou ligar pra você amanhã",
+        "Te ligo amanhã",
+        "Eu te ligo amanhã",
+        "Ligo para você amanhã",
+        "Ligo pra você amanhã"
+      ],
+      "feedback": [
+        {
+          "match": "Vou ligar-te amanhã",
+          "message": "That is the European order, correct in Portugal. In Brazilian conversation the pronoun goes before the infinitive: *Vou te ligar amanhã.*"
+        },
+        {
+          "match": "Vou-te ligar amanhã",
+          "message": "That order is heard in Portugal. In Brazilian conversation: *Vou te ligar amanhã*, with no hyphen."
+        },
+        {
+          "match": "Vou lhe ligar amanhã",
+          "message": "Almost: *lhe* sounds formal in conversation with a friend. Say *Vou te ligar amanhã* or *Vou ligar pra você amanhã*."
+        }
+      ],
+      "solution": "***Vou te ligar amanhã*** (or *Vou ligar pra você amanhã*). In Brazil the pronoun goes before the main verb of a verb group, and *te* is the usual object pronoun with *você* in conversation."
+    },
+    {
+      "id": "pten-clitic-compra-lo",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Join the infinitive and the pronoun: *Vou comprar* + *o* → *Vou ______.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "After *-r*, the consonant falls and *o* becomes *lo*.",
+        "An infinitive in *-ar* then takes an acute accent on the *a*."
+      ],
+      "answers": [
+        "comprá-lo",
+        "Vou comprá-lo"
+      ],
+      "feedback": [
+        {
+          "match": "comprar-o",
+          "message": "Almost: after *-r*, the *r* falls and *o* becomes *lo*: *comprá-lo*."
+        },
+        {
+          "match": "compra-lo",
+          "message": "Almost: the stressed *a* needs its accent: *comprá-lo*."
+        },
+        {
+          "match": "comprar-lo",
+          "message": "Almost: the *r* falls before *lo*: *comprá-lo*."
+        }
+      ],
+      "solution": "***Vou comprá-lo.*** *Comprar* + *o* → *comprá-lo*: the *-r* falls, *o* becomes *lo*, and the *a* takes an acute accent to keep the stress. Likewise *vendê-lo*, *parti-lo*. In Brazilian speech, *Vou comprar* alone (null object) or *Vou comprar ele* are common."
+    },
+    {
+      "id": "pten-clitic-formal-letter-choice",
+      "type": "choice",
+      "prompt": "Which sentence fits a **formal letter**, in Brazil or in Portugal?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A written sentence does not begin with a clitic.",
+        "Look for formal address and an attractor that justifies the pronoun's position."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Solicito que me envie o relatório.",
+          "correct": true,
+          "feedback": "Yes. Formal verb, no clitic at the start, and *que* attracts *me* before *envie*."
+        },
+        {
+          "id": "b",
+          "label": "Me envie o relatório.",
+          "correct": false,
+          "feedback": "Not yet: an initial clitic is normal in Brazilian speech, but neither written norm begins a sentence with one."
+        },
+        {
+          "id": "c",
+          "label": "Manda-me o relatório.",
+          "correct": false,
+          "feedback": "Not yet: this is a friendly command with *tu* in Portugal, too informal for a letter."
+        },
+        {
+          "id": "d",
+          "label": "Envia ele pra mim.",
+          "correct": false,
+          "feedback": "Not yet: *ele* as an object and *pra* belong to Brazilian conversation."
+        }
+      ],
+      "solution": "***Solicito que me envie o relatório.*** It works in both countries: *que* pulls the pronoun before the verb, and nothing begins with a clitic."
+    }
+  ]
+}

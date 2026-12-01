@@ -1,0 +1,281 @@
+{
+  "lesson": "when-i-was-young",
+  "exercises": [
+    {
+      "id": "pten-quando-era-crianca-morava",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Put **morar** (to live) in the imperfeito: *Quando eu era criança, eu ___ no Porto.* (When I was a child, I lived in Porto.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Where you lived as a child is a background, not an event: imperfeito.",
+        "*-ar* verbs take *-ava* for *eu*."
+      ],
+      "answers": ["morava"],
+      "feedback": [
+        { "match": "morei", "message": "Almost: *morei* treats it as one closed fact. Describing your childhood, use the imperfeito: *morava*." },
+        { "match": "moraba", "message": "Almost: that is the Spanish spelling. Portuguese writes *-ava* with a *v*: *morava*." },
+        { "match": "moro", "message": "Not yet: *moro* is the present. For your childhood: *morava*." }
+      ],
+      "solution": "**morava**: *Quando eu era criança, eu morava no Porto.* The imperfeito of *-ar* verbs: *morava, moravas, morava, morávamos, moravam*."
+    },
+    {
+      "id": "pten-nos-brincavamos-na-rua",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Put **brincar** (to play) in the imperfeito: *Em criança, nós ___ na rua.* (As children, we used to play in the street.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The *nós* ending for *-ar* verbs is *-ávamos*.",
+        "The stress falls on the third syllable from the end, so the word needs a written accent."
+      ],
+      "answers": ["brincávamos"],
+      "feedback": [
+        { "match": "brincamos", "message": "Almost: *brincamos* is the present (or, in Brazil, the pretérito perfeito). For a habit in the past: *brincávamos*." },
+        { "match": "brincavam", "message": "Almost: *brincavam* is \"they played\". For *nós*: *brincávamos*." },
+        { "match": "jogávamos", "message": "Not quite: *jogar* is for games and sports. Children's play is *brincar*: *brincávamos*." }
+      ],
+      "solution": "**brincávamos.** The *nós* form of the imperfeito carries an accent: *brincávamos, falávamos, comíamos*."
+    },
+    {
+      "id": "pten-sofia-era-timida",
+      "type": "choice",
+      "prompt": "*Em criança, a Sofia ___ muito tímida.* (As a child, Sofia was very shy.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Shyness is a characteristic, and her childhood is a description.",
+        "Characteristics take *ser*; descriptions in the past take the imperfeito."
+      ],
+      "options": [
+        { "id": "a", "label": "era", "correct": true, "feedback": "Yes. A characteristic (*ser*) in a description of the past (imperfeito): *era*." },
+        { "id": "b", "label": "foi", "correct": false, "feedback": "Not yet: *foi* would sum up a closed period as one fact. Describing what she was like: *era*." },
+        { "id": "c", "label": "estava", "correct": false, "feedback": "Not yet: *estava tímida* would be a passing state (shy at that moment). A character trait takes *ser*: *era*." },
+        { "id": "d", "label": "é", "correct": false, "feedback": "Not yet: *é* is the present. *Em criança* places it in the past: *era*." }
+      ],
+      "solution": "**era.** *Ser* for what someone is like, and the imperfeito for describing the past: *a Sofia era muito tímida*."
+    },
+    {
+      "id": "pten-when-i-was-eight-tinha",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write in Portuguese: **When I was eight…** (just these words)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Portuguese \"has\" years: age takes *ter*.",
+        "Age in the past is a description: the imperfeito of *ter* is *tinha*."
+      ],
+      "answers": [
+        "Quando eu tinha oito anos",
+        "Quando tinha oito anos",
+        "Quando eu tinha 8 anos",
+        "Quando tinha 8 anos",
+        "Aos oito anos",
+        "Aos 8 anos"
+      ],
+      "feedback": [
+        { "match": "Quando eu era oito anos", "message": "Almost: age takes *ter*, not *ser*: *Quando eu tinha oito anos*." },
+        { "match": "Quando eu tive oito anos", "message": "Almost: age is part of the background, so use the imperfeito: *Quando eu tinha oito anos*." },
+        { "match": "Quando eu tinha oito", "message": "Almost: Portuguese usually keeps *anos* (years): *Quando eu tinha oito anos*." }
+      ],
+      "solution": "**Quando eu tinha oito anos…** Age is said with *ter* (*tenho trinta anos*), and in a description of the past *ter* goes into the imperfeito: *tinha*. *Aos oito anos* (at eight) works too."
+    },
+    {
+      "id": "pten-which-are-imperfeito",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these would be in the **imperfeito** in Portuguese? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The imperfeito is for habits, descriptions (feelings, weather, age, time) and actions in progress.",
+        "Single events, and dated facts, take the pretérito perfeito."
+      ],
+      "options": [
+        { "id": "a", "label": "We were very happy.", "correct": true, "feedback": "Yes: a description of a state: *Éramos muito felizes.*" },
+        { "id": "b", "label": "Every Sunday we had lunch at Grandma's.", "correct": true, "feedback": "Yes: a habit: *Todos os domingos almoçávamos em casa da avó* (Brazil: *na casa da vó*)." },
+        { "id": "c", "label": "One day, my father found a job in Luanda.", "correct": false, "feedback": "Not this one: *one day* introduces an event: *Um dia, o meu pai encontrou trabalho em Luanda.*" },
+        { "id": "d", "label": "It was raining.", "correct": true, "feedback": "Yes: weather as background: *Chovia* or *Estava chovendo / Estava a chover*." },
+        { "id": "e", "label": "I met Ana in 2019.", "correct": false, "feedback": "Not this one: one event, on one occasion: *Conheci a Ana em 2019.*" }
+      ],
+      "solution": "**We were very happy; Every Sunday we had lunch at Grandma's; It was raining.** States, habits and weather are background: imperfeito. *One day my father found a job* and *I met Ana in 2019* are events: pretérito perfeito."
+    },
+    {
+      "id": "pten-dormia-quando-telefone-tocou",
+      "type": "choice",
+      "prompt": "*Eu estava a dormir quando o telefone ___.* (I was sleeping when the phone rang.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Estava a dormir* is the background. What interrupted it?",
+        "An event that interrupts a background takes the pretérito perfeito."
+      ],
+      "options": [
+        { "id": "a", "label": "tocou", "correct": true, "feedback": "Yes. The ringing is the event that broke into the background: pretérito perfeito." },
+        { "id": "b", "label": "tocava", "correct": false, "feedback": "Not yet: *tocava* would make the ringing another background (\"was ringing\"). Something interrupted your sleep: *tocou*." },
+        { "id": "c", "label": "toca", "correct": false, "feedback": "Not yet: *toca* is the present. The story is in the past: *tocou*." },
+        { "id": "d", "label": "tocaram", "correct": false, "feedback": "Not yet: *tocaram* is plural. *O telefone* is singular: *tocou*." }
+      ],
+      "solution": "**tocou.** Background (*estava a dormir*, Brazil *estava dormindo*) + event (*tocou*). *Tocar* also means \"to ring\" for phones and bells."
+    },
+    {
+      "id": "pten-was-reading-when-you-called-portugal",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "In **Portugal**, to a friend (*tu*), write: **I was reading when you called.** (*ler*, to read; *ligar*, to call)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Reading is the background; Portugal's progressive is *estar a* + infinitive.",
+        "The call is the event: the pretérito perfeito of *ligar* for *tu*."
+      ],
+      "answers": [
+        "Estava a ler quando ligaste",
+        "Eu estava a ler quando ligaste",
+        "Estava a ler quando tu ligaste",
+        "Eu estava a ler quando tu ligaste",
+        "Estava a ler quando me ligaste",
+        "Eu estava a ler quando me ligaste",
+        "Estava a ler quando telefonaste",
+        "Eu estava a ler quando telefonaste",
+        "Estava a ler quando me telefonaste",
+        "Eu estava a ler quando me telefonaste",
+        "Lia quando ligaste",
+        "Eu lia quando ligaste",
+        "Lia quando me ligaste",
+        "Eu lia quando me ligaste"
+      ],
+      "feedback": [
+        { "match": "Eu estava lendo quando você ligou", "message": "That is exactly how it is said in Brazil! In Portugal, to a friend: *Eu estava a ler quando ligaste*." },
+        { "match": "Estava lendo quando ligaste", "message": "*Estava lendo* is the Brazilian progressive (also heard in the Alentejo and the Algarve). In most of Portugal: *Estava a ler quando ligaste*." },
+        { "match": "Estava a ler quando ligavas", "message": "Almost: the call is the event that interrupted, so use the pretérito perfeito: *quando ligaste*." },
+        { "match": "Estive a ler quando ligaste", "message": "Almost: reading is the background, so *estar* goes into the imperfeito: *Estava a ler quando ligaste*." },
+        { "match": "Estava a ler quando ligou", "message": "Almost: *ligou* is for *você* or *ele*. With *tu*: *ligaste*." }
+      ],
+      "solution": "**Estava a ler quando ligaste.** Background in the imperfeito (*estava a ler*, or simply *lia*), event in the pretérito perfeito (*ligaste*). In Brazil: *Eu estava lendo quando você ligou*."
+    },
+    {
+      "id": "pten-used-to-play-football",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write in Portuguese: **I used to play football.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Used to\" is the imperfeito, or *costumar* + infinitive.",
+        "Games and sports take *jogar*, not *brincar* or *tocar*."
+      ],
+      "answers": [
+        "Eu jogava futebol",
+        "Jogava futebol",
+        "Eu costumava jogar futebol",
+        "Costumava jogar futebol",
+        "Eu jogava bola",
+        "Jogava bola"
+      ],
+      "feedback": [
+        { "match": "Eu usava jogar futebol", "message": "Almost: *usar* means \"to use, to wear\". \"Used to\" is the imperfeito: *Eu jogava futebol*, or *Eu costumava jogar futebol*." },
+        { "match": "Eu brincava futebol", "message": "Almost: *brincar* is children's make-believe play. Sports take *jogar*: *Eu jogava futebol*." },
+        { "match": "Eu tocava futebol", "message": "Almost: *tocar* is for instruments. Sports take *jogar*: *Eu jogava futebol*." },
+        { "match": "Eu joguei futebol", "message": "Almost: *joguei* tells one event or one closed period. A habit takes the imperfeito: *Eu jogava futebol*." }
+      ],
+      "solution": "**Eu jogava futebol**, or **Eu costumava jogar futebol**. English *used to* (and *would*, for habits) is the imperfeito. *Jogar bola* is an informal Brazilian way to say it."
+    },
+    {
+      "id": "pten-ines-tocava-piano",
+      "type": "choice",
+      "prompt": "*Em criança, a Inês ___ piano.* (As a child, Inês played the piano.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Which verb is for musical instruments?",
+        "It is a habit of her childhood, so the imperfeito."
+      ],
+      "options": [
+        { "id": "a", "label": "tocava", "correct": true, "feedback": "Yes. Instruments take *tocar*, and a childhood habit takes the imperfeito." },
+        { "id": "b", "label": "jogava", "correct": false, "feedback": "Not yet: *jogar* is for games and sports. Instruments take *tocar*: *tocava piano*." },
+        { "id": "c", "label": "brincava", "correct": false, "feedback": "Not yet: *brincar* is children's play. Instruments take *tocar*: *tocava piano*." },
+        { "id": "d", "label": "tocou", "correct": false, "feedback": "Almost: the verb is right, but a habit takes the imperfeito: *tocava*." }
+      ],
+      "solution": "**tocava.** *Tocar* for instruments, *jogar* for games and sports, *brincar* for children's play. The imperfeito because it was a habit."
+    },
+    {
+      "id": "pten-polite-queria-gostava",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "In a café in Lisbon, which of these are polite ways to ask for a coffee? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The imperfeito of *querer* softens a request.",
+        "In Portugal, the imperfeito of *gostar de* can mean \"I would like\"."
+      ],
+      "options": [
+        { "id": "a", "label": "Queria um café, por favor.", "correct": true, "feedback": "Yes: \"I'd like a coffee, please\", the usual polite order in Portugal and Brazil." },
+        { "id": "b", "label": "Gostava de um café, por favor.", "correct": true, "feedback": "Yes: in Portugal *gostava de* means \"I would like\". (Brazil would say *gostaria de*.)" },
+        { "id": "c", "label": "Quis um café, por favor.", "correct": false, "feedback": "Not this one: *quis* is the pretérito perfeito, \"I tried to, I decided\". The polite form is *queria*." },
+        { "id": "d", "label": "Gostei de um café, por favor.", "correct": false, "feedback": "Not this one: *gostei* means \"I liked\" (an event in the past). The polite form is *gostava de*." }
+      ],
+      "solution": "**Queria um café, por favor** and **Gostava de um café, por favor.** The imperfeito makes a request softer, like English *I'd like*. Brazil prefers *Queria…* or *Gostaria de…*."
+    },
+    {
+      "id": "pten-todos-os-veroes-iamos",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Put **ir** (to go) in the imperfeito: *Todos os verões, nós ___ à praia.* (Every summer we would go to the beach.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "English *would* for a past habit is the imperfeito.",
+        "*Ir* has a short imperfeito: *ia, ias, ia, …*, with an accent on the *nós* form."
+      ],
+      "answers": ["íamos"],
+      "feedback": [
+        { "match": "fomos", "message": "Almost: *fomos* tells one trip or one closed fact. A habit (*todos os verões*) takes the imperfeito: *íamos*." },
+        { "match": "íbamos", "message": "That is the Spanish form! Portuguese has *íamos*, without *b*." },
+        { "match": "vamos", "message": "Not yet: *vamos* is the present. For a past habit: *íamos*." },
+        { "match": "iam", "message": "Almost: *iam* is \"they went\". For *nós*: *íamos*." }
+      ],
+      "solution": "**íamos**: *Todos os verões, nós íamos à praia.* The imperfeito of *ir* is *ia, ias, ia, íamos, iam*. In Brazil you will often hear *Todo verão a gente ia para a praia*."
+    },
+    {
+      "id": "pten-os-maias-vieram-era",
+      "type": "choice",
+      "prompt": "Eça de Queirós opens *Os Maias* (1888): *A casa que os Maias vieram habitar em Lisboa, no outono de 1875, era conhecida… pela casa do Ramalhete.* (The house the Maias came to live in, in Lisbon, in the autumn of 1875, was known… as the Ramalhete house.) Why is *vieram* in the pretérito perfeito and *era* in the imperfeito?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Which verb tells something that happened at a given moment?",
+        "Which verb describes how things were, around that moment?"
+      ],
+      "options": [
+        { "id": "a", "label": "*Vieram* tells an event (the family moved in, in autumn 1875); *era conhecida* describes the background (how the house was known).", "correct": true, "feedback": "Yes. Event and background in one sentence: the story begins with an arrival, set against what the house already was." },
+        { "id": "b", "label": "*Vieram* is plural and *era* is singular.", "correct": false, "feedback": "Not yet: number doesn't choose the tense. Each tense has singular and plural forms (*vinham*, *foram*)." },
+        { "id": "c", "label": "*Vir* has no imperfeito, so Eça had to use the pretérito perfeito.", "correct": false, "feedback": "Not yet: *vir* does have an imperfeito, *vinha, vinham*. Eça chose *vieram* because the arrival is an event." },
+        { "id": "d", "label": "In the nineteenth century, the imperfeito was used only with *ser*.", "correct": false, "feedback": "Not yet: the imperfeito has always been used with every verb. The choice here is about event and background." }
+      ],
+      "solution": "**Event and background.** *Vieram habitar* (came to live) is an event at a point in time; *era conhecida* (was known) describes the situation around it. Novels in Portuguese often open this way."
+    },
+    {
+      "id": "pten-era-uma-vez",
+      "type": "choice",
+      "prompt": "How do fairy tales begin in Portuguese? **Once upon a time…**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Setting the scene of a story is a job for the imperfeito.",
+        "The phrase is the same in Brazil, Portugal and Africa, and uses *ser*."
+      ],
+      "options": [
+        { "id": "a", "label": "Era uma vez…", "correct": true, "feedback": "Yes: \"it was one time\", in the imperfeito of *ser*, in every Portuguese-speaking country." },
+        { "id": "b", "label": "Foi uma vez…", "correct": false, "feedback": "Not yet: *foi* tells an event. Setting the scene takes the imperfeito: *Era uma vez…*" },
+        { "id": "c", "label": "Havia uma vez…", "correct": false, "feedback": "Almost: that follows the Spanish *Había una vez*. Portuguese says *Era uma vez…*" },
+        { "id": "d", "label": "Uma vez havia…", "correct": false, "feedback": "Not yet: the fixed opening of tales is *Era uma vez…*" }
+      ],
+      "solution": "**Era uma vez…** A story starts with a background, and backgrounds are in the imperfeito: *Era uma vez uma menina que morava numa floresta…* (Once upon a time there was a girl who lived in a forest…)"
+    }
+  ]
+}
