@@ -1,0 +1,296 @@
+{
+  "lesson": "commands-and-aspect",
+  "exercises": [
+    {
+      "id": "ru-cmd-form-chitai",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Tell a friend (ты) to read: give the imperative of **чита́ть**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Start from the они́ form: чита́ют. Take off -ют.",
+        "The stem чита́- ends in a vowel, so add -й."
+      ],
+      "answers": [
+        "чита́й",
+        "читай"
+      ],
+      "feedback": [
+        { "match": "читайте", "message": "Almost: чита́йте is for вы. To one friend, leave off -те: чита́й." },
+        { "match": "читаи", "message": "Almost: after a vowel the ending is -й, with the little arc: чита́й." },
+        { "match": "читать", "message": "Not yet: that is the infinitive. The imperative comes from чита́ют minus -ют, plus -й: чита́й." }
+      ],
+      "solution": "**чита́й.** From the они́ form чита́-ют, the stem ends in a vowel, so the imperative adds -й. For вы, add -те: чита́йте."
+    },
+    {
+      "id": "ru-cmd-form-otvette",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Ask a stranger (вы) to answer: give the imperative of **отве́тить** (я отве́чу, они́ отве́тят).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The stem is отве́т-; the я form, отве́чу, is stressed on the stem.",
+        "A consonant stem with stem stress takes -ь; then add -те for вы."
+      ],
+      "answers": [
+        "отве́тьте",
+        "ответьте"
+      ],
+      "feedback": [
+        { "match": "ответите", "message": "Almost: отве́тите is the future, \"you will answer\". The imperative takes -ь before -те: отве́тьте." },
+        { "match": "ответь", "message": "Almost: отве́ть is right for ты. For a stranger, add -те: отве́тьте." },
+        { "match": "отвечайте", "message": "Almost: отвеча́йте is the imperfective imperative, good for \"answer (in general), go on answering\". For one specific answer, use the perfective: отве́тьте." },
+        { "match": "ответте", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**отве́тьте.** The stem отве́т- ends in a consonant, and the я form отве́чу is stressed on the stem, so the imperative takes -ь: отве́ть, and for вы отве́тьте."
+    },
+    {
+      "id": "ru-cmd-irregular-eat",
+      "type": "choice",
+      "prompt": "A grandmother tells her grandson to eat his soup. Which imperative of **есть** does she use?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Есть is irregular: its imperative is one short word.",
+        "It sounds just like the ты form of the present: ты …, you eat."
+      ],
+      "options": [
+        { "id": "a", "label": "Ешь!", "correct": true, "feedback": "Yes: the imperative of есть is ешь (вы: е́шьте). Ешь суп!" },
+        { "id": "b", "label": "Еди́!", "correct": false, "feedback": "Not yet: the они́ form is едя́т, but the imperative is irregular: ешь." },
+        { "id": "c", "label": "Есть!", "correct": false, "feedback": "Not yet: that is the infinitive. As a command, an infinitive sounds like a stern sign. The imperative is ешь." },
+        { "id": "d", "label": "Е́шьте!", "correct": false, "feedback": "Almost: е́шьте is the imperative for вы, to someone you say вы to or to several people. To one grandson: ешь." }
+      ],
+      "solution": "**Ешь!** A handful of imperatives are irregular and worth learning by heart: дай, ешь, пей, ляг, будь. Their вы forms add -те: да́йте, е́шьте, пе́йте, ля́гте, бу́дьте."
+    },
+    {
+      "id": "ru-cmd-close-window",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian, speaking to one person you say вы to: **Please close the window.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One specific request with a result in view: the perfective закры́ть.",
+        "Закры́ть conjugates like откры́ть: закро́ют. The stem ends in a vowel."
+      ],
+      "answers": [
+        "Закро́йте, пожа́луйста, окно́",
+        "Закройте, пожалуйста, окно",
+        "Закройте пожалуйста окно",
+        "Закро́йте окно́, пожа́луйста",
+        "Закройте окно, пожалуйста",
+        "Закройте окно пожалуйста",
+        "Пожа́луйста, закро́йте окно́",
+        "Пожалуйста, закройте окно",
+        "Пожалуйста закройте окно"
+      ],
+      "feedback": [
+        { "match": "Закрывайте окно, пожалуйста", "message": "Almost: the imperfective sounds like \"go on, close it\" or general advice. For one specific request, use the perfective: Закро́йте окно́, пожа́луйста." },
+        { "match": "Закрывайте окно пожалуйста", "message": "Almost: the imperfective sounds like \"go on, close it\" or general advice. For one specific request, use the perfective: Закро́йте окно́, пожа́луйста." },
+        { "match": "Закрой окно, пожалуйста", "message": "Almost: закро́й is for ты. For вы, add -те: Закро́йте окно́, пожа́луйста." },
+        { "match": "Закрой окно пожалуйста", "message": "Almost: закро́й is for ты. For вы, add -те: Закро́йте окно́, пожа́луйста." },
+        { "match": "Закрыть окно, пожалуйста", "message": "Almost: the infinitive sounds like a notice or a stern order. Ask with the imperative: Закро́йте окно́, пожа́луйста." },
+        { "match": "Закрыть окно пожалуйста", "message": "Almost: the infinitive sounds like a notice or a stern order. Ask with the imperative: Закро́йте окно́, пожа́луйста." }
+      ],
+      "solution": "**Закро́йте, пожа́луйста, окно́.** A specific request with a result takes the perfective. The stem закро́- (закро́ют) ends in a vowel, so: закро́й, and for вы закро́йте. Пожа́луйста can go first, in the middle or last."
+    },
+    {
+      "id": "ru-cmd-guest-sit",
+      "type": "choice",
+      "prompt": "Your guest has just come in. How do you invite them to sit down?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "An invitation looks at the action itself, not a result.",
+        "Invitations to a guest take the imperfective: сади́ться."
+      ],
+      "options": [
+        { "id": "a", "label": "Сади́тесь, пожа́луйста!", "correct": true, "feedback": "Yes: the imperfective сади́тесь is the warm, courteous invitation." },
+        { "id": "b", "label": "Ся́дьте!", "correct": false, "feedback": "Not quite: ся́дьте is a specific instruction, fine for a nurse or a teacher (Ся́дьте сюда́), but to a guest it sounds like an order." },
+        { "id": "c", "label": "Сесть!", "correct": false, "feedback": "Not yet: an infinitive used as a command is stern, like a sign or a drill." },
+        { "id": "d", "label": "Не сади́тесь!", "correct": false, "feedback": "Not yet: that means \"don't sit down\"." }
+      ],
+      "solution": "**Сади́тесь, пожа́луйста!** Invitations and permissions take the imperfective: Входи́те! Сади́тесь! Бери́те! The perfective Ся́дьте is for a specific instruction, such as a nurse's Ся́дьте сюда́."
+    },
+    {
+      "id": "ru-cmd-dont-open",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Tell a friend (ты): **Don't open the window!**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "An ordinary \"don't\" takes the imperfective.",
+        "The imperfective is открыва́ть; its они́ form is открыва́ют."
+      ],
+      "answers": [
+        "Не открыва́й окно́",
+        "Не открывай окно"
+      ],
+      "feedback": [
+        { "match": "Не открой окно", "message": "Almost: не + perfective is a warning against an accident, \"mind you don't open it by mistake\". An ordinary \"don't\" takes the imperfective: Не открыва́й окно́." },
+        { "match": "Не открывайте окно", "message": "Almost: that is for вы. To a friend: Не открыва́й окно́." },
+        { "match": "Не открывать окно", "message": "Almost: that is how a notice says it. To a friend, use the imperative: Не открыва́й окно́." }
+      ],
+      "solution": "**Не открыва́й окно́!** After не, a command normally takes the imperfective. Не откро́й would be a warning, which suits accidents such as Не упади́! or Не обожги́сь! better than opening a window."
+    },
+    {
+      "id": "ru-cmd-mind-you-dont-fall",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "The pavement is icy. Warn a friend: **Mind you don't fall!** (Start with смотри́.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A warning against an accident takes не + perfective.",
+        "The perfective of па́дать is упа́сть (я упаду́), and its imperative is упади́."
+      ],
+      "answers": [
+        "Смотри́, не упади́",
+        "Смотри, не упади",
+        "Смотри не упади"
+      ],
+      "feedback": [
+        { "match": "Смотри, не падай", "message": "Almost: people do say this, but the warning against an accident that might happen is the perfective: Смотри́, не упади́!" },
+        { "match": "Смотри не падай", "message": "Almost: people do say this, but the warning against an accident that might happen is the perfective: Смотри́, не упади́!" },
+        { "match": "Смотри, не упаду", "message": "Almost: упаду́ is \"I will fall\". The imperative is упади́: Смотри́, не упади́!" },
+        { "match": "Смотри не упаду", "message": "Almost: упаду́ is \"I will fall\". The imperative is упади́: Смотри́, не упади́!" },
+        { "match": "Смотрите, не упадите", "message": "Almost: that is right for вы. Your friend gets ты: Смотри́, не упади́!" },
+        { "match": "Смотрите не упадите", "message": "Almost: that is right for вы. Your friend gets ты: Смотри́, не упади́!" }
+      ],
+      "solution": "**Смотри́, не упади́!** Не + perfective warns against something that might happen by accident: Не упади́! Не обожги́сь! Не забу́дь! An ordinary \"don't\", about something done on purpose, takes the imperfective."
+    },
+    {
+      "id": "ru-cmd-started-learning",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Fill the gap with **учи́ть** or **вы́учить**: *Я начала́ ___ ру́сский в ма́е.* (I started learning Russian in May.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Начина́ть / нача́ть is a verb of beginning.",
+        "After verbs of beginning, continuing and ending, the infinitive is always imperfective."
+      ],
+      "answers": [
+        "учи́ть",
+        "учить"
+      ],
+      "feedback": [
+        { "match": "выучить", "message": "Not yet: after нача́ть the infinitive is always imperfective, because you begin an activity, not a result: учи́ть." },
+        { "match": "учила", "message": "Almost: after начала́ you need the infinitive: учи́ть." },
+        { "match": "учит", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**учи́ть.** *Я начала́ учи́ть ру́сский в ма́е.* After начина́ть / нача́ть, конча́ть / ко́нчить, продолжа́ть, переста́ть, and after уме́ть, люби́ть and устава́ть, the infinitive is always imperfective."
+    },
+    {
+      "id": "ru-cmd-nelzya-allowed",
+      "type": "choice",
+      "prompt": "Which sentence means **You mustn't open this window** (it is not allowed)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Нельзя́ has two meanings, and aspect tells them apart.",
+        "Not allowed: нельзя́ + imperfective. Impossible: нельзя́ + perfective."
+      ],
+      "options": [
+        { "id": "a", "label": "Э́то окно́ нельзя́ открыва́ть.", "correct": true, "feedback": "Yes: нельзя́ + imperfective means it is not allowed." },
+        { "id": "b", "label": "Э́то окно́ нельзя́ откры́ть.", "correct": false, "feedback": "Not yet: нельзя́ + perfective means it can't be done: the window is stuck." },
+        { "id": "c", "label": "Не откро́йте э́то окно́.", "correct": false, "feedback": "Not yet: an ordinary \"don't\" takes the imperfective: Не открыва́йте э́то окно́. And the question asks for нельзя́." }
+      ],
+      "solution": "**Э́то окно́ нельзя́ открыва́ть.** Нельзя́ + imperfective forbids; нельзя́ + perfective says it is impossible: Э́то окно́ нельзя́ откры́ть, this window can't be opened."
+    },
+    {
+      "id": "ru-cmd-lets-watch",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Suggest to a friend: **Let's watch a film!** (Use дава́й and the perfective.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Дава́й + the мы form of a perfective, for one action.",
+        "The perfective of смотре́ть is посмотре́ть: мы посмо́трим."
+      ],
+      "answers": [
+        "Дава́й посмо́трим фильм",
+        "Давай посмотрим фильм",
+        "Дава́й фильм посмо́трим",
+        "Давай фильм посмотрим"
+      ],
+      "feedback": [
+        { "match": "Давай смотрим фильм", "message": "Almost: with an imperfective, дава́й takes the infinitive (Дава́й смотре́ть фильм). The prompt asks for the perfective: Дава́й посмо́трим фильм." },
+        { "match": "Давай смотреть фильм", "message": "That is good Russian too, for watching as an activity. The prompt asks for the perfective: Дава́й посмо́трим фильм." },
+        { "match": "Давайте посмотрим фильм", "message": "Good Russian for вы or a group. To one friend: Дава́й посмо́трим фильм." },
+        { "match": "Давай посмотреть фильм", "message": "Almost: дава́й takes the мы form of a perfective, not its infinitive: Дава́й посмо́трим фильм." },
+        { "match": "Давай посмотрим филм", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Давай филм посмотрим", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Дава́й посмо́трим фильм!** Дава́й (or дава́йте) + the мы form of a perfective suggests one action; дава́й + an imperfective infinitive suggests an activity or a habit: Дава́й говори́ть по-ру́сски."
+    },
+    {
+      "id": "ru-cmd-no-need-bread",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian with **не на́до**: **There's no need to buy bread.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Не на́до and не ну́жно take the imperfective.",
+        "The imperfective of купи́ть is покупа́ть."
+      ],
+      "answers": [
+        "Не на́до покупа́ть хлеб",
+        "Не надо покупать хлеб",
+        "Хлеб покупа́ть не на́до",
+        "Хлеб покупать не надо"
+      ],
+      "feedback": [
+        { "match": "Не надо купить хлеб", "message": "Almost: after не на́до the infinitive is imperfective: Не на́до покупа́ть хлеб. Without не, the perfective is right: На́до купи́ть хлеб." },
+        { "match": "Не нужно покупать хлеб", "message": "That is correct Russian too. The prompt asks for не на́до: Не на́до покупа́ть хлеб." },
+        { "match": "Не надо покупат хлеб", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Хлеб покупат не надо", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Не на́до покупа́ть хлеб.** Не на́до and не ну́жно take the imperfective. Compare На́до купи́ть хлеб: one purchase that needs doing, perfective."
+    },
+    {
+      "id": "ru-cmd-polite-stranger",
+      "type": "choice",
+      "prompt": "In a train compartment you ask a stranger, courteously, to close the window. Which is best?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A stranger gets вы.",
+        "Не могли́ бы вы + a perfective infinitive is a courteous request."
+      ],
+      "options": [
+        { "id": "a", "label": "Не могли́ бы вы закры́ть окно́?", "correct": true, "feedback": "Yes: courteous, with вы and the perfective, since one result is wanted." },
+        { "id": "b", "label": "Закро́й окно́!", "correct": false, "feedback": "Not yet: закро́й is for ты, too familiar for a stranger, and without пожа́луйста it is curt." },
+        { "id": "c", "label": "Не могли́ бы вы закрыва́ть окно́?", "correct": false, "feedback": "Almost: the frame is right, but one specific result needs the perfective: закры́ть." },
+        { "id": "d", "label": "Закры́ть окно́!", "correct": false, "feedback": "Not yet: a bare infinitive is a stern order or a notice." }
+      ],
+      "solution": "**Не могли́ бы вы закры́ть окно́?** Courteous requests take the perfective: one result is wanted. Закро́йте, пожа́луйста, окно́ would also be perfectly polite."
+    },
+    {
+      "id": "ru-cmd-moi-ruki",
+      "type": "text",
+      "lang": "en",
+      "prompt": "A grandmother says to a child coming into the kitchen: **Мой ру́ки!** What does she mean, in English?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Мой here is not \"my\".",
+        "It is the imperative of мыть (to wash): мо́ют → мой."
+      ],
+      "answers": [
+        "Wash your hands",
+        "Wash your hands!",
+        "Go and wash your hands"
+      ],
+      "feedback": [
+        { "match": "My hands", "message": "Almost: мой looks like \"my\", but here it is the imperative of мыть (to wash): Wash your hands!" }
+      ],
+      "solution": "**Wash your hands!** The imperative of мыть (мо́ют) is мой, which looks and sounds exactly like the word for \"my\". The context makes it clear."
+    }
+  ]
+}
