@@ -1,0 +1,417 @@
+{
+  "lesson": "doing-things-with-ba",
+  "exercises": [
+    {
+      "id": "ce-ba-put-book",
+      "type": "choice",
+      "prompt": "Which sentence correctly says **I put the book on the table**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Verb + 在 + place usually needs 把.",
+        "把 + object + verb + 在 + place."
+      ],
+      "options": [
+        { "id": "a", "label": "我把书放在桌子上了。", "correct": true, "feedback": "Yes: 把 + the book + put + on the table." },
+        { "id": "b", "label": "我放书在桌子上了。", "correct": false, "feedback": "Not yet: with 放在 + place, there's no room for the object after the verb. Bring it forward with 把." },
+        { "id": "c", "label": "我把书放了。", "correct": false, "feedback": "Not quite: grammatical, but it doesn't say where. The place, 在桌子上, is what you want to tell." },
+        { "id": "d", "label": "我把放书在桌子上了。", "correct": false, "feedback": "Not yet: the object comes right after 把, before the verb." }
+      ],
+      "solution": "**我把书放在桌子上了。** *Wǒ bǎ shū fàng zài zhuōzi shang le.* When the verb is followed by 在 + a place, a specific object goes before the verb with 把."
+    },
+    {
+      "id": "ce-ba-no-like",
+      "type": "choice",
+      "prompt": "Which of these verbs can **not** be used in a 把 sentence?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "把 is for doing something to an object.",
+        "Which verb does nothing to its object?"
+      ],
+      "options": [
+        { "id": "a", "label": "关上 (shut)", "correct": false, "feedback": "Not this one: 把门关上 is a perfect 把 sentence." },
+        { "id": "b", "label": "喜欢 (like)", "correct": true, "feedback": "Yes: liking does nothing to the object, so 把 doesn't fit." },
+        { "id": "c", "label": "翻译成 (translate into)", "correct": false, "feedback": "Not this one: 把这句话翻译成英文 is a typical 把 sentence." },
+        { "id": "d", "label": "拿出来 (take out)", "correct": false, "feedback": "Not this one: 把护照拿出来 is fine." }
+      ],
+      "solution": "**喜欢.** Verbs of feeling, knowing and perceiving (喜欢, 知道, 看见, 认识) do nothing to their object, so they don't take 把. Say 我很喜欢这本书."
+    },
+    {
+      "id": "ce-ba-negative",
+      "type": "choice",
+      "prompt": "Which sentence correctly says **I didn't close the window**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Where does a negative go in a 把 sentence?",
+        "Before 把, not before the verb."
+      ],
+      "options": [
+        { "id": "a", "label": "我把窗户没关上。", "correct": false, "feedback": "Not yet: 没 goes before 把." },
+        { "id": "b", "label": "我没把窗户关上。", "correct": true, "feedback": "Yes: 没 + 把 + object + verb + result." },
+        { "id": "c", "label": "我把窗户不关上。", "correct": false, "feedback": "Not yet: the negative goes before 把, and for a past event it's 没." },
+        { "id": "d", "label": "我没把窗户关上了。", "correct": false, "feedback": "Almost: in the negative with 没, drop the 了." }
+      ],
+      "solution": "**我没把窗户关上。** *Wǒ méi bǎ chuānghu guānshang.* 没, 不, 别 and modal verbs such as 能 and 要 all go before 把."
+    },
+    {
+      "id": "ce-ba-bare-verb",
+      "type": "choice",
+      "prompt": "Your classmate asks you to shut the door. Which request is complete and natural?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "In a 把 sentence, the verb can't stand alone.",
+        "Add a result: shut **closed**."
+      ],
+      "options": [
+        { "id": "a", "label": "请把门关。", "correct": false, "feedback": "Not yet: the verb needs something after it, such as the result 上." },
+        { "id": "b", "label": "请把门关上。", "correct": true, "feedback": "Yes: 关上, shut closed." },
+        { "id": "c", "label": "请把关上门。", "correct": false, "feedback": "Not yet: the object comes right after 把." }
+      ],
+      "solution": "**请把门关上。** *Qǐng bǎ mén guānshang.* After 把 + object, the verb needs a result, direction, place or at least 了. 请关门 (without 把) is also fine."
+    },
+    {
+      "id": "ce-ba-specific",
+      "type": "choice",
+      "prompt": "Which sentence is natural?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The object of 把 must be something both speakers know.",
+        "\"A book\" is new; \"that book\" is known."
+      ],
+      "options": [
+        { "id": "a", "label": "我把一本书看完了。", "correct": false, "feedback": "Not quite: 一本书 is \"a book\", not yet known to the listener. 把 wants a specific object." },
+        { "id": "b", "label": "我把那本书看完了。", "correct": true, "feedback": "Yes: 那本书 is a specific, known book." }
+      ],
+      "solution": "**我把那本书看完了。** *Wǒ bǎ nà běn shū kànwán le.* I've finished reading that book. The object of 把 is something specific: this, that, my, the one we talked about."
+    },
+    {
+      "id": "ce-ba-cant-finish",
+      "type": "choice",
+      "prompt": "How do you say **I can't finish all this homework**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"Can't finish\" is a potential complement: 做不完.",
+        "Potential complements don't combine with 把."
+      ],
+      "options": [
+        { "id": "a", "label": "我把这些作业做不完。", "correct": false, "feedback": "Not yet: 把 says something is or will be done to the object, so it doesn't go with \"can't\". Put the homework first as a topic instead." },
+        { "id": "b", "label": "这些作业我做不完。", "correct": true, "feedback": "Yes: topic first, then the potential complement." },
+        { "id": "c", "label": "我不把这些作业做完。", "correct": false, "feedback": "Not quite: this means \"I won't finish this homework\", a refusal, not an inability." }
+      ],
+      "solution": "**这些作业我做不完。** *Zhèxiē zuòyè wǒ zuò bu wán.* 把 and potential complements don't mix. Putting the object first as the topic gives the same emphasis."
+    },
+    {
+      "id": "ce-ba-close-door",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Ask politely, using 把: **Please shut the door.** Type characters or pinyin.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "请 + 把 + 门 + verb + result.",
+        "Shut = 关 + 上."
+      ],
+      "answers": [
+        "请把门关上",
+        "请把门关上。",
+        "请把门关上？",
+        "请把门关上！",
+        "qǐng bǎ mén guānshang",
+        "qǐng bǎ mén guān shang",
+        "qing3 ba3 men2 guan1shang",
+        "qing3 ba3 men2 guan1 shang",
+        "qing3 ba3 men2 guan1shang5",
+        "qing3 ba3 men2 guan1 shang5",
+        "qǐng bǎ mén guānshàng",
+        "qǐng bǎ mén guān shàng",
+        "qing3 ba3 men2 guan1shang4",
+        "qing3 ba3 men2 guan1 shang4",
+        "请把门关好",
+        "请把门关好。",
+        "请把门关好？",
+        "请把门关好！",
+        "qǐng bǎ mén guānhǎo",
+        "qǐng bǎ mén guān hǎo",
+        "qing3 ba3 men2 guan1hao3",
+        "qing3 ba3 men2 guan1 hao3",
+        "把门关上",
+        "把门关上。",
+        "把门关上？",
+        "把门关上！",
+        "bǎ mén guānshang",
+        "bǎ mén guān shang",
+        "bǎménguānshang",
+        "ba3 men2 guan1shang",
+        "ba3 men2 guan1 shang",
+        "ba3men2guan1shang",
+        "ba3 men2 guan1shang5",
+        "ba3 men2 guan1 shang5",
+        "ba3men2guan1shang5",
+        "bǎ mén guānshàng",
+        "bǎ mén guān shàng",
+        "bǎménguānshàng",
+        "ba3 men2 guan1shang4",
+        "ba3 men2 guan1 shang4",
+        "ba3men2guan1shang4"
+      ],
+      "feedback": [
+        { "match": "请把门关", "message": "Almost: the verb needs a result after it. Add 上: 请把门关上." },
+        { "match": "请把门关。", "message": "Almost: the verb needs a result after it. Add 上: 请把门关上." },
+        { "match": "请把门关？", "message": "Almost: the verb needs a result after it. Add 上: 请把门关上." },
+        { "match": "请把门关！", "message": "Almost: the verb needs a result after it. Add 上: 请把门关上." },
+        { "match": "请关门", "message": "That's correct Chinese too! This exercise asks for 把, though: 请把门关上." },
+        { "match": "请关门。", "message": "That's correct Chinese too! This exercise asks for 把, though: 请把门关上." },
+        { "match": "请关门？", "message": "That's correct Chinese too! This exercise asks for 把, though: 请把门关上." },
+        { "match": "请关门！", "message": "That's correct Chinese too! This exercise asks for 把, though: 请把门关上." }
+      ],
+      "solution": "**请把门关上。** *Qǐng bǎ mén guānshang.* 关上 = close + shut. 请把门关好 (close it properly) is also common."
+    },
+    {
+      "id": "ce-ba-key-to-me",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Say, using 把: **Give me the key.** (key = 钥匙 *yàoshi*). Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "把 + the key + 给 + me.",
+        "Add 请 at the front if you like."
+      ],
+      "answers": [
+        "把钥匙给我",
+        "把钥匙给我。",
+        "把钥匙给我？",
+        "把钥匙给我！",
+        "bǎ yàoshi gěi wǒ",
+        "bǎ yào shi gěi wǒ",
+        "ba3 yao4shi gei3 wo3",
+        "ba3 yao4 shi gei3 wo3",
+        "ba3 yao4shi5 gei3 wo3",
+        "ba3 yao4 shi5 gei3 wo3",
+        "请把钥匙给我",
+        "请把钥匙给我。",
+        "请把钥匙给我？",
+        "请把钥匙给我！",
+        "qǐng bǎ yàoshi gěi wǒ",
+        "qǐng bǎ yào shi gěi wǒ",
+        "qing3 ba3 yao4shi gei3 wo3",
+        "qing3 ba3 yao4 shi gei3 wo3",
+        "qing3 ba3 yao4shi5 gei3 wo3",
+        "qing3 ba3 yao4 shi5 gei3 wo3",
+        "把钥匙给我吧",
+        "把钥匙给我吧。",
+        "把钥匙给我吧？",
+        "把钥匙给我吧！",
+        "bǎ yàoshi gěi wǒ ba",
+        "bǎ yào shi gěi wǒ ba",
+        "ba3 yao4shi gei3 wo3 ba",
+        "ba3 yao4 shi gei3 wo3 ba",
+        "ba3 yao4shi5 gei3 wo3 ba5",
+        "ba3 yao4 shi5 gei3 wo3 ba5",
+        "你把钥匙给我",
+        "你把钥匙给我。",
+        "你把钥匙给我？",
+        "你把钥匙给我！",
+        "nǐ bǎ yàoshi gěi wǒ",
+        "nǐ bǎ yào shi gěi wǒ",
+        "ni3 ba3 yao4shi gei3 wo3",
+        "ni3 ba3 yao4 shi gei3 wo3",
+        "ni3 ba3 yao4shi5 gei3 wo3",
+        "ni3 ba3 yao4 shi5 gei3 wo3"
+      ],
+      "feedback": [
+        { "match": "把给我钥匙", "message": "Almost: the object (钥匙) comes right after 把: 把钥匙给我." },
+        { "match": "把给我钥匙。", "message": "Almost: the object (钥匙) comes right after 把: 把钥匙给我." },
+        { "match": "把给我钥匙？", "message": "Almost: the object (钥匙) comes right after 把: 把钥匙给我." },
+        { "match": "把给我钥匙！", "message": "Almost: the object (钥匙) comes right after 把: 把钥匙给我." }
+      ],
+      "solution": "**把钥匙给我。** *Bǎ yàoshi gěi wǒ.* Remember the sandhi: *bǎ* stays low here, but *gěi wǒ* is said *géi wǒ*. 给我钥匙 (without 把) is also correct."
+    },
+    {
+      "id": "ce-ba-translate",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "The teacher says: **Please translate this sentence into English.** (sentence = 句话 *jù huà*; translate into = 翻译成 *fānyì chéng*). Type characters or pinyin.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Verb + 成 + new form needs 把.",
+        "请 + 把这句话 + 翻译成英文."
+      ],
+      "answers": [
+        "请把这句话翻译成英文",
+        "请把这句话翻译成英文。",
+        "请把这句话翻译成英文？",
+        "请把这句话翻译成英文！",
+        "qǐng bǎ zhè jù huà fānyì chéng Yīngwén",
+        "qǐng bǎ zhè jù huà fān yì chéng yīng wén",
+        "qing3 ba3 zhe4 ju4 hua4 fan1yi4 cheng2 ying1wen2",
+        "qing3 ba3 zhe4 ju4 hua4 fan1 yi4 cheng2 ying1 wen2",
+        "qǐng bǎ zhèi jù huà fānyì chéng Yīngwén",
+        "qǐng bǎ zhèi jù huà fān yì chéng yīng wén",
+        "qing3 ba3 zhei4 ju4 hua4 fan1yi4 cheng2 ying1wen2",
+        "qing3 ba3 zhei4 ju4 hua4 fan1 yi4 cheng2 ying1 wen2",
+        "请把这句话翻译成英语",
+        "请把这句话翻译成英语。",
+        "请把这句话翻译成英语？",
+        "请把这句话翻译成英语！",
+        "qǐng bǎ zhè jù huà fānyì chéng Yīngyǔ",
+        "qǐng bǎ zhè jù huà fān yì chéng yīng yǔ",
+        "qing3 ba3 zhe4 ju4 hua4 fan1yi4 cheng2 ying1yu3",
+        "qing3 ba3 zhe4 ju4 hua4 fan1 yi4 cheng2 ying1 yu3",
+        "qǐng bǎ zhèi jù huà fānyì chéng Yīngyǔ",
+        "qǐng bǎ zhèi jù huà fān yì chéng yīng yǔ",
+        "qing3 ba3 zhei4 ju4 hua4 fan1yi4 cheng2 ying1yu3",
+        "qing3 ba3 zhei4 ju4 hua4 fan1 yi4 cheng2 ying1 yu3",
+        "把这句话翻译成英文",
+        "把这句话翻译成英文。",
+        "把这句话翻译成英文？",
+        "把这句话翻译成英文！",
+        "bǎ zhè jù huà fānyì chéng Yīngwén",
+        "bǎ zhè jù huà fān yì chéng yīng wén",
+        "ba3 zhe4 ju4 hua4 fan1yi4 cheng2 ying1wen2",
+        "ba3 zhe4 ju4 hua4 fan1 yi4 cheng2 ying1 wen2",
+        "把这句话翻译成英语",
+        "把这句话翻译成英语。",
+        "把这句话翻译成英语？",
+        "把这句话翻译成英语！",
+        "bǎ zhè jù huà fānyì chéng Yīngyǔ",
+        "bǎ zhè jù huà fān yì chéng yīng yǔ",
+        "ba3 zhe4 ju4 hua4 fan1yi4 cheng2 ying1yu3",
+        "ba3 zhe4 ju4 hua4 fan1 yi4 cheng2 ying1 yu3"
+      ],
+      "feedback": [
+        { "match": "请翻译这句话成英文", "message": "Almost: with 翻译成 + a language, the object has to move forward with 把: 请把这句话翻译成英文." },
+        { "match": "请翻译这句话成英文。", "message": "Almost: with 翻译成 + a language, the object has to move forward with 把: 请把这句话翻译成英文." },
+        { "match": "请翻译这句话成英文？", "message": "Almost: with 翻译成 + a language, the object has to move forward with 把: 请把这句话翻译成英文." },
+        { "match": "请翻译这句话成英文！", "message": "Almost: with 翻译成 + a language, the object has to move forward with 把: 请把这句话翻译成英文." }
+      ],
+      "solution": "**请把这句话翻译成英文。** *Qǐng bǎ zhè jù huà fānyì chéng Yīngwén.* With V + 成 + a new form, the object can only go before the verb, with 把. 英语 *Yīngyǔ* works as well as 英文."
+    },
+    {
+      "id": "ce-ba-dont-leave-phone",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Tell a friend: **Don't leave your phone here.** (don't = 别 *bié*; phone = 手机 *shǒujī*; here = 这儿 *zhèr*). Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "别 goes before 把.",
+        "别 + 把手机 + 放在这儿."
+      ],
+      "answers": [
+        "别把手机放在这儿",
+        "别把手机放在这儿。",
+        "别把手机放在这儿？",
+        "别把手机放在这儿！",
+        "bié bǎ shǒujī fàng zài zhèr",
+        "bié bǎ shǒu jī fàng zài zhèr",
+        "bie2 ba3 shou3ji1 fang4 zai4 zher4",
+        "bie2 ba3 shou3 ji1 fang4 zai4 zher4",
+        "别把手机放在这里",
+        "别把手机放在这里。",
+        "别把手机放在这里？",
+        "别把手机放在这里！",
+        "bié bǎ shǒujī fàng zài zhèlǐ",
+        "bié bǎ shǒu jī fàng zài zhè lǐ",
+        "bie2 ba3 shou3ji1 fang4 zai4 zhe4li3",
+        "bie2 ba3 shou3 ji1 fang4 zai4 zhe4 li3",
+        "别把你的手机放在这儿",
+        "别把你的手机放在这儿。",
+        "别把你的手机放在这儿？",
+        "别把你的手机放在这儿！",
+        "bié bǎ nǐ de shǒujī fàng zài zhèr",
+        "bié bǎ nǐ de shǒu jī fàng zài zhèr",
+        "bie2 ba3 ni3 de shou3ji1 fang4 zai4 zher4",
+        "bie2 ba3 ni3 de shou3 ji1 fang4 zai4 zher4",
+        "bie2 ba3 ni3 de5 shou3ji1 fang4 zai4 zher4",
+        "bie2 ba3 ni3 de5 shou3 ji1 fang4 zai4 zher4",
+        "别把你的手机放在这里",
+        "别把你的手机放在这里。",
+        "别把你的手机放在这里？",
+        "别把你的手机放在这里！",
+        "bié bǎ nǐ de shǒujī fàng zài zhèlǐ",
+        "bié bǎ nǐ de shǒu jī fàng zài zhè lǐ",
+        "bie2 ba3 ni3 de shou3ji1 fang4 zai4 zhe4li3",
+        "bie2 ba3 ni3 de shou3 ji1 fang4 zai4 zhe4 li3",
+        "bie2 ba3 ni3 de5 shou3ji1 fang4 zai4 zhe4li3",
+        "bie2 ba3 ni3 de5 shou3 ji1 fang4 zai4 zhe4 li3",
+        "不要把手机放在这儿",
+        "不要把手机放在这儿。",
+        "不要把手机放在这儿？",
+        "不要把手机放在这儿！",
+        "búyào bǎ shǒujī fàng zài zhèr",
+        "bú yào bǎ shǒu jī fàng zài zhèr",
+        "bu2yao4 ba3 shou3ji1 fang4 zai4 zher4",
+        "bu2 yao4 ba3 shou3 ji1 fang4 zai4 zher4",
+        "不要把手机放在这里",
+        "不要把手机放在这里。",
+        "不要把手机放在这里？",
+        "不要把手机放在这里！",
+        "búyào bǎ shǒujī fàng zài zhèlǐ",
+        "bú yào bǎ shǒu jī fàng zài zhè lǐ",
+        "bu2yao4 ba3 shou3ji1 fang4 zai4 zhe4li3",
+        "bu2 yao4 ba3 shou3 ji1 fang4 zai4 zhe4 li3"
+      ],
+      "feedback": [
+        { "match": "把手机别放在这儿", "message": "Almost: 别 goes before 把: 别把手机放在这儿." },
+        { "match": "把手机别放在这儿。", "message": "Almost: 别 goes before 把: 别把手机放在这儿." },
+        { "match": "把手机别放在这儿？", "message": "Almost: 别 goes before 把: 别把手机放在这儿." },
+        { "match": "把手机别放在这儿！", "message": "Almost: 别 goes before 把: 别把手机放在这儿." }
+      ],
+      "solution": "**别把手机放在这儿。** *Bié bǎ shǒujī fàng zài zhèr.* 别 (or 不要) comes before 把. 这里 *zhèlǐ* is as correct as 这儿; it is preferred in the south and in Taiwan."
+    },
+    {
+      "id": "ce-ba-wrote-name-wrong",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate into English: 他把我的名字写错了。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "把我的名字 = (taking) my name; 写错 = write wrongly.",
+        "Say what he did to your name."
+      ],
+      "answers": [
+        "He wrote my name wrong",
+        "He wrote my name wrongly",
+        "He wrote my name incorrectly",
+        "He misspelled my name",
+        "He misspelt my name",
+        "He spelled my name wrong",
+        "He spelt my name wrong",
+        "He spelled my name wrongly",
+        "He got my name wrong",
+        "She wrote my name wrong",
+        "She misspelled my name",
+        "He has written my name wrong",
+        "He has written my name wrongly",
+        "He has misspelled my name",
+        "He has misspelt my name"
+      ],
+      "solution": "**He wrote my name wrong** (he misspelled my name). The 把 sentence takes the object, my name, and ends with what happened to it: 写错了."
+    },
+    {
+      "id": "ce-ba-recipe-order",
+      "type": "choice",
+      "prompt": "In the recipe, what does 先把鸡蛋炒熟，拿出来 tell you to do?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "炒熟 = stir-fry until cooked.",
+        "拿出来 = take out (towards you)."
+      ],
+      "options": [
+        { "id": "a", "label": "First cook the eggs through, then take them out.", "correct": true, "feedback": "Yes: 先 (first) + 炒熟 (fry until done) + 拿出来 (take out)." },
+        { "id": "b", "label": "First take out the eggs, then fry them.", "correct": false, "feedback": "Not yet: the order in Chinese follows the order of events: frying comes first." },
+        { "id": "c", "label": "Fry the eggs lightly; don't cook them through.", "correct": false, "feedback": "Not yet: 熟 means cooked, done." }
+      ],
+      "solution": "**First cook the eggs through, then take them out.** 炒熟 is a verb + result (fry + cooked), and 拿出来 a verb + direction. Chinese describes events in the order they happen."
+    }
+  ]
+}
