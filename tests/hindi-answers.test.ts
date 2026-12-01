@@ -35,6 +35,10 @@ describe("Hindi answer variants", () => {
     expect(variantsOf("नई किताब")).toEqual(["नई किताब", "नयी किताब"]);
     expect(variantsOf("मेरा भाई")).toEqual(["मेरा भाई"]);
   });
+  it("accept a sentence without its inner commas", () => {
+    expect(variantsOf("जी, मैं ठीक हूँ")).toEqual(expect.arrayContaining(["जी मैं ठीक हूँ"]));
+    expect(variantsOf("jī, maĩ ṭhīk hū̃")).toEqual(expect.arrayContaining(["ji main thik hun", "jī maĩ ṭhīk hū̃"]));
+  });
   it("accept the romanisation with its marks, or without them as an English keyboard types it", () => {
     expect(variantsOf("merā nām Priyā hai")).toEqual(["merā nām Priyā hai", "mera nam priya hai", "meraa naam priyaa hai"]);
     expect(variantsOf("maĩ ṭhīk hū̃")).toEqual(expect.arrayContaining(["main thik hun", "main theek hoon"]));

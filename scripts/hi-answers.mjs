@@ -7,13 +7,15 @@
  *     ड and ड़ are different sounds;
  *   - with anusvara ं for chandrabindu ँ (हाँ / हां);
  *   - a nasal consonant written as anusvara or as a half letter (हिंदी / हिन्दी, संबंध / सम्बन्ध);
- *   - the older spellings with य (गये, लिये, जायेगा, कीजियेगा, गयी for गए, लिए, जाएगा, कीजिएगा, गई).
+ *   - the older spellings with य (गये, लिये, जायेगा, कीजियेगा, गयी for गए, लिए, जाएगा, कीजिएगा, गई);
+ *   - without the commas inside the sentence, which the core counts (जी, मैं ठीक हूँ / जी मैं ठीक हूँ).
  *   @lumenary/core (0.3.1 and later) already ignores a final danda । or ॥, so answers are stored
  *   without one.
  * - Romanisation (only at A1 and A2, where the course shows it), as written in the course's scheme
  *   (merā nām, laṛkā, hā̃, maĩ), and without its marks, the way it is typed on an English keyboard:
  *   long vowels single or doubled (mera nam, meraa naam; hindi, hindee, hindii), ड़ as r or d (larka,
- *   ladka), a nasal vowel with an n (haan, main, hoon, mein), and a y before a final e (liye, gaye).
+ *   ladka), a nasal vowel with an n (haan, main, hoon, mein), and a y before a final e (liye, gaye);
+ *   with or without its commas.
  *
  * Each widening is a closure: the variants of a variant are among the variants of the answer, so the
  * expansion is idempotent and running it on its own output changes nothing, which
@@ -74,7 +76,10 @@ const olderY = (s) =>
  * The steps, applied to every spelling they produce. A nasal vowel written with ं may so gain a
  * half-letter spelling (पहुंच → पहुञ्च) that nobody types; it is harmless.
  */
-const DEVA_STEPS = [dropNukta, chandraToAnusvara, anusvaraToConjunct, conjunctToAnusvara, olderY];
+/** Without the commas inside a sentence, which the core counts but a learner often leaves out (जी मैं ठीक हूँ). */
+const dropCommas = (s) => s.replace(/\s*,\s*/g, " ");
+
+const DEVA_STEPS = [dropNukta, chandraToAnusvara, anusvaraToConjunct, conjunctToAnusvara, olderY, dropCommas];
 
 /** Every spelling reachable from `s` by the steps, `s` first, in a fixed order. */
 function closure(s, steps) {
@@ -152,6 +157,7 @@ export function variantsOf(answer) {
       const v = plainRoman(a, style);
       for (const w of [v, glide(v)]) if (!out.includes(w)) out.push(w);
     }
+    for (const w of out.slice()) if (!out.includes(dropCommas(w))) out.push(dropCommas(w));
     return out;
   }
   return [a];
