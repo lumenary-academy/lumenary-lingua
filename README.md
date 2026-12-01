@@ -49,12 +49,14 @@ Changes to the linked core show up in `npm run dev` straight away.
 ## Structure
 
 ```
-content/lingua/<course>/          a course: course.json (its syllabus) and lessons/<slug>/{lesson.mdx,exercises.json}
+content/lingua/<course>/          a course: course.json (its syllabus) and lessons/<slug>/{lesson.mdx,exercises.json,vocab.json}
 src/app/(root)/                   / : picks a language (remembered choice, browser preferences, English)
 src/app/[locale]/page.tsx         /<locale>/ : the front page, in every locale: what Lingua is, the course picker ("I want to learn … in …"), the academy, tutors and classes, the owner's other projects
 src/app/[locale]/courses/         /<locale>/courses/ : every course, under the language it teaches, and the planned pairs, with filters by the language learned and the language it is taught in, and a matrix view
 src/app/[locale]/[course]/        /<locale>/<course>/ and …/<slug>/ : a course and its lessons, only in the course's teaching locale
-src/app/[locale]/about/           /<locale>/about/ : what Lingua is, and the pairs matrix
+src/app/[locale]/[course]/vocabulary/  /<locale>/<course>/vocabulary/ : the course's vocabulary practice (?lesson=<slug>: one lesson's words)
+src/app/vocabulary/               /vocabulary/<course>/<level>.json : one level's words for the practice, with the answers Write accepts
+src/app/[locale]/about/           /<locale>/about/ : what Lingua is, the pairs matrix, and why languages are listed by number of speakers
 src/app/[locale]/privacy/         /<locale>/privacy/ : the privacy page, content/pages/privacy/en.mdx in English in every locale (date and contact in src/lib/privacy.ts)
 src/app/[locale]/progress/        /<locale>/progress/ : the learner's optional, private progress and achievements
 src/app/achievements.json/        /achievements.json : the courses as achievements need them (levels, lessons, exercises)
@@ -68,6 +70,10 @@ src/lib/pairs.ts                  the planned language pairs
 src/lib/picker.ts                 the picker's choices, the courses page's groups and filters, and the pairs matrix, read from the courses and the pairs, all in one order of languages
 src/lib/speakers.ts               the order of languages, by number of speakers, from src/lib/speakers.json (written by scripts/speakers.mjs from Unicode CLDR)
 src/lib/achievements.ts           the achievements (docs/achievements.md)
+src/lib/vocab.ts                  the vocabulary practice on the server: each level's words, from the lessons' vocab.json
+src/lib/vocab-round.ts            the vocabulary practice in the browser: rounds, Read's choices, Write's answers, word records
+src/components/VocabPractice.tsx  the vocabulary page's Read and Write rounds
+scripts/vocab-extract.mjs         writes each lesson's vocab.json from its tables (scripts/vocab-answers.mjs: Write's accepted answers)
 src/components/Achievements.tsx   the progress page's contents and the unlock notice
 src/components/LearnPicker.tsx    the front page's picker, in the browser
 src/components/CoursesBrowser.tsx the courses page's list, its filters and its List / Matrix switch, in the browser
@@ -94,6 +100,19 @@ The front page ends with one plain section, "Tutors & classes" (`lingua.tutors.*
 ## Progress and achievements
 
 Progress tracking is optional and off by default. A learner who switches it on at "My progress" (`/<locale>/progress/`) has the lessons they open and the exercises they solve remembered in their own browser, and nowhere else: no account, nothing sent anywhere. The same page lets them download, import or delete it, and switching it off deletes it. With it come achievements: small milestones such as a first lesson, a hundred answers, or every exercise of level A1. They reward learning only: nothing commercial, no streaks, no rankings, no deadlines. When one is unlocked, a small notice says so politely and stays until dismissed. [docs/achievements.md](docs/achievements.md) lists them; the engine and the components are @lumenary/core's (`@lumenary/core/achievements`).
+
+## Vocabulary practice
+
+Every course has a vocabulary page, `/<locale>/<course>/vocabulary/`, linked from the course page and, for a lesson with at least four words, from the end of the lesson ("Practise this lesson's words", which opens the page with `?lesson=<slug>`). It lists the six levels with their word counts, and offers two drills for each level and for that lesson:
+
+- **Read**: a word or phrase (with its reading, and its region when the lesson gives one), and four meanings to choose from. The other three come from the same level, and are never the right meaning nor any other meaning of that word.
+- **Write**: a meaning, and the word to type. Write accepts every word of the course with that same meaning (both regional forms of a row among them), each typed as the course's exercises accept it: pinyin with tone marks or numbers for Chinese, kana for the kanji and the lesson's romaji for Japanese, Russian without stress marks (and at A1 in transliteration), Arabic with or without its harakat (and the lesson's transliteration), Hindi in its accepted spellings (and the lesson's romanisation); in every course an optional part in brackets may be typed or not. @lumenary/core's `checkText` compares the answers, as in the lessons, so a learner who misses only an accent is told so.
+
+A round has ten words, chosen in the browser: words missed come back first, and a missed word comes back once more, a few words later, in the same round. The feedback is kind, in the course's teaching language ("Not yet. The answer is: …"), with no penalty. Without JavaScript the page is a table of each level's words. The browser loads only the level being practised (`/vocabulary/<course>/<level>.json`).
+
+**Where the words come from.** `scripts/vocab-extract.mjs` reads every lesson's Markdown tables, by rule, with no network and no AI, and writes `vocab.json` beside the lesson. A word is a row's `<Say lang="…">` cell in the language learned; its meaning is the plain cell, in the teaching language, that the table pairs with it (columns headed as readings, such as Pinyin, Romaji or Latin letters, give the word's reading; columns of notes and examples are left out). Conjugation and declension tables, right-and-wrong tables, dialogues and example sentences, tables about sounds and letters, and rows without a short meaning are skipped. Where a row gives a form for each region (Brazil | Portugal, Mainland | Taiwan, or `<Say lang="en-GB">` / `<Say lang="en-US">` in one cell), each form keeps its region. `content/lingua/<course>/vocab-overrides.json` lists, for a course, the tables (by their header row) and words the rules get wrong, and meanings to correct. After changing a lesson, run `node scripts/vocab-extract.mjs`: it rewrites the files and prints each course's words per level and the rows it skipped, by reason; `node scripts/vocab-extract.mjs --show <course>` prints a course's words. `tests/vocab.test.ts` fails when a `vocab.json` is out of date.
+
+**Progress.** With progress switched on at "My progress", each word written in Write is counted (right answers and tries, and whether the last try missed, so a missed word comes back first next time), in this browser only, under `vocab` in the same store, keyed `vocab:<course>/<word>`: never among the exercises, so it neither collides with an exercise id nor counts towards the exercise achievements. With progress off nothing is stored, and missed words come back sooner only during the visit. The progress page shows each course's words written correctly. There are no vocabulary achievements yet: @lumenary/core's achievements measure lessons and exercises only.
 
 ## How it uses @lumenary/core
 
@@ -144,6 +163,7 @@ Every non-English interface string is an unreviewed machine draft. Most come fro
 - `lingua.sameOwner.title`, `lingua.sameOwner.disclosure`, `lingua.sameOwner.prep`, `lingua.sameOwner.games`, `lingua.sameOwner.tax`, `lingua.sameOwner.footer` ("Lumenary Academy" stays untranslated, and so do the project names, which are not in the catalogues: "Lumenary Prep", "Peace Cat Games", "Gideon Tax"; keep Prep's price, "$50", as it is)
 - `nav.progress`, `nav.short.progress`, `achievements.titles.*`, `achievements.descriptions.*` (added on 1 December 2026, with the achievements)
 - `lingua.privacy`, the footer's link to the privacy page (added on 1 December 2026; the page itself is in English only)
+- `vocab.*`, the vocabulary practice (added on 1 December 2026, in all eleven locales). `vocab.writePrompt` names the language with the CLDR name, so each is built to read with it: Arabic "اكتبها باللغة {language}", Russian "Напишите это, язык: {language}", Indonesian "Tulis dalam bahasa {language}", Bengali "{language} ভাষায় লিখুন". `vocab.wrong` puts the answer where `{answer}` stands. Russian `vocab.words` "Слов: {n}" reads correctly for any number; the others assume a few words or more, as every level and lesson round has.
 - in @lumenary/core: `footer.openSource`, `footer.sourceCode`, `footer.codeLicence`, `footer.contentLicence`; `achievements.*` (added in 0.2.0); `progress.*` (copied in 0.2.0 from Lumenary Scientia's own unreviewed drafts); `blocks.reflectionNoteLesson` (added in 0.3.1: the note inside an optional reflection, "not part of the lesson" where Lumenary Math's said "not part of the mathematics")
 
 **French, Portuguese, Bengali, Russian and Indonesian** (added on 1 December 2026, with @lumenary/core 0.3.0): every string in `src/i18n/messages/{fr,pt,bn,ru,id}.json`, and every shared string in @lumenary/core's catalogues for the same five, is a new machine draft that no one has reviewed. So is @lumenary/core's `language.draftNote` (the language menu's note) in every locale. The catalogues have no plural syntax, so each string with a number is built to read correctly for any number. Please check these first:

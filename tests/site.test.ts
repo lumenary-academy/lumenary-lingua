@@ -103,7 +103,8 @@ describe("the sitemap", () => {
   it("lists every page once, on lingua.lumenary.academy", () => {
     expect(urls.every((u) => u.startsWith("https://lingua.lumenary.academy/") && u.endsWith("/"))).toBe(true);
     expect(new Set(urls).size).toBe(urls.length);
-    expect(urls.length).toBe(LINGUA_LOCALES.length * 4 + courses.getCourses().length + lessons);
+    // each course's front page and its vocabulary page, and its lessons
+    expect(urls.length).toBe(LINGUA_LOCALES.length * 4 + courses.getCourses().length * 2 + lessons);
     for (const l of LINGUA_LOCALES) expect(urls).toContain(`https://lingua.lumenary.academy/${l}/courses/`);
     for (const l of NEW) {
       expect(urls).toContain(`https://lingua.lumenary.academy/${l}/`);
@@ -115,6 +116,7 @@ describe("the sitemap", () => {
     expect(urls).toContain("https://lingua.lumenary.academy/es/ingles/");
     expect(urls).toContain("https://lingua.lumenary.academy/en/spanish/sounds-and-greetings/");
     expect(urls).toContain("https://lingua.lumenary.academy/en/english/sounds-and-greetings/");
+    expect(urls).toContain("https://lingua.lumenary.academy/ar/injiliziya/vocabulary/");
     expect(urls.some((u) => /\/(?!es\/)[a-zA-Z-]+\/ingles\//.test(u.replace("https://lingua.lumenary.academy", "")))).toBe(false);
   });
 });

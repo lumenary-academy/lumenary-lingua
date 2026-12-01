@@ -23,6 +23,8 @@ Each lesson is a folder `content/lingua/<course>/lessons/<slug>/` with two files
 
 The syllabus, with each level's lessons in order, is `content/lingua/<course>/course.json`.
 
+Each lesson also has a `vocab.json`: its words and their meanings for the vocabulary practice, written by `node scripts/vocab-extract.mjs` from the lesson's tables (see the README's "Vocabulary practice"). Don't edit it by hand: after changing a lesson's tables, run the script. If it reads a table wrongly, add the table's header row, or the word, to `content/lingua/<course>/vocab-overrides.json`; a teacher's review of these word lists is welcome too.
+
 ## Rules for lesson content
 
 - **Original text only.** Dialogues, texts, examples and exercises are written for Lumenary Lingua. Literary quotations come only from works in the public domain (Cervantes, Bécquer, Austen, Dickens, Shakespeare …), short and credited. No song lyrics, film scripts or modern literature.
