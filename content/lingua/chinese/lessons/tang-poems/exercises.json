@@ -1,0 +1,234 @@
+{
+  "lesson": "tang-poems",
+  "exercises": [
+    {
+      "id": "ce-tang-jueju-lines",
+      "type": "choice",
+      "prompt": "How many lines does a 绝句 (*juéjù*) have?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is the shorter of the two regulated forms.",
+        "Two couplets."
+      ],
+      "options": [
+        { "id": "a", "label": "2", "correct": false, "feedback": "Not yet: two lines make a single couplet (联)." },
+        { "id": "b", "label": "4", "correct": true, "feedback": "Yes: a 绝句 is a quatrain, two couplets." },
+        { "id": "c", "label": "8", "correct": false, "feedback": "Not yet: eight lines is a 律诗." },
+        { "id": "d", "label": "Any number", "correct": false, "feedback": "Not yet: that describes old-style verse (古体诗), not regulated verse." }
+      ],
+      "solution": "**Four.** A 绝句 has four lines (two couplets); a 律诗 has eight (four couplets). Each has five- and seven-character versions."
+    },
+    {
+      "id": "ce-tang-qilu-total",
+      "type": "integer",
+      "prompt": "How many characters are there in a complete 七言律诗 (七律)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "七言: seven characters per line.",
+        "律诗: eight lines."
+      ],
+      "answer": 56,
+      "feedback": [
+        { "match": "28", "message": "Almost: 28 is a 七言绝句, four lines. A 律诗 has eight." },
+        { "match": "40", "message": "Almost: 40 is a 五言律诗, five characters per line." }
+      ],
+      "solution": "**56.** 8 lines × 7 characters. The other totals: 五绝 20, 七绝 28, 五律 40."
+    },
+    {
+      "id": "ce-tang-pair-shanhe",
+      "type": "choice",
+      "prompt": "In Du Fu's parallel couplet 国破山河在，城春草木深, which words answer 山河 (hills and rivers)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Parallel lines match position by position.",
+        "山河 is in third and fourth position in the first line."
+      ],
+      "options": [
+        { "id": "a", "label": "城春", "correct": false, "feedback": "Not yet: 城 answers 国, and 春 answers 破." },
+        { "id": "b", "label": "草木", "correct": true, "feedback": "Yes: two nouns from nature, in the same position: hills and rivers / grass and trees." },
+        { "id": "c", "label": "木深", "correct": false, "feedback": "Not yet: count the positions; 深 answers 在." },
+        { "id": "d", "label": "深", "correct": false, "feedback": "Not yet: 深 is the last word, matching 在." }
+      ],
+      "solution": "**草木.** Position by position: 国/城 (state/city), 破/春 (broken/springs), 山河/草木 (hills and rivers / grass and trees), 在/深 (remain/grow deep)."
+    },
+    {
+      "id": "ce-tang-ping-tones",
+      "type": "choice",
+      "prompt": "As a rough rule, which modern Mandarin tones correspond to 平 (level)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "仄 covers the falling and dipping tones.",
+        "The rule has exceptions because of the lost entering tone."
+      ],
+      "options": [
+        { "id": "a", "label": "1st and 2nd", "correct": true, "feedback": "Yes, as a rough rule; the old entering-tone syllables are the exceptions." },
+        { "id": "b", "label": "3rd and 4th", "correct": false, "feedback": "Not yet: those are roughly 仄 (oblique)." },
+        { "id": "c", "label": "1st only", "correct": false, "feedback": "Not quite: Middle Chinese 平 split into the modern 1st and 2nd tones." },
+        { "id": "d", "label": "The neutral tone", "correct": false, "feedback": "Not yet: the neutral tone is unstressed and plays no part in tone patterns." }
+      ],
+      "solution": "**1st and 2nd.** Middle Chinese level tone (平) became modern tones 1 and 2; the oblique tones (仄) are roughly modern 3 and 4, plus the lost entering tone, scattered over all four."
+    },
+    {
+      "id": "ce-tang-entering",
+      "type": "choice",
+      "prompt": "白 *bái* has the second tone in Mandarin, yet Tang poets treated it as oblique (仄). Why?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Compare its Cantonese pronunciation, *baak*.",
+        "Middle Chinese had a tone class of short syllables ending in -p, -t or -k."
+      ],
+      "options": [
+        { "id": "a", "label": "It was an entering-tone syllable, a class Mandarin has lost", "correct": true, "feedback": "Yes: it ended in -k, and entering tone counted as oblique." },
+        { "id": "b", "label": "Poets were free to treat any syllable as level or oblique", "correct": false, "feedback": "Not yet: the classes were fixed for each syllable." },
+        { "id": "c", "label": "Second tone counts as oblique", "correct": false, "feedback": "Not yet: by the rough rule, modern 2nd tone is level. 白 is an exception, and there is a reason." },
+        { "id": "d", "label": "Because it is a colour word", "correct": false, "feedback": "Not yet: meaning has nothing to do with tone class." }
+      ],
+      "solution": "**It was an entering-tone (入声) syllable.** In Middle Chinese 白 ended in *-k*, like Cantonese *baak* today. Mandarin dropped such endings and spread the syllables over all four tones, so some now sound level although they were oblique."
+    },
+    {
+      "id": "ce-tang-willow",
+      "type": "choice",
+      "prompt": "A Tang poem shows friends breaking off a willow twig (柳) by a river. What is most likely happening?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "柳 *liǔ* sounds like another word.",
+        "That word, 留 *liú*, means \"to stay\"."
+      ],
+      "options": [
+        { "id": "a", "label": "A farewell", "correct": true, "feedback": "Yes: the willow is the tree of parting." },
+        { "id": "b", "label": "A wedding", "correct": false, "feedback": "Not yet: the willow points to someone leaving." },
+        { "id": "c", "label": "A harvest festival", "correct": false, "feedback": "Not yet: think of what 柳 sounds like." },
+        { "id": "d", "label": "Spring cleaning", "correct": false, "feedback": "Not yet, though willows do bud in spring." }
+      ],
+      "solution": "**A farewell.** 柳 *liǔ* recalls 留 *liú*, \"stay\", and friends gave a willow twig at partings. The moon suggests home, wild geese news from afar, autumn melancholy."
+    },
+    {
+      "id": "ce-tang-shisheng",
+      "type": "choice",
+      "prompt": "Which poet is called 诗圣, \"the sage of poetry\"?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Li Bai is the \"immortal of poetry\", 诗仙.",
+        "The sage wrote of war and suffering with compassion."
+      ],
+      "options": [
+        { "id": "a", "label": "李白 Li Bai", "correct": false, "feedback": "Not yet: Li Bai is 诗仙, the immortal." },
+        { "id": "b", "label": "杜甫 Du Fu", "correct": true, "feedback": "Yes: Du Fu is 诗圣." },
+        { "id": "c", "label": "王维 Wang Wei", "correct": false, "feedback": "Not yet: Wang Wei, the painter-poet of quiet landscapes, is sometimes called 诗佛." },
+        { "id": "d", "label": "白居易 Bai Juyi", "correct": false, "feedback": "Not yet: Bai Juyi is known for plain language and social criticism." }
+      ],
+      "solution": "**杜甫 Du Fu**, 诗圣. 李白 is 诗仙 (the immortal), and 王维 is sometimes called 诗佛 (the Buddha of poetry)."
+    },
+    {
+      "id": "ce-tang-gengshang",
+      "type": "choice",
+      "prompt": "A manager writes in a year-end message: 希望明年我们的工作能更上一层楼。 What does she mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The phrase comes from Wang Zhihuan's couplet about climbing a tower to see further.",
+        "As a saying, it is about improvement."
+      ],
+      "options": [
+        { "id": "a", "label": "She hopes the team will move to a higher floor of the building", "correct": false, "feedback": "Not yet: the phrase is used figuratively." },
+        { "id": "b", "label": "She hopes the team's work will reach a higher level next year", "correct": true, "feedback": "Yes: 更上一层楼 means to improve further." },
+        { "id": "c", "label": "She is asking for more staff", "correct": false, "feedback": "Not yet: the line is about rising higher, not growing larger." },
+        { "id": "d", "label": "She is quoting a poem about homesickness", "correct": false, "feedback": "Not yet: homesickness is the moon's theme. This couplet is about seeing further." }
+      ],
+      "solution": "**She hopes their work will reach a higher level.** 更上一层楼, \"climb one more storey\", from 王之涣's poem on the Stork Tower, is used as a saying for further improvement."
+    },
+    {
+      "id": "ce-tang-chun-verb",
+      "type": "choice",
+      "prompt": "In 城春草木深, what does 春 do?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Look at its position: it answers 破 (broken) in the parallel line.",
+        "Classical Chinese lets a noun act as a verb."
+      ],
+      "options": [
+        { "id": "a", "label": "It is a noun: \"the spring of the city\"", "correct": false, "feedback": "Not quite: it matches 破 in the parallel line, so it works like a verb." },
+        { "id": "b", "label": "It acts as a verb: spring comes to the city", "correct": true, "feedback": "Yes: \"the city springs\", spring arrives." },
+        { "id": "c", "label": "It is a name of a city", "correct": false, "feedback": "Not yet: 城 is the city, Chang'an in this poem." }
+      ],
+      "solution": "**It acts as a verb.** Classical Chinese often shifts word classes: 城春 is \"the city springs\", spring comes to the city. Parallelism confirms it: 春 sits where 破 (is broken) sits in the first line."
+    },
+    {
+      "id": "ce-tang-tangshi",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "What is the Chinese word for **Tang poetry**? Type characters or pinyin.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The dynasty + poem.",
+        "唐 *Táng* + 诗 *shī*."
+      ],
+      "answers": [
+        "唐诗",
+        "Tángshī",
+        "táng shī",
+        "tang2shi1",
+        "tang2 shi1"
+      ],
+      "solution": "**唐诗** *Tángshī*. Likewise 宋词 *Sòngcí*, the song lyrics of the Song dynasty, which you will meet at C2."
+    },
+    {
+      "id": "ce-tang-duizhang-word",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "What is the term for the word-for-word matching of two lines in a couplet? Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "对 means \"to face, to match\".",
+        "The second character is 仗 *zhàng*."
+      ],
+      "answers": [
+        "对仗",
+        "duìzhàng",
+        "duì zhàng",
+        "dui4zhang4",
+        "dui4 zhang4",
+        "对偶",
+        "duì'ǒu",
+        "duì ǒu",
+        "dui4ou3",
+        "dui4 ou3"
+      ],
+      "solution": "**对仗** *duìzhàng*, parallelism. 对偶 *duì'ǒu* is the broader rhetorical term for paired, parallel phrasing."
+    },
+    {
+      "id": "ce-tang-guxiang",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate 故乡 *gùxiāng* into English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "故 here means \"old, former\"; 乡 is a village or district.",
+        "It is the place you miss when you look at the moon."
+      ],
+      "answers": [
+        "hometown",
+        "home town",
+        "home",
+        "native place",
+        "birthplace",
+        "native land",
+        "homeland",
+        "one's hometown",
+        "my hometown"
+      ],
+      "solution": "**Hometown**, native place. 故乡 is a word with feeling, frequent in poetry; 老家 *lǎojiā* is the everyday word."
+    }
+  ]
+}

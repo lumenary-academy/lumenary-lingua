@@ -1,0 +1,371 @@
+{
+  "lesson": "food-shopping-and-places",
+  "exercises": [
+    {
+      "id": "ce-food-price-said",
+      "type": "choice",
+      "prompt": "The seller says 三块五 *sān kuài wǔ*. How much is it?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "块 is the main unit; the unit after it is dropped.",
+        "The dropped unit is 毛, a tenth of a 块."
+      ],
+      "options": [
+        { "id": "a", "label": "¥3.05", "correct": false, "feedback": "Not yet: that would be 三块零五 (分). The dropped unit after 块 is 毛, tenths." },
+        { "id": "b", "label": "¥3.50", "correct": true, "feedback": "Yes: three 块 and five 毛." },
+        { "id": "c", "label": "¥35", "correct": false, "feedback": "Not yet: ¥35 is 三十五块." },
+        { "id": "d", "label": "¥8", "correct": false, "feedback": "Not yet: the numbers aren't added; 三 is the 块 and 五 the 毛." }
+      ],
+      "solution": "**¥3.50.** 三块五 is short for 三块五毛: 3 yuan and 5 tenths. The last unit is usually dropped in speech."
+    },
+    {
+      "id": "ce-food-two-bowls",
+      "type": "integer",
+      "prompt": "A bowl of noodles costs 十二块. You order two bowls. How many 块 do you pay altogether?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "十二 is twelve.",
+        "Two bowls: 12 × 2."
+      ],
+      "answer": 24,
+      "feedback": [
+        { "match": "12", "message": "That's the price of one bowl. You ordered two." },
+        { "match": "14", "message": "Not yet: you pay 12 twice, not 12 + 2." }
+      ],
+      "solution": "**24.** 十二块 × 2 = 二十四块 *èrshísì kuài*, \"一共二十四块\"."
+    },
+    {
+      "id": "ce-food-where-bank",
+      "type": "choice",
+      "prompt": "Which asks **Where is the bank?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Location is expressed with 在.",
+        "The question word goes where the answer will go: \"the bank is at ___\"."
+      ],
+      "options": [
+        { "id": "a", "label": "银行在哪儿？", "correct": true, "feedback": "Yes: bank + 在 + where." },
+        { "id": "b", "label": "哪儿在银行？", "correct": false, "feedback": "Not yet: that would ask \"where is at the bank?\". The thing you're looking for comes first." },
+        { "id": "c", "label": "银行是哪儿？", "correct": false, "feedback": "Not yet: location uses 在, not 是." },
+        { "id": "d", "label": "在哪儿银行吗？", "correct": false, "feedback": "Not yet: a question with 哪儿 doesn't take 吗, and the subject comes first." }
+      ],
+      "solution": "**银行在哪儿？** *Yínháng zài nǎr?* (or 银行在哪里？). The answer has the same shape: 银行在那儿."
+    },
+    {
+      "id": "ce-food-like-tea",
+      "type": "choice",
+      "prompt": "Which means **I'd like to drink some tea**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"Would like to\" is 想.",
+        "Order: I + would like + drink + tea."
+      ],
+      "options": [
+        { "id": "a", "label": "我想喝茶。", "correct": true, "feedback": "Yes: 想 + verb + object." },
+        { "id": "b", "label": "我喝想茶。", "correct": false, "feedback": "Not yet: 想 comes before the verb it goes with." },
+        { "id": "c", "label": "我想吃茶。", "correct": false, "feedback": "Not yet: you drink tea, 喝, rather than eat it, 吃." },
+        { "id": "d", "label": "我是想茶。", "correct": false, "feedback": "Not yet: no 是 is needed, and you need the verb 喝." }
+      ],
+      "solution": "**我想喝茶。** *Wǒ xiǎng hē chá.* 想 (would like to) comes before the verb. 我要喝茶 is also fine, a little more direct."
+    },
+    {
+      "id": "ce-food-go-buy",
+      "type": "choice",
+      "prompt": "Which means **I'm going to the supermarket to buy fruit**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Chinese puts actions in the order they happen.",
+        "First you go to the place, then you buy."
+      ],
+      "options": [
+        { "id": "a", "label": "我去超市买水果。", "correct": true, "feedback": "Yes: go + place, then the purpose." },
+        { "id": "b", "label": "我买水果去超市。", "correct": false, "feedback": "Not yet: the going comes first, then what you do there." },
+        { "id": "c", "label": "我去到超市买水果。", "correct": false, "feedback": "Not quite: 去 takes the place directly; there's no need for a word meaning \"to\"." },
+        { "id": "d", "label": "我在超市去买水果。", "correct": false, "feedback": "Not yet: this would mean you're already at the supermarket." }
+      ],
+      "solution": "**我去超市买水果。** *Wǒ qù chāoshì mǎi shuǐguǒ.* Two verbs in a row, in the order things happen: go to the supermarket, buy fruit."
+    },
+    {
+      "id": "ce-food-here",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which words mean **here**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "这 is \"this\".",
+        "There are two standard forms, one typical of the north and one of the south and Taiwan."
+      ],
+      "options": [
+        { "id": "a", "label": "这儿 *zhèr*", "correct": true, "feedback": "Yes: typical of Beijing and the north." },
+        { "id": "b", "label": "这里 *zhèlǐ*", "correct": true, "feedback": "Yes: typical of the south, Taiwan and writing." },
+        { "id": "c", "label": "那儿 *nàr*", "correct": false, "feedback": "Not this one: 那儿 is \"there\"." },
+        { "id": "d", "label": "哪里 *nǎlǐ*", "correct": false, "feedback": "Not this one: 哪里 is \"where?\"." }
+      ],
+      "solution": "**这儿** and **这里** both mean \"here\". They are equally standard: 这儿 with the northern *-r*, 这里 in the south, in Taiwan and in writing."
+    },
+    {
+      "id": "ce-food-how-much",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Point at something in a shop and ask **How much is this?** Type characters or pinyin.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"This\" + measure word: 这个.",
+        "\"How much money\": 多少钱."
+      ],
+      "answers": [
+        "这个多少钱",
+        "zhège duōshao qián",
+        "zhè ge duō shao qián",
+        "zhègeduōshaoqián",
+        "zhe4ge duo1shao qian2",
+        "zhe4 ge duo1 shao qian2",
+        "zhe4geduo1shaoqian2",
+        "zhe4ge5 duo1shao5 qian2",
+        "zhe4 ge5 duo1 shao5 qian2",
+        "zhe4ge5duo1shao5qian2",
+        "zhèige duōshao qián",
+        "zhèi ge duō shao qián",
+        "zhèigeduōshaoqián",
+        "zhei4ge duo1shao qian2",
+        "zhei4 ge duo1 shao qian2",
+        "zhei4geduo1shaoqian2",
+        "zhei4ge5 duo1shao5 qian2",
+        "zhei4 ge5 duo1 shao5 qian2",
+        "zhei4ge5duo1shao5qian2",
+        "多少钱",
+        "duōshao qián",
+        "duō shao qián",
+        "duōshaoqián",
+        "duo1shao qian2",
+        "duo1 shao qian2",
+        "duo1shaoqian2",
+        "duo1shao5 qian2",
+        "duo1 shao5 qian2",
+        "duo1shao5qian2"
+      ],
+      "feedback": [
+        { "match": "这个多少钱吗", "message": "Almost: 多少 already makes it a question, so drop 吗." },
+        { "match": "多少钱这个", "message": "Understood in a hurry, but the usual order puts the thing first: 这个多少钱？" }
+      ],
+      "solution": "**这个多少钱？** *Zhège duōshao qián?* Literally \"this one, how much money?\". On its own, 多少钱？ works too."
+    },
+    {
+      "id": "ce-food-too-expensive",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "React to a price: **Too expensive!** Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Too …\" is 太 … 了.",
+        "\"Expensive\" is 贵 *guì*."
+      ],
+      "answers": [
+        "太贵了",
+        "tài guì le",
+        "tàiguìle",
+        "tai4 gui4 le",
+        "tai4gui4le",
+        "tai4 gui4 le5",
+        "tai4gui4le5"
+      ],
+      "feedback": [
+        { "match": "太贵", "message": "Almost: in this pattern Chinese adds 了 at the end: 太贵了！" },
+        { "match": "很贵", "message": "That says \"it's expensive\". For \"too expensive!\", use 太 … 了: 太贵了！" }
+      ],
+      "solution": "**太贵了！** *Tài guì le!* The pattern 太 + describing word + 了 means \"too …!\": 太好了！ (Great!), 太远了 (too far)."
+    },
+    {
+      "id": "ce-food-bowl-noodles",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Order: **I'll have a bowl of noodles.** Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Start with 我要 *wǒ yào*.",
+        "\"A bowl of\" is 一碗, with 碗 as the measure word."
+      ],
+      "answers": [
+        "我要一碗面",
+        "wǒ yào yì wǎn miàn",
+        "wo3 yao4 yi4 wan3 mian4",
+        "我要一碗面条",
+        "wǒ yào yì wǎn miàntiáo",
+        "wǒ yào yì wǎn miàn tiáo",
+        "wo3 yao4 yi4 wan3 mian4tiao2",
+        "wo3 yao4 yi4 wan3 mian4 tiao2",
+        "来一碗面",
+        "lái yì wǎn miàn",
+        "lai2 yi4 wan3 mian4",
+        "来一碗面条",
+        "lái yì wǎn miàntiáo",
+        "lái yì wǎn miàn tiáo",
+        "lai2 yi4 wan3 mian4tiao2",
+        "lai2 yi4 wan3 mian4 tiao2",
+        "我想要一碗面",
+        "wǒ xiǎng yào yì wǎn miàn",
+        "wo3 xiang3 yao4 yi4 wan3 mian4",
+        "我想要一碗面条",
+        "wǒ xiǎng yào yì wǎn miàntiáo",
+        "wǒ xiǎng yào yì wǎn miàn tiáo",
+        "wo3 xiang3 yao4 yi4 wan3 mian4tiao2",
+        "wo3 xiang3 yao4 yi4 wan3 mian4 tiao2"
+      ],
+      "feedback": [
+        { "match": "我要一面条", "message": "Almost: you need a measure word: 一碗面条, \"one bowl (of) noodles\"." },
+        { "match": "我要一个碗面", "message": "Almost: 碗 is already the measure word, so drop 个: 一碗面." }
+      ],
+      "solution": "**我要一碗面。** *Wǒ yào yì wǎn miàn.* 碗 (bowl) works as the measure word. 来一碗面 is the casual restaurant way to order."
+    },
+    {
+      "id": "ce-food-toilet",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Ask: **Where is the toilet?** Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The polite word is 洗手间 *xǐshǒujiān*.",
+        "Thing + 在 + where?"
+      ],
+      "answers": [
+        "洗手间在哪儿",
+        "xǐshǒujiān zài nǎr",
+        "xǐ shǒu jiān zài nǎr",
+        "xǐshǒujiānzàinǎr",
+        "xi3shou3jian1 zai4 na3r",
+        "xi3shou3jian1 zai4 nar3",
+        "xi3 shou3 jian1 zai4 na3r",
+        "xi3 shou3 jian1 zai4 nar3",
+        "xi3shou3jian1zai4na3r",
+        "xi3shou3jian1zai4nar3",
+        "洗手间在哪里",
+        "xǐshǒujiān zài nǎlǐ",
+        "xǐ shǒu jiān zài nǎ lǐ",
+        "xǐshǒujiānzàinǎlǐ",
+        "xi3shou3jian1 zai4 na3li3",
+        "xi3 shou3 jian1 zai4 na3 li3",
+        "xi3shou3jian1zai4na3li3",
+        "厕所在哪儿",
+        "cèsuǒ zài nǎr",
+        "cè suǒ zài nǎr",
+        "cèsuǒzàinǎr",
+        "ce4suo3 zai4 na3r",
+        "ce4suo3 zai4 nar3",
+        "ce4 suo3 zai4 na3r",
+        "ce4 suo3 zai4 nar3",
+        "ce4suo3zai4na3r",
+        "ce4suo3zai4nar3",
+        "厕所在哪里",
+        "cèsuǒ zài nǎlǐ",
+        "cè suǒ zài nǎ lǐ",
+        "cèsuǒzàinǎlǐ",
+        "ce4suo3 zai4 na3li3",
+        "ce4 suo3 zai4 na3 li3",
+        "ce4suo3zai4na3li3",
+        "请问洗手间在哪儿",
+        "qǐngwèn xǐshǒujiān zài nǎr",
+        "qǐng wèn xǐ shǒu jiān zài nǎr",
+        "qing3wen4 xi3shou3jian1 zai4 na3r",
+        "qing3wen4 xi3shou3jian1 zai4 nar3",
+        "qing3 wen4 xi3 shou3 jian1 zai4 na3r",
+        "qing3 wen4 xi3 shou3 jian1 zai4 nar3",
+        "请问洗手间在哪里",
+        "qǐngwèn xǐshǒujiān zài nǎlǐ",
+        "qǐng wèn xǐ shǒu jiān zài nǎ lǐ",
+        "qing3wen4 xi3shou3jian1 zai4 na3li3",
+        "qing3 wen4 xi3 shou3 jian1 zai4 na3 li3"
+      ],
+      "feedback": [
+        { "match": "洗手间是哪儿", "message": "Almost: location takes 在, not 是: 洗手间在哪儿？" },
+        { "match": "哪儿是洗手间", "message": "Understood, but the usual order is thing + 在 + 哪儿: 洗手间在哪儿？" }
+      ],
+      "solution": "**洗手间在哪儿？** *Xǐshǒujiān zài nǎr?* (or 在哪里). Starting with 请问 is extra polite. 厕所 *cèsuǒ* is the plainer word and is perfectly normal."
+    },
+    {
+      "id": "ce-food-bill",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "At the end of the meal, ask for **the bill**. Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One common word is literally \"buy the list\".",
+        "It is 买单 *mǎidān*."
+      ],
+      "answers": [
+        "买单",
+        "mǎidān",
+        "mǎi dān",
+        "mai3dan1",
+        "mai3 dan1",
+        "结账",
+        "jiézhàng",
+        "jié zhàng",
+        "jie2zhang4",
+        "jie2 zhang4",
+        "服务员买单",
+        "fúwùyuán mǎidān",
+        "fú wù yuán mǎi dān",
+        "fúwùyuánmǎidān",
+        "fu2wu4yuan2 mai3dan1",
+        "fu2 wu4 yuan2 mai3 dan1",
+        "fu2wu4yuan2mai3dan1",
+        "服务员，买单",
+        "服务员,买单",
+        "服务员, 买单",
+        "fúwùyuán, mǎidān",
+        "fú wù yuán, mǎi dān",
+        "fu2wu4yuan2, mai3dan1",
+        "fu2 wu4 yuan2, mai3 dan1",
+        "请结账",
+        "qǐng jiézhàng",
+        "qǐng jié zhàng",
+        "qǐngjiézhàng",
+        "qing3 jie2zhang4",
+        "qing3 jie2 zhang4",
+        "qing3jie2zhang4",
+        "我们买单",
+        "wǒmen mǎidān",
+        "wǒ men mǎi dān",
+        "wǒmenmǎidān",
+        "wo3men mai3dan1",
+        "wo3 men mai3 dan1",
+        "wo3menmai3dan1",
+        "wo3men5 mai3dan1",
+        "wo3 men5 mai3 dan1",
+        "wo3men5mai3dan1"
+      ],
+      "solution": "**买单** *mǎidān* or **结账** *jiézhàng*: \"the bill, please\". Get the server's attention first with 服务员！ or 你好！"
+    },
+    {
+      "id": "ce-food-jiaozi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What is 饺子 *jiǎozi*? Answer in English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The radical 饣 means food.",
+        "They are folded parcels of dough with a filling, often boiled."
+      ],
+      "answers": [
+        "dumplings",
+        "dumpling",
+        "boiled dumplings",
+        "Chinese dumplings",
+        "jiaozi"
+      ],
+      "solution": "**Dumplings.** 饺子 are parcels of dough filled with meat or vegetables, usually boiled. In the north they are a traditional dish for the New Year's Eve dinner."
+    }
+  ]
+}

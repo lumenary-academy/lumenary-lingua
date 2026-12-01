@@ -1,0 +1,242 @@
+{
+  "lesson": "reading-the-news",
+  "exercises": [
+    {
+      "id": "ce-news-yi-number",
+      "type": "integer",
+      "prompt": "A report says a city has 3.5亿 visitors a year (an exaggeration, but the number is what matters). Write the number in figures.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "亿 is a hundred million, 100,000,000.",
+        "3.5 × 100,000,000."
+      ],
+      "answer": 350000000,
+      "feedback": [
+        { "match": "3500000000", "message": "Not yet: that reads 亿 as a billion. 亿 is a hundred million, so 3.5亿 is 350 million." },
+        { "match": "35000", "message": "Not yet: that would be 3.5万. 亿 is ten thousand times bigger than 万." }
+      ],
+      "solution": "**350000000** (350 million). 亿 = 100,000,000; a billion is 十亿."
+    },
+    {
+      "id": "ce-news-wan-number",
+      "type": "integer",
+      "prompt": "Nearly 1.2万 tickets were sold on the first day. Write 1.2万 in figures.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "万 is ten thousand.",
+        "1.2 × 10,000."
+      ],
+      "answer": 12000,
+      "feedback": [
+        { "match": "1200", "message": "Not yet: 万 is ten thousand, not a thousand. 1.2万 = 12,000." },
+        { "match": "120000", "message": "Not yet: that would be 12万." }
+      ],
+      "solution": "**12000.** 1.2 × 10,000 = 12,000, read 一点二万."
+    },
+    {
+      "id": "ce-news-jiang",
+      "type": "choice",
+      "prompt": "In 本市将出现大到暴雨, what does 将 mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A verb follows it directly: 出现 (to appear, occur).",
+        "The weather is forecast, not yet happening."
+      ],
+      "options": [
+        { "id": "a", "label": "will, is going to", "correct": true, "feedback": "Yes: 将 is the news word for 要 or 会." },
+        { "id": "b", "label": "already", "correct": false, "feedback": "Not yet: \"already\" is 已." },
+        { "id": "c", "label": "general (army officer)", "correct": false, "feedback": "Not here: 将 *jiàng* is a general, but this 将 *jiāng* comes before a verb." },
+        { "id": "d", "label": "at, in", "correct": false, "feedback": "Not yet: \"at, in\" is 于." }
+      ],
+      "solution": "**Will.** 将 + verb = 要/会 + verb. Heavy rain is going to fall. (Followed by a noun and then a verb, 将 can instead mean 把.)"
+    },
+    {
+      "id": "ce-news-ju-baodao",
+      "type": "choice",
+      "prompt": "A report begins 据报道, … How would you start the English translation?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "据 means \"according to\".",
+        "报道 means \"report\"."
+      ],
+      "options": [
+        { "id": "a", "label": "According to reports, …", "correct": true, "feedback": "Yes: 据报道 attributes the news to reports." },
+        { "id": "b", "label": "The newspaper refuses to say …", "correct": false, "feedback": "Not yet: nothing is refused here." },
+        { "id": "c", "label": "Breaking news: …", "correct": false, "feedback": "Not yet: \"breaking news\" is 突发新闻 or 快讯." },
+        { "id": "d", "label": "We are sorry to report …", "correct": false, "feedback": "Not yet: 据 is \"according to\", not \"sorry\"." }
+      ],
+      "solution": "**According to reports, …** 据 + source + 报道 names who reported it: 据新华社报道 (according to Xinhua). 据了解 and 据悉 (it is understood that) are similar openers."
+    },
+    {
+      "id": "ce-news-tongbi",
+      "type": "choice",
+      "prompt": "读者人数同比增长百分之十二. What happened?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "同比 compares with the same period of the previous year.",
+        "百分之十二 = 12%."
+      ],
+      "options": [
+        { "id": "a", "label": "Visits rose 12% compared with the same period last year.", "correct": true, "feedback": "Yes: year-on-year growth of 12%." },
+        { "id": "b", "label": "Visits rose 12% compared with last month.", "correct": false, "feedback": "Not yet: that would be 环比, against the previous period." },
+        { "id": "c", "label": "Visits fell by 12%.", "correct": false, "feedback": "Not yet: 增长 is growth; a fall is 下降 or 减少." },
+        { "id": "d", "label": "12 more people came.", "correct": false, "feedback": "Not yet: 百分之十二 is a percentage, not a count." }
+      ],
+      "solution": "**Up 12% year on year.** 同比 = compared with the same period last year; 环比 = compared with the previous period; 增长 = rise, 下降 = fall."
+    },
+    {
+      "id": "ce-news-yi-already",
+      "type": "choice",
+      "prompt": "What is the everyday equivalent of 已 in 已售出车票近一点二万张?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The tickets have been sold.",
+        "It is the first half of a two-character word you know."
+      ],
+      "options": [
+        { "id": "a", "label": "已经", "correct": true, "feedback": "Yes: 已 = 已经, already." },
+        { "id": "b", "label": "以后", "correct": false, "feedback": "Not yet: 以后 means \"after\"; it starts with a different character, 以." },
+        { "id": "c", "label": "一共", "correct": false, "feedback": "Not yet: 一共 means \"altogether\"." },
+        { "id": "d", "label": "要", "correct": false, "feedback": "Not yet: 要 corresponds to 将 (will)." }
+      ],
+      "solution": "**已经.** 已售出 = 已经卖出了 (have already been sold). Don't confuse 已 *yǐ* with 以 *yǐ* (by means of) or 己 *jǐ* (self): they look alike."
+    },
+    {
+      "id": "ce-news-beida",
+      "type": "choice",
+      "prompt": "What is 北大 short for?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Abbreviations take a key character from each part of a name.",
+        "大 is from 大学, university."
+      ],
+      "options": [
+        { "id": "a", "label": "北京大学 Peking University", "correct": true, "feedback": "Yes: 北(京)大(学)." },
+        { "id": "b", "label": "北方大城市 a big northern city", "correct": false, "feedback": "Not yet: a reasonable guess, but 北大 is a fixed abbreviation for a university." },
+        { "id": "c", "label": "北大西洋 the North Atlantic", "correct": false, "feedback": "Not yet, though 北大西洋 does exist: it isn't abbreviated to 北大." },
+        { "id": "d", "label": "北京大桥 a Beijing bridge", "correct": false, "feedback": "Not yet: 北大 is a university." }
+      ],
+      "solution": "**北京大学**, Peking University. Similarly 清华 (清华大学), 高铁 (高速铁路), 环保 (环境保护)."
+    },
+    {
+      "id": "ce-news-headline",
+      "type": "choice",
+      "prompt": "What does the headline 本市明起降温 mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "本市 = this city; 明起 = 从明天起.",
+        "降温 = the temperature falls."
+      ],
+      "options": [
+        { "id": "a", "label": "Temperatures in the city will fall from tomorrow.", "correct": true, "feedback": "Yes: 本市 + 从明天起 + 降温." },
+        { "id": "b", "label": "The city was bright and warm yesterday.", "correct": false, "feedback": "Not yet: 明 here is from 明天 (tomorrow), not \"bright\"." },
+        { "id": "c", "label": "The city will raise its prices tomorrow.", "correct": false, "feedback": "Not yet: 降 is \"to fall\", and 温 is temperature." },
+        { "id": "d", "label": "The city's heating will be switched on tomorrow.", "correct": false, "feedback": "Not yet: the headline is about the weather." }
+      ],
+      "solution": "**Temperatures in the city will fall from tomorrow.** Headlines drop function words: 本市从明天起开始降温 becomes 本市明起降温."
+    },
+    {
+      "id": "ce-news-yu",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Rewrite 在 in news style: 会议___北京举行。 Type the one character (or its pinyin).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A classical preposition for time and place.",
+        "*yú*, second tone."
+      ],
+      "answers": [
+        "于",
+        "yú",
+        "yu2"
+      ],
+      "feedback": [
+        { "match": "於", "message": "That's the Traditional form, used in Taiwan and Hong Kong. In Simplified characters it is 于." }
+      ],
+      "solution": "**于** *yú*: 会议于北京举行 (The meeting was held in Beijing). It works for time too: 于本月十八日开通 (opened on the 18th of this month). Traditional: 於."
+    },
+    {
+      "id": "ce-news-gaotie",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Write the two-character abbreviation of 高速铁路 (high-speed rail). Type characters or pinyin.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Take the first character of each half.",
+        "高(速)铁(路)."
+      ],
+      "answers": [
+        "高铁",
+        "gāotiě",
+        "gāo tiě",
+        "gao1tie3",
+        "gao1 tie3"
+      ],
+      "solution": "**高铁** *gāotiě* (Traditional 高鐵). Abbreviations usually take one key character from each part of the full name."
+    },
+    {
+      "id": "ce-news-percent",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Write **5%** in Chinese words. Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Five parts of a hundred.\"",
+        "The hundred comes first: 百分之 …"
+      ],
+      "answers": [
+        "百分之五",
+        "bǎi fēn zhī wǔ",
+        "bai3 fen1 zhi1 wu3",
+        "bǎifēnzhī wǔ",
+        "bǎifēnzhīwǔ",
+        "bai3fen1zhi1 wu3",
+        "bai3fen1zhi1wu3"
+      ],
+      "feedback": [
+        { "match": "五百分之", "message": "Almost: Chinese says the whole first: 百分之五, \"of a hundred parts, five\"." }
+      ],
+      "solution": "**百分之五** *bǎi fēn zhī wǔ*. The denominator comes first: 三分之一 is one third, 百分之五十 is 50%."
+    },
+    {
+      "id": "ce-news-biaoshi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "In 气象专家表示, … what does 表示 mean? Give one English verb.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It introduces what the expert said.",
+        "Its everyday equivalent is 说."
+      ],
+      "answers": [
+        "said",
+        "say",
+        "stated",
+        "state",
+        "says",
+        "states",
+        "expressed",
+        "express",
+        "indicated",
+        "indicate",
+        "noted",
+        "note",
+        "remarked",
+        "commented"
+      ],
+      "solution": "**Said** (or stated). News uses 表示 and 称 where speech uses 说. 称 can sound more distant, like \"claimed\", depending on context."
+    }
+  ]
+}

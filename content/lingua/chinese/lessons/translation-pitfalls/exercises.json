@@ -1,0 +1,288 @@
+{
+  "lesson": "translation-pitfalls",
+  "exercises": [
+    {
+      "id": "ce-transl-passive",
+      "type": "choice",
+      "prompt": "Which is the most natural Chinese for *The meeting was cancelled by the manager*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Chinese often prefers the active voice where English uses the passive.",
+        "Who did it? Start with the manager."
+      ],
+      "options": [
+        { "id": "a", "label": "会议被经理所取消了。", "correct": false, "feedback": "Not yet: 被……所 is literary, and here it is translationese." },
+        { "id": "b", "label": "经理取消了会议。", "correct": true, "feedback": "Yes: active, short and natural. 经理把会议取消了 is also good." },
+        { "id": "c", "label": "会议是被经理取消了的。", "correct": false, "feedback": "Not yet: this mixes 是……的 and 被 awkwardly." },
+        { "id": "d", "label": "经理被取消了会议。", "correct": false, "feedback": "Not yet: this says the manager was the one affected." }
+      ],
+      "solution": "**经理取消了会议。** (or 经理把会议取消了). 会议被经理取消了 is possible if you want to stress that it happened to the meeting, but the active is the default."
+    },
+    {
+      "id": "ce-transl-when",
+      "type": "choice",
+      "prompt": "Which translation of *When I got home, I found the door open* reads most naturally?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "当……的时候 is a classic sign of translationese.",
+        "Chinese can simply put the two events side by side."
+      ],
+      "options": [
+        { "id": "a", "label": "当我回到家的时候，我发现门是开着的。", "correct": false, "feedback": "Grammatical, but heavy: 当……的时候 and the repeated 我 come from English." },
+        { "id": "b", "label": "我回到家，发现门开着。", "correct": true, "feedback": "Yes: the clauses follow the events, with one subject." },
+        { "id": "c", "label": "门开着当我回到家。", "correct": false, "feedback": "Not yet: this keeps English word order, which Chinese does not allow here." }
+      ],
+      "solution": "**我回到家，发现门开着。** Chinese links clauses by meaning (意合): the order of events says \"when\"."
+    },
+    {
+      "id": "ce-transl-pronoun",
+      "type": "choice",
+      "prompt": "Translate *She shook her head.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Whose head could it be?",
+        "Possessives for body parts usually disappear in Chinese."
+      ],
+      "options": [
+        { "id": "a", "label": "她摇了摇她的头。", "correct": false, "feedback": "Not yet: 她的 is redundant and sounds like a translation, or like another woman's head." },
+        { "id": "b", "label": "她摇了摇头。", "correct": true, "feedback": "Yes: the possessive is understood." },
+        { "id": "c", "label": "她的头摇了。", "correct": false, "feedback": "Not yet: this makes the head the subject, as if it moved by itself." }
+      ],
+      "solution": "**她摇了摇头。** Chinese leaves out possessives that are obvious from context: 他举起手 (he raised his hand), 我刷牙 (I brush my teeth)."
+    },
+    {
+      "id": "ce-transl-men-number",
+      "type": "choice",
+      "prompt": "Translate *three students*.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The number already shows the plural.",
+        "们 never follows a number + noun."
+      ],
+      "options": [
+        { "id": "a", "label": "三个学生们", "correct": false, "feedback": "Not yet: 们 cannot be used with a number." },
+        { "id": "b", "label": "三个学生", "correct": true, "feedback": "Yes: the number does the work of the plural." },
+        { "id": "c", "label": "三学生", "correct": false, "feedback": "Not yet: a number needs a measure word: 三个学生, or 三名学生 in writing." }
+      ],
+      "solution": "**三个学生** (or, more formally, 三名学生). 们 is optional with people and impossible with numbers."
+    },
+    {
+      "id": "ce-transl-jinxing",
+      "type": "choice",
+      "prompt": "Which is the plainer, more natural version of 我们对这个问题进行了讨论?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "进行 + a verb used as a noun is report language.",
+        "Use the verb itself."
+      ],
+      "options": [
+        { "id": "a", "label": "我们讨论了这个问题。", "correct": true, "feedback": "Yes: the verb 讨论 does the work directly." },
+        { "id": "b", "label": "我们进行了这个问题。", "correct": false, "feedback": "Not yet: 进行 needs an action after it; it cannot take 问题." },
+        { "id": "c", "label": "我们对这个问题讨论进行了。", "correct": false, "feedback": "Not yet: the word order is broken." }
+      ],
+      "solution": "**我们讨论了这个问题。** 进行 + two-syllable verb belongs in formal reports, and even there it is often padding."
+    },
+    {
+      "id": "ce-transl-topic",
+      "type": "choice",
+      "prompt": "Translate into natural English: 这本书我看过。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Chinese puts the topic first; English usually puts the subject first.",
+        "过 marks experience."
+      ],
+      "options": [
+        { "id": "a", "label": "I've read this book.", "correct": true, "feedback": "Yes: subject first, and the experience of 过 as the present perfect." },
+        { "id": "b", "label": "This book I have looked over.", "correct": false, "feedback": "Not yet: the topic order sounds marked in English, and 看 with a book means \"read\"." },
+        { "id": "c", "label": "This book has seen me.", "correct": false, "feedback": "Not yet: 我 is the one who read it." }
+      ],
+      "solution": "**I've read this book.** English moves the topic back after the subject unless a contrast is meant (\"This one I've read, but not that one\")."
+    },
+    {
+      "id": "ce-transl-mianzi",
+      "type": "choice",
+      "prompt": "Translate: 他很爱面子，从来不承认自己错了。",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "面子 is how one is seen by others.",
+        "Translate by function, not word by word."
+      ],
+      "options": [
+        { "id": "a", "label": "He loves his face very much and never admits he is wrong.", "correct": false, "feedback": "Not yet: word for word, and \"loves his face\" means something else in English." },
+        { "id": "b", "label": "He's very concerned about how he looks to others, and never admits he's wrong.", "correct": true, "feedback": "Yes: the function of 爱面子 in natural English." },
+        { "id": "c", "label": "He is very proud of his appearance and never admits he is wrong.", "correct": false, "feedback": "Not quite: 面子 is about reputation and dignity, not physical appearance." }
+      ],
+      "solution": "**He's very concerned about how he looks to others (or: he hates to lose face), and never admits he's wrong.** 爱面子 is about public dignity; \"too proud to\" also works: \"he's too proud ever to admit he's wrong\"."
+    },
+    {
+      "id": "ce-transl-jiayou",
+      "type": "choice",
+      "prompt": "A crowd shouts 加油！ at runners in a marathon. Which English fits best for most readers?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Literally \"add fuel\".",
+        "What do English-speaking crowds shout?"
+      ],
+      "options": [
+        { "id": "a", "label": "Refuel!", "correct": false, "feedback": "Not yet: too literal; it sounds like an instruction at a petrol station." },
+        { "id": "b", "label": "Come on! Keep going!", "correct": true, "feedback": "Yes: the function of 加油 at a race." },
+        { "id": "c", "label": "Be careful!", "correct": false, "feedback": "Not yet: 加油 encourages; it doesn't warn." }
+      ],
+      "solution": "**Come on! Keep going!** *Add oil* is now an English expression, in Hong Kong especially, but for most readers \"Come on!\" carries the meaning."
+    },
+    {
+      "id": "ce-transl-lived-three-years",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Translate: *I have lived in Beijing for three years* (and still live there). Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The stay continues up to now.",
+        "Use a 了 after the verb and another at the end."
+      ],
+      "answers": [
+        "我在北京住了三年了",
+        "wǒ zài Běijīng zhùle sān nián le",
+        "wǒ zài běi jīng zhù le sān nián le",
+        "wo3 zai4 bei3jing1 zhu4le san1 nian2 le",
+        "wo3 zai4 bei3 jing1 zhu4 le san1 nian2 le",
+        "wo3 zai4 bei3jing1 zhu4le5 san1 nian2 le5",
+        "wo3 zai4 bei3 jing1 zhu4 le5 san1 nian2 le5",
+        "wǒ zài Běijīng zhù le sān nián le",
+        "wo3 zai4 bei3jing1 zhu4 le san1 nian2 le",
+        "wo3 zai4 bei3jing1 zhu4 le5 san1 nian2 le5",
+        "我在北京已经住了三年了",
+        "wǒ zài Běijīng yǐjīng zhùle sān nián le",
+        "wǒ zài běi jīng yǐ jīng zhù le sān nián le",
+        "wo3 zai4 bei3jing1 yi3jing1 zhu4le san1 nian2 le",
+        "wo3 zai4 bei3 jing1 yi3 jing1 zhu4 le san1 nian2 le",
+        "wo3 zai4 bei3jing1 yi3jing1 zhu4le5 san1 nian2 le5",
+        "wo3 zai4 bei3 jing1 yi3 jing1 zhu4 le5 san1 nian2 le5",
+        "wǒ zài Běijīng yǐjīng zhù le sān nián le",
+        "wo3 zai4 bei3jing1 yi3jing1 zhu4 le san1 nian2 le",
+        "wo3 zai4 bei3jing1 yi3jing1 zhu4 le5 san1 nian2 le5",
+        "我住在北京已经三年了",
+        "wǒ zhù zài Běijīng yǐjīng sān nián le",
+        "wǒ zhù zài běi jīng yǐ jīng sān nián le",
+        "wo3 zhu4 zai4 bei3jing1 yi3jing1 san1 nian2 le",
+        "wo3 zhu4 zai4 bei3 jing1 yi3 jing1 san1 nian2 le",
+        "wo3 zhu4 zai4 bei3jing1 yi3jing1 san1 nian2 le5",
+        "wo3 zhu4 zai4 bei3 jing1 yi3 jing1 san1 nian2 le5"
+      ],
+      "feedback": [
+        { "match": "我在北京住了三年", "message": "Almost: with only one 了, the stay may be over. Add a final 了 to show it continues: 我在北京住了三年了." },
+        { "match": "我在北京住过三年", "message": "That says you once lived there for three years, in the past. For a stay that continues, use 住了三年了." }
+      ],
+      "solution": "**我在北京住了三年了。** The double 了 shows the period continues to the present. 我在北京住了三年 (one 了) or 住过三年 suggest it is over."
+    },
+    {
+      "id": "ce-transl-piece-advice",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Translate *a piece of advice*. Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Piece\" is not 块 here.",
+        "Advice, news and rules take the measure word 条 *tiáo*."
+      ],
+      "answers": [
+        "一条建议",
+        "yì tiáo jiànyì",
+        "yì tiáo jiàn yì",
+        "yìtiáojiànyì",
+        "yi4 tiao2 jian4yi4",
+        "yi4 tiao2 jian4 yi4",
+        "yi4tiao2jian4yi4",
+        "yī tiáo jiànyì",
+        "yī tiáo jiàn yì",
+        "yītiáojiànyì",
+        "yi1 tiao2 jian4yi4",
+        "yi1 tiao2 jian4 yi4",
+        "yi1tiao2jian4yi4",
+        "一个建议",
+        "yí gè jiànyì",
+        "yí gè jiàn yì",
+        "yígèjiànyì",
+        "yi2 ge4 jian4yi4",
+        "yi2 ge4 jian4 yi4",
+        "yi2ge4jian4yi4",
+        "yí ge jiànyì",
+        "yí ge jiàn yì",
+        "yígejiànyì",
+        "yi2 ge jian4yi4",
+        "yi2 ge jian4 yi4",
+        "yi2gejian4yi4",
+        "yi2 ge5 jian4yi4",
+        "yi2 ge5 jian4 yi4",
+        "yi2ge5jian4yi4",
+        "yī gè jiànyì",
+        "yī gè jiàn yì",
+        "yīgèjiànyì",
+        "yi1 ge4 jian4yi4",
+        "yi1 ge4 jian4 yi4",
+        "yi1ge4jian4yi4"
+      ],
+      "feedback": [
+        { "match": "一块建议", "message": "Not yet: 块 is for lumps and pieces of solid things, or money. Advice takes 条 (or 个)." }
+      ],
+      "solution": "**一条建议** *yì tiáo jiànyì* (一个建议 is also common). English *piece* follows the uncountable noun; Chinese chooses the measure word by the noun's nature: 一条新闻, 一条规定."
+    },
+    {
+      "id": "ce-transl-newton",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "What is the established Chinese name of the physicist **Newton**? Type characters or pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is a sound translation, starting with the character for \"ox\".",
+        "*Niú* + *dùn*."
+      ],
+      "answers": [
+        "牛顿",
+        "Niúdùn",
+        "niú dùn",
+        "niu2dun4",
+        "niu2 dun4"
+      ],
+      "solution": "**牛顿** *Niúdùn*. Famous foreign names have fixed Chinese forms; always look them up rather than transliterating afresh. The unit of force is also 牛顿, often shortened to 牛."
+    },
+    {
+      "id": "ce-transl-yuanfen",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Two old friends meet by chance in a foreign city, and one says 真是缘分啊！ Give a natural English equivalent.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "缘分 is the bond that brings people together, as if destined.",
+        "What do English speakers say about an amazing coincidence?"
+      ],
+      "answers": [
+        "It must be fate",
+        "It's fate",
+        "It was meant to be",
+        "It must have been fate",
+        "What a coincidence",
+        "Small world",
+        "It's a small world",
+        "What are the chances",
+        "It's destiny",
+        "It must be destiny",
+        "Fate brought us together",
+        "Talk about fate"
+      ],
+      "solution": "**It must be fate!** or **It was meant to be!**; in a lighter mood, **What a small world!** 缘分 has no single equivalent: choose by context, including the negative 没缘分 (\"it just wasn't meant to be\")."
+    }
+  ]
+}
