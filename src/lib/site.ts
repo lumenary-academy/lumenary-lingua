@@ -56,5 +56,9 @@ export const routingConfig: RoutingConfig = {
 export const routing = createRouting(routingConfig);
 export const { href } = routing;
 
-/** The course and lesson pages. Lingua has no cat guides. */
-export const courseSite: CourseSite = { courses, i18n, routing, cats: false };
+/**
+ * The course and lesson pages. Lingua has no cat guides, and no reasoning modes: Lumenary Scientia's
+ * human, formal and computational badges mean nothing in a language course, so sections and exercise
+ * cards carry none. An optional reflection's note says it is not part of the lesson (the core's default).
+ */
+export const courseSite: CourseSite = { courses, i18n, routing, cats: false, modes: false };

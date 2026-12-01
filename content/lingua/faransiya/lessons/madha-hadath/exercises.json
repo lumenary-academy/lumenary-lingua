@@ -1,0 +1,428 @@
+{
+  "lesson": "madha-hadath",
+  "exercises": [
+    {
+      "id": "fa-madha-hadath-couscous",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم إلى الفرنسية: **أكلتُ كسكسًا عند جدتي.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الماضي كلمتان: *j'ai* ثم اسم مفعول *manger*.",
+        "«كسكسًا» مقدار غير محدد: أداة التبعيض *du*. و«عند» *chez*."
+      ],
+      "solution": "**J'ai mangé du couscous chez ma grand-mère.** الفعل المساعد *ai* ثم اسم المفعول *mangé*، و*du couscous* لأنك تتكلم عن «شيء من» الكسكس. ويصحّ *le couscous* إن قصدت كسكس جدتك بعينه.",
+      "answers": [
+        "J'ai mangé du couscous chez ma grand-mère",
+        "J'ai mangé le couscous chez ma grand-mère",
+        "J'ai mangé un couscous chez ma grand-mère",
+        "Chez ma grand-mère, j'ai mangé du couscous",
+        "Chez ma grand-mère, j'ai mangé un couscous"
+      ],
+      "feedback": [
+        {
+          "match": "Je mangé du couscous chez ma grand-mère",
+          "message": "قريب: ينقصها الفعل المساعد. الماضي كلمتان: *J'ai mangé*."
+        },
+        {
+          "match": "J'ai manger du couscous chez ma grand-mère",
+          "message": "قريب جدًا: بعد *avoir* يأتي اسم المفعول *mangé* (بـ*-é*)، لا المصدر *manger*."
+        },
+        {
+          "match": "J'ai mangé couscous chez ma grand-mère",
+          "message": "قريب: الفرنسية لا تترك الاسم من غير أداة: *du couscous*."
+        }
+      ]
+    },
+    {
+      "id": "fa-madha-hadath-fini",
+      "type": "choice",
+      "prompt": "ما اسم مفعول الفعل *finir* (أنهى)؟ *J'ai ______ mes devoirs.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*finir* من الأفعال المنتهية بـ*-ir*.",
+        "الأفعال من نوع *finir* يأخذ اسم مفعولها *-i*."
+      ],
+      "solution": "**fini**: *J'ai fini mes devoirs* (أنهيتُ واجباتي). الأفعال من نوع *finir* تأخذ *-i*: *choisi*، *dormi*. أما *-é* فللأفعال المنتهية بـ*-er*، و*-u* لأفعال *-re* مثل *vendu*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*fini*",
+          "correct": true,
+          "feedback": "أحسنت! *finir* ← *fini*."
+        },
+        {
+          "id": "b",
+          "label": "*finé*",
+          "correct": false,
+          "feedback": "ليس بعد: *-é* لأفعال *-er* مثل *parlé*. و*finir* ← *fini*."
+        },
+        {
+          "id": "c",
+          "label": "*finu*",
+          "correct": false,
+          "feedback": "ليس بعد: *-u* لأفعال *-re* مثل *vendu*. و*finir* ← *fini*."
+        }
+      ]
+    },
+    {
+      "id": "fa-madha-hadath-pris",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل بالفعل *prendre* في الماضي: *Hier, nous avons ______ le train pour Lyon.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*prendre* فعل شاذ، واسم مفعوله قصير.",
+        "ينتهي بـ*-is*، ومثله *appris* و*compris*."
+      ],
+      "solution": "**pris**: *nous avons pris le train* (أخذنا القطار). اسم مفعول *prendre* هو *pris*، ومثله *apprendre* ← *appris* و*comprendre* ← *compris*. والـ*s* في آخره لا تُنطق.",
+      "answers": [
+        "pris",
+        "avons pris",
+        "Hier, nous avons pris le train pour Lyon"
+      ],
+      "feedback": [
+        {
+          "match": "prendu",
+          "message": "قريب: يبدو منتظمًا، لكن *prendre* شاذ: اسم مفعوله *pris*."
+        },
+        {
+          "match": "prit",
+          "message": "قريب جدًا في الصوت: لكن اسم المفعول يُكتب *pris* بـ*s*."
+        },
+        {
+          "match": "prendre",
+          "message": "ليس بعد: بعد *avons* يأتي اسم المفعول، لا المصدر: *pris*."
+        }
+      ]
+    },
+    {
+      "id": "fa-madha-hadath-fait",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "تسأل صديقك عن عطلته. أكمل: *Qu'est-ce que tu as ______ samedi ?* (الفعل *faire*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*faire* فعل شاذ.",
+        "اسم مفعوله ينتهي بـ*-it*، مثل *dit* و*écrit*."
+      ],
+      "solution": "**fait**: *Qu'est-ce que tu as fait samedi ?* (ماذا فعلت يوم السبت؟). اسم مفعول *faire* هو *fait*، والـ*t* لا تُنطق.",
+      "answers": [
+        "fait",
+        "as fait",
+        "Qu'est-ce que tu as fait samedi"
+      ],
+      "feedback": [
+        {
+          "match": "faire",
+          "message": "ليس بعد: بعد *as* يأتي اسم المفعول: *fait*."
+        },
+        {
+          "match": "faisé",
+          "message": "قريب: يبدو منتظمًا، لكن *faire* شاذ: اسم مفعوله *fait*."
+        },
+        {
+          "match": "fais",
+          "message": "قريب جدًا في الصوت: *fais* مضارع (*je fais*). اسم المفعول *fait* بـ*t*."
+        }
+      ]
+    },
+    {
+      "id": "fa-madha-hadath-negation",
+      "type": "choice",
+      "prompt": "كيف تقول: **لم أرَ الفيلم.**؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "في الماضي تحيط *ne … pas* بكلمة واحدة فقط.",
+        "أيّ الكلمتين هي الفعل المساعد؟"
+      ],
+      "solution": "**Je n'ai pas vu le film.** تحيط *ne … pas* بالفعل المساعد *ai*، ويأتي اسم المفعول *vu* بعدهما. و*ne* تصير *n'* أمام حرف العلة.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Je n'ai pas vu le film.*",
+          "correct": true,
+          "feedback": "أحسنت! *ne … pas* حول *ai*، ثم *vu*."
+        },
+        {
+          "id": "b",
+          "label": "*Je n'ai vu pas le film.*",
+          "correct": false,
+          "feedback": "ليس بعد: *pas* لا تأتي بعد اسم المفعول. النفي يحيط بالفعل المساعد: *Je n'ai pas vu*."
+        },
+        {
+          "id": "c",
+          "label": "*Je ne pas ai vu le film.*",
+          "correct": false,
+          "feedback": "ليس بعد: *ne* قبل الفعل المساعد و*pas* بعده: *Je n'ai pas vu*."
+        }
+      ]
+    },
+    {
+      "id": "fa-madha-hadath-pas-compris",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "تقول لأستاذك بأدب إنك لم تفهم السؤال. ترجم: **لم أفهم.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الفعل *comprendre*، واسم مفعوله مثل *pris*.",
+        "*ne … pas* حول الفعل المساعد: *Je n'ai pas …*"
+      ],
+      "solution": "**Je n'ai pas compris.** اسم مفعول *comprendre* هو *compris*، والنفي حول *ai*. وبأدب أكثر: *Pardon, je n'ai pas compris la question.*",
+      "answers": [
+        "Je n'ai pas compris",
+        "Pardon, je n'ai pas compris",
+        "Je n'ai pas compris la question",
+        "Pardon, je n'ai pas compris la question",
+        "Excusez-moi, je n'ai pas compris",
+        "Désolé, je n'ai pas compris",
+        "Désolée, je n'ai pas compris"
+      ],
+      "feedback": [
+        {
+          "match": "Je n'ai pas comprendu",
+          "message": "قريب: *comprendre* شاذ مثل *prendre*: اسم مفعوله *compris*."
+        },
+        {
+          "match": "Je ne comprends pas",
+          "message": "صحيحة، لكنها في المضارع: «لا أفهم». المطلوب الماضي «لم أفهم»: *Je n'ai pas compris*."
+        },
+        {
+          "match": "Je n'ai compris pas",
+          "message": "قريب: *pas* قبل اسم المفعول: *Je n'ai pas compris*."
+        }
+      ]
+    },
+    {
+      "id": "fa-madha-hadath-il-y-a",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **اشتريتُ هذا الهاتف قبل أسبوعين.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«قبل» + مدة زمنية: ليست *avant*.",
+        "العبارة *il y a* + المدة، والترتيب كالعربية."
+      ],
+      "solution": "**J'ai acheté ce téléphone il y a deux semaines.** قبل مدة زمنية تُستعمل *il y a*: *il y a deux semaines*. ويصحّ *ce portable* (فرنسا) أو *ce cellulaire* (كيبيك) بدل *ce téléphone*.",
+      "answers": [
+        "J'ai acheté ce téléphone il y a deux semaines",
+        "Il y a deux semaines, j'ai acheté ce téléphone",
+        "J'ai acheté ce portable il y a deux semaines",
+        "Il y a deux semaines, j'ai acheté ce portable",
+        "J'ai acheté ce cellulaire il y a deux semaines",
+        "J'ai acheté ce téléphone il y a 2 semaines",
+        "J'ai acheté ce portable il y a 2 semaines"
+      ],
+      "feedback": [
+        {
+          "match": "J'ai acheté ce téléphone avant deux semaines",
+          "message": "قريب: «قبل» مع مدة زمنية هي *il y a*: *il y a deux semaines*. أما *avant* فقبل حدث: *avant lundi*."
+        },
+        {
+          "match": "J'ai acheter ce téléphone il y a deux semaines",
+          "message": "قريب جدًا: بعد *ai* اسم المفعول *acheté*، لا المصدر."
+        },
+        {
+          "match": "J'achète ce téléphone il y a deux semaines",
+          "message": "قريب: الفعل هنا ماضٍ: *J'ai acheté*."
+        }
+      ]
+    },
+    {
+      "id": "fa-madha-hadath-deja",
+      "type": "choice",
+      "prompt": "أين تضع *déjà* في جملة «سبق أن زرتُ تونس»؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الظروف القصيرة تقع في مكان خاص في *passé composé*.",
+        "بين الكلمتين: الفعل المساعد واسم المفعول."
+      ],
+      "solution": "**J'ai déjà visité Tunis.** الظروف القصيرة مثل *déjà* و*bien* و*beaucoup* تقع بين الفعل المساعد واسم المفعول.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*J'ai déjà visité Tunis.*",
+          "correct": true,
+          "feedback": "أحسنت! *déjà* بين *ai* و*visité*."
+        },
+        {
+          "id": "b",
+          "label": "*J'ai visité déjà Tunis.*",
+          "correct": false,
+          "feedback": "ليس بعد: *déjà* لا تأتي بعد اسم المفعول هنا. ضعها بين الكلمتين: *J'ai déjà visité*."
+        },
+        {
+          "id": "c",
+          "label": "*Déjà j'ai visité Tunis.*",
+          "correct": false,
+          "feedback": "ليس بعد: في أول الجملة تبدو غريبة. مكانها الطبيعي بين *ai* و*visité*."
+        }
+      ]
+    },
+    {
+      "id": "fa-madha-hadath-ils-ont",
+      "type": "choice",
+      "prompt": "تسمع *ils ont fini* و*ils sont fatigués*. في أيّهما تُنطق الـ*s* من *ils* زايًا؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الـ*s* الصامتة تُنطق في الوصل أمام حرف العلة.",
+        "أيّ الكلمتين بعد *ils* تبدأ بحرف علة؟"
+      ],
+      "solution": "**ils ont** /ilzɔ̃/: الـ*s* تُوصل بحرف العلة فتُنطق زايًا. أما في *ils sont* /ilsɔ̃/ فالسين سين الفعل *sont*. فالزاي تعني «لديهم» أو الماضي (*ils ont fini*: أنهَوا)، والسين تعني «هم يكونون» (*ils sont fatigués*: هم متعبون).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*ils ont*",
+          "correct": true,
+          "feedback": "أحسنت! /ilzɔ̃/ بالزاي: *ils ont fini*."
+        },
+        {
+          "id": "b",
+          "label": "*ils sont*",
+          "correct": false,
+          "feedback": "ليس بعد: في *ils sont* تُسمع السين، سين الفعل *sont*: /ilsɔ̃/. الزاي في *ils ont*."
+        },
+        {
+          "id": "c",
+          "label": "في الاثنتين",
+          "correct": false,
+          "feedback": "ليس بعد: الوصل بالزاي يكون أمام حرف العلة فقط، أي في *ils ont*."
+        }
+      ]
+    },
+    {
+      "id": "fa-madha-hadath-sens",
+      "type": "choice",
+      "prompt": "ما معنى *J'ai regardé le match.*؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*ai* + *regardé*: كلمتان.",
+        "هذا الشكل هو *passé composé*."
+      ],
+      "solution": "**شاهدتُ المباراة.** *j'ai regardé* ماضٍ (*passé composé*). أما المضارع فـ*je regarde* (أشاهد)، والمستقبل القريب *je vais regarder* (سأشاهد).",
+      "options": [
+        {
+          "id": "a",
+          "label": "شاهدتُ المباراة.",
+          "correct": true,
+          "feedback": "أحسنت! فعل مساعد واسم مفعول: ماضٍ."
+        },
+        {
+          "id": "b",
+          "label": "أشاهد المباراة.",
+          "correct": false,
+          "feedback": "ليس بعد: هذا المضارع *je regarde*. في الجملة *j'ai regardé*: ماضٍ."
+        },
+        {
+          "id": "c",
+          "label": "سأشاهد المباراة.",
+          "correct": false,
+          "feedback": "ليس بعد: المستقبل *je vais regarder*. أما *j'ai regardé* فماضٍ."
+        }
+      ]
+    },
+    {
+      "id": "fa-madha-hadath-eu",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل بالفعل *avoir* في الماضي: *J'______ de la chance !* (حالفني الحظ!)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الماضي كلمتان: الفعل المساعد *avoir*، ثم اسم مفعول *avoir* نفسه.",
+        "اسم مفعول *avoir* حرفان فقط، ويُنطق /y/."
+      ],
+      "solution": "**ai eu**: *J'ai eu de la chance !* اسم مفعول *avoir* هو *eu*، ويُنطق /y/. فالفعل *avoir* يأتي هنا مرتين: مساعدًا (*ai*) واسمَ مفعول (*eu*).",
+      "answers": [
+        "ai eu",
+        "J'ai eu de la chance"
+      ],
+      "feedback": [
+        {
+          "match": "ai avoir",
+          "message": "قريب: بعد الفعل المساعد يأتي اسم المفعول، واسم مفعول *avoir* هو *eu*: *J'ai eu*."
+        },
+        {
+          "match": "ai été",
+          "message": "ليس بعد: *été* اسم مفعول *être*. لـ*avoir de la chance*: *J'ai eu de la chance*."
+        },
+        {
+          "match": "ai",
+          "message": "قريب: هذا المضارع «لديّ حظ». للماضي أضف اسم المفعول: *J'ai eu*."
+        }
+      ]
+    },
+    {
+      "id": "fa-madha-hadath-lu",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **قرأتْ نور كتابًا.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الفعل *lire*، وفاعله *Nour*: الفعل المساعد *a*.",
+        "اسم مفعول *lire* حرفان، مثل *vu* و*bu*."
+      ],
+      "solution": "**Nour a lu un livre.** الفاعل مفرد غائب فالفعل المساعد *a*، واسم مفعول *lire* هو *lu*. ولاحظ أن اسم المفعول لا يتغيّر مع المؤنث بعد *avoir*: *Nour a lu*.",
+      "answers": [
+        "Nour a lu un livre"
+      ],
+      "feedback": [
+        {
+          "match": "Nour a lit un livre",
+          "message": "قريب: *lit* مضارع (*elle lit*). اسم المفعول *lu*."
+        },
+        {
+          "match": "Nour a lue un livre",
+          "message": "قريب جدًا: بعد *avoir* لا يتغيّر اسم المفعول مع الفاعل المؤنث: *Nour a lu*."
+        },
+        {
+          "match": "Nour est lu un livre",
+          "message": "ليس بعد: *lire* يكوّن ماضيه بـ*avoir*: *Nour a lu*."
+        }
+      ]
+    },
+    {
+      "id": "fa-madha-hadath-qiraa",
+      "type": "choice",
+      "prompt": "في رسالة مهدي من مرسيليا: ما الذي **لم يفعله** بعد؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "ابحث في الرسالة عن *pas encore*.",
+        "*appeler* معناها «اتصل بـ»."
+      ],
+      "solution": "**لم يتّصل بأمه بعد**: *Je n'ai pas encore appelé maman.* أما السردين والصور فقد اشتراه والتقطها: *j'ai acheté des sardines*، *j'ai pris beaucoup de photos*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "لم يتّصل بأمه بعد.",
+          "correct": true,
+          "feedback": "أحسنت! *Je n'ai pas encore appelé maman.*"
+        },
+        {
+          "id": "b",
+          "label": "لم يشترِ السردين.",
+          "correct": false,
+          "feedback": "ليس بعد: كتب *j'ai acheté des sardines*: اشتراه."
+        },
+        {
+          "id": "c",
+          "label": "لم يلتقط صورًا.",
+          "correct": false,
+          "feedback": "ليس بعد: كتب *j'ai pris beaucoup de photos*: التقط صورًا كثيرة."
+        }
+      ]
+    }
+  ]
+}

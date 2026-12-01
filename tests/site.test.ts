@@ -1,7 +1,10 @@
 /** The site's routes: each course at /<teaching locale>/<id>/, the front, about and privacy pages in every locale, and the sitemap. */
 import { describe, expect, it } from "vitest";
 import { LOCALES, negotiateLocale } from "@lumenary/core/i18n";
-import { courses, href, i18n, routing, routingConfig } from "@/lib/site";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { makeLessonComponents } from "@lumenary/core/lesson";
+import { courseSite, courses, href, i18n, routing, routingConfig } from "@/lib/site";
 import { LINGUA_LOCALES } from "@/lib/locales";
 import { PAIRS, courseFor } from "@/lib/pairs";
 import { academyPage } from "@/lib/links";
@@ -105,5 +108,22 @@ describe("the sitemap", () => {
     expect(urls).toContain("https://lingua.lumenary.academy/en/spanish/sounds-and-greetings/");
     expect(urls).toContain("https://lingua.lumenary.academy/en/english/sounds-and-greetings/");
     expect(urls.some((u) => /\/(?!es\/)[a-zA-Z-]+\/ingles\//.test(u.replace("https://lingua.lumenary.academy", "")))).toBe(false);
+  });
+});
+
+describe("the course pages", () => {
+  it("have no cat guides and no reasoning modes: Scientia's human, formal and computational badges mean nothing in a language course", () => {
+    expect(courseSite.cats).toBe(false);
+    expect(courseSite.modes).toBe(false);
+  });
+  it("say in every locale that an optional reflection is not part of the lesson, not of the mathematics", async () => {
+    const text = (html: string) => html.replaceAll("&#x27;", "'").replaceAll("&quot;", '"').replaceAll("&amp;", "&");
+    for (const locale of LINGUA_LOCALES) {
+      const t = await i18n.getT(locale);
+      const { Reflection } = makeLessonComponents({ t, cats: courseSite.cats, modes: courseSite.modes, reflectionNote: courseSite.reflectionNote });
+      const html = text(renderToStaticMarkup(createElement(Reflection!, {}, "…")));
+      expect(html, locale).toContain(t("blocks.reflectionNoteLesson"));
+      expect(html, locale).not.toContain(t("blocks.reflectionNote"));
+    }
   });
 });

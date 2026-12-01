@@ -1,0 +1,449 @@
+{
+  "lesson": "safar",
+  "exercises": [
+    {
+      "id": "fa-safar-allee",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم إلى الفرنسية: **ذهبتْ نور إلى مرسيليا.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*aller* من أفعال *être*.",
+        "نور امرأة: ماذا تضيف إلى اسم المفعول بعد *être*؟"
+      ],
+      "solution": "**Nour est allée à Marseille.** الفعل *aller* يكوّن ماضيه بـ*être*، فيطابق اسم المفعول الفاعل: نور مؤنث، فـ*allée* بـ*e*. وقبل المدينة *à*.",
+      "answers": [
+        "Nour est allée à Marseille"
+      ],
+      "feedback": [
+        {
+          "match": "Nour a allé à Marseille",
+          "message": "قريب: *aller* من أفعال الحركة، فيأخذ *être*: *Nour est allée*."
+        },
+        {
+          "match": "Nour est allé à Marseille",
+          "message": "قريب جدًا: بعد *être* يطابق اسم المفعول الفاعل. نور مؤنث: *allée*."
+        },
+        {
+          "match": "Nour est allée en Marseille",
+          "message": "قريب: قبل اسم المدينة يأتي *à*: *à Marseille*."
+        }
+      ]
+    },
+    {
+      "id": "fa-safar-au-maroc",
+      "type": "choice",
+      "prompt": "أكمل: *Ma famille habite ______ Maroc.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هل *Maroc* مذكّر أم مؤنث؟ فكّر في آخره.",
+        "البلد المذكّر يأخذ *à + le*."
+      ],
+      "solution": "**au**: *au Maroc*. البلد مذكّر (*le Maroc*)، و*à + le* ← *au*. أما *en* فللبلد المؤنث (*en Tunisie*)، و*à* للمدينة (*à Rabat*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*au*",
+          "correct": true,
+          "feedback": "أحسنت! *le Maroc* مذكّر: *au Maroc*."
+        },
+        {
+          "id": "b",
+          "label": "*en*",
+          "correct": false,
+          "feedback": "ليس بعد: *en* للبلد المؤنث، مثل *en Algérie*. و*le Maroc* مذكّر: *au Maroc*."
+        },
+        {
+          "id": "c",
+          "label": "*à*",
+          "correct": false,
+          "feedback": "ليس بعد: *à* وحدها للمدن، مثل *à Casablanca*. للبلد المذكّر: *au Maroc*."
+        }
+      ]
+    },
+    {
+      "id": "fa-safar-en-algerie",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل بحرف الجر المناسب: *Mes parents vivent ______ Algérie.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*l'Algérie* تنتهي بـ*e*: ما جنسها؟",
+        "قبل البلد المؤنث حرف من حرفين."
+      ],
+      "solution": "**en**: *Mes parents vivent en Algérie.* *l'Algérie* مؤنثة، فتأخذ *en*، ومثلها *en France* و*en Tunisie* و*en Égypte*.",
+      "answers": [
+        "en",
+        "en Algérie",
+        "Mes parents vivent en Algérie"
+      ],
+      "feedback": [
+        {
+          "match": "au",
+          "message": "ليس بعد: *au* للبلد المذكّر، مثل *au Liban*. و*l'Algérie* مؤنثة: *en Algérie*."
+        },
+        {
+          "match": "à",
+          "message": "ليس بعد: *à* للمدن، مثل *à Alger*. وللبلد المؤنث *en*: *en Algérie*."
+        },
+        {
+          "match": "à l'",
+          "message": "قريب: الفرنسية لا تقول *à l'Algérie* هنا. قبل البلد المؤنث: *en Algérie*."
+        }
+      ]
+    },
+    {
+      "id": "fa-safar-aux-emirats",
+      "type": "choice",
+      "prompt": "«يعمل أخي في الإمارات العربية المتحدة.» أكمل: *Mon frère travaille ______ Émirats arabes unis.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الاسم الفرنسي للبلد جمع: *les Émirats…*",
+        "*à + les* = ؟"
+      ],
+      "solution": "**aux**: *aux Émirats arabes unis*. البلد جمع (*les Émirats arabes unis*)، و*à + les* ← *aux*. ومثلها *aux États-Unis* و*aux Comores*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*aux*",
+          "correct": true,
+          "feedback": "أحسنت! *à + les* ← *aux*."
+        },
+        {
+          "id": "b",
+          "label": "*au*",
+          "correct": false,
+          "feedback": "قريب: *au* للبلد المذكّر المفرد. والاسم هنا جمع: *aux Émirats arabes unis*."
+        },
+        {
+          "id": "c",
+          "label": "*en*",
+          "correct": false,
+          "feedback": "ليس بعد: *en* للبلد المؤنث. للبلد الجمع: *aux*."
+        }
+      ]
+    },
+    {
+      "id": "fa-safar-du-liban",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "تتعرّف إلى شخص في مونتريال. قل: **أنا من لبنان.** (استعمل الفعل *venir*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*venir de* + البلد.",
+        "*le Liban* مذكّر، و*de + le* = ؟"
+      ],
+      "solution": "**Je viens du Liban.** بعد *venir* تأتي *de*، و*le Liban* مذكّر، فـ*de + le* ← *du*. ومع البلد المؤنث: *Je viens de Syrie*، *Je viens d'Algérie*.",
+      "answers": [
+        "Je viens du Liban"
+      ],
+      "feedback": [
+        {
+          "match": "Je viens de Liban",
+          "message": "قريب: *le Liban* مذكّر، فتتّصل *de* بأداته: *du Liban*."
+        },
+        {
+          "match": "Je viens de le Liban",
+          "message": "قريب جدًا: *de + le* تصير كلمة واحدة: *du Liban*."
+        },
+        {
+          "match": "Je viens en Liban",
+          "message": "ليس بعد: «من» بعد *venir* هي *de*: *Je viens du Liban*."
+        }
+      ]
+    },
+    {
+      "id": "fa-safar-etre-verbes",
+      "type": "choice",
+      "prompt": "أيّ هذه الأفعال يكوّن *passé composé* بـ*être*؟ (اختر كل الإجابات الصحيحة)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ابحث عن أفعال الحركة والبقاء والتغيّر.",
+        "تذكّر الأزواج المتقابلة: ذهب وجاء، وصل وانطلق، صعد ونزل…"
+      ],
+      "solution": "**partir** و**tomber** و**rester**: *je suis parti*، *je suis tombé*، *je suis resté*. أما *manger* و*voir* فمع *avoir*: *j'ai mangé*، *j'ai vu*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*partir*",
+          "correct": true,
+          "feedback": "صحيح! *je suis parti*."
+        },
+        {
+          "id": "b",
+          "label": "*manger*",
+          "correct": false,
+          "feedback": "ليس بعد: *j'ai mangé*، مع *avoir*."
+        },
+        {
+          "id": "c",
+          "label": "*tomber*",
+          "correct": true,
+          "feedback": "صحيح! *je suis tombé*."
+        },
+        {
+          "id": "d",
+          "label": "*voir*",
+          "correct": false,
+          "feedback": "ليس بعد: *j'ai vu*، مع *avoir*. «رأى» ليس فعل حركة."
+        },
+        {
+          "id": "e",
+          "label": "*rester*",
+          "correct": true,
+          "feedback": "صحيح! *je suis resté*."
+        }
+      ],
+      "multiple": true
+    },
+    {
+      "id": "fa-safar-se-reveiller",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **استيقظتُ في السادسة.** (المصحّح يقبل صيغة المتكلّم والمتكلّمة)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*se réveiller* فعل ضميري: كل الأفعال الضميرية مع *être*.",
+        "الضمير الصغير قبل الفعل المساعد: *Je me suis…*"
+      ],
+      "solution": "**Je me suis réveillé à six heures** (أو *réveillée* إن كانت المتكلّمة امرأة). الأفعال الضميرية تأخذ *être*، والضمير *me* قبله. ويصحّ *levé* (نهضتُ) أيضًا، وكتابة الساعة أرقامًا: *à 6 h*.",
+      "answers": [
+        "Je me suis réveillé à six heures",
+        "Je me suis réveillé à 6 heures",
+        "Je me suis réveillé à 6 h",
+        "Je me suis réveillé à 6h",
+        "Je me suis réveillée à six heures",
+        "Je me suis réveillée à 6 heures",
+        "Je me suis réveillée à 6 h",
+        "Je me suis réveillée à 6h",
+        "Je me suis levé à six heures",
+        "Je me suis levé à 6 heures",
+        "Je me suis levé à 6 h",
+        "Je me suis levé à 6h",
+        "Je me suis levée à six heures",
+        "Je me suis levée à 6 heures",
+        "Je me suis levée à 6 h",
+        "Je me suis levée à 6h"
+      ],
+      "feedback": [
+        {
+          "match": "J'ai me réveillé à six heures",
+          "message": "قريب: الأفعال الضميرية تأخذ *être*، والضمير قبله: *Je me suis réveillé*."
+        },
+        {
+          "match": "Je suis me réveillé à six heures",
+          "message": "قريب جدًا: الضمير *me* قبل الفعل المساعد: *Je me suis réveillé*."
+        },
+        {
+          "match": "Je me réveille à six heures",
+          "message": "صحيحة، لكنها في المضارع: «أستيقظ». للماضي: *Je me suis réveillé*."
+        }
+      ]
+    },
+    {
+      "id": "fa-safar-ils-sont-partis",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل بالفعل *partir* في الماضي: *Mes cousins ______ hier soir.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*partir* من أفعال *être*، والفاعل جمع مذكّر.",
+        "الفعل المساعد *sont*، واسم المفعول يأخذ *s* الجمع."
+      ],
+      "solution": "**sont partis**: *Mes cousins sont partis hier soir.* الفعل *partir* مع *être*، والفاعل جمع مذكّر، فاسم المفعول *partis* بـ*s*.",
+      "answers": [
+        "sont partis",
+        "Mes cousins sont partis hier soir"
+      ],
+      "feedback": [
+        {
+          "match": "ont partis",
+          "message": "قريب: *partir* فعل حركة، فيأخذ *être*: *sont partis*."
+        },
+        {
+          "match": "sont parti",
+          "message": "قريب جدًا: الفاعل جمع، فاسم المفعول بـ*s*: *partis*."
+        },
+        {
+          "match": "sont parties",
+          "message": "قريب: *cousins* مذكّر، فلا *e*: *partis*."
+        }
+      ]
+    },
+    {
+      "id": "fa-safar-a-pied",
+      "type": "choice",
+      "prompt": "أكمل: *Je vais au travail ______ pied, c'est à dix minutes.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هل تجلس داخل قدميك؟",
+        "*en* لما تجلس داخله، وحرف آخر لما تكون فوقه."
+      ],
+      "solution": "**à**: *à pied* (مشيًا). *en* لما تجلس داخله (*en bus*، *en voiture*)، و*à* لما تكون فوقه (*à pied*، *à vélo*، *à cheval*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*à*",
+          "correct": true,
+          "feedback": "أحسنت! *à pied*."
+        },
+        {
+          "id": "b",
+          "label": "*en*",
+          "correct": false,
+          "feedback": "ليس بعد: *en* لوسائل تجلس داخلها، مثل *en train*. «مشيًا»: *à pied*."
+        },
+        {
+          "id": "c",
+          "label": "*par*",
+          "correct": false,
+          "feedback": "ليس بعد: الفرنسية لا تقول *par pied*. قل *à pied*."
+        }
+      ]
+    },
+    {
+      "id": "fa-safar-aller-retour",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "في شبّاك المحطة قل: **تذكرة ذهاب وإياب إلى ليون، من فضلك.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«ذهاب وإياب» كلمة مركّبة بشَرطة: *un aller-…*",
+        "«إلى ليون» في التذاكر: *pour Lyon*."
+      ],
+      "solution": "**Un aller-retour pour Lyon, s'il vous plaît.** ويصحّ *Un billet aller-retour pour Lyon* و*Je voudrais un aller-retour pour Lyon*. أما تذكرة الذهاب وحده فـ*un aller simple*.",
+      "answers": [
+        "Un aller-retour pour Lyon, s'il vous plaît",
+        "Un aller-retour pour Lyon, s'il vous plait",
+        "Un aller-retour pour Lyon s'il vous plaît",
+        "Un aller-retour pour Lyon s'il vous plait",
+        "Un billet aller-retour pour Lyon, s'il vous plaît",
+        "Un billet aller-retour pour Lyon, s'il vous plait",
+        "Un billet aller-retour pour Lyon s'il vous plaît",
+        "Un billet aller-retour pour Lyon s'il vous plait",
+        "Je voudrais un aller-retour pour Lyon, s'il vous plaît",
+        "Je voudrais un aller-retour pour Lyon, s'il vous plait",
+        "Je voudrais un aller-retour pour Lyon s'il vous plaît",
+        "Je voudrais un aller-retour pour Lyon s'il vous plait",
+        "Je voudrais un billet aller-retour pour Lyon, s'il vous plaît",
+        "Je voudrais un billet aller-retour pour Lyon, s'il vous plait"
+      ],
+      "feedback": [
+        {
+          "match": "Un aller simple pour Lyon, s'il vous plaît",
+          "message": "قريب: *un aller simple* ذهاب فقط. للذهاب والإياب: *un aller-retour*."
+        },
+        {
+          "match": "Un aller retour pour Lyon, s'il vous plaît",
+          "message": "قريب جدًا: الكلمة المركّبة بشَرطة: *aller-retour*."
+        }
+      ]
+    },
+    {
+      "id": "fa-safar-au-caire",
+      "type": "choice",
+      "prompt": "كيف تقول «أسكن في القاهرة»؟ (اسم المدينة بالفرنسية *Le Caire*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "في اسم المدينة أداة: *Le*.",
+        "*à + le* = ؟"
+      ],
+      "solution": "**J'habite au Caire.** المدينة اسمها *Le Caire*، بأداة مذكّرة، فـ*à + le* ← *au*، كما في البلدان المذكّرة. ومثلها *Je viens du Caire*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*J'habite au Caire.*",
+          "correct": true,
+          "feedback": "أحسنت! *à + Le Caire* ← *au Caire*."
+        },
+        {
+          "id": "b",
+          "label": "*J'habite à Caire.*",
+          "correct": false,
+          "feedback": "قريب: اسم المدينة فيه أداة (*Le Caire*)، فتتّصل *à* بها: *au Caire*."
+        },
+        {
+          "id": "c",
+          "label": "*J'habite à Le Caire.*",
+          "correct": false,
+          "feedback": "قريب جدًا: *à + le* تصير كلمة واحدة: *au Caire*."
+        }
+      ]
+    },
+    {
+      "id": "fa-safar-arrivees",
+      "type": "choice",
+      "prompt": "كتبت ياسمين عن نفسها وعن أختها: *Nous sommes ______ à Genève hier.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*arriver* مع *être*: اسم المفعول يطابق الفاعل.",
+        "*nous* هنا امرأتان: مؤنث وجمع."
+      ],
+      "solution": "**arrivées**: امرأتان، فاسم المفعول بـ*e* للمؤنث و*s* للجمع. ولو كان معهما رجل لصارت *arrivés*، لأن الجمع المختلط يُذكَّر.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*arrivées*",
+          "correct": true,
+          "feedback": "أحسنت! مؤنث وجمع: *arrivées*."
+        },
+        {
+          "id": "b",
+          "label": "*arrivés*",
+          "correct": false,
+          "feedback": "قريب: هذا للجمع المذكّر أو المختلط. ياسمين وأختها امرأتان: *arrivées*."
+        },
+        {
+          "id": "c",
+          "label": "*arrivé*",
+          "correct": false,
+          "feedback": "ليس بعد: *nous* جمع، فاسم المفعول يأخذ *s*، والفاعل مؤنث فيأخذ *e*: *arrivées*."
+        }
+      ]
+    },
+    {
+      "id": "fa-safar-qiraa",
+      "type": "choice",
+      "prompt": "في بطاقة أمينة من بروكسل: لماذا كتبت *mon vol est arrivé* بلا *e*، و*ma valise est arrivée* بـ*e*؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "اسم المفعول بعد *être* يطابق الفاعل. من الفاعل في كل جملة؟",
+        "*le vol* و*la valise*: ما جنس كل منهما؟"
+      ],
+      "solution": "لأن الفاعل في الأولى *le vol* (مذكّر)، وفي الثانية *la valise* (مؤنث). اسم المفعول بعد *être* يطابق فاعله، لا الكاتبة. أما في *je suis arrivée* فالفاعل أمينة نفسها.",
+      "options": [
+        {
+          "id": "a",
+          "label": "لأن *le vol* مذكّر و*la valise* مؤنثة.",
+          "correct": true,
+          "feedback": "أحسنت! المطابقة مع الفاعل في كل جملة."
+        },
+        {
+          "id": "b",
+          "label": "لأن أمينة نسيت *e* في الأولى.",
+          "correct": false,
+          "feedback": "ليس بعد: لم تنسَ شيئًا. فاعل الجملة الأولى *le vol*، وهو مذكّر."
+        },
+        {
+          "id": "c",
+          "label": "لأن *arriver* يأخذ *avoir* مع الأشياء.",
+          "correct": false,
+          "feedback": "ليس بعد: *arriver* يأخذ *être* دائمًا. الفرق في جنس الفاعل: *le vol* مذكّر و*la valise* مؤنثة."
+        }
+      ]
+    }
+  ]
+}
