@@ -1,0 +1,407 @@
+{
+  "lesson": "akadimiyya",
+  "exercises": [
+    {
+      "id": "ij-most-academic",
+      "type": "choice",
+      "prompt": "أيّ الجمل الثلاث أنسب لبحث جامعي؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ابحث عن الدقة والحذر وغياب الكلمات العامية.",
+        "*kids* و*lots of* و*really* كلمات من أسلوب الحديث."
+      ],
+      "solution": "**The findings suggest that younger children benefit most from early reading programmes.** فيها كلمات دقيقة (*findings*، *benefit*) وتحوّط (*suggest*)، ولا عامية فيها. أما الجملتان الأخريان فتعتمدان *kids* و*really* و*lots of* والجزم بلا دليل.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The findings suggest that younger children benefit most from early reading programmes.*",
+          "correct": true,
+          "feedback": "أحسنت! دقة، وتحوّط، وأسلوب رسمي."
+        },
+        {
+          "id": "b",
+          "label": "*Little kids really love reading programmes, that's for sure.*",
+          "correct": false,
+          "feedback": "ليس بعد: *kids* و*really* و*that's for sure* كلها من أسلوب الحديث، وفيها جزم بلا دليل."
+        },
+        {
+          "id": "c",
+          "label": "*Lots of studies prove that reading is super important for children.*",
+          "correct": false,
+          "feedback": "قريب في الفكرة، لكن *lots of* و*super* عاميتان، و*prove* جزم قلّما تسمح به الأدلة."
+        }
+      ]
+    },
+    {
+      "id": "ij-hedge-verb",
+      "type": "choice",
+      "prompt": "نتائج دراستك مشجعة لكنها من عيّنة صغيرة. أيّ فعل تختار؟ ***These results ___ that the method is effective.***",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "العيّنة صغيرة، فلا يصحّ الجزم.",
+        "اختر الفعل الذي يعني «تشير إلى» لا «تثبت»."
+      ],
+      "solution": "**suggest.** مع عيّنة صغيرة يناسب الحذر: *These results suggest that…* أما *prove* و*demonstrate beyond doubt* فجزم لا تحتمله الأدلة.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*prove*",
+          "correct": false,
+          "feedback": "ليس بعد: *prove* جزم تام، وعيّنتك صغيرة."
+        },
+        {
+          "id": "b",
+          "label": "*suggest*",
+          "correct": true,
+          "feedback": "أحسنت! *suggest* تقدّم الحكم بحذر يناسب الأدلة."
+        },
+        {
+          "id": "c",
+          "label": "*demonstrate beyond doubt*",
+          "correct": false,
+          "feedback": "ليس بعد: هذا أقوى من *prove*، ولا تسمح به عيّنة صغيرة."
+        }
+      ]
+    },
+    {
+      "id": "ij-hedge-sentence",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أضف تحوّطًا إلى الجملة بفعل ناقص أو فعل حذر، وغيّر أقل ما يمكن: **Social media causes anxiety in teenagers.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "جرّب *may* أو *might* أو *can* قبل الفعل.",
+        "انتبه: بعد *may* يأتي الفعل المجرد *cause* بلا *-s*."
+      ],
+      "solution": "**Social media may cause anxiety in teenagers.** ويصحّ *might* و*can* و*could*، أو فعل حذر مثل *appears to cause* و*seems to cause* و*tends to cause*، أو *may contribute to anxiety*.",
+      "answers": [
+        "Social media may cause anxiety in teenagers",
+        "Social media might cause anxiety in teenagers",
+        "Social media can cause anxiety in teenagers",
+        "Social media could cause anxiety in teenagers",
+        "Social media appears to cause anxiety in teenagers",
+        "Social media seems to cause anxiety in teenagers",
+        "Social media tends to cause anxiety in teenagers",
+        "Social media may contribute to anxiety in teenagers",
+        "Social media might contribute to anxiety in teenagers",
+        "Social media can contribute to anxiety in teenagers"
+      ],
+      "feedback": [
+        {
+          "match": "Social media may causes anxiety in teenagers",
+          "message": "قريب جدًا: بعد *may* يأتي الفعل المجرد: *may cause*."
+        },
+        {
+          "match": "Social media causes maybe anxiety in teenagers",
+          "message": "قريب: *maybe* للحديث، وموضعها هنا غريب. استعمل *may cause*."
+        }
+      ]
+    },
+    {
+      "id": "ij-nominalise",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ادمج الجملتين في جملة واحدة تبدأ بـ*The company's decision*: **The company decided to close the factory. This shocked the workers.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الفعل *decided* يصير الاسم *decision*، وبعده *to close*.",
+        "ثم الفعل الرئيسي *shocked* ومفعوله."
+      ],
+      "solution": "**The company's decision to close the factory shocked the workers.** صار الفعل *decided* اسمًا (*decision*)، فاختفت الحاجة إلى *This*، وصارت الجملة أكثف.",
+      "answers": [
+        "The company's decision to close the factory shocked the workers",
+        "The company's decision to close the factory came as a shock to the workers"
+      ],
+      "feedback": [
+        {
+          "match": "The company's decision of closing the factory shocked the workers",
+          "message": "قريب: بعد *decision* يأتي المصدر بـ*to*: *decision to close*."
+        },
+        {
+          "match": "The company's decision to close the factory, this shocked the workers",
+          "message": "قريب: احذف *this*، فالاسم *decision* هو الفاعل الآن: *…the factory shocked the workers*."
+        },
+        {
+          "match": "The company's decision to close the factory shocked workers",
+          "message": "قريب جدًا: الكلام عن عمّال المصنع تحديدًا، فنقول *the workers*."
+        }
+      ]
+    },
+    {
+      "id": "ij-research-uncountable",
+      "type": "choice",
+      "prompt": "أيّ الجمل صحيحة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*research* غير معدود في الإنجليزية.",
+        "فلا يأخذ *a* ولا *-es*."
+      ],
+      "solution": "**We carried out some research on this question.** *research* غير معدود، فيأخذ *some* أو لا شيء. وإذا أردت العدّ فقل *a study* أو *two studies*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*We carried out a research on this question.*",
+          "correct": false,
+          "feedback": "قريب: *research* غير معدود، فلا يأخذ *a*. قل *some research* أو *a study*."
+        },
+        {
+          "id": "b",
+          "label": "*We carried out researches on this question.*",
+          "correct": false,
+          "feedback": "قريب: لا يُجمع *research* في الاستعمال الأكاديمي المعتاد. قل *studies* إذا أردت الجمع."
+        },
+        {
+          "id": "c",
+          "label": "*We carried out some research on this question.*",
+          "correct": true,
+          "feedback": "أحسنت! *some research*."
+        }
+      ]
+    },
+    {
+      "id": "ij-topic-sentence",
+      "type": "choice",
+      "prompt": "أيّ جملة تصلح **جملة موضوع** لفقرة عن فوائد العمل الجزئي للطلاب؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "جملة الموضوع تعلن الفكرة الرئيسية للفقرة كلها.",
+        "المثال والرقم يأتيان في الجمل الداعمة."
+      ],
+      "solution": "**Part-time work can help students develop skills that their courses do not teach.** تعلن الفكرة العامة التي ستشرحها الفقرة. أما الجملتان الأخريان فمثال ورقم، ومكانهما في الجمل الداعمة.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Part-time work can help students develop skills that their courses do not teach.*",
+          "correct": true,
+          "feedback": "أحسنت! فكرة عامة يمكن أن تدعمها الفقرة بأمثلة وأدلة."
+        },
+        {
+          "id": "b",
+          "label": "*For example, Layla worked in a bookshop on Saturdays.*",
+          "correct": false,
+          "feedback": "ليس بعد: هذا مثال، ومكانه بين الجمل الداعمة."
+        },
+        {
+          "id": "c",
+          "label": "*In one survey, 45% of students had a job.*",
+          "correct": false,
+          "feedback": "ليس بعد: هذا دليل رقمي، يدعم الفكرة ولا يعلنها."
+        }
+      ]
+    },
+    {
+      "id": "ij-reporting-verb",
+      "type": "choice",
+      "prompt": "تنقل رأي باحثة لم تقتنع به تمامًا بعد. أيّ فعل يناسب؟ ***Nasser (2019) ___ that bilingual children learn faster.*** (المرجع متخيَّل للتمثيل.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "بعض أفعال النقل توحي بأن الأمر ثبت، وبعضها بأنه رأي.",
+        "اختر فعلًا من خانة «رأي لم يُحسم»."
+      ],
+      "solution": "**claims.** يوحي *claims* بأنه رأي لم يثبت عندك. أما *demonstrates* و*shows* فتوحيان بأن الأدلة حسمت الأمر.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*demonstrates*",
+          "correct": false,
+          "feedback": "ليس بعد: *demonstrates* توحي بأنك مقتنع بأن الأمر ثبت."
+        },
+        {
+          "id": "b",
+          "label": "*claims*",
+          "correct": true,
+          "feedback": "أحسنت! *claims* تنقل الرأي وتحفظ مسافتك منه."
+        },
+        {
+          "id": "c",
+          "label": "*shows*",
+          "correct": false,
+          "feedback": "ليس بعد: *shows* قريبة من *demonstrates*، وتوحي بالثبوت."
+        }
+      ]
+    },
+    {
+      "id": "ij-paraphrase",
+      "type": "choice",
+      "prompt": "الأصل: *Regular sleep improves memory in older adults (Saleh, 2020).* أيّ جملة **إعادة صياغة مقبولة**؟ (المرجع متخيَّل للتمثيل.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "إعادة الصياغة الجيدة تغيّر الكلمات والتركيب معًا.",
+        "ولا بد من التوثيق حتى لو كانت الكلمات كلها كلماتك."
+      ],
+      "solution": "**Older people who keep a consistent sleep routine tend to remember things better (Saleh, 2020).** تغيّرت الكلمات والتركيب، وبقي التوثيق. أما تغيير كلمة واحدة فليس إعادة صياغة، وحذف التوثيق سرقة علمية حتى لو تغيّرت الكلمات.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Regular sleep improves memory in elderly adults (Saleh, 2020).*",
+          "correct": false,
+          "feedback": "ليس بعد: تغيّرت كلمة واحدة فقط، وهذا يُعدّ نقلًا لا إعادة صياغة."
+        },
+        {
+          "id": "b",
+          "label": "*Older people who keep a consistent sleep routine tend to remember things better (Saleh, 2020).*",
+          "correct": true,
+          "feedback": "أحسنت! كلمات جديدة وتركيب جديد، مع التوثيق."
+        },
+        {
+          "id": "c",
+          "label": "*Older people who keep a consistent sleep routine tend to remember things better.*",
+          "correct": false,
+          "feedback": "قريب: الصياغة جيدة، لكن التوثيق سقط، والفكرة ليست لك. أضف *(Saleh, 2020)*."
+        }
+      ]
+    },
+    {
+      "id": "ij-formal-many",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ضع بدل *A lot of* كلمة أو عبارة رسمية: **A lot of students work part-time.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "كلمة واحدة تكفي.",
+        "أو عبارة مثل *A large number of*."
+      ],
+      "solution": "**Many students work part-time.** ويصحّ *A large number of students*، و*A considerable number of students*، و*Numerous students*. أما *a lot of* و*lots of* فللحديث.",
+      "answers": [
+        "Many students work part-time",
+        "Many students work part time",
+        "A large number of students work part-time",
+        "A large number of students work part time",
+        "A considerable number of students work part-time",
+        "A considerable number of students work part time",
+        "A significant number of students work part-time",
+        "A significant number of students work part time",
+        "A substantial number of students work part-time",
+        "A substantial number of students work part time",
+        "Numerous students work part-time",
+        "Numerous students work part time",
+        "A great many students work part-time",
+        "A great many students work part time"
+      ],
+      "feedback": [
+        {
+          "match": "Lots of students work part-time",
+          "message": "قريب: *lots of* أكثر عامية من *a lot of*. جرّب *Many*."
+        },
+        {
+          "match": "Much students work part-time",
+          "message": "قريب: *much* لغير المعدود. *students* معدود، فنقول *Many students*."
+        },
+        {
+          "match": "A big number of students work part-time",
+          "message": "قريب: المتلازمة المعتادة *a large number of*، لا *a big number of*."
+        }
+      ]
+    },
+    {
+      "id": "ij-the-researcher",
+      "type": "choice",
+      "prompt": "تكتب رسالة ماجستير بالإنجليزية في علم الاجتماع، وتريد أن تعبّر عن رأيك أنت. أيّ صياغة أوضح لقارئ إنجليزي؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«يرى الباحث» في العربية تعني الكاتب نفسه. فماذا يفهم القارئ الإنجليزي من *the researcher*؟",
+        "في كثير من العلوم الإنسانية والاجتماعية يكتب الباحث بضمير المتكلم."
+      ],
+      "solution": "**In this thesis, I argue that…** في كثير من تخصصات العلوم الإنسانية والاجتماعية يتحدث الباحث عن نفسه بـ*I* أو *we*، أو يقول *This thesis argues*. أما *The researcher believes* فقد توهم القارئ أنك تتحدث عن باحث آخر.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The researcher believes that…*",
+          "correct": false,
+          "feedback": "قريب: صحيحة نحويًا، لكن القارئ الإنجليزي قد يظن أنك تتحدث عن شخص آخر."
+        },
+        {
+          "id": "b",
+          "label": "*In this thesis, I argue that…*",
+          "correct": true,
+          "feedback": "أحسنت! واضحة، ومألوفة في العلوم الإنسانية والاجتماعية."
+        },
+        {
+          "id": "c",
+          "label": "*The researcher he believes that…*",
+          "correct": false,
+          "feedback": "ليس بعد: إضافة *he* بعد الفاعل خطأ نحوي، والمشكلة الأولى باقية."
+        }
+      ]
+    },
+    {
+      "id": "ij-no-contractions",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اكتب الجملة بلا صيغ مختصرة: **It's clear that the method doesn't work.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*It's* = *It is*.",
+        "*doesn't* = *does not*."
+      ],
+      "solution": "**It is clear that the method does not work.** الصيغ المختصرة (*it's*، *doesn't*، *can't*) نادرة في الكتابة الأكاديمية.",
+      "answers": [
+        "It is clear that the method does not work"
+      ],
+      "feedback": [
+        {
+          "match": "It is clear that the method doesn't work",
+          "message": "قريب: بقيت *doesn't*. اكتبها *does not*."
+        },
+        {
+          "match": "It's clear that the method does not work",
+          "message": "قريب: بقيت *It's*. اكتبها *It is*."
+        },
+        {
+          "match": "It is clear that the method do not work",
+          "message": "قريب جدًا: الفاعل *the method* مفرد، فنقول *does not*."
+        }
+      ]
+    },
+    {
+      "id": "ij-no-doubt",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم ترجمة أكاديمية طبيعية، من غير جزم مبالغ فيه: **لا يخفى على أحد أن التعليم مهم.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الترجمة الحرفية (*It is not hidden from anyone*) غريبة في الإنجليزية.",
+        "جرّب *It is widely recognised that…* أو *It is widely accepted that…*"
+      ],
+      "solution": "**It is widely recognised that education is important.** ويصحّ *widely accepted* و*widely acknowledged*، وبالتهجئة الأمريكية *recognized*. والأفضل كثيرًا في الكتابة الأكاديمية أن تبدأ بالفكرة مباشرة، أو أن تكون أدق: لماذا هو مهم؟ ولمن؟",
+      "answers": [
+        "It is widely recognised that education is important",
+        "It is widely recognized that education is important",
+        "It is widely accepted that education is important",
+        "It is widely acknowledged that education is important",
+        "It is generally accepted that education is important",
+        "It is generally recognised that education is important",
+        "It is generally recognized that education is important",
+        "Education is widely recognised as important",
+        "Education is widely recognized as important",
+        "Education is widely regarded as important"
+      ],
+      "feedback": [
+        {
+          "match": "It is not hidden from anyone that education is important",
+          "message": "قريب: هذه ترجمة حرفية تبدو غريبة في الإنجليزية. جرّب *It is widely recognised that…*"
+        },
+        {
+          "match": "There is no doubt that education is important",
+          "message": "قريب: صحيحة لغويًا، لكنها جزم قوي في نص أكاديمي. جرّب *It is widely recognised that…*"
+        },
+        {
+          "match": "Everybody knows that education is important",
+          "message": "قريب: *Everybody knows* من أسلوب الحديث. جرّب *It is widely accepted that…*"
+        }
+      ]
+    }
+  ]
+}
