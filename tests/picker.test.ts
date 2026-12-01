@@ -177,8 +177,9 @@ describe("the picker's choices", () => {
     const groups = learnGroups([...all, fake("italian", "it", "en")]);
     expect(groups.find((g) => g.learn === "it")?.through.map((t) => [t.via, t.course?.path])).toEqual([["en", "italian"]]);
     // A course of a planned pair replaces its "coming".
-    const pt = learnGroups([...all, fake("portugues-test", "pt", "es")]).find((g) => g.learn === "pt")!;
-    expect(pt.through.find((t) => t.via === "es")?.course?.path).toBe("portugues-test");
+    const planned = [{ learn: "it", via: ["es", "en"] }];
+    expect(learnGroups([], planned)[0]!.through).toEqual([{ via: "es" }, { via: "en" }]);
+    expect(learnGroups([fake("italiano", "it", "es")], planned)[0]!.through.map((t) => [t.via, t.course?.path])).toEqual([["es", "italiano"], ["en", undefined]]);
   });
 
   it("tell two courses of one pair apart", () => {
