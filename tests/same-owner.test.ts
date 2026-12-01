@@ -4,7 +4,8 @@
  * "Tutors & classes". One plain section of the front page, right after "Tutors & classes", in every
  * locale, says bluntly that Lumenary Academy's owner runs them, that some charge money, and that they
  * are listed because they are his; each has one honest line and one link. The footer links the section
- * once on every page. No lesson, exercise or course links or names them.
+ * once on every page. No lesson, exercise or course links or names them. Since 1 December 2026 the paid
+ * Lumenary Prep is not among them: Lingua is free and does not advertise it (tests/no-prep.test.ts).
  */
 import { describe, expect, it, vi } from "vitest";
 import fs from "node:fs";
@@ -12,7 +13,7 @@ import path from "node:path";
 import { renderToStaticMarkup } from "react-dom/server";
 import { LOCALES, makeT } from "@lumenary/core/i18n";
 import { i18n } from "@/lib/site";
-import { OWNER_PROJECTS, PREP_URL, TUTORING_URL } from "@/lib/links";
+import { OWNER_PROJECTS, TUTORING_URL } from "@/lib/links";
 import LinguaHome from "@/app/[locale]/page";
 import LocaleLayout from "@/app/[locale]/layout";
 import { ROOT } from "./helpers";
@@ -40,15 +41,14 @@ describe.each(LOCALES)("the same-owner section in %s", (locale) => {
     }
     // The section never repeats Gideon Tasks, which Tutors & classes covers.
     expect(section).not.toContain(TUTORING_URL);
-    // Peace Cat Games and Gideon Tax are linked nowhere else on the page (Lumenary Prep, a division, also has its card).
-    for (const p of OWNER_PROJECTS.filter((p) => p.url !== PREP_URL)) expect(count(html, p.url), p.url).toBe(1);
+    // Peace Cat Games and Gideon Tax are linked nowhere else on the page.
+    for (const p of OWNER_PROJECTS) expect(count(html, p.url), p.url).toBe(1);
   });
 
-  it("keeps the brands untranslated, says Lumenary Prep's price, and names no other", async () => {
+  it("lists Peace Cat Games and Gideon Tax only, keeps the brands untranslated, and names no price", async () => {
     const t = makeT(await i18n.getMessages(locale));
+    expect(OWNER_PROJECTS.map((p) => p.name)).toEqual(["Peace Cat Games", "Gideon Tax"]);
     expect(t("lingua.sameOwner.disclosure")).toContain("Lumenary Academy");
-    expect(t("lingua.sameOwner.prep")).toContain("Lumenary Academy");
-    expect(t("lingua.sameOwner.prep")).toContain("$50");
     for (const key of ["title", "disclosure", "games", "tax", "footer"]) expect(t(`lingua.sameOwner.${key}`), key).not.toMatch(/[$€£₹¥]|\d/);
     for (const key of [...KEYS, "footer"]) expect(t(`lingua.sameOwner.${key}`), key).not.toMatch(/The Lumenary/);
   });
@@ -61,7 +61,7 @@ describe.each(LOCALES)("the same-owner section in %s", (locale) => {
     expect(footer.match(new RegExp(`href="/${locale}/?#same-owner"`, "g"))).toHaveLength(1);
     expect(footer).toContain(t("lingua.sameOwner.footer"));
     expect(count(html, "#same-owner")).toBe(1);
-    for (const p of OWNER_PROJECTS.filter((p) => p.url !== PREP_URL)) expect(html).not.toContain(p.url);
+    for (const p of OWNER_PROJECTS) expect(html).not.toContain(p.url);
   });
 });
 

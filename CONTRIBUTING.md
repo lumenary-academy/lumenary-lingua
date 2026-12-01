@@ -35,7 +35,7 @@ Each lesson also has a `vocab.json`: its words and their meanings for the vocabu
 - Exercises: at least six per lesson, mixing `choice` and `text`, and every hint and solution explains rather than just giving the answer.
 - Optional Christian reflections (`<Reflection>`) are at most one per lesson, collapsed, never required to follow the lesson.
 - Lingua has no cat guides: no `<Narrator>`.
-- **No promotion.** A lesson, its exercises and its course page never link or name the owner's other projects (Lumenary Prep, Gideon Tasks, Gideon Tax, Peace Cat Games). They belong on the front page only: in "Tutors & classes" and, since 22 November 2026, in "From the same owner", which the footer links.
+- **No promotion.** A lesson, its exercises and its course page never link or name the owner's other projects (Lumenary Prep, Gideon Tasks, Gideon Tax, Peace Cat Games). They belong on the front page only: in "Tutors & classes" and, since 22 November 2026, in "From the same owner", which the footer links. Lumenary Prep, the academy's paid division, is not advertised anywhere on the site, since 1 December 2026: no page links to it or names it.
 
 ## Checking your changes
 
