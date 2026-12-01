@@ -1,0 +1,311 @@
+{
+  "lesson": "wa-and-ga",
+  "exercises": [
+    {
+      "id": "ja-waga-dare-ga",
+      "type": "choice",
+      "prompt": "Fill the gap: だれ＿来ましたか。 (*Who came?*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "だれ (who) is a question word, and here it is the subject.",
+        "This is one of the firm rules: a question word as the subject never takes は."
+      ],
+      "options": [
+        { "id": "a", "label": "が *ga*", "correct": true, "feedback": "Yes: a question word as the subject takes が: だれが来ましたか." },
+        { "id": "b", "label": "は *wa*", "correct": false, "feedback": "Not yet: は marks something already known, and \"who\" is exactly what you don't know. Use が." },
+        { "id": "c", "label": "を *o*", "correct": false, "feedback": "Not yet: を marks the object. \"Who\" is the one who came: the subject." },
+        { "id": "d", "label": "も *mo*", "correct": false, "feedback": "Not yet: も means \"too\"; だれも with a negative means \"nobody\"." }
+      ],
+      "solution": "**だれが来ましたか。** *Dare ga kimashita ka.* Question words as subjects (だれ, 何, どれ, どこ) always take が, and so does the answer: 中山さんが来ました."
+    },
+    {
+      "id": "ja-waga-suki",
+      "type": "choice",
+      "prompt": "Which sentence means **I like cats**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The person who likes is the topic.",
+        "With 好き, the thing liked takes が."
+      ],
+      "options": [
+        { "id": "a", "label": "わたしはねこが好きです。 *Watashi wa neko ga suki desu.*", "correct": true, "feedback": "Yes: the person is the topic (は), and the thing liked takes が." },
+        { "id": "b", "label": "わたしがねこは好きです。 *Watashi ga neko wa suki desu.*", "correct": false, "feedback": "Not yet: the particles are swapped. This sounds like \"cats, it's me who likes them\"." },
+        { "id": "c", "label": "わたしはねこに好きです。 *Watashi wa neko ni suki desu.*", "correct": false, "feedback": "Not yet: に is not used with 好き. The thing liked takes が." }
+      ],
+      "solution": "**わたしはねこが好きです。** 好き is a な-adjective, so the Japanese is closer to \"as for me, cats are liked\". The same pattern works for きらい, 上手, 下手, わかる, できる and ほしい."
+    },
+    {
+      "id": "ja-waga-usagi",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Complete the sentence to say **Rabbits have long ears**: うさぎは＿＿＿＿＿ (耳 みみ *mimi* = ear, 長い ながい *nagai* = long). Type the rest of the sentence, or the whole sentence, in kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "うさぎ is already the topic, with は.",
+        "What is long, the ears, takes が: X は Y が + description."
+      ],
+      "answers": [
+        "耳が長いです",
+        "みみがながいです",
+        "耳がながいです",
+        "みみが長いです",
+        "うさぎは耳が長いです",
+        "うさぎはみみがながいです",
+        "うさぎは耳がながいです",
+        "うさぎはみみが長いです",
+        "mimi ga nagai desu",
+        "usagi wa mimi ga nagai desu"
+      ],
+      "feedback": [
+        { "match": "耳は長いです", "message": "Almost: that is possible, but it adds a contrast (\"the ears, at least, are long\"). For a plain description, the part that is long takes が." },
+        { "match": "みみはながいです", "message": "Almost: that is possible, but it adds a contrast (\"the ears, at least, are long\"). For a plain description, the part that is long takes が." },
+        { "match": "耳はながいです", "message": "Almost: that is possible, but it adds a contrast (\"the ears, at least, are long\"). For a plain description, the part that is long takes が." },
+        { "match": "みみは長いです", "message": "Almost: that is possible, but it adds a contrast (\"the ears, at least, are long\"). For a plain description, the part that is long takes が." },
+        { "match": "mimi wa nagai desu", "message": "Almost: that is possible, but it adds a contrast. For a plain description, the part that is long takes *ga*." },
+        { "match": "耳を長いです", "message": "Not yet: を marks the object of a verb, and 長い is an adjective. Use が." },
+        { "match": "みみをながいです", "message": "Not yet: を marks the object of a verb, and 長い is an adjective. Use が." },
+        { "match": "耳をながいです", "message": "Not yet: を marks the object of a verb, and 長い is an adjective. Use が." },
+        { "match": "みみを長いです", "message": "Not yet: を marks the object of a verb, and 長い is an adjective. Use が." }
+      ],
+      "solution": "**うさぎは耳が長いです。** *Usagi wa mimi ga nagai desu.* は sets the topic (rabbits) and が marks what, about the topic, is long (the ears). English says \"have\"; Japanese describes a part of the topic: 日本は山が多いです, きょうは天気がいいです."
+    },
+    {
+      "id": "ja-waga-wakarimasu",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say **I understand a little Japanese** (わかる *wakaru* = to understand, 少し すこし *sukoshi* = a little). Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With わかる, the thing understood takes が, not を.",
+        "日本語 + particle + 少し + polite form of わかる."
+      ],
+      "answers": [
+        "日本語が少しわかります",
+        "にほんごがすこしわかります",
+        "日本語がすこしわかります",
+        "にほんごが少しわかります",
+        "少し日本語がわかります",
+        "すこしにほんごがわかります",
+        "少しにほんごがわかります",
+        "すこし日本語がわかります",
+        "わたしは日本語が少しわかります",
+        "わたしはにほんごがすこしわかります",
+        "わたしは日本語がすこしわかります",
+        "わたしはにほんごが少しわかります",
+        "私は日本語が少しわかります",
+        "私は日本語がすこしわかります",
+        "私はにほんごが少しわかります",
+        "私はにほんごがすこしわかります",
+        "nihongo ga sukoshi wakarimasu",
+        "sukoshi nihongo ga wakarimasu",
+        "watashi wa nihongo ga sukoshi wakarimasu"
+      ],
+      "feedback": [
+        { "match": "日本語を少しわかります", "message": "Almost: with わかる the thing understood takes が: 日本語が少しわかります." },
+        { "match": "にほんごをすこしわかります", "message": "Almost: with わかる the thing understood takes が: 日本語が少しわかります." },
+        { "match": "日本語をすこしわかります", "message": "Almost: with わかる the thing understood takes が: 日本語が少しわかります." },
+        { "match": "にほんごを少しわかります", "message": "Almost: with わかる the thing understood takes が: 日本語が少しわかります." },
+        { "match": "nihongo o sukoshi wakarimasu", "message": "Almost: with *wakaru* the thing understood takes *ga*: *nihongo ga sukoshi wakarimasu*." },
+        { "match": "nihongo wo sukoshi wakarimasu", "message": "Almost: with *wakaru* the thing understood takes *ga*: *nihongo ga sukoshi wakarimasu*." },
+        { "match": "日本語は少しわかります", "message": "Possible, with a contrast (\"Japanese, I understand a little; other languages, no\"). As a plain statement, use が." },
+        { "match": "にほんごはすこしわかります", "message": "Possible, with a contrast (\"Japanese, I understand a little; other languages, no\"). As a plain statement, use が." },
+        { "match": "日本語はすこしわかります", "message": "Possible, with a contrast (\"Japanese, I understand a little; other languages, no\"). As a plain statement, use が." },
+        { "match": "にほんごは少しわかります", "message": "Possible, with a contrast (\"Japanese, I understand a little; other languages, no\"). As a plain statement, use が." }
+      ],
+      "solution": "**日本語が少しわかります。** *Nihongo ga sukoshi wakarimasu.* わかる means \"to be understandable\", so the language takes が. You can add わたしは as the topic, but it is usually left out."
+    },
+    {
+      "id": "ja-waga-contrast",
+      "type": "choice",
+      "prompt": "Which sentence means **I eat meat, but I don't eat fish**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Two things are being contrasted.",
+        "Contrast is marked with は, which then replaces を."
+      ],
+      "options": [
+        { "id": "a", "label": "肉は食べますが、魚は食べません。 *Niku wa tabemasu ga, sakana wa tabemasen.*", "correct": true, "feedback": "Yes: は on each noun sets them against each other." },
+        { "id": "b", "label": "肉が食べますが、魚が食べません。 *Niku ga tabemasu ga, sakana ga tabemasen.*", "correct": false, "feedback": "Not yet: with が, the meat and the fish would be the ones doing the eating!" },
+        { "id": "c", "label": "肉を食べますが、魚を食べません。 *Niku o tabemasu ga, sakana o tabemasen.*", "correct": false, "feedback": "Almost: understandable, but Japanese marks a contrast like this with は, and with を it sounds unnatural." }
+      ],
+      "solution": "**肉は食べますが、魚は食べません。** は can mark a contrast, and then it replaces を (or が). In negative sentences は is common for the same reason: \"not this\" suggests that something else is the case."
+    },
+    {
+      "id": "ja-waga-noticed",
+      "type": "choice",
+      "prompt": "You look out of the window and see that it has started to rain. What do you say?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You are reporting something new that you have just noticed.",
+        "New information, seen as it happens, takes が."
+      ],
+      "options": [
+        { "id": "a", "label": "あ、雨がふっています！ *A, ame ga futte imasu!*", "correct": true, "feedback": "Yes: が for something you have just noticed." },
+        { "id": "b", "label": "あ、雨はふっています！ *A, ame wa futte imasu!*", "correct": false, "feedback": "Almost: with は, the rain becomes the topic, as if you were answering \"and what about the rain?\". For a sudden discovery, が." }
+      ],
+      "solution": "**あ、雨がふっています！** When you describe a scene as you see it, or report news, the subject takes が. は would make the rain a topic already under discussion."
+    },
+    {
+      "id": "ja-waga-dore-ga",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Fill in the particle: どれ＿ルーカスさんのかさですか。 (*Which one is your umbrella, Lucas?*) Type kana or romaji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "どれ (which one) is a question word.",
+        "Question words as subjects take the same particle as だれ in だれ＿来ましたか."
+      ],
+      "answers": [
+        "が",
+        "ga"
+      ],
+      "feedback": [
+        { "match": "は", "message": "Not yet: a question word never takes は. Use が: どれがルーカスさんのかさですか." },
+        { "match": "wa", "message": "Not yet: a question word never takes *wa*. Use *ga*: *dore ga Rūkasu-san no kasa desu ka*." }
+      ],
+      "solution": "**が**: どれがルーカスさんのかさですか。 And the answer takes が too: あれがわたしのです (that one is mine)."
+    },
+    {
+      "id": "ja-waga-mo",
+      "type": "choice",
+      "prompt": "Ms Nakayama is a student. Say that **Mr Ogawa is a student too**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"Too\" is も.",
+        "も replaces は and が; it never follows them."
+      ],
+      "options": [
+        { "id": "a", "label": "小川さんも学生です。 *Ogawa-san mo gakusei desu.*", "correct": true, "feedback": "Yes: も takes the place of は." },
+        { "id": "b", "label": "小川さんはも学生です。 *Ogawa-san wa mo gakusei desu.*", "correct": false, "feedback": "Not yet: も replaces は; it does not follow it." },
+        { "id": "c", "label": "小川さんがも学生です。 *Ogawa-san ga mo gakusei desu.*", "correct": false, "feedback": "Not yet: も replaces が too." }
+      ],
+      "solution": "**小川さんも学生です。** も replaces は, が and を. With other particles it comes after them: 中国にも行きました (I went to China too)."
+    },
+    {
+      "id": "ja-waga-clause",
+      "type": "choice",
+      "prompt": "Which sentence means **The cake Yamamoto made is delicious**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "山本さん＿作った describes the cake: it is a little sentence inside the big one.",
+        "The subject inside such a clause takes が; は belongs to the main sentence."
+      ],
+      "options": [
+        { "id": "a", "label": "山本さんが作ったケーキはおいしいです。 *Yamamoto-san ga tsukutta kēki wa oishii desu.*", "correct": true, "feedback": "Yes: が inside the clause, は for the topic of the whole sentence." },
+        { "id": "b", "label": "山本さんは作ったケーキはおいしいです。 *Yamamoto-san wa tsukutta kēki wa oishii desu.*", "correct": false, "feedback": "Not yet: は can't mark the subject inside a clause that describes a noun." },
+        { "id": "c", "label": "山本さんが作ったケーキがおいしいです。 *Yamamoto-san ga tsukutta kēki ga oishii desu.*", "correct": false, "feedback": "Almost: grammatical, but it means \"it's the cake Yamamoto made that is delicious (not the others)\"." }
+      ],
+      "solution": "**山本さんが作ったケーキはおいしいです。** The clause 山本さんが作った (that Yamamoto made) describes ケーキ, and its subject takes が. The cake is then the topic of the whole sentence, with は."
+    },
+    {
+      "id": "ja-waga-tenki",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say **The weather is good today**, with きょう as the topic (天気 てんき *tenki* = weather). Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Today is the topic: きょうは.",
+        "The weather is what is good: 天気が + いいです."
+      ],
+      "answers": [
+        "きょうは天気がいいです",
+        "きょうはてんきがいいです",
+        "今日は天気がいいです",
+        "今日はてんきがいいです",
+        "きょうはいい天気です",
+        "きょうはいいてんきです",
+        "今日はいい天気です",
+        "今日はいいてんきです",
+        "kyō wa tenki ga ii desu",
+        "kyô wa tenki ga ii desu",
+        "kyoo wa tenki ga ii desu",
+        "kyou wa tenki ga ii desu",
+        "kyō wa ii tenki desu",
+        "kyô wa ii tenki desu",
+        "kyoo wa ii tenki desu",
+        "kyou wa ii tenki desu"
+      ],
+      "feedback": [
+        { "match": "きょうは天気はいいです", "message": "Almost: は is already taken by the topic, きょう. What is good, the weather, takes が." },
+        { "match": "きょうはてんきはいいです", "message": "Almost: は is already taken by the topic, きょう. What is good, the weather, takes が." },
+        { "match": "kyō wa tenki wa ii desu", "message": "Almost: *wa* is already taken by the topic, *kyō*. What is good, the weather, takes *ga*." },
+        { "match": "kyô wa tenki wa ii desu", "message": "Almost: *wa* is already taken by the topic, *kyō*. What is good, the weather, takes *ga*." },
+        { "match": "kyoo wa tenki wa ii desu", "message": "Almost: *wa* is already taken by the topic, *kyō*. What is good, the weather, takes *ga*." },
+        { "match": "kyou wa tenki wa ii desu", "message": "Almost: *wa* is already taken by the topic, *kyō*. What is good, the weather, takes *ga*." },
+        { "match": "きょうが天気がいいです", "message": "Almost: きょう is the topic here, \"as for today\": きょうは天気がいいです." },
+        { "match": "きょうがてんきがいいです", "message": "Almost: きょう is the topic here, \"as for today\": きょうは天気がいいです." }
+      ],
+      "solution": "**きょうは天気がいいです。** *Kyō wa tenki ga ii desu.* The X は Y が pattern again: today is the topic, and the weather is what is good. きょうはいい天気です (today is a fine day) is just as natural."
+    },
+    {
+      "id": "ja-waga-jozu",
+      "type": "choice",
+      "prompt": "How is 上手 (*skilful, good at*) read?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is one of the words with a special reading.",
+        "Its opposite, 下手, is read へた."
+      ],
+      "options": [
+        { "id": "a", "label": "じょうず *jōzu*", "correct": true, "feedback": "Yes: 上手 is じょうず." },
+        { "id": "b", "label": "うえて *uete*", "correct": false, "feedback": "Not yet: those are the readings of 上 and 手 alone, but this word is read as a whole: じょうず." },
+        { "id": "c", "label": "へた *heta*", "correct": false, "feedback": "Not yet: へた is 下手, the opposite: \"bad at\"." }
+      ],
+      "solution": "**じょうず** *jōzu*. 上手 and 下手 (へた) are learned as whole words. Both are な-adjectives, and the skill takes が: 小川さんはりょうりが上手です."
+    },
+    {
+      "id": "ja-waga-gaikoku",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What does 外国 (がいこく, *gaikoku*) mean? Answer in English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "外 is \"outside\", and 国 is \"country\".",
+        "Put them together: the country outside."
+      ],
+      "answers": [
+        "foreign country",
+        "a foreign country",
+        "foreign countries",
+        "abroad",
+        "overseas",
+        "a foreign land",
+        "foreign land"
+      ],
+      "feedback": [
+        { "match": "foreigner", "message": "Almost: a foreigner is 外国人 (がいこくじん), with 人 (person). 外国 is the country." },
+        { "match": "China", "message": "Not yet: China is 中国, the \"middle country\". 外国 is any foreign country." }
+      ],
+      "solution": "**A foreign country**, or \"abroad\": 外 (outside) + 国 (country). Add 人 (person) and you get 外国人, a foreigner; add 語 (language) and you get 外国語, a foreign language."
+    },
+    {
+      "id": "ja-waga-emphasis",
+      "type": "choice",
+      "prompt": "Which pair are **both correct Japanese**, differing only in emphasis?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "One pair breaks the rule about question words.",
+        "In one pair, the difference is \"about me: I'm Emma\" versus \"I'm the one who is Emma\"."
+      ],
+      "options": [
+        { "id": "a", "label": "わたしはエマです。 / わたしがエマです。", "correct": true, "feedback": "Yes: both are correct. The first introduces you; the second answers \"which of you is Emma?\"." },
+        { "id": "b", "label": "だれが来ましたか。 / だれは来ましたか。", "correct": false, "feedback": "Not yet: a question word never takes は, so the second is wrong." },
+        { "id": "c", "label": "ねこが好きです。 / ねこに好きです。", "correct": false, "feedback": "Not yet: 好き does not take に, so the second is wrong." }
+      ],
+      "solution": "**わたしはエマです / わたしがエマです.** Both are good Japanese: は makes \"I\" the topic (\"about me: I'm Emma\"), が puts the weight on \"I\" (\"I am the one who is Emma\"). Many は/が choices are like this: not right or wrong, but a matter of what you want to stress."
+    }
+  ]
+}

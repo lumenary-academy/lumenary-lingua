@@ -1,0 +1,395 @@
+{
+  "lesson": "giving-and-receiving",
+  "exercises": [
+    {
+      "id": "ja-give-kureta",
+      "type": "choice",
+      "prompt": "Choose the verb: 友だちが誕生日 (たんじょうび) のプレゼントを（　）。 (My friend gave me a birthday present.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The present comes towards the speaker.",
+        "Giving to me is not あげる."
+      ],
+      "options": [
+        { "id": "a", "label": "くれました", "correct": true, "feedback": "Yes: the present came to me, so くれる." },
+        { "id": "b", "label": "あげました", "correct": false, "feedback": "Not yet: あげる is giving away from the speaker. When something comes to you, use くれる." },
+        { "id": "c", "label": "もらいました", "correct": false, "feedback": "Not yet: with もらう the receiver is the subject: 私は友だちにプレゼントをもらいました. Here the friend is the subject." }
+      ],
+      "solution": "**くれました.** くれる is for giving towards the speaker (or the speaker's family). The giver is the subject, and 私に is usually left out because くれる already says where the gift went."
+    },
+    {
+      "id": "ja-give-ageta",
+      "type": "choice",
+      "prompt": "Choose the verb: 私はリンさんに花 (はな) を（　）。 (I gave Lin some flowers.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The flowers move away from the speaker.",
+        "くれる only brings things towards me."
+      ],
+      "options": [
+        { "id": "a", "label": "あげました", "correct": true, "feedback": "Yes: the gift goes from me to Lin, so あげる." },
+        { "id": "b", "label": "くれました", "correct": false, "feedback": "Not yet: くれる is for gifts coming to me. I am the giver here." },
+        { "id": "c", "label": "いただきました", "correct": false, "feedback": "Not yet: いただく is the humble \"receive\". Here I am giving." }
+      ],
+      "solution": "**あげました.** あげる is for giving away from the speaker, and also between two other people: リンさんはケンさんに花をあげました."
+    },
+    {
+      "id": "ja-give-morau-meaning",
+      "type": "choice",
+      "prompt": "What does this mean? 私はリンさんにペンをもらいました。",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "With もらう, the subject is the receiver.",
+        "に marks the person the pen came from."
+      ],
+      "options": [
+        { "id": "a", "label": "I got a pen from Lin.", "correct": true, "feedback": "Yes: I am the receiver, and に marks the giver." },
+        { "id": "b", "label": "I gave Lin a pen.", "correct": false, "feedback": "Not yet: that would be 私はリンさんにペンをあげました." },
+        { "id": "c", "label": "Lin got a pen from me.", "correct": false, "feedback": "Not yet: with もらう, the subject (私は) is the one who receives." },
+        { "id": "d", "label": "I lent Lin a pen.", "correct": false, "feedback": "Not yet: lending is 貸す (かす)." }
+      ],
+      "solution": "**I got a pen from Lin.** With もらう, the receiver is the subject and the giver takes に (or から). It tells the same event as リンさんがペンをくれました, from the receiver's side."
+    },
+    {
+      "id": "ja-give-morau-type",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say: **I got chocolate from Ken.** (チョコレート; Ken is ケンさん.) Type kana or kanji, polite or plain.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Use もらう, with ケンさん marked by に or から.",
+        "私は can be left out."
+      ],
+      "answers": [
+        "ケンさんにチョコレートをもらいました",
+        "ケンさんからチョコレートをもらいました",
+        "私はケンさんにチョコレートをもらいました",
+        "わたしはケンさんにチョコレートをもらいました",
+        "私はケンさんからチョコレートをもらいました",
+        "わたしはケンさんからチョコレートをもらいました",
+        "ケンさんにチョコレートをもらった",
+        "ケンさんからチョコレートをもらった",
+        "私はケンさんにチョコレートをもらった",
+        "わたしはケンさんにチョコレートをもらった",
+        "私はケンさんからチョコレートをもらった",
+        "わたしはケンさんからチョコレートをもらった",
+        "ケンさんがチョコレートをくれました",
+        "ケンさんがチョコレートをくれた"
+      ],
+      "feedback": [
+        { "match": "ケンさんにチョコレートをくれました", "message": "Almost: with くれる, the giver is the subject: ケンさんがチョコレートをくれました. Or use もらう: ケンさんにチョコレートをもらいました." },
+        { "match": "ケンさんにチョコレートをあげました", "message": "Not yet: that says you gave Ken chocolate. For receiving, use もらう: ケンさんにチョコレートをもらいました." }
+      ],
+      "solution": "**ケンさんにチョコレートをもらいました** (or ケンさんから…). The receiver is the subject of もらう, and the giver takes に or から. The same event told from Ken's side is ケンさんがチョコレートをくれました."
+    },
+    {
+      "id": "ja-give-sister",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Complete: 田中さんが妹 (いもうと) にケーキを＿＿＿。 (Mr Tanaka gave my younger sister a cake.) Type the verb in kana, polite or plain.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Your sister belongs to your side.",
+        "An outsider giving to your family uses the verb of giving towards you."
+      ],
+      "answers": [
+        "くれました",
+        "くれた"
+      ],
+      "feedback": [
+        { "match": "あげました", "message": "Not yet: your sister is on your side (内, うち), and the cake came to her from outside, so the verb is くれる." },
+        { "match": "あげた", "message": "Not yet: your sister is on your side (内, うち), and the cake came to her from outside, so the verb is くれる." },
+        { "match": "もらいました", "message": "Almost: with もらう the receiver would be the subject: 妹は田中さんにケーキをもらいました." }
+      ],
+      "solution": "**くれました.** くれる covers gifts to the speaker's side, especially the family, when the giver is an outsider. 田中さんが妹にケーキをくれました."
+    },
+    {
+      "id": "ja-give-kudasaru",
+      "type": "choice",
+      "prompt": "Your teacher gave you a dictionary. Which sentence is right? 先生が辞書 (じしょ) を（　）。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The teacher is the giver and the subject, and the gift comes to you.",
+        "You need the respectful form of くれる, in its ます form."
+      ],
+      "options": [
+        { "id": "a", "label": "くださいました", "correct": true, "feedback": "Yes: くださる is the respectful くれる, and its ます form is くださいます." },
+        { "id": "b", "label": "くださりました", "correct": false, "feedback": "Almost: the ます form of くださる is irregular: くださいます, くださいました." },
+        { "id": "c", "label": "さしあげました", "correct": false, "feedback": "Not yet: さしあげる is the humble あげる, for giving up to someone else." },
+        { "id": "d", "label": "いただきました", "correct": false, "feedback": "Almost: いただく is right for receiving, but then you are the subject and the teacher takes に: 先生に辞書をいただきました." }
+      ],
+      "solution": "**くださいました.** くださる raises the giver. With the receiver as the subject, the humble いただく says the same thing: 先生に辞書をいただきました."
+    },
+    {
+      "id": "ja-give-itadaku",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say humbly: 先生に辞書 (じしょ) を＿＿＿。 (I received a dictionary from my teacher.) Type the verb in kana, in the polite past.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The humble partner of もらう.",
+        "It is the verb you say before a meal."
+      ],
+      "answers": [
+        "いただきました",
+        "頂きました"
+      ],
+      "feedback": [
+        { "match": "もらいました", "message": "Almost: grammatical, but for a teacher the humble いただきました is the better choice." },
+        { "match": "くださいました", "message": "Almost: with くださる the teacher is the subject (先生が). With 先生に, you are the receiver: いただきました." },
+        { "match": "いただきます", "message": "Almost: the gift has already been given, so use the past: いただきました." }
+      ],
+      "solution": "**いただきました.** いただく is the humble もらう: you lower yourself before the giver. It is also the いただく of いただきます, said before a meal."
+    },
+    {
+      "id": "ja-give-water",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "毎朝、花に水を（　）。 (I water the flowers every morning.) Which verbs can fill the gap in everyday Japanese? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Giving to plants and animals has a verb of its own.",
+        "The lesson describes a change in usage."
+      ],
+      "options": [
+        { "id": "a", "label": "やります", "correct": true, "feedback": "Yes: やる is the traditional verb for giving to plants and animals." },
+        { "id": "b", "label": "あげます", "correct": true, "feedback": "Yes: many people now say 水をあげる, which sounds gentler to them." },
+        { "id": "c", "label": "くれます", "correct": false, "feedback": "Not yet: くれる brings things to the speaker, not to the flowers." },
+        { "id": "d", "label": "さしあげます", "correct": false, "feedback": "Not yet: さしあげる raises the receiver, which is far too respectful for a flower." }
+      ],
+      "solution": "**やります and あげます.** やる is the traditional word for plants and animals (花に水をやる, 犬にえさをやる). Many speakers now prefer あげる here, and others feel やる is the right word; both are everyday Japanese."
+    },
+    {
+      "id": "ja-give-thanks",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "A friend helped you move house. Thank them casually: **Thank you for helping me.** Use 手伝う (てつだう). Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The favour came to you, so use 〜てくれる.",
+        "Its te-form + ありがとう: 〜てくれて、ありがとう."
+      ],
+      "answers": [
+        "手伝ってくれて、ありがとう",
+        "手伝ってくれてありがとう",
+        "手伝ってくれて,ありがとう",
+        "手伝ってくれて, ありがとう",
+        "てつだってくれて、ありがとう",
+        "てつだってくれてありがとう",
+        "てつだってくれて,ありがとう",
+        "てつだってくれて, ありがとう",
+        "手伝ってくれて、本当にありがとう",
+        "手伝ってくれて本当にありがとう",
+        "手伝ってくれて,本当にありがとう",
+        "手伝ってくれて, 本当にありがとう",
+        "てつだってくれて、ほんとうにありがとう",
+        "てつだってくれてほんとうにありがとう",
+        "てつだってくれて,ほんとうにありがとう",
+        "てつだってくれて, ほんとうにありがとう",
+        "手伝ってくれて、ほんとうにありがとう",
+        "手伝ってくれてほんとうにありがとう",
+        "手伝ってくれて,ほんとうにありがとう",
+        "手伝ってくれて, ほんとうにありがとう",
+        "てつだってくれて、本当にありがとう",
+        "てつだってくれて本当にありがとう",
+        "てつだってくれて,本当にありがとう",
+        "てつだってくれて, 本当にありがとう",
+        "手伝ってくれて、どうもありがとう",
+        "手伝ってくれてどうもありがとう",
+        "手伝ってくれて,どうもありがとう",
+        "手伝ってくれて, どうもありがとう",
+        "てつだってくれて、どうもありがとう",
+        "てつだってくれてどうもありがとう",
+        "てつだってくれて,どうもありがとう",
+        "てつだってくれて, どうもありがとう",
+        "手伝ってくれて、ありがとうございます",
+        "手伝ってくれてありがとうございます",
+        "手伝ってくれて,ありがとうございます",
+        "手伝ってくれて, ありがとうございます",
+        "てつだってくれて、ありがとうございます",
+        "てつだってくれてありがとうございます",
+        "てつだってくれて,ありがとうございます",
+        "てつだってくれて, ありがとうございます",
+        "手伝ってくれて、ありがとうございました",
+        "手伝ってくれてありがとうございました",
+        "手伝ってくれて,ありがとうございました",
+        "手伝ってくれて, ありがとうございました",
+        "てつだってくれて、ありがとうございました",
+        "てつだってくれてありがとうございました",
+        "てつだってくれて,ありがとうございました",
+        "てつだってくれて, ありがとうございました"
+      ],
+      "feedback": [
+        { "match": "手伝ってあげて、ありがとう", "message": "Not yet: 〜てあげる is for favours you do. The favour came to you: 手伝ってくれて、ありがとう." },
+        { "match": "手伝ってあげてありがとう", "message": "Not yet: 〜てあげる is for favours you do. The favour came to you: 手伝ってくれて、ありがとう." },
+        { "match": "手伝ってあげて,ありがとう", "message": "Not yet: 〜てあげる is for favours you do. The favour came to you: 手伝ってくれて、ありがとう." },
+        { "match": "手伝ってあげて, ありがとう", "message": "Not yet: 〜てあげる is for favours you do. The favour came to you: 手伝ってくれて、ありがとう." },
+        { "match": "てつだってあげて、ありがとう", "message": "Not yet: 〜てあげる is for favours you do. The favour came to you: 手伝ってくれて、ありがとう." },
+        { "match": "てつだってあげてありがとう", "message": "Not yet: 〜てあげる is for favours you do. The favour came to you: 手伝ってくれて、ありがとう." },
+        { "match": "てつだってあげて,ありがとう", "message": "Not yet: 〜てあげる is for favours you do. The favour came to you: 手伝ってくれて、ありがとう." },
+        { "match": "てつだってあげて, ありがとう", "message": "Not yet: 〜てあげる is for favours you do. The favour came to you: 手伝ってくれて、ありがとう." },
+        { "match": "手伝って、ありがとう", "message": "Almost: add くれて to show that the favour was for you: 手伝ってくれて、ありがとう." },
+        { "match": "手伝ってありがとう", "message": "Almost: add くれて to show that the favour was for you: 手伝ってくれて、ありがとう." },
+        { "match": "手伝って,ありがとう", "message": "Almost: add くれて to show that the favour was for you: 手伝ってくれて、ありがとう." },
+        { "match": "手伝って, ありがとう", "message": "Almost: add くれて to show that the favour was for you: 手伝ってくれて、ありがとう." },
+        { "match": "てつだって、ありがとう", "message": "Almost: add くれて to show that the favour was for you: 手伝ってくれて、ありがとう." },
+        { "match": "てつだってありがとう", "message": "Almost: add くれて to show that the favour was for you: 手伝ってくれて、ありがとう." },
+        { "match": "てつだって,ありがとう", "message": "Almost: add くれて to show that the favour was for you: 手伝ってくれて、ありがとう." },
+        { "match": "てつだって, ありがとう", "message": "Almost: add くれて to show that the favour was for you: 手伝ってくれて、ありがとう." }
+      ],
+      "solution": "**手伝ってくれて、ありがとう。** Thanks for a favour use the te-form of くれる + ありがとう. To someone senior: 手伝っていただいて、ありがとうございました, or 手伝ってくださって、ありがとうございました."
+    },
+    {
+      "id": "ja-give-temorau",
+      "type": "choice",
+      "prompt": "What does this mean? 兄 (あに) に車を直して (なおして) もらいました。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "〜てもらう: the subject (left out here) receives the favour.",
+        "The person who does the favour takes に."
+      ],
+      "options": [
+        { "id": "a", "label": "I had my older brother fix the car (he fixed it for me).", "correct": true, "feedback": "Yes: I received the favour of my brother fixing the car." },
+        { "id": "b", "label": "I fixed my older brother's car for him.", "correct": false, "feedback": "Not yet: that would be 兄の車を直してあげました." },
+        { "id": "c", "label": "My older brother gave me a car.", "correct": false, "feedback": "Not yet: 直す means to fix, and もらう after a te-form is a favour, not a gift." },
+        { "id": "d", "label": "My older brother wanted me to fix the car.", "correct": false, "feedback": "Not yet: もらいました says the favour was received, by me." }
+      ],
+      "solution": "**I had my older brother fix the car.** 〜てもらう puts the receiver of the favour first and often suggests that you asked. The same event with くれる: 兄が車を直してくれました, my brother kindly fixed the car."
+    },
+    {
+      "id": "ja-give-offer",
+      "type": "choice",
+      "prompt": "Your manager is carrying two heavy bags. How do you offer to carry one?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "You are offering, not asking.",
+        "〜てあげる can sound patronising to a superior."
+      ],
+      "options": [
+        { "id": "a", "label": "一つ、持ちましょうか。", "correct": true, "feedback": "Yes: 〜ましょうか is a simple, polite offer." },
+        { "id": "b", "label": "一つ、持ってあげましょうか。", "correct": false, "feedback": "Almost: grammatical, but あげる points out that you are doing a favour, which can sound condescending to your manager." },
+        { "id": "c", "label": "一つ、持ってくれませんか。", "correct": false, "feedback": "Not yet: this asks the manager to carry something for you!" },
+        { "id": "d", "label": "一つ、持ってもらえませんか。", "correct": false, "feedback": "Not yet: this also asks the manager to do the carrying." }
+      ],
+      "solution": "**一つ、持ちましょうか。** To offer help, 〜ましょうか is the safe form. 〜てあげる underlines your kindness and, to a superior or an older person, can sound patronising."
+    },
+    {
+      "id": "ja-give-photo",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "At a temple in Nara, ask a stranger very politely: **Could you take a photo for us?** Type the request in kana or kanji (you may start with すみません).",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Take a photo: 写真 (しゃしん) を撮る (とる).",
+        "The very polite request is the te-form + いただけませんか."
+      ],
+      "answers": [
+        "写真を撮っていただけませんか",
+        "しゃしんをとっていただけませんか",
+        "写真をとっていただけませんか",
+        "しゃしんを撮っていただけませんか",
+        "写真を撮ってもらえませんか",
+        "しゃしんをとってもらえませんか",
+        "写真をとってもらえませんか",
+        "しゃしんを撮ってもらえませんか",
+        "写真を撮ってくださいませんか",
+        "しゃしんをとってくださいませんか",
+        "写真をとってくださいませんか",
+        "しゃしんを撮ってくださいませんか",
+        "すみません、写真を撮っていただけませんか",
+        "すみません写真を撮っていただけませんか",
+        "すみません,写真を撮っていただけませんか",
+        "すみません, 写真を撮っていただけませんか",
+        "すみません、しゃしんをとっていただけませんか",
+        "すみませんしゃしんをとっていただけませんか",
+        "すみません,しゃしんをとっていただけませんか",
+        "すみません, しゃしんをとっていただけませんか",
+        "すみません、写真をとっていただけませんか",
+        "すみません写真をとっていただけませんか",
+        "すみません,写真をとっていただけませんか",
+        "すみません, 写真をとっていただけませんか",
+        "すみません、しゃしんを撮っていただけませんか",
+        "すみませんしゃしんを撮っていただけませんか",
+        "すみません,しゃしんを撮っていただけませんか",
+        "すみません, しゃしんを撮っていただけませんか",
+        "すみません、写真を撮ってもらえませんか",
+        "すみません写真を撮ってもらえませんか",
+        "すみません,写真を撮ってもらえませんか",
+        "すみません, 写真を撮ってもらえませんか",
+        "すみません、しゃしんをとってもらえませんか",
+        "すみませんしゃしんをとってもらえませんか",
+        "すみません,しゃしんをとってもらえませんか",
+        "すみません, しゃしんをとってもらえませんか",
+        "すみません、写真をとってもらえませんか",
+        "すみません写真をとってもらえませんか",
+        "すみません,写真をとってもらえませんか",
+        "すみません, 写真をとってもらえませんか",
+        "すみません、しゃしんを撮ってもらえませんか",
+        "すみませんしゃしんを撮ってもらえませんか",
+        "すみません,しゃしんを撮ってもらえませんか",
+        "すみません, しゃしんを撮ってもらえませんか",
+        "すみません、写真を撮ってくださいませんか",
+        "すみません写真を撮ってくださいませんか",
+        "すみません,写真を撮ってくださいませんか",
+        "すみません, 写真を撮ってくださいませんか",
+        "すみません、しゃしんをとってくださいませんか",
+        "すみませんしゃしんをとってくださいませんか",
+        "すみません,しゃしんをとってくださいませんか",
+        "すみません, しゃしんをとってくださいませんか",
+        "すみません、写真をとってくださいませんか",
+        "すみません写真をとってくださいませんか",
+        "すみません,写真をとってくださいませんか",
+        "すみません, 写真をとってくださいませんか",
+        "すみません、しゃしんを撮ってくださいませんか",
+        "すみませんしゃしんを撮ってくださいませんか",
+        "すみません,しゃしんを撮ってくださいませんか",
+        "すみません, しゃしんを撮ってくださいませんか"
+      ],
+      "feedback": [
+        { "match": "写真を撮ってあげませんか", "message": "Not yet: あげる is for favours you do. You are asking for one: 撮っていただけませんか." },
+        { "match": "しゃしんをとってあげませんか", "message": "Not yet: あげる is for favours you do. You are asking for one: 撮っていただけませんか." },
+        { "match": "写真をとってあげませんか", "message": "Not yet: あげる is for favours you do. You are asking for one: 撮っていただけませんか." },
+        { "match": "しゃしんを撮ってあげませんか", "message": "Not yet: あげる is for favours you do. You are asking for one: 撮っていただけませんか." },
+        { "match": "写真を撮ってくれる", "message": "Almost: that is casual, for friends. To a stranger: 撮っていただけませんか." },
+        { "match": "しゃしんをとってくれる", "message": "Almost: that is casual, for friends. To a stranger: 撮っていただけませんか." },
+        { "match": "写真をとってくれる", "message": "Almost: that is casual, for friends. To a stranger: 撮っていただけませんか." },
+        { "match": "しゃしんを撮ってくれる", "message": "Almost: that is casual, for friends. To a stranger: 撮っていただけませんか." },
+        { "match": "写真を撮ってください", "message": "Almost: correct and polite, but a little direct for a stranger. Softer: 撮っていただけませんか, or 撮ってもらえませんか." },
+        { "match": "しゃしんをとってください", "message": "Almost: correct and polite, but a little direct for a stranger. Softer: 撮っていただけませんか, or 撮ってもらえませんか." },
+        { "match": "写真をとってください", "message": "Almost: correct and polite, but a little direct for a stranger. Softer: 撮っていただけませんか, or 撮ってもらえませんか." },
+        { "match": "しゃしんを撮ってください", "message": "Almost: correct and polite, but a little direct for a stranger. Softer: 撮っていただけませんか, or 撮ってもらえませんか." }
+      ],
+      "solution": "**写真を撮っていただけませんか。** いただけませんか, the negative potential of いただく, asks whether the favour is possible rather than telling someone to do it, which makes it very polite. 撮ってもらえませんか is a little less formal and also fine with a stranger."
+    },
+    {
+      "id": "ja-give-okaeshi",
+      "type": "choice",
+      "prompt": "When your baby was born, a colleague gave you a gift. A month later you give the colleague something in return. What is that gift called?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "返す (かえす) means to give back.",
+        "It is the noun from that verb, with the polite お."
+      ],
+      "options": [
+        { "id": "a", "label": "お返し (おかえし)", "correct": true, "feedback": "Yes: a gift given back in return." },
+        { "id": "b", "label": "おみやげ", "correct": false, "feedback": "Not yet: おみやげ is a gift you bring back from a trip." },
+        { "id": "c", "label": "いただきます", "correct": false, "feedback": "Not yet: いただきます is what you say before eating." },
+        { "id": "d", "label": "わざわざ", "correct": false, "feedback": "Not yet: わざわざ means \"going out of your way\", as in わざわざありがとうございます." }
+      ],
+      "solution": "**お返し.** A gift in Japan often calls for a return gift. For birth and wedding gifts, the return gift is traditionally worth about half of what was received; on White Day (14 March), return gifts answer the chocolates of Valentine's Day."
+    }
+  ]
+}

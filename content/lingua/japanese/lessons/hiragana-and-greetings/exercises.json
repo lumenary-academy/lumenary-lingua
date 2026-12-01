@@ -1,0 +1,271 @@
+{
+  "lesson": "hiragana-and-greetings",
+  "exercises": [
+    {
+      "id": "ja-hira-ka",
+      "type": "choice",
+      "prompt": "Which hiragana is *ka*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is the first kana of the K row.",
+        "It looks like a *k* with an extra small stroke on the right."
+      ],
+      "options": [
+        { "id": "a", "label": "か", "correct": true, "feedback": "Yes: か is *ka*, the first kana of the K row." },
+        { "id": "b", "label": "き", "correct": false, "feedback": "Not yet: き, with two crossbars, is *ki*." },
+        { "id": "c", "label": "さ", "correct": false, "feedback": "Not yet: さ is *sa*, from the S row." },
+        { "id": "d", "label": "ち", "correct": false, "feedback": "Not yet: ち is *chi*, from the T row; it is the mirror image of さ." }
+      ],
+      "solution": "**か** is *ka*. The K row is か き く け こ, *ka ki ku ke ko*: the vowels in their usual order, a i u e o, each with a *k* before it."
+    },
+    {
+      "id": "ja-hira-beats",
+      "type": "choice",
+      "prompt": "How many beats (morae) does こんにちは *konnichiwa* have?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Count the kana: each one is a beat.",
+        "The final *n*, ん, counts as a beat of its own."
+      ],
+      "options": [
+        { "id": "a", "label": "3", "correct": false, "feedback": "Not yet: Japanese counts beats, one for each kana. Count them: こ・ん・に・ち・は." },
+        { "id": "b", "label": "4", "correct": false, "feedback": "Not yet: remember that ん *n* takes a beat of its own." },
+        { "id": "c", "label": "5", "correct": true, "feedback": "Yes: こ・ん・に・ち・は, *ko-n-ni-chi-wa*, five even beats." },
+        { "id": "d", "label": "6", "correct": false, "feedback": "Not yet: there are five kana, and each is one beat." }
+      ],
+      "solution": "**Five**: こ *ko*, ん *n*, に *ni*, ち *chi*, は *wa*. Each kana is one beat of equal length, and the final *n* ん is a whole beat too, so the word is *ko-n-ni-chi-wa*, not *kon-ni-chi-wa*."
+    },
+    {
+      "id": "ja-hira-shi",
+      "type": "choice",
+      "prompt": "In the Hepburn romaji this course uses, how is し written?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is in the S row, but its consonant changes before *i*.",
+        "Think of the word *sushi*: すし."
+      ],
+      "options": [
+        { "id": "a", "label": "*si*", "correct": false, "feedback": "Not yet: *si* is how the Kunrei system writes it. Hepburn writes it as it sounds to English ears." },
+        { "id": "b", "label": "*shi*", "correct": true, "feedback": "Yes: し is *shi*, as in *sushi* すし." },
+        { "id": "c", "label": "*chi*", "correct": false, "feedback": "Not yet: *chi* is ち, from the T row." },
+        { "id": "d", "label": "*tsu*", "correct": false, "feedback": "Not yet: *tsu* is つ, from the T row." }
+      ],
+      "solution": "**shi.** In the S row, し is *shi*; in the T row, ち is *chi* and つ is *tsu*; in the H row, ふ is *fu*. Hepburn spells these as an English speaker hears them. (Other systems write *si*, *ti*, *tu* and *hu*, which is why you may see them elsewhere.)"
+    },
+    {
+      "id": "ja-hira-neko",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What animal is ねこ? Answer in English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Read it: ね is *ne*, こ is *ko*.",
+        "*Neko* is the animal that says *nyā* in Japanese."
+      ],
+      "answers": [
+        "cat",
+        "a cat",
+        "cats",
+        "the cat",
+        "kitten",
+        "a kitten"
+      ],
+      "feedback": [
+        { "match": "dog", "message": "Not yet: a dog is いぬ *inu*. ねこ *neko* is the other favourite pet." }
+      ],
+      "solution": "**A cat.** ね *ne* + こ *ko* = ねこ *neko*. Japanese nouns have no plural ending and no article, so ねこ can mean a cat, the cat or cats."
+    },
+    {
+      "id": "ja-hira-sushi",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Write *sushi* in hiragana.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Two kana, both from the S row.",
+        "*su* is す, and *shi* is し."
+      ],
+      "answers": [
+        "すし"
+      ],
+      "feedback": [
+        { "match": "すち", "message": "Almost: ち is *chi*. The *shi* of sushi is し, from the S row." },
+        { "match": "sushi", "message": "Right word, but this one asks for hiragana: す *su* + し *shi*." }
+      ],
+      "solution": "**すし**: す *su* + し *shi*. On a Japanese keyboard, typing *s u s h i* (or *s u s i*) gives すし."
+    },
+    {
+      "id": "ja-hira-nu-me",
+      "type": "choice",
+      "prompt": "Which of these is *nu*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The two kana are almost the same shape.",
+        "*Nu* has a small loop at the end of its last stroke."
+      ],
+      "options": [
+        { "id": "a", "label": "ぬ", "correct": true, "feedback": "Yes: ぬ, with the small loop at the end, is *nu*, as in いぬ *inu* (dog)." },
+        { "id": "b", "label": "め", "correct": false, "feedback": "Not yet: め, without the loop, is *me*, as in め *me* (eye)." }
+      ],
+      "solution": "**ぬ** is *nu* and め is *me*: the only difference is the little loop at the end of ぬ. Two more pairs to watch are は *ha* and ほ *ho*, and さ *sa* and ち *chi*."
+    },
+    {
+      "id": "ja-hira-good-morning",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "You arrive at your Japanese class at nine in the morning. Greet your teacher politely. Type kana or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The casual form is おはよう *ohayō*.",
+        "For a teacher, add the polite ending *gozaimasu*."
+      ],
+      "answers": [
+        "おはようございます",
+        "ohayō gozaimasu",
+        "ohayô gozaimasu",
+        "ohayoo gozaimasu",
+        "ohayou gozaimasu"
+      ],
+      "feedback": [
+        { "match": "おはよう", "message": "Almost: おはよう is the casual form, for family and friends. To a teacher, add ございます: おはようございます." },
+        { "match": "ohayō", "message": "Almost: *ohayō* is the casual form, for family and friends. To a teacher, add *gozaimasu*: *ohayō gozaimasu*." },
+        { "match": "ohayô", "message": "Almost: *ohayō* is the casual form, for family and friends. To a teacher, add *gozaimasu*: *ohayō gozaimasu*." },
+        { "match": "ohayoo", "message": "Almost: *ohayō* is the casual form, for family and friends. To a teacher, add *gozaimasu*: *ohayō gozaimasu*." },
+        { "match": "ohayou", "message": "Almost: *ohayō* is the casual form, for family and friends. To a teacher, add *gozaimasu*: *ohayō gozaimasu*." },
+        { "match": "こんにちは", "message": "Not yet: こんにちは is the daytime greeting, but at nine in the morning people say おはようございます." },
+        { "match": "konnichiwa", "message": "Not yet: *konnichiwa* is the daytime greeting, but at nine in the morning people say *ohayō gozaimasu*." }
+      ],
+      "solution": "**おはようございます** *ohayō gozaimasu*. おはよう on its own is for family and friends; ございます makes it polite. Until about ten or eleven in the morning, this is the greeting."
+    },
+    {
+      "id": "ja-hira-evening",
+      "type": "choice",
+      "prompt": "At seven in the evening you meet a neighbour on the stairs. What do you say?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is evening, and you are meeting, not parting.",
+        "The evening greeting ends, like the daytime one, in は said *wa*."
+      ],
+      "options": [
+        { "id": "a", "label": "おはようございます *ohayō gozaimasu*", "correct": false, "feedback": "Not yet: that is the morning greeting." },
+        { "id": "b", "label": "こんばんは *konbanwa*", "correct": true, "feedback": "Yes: こんばんは is \"good evening\"." },
+        { "id": "c", "label": "おやすみなさい *oyasumi nasai*", "correct": false, "feedback": "Not yet: おやすみなさい is \"good night\", said when someone goes to bed or when you part late at night." },
+        { "id": "d", "label": "さようなら *sayōnara*", "correct": false, "feedback": "Not yet: さようなら is a goodbye, and you are just meeting." }
+      ],
+      "solution": "**こんばんは** *konbanwa*, \"good evening\". Its last kana is は, which in this greeting is said *wa*, as in こんにちは. おやすみなさい is for parting at night."
+    },
+    {
+      "id": "ja-hira-excuse-me",
+      "type": "choice",
+      "prompt": "You want to ask a stranger in the street for directions. How do you start?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You are about to trouble someone you do not know.",
+        "The word also means \"sorry\" and \"thank you for the trouble\"."
+      ],
+      "options": [
+        { "id": "a", "label": "すみません *sumimasen*", "correct": true, "feedback": "Yes: すみません, \"excuse me\", is the polite way to stop a stranger." },
+        { "id": "b", "label": "ごめんなさい *gomen nasai*", "correct": false, "feedback": "Not yet: ごめんなさい is an apology, mostly to people you know." },
+        { "id": "c", "label": "はじめまして *hajimemashite*", "correct": false, "feedback": "Not yet: はじめまして is said when you are introduced to someone." },
+        { "id": "d", "label": "ありがとう *arigatō*", "correct": false, "feedback": "Not yet: ありがとう is a casual \"thanks\"; you say thank you after they help." }
+      ],
+      "solution": "**すみません** *sumimasen*. It means \"excuse me\" here, \"sorry\" when you bump into someone, and \"thank you for your trouble\" when someone helps you. After they have helped, you can say すみません again, or ありがとうございました."
+    },
+    {
+      "id": "ja-hira-nice-to-meet",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "You are introduced to someone for the first time. What is the first thing you say? Type kana or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is said only at a first meeting.",
+        "It begins with *haji…*, \"for the first time\"."
+      ],
+      "answers": [
+        "はじめまして",
+        "hajimemashite"
+      ],
+      "feedback": [
+        { "match": "よろしくおねがいします", "message": "Good phrase, but it comes at the end of an introduction. The first thing you say is はじめまして." },
+        { "match": "yoroshiku onegai shimasu", "message": "Good phrase, but it comes at the end of an introduction. The first thing you say is *hajimemashite*." },
+        { "match": "こんにちは", "message": "Not wrong as a greeting, but at a first meeting Japanese has a special phrase: はじめまして." },
+        { "match": "konnichiwa", "message": "Not wrong as a greeting, but at a first meeting Japanese has a special phrase: *hajimemashite*." }
+      ],
+      "solution": "**はじめまして** *hajimemashite*, \"how do you do\", literally \"(meeting you) for the first time\". Then you give your name, and close with よろしくおねがいします *yoroshiku onegai shimasu*."
+    },
+    {
+      "id": "ja-hira-thanks-after",
+      "type": "choice",
+      "prompt": "Your teacher has just spent ten minutes after class helping you. As you leave, which thank-you fits best?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The help is over.",
+        "One form is in the past: it ends in *-mashita*."
+      ],
+      "options": [
+        { "id": "a", "label": "ありがとうございました *arigatō gozaimashita*", "correct": true, "feedback": "Yes: the past form thanks someone for something that is finished." },
+        { "id": "b", "label": "ありがとうございます *arigatō gozaimasu*", "correct": false, "feedback": "Not wrong, and polite, but for help that is over, the past form ございました sounds more natural." },
+        { "id": "c", "label": "ありがとう *arigatō*", "correct": false, "feedback": "Not yet: ありがとう alone is casual, for friends and family, not a teacher." },
+        { "id": "d", "label": "どういたしまして *dō itashimashite*", "correct": false, "feedback": "Not yet: that means \"you're welcome\", the answer to a thank-you." }
+      ],
+      "solution": "**ありがとうございました** *arigatō gozaimashita*. ありがとうございます thanks someone for something that is happening or about to happen; ございました, the past, for a favour or a service that is complete: after a class, a meal, or a shop's help."
+    },
+    {
+      "id": "ja-hira-reply-thanks",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "A colleague thanks you for holding the door: ありがとうございます. Answer modestly: \"you're welcome\" or \"not at all\". Type kana or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The textbook phrase is long: *dō itashimashite*.",
+        "In daily life a modest \"no\" is very common."
+      ],
+      "answers": [
+        "いいえ",
+        "iie",
+        "いいえ、いいえ",
+        "いいえいいえ",
+        "いいえ,いいえ",
+        "いいえ, いいえ",
+        "iie, iie",
+        "iie iie",
+        "どういたしまして",
+        "dō itashimashite",
+        "dô itashimashite",
+        "doo itashimashite",
+        "dou itashimashite"
+      ],
+      "solution": "**いいえ** *iie* (\"no, not at all\") is the most common answer in daily life; **どういたしまして** *dō itashimashite* is the textbook \"you're welcome\", correct and a little more formal."
+    },
+    {
+      "id": "ja-hira-pitch",
+      "type": "choice",
+      "prompt": "In Tokyo speech, あめ *ame* \"rain\" and *ame* \"sweets\" have the same kana. What tells them apart when spoken?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Japanese gives every beat the same length and strength.",
+        "Listen to whether the voice steps down or up."
+      ],
+      "options": [
+        { "id": "a", "label": "The pitch: high-low or low-high", "correct": true, "feedback": "Yes: \"rain\" steps down (**A**-me), \"sweets\" steps up (a-**ME**)." },
+        { "id": "b", "label": "Stress: one syllable is louder", "correct": false, "feedback": "Not yet: Japanese has no stressed syllable; every beat has the same strength." },
+        { "id": "c", "label": "Length: one vowel is longer", "correct": false, "feedback": "Not yet: both are two short beats, *a-me*." },
+        { "id": "d", "label": "Nothing at all: only context tells", "correct": false, "feedback": "Context helps a lot, but there is a difference in the sound: the pitch." }
+      ],
+      "solution": "**The pitch.** Japanese uses high and low pitch where English uses stress. In Tokyo speech, *ame* \"rain\" is high-low and *ame* \"sweets\" low-high. The patterns vary by region, and context almost always makes the meaning clear, so copy the melodies you hear and keep the beats even."
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "lesson": "passive-and-causative",
+  "exercises": [
+    {
+      "id": "ja-pass-kakareru",
+      "type": "choice",
+      "prompt": "What is the passive of 書く?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Godan verbs move their last sound to the あ column.",
+        "Then they add れる."
+      ],
+      "options": [
+        { "id": "a", "label": "書かれる", "correct": true, "feedback": "Yes: く → か, then れる: 書かれる, \"be written\"." },
+        { "id": "b", "label": "書ける", "correct": false, "feedback": "Not yet: 書ける is the potential, \"can write\"." },
+        { "id": "c", "label": "書かせる", "correct": false, "feedback": "Not yet: 書かせる is the causative, \"make or let someone write\"." },
+        { "id": "d", "label": "書きられる", "correct": false, "feedback": "Not yet: there is no such form. Godan verbs use the あ column: 書かれる." }
+      ],
+      "solution": "**書かれる.** Godan passives move the last sound to the あ column and add れる: 読む → 読まれる, 呼ぶ → 呼ばれる, 言う → 言われる (う uses わ). Ichidan verbs take られる: 食べられる."
+    },
+    {
+      "id": "ja-pass-iwareru",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Write the passive of 言う (いう, to say). Type kana or kanji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Godan: the last sound moves to the あ column, then れる.",
+        "A verb ending in う does not use あ but わ."
+      ],
+      "answers": [
+        "言われる",
+        "いわれる"
+      ],
+      "feedback": [
+        { "match": "言あれる", "message": "Almost: verbs ending in う use わ, not あ: 言われる." },
+        { "match": "いあれる", "message": "Almost: verbs ending in う use わ, not あ: 言われる." },
+        { "match": "言えられる", "message": "Not yet: られる is for ichidan verbs, and 言う is godan: 言われる." },
+        { "match": "いえられる", "message": "Not yet: られる is for ichidan verbs, and 言う is godan: 言われる." },
+        { "match": "言われます", "message": "Almost: that is polite. The plain passive is 言われる." },
+        { "match": "いわれます", "message": "Almost: that is polite. The plain passive is 言われる." }
+      ],
+      "solution": "**言われる** (いわれる). Godan verbs ending in う use わ before れる and せる: 言われる, 言わせる; 買う → 買われる, 買わせる. 「〜と言われています」 means \"it is said that…\"."
+    },
+    {
+      "id": "ja-pass-tabesaseru",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Write the causative of 食べる (make or let someone eat). Type kana or kanji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "食べる is ichidan.",
+        "Replace る with させる."
+      ],
+      "answers": [
+        "食べさせる",
+        "たべさせる"
+      ],
+      "feedback": [
+        { "match": "食べられる", "message": "Not yet: 食べられる is the passive (or the potential). The causative is 食べさせる." },
+        { "match": "たべられる", "message": "Not yet: 食べられる is the passive (or the potential). The causative is 食べさせる." },
+        { "match": "食べさせられる", "message": "Almost: that is the causative-passive, \"be made to eat\". The causative alone is 食べさせる." },
+        { "match": "たべさせられる", "message": "Almost: that is the causative-passive, \"be made to eat\". The causative alone is 食べさせる." },
+        { "match": "食べせる", "message": "Almost: ichidan verbs take させる, not せる: 食べさせる." },
+        { "match": "たべせる", "message": "Almost: ichidan verbs take させる, not せる: 食べさせる." }
+      ],
+      "solution": "**食べさせる** (たべさせる). Ichidan verbs replace る with させる; する becomes させる and 来る becomes 来させる (こさせる). 「母は子どもに野菜を食べさせました。」"
+    },
+    {
+      "id": "ja-pass-rain",
+      "type": "choice",
+      "prompt": "What does 帰りに雨に降られました。 mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "降られる is a passive of a verb with no object.",
+        "It says the rain happened to the speaker."
+      ],
+      "options": [
+        { "id": "a", "label": "I got caught in the rain on the way home.", "correct": true, "feedback": "Yes: the indirect passive says the rain happened to me, and that I did not enjoy it." },
+        { "id": "b", "label": "It didn't rain on the way home.", "correct": false, "feedback": "Not yet: 降られました is positive. It did rain, on me." },
+        { "id": "c", "label": "I made it rain on the way home.", "correct": false, "feedback": "Not yet: \"make\" would be the causative, 降らせる." },
+        { "id": "d", "label": "I was able to get home before the rain.", "correct": false, "feedback": "Not yet: for ichidan verbs the potential and the passive look alike, but 降る is godan, and its potential would be 降れる." }
+      ],
+      "solution": "**I got caught in the rain on the way home.** This is the indirect passive: Japanese can make a passive even from 降る, which has no object, to say that an event affected you, usually for the worse."
+    },
+    {
+      "id": "ja-pass-praised",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say: **I was praised by my teacher.** Use ほめる (to praise). Type kana or kanji, polite or plain.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The doer of a passive takes に.",
+        "ほめる is ichidan: its passive is ほめられる."
+      ],
+      "answers": [
+        "先生にほめられました",
+        "せんせいにほめられました",
+        "先生にほめられた",
+        "せんせいにほめられた",
+        "先生に褒められました",
+        "せんせいに褒められました",
+        "先生に褒められた",
+        "せんせいに褒められた",
+        "私は先生にほめられました",
+        "わたしはせんせいにほめられました",
+        "私はせんせいにほめられました",
+        "わたしは先生にほめられました",
+        "私は先生にほめられた",
+        "わたしはせんせいにほめられた",
+        "私はせんせいにほめられた",
+        "わたしは先生にほめられた"
+      ],
+      "feedback": [
+        { "match": "先生がほめられました", "message": "Almost: with が, the teacher would be the one praised. The doer of a passive takes に: 先生にほめられました." },
+        { "match": "せんせいがほめられました", "message": "Almost: with が, the teacher would be the one praised. The doer of a passive takes に: 先生にほめられました." },
+        { "match": "先生にほめました", "message": "Almost: ほめました is active. For \"was praised\", use the passive: ほめられました." },
+        { "match": "せんせいにほめました", "message": "Almost: ほめました is active. For \"was praised\", use the passive: ほめられました." },
+        { "match": "先生にほめさせられました", "message": "Not yet: that is the causative-passive, \"was made to praise\". The passive is ほめられました." },
+        { "match": "せんせいにほめさせられました", "message": "Not yet: that is the causative-passive, \"was made to praise\". The passive is ほめられました." }
+      ],
+      "solution": "**先生にほめられました。** The person things happen to is the subject (here 私は, left out), and the doer takes に. ほめる is ichidan, so its passive is ほめられる."
+    },
+    {
+      "id": "ja-pass-foot",
+      "type": "choice",
+      "prompt": "Which sentence naturally says **Someone stepped on my foot on the train**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It happened to you, so you are the subject.",
+        "Your foot stays the object, with を."
+      ],
+      "options": [
+        { "id": "a", "label": "電車で足を踏まれました。", "correct": true, "feedback": "Yes: you are the (unspoken) subject, and the foot keeps its を." },
+        { "id": "b", "label": "電車で私の足が踏まれました。", "correct": false, "feedback": "Almost: grammatical, but unnatural. Japanese makes the person the subject and keeps the body part as the object: 足を踏まれました." },
+        { "id": "c", "label": "電車で足に踏まれました。", "correct": false, "feedback": "Not yet: this says you were stepped on by a foot! に marks the doer." },
+        { "id": "d", "label": "電車で足を踏ませました。", "correct": false, "feedback": "Not yet: 踏ませました is the causative: you made someone step on it." }
+      ],
+      "solution": "**電車で足を踏まれました。** When something is done to what belongs to you (your foot, your diary, your cake), Japanese keeps you as the subject and the thing as the object: 母に日記を読まれた, 弟にケーキを食べられた."
+    },
+    {
+      "id": "ja-pass-particle",
+      "type": "choice",
+      "prompt": "Choose the particle: 母は子ども（　）野菜 (やさい) を食べさせました。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "食べる already has an object with を: 野菜を.",
+        "A sentence does not like two を."
+      ],
+      "options": [
+        { "id": "a", "label": "に", "correct": true, "feedback": "Yes: with an object already marked by を, the person made to act takes に." },
+        { "id": "b", "label": "を", "correct": false, "feedback": "Not yet: 野菜を already uses を, and two を in one clause sound wrong. Use に for the person." },
+        { "id": "c", "label": "が", "correct": false, "feedback": "Not yet: the subject, the one who makes it happen, is 母は. The person made to eat takes に." }
+      ],
+      "solution": "**に.** In a causative, the person made or let to act takes に when the verb has its own object (子どもに野菜を食べさせる). With a verb that has no object, を (making) or に (letting) are both possible: 子どもを歩かせた, 娘に一人で行かせた."
+    },
+    {
+      "id": "ja-pass-let-me-pay",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "At the end of a meal with a friend, say politely: **Please let me pay.** Use 払う (はらう). Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Let me\" is the causative te-form + ください.",
+        "払う ends in う, so its causative uses わ: 払わせる."
+      ],
+      "answers": [
+        "払わせてください",
+        "はらわせてください",
+        "私に払わせてください",
+        "わたしにはらわせてください",
+        "私にはらわせてください",
+        "わたしに払わせてください",
+        "ここは私に払わせてください",
+        "ここはわたしにはらわせてください",
+        "ここは私にはらわせてください",
+        "ここはわたしに払わせてください",
+        "今日は私に払わせてください",
+        "きょうはわたしにはらわせてください",
+        "今日は私にはらわせてください",
+        "今日はわたしに払わせてください",
+        "今日はわたしにはらわせてください",
+        "きょうは私に払わせてください",
+        "きょうは私にはらわせてください",
+        "きょうはわたしに払わせてください"
+      ],
+      "feedback": [
+        { "match": "払ってください", "message": "Not yet: that asks your friend to pay! \"Let me pay\" uses the causative: 払わせてください." },
+        { "match": "はらってください", "message": "Not yet: that asks your friend to pay! \"Let me pay\" uses the causative: 払わせてください." },
+        { "match": "払あせてください", "message": "Almost: verbs ending in う use わ: 払わせてください." },
+        { "match": "はらあせてください", "message": "Almost: verbs ending in う use わ: 払わせてください." },
+        { "match": "払わさせてください", "message": "Almost: 払う is godan, so its causative is 払わせる, without さ: 払わせてください." },
+        { "match": "はらわさせてください", "message": "Almost: 払う is godan, so its causative is 払わせる, without さ: 払わせてください." }
+      ],
+      "solution": "**払わせてください** (or 私に払わせてください). The causative te-form + ください asks permission to do something: 考えさせてください, 休ませてください."
+    },
+    {
+      "id": "ja-pass-think",
+      "type": "choice",
+      "prompt": "A salesperson shows you an expensive sofa. You say 「少し考えさせてください。」 What have you said?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "考えさせる is the causative of 考える.",
+        "Causative + てください asks to be allowed."
+      ],
+      "options": [
+        { "id": "a", "label": "Let me think about it a little.", "correct": true, "feedback": "Yes: and, as the salesperson may well understand, it can also be a gentle no." },
+        { "id": "b", "label": "Please think about it a little.", "correct": false, "feedback": "Not yet: that would be 少し考えてください. The causative makes it \"let me think\"." },
+        { "id": "c", "label": "I was made to think about it.", "correct": false, "feedback": "Not yet: that would be the causative-passive, 考えさせられました." },
+        { "id": "d", "label": "I can't think about it.", "correct": false, "feedback": "Not yet: \"can't think\" would be the negative potential, 考えられません." }
+      ],
+      "solution": "**Let me think about it a little.** 〜させてください asks to be allowed to do something. 考えさせてください sometimes means exactly that, and is sometimes a polite way of declining."
+    },
+    {
+      "id": "ja-pass-matasareta",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Complete with 待つ (まつ): 駅で一時間も＿＿＿。 (I was kept waiting at the station for a whole hour.) Type the verb in kana or kanji, polite or plain.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "You were made to wait: causative + passive.",
+        "待たせる + られる, or the short godan form 待たされる."
+      ],
+      "answers": [
+        "待たされました",
+        "またされました",
+        "待たされた",
+        "またされた",
+        "待たせられました",
+        "またせられました",
+        "待たせられた",
+        "またせられた"
+      ],
+      "feedback": [
+        { "match": "待たれました", "message": "Almost: 待たれる is the plain passive (\"was waited for\"). You were made to wait: 待たされました." },
+        { "match": "またれました", "message": "Almost: 待たれる is the plain passive (\"was waited for\"). You were made to wait: 待たされました." },
+        { "match": "待たせました", "message": "Not yet: 待たせました means you kept someone else waiting. Make it passive: 待たされました." },
+        { "match": "またせました", "message": "Not yet: 待たせました means you kept someone else waiting. Make it passive: 待たされました." },
+        { "match": "待ちました", "message": "Almost: that just says you waited. To show you were kept waiting, use 待たされました." },
+        { "match": "まちました", "message": "Almost: that just says you waited. To show you were kept waiting, use 待たされました." }
+      ],
+      "solution": "**待たされました** (or the full form 待たせられました). The causative-passive says someone made you do it; godan verbs usually shorten 〜せられる to 〜される: 待たされる, 飲まされる, 書かされる."
+    },
+    {
+      "id": "ja-pass-no-short",
+      "type": "choice",
+      "prompt": "Which causative-passive form is **not** used?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The short form (〜される) exists only for some godan verbs.",
+        "Look for a godan verb ending in す."
+      ],
+      "options": [
+        { "id": "a", "label": "話さされる", "correct": true, "feedback": "Yes, this one is not used: godan verbs ending in す keep the full form, 話させられる." },
+        { "id": "b", "label": "飲まされる", "correct": false, "feedback": "This one is fine: the usual short form of 飲ませられる." },
+        { "id": "c", "label": "食べさせられる", "correct": false, "feedback": "This one is fine: ichidan verbs have only the full form." },
+        { "id": "d", "label": "書かされる", "correct": false, "feedback": "This one is fine: the usual short form of 書かせられる." }
+      ],
+      "solution": "**話さされる** is not used. The short causative-passive (〜せられる → 〜される) works for godan verbs except those ending in す: 待たされる, 飲まされる, 書かされる, but 話させられる. Ichidan verbs, する and 来る have only the full form: 食べさせられる, させられる, 来させられる."
+    },
+    {
+      "id": "ja-pass-news",
+      "type": "choice",
+      "prompt": "What does this news sentence say? 会議は来月、名古屋 (なごや) で開かれる (ひらかれる) 予定です。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "開く (ひらく) can mean to hold a meeting.",
+        "開かれる is its passive; 予定 means plan, schedule."
+      ],
+      "options": [
+        { "id": "a", "label": "The meeting is scheduled to be held in Nagoya next month.", "correct": true, "feedback": "Yes: 開かれる, \"be held\", is a typical news passive." },
+        { "id": "b", "label": "The meeting was held in Nagoya last month.", "correct": false, "feedback": "Not yet: 来月 is next month, and 予定 says it is planned." },
+        { "id": "c", "label": "Nagoya will open the meeting next month.", "correct": false, "feedback": "Not yet: the passive leaves the organiser unnamed; Nagoya is the place (で)." },
+        { "id": "d", "label": "The meeting can be opened in Nagoya next month.", "correct": false, "feedback": "Not yet: 開く is godan, so 開かれる is a passive, not a potential (that would be 開ける, ひらける)." }
+      ],
+      "solution": "**The meeting is scheduled to be held in Nagoya next month.** The news is full of passives with things as their subject: 開かれる (be held), 発表される (be announced), 〜と言われている (it is said that)."
+    },
+    {
+      "id": "ja-pass-welcome",
+      "type": "choice",
+      "prompt": "A friend came round to help you study for an exam, and you were grateful. Which sentence fits?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The indirect passive usually suggests a nuisance.",
+        "A welcome favour uses a giving verb from the last lesson."
+      ],
+      "options": [
+        { "id": "a", "label": "友だちが来てくれました。", "correct": true, "feedback": "Yes: 〜てくれる shows that the visit was a kindness to you." },
+        { "id": "b", "label": "友だちに来られました。", "correct": false, "feedback": "Not yet: the indirect passive suggests the visit was a nuisance, the opposite of what you mean." },
+        { "id": "c", "label": "友だちを来させました。", "correct": false, "feedback": "Not yet: this says you made your friend come." }
+      ],
+      "solution": "**友だちが来てくれました。** The same event can be welcome (来てくれた) or a nuisance (来られた). The indirect passive tells that something happened to you, usually for the worse; 〜てくれる and 〜てもらう tell of a kindness."
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "lesson": "humble-language",
+  "exercises": [
+    {
+      "id": "ja-kenj-moushimasu",
+      "type": "choice",
+      "prompt": "At a meeting with another company, you give your name. Which is right? 「はじめまして。森＿＿。」",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You are talking about yourself: respectful verbs are out.",
+        "The humble verb for 言う is 申す (もうす)."
+      ],
+      "options": [
+        { "id": "a", "label": "と申します", "correct": true, "feedback": "Yes: 〜と申します (I am called …) is the humble way to give your name at work." },
+        { "id": "b", "label": "とおっしゃいます", "correct": false, "feedback": "Not yet: おっしゃる is respectful and raises the speaker. It is for other people: お名前は何とおっしゃいますか." },
+        { "id": "c", "label": "さんです", "correct": false, "feedback": "Not yet: you never put さん after your own name." }
+      ],
+      "solution": "**森と申します。** 申す is the humble verb for 言う, used about yourself. おっしゃる is its respectful partner, for others, and さん never goes after your own name."
+    },
+    {
+      "id": "ja-kenj-ukagau",
+      "type": "choice",
+      "prompt": "You will visit a client's office tomorrow. Which sentence is right? 「明日、御社 (おんしゃ) に＿＿。」",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You are the one going, and the visit is to people you honour.",
+        "The humble verb for visiting someone is 伺う (うかがう)."
+      ],
+      "options": [
+        { "id": "a", "label": "いらっしゃいます", "correct": false, "feedback": "Not yet: いらっしゃる is respectful and would raise you, the visitor." },
+        { "id": "b", "label": "伺います", "correct": true, "feedback": "Yes: 伺う lowers you and honours the people you visit." },
+        { "id": "c", "label": "お行きになります", "correct": false, "feedback": "Not yet: this is not used at all. 行く has special forms: いらっしゃる (respectful) and 参る, 伺う (humble)." }
+      ],
+      "solution": "**明日、御社に伺います。** 伺う is the humble verb for visiting someone (and for asking someone), so it honours the client. 参ります would also be correct, as courtesy to the listener. 御社 (おんしゃ) is the spoken word for \"your company\"."
+    },
+    {
+      "id": "ja-kenj-name",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Your name is Silva (シルバ). Introduce yourself humbly at a business meeting: \"My name is Silva.\" Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Use the humble verb for 言う.",
+        "Name + と + 申します."
+      ],
+      "answers": [
+        "シルバと申します",
+        "シルバともうします",
+        "私、シルバと申します",
+        "私シルバと申します",
+        "私,シルバと申します",
+        "私, シルバと申します",
+        "わたくし、シルバともうします",
+        "わたくしシルバともうします",
+        "わたくし,シルバともうします",
+        "わたくし, シルバともうします",
+        "私、シルバともうします",
+        "私シルバともうします",
+        "私,シルバともうします",
+        "私, シルバともうします",
+        "わたくし、シルバと申します",
+        "わたくしシルバと申します",
+        "わたくし,シルバと申します",
+        "わたくし, シルバと申します",
+        "私はシルバと申します",
+        "わたくしはシルバともうします",
+        "私はシルバともうします",
+        "わたくしはシルバと申します",
+        "わたしはシルバともうします",
+        "わたしはシルバと申します",
+        "はじめまして、シルバと申します",
+        "はじめましてシルバと申します",
+        "はじめまして,シルバと申します",
+        "はじめまして, シルバと申します",
+        "はじめまして、シルバともうします",
+        "はじめましてシルバともうします",
+        "はじめまして,シルバともうします",
+        "はじめまして, シルバともうします"
+      ],
+      "feedback": [
+        { "match": "シルバと申し上げます", "message": "Almost: 申し上げる is for saying something to someone above you. For your name, use と申します." },
+        { "match": "シルバともうしあげます", "message": "Almost: 申し上げる is for saying something to someone above you. For your name, use と申します." },
+        { "match": "シルバと申しあげます", "message": "Almost: 申し上げる is for saying something to someone above you. For your name, use と申します." },
+        { "match": "シルバともうし上げます", "message": "Almost: 申し上げる is for saying something to someone above you. For your name, use と申します." },
+        { "match": "シルバさんです", "message": "Not yet: never put さん after your own name. Say シルバと申します." },
+        { "match": "シルバです", "message": "Almost: that is polite, but at a business meeting the humble 〜と申します is expected." }
+      ],
+      "solution": "**シルバと申します。** 申す is humble 言う. You may begin with 私 (わたくし, the formal \"I\") or はじめまして. Your own name never takes さん."
+    },
+    {
+      "id": "ja-kenj-omochi",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "You work at a hotel in Kanazawa. Offer to carry a guest's luggage (荷物, にもつ): \"I'll carry your luggage.\" Use the humble pattern お〜する. Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "持つ: the ます stem is 持ち.",
+        "お + 持ち + します. The guest's luggage can take お too: お荷物."
+      ],
+      "answers": [
+        "お荷物をお持ちします",
+        "おにもつをおもちします",
+        "お荷物をおもちします",
+        "おにもつをお持ちします",
+        "お荷物、お持ちします",
+        "お荷物お持ちします",
+        "お荷物,お持ちします",
+        "お荷物, お持ちします",
+        "おにもつ、おもちします",
+        "おにもつおもちします",
+        "おにもつ,おもちします",
+        "おにもつ, おもちします",
+        "お荷物、おもちします",
+        "お荷物おもちします",
+        "お荷物,おもちします",
+        "お荷物, おもちします",
+        "おにもつ、お持ちします",
+        "おにもつお持ちします",
+        "おにもつ,お持ちします",
+        "おにもつ, お持ちします",
+        "荷物をお持ちします",
+        "にもつをおもちします",
+        "荷物をおもちします",
+        "にもつをお持ちします",
+        "お荷物をお持ちいたします",
+        "おにもつをおもちいたします",
+        "お荷物をおもちいたします",
+        "おにもつをお持ちいたします",
+        "お荷物、お持ちいたします",
+        "お荷物お持ちいたします",
+        "お荷物,お持ちいたします",
+        "お荷物, お持ちいたします",
+        "おにもつ、おもちいたします",
+        "おにもつおもちいたします",
+        "おにもつ,おもちいたします",
+        "おにもつ, おもちいたします",
+        "お荷物、おもちいたします",
+        "お荷物おもちいたします",
+        "お荷物,おもちいたします",
+        "お荷物, おもちいたします",
+        "おにもつ、お持ちいたします",
+        "おにもつお持ちいたします",
+        "おにもつ,お持ちいたします",
+        "おにもつ, お持ちいたします",
+        "お荷物をお持ちしましょうか",
+        "おにもつをおもちしましょうか",
+        "お荷物をおもちしましょうか",
+        "おにもつをお持ちしましょうか",
+        "お荷物、お持ちしましょうか",
+        "お荷物お持ちしましょうか",
+        "お荷物,お持ちしましょうか",
+        "お荷物, お持ちしましょうか",
+        "おにもつ、おもちしましょうか",
+        "おにもつおもちしましょうか",
+        "おにもつ,おもちしましょうか",
+        "おにもつ, おもちしましょうか",
+        "お荷物、おもちしましょうか",
+        "お荷物おもちしましょうか",
+        "お荷物,おもちしましょうか",
+        "お荷物, おもちしましょうか",
+        "おにもつ、お持ちしましょうか",
+        "おにもつお持ちしましょうか",
+        "おにもつ,お持ちしましょうか",
+        "おにもつ, お持ちしましょうか",
+        "お荷物をお持ちいたしましょうか",
+        "おにもつをおもちいたしましょうか",
+        "お荷物をおもちいたしましょうか",
+        "おにもつをお持ちいたしましょうか"
+      ],
+      "feedback": [
+        { "match": "お荷物をお持ちになります", "message": "Not yet: お〜になる is respectful, so this would mean the guest carries it. For yourself, use お〜する: お持ちします." },
+        { "match": "おにもつをおもちになります", "message": "Not yet: お〜になる is respectful, so this would mean the guest carries it. For yourself, use お〜する: お持ちします." },
+        { "match": "お荷物をおもちになります", "message": "Not yet: お〜になる is respectful, so this would mean the guest carries it. For yourself, use お〜する: お持ちします." },
+        { "match": "おにもつをお持ちになります", "message": "Not yet: お〜になる is respectful, so this would mean the guest carries it. For yourself, use お〜する: お持ちします." },
+        { "match": "お荷物を持ちます", "message": "Almost: that is polite, but for a guest use the humble お持ちします." },
+        { "match": "おにもつをもちます", "message": "Almost: that is polite, but for a guest use the humble お持ちします." },
+        { "match": "お荷物をもちます", "message": "Almost: that is polite, but for a guest use the humble お持ちします." },
+        { "match": "おにもつを持ちます", "message": "Almost: that is polite, but for a guest use the humble お持ちします." }
+      ],
+      "solution": "**お荷物をお持ちします。** お + ます stem + する is the humble pattern, used for something you do for the other person. お持ちいたします is more formal still, and お持ちしましょうか makes it an offer. Compare お持ちになる, which would raise the guest as the one carrying."
+    },
+    {
+      "id": "ja-kenj-mairu-wrong",
+      "type": "choice",
+      "prompt": "Which sentence uses keigo the wrong way round?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "For each sentence, ask: who acts, and is the verb raising or lowering them?",
+        "Humble verbs are only for you and your side."
+      ],
+      "options": [
+        { "id": "a", "label": "先生が参りました。", "correct": true, "feedback": "Yes, this one is wrong: 参る is humble, so it lowers the teacher. Say 先生がいらっしゃいました." },
+        { "id": "b", "label": "私が参ります。", "correct": false, "feedback": "Not yet: this one is fine. You are the one going, so the humble 参る is right." },
+        { "id": "c", "label": "先生がいらっしゃいました。", "correct": false, "feedback": "Not yet: this one is fine. いらっしゃる raises the teacher." },
+        { "id": "d", "label": "母がよろしくと申しておりました。", "correct": false, "feedback": "Not yet: this one is fine. Your mother is on your side, so humble 申す and おる are right when you speak to someone outside the family." }
+      ],
+      "solution": "**先生が参りました** is the wrong one. 参る lowers the person who acts, so it may be used for you and your side (your family, your company), never for a teacher or a guest. The respectful form is 先生がいらっしゃいました."
+    },
+    {
+      "id": "ja-kenj-phone",
+      "type": "choice",
+      "prompt": "A client phones your company in Sapporo and asks: 「鈴木部長はいらっしゃいますか。」 Your manager Mr Suzuki is away from his desk. What do you say?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "To a client, your manager is on your side.",
+        "No title, no さん, and a humble verb."
+      ],
+      "options": [
+        { "id": "a", "label": "申し訳ございません。鈴木はただいま席を外しております。", "correct": true, "feedback": "Yes: surname alone, and humble おります, because to the client he is part of your side." },
+        { "id": "b", "label": "申し訳ございません。鈴木部長はただいま席を外していらっしゃいます。", "correct": false, "feedback": "Not yet: 部長 and いらっしゃる raise your own manager in front of a client. Inside the company that would be right." },
+        { "id": "c", "label": "鈴木さんは今、いません。", "correct": false, "feedback": "Not yet: さん raises him, and いません is too plain for a business call. Use 鈴木はただいま席を外しております." }
+      ],
+      "solution": "**申し訳ございません。鈴木はただいま席を外しております。** (I'm very sorry. Suzuki is away from his desk at the moment.) 席を外す (せきをはずす) means to be away from one's desk. To an outsider your company is your side, so you use the surname alone and humble おります, even though the client calls him 鈴木部長."
+    },
+    {
+      "id": "ja-kenj-gozaimasu",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "A customer in your shop asks where the toilets are. Answer very politely: \"The toilets are over there.\" Use お手洗い (おてあらい) and the very polite form of ある. Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The very polite form of ある is ございます.",
+        "お手洗いは + あちら + に + ございます."
+      ],
+      "answers": [
+        "お手洗いはあちらにございます",
+        "おてあらいはあちらにございます",
+        "お手洗いはあちらでございます",
+        "おてあらいはあちらでございます",
+        "お手洗いは、あちらにございます",
+        "お手洗いは,あちらにございます",
+        "お手洗いは, あちらにございます",
+        "おてあらいは、あちらにございます",
+        "おてあらいは,あちらにございます",
+        "おてあらいは, あちらにございます",
+        "お手洗いは、あちらでございます",
+        "お手洗いは,あちらでございます",
+        "お手洗いは, あちらでございます",
+        "おてあらいは、あちらでございます",
+        "おてあらいは,あちらでございます",
+        "おてあらいは, あちらでございます"
+      ],
+      "feedback": [
+        { "match": "お手洗いはあちらにあります", "message": "Almost: that is polite, but in a shop the very polite ございます is expected: あちらにございます." },
+        { "match": "おてあらいはあちらにあります", "message": "Almost: that is polite, but in a shop the very polite ございます is expected: あちらにございます." },
+        { "match": "お手洗いはあちらにいらっしゃいます", "message": "Not yet: いらっしゃる is for people you respect, not for toilets. For things, use ございます." },
+        { "match": "おてあらいはあちらにいらっしゃいます", "message": "Not yet: いらっしゃる is for people you respect, not for toilets. For things, use ございます." }
+      ],
+      "solution": "**お手洗いはあちらにございます。** ございます is the very polite ある, and でございます the very polite です, so あちらでございます (it is over there) works too. Both are for things and your own side; for people you respect, use いらっしゃる."
+    },
+    {
+      "id": "ja-kenj-sasete",
+      "type": "choice",
+      "prompt": "The 2007 guidelines say 〜させていただく fits best when you act with the other person's permission and benefit from it. Which use fits that description best?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Look for a situation where someone really gives you permission.",
+        "Who decides whether you may take a day off?"
+      ],
+      "options": [
+        { "id": "a", "label": "To your manager: 来週の金曜日、休ませていただけないでしょうか。", "correct": true, "feedback": "Yes: your manager gives permission, and you benefit. This is the case the guidelines describe." },
+        { "id": "b", "label": "In a job interview: 東京の大学を卒業させていただきました。", "correct": false, "feedback": "Not yet: nobody in the room gave you permission to graduate. Many listeners find this roundabout; 卒業しました is simpler." },
+        { "id": "c", "label": "To a colleague: 週末は京都に行かせていただきました。", "correct": false, "feedback": "Not yet: no one gave you permission to go to Kyoto at the weekend. 行ってきました is natural." }
+      ],
+      "solution": "**休ませていただけないでしょうか** (Could I take next Friday off?) is the model case: the manager's permission is real, and so is your benefit. In the other two nobody gave permission, so 〜させていただく sounds roundabout to many listeners, though you will hear it."
+    },
+    {
+      "id": "ja-kenj-haiken",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Reply to a client's email, beginning: \"I have read your email.\" Use the humble verb for 見る. Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The humble verb for 見る is 拝見する (はいけんする).",
+        "メールを + 拝見しました."
+      ],
+      "answers": [
+        "メールを拝見しました",
+        "メールをはいけんしました",
+        "メール、拝見しました",
+        "メール拝見しました",
+        "メール,拝見しました",
+        "メール, 拝見しました",
+        "メール、はいけんしました",
+        "メールはいけんしました",
+        "メール,はいけんしました",
+        "メール, はいけんしました",
+        "メールを拝見いたしました",
+        "メールをはいけんいたしました",
+        "メール、拝見いたしました",
+        "メール拝見いたしました",
+        "メール,拝見いたしました",
+        "メール, 拝見いたしました",
+        "メール、はいけんいたしました",
+        "メールはいけんいたしました",
+        "メール,はいけんいたしました",
+        "メール, はいけんいたしました",
+        "メールを拝読しました",
+        "メールをはいどくしました",
+        "メールを拝読いたしました",
+        "メールをはいどくいたしました"
+      ],
+      "feedback": [
+        { "match": "メールをご覧になりました", "message": "Not yet: ご覧になる is respectful, for the other person's looking. You are the one reading, so use 拝見しました." },
+        { "match": "メールをごらんになりました", "message": "Not yet: ご覧になる is respectful, for the other person's looking. You are the one reading, so use 拝見しました." },
+        { "match": "メールを拝見させていただきました", "message": "Almost: you will see this often, but it stacks 拝見 and させていただく. Style guides prefer 拝見しました." },
+        { "match": "メールをはいけんさせていただきました", "message": "Almost: you will see this often, but it stacks 拝見 and させていただく. Style guides prefer 拝見しました." },
+        { "match": "メールを見ました", "message": "Almost: that is polite, but to a client the humble 拝見しました is expected." },
+        { "match": "メールをみました", "message": "Almost: that is polite, but to a client the humble 拝見しました is expected." }
+      ],
+      "solution": "**メールを拝見しました。** 拝見する is the humble 見る, and 拝見いたしました is more formal still. 拝読しました (はいどく, humble \"read\") is also correct. 拝見させていただきました is very common in emails, but style guides call it double keigo."
+    },
+    {
+      "id": "ja-kenj-baito",
+      "type": "choice",
+      "prompt": "At a café you hear: 「こちら、ご注文のコーヒーになります。」 What do style guides and keigo books usually recommend instead?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The coffee does not \"become\" anything: it simply is the coffee.",
+        "Use the very polite form of です."
+      ],
+      "options": [
+        { "id": "a", "label": "こちら、ご注文のコーヒーでございます。", "correct": true, "feedback": "Yes: でございます is the very polite です that style guides suggest here." },
+        { "id": "b", "label": "こちら、ご注文のコーヒーでいらっしゃいます。", "correct": false, "feedback": "Not yet: でいらっしゃる raises a person. Coffee takes でございます." },
+        { "id": "c", "label": "こちら、ご注文のコーヒーになられます。", "correct": false, "feedback": "Not yet: this adds a respectful 〜られる to the coffee, which makes it even odder." }
+      ],
+      "solution": "**こちら、ご注文のコーヒーでございます。** 〜になります for \"here is\" belongs to so-called バイト敬語, very common in chain shops. Keigo books list it as non-standard, while others point out that it softens the sentence. Understand both; in formal settings, use でございます."
+    },
+    {
+      "id": "ja-kenj-onsha",
+      "type": "choice",
+      "prompt": "In a job interview, you want to say \"your company\" to the interviewer. Which word do you use?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "One word is for your own company, one is for writing.",
+        "The spoken word starts with 御 read おん."
+      ],
+      "options": [
+        { "id": "a", "label": "弊社 (へいしゃ)", "correct": false, "feedback": "Not yet: 弊社 is the humble word for your own company." },
+        { "id": "b", "label": "御社 (おんしゃ)", "correct": true, "feedback": "Yes: 御社 is the respectful \"your company\" in speech." },
+        { "id": "c", "label": "貴社 (きしゃ)", "correct": false, "feedback": "Almost: 貴社 means \"your company\" too, but in writing: letters, emails, application forms." }
+      ],
+      "solution": "**御社.** In speech, the other company is 御社; in writing, 貴社 (partly because spoken きしゃ has many homophones, such as 記者, journalist). Your own company is the humble 弊社 or the neutral 当社."
+    },
+    {
+      "id": "ja-kenj-orimasu",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "A client asks when you will be at the office. Answer humbly: \"I'll be at the office (会社, かいしゃ) in the afternoon.\" Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The humble form of いる is おる, used with ます.",
+        "午後 (ごご) は + 会社に + おります."
+      ],
+      "answers": [
+        "午後は会社におります",
+        "ごごはかいしゃにおります",
+        "午後はかいしゃにおります",
+        "ごごは会社におります",
+        "午後、会社におります",
+        "午後会社におります",
+        "午後,会社におります",
+        "午後, 会社におります",
+        "ごご、かいしゃにおります",
+        "ごごかいしゃにおります",
+        "ごご,かいしゃにおります",
+        "ごご, かいしゃにおります",
+        "午後、かいしゃにおります",
+        "午後かいしゃにおります",
+        "午後,かいしゃにおります",
+        "午後, かいしゃにおります",
+        "ごご、会社におります",
+        "ごご会社におります",
+        "ごご,会社におります",
+        "ごご, 会社におります",
+        "午後なら会社におります",
+        "ごごならかいしゃにおります",
+        "午後ならかいしゃにおります",
+        "ごごなら会社におります",
+        "午後は社におります",
+        "ごごはしゃにおります",
+        "午後はしゃにおります",
+        "ごごは社におります"
+      ],
+      "feedback": [
+        { "match": "午後は会社にいらっしゃいます", "message": "Not yet: いらっしゃる raises the person who is there, and that is you. Use the humble おります." },
+        { "match": "ごごはかいしゃにいらっしゃいます", "message": "Not yet: いらっしゃる raises the person who is there, and that is you. Use the humble おります." },
+        { "match": "午後はかいしゃにいらっしゃいます", "message": "Not yet: いらっしゃる raises the person who is there, and that is you. Use the humble おります." },
+        { "match": "ごごは会社にいらっしゃいます", "message": "Not yet: いらっしゃる raises the person who is there, and that is you. Use the humble おります." },
+        { "match": "午後は会社にいます", "message": "Almost: that is polite, but to a client the humble おります is expected." },
+        { "match": "ごごはかいしゃにいます", "message": "Almost: that is polite, but to a client the humble おります is expected." },
+        { "match": "午後はかいしゃにいます", "message": "Almost: that is polite, but to a client the humble おります is expected." },
+        { "match": "ごごは会社にいます", "message": "Almost: that is polite, but to a client the humble おります is expected." }
+      ],
+      "solution": "**午後は会社におります。** おる is the humble いる, almost always with ます: おります, おりません, おりました. In much of western Japan, plain おる is also the everyday dialect word for いる, without humility; in standard keigo, おります is humble."
+    },
+    {
+      "id": "ja-kenj-oyobi",
+      "type": "choice",
+      "prompt": "At a hotel reception in Okinawa, which sentence is a natural offer to a guest?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Who will do the calling, and for whom?",
+        "The humble pattern お〜する is for things you do for the other person."
+      ],
+      "options": [
+        { "id": "a", "label": "タクシーをお呼びしましょうか。", "correct": true, "feedback": "Yes: you call the taxi for the guest, so the humble お呼びする is right: Shall I call you a taxi?" },
+        { "id": "b", "label": "タクシーをお呼びになりましょうか。", "correct": false, "feedback": "Not yet: お〜になる raises the one who acts, and ましょうか offers your own action. The two do not fit together." },
+        { "id": "c", "label": "タクシーを呼びになりますか。", "correct": false, "feedback": "Not yet: the respectful pattern needs お: お呼びになりますか (will you call one?), and here you are offering to call it yourself." }
+      ],
+      "solution": "**タクシーをお呼びしましょうか。** お + 呼び + する lowers you as the one who calls, and honours the guest the call is for. Calling a taxi for yourself, you would just say タクシーを呼びます."
+    }
+  ]
+}

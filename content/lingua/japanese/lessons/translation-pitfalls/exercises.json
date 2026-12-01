@@ -1,0 +1,298 @@
+{
+  "lesson": "translation-pitfalls",
+  "exercises": [
+    {
+      "id": "ja-trans-ukagau",
+      "type": "choice",
+      "prompt": "A caller from another company ends with 「では、明日の十時に伺います。」 Who is going where?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "伺う is a humble verb.",
+        "Humble verbs describe what the speaker (or the speaker's side) does towards the listener."
+      ],
+      "options": [
+        { "id": "a", "label": "The caller will come to the listener's office.", "correct": true, "feedback": "Yes: humble 伺う lowers the speaker's own action. \"I'll come and see you at ten tomorrow.\"" },
+        { "id": "b", "label": "The listener will go to the caller's office.", "correct": false, "feedback": "Not yet: for the listener's action the caller would use honorific language, such as いらっしゃる or お越しになる." },
+        { "id": "c", "label": "We cannot tell without a subject.", "correct": false, "feedback": "Not yet: the humble verb itself tells you. Keigo is one of the best clues to an unstated subject." }
+      ],
+      "solution": "**The caller will come.** 伺う is the humble form of 行く and 訪ねる, so its subject is the speaker's side and its goal the listener's. In English: \"I'll come and see you at ten tomorrow.\""
+    },
+    {
+      "id": "ja-trans-kureta",
+      "type": "choice",
+      "prompt": "Translate 「駅まで送ってくれた。」 (the person was mentioned in the previous sentence: your friend Mai).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Who benefits from an action described with くれる?",
+        "くれる points the favour towards the speaker."
+      ],
+      "options": [
+        { "id": "a", "label": "I took Mai to the station.", "correct": false, "feedback": "Not yet: that would be 送ってあげた. くれる means the favour came to the speaker." },
+        { "id": "b", "label": "Mai took me to the station.", "correct": true, "feedback": "Yes: くれる shows that Mai did it for the speaker. English shows the favour only through \"me\"." },
+        { "id": "c", "label": "Mai was taken to the station.", "correct": false, "feedback": "Not yet: there is no passive here." }
+      ],
+      "solution": "**Mai took me to the station.** The giving verbs are among the strongest clues to an unstated subject and object: 〜てくれる, someone did it for me (or my side); 〜てあげる, I did it for someone."
+    },
+    {
+      "id": "ja-trans-anata",
+      "type": "choice",
+      "prompt": "You want to ask your colleague Ms Suzuki, a little senior to you, *Do you like coffee?* Which is the most natural?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "How do Japanese speakers address someone they can name?",
+        "Avoid あなた with people you know."
+      ],
+      "options": [
+        { "id": "a", "label": "あなたはコーヒーが好きですか。", "correct": false, "feedback": "Not yet: grammatical, but あなた to a colleague sounds distant, even a little sharp. Use her name." },
+        { "id": "b", "label": "鈴木さん、コーヒーはお好きですか。", "correct": true, "feedback": "Yes: her name with さん replaces \"you\", and お好き adds a touch of respect." },
+        { "id": "c", "label": "あなたのコーヒーは好きですか。", "correct": false, "feedback": "Not yet: this asks whether she likes *your* coffee, and it still uses あなた." }
+      ],
+      "solution": "**鈴木さん、コーヒーはお好きですか。** Japanese replaces \"you\" with the person's name, a title (部長, 先生) or nothing at all. あなた lives on in forms and advertising, where no particular person is meant."
+    },
+    {
+      "id": "ja-trans-iku-toki",
+      "type": "choice",
+      "prompt": "What does 「日本に行くとき、カメラを買った。」 mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The verb in the とき clause is timed from the main verb, 買った.",
+        "Non-past 行く: the going had not yet happened when the buying happened."
+      ],
+      "options": [
+        { "id": "a", "label": "I bought a camera on my way to Japan, or before I left.", "correct": true, "feedback": "Yes: 行く is non-past relative to 買った, so the trip was still ahead." },
+        { "id": "b", "label": "I bought a camera while I was in Japan.", "correct": false, "feedback": "Not yet: that is 日本に行ったとき, where the going was already done when you bought it." },
+        { "id": "c", "label": "I will buy a camera when I go to Japan.", "correct": false, "feedback": "Not yet: the main verb 買った is past; only the clause is non-past." }
+      ],
+      "solution": "**Before going, or on the way.** In a Japanese clause, the non-past means \"not yet done at the time of the main verb\" and the past means \"already done\". So 行くとき is before arriving, and 行ったとき is after arriving: 日本に行ったとき、カメラを買った means you bought it in Japan."
+    },
+    {
+      "id": "ja-trans-furareta",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate into natural English: 「帰りに雨に降られた。」 Leave out \"on the way home\" and translate just 雨に降られた, with *I* as the subject.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This is the adversative passive: the speaker was affected by the rain.",
+        "English says you get ___ in the rain."
+      ],
+      "answers": [
+        "I got caught in the rain",
+        "I was caught in the rain",
+        "I got rained on",
+        "I was rained on",
+        "I got caught in a shower",
+        "I was caught in a shower",
+        "I got wet in the rain",
+        "I got soaked",
+        "I got soaked in the rain"
+      ],
+      "feedback": [
+        { "match": "it rained", "message": "Almost: true, but the Japanese passive is about how the rain affected the speaker. Make *I* the subject: I got caught in the rain." },
+        { "match": "I was rained", "message": "Not yet: English needs a preposition or another verb. Try: I got caught in the rain." }
+      ],
+      "solution": "**I got caught in the rain.** The Japanese adversative passive (雨に降られた, literally \"I was rained by the rain\") has no English passive to match. Rebuild the sentence around the person affected."
+    },
+    {
+      "id": "ja-trans-natsukashii",
+      "type": "choice",
+      "prompt": "At a station kiosk, Ken sees a sweet he last ate as a child and says 「わあ、懐かしい！」 Which English subtitle fits best?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "懐かしい is happy and everyday.",
+        "What would an English speaker actually say on seeing a sweet from childhood?"
+      ],
+      "options": [
+        { "id": "a", "label": "Wow, I'm nostalgic!", "correct": false, "feedback": "Not yet: English speakers rarely say that. \"Nostalgic\" is more literary and can sound wistful." },
+        { "id": "b", "label": "Wow, that takes me back!", "correct": true, "feedback": "Yes: this is what an English speaker says in that moment, and it keeps the happy tone." },
+        { "id": "c", "label": "Wow, how strange!", "correct": false, "feedback": "Not yet: 懐かしい is about recognising something dear from the past, not about strangeness." },
+        { "id": "d", "label": "Wow, I'm homesick!", "correct": false, "feedback": "Not yet: homesickness is a longing for home while away, ホームシック or 里心 in Japanese." }
+      ],
+      "solution": "**Wow, that takes me back!** 懐かしい is the warm feeling of something from the past coming back: a smell, a song, an old friend's voice. Translate it by the English that does the same job: \"That takes me back\", \"I haven't seen these in years!\", \"Oh, I remember these!\""
+    },
+    {
+      "id": "ja-trans-mottainai",
+      "type": "choice",
+      "prompt": "Your host sees you about to throw away half a loaf of bread and says 「まだ食べられるのに、もったいない！」 What does she mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "もったいない is about something good going to waste.",
+        "のに means \"even though\"."
+      ],
+      "options": [
+        { "id": "a", "label": "It's still good to eat. What a waste!", "correct": true, "feedback": "Yes: もったいない regrets the waste of something that still has value." },
+        { "id": "b", "label": "It's still edible, but it's dangerous.", "correct": false, "feedback": "Not yet: nothing here is about danger." },
+        { "id": "c", "label": "You can still eat it. How generous of you!", "correct": false, "feedback": "Not yet: もったいない can be humble (私にはもったいない, \"too good for me\"), but here it is about waste." }
+      ],
+      "solution": "**\"It's still good. What a waste!\"** もったいない regrets the waste of anything valuable: food, time, talent. Its humble use is different: 私にはもったいないお言葉です, \"You are too kind; I don't deserve such words.\""
+    },
+    {
+      "id": "ja-trans-otsukare",
+      "type": "choice",
+      "prompt": "In a film, two colleagues pass in an office corridor at three in the afternoon. One says 「お疲れ様です。」 and the other nods. What is the best English subtitle?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "What does the phrase do here: is it about tiredness?",
+        "In passing, it works as a greeting."
+      ],
+      "options": [
+        { "id": "a", "label": "You must be tired.", "correct": false, "feedback": "Not yet: this is the literal meaning, and it sounds odd at three in the afternoon. The phrase here is a greeting between colleagues." },
+        { "id": "b", "label": "Hi.", "correct": true, "feedback": "Yes: in passing at work, お疲れ様です does what \"Hi\" does in English." },
+        { "id": "c", "label": "Good work, you may go home.", "correct": false, "feedback": "Not yet: nothing in the scene says that anyone is leaving." }
+      ],
+      "solution": "**Hi.** お疲れ様です recognises shared effort, and in passing at work it is simply a greeting. At the end of a day it can be \"Good night\" or \"See you tomorrow\"; after a big job, \"Thanks for all your hard work\". Translate what it does, not what it says."
+    },
+    {
+      "id": "ja-trans-false-friends",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these katakana words do **not** usually mean what the English word they come from means? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Three of them changed meaning in Japanese.",
+        "Think: a block of flats, a complaint, sensitive."
+      ],
+      "options": [
+        { "id": "a", "label": "マンション", "correct": true, "feedback": "Yes: マンション is a block of flats, or a flat in one, not a mansion." },
+        { "id": "b", "label": "クレーム", "correct": true, "feedback": "Yes: クレーム is a complaint to a company, not a claim." },
+        { "id": "c", "label": "ナイーブ", "correct": true, "feedback": "Yes: ナイーブ usually means sensitive or delicate, not gullible." },
+        { "id": "d", "label": "ホテル", "correct": false, "feedback": "Not this one: ホテル is a hotel, just as in English." }
+      ],
+      "solution": "**マンション, クレーム and ナイーブ.** マンション is a block of flats, クレーム a complaint, ナイーブ sensitive. ホテル means hotel. When you translate a loanword back, check its Japanese meaning first."
+    },
+    {
+      "id": "ja-trans-imouto",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Translate into natural Japanese: *I have a younger sister.* Type kana or kanji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Japanese has separate words for older and younger sisters.",
+        "Existence of people: 〜がいます."
+      ],
+      "answers": [
+        "妹がいます",
+        "いもうとがいます",
+        "妹が一人います",
+        "いもうとがひとりいます",
+        "妹がひとりいます",
+        "いもうとが一人います",
+        "妹がいる",
+        "いもうとがいる",
+        "妹が一人いる",
+        "いもうとがひとりいる",
+        "妹がひとりいる",
+        "いもうとが一人いる",
+        "私には妹がいます",
+        "わたしにはいもうとがいます",
+        "私にはいもうとがいます",
+        "わたしには妹がいます",
+        "私は妹がいます",
+        "わたしはいもうとがいます",
+        "私はいもうとがいます",
+        "わたしは妹がいます",
+        "私には妹が一人います",
+        "わたしにはいもうとがひとりいます",
+        "私には妹がひとりいます",
+        "私にはいもうとが一人います",
+        "私にはいもうとがひとりいます",
+        "わたしには妹が一人います",
+        "わたしには妹がひとりいます",
+        "わたしにはいもうとが一人います"
+      ],
+      "feedback": [
+        { "match": "姉がいます", "message": "Not yet: 姉 is an older sister. A younger sister is 妹: 妹がいます." },
+        { "match": "あねがいます", "message": "Not yet: 姉 is an older sister. A younger sister is 妹: 妹がいます." },
+        { "match": "妹があります", "message": "Almost: for people, use います, not あります: 妹がいます." },
+        { "match": "いもうとがあります", "message": "Almost: for people, use います, not あります: 妹がいます." },
+        { "match": "妹さんがいます", "message": "Almost: 妹さん is someone else's sister. For your own, say 妹: 妹がいます." },
+        { "match": "いもうとさんがいます", "message": "Almost: 妹さん is someone else's sister. For your own, say 妹: 妹がいます." }
+      ],
+      "solution": "**妹がいます** (or 妹が一人います). English \"sister\" says nothing of age; Japanese must choose 姉 (older) or 妹 (younger), and for brothers 兄 or 弟. If you do not know, 兄弟 or 姉妹 covers both."
+    },
+    {
+      "id": "ja-trans-window",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "You come home and find the window broken. Translate *The window was broken* as a plain description of what you found, without suggesting that anyone broke it. Use the plain style. Type kana or kanji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Use an intransitive verb, not a passive.",
+        "割れる (to break, intransitive) + 〜ていた for a state."
+      ],
+      "answers": [
+        "窓が割れていた",
+        "まどがわれていた",
+        "窓がわれていた",
+        "まどが割れていた",
+        "窓は割れていた",
+        "まどはわれていた",
+        "窓はわれていた",
+        "まどは割れていた"
+      ],
+      "feedback": [
+        { "match": "窓が割られていた", "message": "Almost: 割られていた is a passive and suggests that someone broke it. For the state you found, use the intransitive: 窓が割れていた." },
+        { "match": "まどがわられていた", "message": "Almost: 割られていた is a passive and suggests that someone broke it. For the state you found, use the intransitive: 窓が割れていた." },
+        { "match": "窓がわられていた", "message": "Almost: 割られていた is a passive and suggests that someone broke it. For the state you found, use the intransitive: 窓が割れていた." },
+        { "match": "まどが割られていた", "message": "Almost: 割られていた is a passive and suggests that someone broke it. For the state you found, use the intransitive: 窓が割れていた." },
+        { "match": "窓が割れていました", "message": "Almost: correct, but polite. The prompt asks for the plain style: 窓が割れていた." },
+        { "match": "まどがわれていました", "message": "Almost: correct, but polite. The prompt asks for the plain style: 窓が割れていた." },
+        { "match": "窓がわれていました", "message": "Almost: correct, but polite. The prompt asks for the plain style: 窓が割れていた." },
+        { "match": "まどが割れていました", "message": "Almost: correct, but polite. The prompt asks for the plain style: 窓が割れていた." },
+        { "match": "窓が割れた", "message": "Almost: 割れた tells what happened. For the state you found, add 〜ていた: 窓が割れていた." },
+        { "match": "まどがわれた", "message": "Almost: 割れた tells what happened. For the state you found, add 〜ていた: 窓が割れていた." },
+        { "match": "窓がわれた", "message": "Almost: 割れた tells what happened. For the state you found, add 〜ていた: 窓が割れていた." },
+        { "match": "まどが割れた", "message": "Almost: 割れた tells what happened. For the state you found, add 〜ていた: 窓が割れていた." }
+      ],
+      "solution": "**窓が割れていた。** Where English uses a passive for a state, Japanese often uses an intransitive verb with 〜ている: 割れている (broken), 閉まっている (closed), 消えている (switched off). 割られていた would point to someone who broke it."
+    },
+    {
+      "id": "ja-trans-itadakimasu",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "A subtitle reads *Let's eat!* as a Japanese family sits down to dinner and puts their hands together. What did they most likely say? Type kana or kanji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is said before every meal.",
+        "It comes from the humble verb for receiving."
+      ],
+      "answers": [
+        "いただきます",
+        "頂きます"
+      ],
+      "feedback": [
+        { "match": "ごちそうさまでした", "message": "Not yet: ごちそうさまでした is said after the meal. Before eating, it is いただきます." },
+        { "match": "ごちそうさま", "message": "Not yet: ごちそうさま is said after the meal. Before eating, it is いただきます." }
+      ],
+      "solution": "**いただきます.** From the humble verb for receiving, it thanks for the food and everyone who brought it to the table. English has no set phrase here, so subtitles say \"Let's eat\" or \"Thank you for this food\", and translators of novels often leave it out."
+    },
+    {
+      "id": "ja-trans-yoroshiku-email",
+      "type": "choice",
+      "prompt": "A business email in Japanese ends with 「引き続きよろしくお願いいたします。」 How would you best end the English version?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "What does the phrase do at the end of an email?",
+        "An English email has its own conventional close."
+      ],
+      "options": [
+        { "id": "a", "label": "Please continue to treat me well.", "correct": false, "feedback": "Not yet: this is a literal rendering, and no English email ends like that." },
+        { "id": "b", "label": "I look forward to continuing to work with you. Best regards,", "correct": true, "feedback": "Yes: a forward-looking sentence and an ordinary close do the job of よろしくお願いいたします." },
+        { "id": "c", "label": "I humbly beg your continued favour.", "correct": false, "feedback": "Not yet: this keeps the humility but sounds archaic and over-formal in English." }
+      ],
+      "solution": "**\"I look forward to continuing to work with you. Best regards,\"** よろしくお願いいたします asks for goodwill in what is to come. English expresses that with a forward-looking sentence, or simply with \"Best regards\" or \"Thank you\"."
+    }
+  ]
+}

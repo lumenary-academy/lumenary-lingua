@@ -1,0 +1,428 @@
+{
+  "lesson": "polite-verbs-and-the-day",
+  "exercises": [
+    {
+      "id": "ja-day-drink",
+      "type": "choice",
+      "prompt": "Which verb means *drink*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Its kanji has the \"eat\" kanji 食 squeezed onto its left side.",
+        "Its reading begins with *no-*."
+      ],
+      "options": [
+        { "id": "a", "label": "飲みます (のみます)", "correct": true, "feedback": "Yes: 飲みます *nomimasu*, drink. コーヒーを飲みます: I drink coffee." },
+        { "id": "b", "label": "食べます (たべます)", "correct": false, "feedback": "Not yet: 食べます *tabemasu* is eat." },
+        { "id": "c", "label": "見ます (みます)", "correct": false, "feedback": "Not yet: 見ます *mimasu* is see or watch." },
+        { "id": "d", "label": "読みます (よみます)", "correct": false, "feedback": "Not yet: 読みます *yomimasu* is read." }
+      ],
+      "solution": "**飲みます** (のみます, *nomimasu*). The kanji 飲 has a narrow form of 食 (eat, food) on its left, a hint that it has to do with what goes into your mouth. Japanese also uses 飲みます for taking medicine."
+    },
+    {
+      "id": "ja-day-past",
+      "type": "choice",
+      "prompt": "How do you say *I ate* politely?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The past ending is 〜ました.",
+        "Only one of these is past and positive."
+      ],
+      "options": [
+        { "id": "a", "label": "食べました *tabemashita*", "correct": true, "feedback": "Yes: 〜ました is the polite past." },
+        { "id": "b", "label": "食べます *tabemasu*", "correct": false, "feedback": "Not yet: 〜ます is \"I eat\" or \"I will eat\"." },
+        { "id": "c", "label": "食べません *tabemasen*", "correct": false, "feedback": "Not yet: 〜ません is \"I don't eat\" or \"I won't eat\"." },
+        { "id": "d", "label": "食べませんでした *tabemasen deshita*", "correct": false, "feedback": "Not yet: 〜ませんでした is \"I didn't eat\"." }
+      ],
+      "solution": "**食べました** (たべました, *tabemashita*). The four polite endings are ます (do, will do), ません (don't, won't), ました (did) and ませんでした (didn't). They are the same for every verb."
+    },
+    {
+      "id": "ja-day-no-coffee",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say politely: *I don't drink coffee.* Coffee is コーヒー *kōhī*. Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The object takes を; the verb comes last.",
+        "\"Drink\" is 飲みます (のみます); its negative ends in 〜ません."
+      ],
+      "answers": [
+        "コーヒーを飲みません",
+        "コーヒーをのみません",
+        "コーヒーは飲みません",
+        "コーヒーはのみません",
+        "わたしはコーヒーを飲みません",
+        "わたしはコーヒーをのみません",
+        "わたしはコーヒーは飲みません",
+        "わたしはコーヒーはのみません",
+        "kōhī o nomimasen",
+        "kōhī wo nomimasen",
+        "kôhî o nomimasen",
+        "kôhî wo nomimasen",
+        "koohii o nomimasen",
+        "koohii wo nomimasen",
+        "kouhii o nomimasen",
+        "kouhii wo nomimasen",
+        "kōhī wa nomimasen",
+        "kôhî wa nomimasen",
+        "koohii wa nomimasen",
+        "kouhii wa nomimasen",
+        "watashi wa kōhī o nomimasen",
+        "watashi wa kōhī wo nomimasen",
+        "watashi wa kôhî o nomimasen",
+        "watashi wa kôhî wo nomimasen",
+        "watashi wa koohii o nomimasen",
+        "watashi wa koohii wo nomimasen",
+        "watashi wa kouhii o nomimasen",
+        "watashi wa kouhii wo nomimasen",
+        "watashi wa kōhī wa nomimasen",
+        "watashi wa kôhî wa nomimasen",
+        "watashi wa koohii wa nomimasen",
+        "watashi wa kouhii wa nomimasen"
+      ],
+      "feedback": [
+        { "match": "コーヒーを飲みます", "message": "Almost: that says \"I drink coffee\". For \"don't\", change ます to ません." },
+        { "match": "コーヒーをのみます", "message": "Almost: that says \"I drink coffee\". For \"don't\", change ます to ません." },
+        { "match": "kōhī o nomimasu", "message": "Almost: that says \"I drink coffee\". For \"don't\", change *-masu* to *-masen*." },
+        { "match": "kōhī wo nomimasu", "message": "Almost: that says \"I drink coffee\". For \"don't\", change *-masu* to *-masen*." },
+        { "match": "kôhî o nomimasu", "message": "Almost: that says \"I drink coffee\". For \"don't\", change *-masu* to *-masen*." },
+        { "match": "kôhî wo nomimasu", "message": "Almost: that says \"I drink coffee\". For \"don't\", change *-masu* to *-masen*." },
+        { "match": "koohii o nomimasu", "message": "Almost: that says \"I drink coffee\". For \"don't\", change *-masu* to *-masen*." },
+        { "match": "koohii wo nomimasu", "message": "Almost: that says \"I drink coffee\". For \"don't\", change *-masu* to *-masen*." },
+        { "match": "kouhii o nomimasu", "message": "Almost: that says \"I drink coffee\". For \"don't\", change *-masu* to *-masen*." },
+        { "match": "kouhii wo nomimasu", "message": "Almost: that says \"I drink coffee\". For \"don't\", change *-masu* to *-masen*." },
+        { "match": "コーヒーを飲みませんでした", "message": "Almost: that is the past, \"I didn't drink coffee\". For a habit, use 飲みません." },
+        { "match": "コーヒーをのみませんでした", "message": "Almost: that is the past, \"I didn't drink coffee\". For a habit, use 飲みません." },
+        { "match": "飲みませんコーヒーを", "message": "Almost: the verb comes last: コーヒーを飲みません." },
+        { "match": "のみませんコーヒーを", "message": "Almost: the verb comes last: コーヒーを飲みません." }
+      ],
+      "solution": "**コーヒーを飲みません。** (コーヒーをのみません, *Kōhī o nomimasen.*) In negative sentences Japanese often uses は instead of を, to contrast: コーヒーは飲みません, \"coffee, I don't drink (but tea I do)\". Both are correct."
+    },
+    {
+      "id": "ja-day-went-kyoto",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say: *Yesterday I went to Kyoto.* Kyoto is きょうと *Kyōto*, and yesterday きのう *kinō*. Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The destination takes に (or へ).",
+        "Does きのう need a particle? Words measured from now do not take に."
+      ],
+      "answers": [
+        "きのう、きょうとに行きました",
+        "きのうきょうとに行きました",
+        "きのう,きょうとに行きました",
+        "きのう, きょうとに行きました",
+        "きのう、きょうとにいきました",
+        "きのうきょうとにいきました",
+        "きのう,きょうとにいきました",
+        "きのう, きょうとにいきました",
+        "きのう、きょうとへ行きました",
+        "きのうきょうとへ行きました",
+        "きのう,きょうとへ行きました",
+        "きのう, きょうとへ行きました",
+        "きのう、きょうとへいきました",
+        "きのうきょうとへいきました",
+        "きのう,きょうとへいきました",
+        "きのう, きょうとへいきました",
+        "わたしはきのう、きょうとに行きました",
+        "わたしはきのうきょうとに行きました",
+        "わたしはきのう,きょうとに行きました",
+        "わたしはきのう, きょうとに行きました",
+        "わたしはきのう、きょうとにいきました",
+        "わたしはきのうきょうとにいきました",
+        "わたしはきのう,きょうとにいきました",
+        "わたしはきのう, きょうとにいきました",
+        "わたしはきのう、きょうとへ行きました",
+        "わたしはきのうきょうとへ行きました",
+        "わたしはきのう,きょうとへ行きました",
+        "わたしはきのう, きょうとへ行きました",
+        "わたしはきのう、きょうとへいきました",
+        "わたしはきのうきょうとへいきました",
+        "わたしはきのう,きょうとへいきました",
+        "わたしはきのう, きょうとへいきました",
+        "きのうはきょうとに行きました",
+        "きのうはきょうとにいきました",
+        "kinō, Kyōto ni ikimashita",
+        "kinō Kyōto ni ikimashita",
+        "kinô, Kyôto ni ikimashita",
+        "kinô Kyôto ni ikimashita",
+        "kinoo, Kyooto ni ikimashita",
+        "kinoo Kyooto ni ikimashita",
+        "kinou, Kyouto ni ikimashita",
+        "kinou Kyouto ni ikimashita",
+        "kinō, Kyōto e ikimashita",
+        "kinō Kyōto e ikimashita",
+        "kinô, Kyôto e ikimashita",
+        "kinô Kyôto e ikimashita",
+        "kinoo, Kyooto e ikimashita",
+        "kinoo Kyooto e ikimashita",
+        "kinou, Kyouto e ikimashita",
+        "kinou Kyouto e ikimashita",
+        "watashi wa kinō, Kyōto ni ikimashita",
+        "watashi wa kinō Kyōto ni ikimashita",
+        "watashi wa kinô, Kyôto ni ikimashita",
+        "watashi wa kinô Kyôto ni ikimashita",
+        "watashi wa kinoo, Kyooto ni ikimashita",
+        "watashi wa kinoo Kyooto ni ikimashita",
+        "watashi wa kinou, Kyouto ni ikimashita",
+        "watashi wa kinou Kyouto ni ikimashita",
+        "watashi wa kinō, Kyōto e ikimashita",
+        "watashi wa kinō Kyōto e ikimashita",
+        "watashi wa kinô, Kyôto e ikimashita",
+        "watashi wa kinô Kyôto e ikimashita",
+        "watashi wa kinoo, Kyooto e ikimashita",
+        "watashi wa kinoo Kyooto e ikimashita",
+        "watashi wa kinou, Kyouto e ikimashita",
+        "watashi wa kinou Kyouto e ikimashita",
+        "kinō wa Kyōto ni ikimashita",
+        "kinô wa Kyôto ni ikimashita",
+        "kinoo wa Kyooto ni ikimashita",
+        "kinou wa Kyouto ni ikimashita"
+      ],
+      "feedback": [
+        { "match": "きのうにきょうとに行きました", "message": "Almost: きのう is measured from today, so it takes no に: きのう、きょうとに行きました." },
+        { "match": "きのうにきょうとにいきました", "message": "Almost: きのう is measured from today, so it takes no に: きのう、きょうとに行きました." },
+        { "match": "kinō ni Kyōto ni ikimashita", "message": "Almost: *kinō* is measured from today, so it takes no *ni*: *kinō, Kyōto ni ikimashita*." },
+        { "match": "kinô ni Kyôto ni ikimashita", "message": "Almost: *kinō* is measured from today, so it takes no *ni*: *kinō, Kyōto ni ikimashita*." },
+        { "match": "kinoo ni Kyooto ni ikimashita", "message": "Almost: *kinō* is measured from today, so it takes no *ni*: *kinō, Kyōto ni ikimashita*." },
+        { "match": "kinou ni Kyouto ni ikimashita", "message": "Almost: *kinō* is measured from today, so it takes no *ni*: *kinō, Kyōto ni ikimashita*." },
+        { "match": "きのう、きょうとに行きます", "message": "Almost: that is \"I will go\". For \"went\", use the past: 行きました." },
+        { "match": "きのうきょうとに行きます", "message": "Almost: that is \"I will go\". For \"went\", use the past: 行きました." },
+        { "match": "きのう,きょうとに行きます", "message": "Almost: that is \"I will go\". For \"went\", use the past: 行きました." },
+        { "match": "きのう, きょうとに行きます", "message": "Almost: that is \"I will go\". For \"went\", use the past: 行きました." },
+        { "match": "きのう、きょうとにいきます", "message": "Almost: that is \"I will go\". For \"went\", use the past: 行きました." },
+        { "match": "きのうきょうとにいきます", "message": "Almost: that is \"I will go\". For \"went\", use the past: 行きました." },
+        { "match": "きのう,きょうとにいきます", "message": "Almost: that is \"I will go\". For \"went\", use the past: 行きました." },
+        { "match": "きのう, きょうとにいきます", "message": "Almost: that is \"I will go\". For \"went\", use the past: 行きました." },
+        { "match": "kinō, Kyōto ni ikimasu", "message": "Almost: that is \"I will go\". For \"went\", use the past: *ikimashita*." },
+        { "match": "kinō Kyōto ni ikimasu", "message": "Almost: that is \"I will go\". For \"went\", use the past: *ikimashita*." },
+        { "match": "kinô, Kyôto ni ikimasu", "message": "Almost: that is \"I will go\". For \"went\", use the past: *ikimashita*." },
+        { "match": "kinô Kyôto ni ikimasu", "message": "Almost: that is \"I will go\". For \"went\", use the past: *ikimashita*." },
+        { "match": "kinoo, Kyooto ni ikimasu", "message": "Almost: that is \"I will go\". For \"went\", use the past: *ikimashita*." },
+        { "match": "kinoo Kyooto ni ikimasu", "message": "Almost: that is \"I will go\". For \"went\", use the past: *ikimashita*." },
+        { "match": "kinou, Kyouto ni ikimasu", "message": "Almost: that is \"I will go\". For \"went\", use the past: *ikimashita*." },
+        { "match": "kinou Kyouto ni ikimasu", "message": "Almost: that is \"I will go\". For \"went\", use the past: *ikimashita*." },
+        { "match": "きのう、きょうとで行きました", "message": "Almost: で marks where an action happens. For where you go, use に or へ." },
+        { "match": "きのうきょうとで行きました", "message": "Almost: で marks where an action happens. For where you go, use に or へ." },
+        { "match": "きのう,きょうとで行きました", "message": "Almost: で marks where an action happens. For where you go, use に or へ." },
+        { "match": "きのう, きょうとで行きました", "message": "Almost: で marks where an action happens. For where you go, use に or へ." },
+        { "match": "きのう、きょうとでいきました", "message": "Almost: で marks where an action happens. For where you go, use に or へ." },
+        { "match": "きのうきょうとでいきました", "message": "Almost: で marks where an action happens. For where you go, use に or へ." },
+        { "match": "きのう,きょうとでいきました", "message": "Almost: で marks where an action happens. For where you go, use に or へ." },
+        { "match": "きのう, きょうとでいきました", "message": "Almost: で marks where an action happens. For where you go, use に or へ." }
+      ],
+      "solution": "**きのう、きょうとに行きました。** (きのう、きょうとにいきました, *Kinō, Kyōto ni ikimashita.*) Time first, then the destination with に (or へ, said *e*), and the verb last, in the past. きのう, like あした and 今日, takes no に."
+    },
+    {
+      "id": "ja-day-de-place",
+      "type": "choice",
+      "prompt": "Fill the gap: としょかん＿ほんを読みます。 (I read books in the library.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The library is where the reading happens.",
+        "The place of an action takes the particle that also marks \"by bus\"."
+      ],
+      "options": [
+        { "id": "a", "label": "で", "correct": true, "feedback": "Yes: で marks the place where an action happens." },
+        { "id": "b", "label": "に", "correct": false, "feedback": "Not yet: に marks where you go to (としょかんに行きます). For where you do something, use で." },
+        { "id": "c", "label": "を", "correct": false, "feedback": "Not yet: を marks the object, here ほん, the thing you read." },
+        { "id": "d", "label": "と", "correct": false, "feedback": "Not yet: と means \"with\" or \"and\"." }
+      ],
+      "solution": "**で**: としょかんでほんを読みます (*toshokan de hon o yomimasu*). で marks where an action takes place; に marks where you are going: としょかんに行きます, \"I go to the library\"."
+    },
+    {
+      "id": "ja-day-by-bus",
+      "type": "choice",
+      "prompt": "Fill the gap: バス＿帰ります。 (I go home by bus.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The bus is the means, not the destination.",
+        "The same particle marks the place where an action happens."
+      ],
+      "options": [
+        { "id": "a", "label": "で", "correct": true, "feedback": "Yes: で marks the means: by bus, with chopsticks, in Japanese." },
+        { "id": "b", "label": "に", "correct": false, "feedback": "Not yet: バスに would be getting onto the bus, or going to it. For \"by bus\", use で." },
+        { "id": "c", "label": "と", "correct": false, "feedback": "Not yet: と is \"with\" a person: ともだちと帰ります." },
+        { "id": "d", "label": "を", "correct": false, "feedback": "Not yet: を marks an object, and you are not doing something to the bus." }
+      ],
+      "solution": "**で**: バスで帰ります (*basu de kaerimasu*). で marks the means: でんしゃで (by train), にほんごで (in Japanese). To ask \"how?\", say 何で (なにで): 何で帰りますか."
+    },
+    {
+      "id": "ja-day-ni-time",
+      "type": "choice",
+      "prompt": "Which sentence is correct?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Clock times take に.",
+        "Words measured from now, and the \"every\" words, do not."
+      ],
+      "options": [
+        { "id": "a", "label": "七時におきます。", "correct": true, "feedback": "Yes: a clock time takes に: I get up at seven." },
+        { "id": "b", "label": "あしたに行きます。", "correct": false, "feedback": "Not yet: あした (tomorrow) is measured from today and takes no に: あした行きます." },
+        { "id": "c", "label": "毎日にべんきょうします。", "correct": false, "feedback": "Not yet: 毎日 (every day) takes no に: 毎日べんきょうします." },
+        { "id": "d", "label": "きのうに見ました。", "correct": false, "feedback": "Not yet: きのう (yesterday) takes no に: きのう見ました." }
+      ],
+      "solution": "**七時におきます。** (しちじにおきます) Clock times, days of the week and dates take に. 今日, あした, きのう, 今朝, 今晩 and the \"every\" words 毎日, 毎朝, 毎晩 do not."
+    },
+    {
+      "id": "ja-day-what-time-up",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Ask a friend politely: *What time do you get up?* \"Get up\" is おきます *okimasu*. Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"What time\" is 何時 (なんじ).",
+        "A clock time takes に, and the question ends in か."
+      ],
+      "answers": [
+        "何時におきますか",
+        "なんじにおきますか",
+        "毎朝何時におきますか",
+        "まいあさなんじにおきますか",
+        "毎朝なんじにおきますか",
+        "まいあさ何時におきますか",
+        "nanji ni okimasu ka",
+        "maiasa nanji ni okimasu ka"
+      ],
+      "feedback": [
+        { "match": "何時おきますか", "message": "Almost: a clock time takes に, and so does the question 何時: 何時におきますか." },
+        { "match": "なんじおきますか", "message": "Almost: a clock time takes に, and so does the question 何時: 何時におきますか." },
+        { "match": "nanji okimasu ka", "message": "Almost: a clock time takes *ni*, and so does the question *nanji*: *nanji ni okimasu ka*." },
+        { "match": "何時におきます", "message": "Almost: add か to make it a question." },
+        { "match": "なんじにおきます", "message": "Almost: add か to make it a question." },
+        { "match": "nanji ni okimasu", "message": "Almost: add *ka* to make it a question." }
+      ],
+      "solution": "**何時におきますか。** (なんじにおきますか, *Nanji ni okimasu ka.*) The question word takes the same particle as its answer: 六時におきます → 何時におきますか. Add 毎朝 (まいあさ) for \"every morning\", with no に after it."
+    },
+    {
+      "id": "ja-day-wednesday",
+      "type": "choice",
+      "prompt": "Which day is 水曜日 (すいようび)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "水 is water.",
+        "The water star is Mercury, the planet of French *mercredi*."
+      ],
+      "options": [
+        { "id": "a", "label": "Wednesday", "correct": true, "feedback": "Yes: 水曜日, the day of water, the planet Mercury." },
+        { "id": "b", "label": "Tuesday", "correct": false, "feedback": "Not yet: Tuesday is 火曜日 (かようび), the day of fire." },
+        { "id": "c", "label": "Thursday", "correct": false, "feedback": "Not yet: Thursday is 木曜日 (もくようび), the day of wood." },
+        { "id": "d", "label": "Friday", "correct": false, "feedback": "Not yet: Friday is 金曜日 (きんようび), the day of metal." }
+      ],
+      "solution": "**Wednesday.** The week runs 月 (moon), 火 (fire), 水 (water), 木 (wood), 金 (metal), 土 (earth), 日 (sun), each followed by 曜日 (ようび): Monday is 月曜日, Sunday 日曜日."
+    },
+    {
+      "id": "ja-day-every-evening",
+      "type": "choice",
+      "prompt": "What does 毎晩ニュースを聞きます (まいばんニュースをききます) mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "毎 is \"every\", 晩 \"evening\".",
+        "聞きます is \"listen\", and ます is not a past."
+      ],
+      "options": [
+        { "id": "a", "label": "I listen to the news every evening.", "correct": true, "feedback": "Yes: 毎晩 (every evening), ニュースを (the news, as object), 聞きます (listen)." },
+        { "id": "b", "label": "I read the newspaper every morning.", "correct": false, "feedback": "Not yet: every morning would be 毎朝, and read 読みます." },
+        { "id": "c", "label": "I listened to the news last night.", "correct": false, "feedback": "Not yet: ます is not past, and 毎晩 means every evening." },
+        { "id": "d", "label": "I don't listen to the news in the evening.", "correct": false, "feedback": "Not yet: the negative would end in ません." }
+      ],
+      "solution": "**I listen to the news every evening.** 毎晩 (まいばん) takes no に; ニュース is the object with を; 聞きます (ききます) is listen. A habit is said with ます."
+    },
+    {
+      "id": "ja-day-with-friend",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say: *I'll go with a friend.* Friend is ともだち *tomodachi*. Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"With\" a person is と.",
+        "\"Go\" is 行きます (いきます), at the end."
+      ],
+      "answers": [
+        "ともだちと行きます",
+        "ともだちといきます",
+        "わたしはともだちと行きます",
+        "わたしはともだちといきます",
+        "tomodachi to ikimasu",
+        "watashi wa tomodachi to ikimasu"
+      ],
+      "feedback": [
+        { "match": "ともだちに行きます", "message": "Almost: に would make your friend the destination. \"With\" is と: ともだちと行きます." },
+        { "match": "ともだちにいきます", "message": "Almost: に would make your friend the destination. \"With\" is と: ともだちと行きます." },
+        { "match": "tomodachi ni ikimasu", "message": "Almost: *ni* would make your friend the destination. \"With\" is *to*: *tomodachi to ikimasu*." },
+        { "match": "ともだちで行きます", "message": "Almost: で is for the means (by bus). With a person, use と." },
+        { "match": "ともだちでいきます", "message": "Almost: で is for the means (by bus). With a person, use と." },
+        { "match": "tomodachi de ikimasu", "message": "Almost: *de* is for the means (by bus). With a person, use *to*." }
+      ],
+      "solution": "**ともだちと行きます。** (ともだちといきます, *Tomodachi to ikimasu.*) と after a person is \"with\". Between two nouns, と is \"and\": パンとコーヒー. To ask \"with whom?\": だれと行きますか."
+    },
+    {
+      "id": "ja-day-no-tv",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say politely: *I didn't watch TV.* TV is テレビ *terebi*. Type kana, kanji or romaji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"Watch\" is 見ます (みます).",
+        "The polite past negative ends in 〜ませんでした."
+      ],
+      "answers": [
+        "テレビを見ませんでした",
+        "テレビをみませんでした",
+        "テレビは見ませんでした",
+        "テレビはみませんでした",
+        "わたしはテレビを見ませんでした",
+        "わたしはテレビをみませんでした",
+        "わたしはテレビは見ませんでした",
+        "わたしはテレビはみませんでした",
+        "terebi o mimasen deshita",
+        "terebi wo mimasen deshita",
+        "terebi wa mimasen deshita",
+        "watashi wa terebi o mimasen deshita",
+        "watashi wa terebi wo mimasen deshita",
+        "watashi wa terebi wa mimasen deshita"
+      ],
+      "feedback": [
+        { "match": "テレビを見ません", "message": "Almost: that is \"I don't watch TV\". For the past, add でした: 見ませんでした." },
+        { "match": "テレビをみません", "message": "Almost: that is \"I don't watch TV\". For the past, add でした: 見ませんでした." },
+        { "match": "terebi o mimasen", "message": "Almost: that is \"I don't watch TV\". For the past, add *deshita*: *mimasen deshita*." },
+        { "match": "terebi wo mimasen", "message": "Almost: that is \"I don't watch TV\". For the past, add *deshita*: *mimasen deshita*." },
+        { "match": "テレビを見ました", "message": "Almost: that is \"I watched TV\". For \"didn't\", use 見ませんでした." },
+        { "match": "テレビをみました", "message": "Almost: that is \"I watched TV\". For \"didn't\", use 見ませんでした." },
+        { "match": "terebi o mimashita", "message": "Almost: that is \"I watched TV\". For \"didn't\", use *mimasen deshita*." },
+        { "match": "terebi wo mimashita", "message": "Almost: that is \"I watched TV\". For \"didn't\", use *mimasen deshita*." }
+      ],
+      "solution": "**テレビを見ませんでした。** (テレビをみませんでした, *Terebi o mimasen deshita.*) ません + でした gives the polite past negative. With は instead of を, テレビは見ませんでした contrasts TV with something else you did."
+    },
+    {
+      "id": "ja-day-sunday-answer",
+      "type": "choice",
+      "prompt": "A colleague asks: 日曜日に何をしましたか (What did you do on Sunday?). Which answer is correct?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The question is in the past.",
+        "Home is where the reading happened, so it needs the particle for the place of an action."
+      ],
+      "options": [
+        { "id": "a", "label": "うちでほんを読みました。", "correct": true, "feedback": "Yes: うちで (at home), ほんを (a book), 読みました (read, past)." },
+        { "id": "b", "label": "うちにほんを読みました。", "correct": false, "feedback": "Not yet: に marks where you go. The place where an action happens takes で: うちで." },
+        { "id": "c", "label": "うちでほんを読みます。", "correct": false, "feedback": "Not yet: 読みます is \"I read\" or \"I will read\". The question asks about Sunday, in the past: 読みました." },
+        { "id": "d", "label": "うちでほんが読みました。", "correct": false, "feedback": "Not yet: the thing you read is the object, marked with を: ほんを." }
+      ],
+      "solution": "**うちでほんを読みました。** (よみました, *Uchi de hon o yomimashita.*) I read a book at home. Answer a past question with a past verb, mark the place of the action with で and the object with を."
+    }
+  ]
+}

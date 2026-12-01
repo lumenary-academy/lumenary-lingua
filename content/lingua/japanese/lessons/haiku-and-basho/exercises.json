@@ -1,0 +1,243 @@
+{
+  "lesson": "haiku-and-basho",
+  "exercises": [
+    {
+      "id": "ja-haiku-tokyo-beats",
+      "type": "choice",
+      "prompt": "A poet counts the 音 (beats) of 東京 (とうきょう). How many are there?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Write the word in kana and count the beats, not the syllables an English ear hears.",
+        "きょ is one beat; each う of a long vowel is a beat of its own."
+      ],
+      "options": [
+        { "id": "a", "label": "2", "correct": false, "feedback": "Not yet: two is the English count of syllables. Japanese poets count beats (morae)." },
+        { "id": "b", "label": "3", "correct": false, "feedback": "Not yet: count again with the long vowels: と・う・きょ・う." },
+        { "id": "c", "label": "4", "correct": true, "feedback": "Yes: と・う・きょ・う, four beats. The small ょ joins き, and each long う counts." },
+        { "id": "d", "label": "6", "correct": false, "feedback": "Not yet: the small ょ does not make a beat of its own; it joins き to make きょ." }
+      ],
+      "solution": "**Four**: と・う・きょ・う. In a haiku, a small ゃ, ゅ or ょ joins the kana before it, while the small っ, ん and the second half of a long vowel each count as a beat. That is why 東京 is two syllables in English but four 音 in Japanese."
+    },
+    {
+      "id": "ja-haiku-five-beats",
+      "type": "choice",
+      "prompt": "Which of these has exactly five 音, enough for the first line (上五) of a haiku?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Read each one in kana and tap out the beats.",
+        "東京駅 is とうきょうえき; 中学生 is ちゅうがくせい; 夕立 is ゆうだち."
+      ],
+      "options": [
+        { "id": "a", "label": "東京駅 (とうきょうえき)", "correct": false, "feedback": "Not yet: と・う・きょ・う・え・き is six beats, one too many." },
+        { "id": "b", "label": "夕立や (ゆうだちや)", "correct": true, "feedback": "Yes: ゆ・う・だ・ち・や, five beats, with a cutting word to end the line." },
+        { "id": "c", "label": "中学生 (ちゅうがくせい)", "correct": false, "feedback": "Not yet: ちゅ・う・が・く・せ・い is six beats. Remember the long vowels count." },
+        { "id": "d", "label": "切手 (きって)", "correct": false, "feedback": "Not yet: き・っ・て is three beats; the small っ counts, but three is still short." }
+      ],
+      "solution": "**夕立や**: ゆ・う・だ・ち・や, five. 東京駅 and 中学生 have six beats each, because the long vowels count; 切手 has three, the small っ counting as one. Six beats in a first line would be 字余り (じあまり), a beat too many: allowed, but not exact."
+    },
+    {
+      "id": "ja-haiku-koharu",
+      "type": "choice",
+      "prompt": "小春 (こはる) literally means \"little spring\". In the haiku almanac, which season does it belong to?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It describes a few mild days, the kind that make you think of spring.",
+        "They come in the early part of a colder season."
+      ],
+      "options": [
+        { "id": "a", "label": "spring", "correct": false, "feedback": "Not yet: the name says spring, but the days it describes come months earlier." },
+        { "id": "b", "label": "summer", "correct": false, "feedback": "Not yet: summer needs no reminder of spring's mildness." },
+        { "id": "c", "label": "autumn", "correct": false, "feedback": "Almost: it is close, but on the old calendar these mild days fall after the start of the next season." },
+        { "id": "d", "label": "winter", "correct": true, "feedback": "Yes: 小春 is the mild weather of early winter, warm enough to feel like spring." }
+      ],
+      "solution": "**Winter.** 小春 names the calm, sunny days of early winter, which feel like spring. The almanac (歳時記) follows the old calendar, in which winter began in early November; that is also why 朝顔 (morning glory) and 七夕 are autumn words."
+    },
+    {
+      "id": "ja-haiku-ya",
+      "type": "choice",
+      "prompt": "In the first line of Bashō's old-pond haiku, 古池や, what does や do?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is one of the three common 切れ字.",
+        "Think of a dash, or a breath held before the next image."
+      ],
+      "options": [
+        { "id": "a", "label": "It links two nouns: \"the old pond and …\"", "correct": false, "feedback": "Not yet: that is the listing や of 本やノート. In a haiku, や after the first five is a cutting word." },
+        { "id": "b", "label": "It is a cutting word: an exclamation that sets the old pond apart and makes a pause", "correct": true, "feedback": "Yes: や cuts the poem after the first line and holds the reader on the image of the pond." },
+        { "id": "c", "label": "It asks a question: \"is it an old pond?\"", "correct": false, "feedback": "Not yet: classical や can ask a question elsewhere, but here it is an exclamation and a cut." },
+        { "id": "d", "label": "It marks the subject of 飛び込む", "correct": false, "feedback": "Not yet: the frog, not the pond, jumps in, and や is not a subject marker." }
+      ],
+      "solution": "**A cutting word (切れ字).** や after the first five beats names an image and stops, like a dash or a held breath. The poem then turns to the frog and the sound of water. The や of lists (本やノート, \"books, notebooks and so on\") is a different use."
+    },
+    {
+      "id": "ja-haiku-kawazu",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "In Bashō's old-pond haiku, how is 蛙 read? Type it in kana.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Not the everyday word for a frog, but the older, poetic one.",
+        "It fills three beats of the middle line: _ _ _ とびこむ."
+      ],
+      "answers": [
+        "かわず",
+        "かはづ"
+      ],
+      "feedback": [
+        { "match": "かえる", "message": "Almost: かえる is the everyday word. In the poem 蛙 is read かわず, the poetic word, which also gives the middle line its seven beats." }
+      ],
+      "solution": "**かわず.** The middle line is かわずとびこむ, seven beats. かえる is the everyday word for a frog; かわず is the older, poetic one, still used in haiku. In the historical kana spelling it is written かはづ."
+    },
+    {
+      "id": "ja-haiku-season",
+      "type": "choice",
+      "prompt": "In which season is Bashō's old-pond haiku set, and which word tells you?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look for the season word (季語).",
+        "Frogs wake and call when the weather warms."
+      ],
+      "options": [
+        { "id": "a", "label": "Spring: 蛙", "correct": true, "feedback": "Yes: 蛙 (かわず) is a spring season word." },
+        { "id": "b", "label": "Summer: 水", "correct": false, "feedback": "Not yet: 水 on its own is not a season word. Look at the creature in the poem." },
+        { "id": "c", "label": "Autumn: 古池", "correct": false, "feedback": "Not yet: an old pond suggests age and stillness, but it is not a season word." },
+        { "id": "d", "label": "None: Bashō used no season word", "correct": false, "feedback": "Not yet: the poem has a season word, and it is the only living thing in it." }
+      ],
+      "solution": "**Spring, from 蛙.** The frog is a spring season word in the almanac. Neither 古池 nor 水の音 names a season; the frog places the poem in spring, with its new warmth, and makes the stillness of the old pond stand out."
+    },
+    {
+      "id": "ja-haiku-new",
+      "type": "choice",
+      "prompt": "Why did Bashō's old-pond haiku strike readers as new?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Think of how frogs appeared in classical court poetry.",
+        "What sound does Bashō's frog make?"
+      ],
+      "options": [
+        { "id": "a", "label": "It was the first Japanese poem about a frog", "correct": false, "feedback": "Not yet: frogs had appeared in poetry for centuries, praised for their song." },
+        { "id": "b", "label": "Instead of the frog's song, it gives the plain sound of a frog jumping into water", "correct": true, "feedback": "Yes: Bashō replaced the frog's famous voice with a splash and the stillness after it." },
+        { "id": "c", "label": "It was the first poem in 5-7-5", "correct": false, "feedback": "Not yet: 5-7-5 opening verses (発句) were centuries old by Bashō's time." },
+        { "id": "d", "label": "It had no season word", "correct": false, "feedback": "Not yet: 蛙 is its season word." }
+      ],
+      "solution": "**It replaced the frog's song with the sound of water.** Court poets praised the frog's voice, often with the yellow kerria flower. Bashō chose a plain, neglected pond, a frog that makes no call, and a small splash that leaves silence behind: an everyday scene, closely observed, in place of an expected image."
+    },
+    {
+      "id": "ja-haiku-chushichi",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Type the middle seven beats (中七) of Bashō's old-pond haiku. Type kana or kanji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The first line is 古池や; the last is 水の音.",
+        "The middle line is the frog and what it does: seven beats."
+      ],
+      "answers": [
+        "蛙飛び込む",
+        "かわずとびこむ",
+        "蛙飛びこむ",
+        "蛙とび込む",
+        "蛙とびこむ",
+        "かわず飛び込む",
+        "かわず飛びこむ",
+        "かわずとび込む"
+      ],
+      "feedback": [
+        { "match": "かえるとびこむ", "message": "Almost: the verb is right, but in the poem 蛙 is read かわず, which also makes the line exactly seven beats." },
+        { "match": "蛙飛び込んだ", "message": "Almost: the poem is in the present, 飛び込む, not the past." },
+        { "match": "かわずとびこんだ", "message": "Almost: the poem is in the present, 飛び込む, not the past." },
+        { "match": "蛙飛びこんだ", "message": "Almost: the poem is in the present, 飛び込む, not the past." },
+        { "match": "蛙とび込んだ", "message": "Almost: the poem is in the present, 飛び込む, not the past." },
+        { "match": "蛙とびこんだ", "message": "Almost: the poem is in the present, 飛び込む, not the past." },
+        { "match": "かわず飛び込んだ", "message": "Almost: the poem is in the present, 飛び込む, not the past." },
+        { "match": "かわず飛びこんだ", "message": "Almost: the poem is in the present, 飛び込む, not the past." },
+        { "match": "かわずとび込んだ", "message": "Almost: the poem is in the present, 飛び込む, not the past." }
+      ],
+      "solution": "**蛙飛び込む** (かわずとびこむ): か・わ・ず・と・び・こ・む, seven beats. It is the only action in the poem, in the present tense, between the stillness of 古池や and the sound of 水の音."
+    },
+    {
+      "id": "ja-haiku-saijiki",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "What is the Japanese word for the almanac in which poets look up season words? Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Three kanji: year, time and record.",
+        "It begins さい…"
+      ],
+      "answers": [
+        "歳時記",
+        "さいじき"
+      ],
+      "feedback": [
+        { "match": "季語", "message": "Almost: 季語 is a season word. The book that collects them is the 歳時記 (さいじき)." },
+        { "match": "きご", "message": "Almost: 季語 is a season word. The book that collects them is the 歳時記 (さいじき)." }
+      ],
+      "solution": "**歳時記** (さいじき): an almanac of season words arranged by season, spring, summer, autumn, winter and the New Year, each word explained and illustrated with example poems. A 季語 is one of the words it lists."
+    },
+    {
+      "id": "ja-haiku-kana",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "This haiku was written for the course: 新米の湯気立ちのぼる朝餉かな. Type the cutting word it contains.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Cutting words often come after the first five beats, or at the very end.",
+        "Look at the last two kana."
+      ],
+      "answers": [
+        "かな"
+      ],
+      "feedback": [
+        { "match": "の", "message": "Not yet: の here simply links 新米 and 湯気. Look at the end of the poem." }
+      ],
+      "solution": "**かな.** At the end of a haiku, かな is an exclamation of feeling, close to \"how …!\" or \"ah, …\". It is related to modern かな (\"I wonder\"), but in a haiku it asks nothing: it sighs over the steaming breakfast of new rice. 新米 is the season word, autumn."
+    },
+    {
+      "id": "ja-haiku-senryu",
+      "type": "choice",
+      "prompt": "This verse was written for the course: 既読だけついて返事はまだ来ない. What kind of poem is it, and why?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Is there a season word in it?",
+        "What is it about: nature, or people and their habits?"
+      ],
+      "options": [
+        { "id": "a", "label": "A haiku, because it is 5-7-5", "correct": false, "feedback": "Not yet: 5-7-5 alone does not make a haiku. Look for a season word." },
+        { "id": "b", "label": "A 川柳: 5-7-5 about people's ways, with no season word", "correct": true, "feedback": "Yes: it is wry, about people, and has no season word." },
+        { "id": "c", "label": "A 短歌, because it is about feelings", "correct": false, "feedback": "Not yet: a 短歌 is 5-7-5-7-7, thirty-one beats." },
+        { "id": "d", "label": "A 発句, the opening of a linked poem", "correct": false, "feedback": "Not yet: an opening verse needed a season word and a cut." }
+      ],
+      "solution": "**A 川柳 (せんりゅう).** It has the 5-7-5 shape, き・ど・く・だ・け / つ・い・て・へ・ん・じ・は / ま・だ・こ・な・い, but no season word, and its subject is human behaviour, a message read and not answered. That wry look at people is what 川柳 is for."
+    },
+    {
+      "id": "ja-haiku-shiki",
+      "type": "choice",
+      "prompt": "Which poet, in the 1890s, made 俳句 the usual name for the independent poem and argued for 写生, sketching from life?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "He came from Matsuyama and was a close friend of Natsume Sōseki.",
+        "He died young, at thirty-four."
+      ],
+      "options": [
+        { "id": "a", "label": "Matsuo Bashō (松尾芭蕉)", "correct": false, "feedback": "Not yet: Bashō lived two centuries earlier, and wrote opening verses of linked poetry." },
+        { "id": "b", "label": "Yosa Buson (与謝蕪村)", "correct": false, "feedback": "Not yet: Buson, the painter-poet of the eighteenth century, was the poet this reformer championed." },
+        { "id": "c", "label": "Kobayashi Issa (小林一茶)", "correct": false, "feedback": "Not yet: Issa, the poet of small creatures, died in 1828." },
+        { "id": "d", "label": "Masaoka Shiki (正岡子規)", "correct": true, "feedback": "Yes: Shiki renewed the form in the 1890s and wrote through years of illness." }
+      ],
+      "solution": "**Masaoka Shiki** (正岡子規, 1867–1902). He made 俳句 the standard name, urged poets to describe what they actually saw (写生), criticised the worship of Bashō and championed Buson. Bashō (1644–1694), Buson (1716–1784) and Issa (1763–1828) came before him."
+    }
+  ]
+}

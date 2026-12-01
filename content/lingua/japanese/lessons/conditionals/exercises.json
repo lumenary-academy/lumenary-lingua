@@ -1,0 +1,353 @@
+{
+  "lesson": "conditionals",
+  "exercises": [
+    {
+      "id": "ja-cond-ikeba",
+      "type": "choice",
+      "prompt": "What is the ば form of 行く?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "行く is a group 1 (godan) verb.",
+        "Move the last sound to the え column and add ば."
+      ],
+      "options": [
+        { "id": "a", "label": "行けば", "correct": true, "feedback": "Yes: く → け, then ば." },
+        { "id": "b", "label": "行ったら", "correct": false, "feedback": "Not yet: 行ったら is the たら form. The ば form is 行けば." },
+        { "id": "c", "label": "行くば", "correct": false, "feedback": "Not yet: ば does not attach to the dictionary form; the last sound changes first: 行けば." },
+        { "id": "d", "label": "行かれば", "correct": false, "feedback": "Not yet: there is no such form. The ば form of a godan verb uses the え column: 行けば." }
+      ],
+      "solution": "**行けば.** Godan verbs move their last sound to the え column and add ば: 書く → 書けば, 読む → 読めば, 待つ → 待てば. Ichidan verbs change る to れば (見る → 見れば); する → すれば, 来る → 来れば (くれば)."
+    },
+    {
+      "id": "ja-cond-tabetara",
+      "type": "choice",
+      "prompt": "What is the たら form of 食べる?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The たら form is the plain past + ら.",
+        "The plain past of 食べる is 食べた."
+      ],
+      "options": [
+        { "id": "a", "label": "食べたら", "correct": true, "feedback": "Yes: 食べた + ら." },
+        { "id": "b", "label": "食べれば", "correct": false, "feedback": "Not yet: 食べれば is the ば form." },
+        { "id": "c", "label": "食べるたら", "correct": false, "feedback": "Not yet: たら is built on the past, not the dictionary form: 食べた + ら." },
+        { "id": "d", "label": "食べったら", "correct": false, "feedback": "Not yet: there is no small っ here. Ichidan verbs simply take た: 食べた, 食べたら." }
+      ],
+      "solution": "**食べたら.** If you can make the plain past, you can make the たら form: 書いた → 書いたら, 読んだ → 読んだら, した → したら, 来た → 来たら (きたら)."
+    },
+    {
+      "id": "ja-cond-yasukereba",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Write the ば form of the adjective 安い (やすい, cheap). Type kana or kanji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "い-adjectives drop their final い.",
+        "Then they add ければ."
+      ],
+      "answers": [
+        "安ければ",
+        "やすければ"
+      ],
+      "feedback": [
+        { "match": "安いば", "message": "Not yet: drop the い and add ければ: 安ければ." },
+        { "match": "やすいば", "message": "Not yet: drop the い and add ければ: 安ければ." },
+        { "match": "安かったら", "message": "Almost: 安かったら is the たら form. The ば form is 安ければ." },
+        { "match": "やすかったら", "message": "Almost: 安かったら is the たら form. The ば form is 安ければ." },
+        { "match": "安いなら", "message": "Almost: that is the なら form. The ば form is 安ければ." },
+        { "match": "やすいなら", "message": "Almost: that is the なら form. The ば form is 安ければ." }
+      ],
+      "solution": "**安ければ** (やすければ). い-adjectives replace い with ければ: 高い → 高ければ, and いい → よければ. 「安ければ、買います。」 If it's cheap, I'll buy it."
+    },
+    {
+      "id": "ja-cond-button",
+      "type": "choice",
+      "prompt": "Choose the best word for the gap: このボタンを押す（　）、お湯 (おゆ) が出ます。 (Press this button and hot water comes out.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Hot water comes out every time: the result is automatic.",
+        "Which conditional is used for machines, nature and directions?"
+      ],
+      "options": [
+        { "id": "a", "label": "と", "correct": true, "feedback": "Yes: と is for what follows automatically, every time, as with a machine." },
+        { "id": "b", "label": "なら", "correct": false, "feedback": "Not yet: なら responds to something someone has said (\"if, as you say…\"). Here the result is automatic: と." },
+        { "id": "c", "label": "ても", "correct": false, "feedback": "Not yet: 押しても would mean \"even if you press it\", and ても follows the te-form." }
+      ],
+      "solution": "**と**: このボタンを押すと、お湯が出ます。 と describes what always and automatically follows: machines, nature (春になると、桜が咲きます), habits and directions (まっすぐ行くと、駅があります)."
+    },
+    {
+      "id": "ja-cond-arrive",
+      "type": "choice",
+      "prompt": "Which sentence says **Please call me when you get to the station**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The second half is a request.",
+        "Which conditional can be followed by anything, including a request?"
+      ],
+      "options": [
+        { "id": "a", "label": "駅に着いたら、電話してください。", "correct": true, "feedback": "Yes: たら looks at the moment after you arrive, and it can be followed by a request." },
+        { "id": "b", "label": "駅に着くと、電話してください。", "correct": false, "feedback": "Not yet: と describes what follows automatically, so it cannot introduce a request." },
+        { "id": "c", "label": "駅に着けば、電話してください。", "correct": false, "feedback": "Almost: after an action, ば does not like a request in the second half. たら is the natural choice." },
+        { "id": "d", "label": "駅に着いても、電話してください。", "correct": false, "feedback": "Not yet: 着いても means \"even if you arrive\"." }
+      ],
+      "solution": "**駅に着いたら、電話してください。** たら means *when* or *once* for something sure to happen, and it can be followed by a request, an invitation or a plan. と cannot, and ば after an action avoids it."
+    },
+    {
+      "id": "ja-cond-advice",
+      "type": "choice",
+      "prompt": "A: 今度、北海道 (ほっかいどう) に行きたいです。 B: 北海道に（　）、冬がいいですよ。雪まつり (ゆきまつり) がありますから。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "B is responding to what A has just said.",
+        "The advice (choose winter) applies before the trip."
+      ],
+      "options": [
+        { "id": "a", "label": "行くなら", "correct": true, "feedback": "Yes: なら takes up A's plan and gives advice that applies before the trip." },
+        { "id": "b", "label": "行くと", "correct": false, "feedback": "Not yet: と is for automatic results, not for advice on someone's plan." },
+        { "id": "c", "label": "行ったら", "correct": false, "feedback": "Almost: 行ったら means \"once you've got there\". Choosing the season comes before the trip, so なら fits." },
+        { "id": "d", "label": "行っても", "correct": false, "feedback": "Not yet: 行っても means \"even if you go\"." }
+      ],
+      "solution": "**行くなら.** なら responds to what the other person has said (\"if you're going to Hokkaido…\") and allows advice for before the event. Compare 北海道に行ったら、ラーメンを食べてください: once you are there, eat ramen."
+    },
+    {
+      "id": "ja-cond-discovery",
+      "type": "choice",
+      "prompt": "What does this sentence mean? 家に帰ったら、荷物 (にもつ) が届いて (とどいて) いました。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Both halves are in the past.",
+        "〜たら、〜た tells what you found."
+      ],
+      "options": [
+        { "id": "a", "label": "When I got home, a parcel had arrived.", "correct": true, "feedback": "Yes: 〜たら、〜た describes a discovery: what you found when you did something." },
+        { "id": "b", "label": "If I go home, a parcel will arrive.", "correct": false, "feedback": "Not yet: the second half is past (いました), so this is about something that happened." },
+        { "id": "c", "label": "Even though I went home, the parcel hadn't arrived.", "correct": false, "feedback": "Not yet: \"even though\" would be 帰っても, and 届いていました is positive." },
+        { "id": "d", "label": "I should have gone home for the parcel.", "correct": false, "feedback": "Not yet: regret is 〜ばよかった." }
+      ],
+      "solution": "**When I got home, a parcel had arrived.** With the second half in the past, たら tells what you discovered: 窓を開けたら、雪だった (I opened the window and found snow). The second half is something you did not control."
+    },
+    {
+      "id": "ja-cond-regret",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Complete with 出る (でる, to leave): 電車に遅れました。もっと早く (はやく)＿＿＿。 (I missed the train. I should have left earlier.) Type the missing words in kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Regret: \"it would have been good if…\"",
+        "The ば form of 出る + よかった."
+      ],
+      "answers": [
+        "出ればよかった",
+        "でればよかった",
+        "出ればよかったです",
+        "でればよかったです",
+        "出たらよかった",
+        "でたらよかった",
+        "出たらよかったです",
+        "でたらよかったです"
+      ],
+      "feedback": [
+        { "match": "出ればいい", "message": "Almost: 〜ばいい gives advice for now. For regret about the past, use 〜ばよかった: 出ればよかった." },
+        { "match": "でればいい", "message": "Almost: 〜ばいい gives advice for now. For regret about the past, use 〜ばよかった: 出ればよかった." },
+        { "match": "出ればいいです", "message": "Almost: 〜ばいい gives advice for now. For regret about the past, use 〜ばよかった: 出ればよかった." },
+        { "match": "でればいいです", "message": "Almost: 〜ばいい gives advice for now. For regret about the past, use 〜ばよかった: 出ればよかった." },
+        { "match": "出ればよかったでした", "message": "Almost: よかった is already past; make it polite with です: 出ればよかったです." },
+        { "match": "でればよかったでした", "message": "Almost: よかった is already past; make it polite with です: 出ればよかったです." }
+      ],
+      "solution": "**出ればよかった** (or 出ればよかったです). 〜ばよかった, literally \"it would have been good if\", is the everyday way to express regret. 出たらよかった is also heard in conversation."
+    },
+    {
+      "id": "ja-cond-rest",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "A colleague looks exhausted. Suggest politely: **Why don't you rest a little?** Use 休む (やすむ). Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Suggestions use the たら form + どうですか.",
+        "The たら form of 休む is 休んだら."
+      ],
+      "answers": [
+        "少し休んだらどうですか",
+        "すこしやすんだらどうですか",
+        "少しやすんだらどうですか",
+        "すこし休んだらどうですか",
+        "ちょっと休んだらどうですか",
+        "ちょっとやすんだらどうですか",
+        "休んだらどうですか",
+        "やすんだらどうですか",
+        "少し休んだらいかがですか",
+        "すこしやすんだらいかがですか",
+        "少しやすんだらいかがですか",
+        "すこし休んだらいかがですか",
+        "ちょっと休んだらいかがですか",
+        "ちょっとやすんだらいかがですか",
+        "休んだらいかがですか",
+        "やすんだらいかがですか"
+      ],
+      "feedback": [
+        { "match": "少し休んだらどう", "message": "Almost: that is the casual version, for friends. To a colleague, add ですか: 少し休んだらどうですか." },
+        { "match": "すこしやすんだらどう", "message": "Almost: that is the casual version, for friends. To a colleague, add ですか: 少し休んだらどうですか." },
+        { "match": "少しやすんだらどう", "message": "Almost: that is the casual version, for friends. To a colleague, add ですか: 少し休んだらどうですか." },
+        { "match": "すこし休んだらどう", "message": "Almost: that is the casual version, for friends. To a colleague, add ですか: 少し休んだらどうですか." },
+        { "match": "少し休んだら", "message": "Almost: that is the casual version, for friends. To a colleague, add どうですか: 少し休んだらどうですか." },
+        { "match": "すこしやすんだら", "message": "Almost: that is the casual version, for friends. To a colleague, add どうですか: 少し休んだらどうですか." },
+        { "match": "少しやすんだら", "message": "Almost: that is the casual version, for friends. To a colleague, add どうですか: 少し休んだらどうですか." },
+        { "match": "すこし休んだら", "message": "Almost: that is the casual version, for friends. To a colleague, add どうですか: 少し休んだらどうですか." },
+        { "match": "少し休めばどうですか", "message": "Almost: suggestions are usually made with たら: 少し休んだらどうですか." },
+        { "match": "すこしやすめばどうですか", "message": "Almost: suggestions are usually made with たら: 少し休んだらどうですか." },
+        { "match": "少しやすめばどうですか", "message": "Almost: suggestions are usually made with たら: 少し休んだらどうですか." },
+        { "match": "すこし休めばどうですか", "message": "Almost: suggestions are usually made with たら: 少し休んだらどうですか." }
+      ],
+      "solution": "**少し休んだらどうですか。** 〜たらどうですか is the everyday suggestion; 〜たらいかがですか is politer still. Among friends, 休んだら？ is enough. Because it is direct, people avoid making suggestions this way to a superior."
+    },
+    {
+      "id": "ja-cond-even-if",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say: **Even if it rains, I'll go.** Type kana or kanji, polite or plain.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Even if\" is the te-form + も.",
+        "The te-form of 降る (ふる) is 降って."
+      ],
+      "answers": [
+        "雨が降っても行きます",
+        "あめがふってもいきます",
+        "雨が降ってもいきます",
+        "雨がふっても行きます",
+        "雨がふってもいきます",
+        "あめが降っても行きます",
+        "あめが降ってもいきます",
+        "あめがふっても行きます",
+        "雨が降っても行く",
+        "あめがふってもいく",
+        "雨が降ってもいく",
+        "雨がふっても行く",
+        "雨がふってもいく",
+        "あめが降っても行く",
+        "あめが降ってもいく",
+        "あめがふっても行く",
+        "雨でも行きます",
+        "あめでもいきます",
+        "雨でもいきます",
+        "あめでも行きます",
+        "雨でも行く",
+        "あめでもいく",
+        "雨でもいく",
+        "あめでも行く"
+      ],
+      "feedback": [
+        { "match": "雨が降ったら行きます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "あめがふったらいきます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "雨が降ったらいきます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "雨がふったら行きます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "雨がふったらいきます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "あめが降ったら行きます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "あめが降ったらいきます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "あめがふったら行きます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "雨が降れば行きます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "あめがふればいきます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "雨が降ればいきます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "雨がふれば行きます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "雨がふればいきます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "あめが降れば行きます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "あめが降ればいきます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "あめがふれば行きます", "message": "Not yet: that says \"if it rains, I'll go\". For \"even if\", use the te-form + も: 降っても." },
+        { "match": "雨が降るても行きます", "message": "Almost: ても follows the te-form: 降って + も = 降っても." },
+        { "match": "あめがふるてもいきます", "message": "Almost: ても follows the te-form: 降って + も = 降っても." },
+        { "match": "雨が降るてもいきます", "message": "Almost: ても follows the te-form: 降って + も = 降っても." },
+        { "match": "雨がふるても行きます", "message": "Almost: ても follows the te-form: 降って + も = 降っても." },
+        { "match": "雨がふるてもいきます", "message": "Almost: ても follows the te-form: 降って + も = 降っても." },
+        { "match": "あめが降るても行きます", "message": "Almost: ても follows the te-form: 降って + も = 降っても." },
+        { "match": "あめが降るてもいきます", "message": "Almost: ても follows the te-form: 降って + も = 降っても." },
+        { "match": "あめがふるても行きます", "message": "Almost: ても follows the te-form: 降って + も = 降っても." }
+      ],
+      "solution": "**雨が降っても行きます。** The te-form + も means \"even if\". With a noun, でも does the same job: 雨でも行きます. For the past, it means \"even though\": 雨が降っても、試合はありました."
+    },
+    {
+      "id": "ja-cond-shoes",
+      "type": "choice",
+      "prompt": "At a friend's front door, you want to ask **Where should I put my shoes?** Which question is right? (靴, くつ: shoes; 置く, おく: to put)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You are asking for instructions about what to do now.",
+        "The set pattern is the ば form + いいですか."
+      ],
+      "options": [
+        { "id": "a", "label": "靴はどこに置けばいいですか。", "correct": true, "feedback": "Yes: 〜ばいいですか asks what you should do." },
+        { "id": "b", "label": "靴はどこに置けばよかったですか。", "correct": false, "feedback": "Not yet: 〜ばよかった looks back with regret. You are asking about now." },
+        { "id": "c", "label": "靴はどこに置いたらどうですか。", "correct": false, "feedback": "Not yet: 〜たらどうですか makes a suggestion to someone else (\"why don't you…?\")." },
+        { "id": "d", "label": "靴はどこに置くなら、いいですか。", "correct": false, "feedback": "Not yet: なら does not form this question. Use the ば form + いいですか." }
+      ],
+      "solution": "**靴はどこに置けばいいですか。** 〜ばいいですか (or, in speech, 〜たらいいですか) is how Japanese asks for instructions: どうすればいいですか, 何時に行けばいいですか."
+    },
+    {
+      "id": "ja-cond-unnatural",
+      "type": "choice",
+      "prompt": "Which sentence sounds **unnatural** to a Japanese ear?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "One conditional cannot be followed by a request.",
+        "It is the one for automatic results."
+      ],
+      "options": [
+        { "id": "a", "label": "駅に着くと、電話してください。", "correct": true, "feedback": "Yes, this is the odd one: と describes automatic results and cannot introduce a request. Say 着いたら." },
+        { "id": "b", "label": "春になると、暖かくなります。", "correct": false, "feedback": "This one is natural: spring brings warmth every year, a perfect use of と." },
+        { "id": "c", "label": "時間があれば、手伝ってください。", "correct": false, "feedback": "This one is natural: when the ば clause is a state (ある), a request can follow." },
+        { "id": "d", "label": "駅に着いたら、電話してください。", "correct": false, "feedback": "This one is natural: たら can be followed by a request." }
+      ],
+      "solution": "**駅に着くと、電話してください** is the unnatural one. と is for what follows automatically, so its second half cannot be a request, an invitation or a decision. たら can lead to anything, and ば can lead to a request when its clause is a state (時間があれば)."
+    },
+    {
+      "id": "ja-cond-must",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Complete: 明日は六時に＿＿＿。 (I have to get up at six tomorrow.) Use 起きる (おきる). Type the missing words in kana or kanji, polite or plain.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Must* is \"if I don't, it won't do\".",
+        "The negative ば form of 起きる is 起きなければ; add なりません or いけません."
+      ],
+      "answers": [
+        "起きなければなりません",
+        "おきなければなりません",
+        "起きなければいけません",
+        "おきなければいけません",
+        "起きないといけません",
+        "おきないといけません",
+        "起きなければならない",
+        "おきなければならない",
+        "起きなければいけない",
+        "おきなければいけない",
+        "起きないといけない",
+        "おきないといけない",
+        "起きなきゃいけない",
+        "おきなきゃいけない",
+        "起きなきゃ",
+        "おきなきゃ",
+        "起きないと",
+        "おきないと"
+      ],
+      "feedback": [
+        { "match": "起きればなりません", "message": "Almost: *must* starts from the negative: 起きない → 起きなければなりません." },
+        { "match": "おきればなりません", "message": "Almost: *must* starts from the negative: 起きない → 起きなければなりません." },
+        { "match": "起きなくてもいいです", "message": "Not yet: 〜なくてもいい means \"don't have to\". *Must* is 起きなければなりません." },
+        { "match": "おきなくてもいいです", "message": "Not yet: 〜なくてもいい means \"don't have to\". *Must* is 起きなければなりません." }
+      ],
+      "solution": "**起きなければなりません** (or 起きなければいけません, 起きないといけません; casually 起きなきゃ, 起きないと). Literally \"if I don't get up, it won't do\". The opposite is 〜なくてもいい: 明日は起きなくてもいい, I don't have to get up tomorrow."
+    }
+  ]
+}

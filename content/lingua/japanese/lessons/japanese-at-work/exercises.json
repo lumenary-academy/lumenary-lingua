@@ -1,0 +1,278 @@
+{
+  "lesson": "japanese-at-work",
+  "exercises": [
+    {
+      "id": "ja-work-otsukare",
+      "type": "choice",
+      "prompt": "At 9 a.m. you pass your section head in the corridor. Which greeting is natural?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is the workplace's all-purpose greeting among colleagues.",
+        "One of the options is felt to be for superiors speaking downwards."
+      ],
+      "options": [
+        { "id": "a", "label": "お疲れ様です。", "correct": true, "feedback": "Yes: お疲れ様です works with colleagues of any rank, at any hour. おはようございます is also fine in the morning." },
+        { "id": "b", "label": "ご苦労様です。", "correct": false, "feedback": "Not yet: ご苦労様です is widely felt to be for a superior speaking to someone below, so avoid it towards your section head." },
+        { "id": "c", "label": "お世話になっております。", "correct": false, "feedback": "Not yet: お世話になっております is for people outside your company, such as clients." },
+        { "id": "d", "label": "お先に失礼します。", "correct": false, "feedback": "Not yet: お先に失礼します is said when you leave before others." }
+      ],
+      "solution": "**お疲れ様です.** It acknowledges the other person's work and is used among colleagues, in corridors, and at the start of internal emails and calls. In the morning, おはようございます is equally natural. ご苦労様です is best avoided towards seniors."
+    },
+    {
+      "id": "ja-work-osaki",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "It's 6 p.m. and you are going home while your colleagues are still working. What do you say as you leave? Type kana or kanji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"Excuse me for (leaving) first.\"",
+        "お先に + 失礼します."
+      ],
+      "answers": [
+        "お先に失礼します",
+        "おさきにしつれいします",
+        "お先にしつれいします",
+        "おさきに失礼します",
+        "お先に失礼いたします",
+        "おさきにしつれいいたします",
+        "お先にしつれいいたします",
+        "おさきに失礼いたします",
+        "お先です",
+        "おさきです"
+      ],
+      "feedback": [
+        { "match": "お疲れ様でした", "message": "Almost: that is what your colleagues say back to you. The one leaving says お先に失礼します." },
+        { "match": "おつかれさまでした", "message": "Almost: that is what your colleagues say back to you. The one leaving says お先に失礼します." },
+        { "match": "お疲れさまでした", "message": "Almost: that is what your colleagues say back to you. The one leaving says お先に失礼します." },
+        { "match": "おつかれ様でした", "message": "Almost: that is what your colleagues say back to you. The one leaving says お先に失礼します." },
+        { "match": "さようなら", "message": "Not yet: さようなら sounds like a long parting. At work, say お先に失礼します." }
+      ],
+      "solution": "**お先に失礼します** (or, more humbly, お先に失礼いたします; among close colleagues, お先です). Colleagues usually answer お疲れ様でした."
+    },
+    {
+      "id": "ja-work-horenso",
+      "type": "choice",
+      "prompt": "What three things make up 報連相 (ほうれんそう)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Each kanji is the first of a two-kanji word.",
+        "報: 報告; 連: 連絡; 相: ?"
+      ],
+      "options": [
+        { "id": "a", "label": "報告・連絡・相談: reporting, informing, consulting", "correct": true, "feedback": "Yes: and it sounds like ほうれん草, spinach." },
+        { "id": "b", "label": "報酬・連休・相手: pay, holidays, partners", "correct": false, "feedback": "Not yet: the words share the kanji, but 報連相 is about keeping people informed." },
+        { "id": "c", "label": "報道・連載・相撲: news, serials, sumo", "correct": false, "feedback": "Not yet: 報連相 is a workplace word about communication." },
+        { "id": "d", "label": "報告・連絡・相互: reporting, informing, mutual", "correct": false, "feedback": "Almost: the first two are right; 相 is 相談, consulting." }
+      ],
+      "solution": "**報告・連絡・相談**: report results to the person who gave you the task, pass on facts others need, and consult before a problem grows. The word sounds like ほうれん草 (spinach), which makes it memorable."
+    },
+    {
+      "id": "ja-work-osewa",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "You are writing to a client you have worked with before. Type the standard opening line of the email, before you give your name. Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Thank you for your continued support.\"",
+        "It uses 世話 and the humble おります."
+      ],
+      "answers": [
+        "いつもお世話になっております",
+        "いつもおせわになっております",
+        "お世話になっております",
+        "おせわになっております",
+        "大変お世話になっております",
+        "たいへんおせわになっております",
+        "大変おせわになっております",
+        "たいへんお世話になっております"
+      ],
+      "feedback": [
+        { "match": "お疲れ様です", "message": "Almost: お疲れ様です opens internal emails. To someone outside your company, use (いつも)お世話になっております." },
+        { "match": "おつかれさまです", "message": "Almost: お疲れ様です opens internal emails. To someone outside your company, use (いつも)お世話になっております." },
+        { "match": "お疲れさまです", "message": "Almost: お疲れ様です opens internal emails. To someone outside your company, use (いつも)お世話になっております." },
+        { "match": "おつかれ様です", "message": "Almost: お疲れ様です opens internal emails. To someone outside your company, use (いつも)お世話になっております." },
+        { "match": "いつもお世話になっています", "message": "Almost: in a business email, use the humble おります: いつもお世話になっております." },
+        { "match": "いつもおせわになっています", "message": "Almost: in a business email, use the humble おります: いつもお世話になっております." }
+      ],
+      "solution": "**いつもお世話になっております.** It opens almost every email and call to people outside your company. For a first contact, use 初めてご連絡いたします instead. Internal emails open with お疲れ様です."
+    },
+    {
+      "id": "ja-work-onchu",
+      "type": "choice",
+      "prompt": "You are emailing a department of another company, and you don't know who will read it. How do you address it?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "様 goes after a person's name.",
+        "There is a word for an organisation or department."
+      ],
+      "options": [
+        { "id": "a", "label": "株式会社ことり精機　営業部様", "correct": false, "feedback": "Not yet: 様 goes after a person's name. For a department, use 御中." },
+        { "id": "b", "label": "株式会社ことり精機　営業部御中", "correct": true, "feedback": "Yes: 御中 (おんちゅう) goes after an organisation or department." },
+        { "id": "c", "label": "株式会社ことり精機　営業部御中　様", "correct": false, "feedback": "Not yet: never use 御中 and 様 together." },
+        { "id": "d", "label": "株式会社ことり精機　営業部さん", "correct": false, "feedback": "Not yet: さん is too casual for a written address." }
+      ],
+      "solution": "**営業部御中.** Use 御中 after an organisation or department, 様 after a person's name, and never both. 各位 (かくい) addresses everyone in a group: 営業部各位."
+    },
+    {
+      "id": "ja-work-phone",
+      "type": "choice",
+      "prompt": "A client phones and asks for your colleague Ishida, who is away from her desk. What do you say?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "To someone outside the company, your colleague belongs to \"us\".",
+        "Use humble language for your own side."
+      ],
+      "options": [
+        { "id": "a", "label": "あいにく石田さんは席を外していらっしゃいます。", "correct": false, "feedback": "Not yet: さん and the respectful いらっしゃる honour your own colleague in front of a client." },
+        { "id": "b", "label": "あいにく石田は席を外しております。", "correct": true, "feedback": "Yes: surname alone, and the humble おります." },
+        { "id": "c", "label": "石田様は今いません。", "correct": false, "feedback": "Not yet: 様 honours your own colleague, and いません is too plain for a client." },
+        { "id": "d", "label": "石田はどこかに行きました。", "correct": false, "feedback": "Not yet: that is too casual and vague. Use the set phrase 席を外しております." }
+      ],
+      "solution": "**あいにく石田は席を外しております.** To someone outside, refer to your own colleagues, even your manager, by surname alone, with humble verbs. Then offer: 戻りましたら、折り返しお電話いたしましょうか。"
+    },
+    {
+      "id": "ja-work-heisha",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "In a business email, type the humble word for \"our company\". Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Its first kanji, 弊, means \"poor, humble\".",
+        "It ends in 社, company."
+      ],
+      "answers": [
+        "弊社",
+        "へいしゃ"
+      ],
+      "feedback": [
+        { "match": "御社", "message": "Not yet: 御社 is the other company, when you speak. Your own is 弊社." },
+        { "match": "おんしゃ", "message": "Not yet: 御社 is the other company, when you speak. Your own is 弊社." },
+        { "match": "貴社", "message": "Not yet: 貴社 is the other company, in writing. Your own is 弊社." },
+        { "match": "きしゃ", "message": "Not yet: 貴社 is the other company, in writing. Your own is 弊社." }
+      ],
+      "solution": "**弊社** (へいしゃ), \"our (humble) company\"; 当社 is a neutral alternative. The other company is 御社 (おんしゃ) in speech and 貴社 (きしゃ) in writing."
+    },
+    {
+      "id": "ja-work-kisha",
+      "type": "choice",
+      "prompt": "In a written cover letter for a job, how do you refer to the company you are applying to?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "There is one word for speech and one for writing.",
+        "In writing, the word begins with 貴."
+      ],
+      "options": [
+        { "id": "a", "label": "御社", "correct": false, "feedback": "Almost: 御社 is used when you speak, for example in an interview. In writing, use 貴社." },
+        { "id": "b", "label": "貴社", "correct": true, "feedback": "Yes: 貴社 (きしゃ) in writing." },
+        { "id": "c", "label": "弊社", "correct": false, "feedback": "Not yet: 弊社 is your own company." },
+        { "id": "d", "label": "あなたの会社", "correct": false, "feedback": "Not yet: あなた is avoided in business, and this sounds far too casual." }
+      ],
+      "solution": "**貴社** in writing, **御社** in speech. The pair exists partly because 貴社 sounds like other words in speech (記者, reporter; 帰社, returning to the office), so speakers prefer the unmistakable 御社."
+    },
+    {
+      "id": "ja-work-kentou",
+      "type": "choice",
+      "prompt": "You propose a new delivery schedule to a client, who replies: 大変恐縮ですが、その日程は難しいかと存じます。 What is the client most likely telling you?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at 難しい in a business reply.",
+        "かと存じます is a humble, softened \"I think\"."
+      ],
+      "options": [
+        { "id": "a", "label": "The schedule is not possible.", "correct": true, "feedback": "Yes: in a business reply, 難しい usually means a polite no." },
+        { "id": "b", "label": "The schedule is possible, but it will take a lot of effort.", "correct": false, "feedback": "Not yet: that is how \"difficult\" can sound in English, but in a Japanese business reply it usually means no." },
+        { "id": "c", "label": "They have not decided yet.", "correct": false, "feedback": "Not yet: \"we have not decided\" would be 検討いたします. 難しいかと存じます is a refusal." },
+        { "id": "d", "label": "They are angry about the proposal.", "correct": false, "feedback": "Not yet: the reply is very polite. It refuses, but without any anger." }
+      ],
+      "solution": "**A polite no.** 難しい (difficult), softened with かと存じます and the cushion 大変恐縮ですが, usually means \"we can't\". If you are not sure, ask kindly: 恐れ入りますが、今回は難しいということでしょうか。 A good next step is to offer an alternative date."
+    },
+    {
+      "id": "ja-work-cushion",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Type a cushion word or phrase to put before a request to a client, meaning \"I'm sorry to trouble you, but …\". Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One starts with 恐れ.",
+        "Another speaks of the trouble (手数) you are causing."
+      ],
+      "answers": [
+        "恐れ入りますが",
+        "おそれいりますが",
+        "恐れいりますが",
+        "おそれ入りますが",
+        "お手数ですが",
+        "おてすうですが",
+        "お手数をおかけしますが",
+        "おてすうをおかけしますが",
+        "大変恐縮ですが",
+        "たいへんきょうしゅくですが",
+        "大変きょうしゅくですが",
+        "たいへん恐縮ですが",
+        "恐縮ですが",
+        "きょうしゅくですが",
+        "申し訳ございませんが",
+        "もうしわけございませんが",
+        "申しわけございませんが",
+        "もうし訳ございませんが",
+        "申し訳ありませんが",
+        "もうしわけありませんが",
+        "申しわけありませんが",
+        "もうし訳ありませんが"
+      ],
+      "feedback": [
+        { "match": "すみませんが", "message": "Almost: すみませんが is fine in daily life. With a client, 恐れ入りますが or お手数ですが is more polite." }
+      ],
+      "solution": "**恐れ入りますが** or **お手数ですが** (also 大変恐縮ですが, 申し訳ございませんが). Cushion words go in front of a request, a question or bad news: 恐れ入りますが、ご確認いただけますでしょうか。"
+    },
+    {
+      "id": "ja-work-meishi",
+      "type": "choice",
+      "prompt": "At a first meeting, a client hands you a business card. What is the best thing to do?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Both hands.",
+        "The card stays on the table during the meeting."
+      ],
+      "options": [
+        { "id": "a", "label": "Take it with both hands, say 頂戴いたします, look at it for a moment, and keep it on the table during the meeting.", "correct": true, "feedback": "Yes: that shows respect for the card and its owner." },
+        { "id": "b", "label": "Take it with one hand and put it in your back pocket.", "correct": false, "feedback": "Not yet: a back pocket is the one place a card should never go." },
+        { "id": "c", "label": "Write a note about the client on it straight away.", "correct": false, "feedback": "Not yet: avoid writing on a card in front of its owner." },
+        { "id": "d", "label": "Say nothing and wait until the end of the meeting to look at it.", "correct": false, "feedback": "Not yet: a moment's attention to the card, with a word of thanks, is part of the exchange." }
+      ],
+      "solution": "**Both hands, 頂戴いたします, a moment's attention, and keep it on the table.** Lay the cards out in the order people are sitting. Afterwards, put them in your card case. Visitors from abroad are not expected to be perfect; care and attention are what count."
+    },
+    {
+      "id": "ja-work-ijou",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "An internal notice ends with a word meaning \"that is all\", marking the end of the message. Type it in kana or kanji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Two kanji: 以 and 上.",
+        "It also means \"above, more than\": 18歳以上."
+      ],
+      "answers": [
+        "以上",
+        "いじょう"
+      ],
+      "feedback": [
+        { "match": "終わり", "message": "Almost: the meaning is right, but the set word in notices is 以上." },
+        { "match": "おわり", "message": "Almost: the meaning is right, but the set word in notices is 以上." }
+      ],
+      "solution": "**以上** (いじょう), \"that is all\". It marks the end of notices, lists of points and formal documents, often as 以上、よろしくお願いします."
+    }
+  ]
+}

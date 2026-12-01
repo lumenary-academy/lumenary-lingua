@@ -1,0 +1,264 @@
+{
+  "lesson": "classical-japanese",
+  "exercises": [
+    {
+      "id": "ja-bungo-ikazu",
+      "type": "choice",
+      "prompt": "What does the classical 行かず mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ず attaches to the 未然形, 行か.",
+        "It survives in modern words such as 思わず and 相変わらず."
+      ],
+      "options": [
+        { "id": "a", "label": "does not go (行かない)", "correct": true, "feedback": "Yes: ず is the classical negative, so 行かず is 行かない." },
+        { "id": "b", "label": "will go (行こう)", "correct": false, "feedback": "Not yet: \"will go\" would be 行かむ, with む." },
+        { "id": "c", "label": "went (行った)", "correct": false, "feedback": "Not yet: the past would use き or けり after the 連用形: 行きき, 行きけり." },
+        { "id": "d", "label": "should go (行くべき)", "correct": false, "feedback": "Not yet: \"should go\" is 行くべし, with べし after the 終止形." }
+      ],
+      "solution": "**Does not go.** ず is the negative auxiliary, attached to the 未然形 (行か). It lives on in modern Japanese in 〜ずに (傘を持たずに), 思わず and 相変わらず, and its other forms in 知らぬ, 〜ざるを得ない and 〜ねばならない."
+    },
+    {
+      "id": "ja-bungo-kinu",
+      "type": "choice",
+      "prompt": "春来ぬ。 is read はるきぬ. What does it mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "き is the 連用形 of 来 (く, to come).",
+        "After a 連用形, ぬ is not the negative."
+      ],
+      "options": [
+        { "id": "a", "label": "Spring has come.", "correct": true, "feedback": "Yes: 連用形 き + ぬ, which marks completion." },
+        { "id": "b", "label": "Spring does not come.", "correct": false, "feedback": "Not yet: the negative would need the 未然形 こ, and is read こぬ, as in 春来ぬ里." },
+        { "id": "c", "label": "Spring will come.", "correct": false, "feedback": "Not yet: \"will come\" would use む: 春来む (こむ)." },
+        { "id": "d", "label": "Spring, come!", "correct": false, "feedback": "Not yet: the command form of 来 is こ or こよ." }
+      ],
+      "solution": "**Spring has come.** Read きぬ, it is the 連用形 き + ぬ of completion. The same letters before a noun, 春来ぬ里, are read はるこぬさと: the 未然形 こ + ぬ, the 連体形 of ず, \"a village spring does not reach\". The completion ぬ would be ぬる before a noun."
+    },
+    {
+      "id": "ja-bungo-ifu",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "In historical kana spelling, the verb \"to say\" is written いふ. Type its modern spelling in kana.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "は-row kana inside or at the end of a word are read as わ-row kana.",
+        "So ふ becomes う."
+      ],
+      "answers": [
+        "いう"
+      ],
+      "feedback": [
+        { "match": "ゆう", "message": "Almost: it is pronounced like ゆう, but modern spelling writes いう." },
+        { "match": "いふ", "message": "Not yet: that is the old spelling. In modern kana, ふ inside a word becomes う." }
+      ],
+      "solution": "**いう.** ふ at the end of a word is read う, so いふ is いう (言う), pronounced ゆう. In the same way 思ふ is おもう and こひ (恋) is こい."
+    },
+    {
+      "id": "ja-bungo-kefu",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "In the old spelling, 今日 is written けふ. How is it read today? Type the modern kana.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "First, ふ inside a word becomes う: けう.",
+        "Then the vowels e + u merge into a long よう sound after the consonant."
+      ],
+      "answers": [
+        "きょう"
+      ],
+      "feedback": [
+        { "match": "けう", "message": "Almost: that is halfway. The sounds え + う then merge into よう: きょう." },
+        { "match": "けふ", "message": "Not yet: that is the old spelling. Read it in modern pronunciation." }
+      ],
+      "solution": "**きょう.** けふ → けう → きょう: ふ becomes う, and えう merges into よう. The same rule turns てふ (蝶) into ちょう."
+    },
+    {
+      "id": "ja-bungo-koe",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "The old kana ゑ appears in こゑ (声, voice). Type the word in modern kana.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ゑ has left modern spelling.",
+        "It is read like an ordinary え."
+      ],
+      "answers": [
+        "こえ"
+      ],
+      "feedback": [
+        { "match": "こゑ", "message": "Not yet: that is the old spelling. Modern kana replaces ゑ with え." }
+      ],
+      "solution": "**こえ.** ゑ is read え and ゐ is read い; both were dropped from spelling in 1946, though you may still see them in a few brand names and old shop signs."
+    },
+    {
+      "id": "ja-bungo-koso",
+      "type": "choice",
+      "prompt": "In かかりむすび, a sentence with こそ ends in which form?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ぞ, なむ, や and か all take the same form; こそ is the odd one out.",
+        "Think of 美しけれ."
+      ],
+      "options": [
+        { "id": "a", "label": "終止形", "correct": false, "feedback": "Not yet: the 終止形 ends a sentence with no binding particle." },
+        { "id": "b", "label": "連体形", "correct": false, "feedback": "Almost: ぞ, なむ, や and か bind to the 連体形. こそ is different." },
+        { "id": "c", "label": "已然形", "correct": true, "feedback": "Yes: こそ binds the sentence to the 已然形, as in 月の光こそいと美しけれ." },
+        { "id": "d", "label": "命令形", "correct": false, "feedback": "Not yet: the 命令形 gives commands; こそ does not call for it." }
+      ],
+      "solution": "**已然形.** ぞ and なむ (emphasis) and や and か (question or doubt) bind the sentence to the 連体形; こそ (strong emphasis) binds it to the 已然形: 美し → 美しけれ, けり → けれ. A modern trace is 〜こそすれ: 感謝こそすれ、恨むことはない."
+    },
+    {
+      "id": "ja-bungo-zo",
+      "type": "choice",
+      "prompt": "Complete the sentence written for this course: 月の光ぞいと＿＿。(\"It is the moonlight that is so beautiful.\")",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ぞ binds the end of the sentence to one particular form.",
+        "The 連体形 of a classical adjective ends in き."
+      ],
+      "options": [
+        { "id": "a", "label": "美し", "correct": false, "feedback": "Not yet: 美し is the 終止形, used when there is no binding particle." },
+        { "id": "b", "label": "美しき", "correct": true, "feedback": "Yes: ぞ calls for the 連体形, 美しき." },
+        { "id": "c", "label": "美しけれ", "correct": false, "feedback": "Almost: 美しけれ is the 已然形, the ending for こそ." },
+        { "id": "d", "label": "美しく", "correct": false, "feedback": "Not yet: 美しく is the 連用形, which links to what follows; it cannot end this sentence." }
+      ],
+      "solution": "**美しき.** With ぞ the sentence ends in the 連体形. Plain: 月の光いと美し. With ぞ: 月の光ぞいと美しき. With こそ: 月の光こそいと美しけれ."
+    },
+    {
+      "id": "ja-bungo-takaki",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "The classical adjective 高し (high) comes before the noun 山. Type the form it takes, or the whole phrase. Type kana or kanji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Before a noun you need the 連体形.",
+        "Think of 古き良き時代 and 亡き母."
+      ],
+      "answers": [
+        "高き",
+        "たかき",
+        "高き山",
+        "たかきやま",
+        "高きやま",
+        "たかき山"
+      ],
+      "feedback": [
+        { "match": "高い", "message": "Almost: 高い is the modern form. The classical 連体形 ends in き." },
+        { "match": "たかい", "message": "Almost: 高い is the modern form. The classical 連体形 ends in き." },
+        { "match": "高い山", "message": "Almost: 高い山 is modern Japanese. In classical style it is 高き山." },
+        { "match": "たかいやま", "message": "Almost: 高い山 is modern Japanese. In classical style it is 高き山." },
+        { "match": "高いやま", "message": "Almost: 高い山 is modern Japanese. In classical style it is 高き山." },
+        { "match": "たかい山", "message": "Almost: 高い山 is modern Japanese. In classical style it is 高き山." },
+        { "match": "高し山", "message": "Not yet: 高し is the 終止形, which ends a sentence. Before a noun, use the 連体形." },
+        { "match": "たかしやま", "message": "Not yet: 高し is the 終止形, which ends a sentence. Before a noun, use the 連体形." },
+        { "match": "高しやま", "message": "Not yet: 高し is the 終止形, which ends a sentence. Before a noun, use the 連体形." },
+        { "match": "たかし山", "message": "Not yet: 高し is the 終止形, which ends a sentence. Before a noun, use the 連体形." }
+      ],
+      "solution": "**高き** (高き山). Classical adjectives end in 〜し at the end of a sentence and in 〜き before a noun. Modern Japanese keeps the 〜き form for a touch of weight or nostalgia: 古き良き時代, 若き日, 亡き母."
+    },
+    {
+      "id": "ja-bungo-isogaba",
+      "type": "choice",
+      "prompt": "Why does the proverb 急がば回れ mean \"**if** you are in a hurry, take the long way round\"?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Look at the form before ば: 急が.",
+        "Compare 備えあれば憂いなし, where あれ is a different form."
+      ],
+      "options": [
+        { "id": "a", "label": "Because 急が is a 未然形, and 未然形 + ば makes a supposition: \"if\"", "correct": true, "feedback": "Yes: classical ば after the 未然形 means \"if\"." },
+        { "id": "b", "label": "Because 急が is an 已然形, and 已然形 + ば means \"if\"", "correct": false, "feedback": "Not yet: after the 已然形, classical ば means \"since\" or \"when\", as in 備えあれば." },
+        { "id": "c", "label": "Because ば always means \"if\", in every period", "correct": false, "feedback": "Not yet: in classical Japanese, ば after the 已然形 states a fact: \"since, when\"." },
+        { "id": "d", "label": "Because 回れ is a supposition", "correct": false, "feedback": "Not yet: 回れ is a 命令形, a command: \"go round\"." }
+      ],
+      "solution": "**未然形 + ば = if.** 急が is the 未然形 of 急ぐ, so 急がば is \"if you hurry\", and 回れ is a command. After the 已然形, ば states a fact: 備えあれば憂いなし, \"when there is preparation, there is no worry\". Modern Japanese turned the 已然形 into the 仮定形, which is why modern ば (書けば) means \"if\"."
+    },
+    {
+      "id": "ja-bungo-bekarazu",
+      "type": "choice",
+      "prompt": "A sign in a park says 芝生に入るべからず. What does it tell you?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "べし means \"should\"; ず is \"not\".",
+        "Together they make a negative command."
+      ],
+      "options": [
+        { "id": "a", "label": "Keep off the grass.", "correct": true, "feedback": "Yes: べからず is the negative of べし, \"you must not\"." },
+        { "id": "b", "label": "Please walk on the grass.", "correct": false, "feedback": "Not yet: べし alone would mean \"should\", but ず makes it negative." },
+        { "id": "c", "label": "The grass is new.", "correct": false, "feedback": "Not yet: the sign is a rule, not a description." },
+        { "id": "d", "label": "You may enter the grass later.", "correct": false, "feedback": "Not yet: there is nothing about time; べからず forbids." }
+      ],
+      "solution": "**Keep off the grass.** べからず is べし (should, must) + ず (not): \"you must not\". It survives on signs because it is short and firm. The 連体形 of べし gives modern べき (言うべきこと), and its 連用形 gives べく, \"in order to\"."
+    },
+    {
+      "id": "ja-bungo-ikou",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "The classical われ行かむ means \"I shall go\". Over the centuries 行かむ wore down into a modern form. Type that modern volitional form. Type kana or kanji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "む was read ん, then う: 行かう.",
+        "かう is pronounced こう today."
+      ],
+      "answers": [
+        "行こう",
+        "いこう"
+      ],
+      "feedback": [
+        { "match": "行かう", "message": "Almost: that is the step in between, in old spelling. Today it is pronounced and written 行こう." },
+        { "match": "いかう", "message": "Almost: that is the step in between, in old spelling. Today it is pronounced and written 行こう." },
+        { "match": "行きましょう", "message": "Almost: that is the polite volitional. The plain form is 行こう." },
+        { "match": "いきましょう", "message": "Almost: that is the polite volitional. The plain form is 行こう." }
+      ],
+      "solution": "**行こう.** 行かむ → 行かん → 行かう → 行こう: the classical む of intention became the modern volitional 〜う. Its older shape survives in 〜んとする (言わんとすること) and 〜んばかり (泣かんばかり)."
+    },
+    {
+      "id": "ja-bungo-iwayuru",
+      "type": "choice",
+      "prompt": "Which modern word contains the old auxiliary ゆる (\"which is …ed\")?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It means \"so-called\".",
+        "It is built on the 未然形 of いふ, to say: いは."
+      ],
+      "options": [
+        { "id": "a", "label": "いわゆる", "correct": true, "feedback": "Yes: いは + ゆる, \"what is called\": so-called." },
+        { "id": "b", "label": "ゆるやか", "correct": false, "feedback": "Not yet: ゆるやか (gentle, slow) is a single word; its ゆる is not the auxiliary." },
+        { "id": "c", "label": "ゆるす", "correct": false, "feedback": "Not yet: ゆるす (to forgive) is an ordinary verb." },
+        { "id": "d", "label": "いろいろ", "correct": false, "feedback": "Not yet: いろいろ (various) has no ゆる in it." }
+      ],
+      "solution": "**いわゆる**: the 未然形 of いふ (いは) + ゆる, an auxiliary of the oldest Japanese, \"what is called\". あらゆる (every) is built the same way on あり: あら + ゆる, \"all that there are\"."
+    },
+    {
+      "id": "ja-bungo-zaru",
+      "type": "choice",
+      "prompt": "台風のため、試合は中止せざるを得なかった。What does the sentence say?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "せ is the 未然形 of する; ざる is a form of ず, \"not\".",
+        "〜ざるを得ない: \"cannot get (the option of) not doing\"."
+      ],
+      "options": [
+        { "id": "a", "label": "Because of the typhoon, they had no choice but to cancel the match.", "correct": true, "feedback": "Yes: 〜ざるを得ない means \"cannot avoid doing\", \"have no choice but to\"." },
+        { "id": "b", "label": "Despite the typhoon, the match was not cancelled.", "correct": false, "feedback": "Not yet: the double negative (ざる + 得ない) makes a strong positive: they did cancel." },
+        { "id": "c", "label": "Because of the typhoon, they were unable to cancel the match.", "correct": false, "feedback": "Almost: 得ない does mean \"cannot\", but what they cannot do is *not* cancel: so they had to cancel." },
+        { "id": "d", "label": "Because of the typhoon, the match may be cancelled.", "correct": false, "feedback": "Not yet: the sentence is in the past and certain, not a guess." }
+      ],
+      "solution": "**They had no choice but to cancel.** 中止せざるを得なかった = 中止せ (未然形 of 中止する) + ざる (連体形 of ず) + を得なかった (could not get): literally \"could not obtain not cancelling\". It is formal, and common in news and business writing."
+    }
+  ]
+}

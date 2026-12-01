@@ -1,0 +1,401 @@
+{
+  "lesson": "family-food-and-counting",
+  "exercises": [
+    {
+      "id": "ja-fam-my-mother",
+      "type": "choice",
+      "prompt": "You tell a colleague: *My mother is a teacher.* Which word do you use for your mother?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You are talking about your own family to someone outside it.",
+        "Your own side is spoken of plainly, without お or さん."
+      ],
+      "options": [
+        { "id": "a", "label": "母 (はは)", "correct": true, "feedback": "Yes: 母は先生です. To outsiders, your own mother is 母." },
+        { "id": "b", "label": "お母さん (おかあさん)", "correct": false, "feedback": "Not yet: お母さん is for someone else's mother, or for calling your own mother at home." },
+        { "id": "c", "label": "母さん (かあさん)", "correct": false, "feedback": "Not yet: かあさん is a familiar way to call your mother at home, not a word for talking about her to a colleague." },
+        { "id": "d", "label": "父 (ちち)", "correct": false, "feedback": "Not yet: 父 (ちち) is your own father." }
+      ],
+      "solution": "**母** (はは, *haha*): 母は先生です. Speaking of your own family to outsiders, use the plain words 父, 母, あに, あね, おとうと, いもうと; for someone else's family, the polite ones: お父さん, お母さん, おにいさん."
+    },
+    {
+      "id": "ja-fam-your-brother",
+      "type": "choice",
+      "prompt": "You ask a colleague about *their* older brother. Which word do you use?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is someone else's family.",
+        "The polite word has お in front and さん at the end."
+      ],
+      "options": [
+        { "id": "a", "label": "おにいさん", "correct": true, "feedback": "Yes: someone else's older brother is おにいさん, as in おにいさんはいますか, \"do you have an older brother?\"" },
+        { "id": "b", "label": "あに", "correct": false, "feedback": "Not yet: あに is your own older brother, when you talk about him to others." },
+        { "id": "c", "label": "おとうとさん", "correct": false, "feedback": "Not yet: おとうとさん is someone else's younger brother." },
+        { "id": "d", "label": "あにさん", "correct": false, "feedback": "Not yet: the polite word is not built from あに. Someone else's older brother is おにいさん." }
+      ],
+      "solution": "**おにいさん** *oniisan*. The two sets do not always look alike: あに / おにいさん, あね / おねえさん, but おとうと / おとうとさん and いもうと / いもうとさん."
+    },
+    {
+      "id": "ja-fam-cat-imasu",
+      "type": "choice",
+      "prompt": "Fill the gap: にわにねこが＿。 (There is a cat in the garden.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A cat is alive and moves by itself.",
+        "One verb of being is for people and animals, the other for things."
+      ],
+      "options": [
+        { "id": "a", "label": "います", "correct": true, "feedback": "Yes: います is for people and animals." },
+        { "id": "b", "label": "あります", "correct": false, "feedback": "Not yet: あります is for things and plants. A cat takes います." },
+        { "id": "c", "label": "です", "correct": false, "feedback": "Not yet: です links two nouns (A is B). \"There is\" needs います or あります." },
+        { "id": "d", "label": "行きます", "correct": false, "feedback": "Not yet: 行きます is \"go\"." }
+      ],
+      "solution": "**います**: にわにねこがいます (*niwa ni neko ga imasu*). Place に, thing が, then います for people and animals or あります for things: にわに木があります, there is a tree in the garden."
+    },
+    {
+      "id": "ja-fam-one-sister",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say: *I have one younger sister.* Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Your own younger sister is いもうと; one person is 一人 (ひとり).",
+        "\"I have\" a person is \"there is\": …がいます. The number comes just before the verb."
+      ],
+      "answers": [
+        "いもうとが一人います",
+        "いもうとがひとりいます",
+        "私はいもうとが一人います",
+        "わたしはいもうとがひとりいます",
+        "私はいもうとがひとりいます",
+        "わたしはいもうとが一人います",
+        "私にはいもうとが一人います",
+        "わたしにはいもうとがひとりいます",
+        "私にはいもうとがひとりいます",
+        "わたしにはいもうとが一人います",
+        "imōto ga hitori imasu",
+        "imôto ga hitori imasu",
+        "imooto ga hitori imasu",
+        "imouto ga hitori imasu",
+        "watashi wa imōto ga hitori imasu",
+        "watashi wa imôto ga hitori imasu",
+        "watashi wa imooto ga hitori imasu",
+        "watashi wa imouto ga hitori imasu",
+        "watashi ni wa imōto ga hitori imasu",
+        "watashi ni wa imôto ga hitori imasu",
+        "watashi ni wa imooto ga hitori imasu",
+        "watashi ni wa imouto ga hitori imasu"
+      ],
+      "feedback": [
+        { "match": "いもうとが一人あります", "message": "Almost: a sister is a person, so the verb is います: いもうとが一人います." },
+        { "match": "いもうとがひとりあります", "message": "Almost: a sister is a person, so the verb is います: いもうとが一人います." },
+        { "match": "imōto ga hitori arimasu", "message": "Almost: a sister is a person, so the verb is *imasu*: *imōto ga hitori imasu*." },
+        { "match": "imôto ga hitori arimasu", "message": "Almost: a sister is a person, so the verb is *imasu*: *imōto ga hitori imasu*." },
+        { "match": "imooto ga hitori arimasu", "message": "Almost: a sister is a person, so the verb is *imasu*: *imōto ga hitori imasu*." },
+        { "match": "imouto ga hitori arimasu", "message": "Almost: a sister is a person, so the verb is *imasu*: *imōto ga hitori imasu*." },
+        { "match": "いもうとさんが一人います", "message": "Almost: さん is for someone else's sister. Your own is いもうと." },
+        { "match": "いもうとさんがひとりいます", "message": "Almost: さん is for someone else's sister. Your own is いもうと." },
+        { "match": "imōto-san ga hitori imasu", "message": "Almost: *-san* is for someone else's sister. Your own is *imōto*." },
+        { "match": "imōtosan ga hitori imasu", "message": "Almost: *-san* is for someone else's sister. Your own is *imōto*." },
+        { "match": "imōto san ga hitori imasu", "message": "Almost: *-san* is for someone else's sister. Your own is *imōto*." },
+        { "match": "imôto-san ga hitori imasu", "message": "Almost: *-san* is for someone else's sister. Your own is *imōto*." },
+        { "match": "imôtosan ga hitori imasu", "message": "Almost: *-san* is for someone else's sister. Your own is *imōto*." },
+        { "match": "imôto san ga hitori imasu", "message": "Almost: *-san* is for someone else's sister. Your own is *imōto*." },
+        { "match": "imooto-san ga hitori imasu", "message": "Almost: *-san* is for someone else's sister. Your own is *imōto*." },
+        { "match": "imootosan ga hitori imasu", "message": "Almost: *-san* is for someone else's sister. Your own is *imōto*." },
+        { "match": "imooto san ga hitori imasu", "message": "Almost: *-san* is for someone else's sister. Your own is *imōto*." },
+        { "match": "imouto-san ga hitori imasu", "message": "Almost: *-san* is for someone else's sister. Your own is *imōto*." },
+        { "match": "imoutosan ga hitori imasu", "message": "Almost: *-san* is for someone else's sister. Your own is *imōto*." },
+        { "match": "imouto san ga hitori imasu", "message": "Almost: *-san* is for someone else's sister. Your own is *imōto*." },
+        { "match": "いもうとがいちにんいます", "message": "Almost: one person is ひとり, not いちにん: いもうとが一人います." },
+        { "match": "imōto ga ichinin imasu", "message": "Almost: one person is *hitori*, not *ichinin*." },
+        { "match": "imôto ga ichinin imasu", "message": "Almost: one person is *hitori*, not *ichinin*." },
+        { "match": "imooto ga ichinin imasu", "message": "Almost: one person is *hitori*, not *ichinin*." },
+        { "match": "imouto ga ichinin imasu", "message": "Almost: one person is *hitori*, not *ichinin*." }
+      ],
+      "solution": "**いもうとが一人います。** (いもうとがひとりいます, *Imōto ga hitori imasu.*) People exist with います, your own sister is いもうと without さん, and one person is 一人 (ひとり). The number goes just before the verb."
+    },
+    {
+      "id": "ja-fam-sanbon",
+      "type": "choice",
+      "prompt": "How is 三本 (three bottles, three pens) read?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "After さん, a sound often gains its dots.",
+        "Think of 三百 さんびゃく."
+      ],
+      "options": [
+        { "id": "a", "label": "さんぼん *sanbon*", "correct": true, "feedback": "Yes: after さん, ほん becomes ぼん." },
+        { "id": "b", "label": "さんほん *sanhon*", "correct": false, "feedback": "Not yet: after さん the sound gains its dots: さんぼん." },
+        { "id": "c", "label": "さんぽん *sanpon*", "correct": false, "feedback": "Not yet: ぽん comes after 1, 6, 8 and 10 (いっぽん, ろっぽん, はっぽん, じゅっぽん). After 3 it is ぼん." },
+        { "id": "d", "label": "みっつほん *mittsu hon*", "correct": false, "feedback": "Not yet: a counter takes the Chinese-derived numbers: さんぼん." }
+      ],
+      "solution": "**さんぼん** *sanbon*. 本 changes like 百: いっぽん, にほん, さんぼん, よんほん, ごほん, ろっぽん, ななほん, はっぽん, きゅうほん, じゅっぽん, and 何本 なんぼん."
+    },
+    {
+      "id": "ja-fam-yonin",
+      "type": "choice",
+      "prompt": "How is 四人 (four people) read?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Four is short here, as in 四時 よじ.",
+        "The counter for people from three on is にん."
+      ],
+      "options": [
+        { "id": "a", "label": "よにん *yonin*", "correct": true, "feedback": "Yes: four people is よにん." },
+        { "id": "b", "label": "よんにん *yonnin*", "correct": false, "feedback": "Not yet: with 人, four is short: よにん." },
+        { "id": "c", "label": "しにん *shinin*", "correct": false, "feedback": "Not yet: し is avoided here, and four people is よにん." },
+        { "id": "d", "label": "よったり *yottari*", "correct": false, "feedback": "Not yet: only one and two people have the native forms ひとり and ふたり. Four is よにん." }
+      ],
+      "solution": "**よにん** *yonin*. People: 一人 ひとり, 二人 ふたり, 三人 さんにん, 四人 よにん, 五人 ごにん … and 何人 なんにん, \"how many people?\""
+    },
+    {
+      "id": "ja-fam-two-teas",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "In a café, order two teas. Tea is お茶 (おちゃ). Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Orders are counted with つ: one is 一つ (ひとつ), two 二つ (ふたつ).",
+        "お茶を + number + ください (or おねがいします)."
+      ],
+      "answers": [
+        "お茶を二つください",
+        "おちゃをふたつください",
+        "お茶をふたつください",
+        "おちゃを二つください",
+        "お茶を二つおねがいします",
+        "おちゃをふたつおねがいします",
+        "お茶をふたつおねがいします",
+        "おちゃを二つおねがいします",
+        "お茶、二つください",
+        "お茶二つください",
+        "お茶,二つください",
+        "お茶, 二つください",
+        "おちゃ、ふたつください",
+        "おちゃふたつください",
+        "おちゃ,ふたつください",
+        "おちゃ, ふたつください",
+        "お茶、ふたつください",
+        "お茶ふたつください",
+        "お茶,ふたつください",
+        "お茶, ふたつください",
+        "おちゃ、二つください",
+        "おちゃ二つください",
+        "おちゃ,二つください",
+        "おちゃ, 二つください",
+        "お茶、二つおねがいします",
+        "お茶二つおねがいします",
+        "お茶,二つおねがいします",
+        "お茶, 二つおねがいします",
+        "おちゃ、ふたつおねがいします",
+        "おちゃふたつおねがいします",
+        "おちゃ,ふたつおねがいします",
+        "おちゃ, ふたつおねがいします",
+        "お茶、ふたつおねがいします",
+        "お茶ふたつおねがいします",
+        "お茶,ふたつおねがいします",
+        "お茶, ふたつおねがいします",
+        "おちゃ、二つおねがいします",
+        "おちゃ二つおねがいします",
+        "おちゃ,二つおねがいします",
+        "おちゃ, 二つおねがいします",
+        "すみません、お茶を二つください",
+        "すみませんお茶を二つください",
+        "すみません,お茶を二つください",
+        "すみません, お茶を二つください",
+        "すみません、おちゃをふたつください",
+        "すみませんおちゃをふたつください",
+        "すみません,おちゃをふたつください",
+        "すみません, おちゃをふたつください",
+        "すみません、お茶をふたつください",
+        "すみませんお茶をふたつください",
+        "すみません,お茶をふたつください",
+        "すみません, お茶をふたつください",
+        "すみません、おちゃを二つください",
+        "すみませんおちゃを二つください",
+        "すみません,おちゃを二つください",
+        "すみません, おちゃを二つください",
+        "ocha o futatsu kudasai",
+        "ocha wo futatsu kudasai",
+        "ocha o futatsu onegai shimasu",
+        "ocha wo futatsu onegai shimasu",
+        "ocha, futatsu kudasai",
+        "ocha futatsu kudasai",
+        "ocha, futatsu onegai shimasu",
+        "ocha futatsu onegai shimasu",
+        "sumimasen, ocha o futatsu kudasai",
+        "sumimasen ocha o futatsu kudasai",
+        "sumimasen, ocha wo futatsu kudasai",
+        "sumimasen ocha wo futatsu kudasai"
+      ],
+      "feedback": [
+        { "match": "お茶を二人ください", "message": "Almost: ふたり counts people. Cups of tea are counted with つ: 二つ (ふたつ)." },
+        { "match": "おちゃをふたりください", "message": "Almost: ふたり counts people. Cups of tea are counted with つ: 二つ (ふたつ)." },
+        { "match": "お茶をふたりください", "message": "Almost: ふたり counts people. Cups of tea are counted with つ: 二つ (ふたつ)." },
+        { "match": "おちゃを二人ください", "message": "Almost: ふたり counts people. Cups of tea are counted with つ: 二つ (ふたつ)." },
+        { "match": "ocha o futari kudasai", "message": "Almost: *futari* counts people. Cups of tea are counted with *tsu*: *futatsu*." },
+        { "match": "ocha wo futari kudasai", "message": "Almost: *futari* counts people. Cups of tea are counted with *tsu*: *futatsu*." },
+        { "match": "お茶をにください", "message": "Almost: Japanese needs a counter after the number: 二つ (ふたつ)." },
+        { "match": "おちゃをにください", "message": "Almost: Japanese needs a counter after the number: 二つ (ふたつ)." },
+        { "match": "ocha o ni kudasai", "message": "Almost: Japanese needs a counter after the number: *futatsu*." },
+        { "match": "ocha wo ni kudasai", "message": "Almost: Japanese needs a counter after the number: *futatsu*." },
+        { "match": "二つお茶をください", "message": "Almost: the number usually comes after the noun and its particle: お茶を二つください." },
+        { "match": "ふたつおちゃをください", "message": "Almost: the number usually comes after the noun and its particle: お茶を二つください." },
+        { "match": "二つおちゃをください", "message": "Almost: the number usually comes after the noun and its particle: お茶を二つください." },
+        { "match": "ふたつお茶をください", "message": "Almost: the number usually comes after the noun and its particle: お茶を二つください." }
+      ],
+      "solution": "**お茶を二つください。** (おちゃをふたつください, *Ocha o futatsu kudasai.*) Orders in a café are counted with つ, and the number goes after を, just before ください. おねがいします is a little softer."
+    },
+    {
+      "id": "ja-fam-itadakimasu",
+      "type": "choice",
+      "prompt": "The food has just arrived and you are about to start eating. What do you say?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It means \"I humbly receive\".",
+        "The other phrase is for after the meal."
+      ],
+      "options": [
+        { "id": "a", "label": "いただきます", "correct": true, "feedback": "Yes: いただきます, said just before the first bite." },
+        { "id": "b", "label": "ごちそうさまでした", "correct": false, "feedback": "Not yet: ごちそうさまでした is said after the meal." },
+        { "id": "c", "label": "いらっしゃいませ", "correct": false, "feedback": "Not yet: いらっしゃいませ is what staff say to welcome you in." },
+        { "id": "d", "label": "かしこまりました", "correct": false, "feedback": "Not yet: かしこまりました is what staff say when they take your order." }
+      ],
+      "solution": "**いただきます** *itadakimasu*, from a humble verb for \"receive\". After the meal comes ごちそうさまでした, to the cook, the host or the staff."
+    },
+    {
+      "id": "ja-fam-sakana",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What does 魚 (さかな, *sakana*) mean? Answer in English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is on the menu next to 肉 (にく), meat.",
+        "Kanazawa, on the Sea of Japan, is known for it."
+      ],
+      "answers": [
+        "fish",
+        "a fish",
+        "the fish",
+        "fishes"
+      ],
+      "feedback": [
+        { "match": "meat", "message": "Not yet: meat is 肉 (にく). 魚 (さかな) is what swims in the sea." },
+        { "match": "tea", "message": "Not yet: tea is お茶 (おちゃ). 魚 (さかな) is what swims in the sea." }
+      ],
+      "solution": "**Fish.** 魚 (さかな) began as a picture of a fish: the head at the top, the scaled body in the middle and the tail fins as four dots below. 魚のていしょく is a fish set meal."
+    },
+    {
+      "id": "ja-fam-mai",
+      "type": "choice",
+      "prompt": "Which counter do you use for sheets of paper, tickets and shirts?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "They are all flat.",
+        "It is the regular counter: いち…, に…, さん… with no sound changes."
+      ],
+      "options": [
+        { "id": "a", "label": "まい", "correct": true, "feedback": "Yes: まい counts flat things: かみをにまい, two sheets of paper." },
+        { "id": "b", "label": "本 (ほん)", "correct": false, "feedback": "Not yet: 本 counts long, thin things: pens, bottles, umbrellas." },
+        { "id": "c", "label": "ひき", "correct": false, "feedback": "Not yet: ひき counts small animals." },
+        { "id": "d", "label": "人 (にん)", "correct": false, "feedback": "Not yet: 人 counts people." }
+      ],
+      "solution": "**まい** *mai*, for flat things: paper, tickets, stamps, shirts, plates. It is regular: いちまい, にまい, さんまい, よんまい … and なんまい, \"how many?\""
+    },
+    {
+      "id": "ja-fam-three-dogs",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say: *There are three dogs in the park.* Park is こうえん *kōen*, dog いぬ *inu*. Type kana, kanji or romaji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Place に, animal が, then the number with its counter, then the verb.",
+        "Small animals are counted with ひき; after さん it becomes びき. Dogs are alive: います."
+      ],
+      "answers": [
+        "こうえんにいぬが三びきいます",
+        "こうえんにいぬがさんびきいます",
+        "こうえんにはいぬが三びきいます",
+        "こうえんにはいぬがさんびきいます",
+        "kōen ni inu ga sanbiki imasu",
+        "kôen ni inu ga sanbiki imasu",
+        "kooen ni inu ga sanbiki imasu",
+        "kouen ni inu ga sanbiki imasu",
+        "kōen ni wa inu ga sanbiki imasu",
+        "kôen ni wa inu ga sanbiki imasu",
+        "kooen ni wa inu ga sanbiki imasu",
+        "kouen ni wa inu ga sanbiki imasu"
+      ],
+      "feedback": [
+        { "match": "こうえんにいぬが三びきあります", "message": "Almost: dogs are alive, so the verb is います." },
+        { "match": "こうえんにいぬがさんびきあります", "message": "Almost: dogs are alive, so the verb is います." },
+        { "match": "kōen ni inu ga sanbiki arimasu", "message": "Almost: dogs are alive, so the verb is *imasu*." },
+        { "match": "kôen ni inu ga sanbiki arimasu", "message": "Almost: dogs are alive, so the verb is *imasu*." },
+        { "match": "kooen ni inu ga sanbiki arimasu", "message": "Almost: dogs are alive, so the verb is *imasu*." },
+        { "match": "kouen ni inu ga sanbiki arimasu", "message": "Almost: dogs are alive, so the verb is *imasu*." },
+        { "match": "こうえんにいぬがさんひきいます", "message": "Almost: after さん, ひき becomes びき: さんびき." },
+        { "match": "kōen ni inu ga sanhiki imasu", "message": "Almost: after *san*, *hiki* becomes *biki*: *sanbiki*." },
+        { "match": "kôen ni inu ga sanhiki imasu", "message": "Almost: after *san*, *hiki* becomes *biki*: *sanbiki*." },
+        { "match": "kooen ni inu ga sanhiki imasu", "message": "Almost: after *san*, *hiki* becomes *biki*: *sanbiki*." },
+        { "match": "kouen ni inu ga sanhiki imasu", "message": "Almost: after *san*, *hiki* becomes *biki*: *sanbiki*." },
+        { "match": "こうえんでいぬが三びきいます", "message": "Almost: where something simply is takes に; で is for where an action happens." },
+        { "match": "こうえんでいぬがさんびきいます", "message": "Almost: where something simply is takes に; で is for where an action happens." },
+        { "match": "kōen de inu ga sanbiki imasu", "message": "Almost: where something simply is takes *ni*; *de* is for where an action happens." },
+        { "match": "kôen de inu ga sanbiki imasu", "message": "Almost: where something simply is takes *ni*; *de* is for where an action happens." },
+        { "match": "kooen de inu ga sanbiki imasu", "message": "Almost: where something simply is takes *ni*; *de* is for where an action happens." },
+        { "match": "kouen de inu ga sanbiki imasu", "message": "Almost: where something simply is takes *ni*; *de* is for where an action happens." }
+      ],
+      "solution": "**こうえんにいぬが三びきいます。** (こうえんにいぬがさんびきいます, *Kōen ni inu ga sanbiki imasu.*) Place に, the animals が, the number with its counter, and います, because dogs are alive. ひき changes like 本: いっぴき, さんびき, ろっぴき, はっぴき, じゅっぴき."
+    },
+    {
+      "id": "ja-fam-how-many-family",
+      "type": "choice",
+      "prompt": "You want to ask a colleague politely how many people there are in their family. Which question is right?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "It is someone else's family, so the polite word.",
+        "\"How many people\" uses the counter for people."
+      ],
+      "options": [
+        { "id": "a", "label": "ごかぞくは何人ですか。", "correct": true, "feedback": "Yes: ごかぞく for their family, and 何人 (なんにん) for how many people." },
+        { "id": "b", "label": "かぞくは何人ですか。", "correct": false, "feedback": "Almost: the counting is right, but かぞく is for your own family. For a colleague's, say ごかぞく." },
+        { "id": "c", "label": "ごかぞくはいくつですか。", "correct": false, "feedback": "Not yet: いくつ counts things (and asks a child's age). People are counted with 人: 何人." },
+        { "id": "d", "label": "ごかぞくは何本ですか。", "correct": false, "feedback": "Not yet: 本 counts long, thin things. People are counted with 人." }
+      ],
+      "solution": "**ごかぞくは何人ですか。** (ごかぞくはなんにんですか) The polite ご marks it as their family, and 何人 asks how many people. The answer: 四人です (よにんです), for example."
+    },
+    {
+      "id": "ja-fam-gakusei-reading",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Type the reading of 学生 (student) in hiragana.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You have known this word since lesson two.",
+        "学 is がく, 生 is せい."
+      ],
+      "answers": [
+        "がくせい"
+      ],
+      "feedback": [
+        { "match": "せんせい", "message": "Not yet: せんせい is 先生, teacher. 学生 is the one who learns." },
+        { "match": "gakusei", "message": "Right word, but this one asks for hiragana: が, く, せ, い." }
+      ],
+      "solution": "**がくせい** *gakusei*. 学 (がく) is learning and 生 (せい) life or birth; 先生 (せんせい), the one born \"ahead\", is the teacher. Both words share 生."
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "lesson": "more-hiragana-and-introductions",
+  "exercises": [
+    {
+      "id": "ja-intro-yo",
+      "type": "choice",
+      "prompt": "Which hiragana is *yo*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is the last kana of the Y row, や ゆ よ.",
+        "It has a short crossbar on top and a loop at the bottom."
+      ],
+      "options": [
+        { "id": "a", "label": "よ", "correct": true, "feedback": "Yes: よ is *yo*, as in よる *yoru* (night)." },
+        { "id": "b", "label": "や", "correct": false, "feedback": "Not yet: や is *ya*, as in やま *yama* (mountain)." },
+        { "id": "c", "label": "ゆ", "correct": false, "feedback": "Not yet: ゆ is *yu*, as in ゆき *yuki* (snow)." },
+        { "id": "d", "label": "ほ", "correct": false, "feedback": "Not yet: ほ is *ho*, from the H row. Its right half looks like よ, but it has a vertical stroke on the left." }
+      ],
+      "solution": "**よ** is *yo*. The Y row has only three kana, や *ya*, ゆ *yu* and よ *yo*, because modern Japanese has no *yi* or *ye*. よ also appears inside ほ and ま, which is why they look related."
+    },
+    {
+      "id": "ja-intro-kyo-beats",
+      "type": "choice",
+      "prompt": "How many beats (morae) does きょう *kyō* (today) have?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A small ょ fuses with the kana before it.",
+        "The long *ō* takes a beat of its own."
+      ],
+      "options": [
+        { "id": "a", "label": "1", "correct": false, "feedback": "Not yet: *kyō* has a long vowel, and a long vowel lasts two beats." },
+        { "id": "b", "label": "2", "correct": true, "feedback": "Yes: きょ *kyo* is one beat, and う, which lengthens the *o*, is the second." },
+        { "id": "c", "label": "3", "correct": false, "feedback": "Not yet: the small ょ does not make a beat of its own; it fuses with き into *kyo*." }
+      ],
+      "solution": "**Two**: きょ・う. The small ょ joins き into the single beat *kyo*, and the う makes the *o* long, which adds a second beat. With a full-sized よ, きよう would be three beats, *ki-yo-u*."
+    },
+    {
+      "id": "ja-intro-kitte",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Write *kitte* (a postage stamp) in hiragana.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The doubled *t* is a beat of silence, written with a small kana.",
+        "*ki* + small っ + *te*. On a keyboard, typing *kitte* gives it."
+      ],
+      "answers": [
+        "きって"
+      ],
+      "feedback": [
+        { "match": "きて", "message": "Almost: きて is *kite*, \"come!\". The stamp has a beat of silence before the *t*: write a small っ, きって." },
+        { "match": "きつて", "message": "Almost: the つ must be small, っ. A full-sized つ is said *tsu*; a small っ is a silent beat." },
+        { "match": "kitte", "message": "Right word, but this one asks for hiragana: き + small っ + て." }
+      ],
+      "solution": "**きって**: き *ki*, a small っ (a beat of silence before the *t*), and て *te*. Three beats: *ki-(pause)-te*. Without the small っ, きて *kite* means \"come!\"."
+    },
+    {
+      "id": "ja-intro-n-sound",
+      "type": "choice",
+      "prompt": "In さんぽ *sanpo* (a walk), what does ん sound like?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "ん takes its colour from the sound that follows.",
+        "To say *p*, your lips are already closed."
+      ],
+      "options": [
+        { "id": "a", "label": "like *m*", "correct": true, "feedback": "Yes: before *p*, *b* and *m*, ん closes the lips and sounds like *m*." },
+        { "id": "b", "label": "like the *ng* of *sing*", "correct": false, "feedback": "Not yet: that is how ん sounds before *k* and *g*, as in りんご *ringo*." },
+        { "id": "c", "label": "like the *n* of *ten*", "correct": false, "feedback": "Not yet: that is how it sounds before *n*, *t* and *d*. Here a *p* follows." },
+        { "id": "d", "label": "it is silent", "correct": false, "feedback": "Not yet: ん is never silent; it always takes a whole beat." }
+      ],
+      "solution": "**Like *m***. Before *p*, *b* and *m*, ん is said with closed lips: さんぽ sounds like *sampo*, and しんぶん (newspaper) like *shimbun*. The romaji this course uses still writes *n*: *sanpo*, *shinbun*."
+    },
+    {
+      "id": "ja-intro-obaasan",
+      "type": "choice",
+      "prompt": "Which word means *grandmother*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Two of these differ only in the length of one vowel.",
+        "The grandmother has the long *ā*, two beats."
+      ],
+      "options": [
+        { "id": "a", "label": "おばあさん *obāsan*", "correct": true, "feedback": "Yes: おばあさん, with the long *ā*, is a grandmother, or any old woman." },
+        { "id": "b", "label": "おばさん *obasan*", "correct": false, "feedback": "Not yet: おばさん, with a short *a*, is an aunt, or a middle-aged woman." },
+        { "id": "c", "label": "おかあさん *okāsan*", "correct": false, "feedback": "Not yet: おかあさん is a mother." },
+        { "id": "d", "label": "おねえさん *onēsan*", "correct": false, "feedback": "Not yet: おねえさん is an older sister." }
+      ],
+      "solution": "**おばあさん** *obāsan*. The extra あ makes the vowel long, two beats instead of one, and changes the word: おばさん *obasan* is an aunt. In the same way おじいさん *ojiisan* is a grandfather and おじさん *ojisan* an uncle."
+    },
+    {
+      "id": "ja-intro-particle-wa",
+      "type": "choice",
+      "prompt": "In わたしはがくせいです (I am a student), how is は said?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Here は is a particle: it marks the topic.",
+        "It is the same sound as the end of こんにちは."
+      ],
+      "options": [
+        { "id": "a", "label": "*wa*", "correct": true, "feedback": "Yes: as the topic particle, は is said *wa*." },
+        { "id": "b", "label": "*ha*", "correct": false, "feedback": "Not yet: は is *ha* in ordinary words (はな *hana*), but as a particle it is said *wa*." },
+        { "id": "c", "label": "*e*", "correct": false, "feedback": "Not yet: *e* is how the particle へ is said." },
+        { "id": "d", "label": "*o*", "correct": false, "feedback": "Not yet: *o* is the particle を." }
+      ],
+      "solution": "**wa.** *Watashi wa gakusei desu.* Three kana change their sound as particles: は is said *wa*, へ *e* and を *o*. The spelling keeps an older pronunciation."
+    },
+    {
+      "id": "ja-intro-gakusei",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What does がくせい *gakusei* mean? Answer in English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Lucas and Kenta both say they are one.",
+        "Put だい *dai* in front and it becomes someone at university."
+      ],
+      "answers": [
+        "student",
+        "a student",
+        "students",
+        "the student",
+        "pupil",
+        "a pupil"
+      ],
+      "feedback": [
+        { "match": "teacher", "message": "Not yet: a teacher is せんせい *sensei*, or, for your own job, きょうし *kyōshi*. がくせい is the one who learns." }
+      ],
+      "solution": "**A student.** だいがくせい *daigakusei* is a university student, and こうこうせい *kōkōsei* a high-school student. Like all Japanese nouns, がくせい has no plural and no article: one student or many."
+    },
+    {
+      "id": "ja-intro-i-am-student",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say politely: *I am a student.* Type kana or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The pattern is A は B です.",
+        "\"I\" is わたし *watashi*, and \"student\" is がくせい *gakusei*; you may leave out わたしは."
+      ],
+      "answers": [
+        "わたしはがくせいです",
+        "がくせいです",
+        "watashi wa gakusei desu",
+        "gakusei desu"
+      ],
+      "feedback": [
+        { "match": "わたしわがくせいです", "message": "Almost: the particle is said *wa* but written は, not わ. On a keyboard, type *ha*." },
+        { "match": "watashi ha gakusei desu", "message": "Almost: in romaji, write the particle as it is said: *watashi wa*." },
+        { "match": "わたしはがくせい", "message": "Almost: add です *desu*, the polite \"am\"." },
+        { "match": "watashi wa gakusei", "message": "Almost: add *desu*, the polite \"am\"." }
+      ],
+      "solution": "**わたしはがくせいです** *watashi wa gakusei desu*, or simply **がくせいです** *gakusei desu*: when it is clear you are talking about yourself, Japanese leaves out わたしは. The particle は is written with は but said *wa*."
+    },
+    {
+      "id": "ja-intro-not-employee",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say politely: *I am not a company employee.* Type kana or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Company employee\" is かいしゃいん *kaishain*.",
+        "The polite negative of です is ではありません *dewa arimasen*, or, in speech, じゃありません *ja arimasen*."
+      ],
+      "answers": [
+        "かいしゃいんではありません",
+        "かいしゃいんじゃありません",
+        "かいしゃいんじゃないです",
+        "わたしはかいしゃいんではありません",
+        "わたしはかいしゃいんじゃありません",
+        "わたしはかいしゃいんじゃないです",
+        "kaishain dewa arimasen",
+        "kaishain de wa arimasen",
+        "kaishain ja arimasen",
+        "kaishain ja nai desu",
+        "watashi wa kaishain dewa arimasen",
+        "watashi wa kaishain de wa arimasen",
+        "watashi wa kaishain ja arimasen",
+        "watashi wa kaishain ja nai desu"
+      ],
+      "feedback": [
+        { "match": "かいしゃいんです", "message": "Not yet: that says \"I am a company employee\". For \"not\", replace です with ではありません or じゃありません." },
+        { "match": "kaishain desu", "message": "Not yet: that says \"I am a company employee\". For \"not\", replace *desu* with *dewa arimasen* or *ja arimasen*." },
+        { "match": "かいしゃいんでわありません", "message": "Almost: the は in では is the particle, written は and said *wa*: ではありません." }
+      ],
+      "solution": "**かいしゃいんではありません** *kaishain dewa arimasen*. In conversation you will more often hear **じゃありません** *ja arimasen* or **じゃないです** *ja nai desu*; all three are polite. Add わたしは at the start if you are contrasting yourself with someone else."
+    },
+    {
+      "id": "ja-intro-my-name",
+      "type": "choice",
+      "prompt": "How do you say *my name*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "の joins two nouns.",
+        "The owner comes first, the thing owned second."
+      ],
+      "options": [
+        { "id": "a", "label": "わたしのなまえ *watashi no namae*", "correct": true, "feedback": "Yes: owner, then の, then the thing owned: my name." },
+        { "id": "b", "label": "なまえのわたし *namae no watashi*", "correct": false, "feedback": "Not yet: the order is the reverse of English \"name of me\". The owner comes first." },
+        { "id": "c", "label": "わたしのおなまえ *watashi no onamae*", "correct": false, "feedback": "Almost: the polite お is for other people's names, never your own." },
+        { "id": "d", "label": "わたしはなまえ *watashi wa namae*", "correct": false, "feedback": "Not yet: は marks a topic, \"as for me, name\". To join two nouns, use の." }
+      ],
+      "solution": "**わたしのなまえ** *watashi no namae*. In A の B, A describes or owns B: ともだちのかばん *tomodachi no kaban* is a friend's bag, にほんごのせんせい *nihongo no sensei* a Japanese teacher. Keep お for someone else's name: おなまえ."
+    },
+    {
+      "id": "ja-intro-me-too",
+      "type": "choice",
+      "prompt": "Your new friend says わたしはがくせいです. You are a student too. What do you say?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Too\" is も *mo*.",
+        "も takes the place of は."
+      ],
+      "options": [
+        { "id": "a", "label": "わたしもがくせいです。", "correct": true, "feedback": "Yes: *Watashi mo gakusei desu.* \"I'm a student too.\"" },
+        { "id": "b", "label": "わたしはもがくせいです。", "correct": false, "feedback": "Not yet: は and も never stand together. も replaces は." },
+        { "id": "c", "label": "わたしもがくせいですか。", "correct": false, "feedback": "Not yet: the か turns it into a question, \"Am I a student too?\"" },
+        { "id": "d", "label": "わたしのがくせいです。", "correct": false, "feedback": "Not yet: の makes it \"(this is) my student\"." }
+      ],
+      "solution": "**わたしもがくせいです。** *Watashi mo gakusei desu.* も *mo*, \"too\", takes the place of は, so you never say はも. It works in the negative too: わたしもいしゃではありません, \"I'm not a doctor either\"."
+    },
+    {
+      "id": "ja-intro-from-canada",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say: *I'm from Canada* (literally \"I came from Canada\"). Canada is カナダ *Kanada*. Type kana or romaji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"From\" is から *kara*, and it comes after the place.",
+        "\"Came\" is きました *kimashita*."
+      ],
+      "answers": [
+        "カナダからきました",
+        "わたしはカナダからきました",
+        "Kanada kara kimashita",
+        "watashi wa Kanada kara kimashita"
+      ],
+      "feedback": [
+        { "match": "カナダじんです", "message": "A good sentence, but it says \"I'm Canadian\". This one asks for \"I came from\": カナダからきました." },
+        { "match": "Kanada-jin desu", "message": "A good sentence, but it says \"I'm Canadian\". This one asks for \"I came from\": *Kanada kara kimashita*." },
+        { "match": "Kanadajin desu", "message": "A good sentence, but it says \"I'm Canadian\". This one asks for \"I came from\": *Kanada kara kimashita*." },
+        { "match": "Kanada jin desu", "message": "A good sentence, but it says \"I'm Canadian\". This one asks for \"I came from\": *Kanada kara kimashita*." },
+        { "match": "からカナダきました", "message": "Almost: から follows the place, like all particles: カナダから." },
+        { "match": "kara Kanada kimashita", "message": "Almost: *kara* follows the place, like all particles: *Kanada kara*." }
+      ],
+      "solution": "**カナダからきました** *Kanada kara kimashita*. Particles come after the word they belong to, so \"from Canada\" is カナダから, \"Canada from\". To ask someone, say どこからきましたか *doko kara kimashita ka*, or, more gently, おくにはどちらですか *okuni wa dochira desu ka*."
+    },
+    {
+      "id": "ja-intro-chigaimasu",
+      "type": "choice",
+      "prompt": "At a party someone asks you: やまださんですか *Yamada-san desu ka*? You are not Yamada. What do you answer?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Start with \"no\".",
+        "The polite \"that's not right\" literally means \"it is different\"."
+      ],
+      "options": [
+        { "id": "a", "label": "いいえ、ちがいます。", "correct": true, "feedback": "Yes: *Iie, chigaimasu.* \"No, I'm not.\" Then you can give your own name." },
+        { "id": "b", "label": "はい、そうです。", "correct": false, "feedback": "Not yet: that says \"Yes, I am\": you would be agreeing that you are Yamada." },
+        { "id": "c", "label": "いいえ、そうです。", "correct": false, "feedback": "Not yet: いいえ says \"no\", but そうです says \"that's right\". The two contradict each other." }
+      ],
+      "solution": "**いいえ、ちがいます。** *Iie, chigaimasu.* ちがいます means \"it is different\", the polite way to say \"that's not right\". You might go on with your own name: いいえ、ちがいます。ジョンです。"
+    }
+  ]
+}

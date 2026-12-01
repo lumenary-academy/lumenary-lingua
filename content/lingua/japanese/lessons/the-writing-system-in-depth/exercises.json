@@ -1,0 +1,255 @@
+{
+  "lesson": "the-writing-system-in-depth",
+  "exercises": [
+    {
+      "id": "ja-script-an",
+      "type": "choice",
+      "prompt": "Which hiragana grew from a cursive form of 安?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "安 is read アン in on'yomi.",
+        "Write 安 quickly with a brush and it rounds into a vowel."
+      ],
+      "options": [
+        { "id": "a", "label": "あ", "correct": true, "feedback": "Yes: あ is the cursive form of the whole character 安." },
+        { "id": "b", "label": "お", "correct": false, "feedback": "Not yet: お grew from 於." },
+        { "id": "c", "label": "か", "correct": false, "feedback": "Not yet: か grew from 加." },
+        { "id": "d", "label": "ぬ", "correct": false, "feedback": "Not yet: ぬ grew from 奴." }
+      ],
+      "solution": "**あ** ← 安. Hiragana grew from fast, cursive brushwork of whole characters used for their sound (万葉仮名). The katakana ア, by contrast, is the left side of a different character, 阿."
+    },
+    {
+      "id": "ja-script-katakana-origin",
+      "type": "choice",
+      "prompt": "How did katakana arise?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look at カ and 加, or イ and 伊.",
+        "Think of monks writing notes between the lines of Chinese scriptures."
+      ],
+      "options": [
+        { "id": "a", "label": "As parts of kanji, written by Buddhist monks annotating Chinese texts", "correct": true, "feedback": "Yes: カ is the left part of 加, イ the left side of 伊, タ the top of 多." },
+        { "id": "b", "label": "As cursive forms of whole kanji, written by women of the court", "correct": false, "feedback": "Not yet: that describes hiragana, once called 女手, \"the women's hand\"." },
+        { "id": "c", "label": "As a script invented in the Meiji era for foreign words", "correct": false, "feedback": "Not yet: katakana is about a thousand years older than that; its use for loanwords came much later." }
+      ],
+      "solution": "**From parts of kanji.** In the Heian period, monks reading Chinese scriptures wrote quick notes between the lines using a piece of each sound-character: ア from 阿, イ from 伊, カ from 加. Hiragana grew instead from cursive whole characters."
+    },
+    {
+      "id": "ja-script-joyo",
+      "type": "choice",
+      "prompt": "How many characters are on the Jōyō kanji list (常用漢字) since its revision in 2010?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The 1981 list had 1,945; the 2010 revision added 196 and removed 5.",
+        "1,945 + 196 − 5."
+      ],
+      "options": [
+        { "id": "a", "label": "1,850", "correct": false, "feedback": "Not yet: 1,850 was the number of 当用漢字 in 1946." },
+        { "id": "b", "label": "1,945", "correct": false, "feedback": "Not yet: that was the first 常用漢字 list, of 1981." },
+        { "id": "c", "label": "2,136", "correct": true, "feedback": "Yes: 1,945 + 196 − 5 = 2,136." },
+        { "id": "d", "label": "1,026", "correct": false, "feedback": "Not yet: 1,026 are the 教育漢字, the Jōyō kanji taught at elementary school." }
+      ],
+      "solution": "**2,136.** 当用漢字 (1946): 1,850, a limit. 常用漢字 (1981): 1,945, a guide. 常用漢字 revised (2010): 2,136. Children learn 1,026 of them, the 教育漢字, at elementary school."
+    },
+    {
+      "id": "ja-script-kyujitai",
+      "type": "choice",
+      "prompt": "In your grandfather's letters you find the old form (旧字体) of 国. Which is it?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The old form has a more complex inside.",
+        "Inside the frame: 或."
+      ],
+      "options": [
+        { "id": "a", "label": "國", "correct": true, "feedback": "Yes: 國 is the 旧字体; 国 is the postwar 新字体." },
+        { "id": "b", "label": "圖", "correct": false, "feedback": "Not yet: 圖 is the old form of 図." },
+        { "id": "c", "label": "固", "correct": false, "feedback": "Not yet: 固 is a different character, as in 固い (かたい, hard)." }
+      ],
+      "solution": "**國.** The postwar 新字体 simplified many characters: 國 → 国, 學 → 学, 圖 → 図, 氣 → 気. The old forms survive in older texts, in some names and on signs that want a classic look."
+    },
+    {
+      "id": "ja-script-kyou",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "In 今日は雨です。(It's raining today.) how is 今日 read? Type the reading in hiragana.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is a 熟字訓: the reading belongs to the whole word.",
+        "The word for \"today\"."
+      ],
+      "answers": [
+        "きょう"
+      ],
+      "feedback": [
+        { "match": "こんにち", "message": "Almost: こんにち is a real reading of 今日, but it means \"nowadays\" (今日の日本, present-day Japan). \"Today\" is きょう." },
+        { "match": "こんひ", "message": "Not yet: the on'yomi and kun'yomi of the single characters do not combine here. 今日 as \"today\" is read as a whole: きょう." }
+      ],
+      "solution": "**きょう.** 今日 is a 熟字訓: a native word written with characters that fit its meaning, read as a whole. The same characters read こんにち mean \"nowadays\", as in こんにちは, which began as \"as for today…\"."
+    },
+    {
+      "id": "ja-script-otona",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "How is 大人 (an adult) read? Type the reading in hiragana.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Another 熟字訓: do not read 大 and 人 separately.",
+        "It begins with お."
+      ],
+      "answers": [
+        "おとな"
+      ],
+      "feedback": [
+        { "match": "だいじん", "message": "Not yet: だいじん is a reading of 大臣 (a minister). 大人 meaning \"an adult\" is a 熟字訓: おとな." },
+        { "match": "たいじん", "message": "Not yet: たいじん is a rare literary word, a person of great virtue. The everyday word for an adult is the 熟字訓 おとな." },
+        { "match": "だいにん", "message": "Almost: だいにん is the reading on some fare tables (大人・小人), but the everyday word for an adult is the 熟字訓 おとな." },
+        { "match": "おおひと", "message": "Not yet: the kun'yomi of the single characters do not combine here. The word is おとな." }
+      ],
+      "solution": "**おとな.** You cannot divide おとな between 大 and 人; the reading belongs to the whole word. Other 熟字訓: 今日 きょう, 明日 あした, 昨日 きのう, 眼鏡 めがね, 土産 みやげ, 梅雨 つゆ."
+    },
+    {
+      "id": "ja-script-hondana",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "本 (ほん) + 棚 (たな) makes 本棚, a bookshelf. Type the reading of 本棚 in hiragana.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "When words join, the first consonant of the second often becomes voiced.",
+        "This is 連濁: た → だ."
+      ],
+      "answers": [
+        "ほんだな"
+      ],
+      "feedback": [
+        { "match": "ほんたな", "message": "Almost: by 連濁 the た of たな becomes voiced: ほんだな." }
+      ],
+      "solution": "**ほんだな.** By 連濁 (rendaku), the first consonant of the second part becomes voiced: たな → だな. So too 人々 ひとびと, 手紙 てがみ, 山桜 やまざくら. 本棚 is also a 重箱読み: ほん is on'yomi, だな kun'yomi."
+    },
+    {
+      "id": "ja-script-hitoritabi",
+      "type": "choice",
+      "prompt": "How is 一人旅 (travelling alone: ひとり + たび) read?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Rendaku usually voices the first consonant of the second word…",
+        "…but not when that word already contains a voiced consonant. Does たび?"
+      ],
+      "options": [
+        { "id": "a", "label": "ひとりだび", "correct": false, "feedback": "Not yet: たび already contains a voiced consonant, び, and by Lyman's law rendaku does not apply." },
+        { "id": "b", "label": "ひとりたび", "correct": true, "feedback": "Yes: たび has the voiced び, so the た stays unvoiced." },
+        { "id": "c", "label": "いちにんりょ", "correct": false, "feedback": "Not yet: 一人旅 is read with native words throughout: ひとり + たび." }
+      ],
+      "solution": "**ひとりたび.** Lyman's law: if the second word already contains a voiced consonant (が, ざ, だ, ば rows), rendaku does not happen. So too 大風 おおかぜ and 合鍵 あいかぎ."
+    },
+    {
+      "id": "ja-script-yutou",
+      "type": "choice",
+      "prompt": "Which word is read in 湯桶読み (ゆとうよみ), a kun'yomi followed by an on'yomi?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Read each word and decide for each kanji: native (kun) or Chinese-derived (on)?",
+        "The answer starts with a native word for \"hand\"."
+      ],
+      "options": [
+        { "id": "a", "label": "手帳 (てちょう)", "correct": true, "feedback": "Yes: て is kun'yomi and ちょう on'yomi: kun + on." },
+        { "id": "b", "label": "台所 (だいどころ)", "correct": false, "feedback": "Not yet: だい is on and どころ kun: on + kun, which is 重箱読み." },
+        { "id": "c", "label": "学生 (がくせい)", "correct": false, "feedback": "Not yet: both がく and せい are on'yomi." },
+        { "id": "d", "label": "山道 (やまみち)", "correct": false, "feedback": "Not yet: both やま and みち are kun'yomi." }
+      ],
+      "solution": "**手帳 (て・ちょう).** 湯桶読み is kun + on (湯桶, 手帳, 見本, 場所, 夕刊); 重箱読み is on + kun (重箱, 台所, 本棚, 番組, 毎朝). Each mixture is named after one of its examples."
+    },
+    {
+      "id": "ja-script-kikan",
+      "type": "choice",
+      "prompt": "Which kanji fit the sentence 「宇宙飛行士が無事にきかんした。」 (The astronaut ___ safely.)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "An astronaut coming back to Earth.",
+        "帰 means \"to return\"."
+      ],
+      "options": [
+        { "id": "a", "label": "期間", "correct": false, "feedback": "Not yet: 期間 is a period of time, and cannot take した." },
+        { "id": "b", "label": "機関", "correct": false, "feedback": "Not yet: 機関 is an institution or an engine." },
+        { "id": "c", "label": "帰還", "correct": true, "feedback": "Yes: 帰還する, to return (from a mission or a long way away)." },
+        { "id": "d", "label": "器官", "correct": false, "feedback": "Not yet: 器官 is an organ of the body." }
+      ],
+      "solution": "**帰還.** きかん can be 期間 (a period), 機関 (an institution, an engine), 帰還 (a return), 器官 (an organ), 季刊 (quarterly) and more. In writing, the kanji make the choice; in speech, the context does."
+    },
+    {
+      "id": "ja-script-tategaki",
+      "type": "choice",
+      "prompt": "You open a Japanese novel printed in vertical writing (縦書き). Where does the text begin?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Columns run from top to bottom.",
+        "The columns follow each other from right to left."
+      ],
+      "options": [
+        { "id": "a", "label": "At the top right, reading down the first column, then the next column to its left", "correct": true, "feedback": "Yes: top to bottom, right to left, and the book opens from what English readers would call the back." },
+        { "id": "b", "label": "At the top left, reading down, then the next column to the right", "correct": false, "feedback": "Not yet: the columns run from right to left." },
+        { "id": "c", "label": "At the top left, reading across to the right", "correct": false, "feedback": "Not yet: that is horizontal writing (横書き), used for science, business and screens." }
+      ],
+      "solution": "**Top right, then down, then leftwards.** Vertical books are bound on the right, so they open from the \"back\" for an English reader. In vertical text, ー turns vertical, small kana and 。、 sit at the upper right, and numbers are usually written in kanji."
+    },
+    {
+      "id": "ja-script-furigana",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "What is the everyday name for the small kana printed beside a kanji to show its reading? (Publishers also call it ルビ.) Type kana or kanji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "On forms, the box for the reading of your name is headed with this word in katakana.",
+        "振る (to attach) + 仮名 (kana)."
+      ],
+      "answers": [
+        "ふりがな",
+        "フリガナ",
+        "振り仮名",
+        "振りがな",
+        "ふり仮名",
+        "ルビ",
+        "るび",
+        "読み仮名",
+        "よみがな",
+        "読みがな",
+        "よみ仮名"
+      ],
+      "feedback": [
+        { "match": "おくりがな", "message": "Not yet: 送り仮名 are the kana written after a kanji for its ending (上がる). The small reading aids beside a kanji are ふりがな." },
+        { "match": "送り仮名", "message": "Not yet: 送り仮名 are the kana written after a kanji for its ending (上がる). The small reading aids beside a kanji are ふりがな." },
+        { "match": "送りがな", "message": "Not yet: 送り仮名 are the kana written after a kanji for its ending (上がる). The small reading aids beside a kanji are ふりがな." },
+        { "match": "おくり仮名", "message": "Not yet: 送り仮名 are the kana written after a kanji for its ending (上がる). The small reading aids beside a kanji are ふりがな." }
+      ],
+      "solution": "**ふりがな** (振り仮名), called ルビ in publishing after \"ruby\", the British printers' name for very small type. 読み仮名 is also used. Children's books print it on every kanji (総ルビ); adult books only on hard words (パラルビ)."
+    },
+    {
+      "id": "ja-script-ateji",
+      "type": "choice",
+      "prompt": "The 当て字 珈琲 on an old café sign stands for which word?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "当て字 use kanji for their sound.",
+        "Something you might order in a café, a loanword from Dutch."
+      ],
+      "options": [
+        { "id": "a", "label": "コーヒー", "correct": true, "feedback": "Yes: 珈琲 is the 当て字 for コーヒー." },
+        { "id": "b", "label": "カステラ", "correct": false, "feedback": "Not yet: カステラ is usually written in katakana." },
+        { "id": "c", "label": "クラブ", "correct": false, "feedback": "Not yet: クラブ's 当て字 is 倶楽部." }
+      ],
+      "solution": "**コーヒー.** 当て字 from Japan's first contacts with Europe include 珈琲 (coffee), 倶楽部 (club), and the country names 亜米利加, 英吉利 and 仏蘭西, which is why headlines abbreviate the United States, Britain and France as 米, 英 and 仏."
+    }
+  ]
+}

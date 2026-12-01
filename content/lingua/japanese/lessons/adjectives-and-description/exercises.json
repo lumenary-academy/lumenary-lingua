@@ -1,0 +1,312 @@
+{
+  "lesson": "adjectives-and-description",
+  "exercises": [
+    {
+      "id": "ja-adj-which-na",
+      "type": "choice",
+      "prompt": "Which of these is a **な-adjective**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Three of them are い-adjectives, whose final い changes.",
+        "One word ends in い but is an exception: you say ＿＿な町, \"a pretty town\"."
+      ],
+      "options": [
+        { "id": "a", "label": "きれい *kirei* (pretty, clean)", "correct": true, "feedback": "Yes: きれい ends in い, but it is a な-adjective: きれいな町, きれいじゃありません." },
+        { "id": "b", "label": "赤い *akai* (red)", "correct": false, "feedback": "Not yet: 赤い is an い-adjective: 赤くない, 赤かった." },
+        { "id": "c", "label": "大きい *ōkii* (big)", "correct": false, "feedback": "Not yet: 大きい is an い-adjective: 大きくない, 大きかった." },
+        { "id": "d", "label": "おいしい *oishii* (tasty)", "correct": false, "feedback": "Not yet: おいしい is an い-adjective: おいしくない, おいしかった." }
+      ],
+      "solution": "**きれい** is a な-adjective, even though it ends in い. The others change their final い: 赤くない, 大きかった, おいしくて. Two more な-adjectives that end in い are きらい (disliked) and ゆうめい (famous)."
+    },
+    {
+      "id": "ja-adj-takaku-nai",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "高いです (たかいです, *takai desu*) means \"it's expensive\". Make it negative, still polite: \"it isn't expensive\". Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "An い-adjective changes its own ending: take off the final い.",
+        "い becomes くない, and です stays: 高＿＿＿です."
+      ],
+      "answers": [
+        "高くないです",
+        "たかくないです",
+        "高くありません",
+        "たかくありません",
+        "takaku nai desu",
+        "takakunai desu",
+        "takaku arimasen"
+      ],
+      "feedback": [
+        { "match": "高いじゃありません", "message": "Not yet: じゃありません is for な-adjectives and nouns. An い-adjective changes its own ending: 高くないです." },
+        { "match": "たかいじゃありません", "message": "Not yet: じゃありません is for な-adjectives and nouns. An い-adjective changes its own ending: 高くないです." },
+        { "match": "takai ja arimasen", "message": "Not yet: *ja arimasen* is for な-adjectives and nouns. An い-adjective changes its own ending: *takaku nai desu*." },
+        { "match": "高いじゃないです", "message": "Not yet: じゃない is for な-adjectives and nouns. An い-adjective changes its own ending: 高くないです." },
+        { "match": "たかいじゃないです", "message": "Not yet: じゃない is for な-adjectives and nouns. An い-adjective changes its own ending: 高くないです." }
+      ],
+      "solution": "**高くないです** *takaku nai desu*, or, a little more formal, **高くありません** *takaku arimasen*. The final い of the adjective becomes くない; です only adds politeness."
+    },
+    {
+      "id": "ja-adj-takakatta",
+      "type": "choice",
+      "prompt": "How do you say **It was expensive**, politely?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With an い-adjective, the past goes into the adjective itself.",
+        "い becomes かった, and です stays as it is."
+      ],
+      "options": [
+        { "id": "a", "label": "高かったです *takakatta desu*", "correct": true, "feedback": "Yes: い becomes かった, and です keeps the sentence polite." },
+        { "id": "b", "label": "高いでした *takai deshita*", "correct": false, "feedback": "Not yet: でした is for な-adjectives and nouns. An い-adjective carries its own past: 高かったです." },
+        { "id": "c", "label": "高くでした *takaku deshita*", "correct": false, "feedback": "Not yet: there is no such form. The past is 高かったです." },
+        { "id": "d", "label": "高くないです *takaku nai desu*", "correct": false, "feedback": "Not yet: that is the present negative, \"it isn't expensive\"." }
+      ],
+      "solution": "**高かったです** *takakatta desu*. For an い-adjective, take off い and add かった: 高い → 高かった, さむい → さむかった, たのしい → たのしかった. です stays in the present; it only adds politeness."
+    },
+    {
+      "id": "ja-adj-yoku-nai",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "いいです (*ii desu*) means \"it's good\". Make it negative, still polite: \"it isn't good\". Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "いい is the one irregular い-adjective.",
+        "It takes its other forms from its older form, よい."
+      ],
+      "answers": [
+        "よくないです",
+        "よくありません",
+        "yoku nai desu",
+        "yokunai desu",
+        "yoku arimasen"
+      ],
+      "feedback": [
+        { "match": "いくないです", "message": "Almost: you changed the ending correctly, but いい takes its other forms from よい: よくないです." },
+        { "match": "ikunai desu", "message": "Almost: you changed the ending correctly, but *ii* takes its other forms from *yoi*: *yoku nai desu*." },
+        { "match": "iku nai desu", "message": "Almost: you changed the ending correctly, but *ii* takes its other forms from *yoi*: *yoku nai desu*." }
+      ],
+      "solution": "**よくないです** *yoku nai desu* (or よくありません *yoku arimasen*). いい borrows all its other forms from よい: よくない, よかった, よくなかった, よくて."
+    },
+    {
+      "id": "ja-adj-na-gap",
+      "type": "choice",
+      "prompt": "Fill the gap: しずか＿町 *shizuka … machi* (a quiet town).",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "しずか is a な-adjective.",
+        "Before a noun, a な-adjective takes the small word that gives the family its name."
+      ],
+      "options": [
+        { "id": "a", "label": "な", "correct": true, "feedback": "Yes: しずかな町. な joins a な-adjective to the noun after it." },
+        { "id": "b", "label": "い", "correct": false, "feedback": "Not yet: しずか is not an い-adjective; there is no しずかい." },
+        { "id": "c", "label": "の", "correct": false, "feedback": "Not yet: の joins two nouns (わたしの町). A な-adjective takes な." },
+        { "id": "d", "label": "nothing: しずか町", "correct": false, "feedback": "Not yet: an い-adjective goes straight before a noun, but a な-adjective needs な." }
+      ],
+      "solution": "**しずかな町** *shizuka na machi*. A な-adjective takes な before a noun: きれいな川, ゆうめいな山. At the end of a sentence the な disappears: 町はしずかです."
+    },
+    {
+      "id": "ja-adj-shizuka-deshita",
+      "type": "choice",
+      "prompt": "How do you say **The town was quiet**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "しずか is a な-adjective, and な-adjectives never change.",
+        "The past is carried by the polite ending, as after a noun."
+      ],
+      "options": [
+        { "id": "a", "label": "町はしずかでした。 *Machi wa shizuka deshita.*", "correct": true, "feedback": "Yes: a な-adjective takes でした, like a noun." },
+        { "id": "b", "label": "町はしずかかったです。 *Machi wa shizukakatta desu.*", "correct": false, "feedback": "Not yet: かった is the past of い-adjectives. しずか is a な-adjective: しずかでした." },
+        { "id": "c", "label": "町はしずかなでした。 *Machi wa shizuka na deshita.*", "correct": false, "feedback": "Almost: drop the な. It appears only before a noun." },
+        { "id": "d", "label": "町はしずかです。 *Machi wa shizuka desu.*", "correct": false, "feedback": "Not yet: that is the present, \"the town is quiet\"." }
+      ],
+      "solution": "**町はしずかでした。** *Machi wa shizuka deshita.* A な-adjective behaves like a noun: しずかです, しずかでした, しずかじゃありません, しずかじゃありませんでした."
+    },
+    {
+      "id": "ja-adj-yasukute",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Join the two sentences into one: このみせは安いです。おいしいです。 (*This place is cheap. It's tasty.*) → \"This place is cheap and tasty.\" Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The first adjective takes the linking form; です comes only once, at the end.",
+        "安い (やすい) is an い-adjective: い becomes くて."
+      ],
+      "answers": [
+        "このみせは安くて、おいしいです",
+        "このみせは安くておいしいです",
+        "このみせは安くて,おいしいです",
+        "このみせは安くて, おいしいです",
+        "このみせはやすくて、おいしいです",
+        "このみせはやすくておいしいです",
+        "このみせはやすくて,おいしいです",
+        "このみせはやすくて, おいしいです",
+        "安くて、おいしいです",
+        "安くておいしいです",
+        "安くて,おいしいです",
+        "安くて, おいしいです",
+        "やすくて、おいしいです",
+        "やすくておいしいです",
+        "やすくて,おいしいです",
+        "やすくて, おいしいです",
+        "kono mise wa yasukute, oishii desu",
+        "kono mise wa yasukute oishii desu",
+        "yasukute, oishii desu",
+        "yasukute oishii desu"
+      ],
+      "feedback": [
+        { "match": "このみせは安いで、おいしいです", "message": "Almost: で links な-adjectives and nouns. An い-adjective links with くて: 安くて." },
+        { "match": "このみせは安いでおいしいです", "message": "Almost: で links な-adjectives and nouns. An い-adjective links with くて: 安くて." },
+        { "match": "このみせは安いで,おいしいです", "message": "Almost: で links な-adjectives and nouns. An い-adjective links with くて: 安くて." },
+        { "match": "このみせは安いで, おいしいです", "message": "Almost: で links な-adjectives and nouns. An い-adjective links with くて: 安くて." },
+        { "match": "このみせはやすいで、おいしいです", "message": "Almost: で links な-adjectives and nouns. An い-adjective links with くて: 安くて." },
+        { "match": "このみせはやすいでおいしいです", "message": "Almost: で links な-adjectives and nouns. An い-adjective links with くて: 安くて." },
+        { "match": "このみせはやすいで,おいしいです", "message": "Almost: で links な-adjectives and nouns. An い-adjective links with くて: 安くて." },
+        { "match": "このみせはやすいで, おいしいです", "message": "Almost: で links な-adjectives and nouns. An い-adjective links with くて: 安くて." },
+        { "match": "このみせは安いです、おいしいです", "message": "Almost: inside the chain the first adjective takes its linking form, 安くて, and です comes only at the end." },
+        { "match": "このみせは安いですおいしいです", "message": "Almost: inside the chain the first adjective takes its linking form, 安くて, and です comes only at the end." },
+        { "match": "このみせは安いです,おいしいです", "message": "Almost: inside the chain the first adjective takes its linking form, 安くて, and です comes only at the end." },
+        { "match": "このみせは安いです, おいしいです", "message": "Almost: inside the chain the first adjective takes its linking form, 安くて, and です comes only at the end." },
+        { "match": "このみせはやすいです、おいしいです", "message": "Almost: inside the chain the first adjective takes its linking form, 安くて, and です comes only at the end." },
+        { "match": "このみせはやすいですおいしいです", "message": "Almost: inside the chain the first adjective takes its linking form, 安くて, and です comes only at the end." },
+        { "match": "このみせはやすいです,おいしいです", "message": "Almost: inside the chain the first adjective takes its linking form, 安くて, and です comes only at the end." },
+        { "match": "このみせはやすいです, おいしいです", "message": "Almost: inside the chain the first adjective takes its linking form, 安くて, and です comes only at the end." },
+        { "match": "kono mise wa yasui de, oishii desu", "message": "Almost: *de* links な-adjectives and nouns. An い-adjective links with *-kute*: *yasukute*." },
+        { "match": "kono mise wa yasui de oishii desu", "message": "Almost: *de* links な-adjectives and nouns. An い-adjective links with *-kute*: *yasukute*." }
+      ],
+      "solution": "**このみせは安くて、おいしいです。** *Kono mise wa yasukute, oishii desu.* An い-adjective links with くて (安い → 安くて), a な-adjective or a noun with で (しずかで), and いい with よくて. Tense and politeness come once, at the end."
+    },
+    {
+      "id": "ja-adj-amari",
+      "type": "choice",
+      "prompt": "からい (*karai*) means \"spicy\". Complete the sentence so that it means **This curry isn't very spicy**: このカレーはあまり＿＿。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "あまり means \"not very\" only together with a negative.",
+        "からい is an い-adjective: い becomes くない."
+      ],
+      "options": [
+        { "id": "a", "label": "からくないです *karaku nai desu*", "correct": true, "feedback": "Yes: あまり + negative = \"not very\"." },
+        { "id": "b", "label": "からいです *karai desu*", "correct": false, "feedback": "Not yet: あまり needs a negative. With a positive adjective it doesn't mean \"very\"; that is とても." },
+        { "id": "c", "label": "からかったです *karakatta desu*", "correct": false, "feedback": "Not yet: that is the past, and still positive. あまり needs a negative." },
+        { "id": "d", "label": "からいじゃありません *karai ja arimasen*", "correct": false, "feedback": "Almost: the idea is right, but からい is an い-adjective: からくないです." }
+      ],
+      "solution": "**このカレーはあまりからくないです。** *Kono karē wa amari karaku nai desu.* あまり and ぜんぜん go with a negative: あまり〜ない \"not very\", ぜんぜん〜ない \"not at all\". For \"very\", use とても: とてもからいです."
+    },
+    {
+      "id": "ja-adj-donna",
+      "type": "choice",
+      "prompt": "Your friend has just moved to Nagoya. Ask her **What kind of town is it?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You want a word that means \"what kind of\" and goes before a noun.",
+        "どう means \"how\" and stands on its own."
+      ],
+      "options": [
+        { "id": "a", "label": "どんな町ですか。 *Donna machi desu ka.*", "correct": true, "feedback": "Yes: どんな + noun = \"what kind of …\"." },
+        { "id": "b", "label": "どう町ですか。 *Dō machi desu ka.*", "correct": false, "feedback": "Not yet: どう doesn't go before a noun. You could ask 町はどうですか (How's the town?)." },
+        { "id": "c", "label": "なに町ですか。 *Nani machi desu ka.*", "correct": false, "feedback": "Not yet: なに means \"what\" and doesn't ask for a description." },
+        { "id": "d", "label": "どれ町ですか。 *Dore machi desu ka.*", "correct": false, "feedback": "Not yet: どれ means \"which one\", and doesn't go before a noun either." }
+      ],
+      "solution": "**どんな町ですか。** *Donna machi desu ka.* どんな comes before a noun and asks what kind; the answer describes it: 小さくて、しずかな町です. どう stands alone: なごやはどうですか (How's Nagoya?)."
+    },
+    {
+      "id": "ja-adj-ao",
+      "type": "choice",
+      "prompt": "A traffic light in Japan has just turned to \"go\". What colour word do many people use for it?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Older Japanese used one word for a range from blue to green.",
+        "The light is called the あお light."
+      ],
+      "options": [
+        { "id": "a", "label": "青 *ao*", "correct": true, "feedback": "Yes: the \"go\" light is the 青しんごう, the \"blue\" light, though it looks green." },
+        { "id": "b", "label": "赤 *aka*", "correct": false, "feedback": "Not yet: 赤 is red, the colour for \"stop\"." },
+        { "id": "c", "label": "白 *shiro*", "correct": false, "feedback": "Not yet: 白 is white." }
+      ],
+      "solution": "**青** *ao*. 青い once covered a range from blue to green, and a green traffic light is still an 青しんごう (あおしんごう). Today みどり is the usual word for green, and it is a noun: みどりのかさ, a green umbrella."
+    },
+    {
+      "id": "ja-adj-takai-yama",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say **a high mountain**: just the phrase, adjective + noun, no です. Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"High\" is 高い (たかい) and \"mountain\" is 山 (やま).",
+        "An い-adjective goes straight before the noun, with nothing in between."
+      ],
+      "answers": [
+        "高い山",
+        "たかいやま",
+        "高いやま",
+        "たかい山",
+        "takai yama"
+      ],
+      "feedback": [
+        { "match": "高いな山", "message": "Almost: な is only for な-adjectives. 高い goes straight before the noun: 高い山." },
+        { "match": "たかいなやま", "message": "Almost: な is only for な-adjectives. 高い goes straight before the noun: 高い山." },
+        { "match": "高いなやま", "message": "Almost: な is only for な-adjectives. 高い goes straight before the noun: 高い山." },
+        { "match": "たかいな山", "message": "Almost: な is only for な-adjectives. 高い goes straight before the noun: 高い山." },
+        { "match": "takai na yama", "message": "Almost: *na* is only for な-adjectives. *Takai* goes straight before the noun: *takai yama*." },
+        { "match": "山は高い", "message": "Almost: that is a sentence, \"the mountain is high\". For the phrase, put the adjective first: 高い山." },
+        { "match": "やまはたかい", "message": "Almost: that is a sentence, \"the mountain is high\". For the phrase, put the adjective first: 高い山." },
+        { "match": "山はたかい", "message": "Almost: that is a sentence, \"the mountain is high\". For the phrase, put the adjective first: 高い山." },
+        { "match": "やまは高い", "message": "Almost: that is a sentence, \"the mountain is high\". For the phrase, put the adjective first: 高い山." }
+      ],
+      "solution": "**高い山** *takai yama*. An い-adjective goes straight before a noun in the same form that ends a sentence: 古い町, 長い川, 白いねこ."
+    },
+    {
+      "id": "ja-adj-past-negative",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "むずかしいです (*muzukashii desu*) means \"it's difficult\". Yesterday's test was easy. Say **it wasn't difficult**, politely. Type kana, kanji or romaji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Start from the negative, むずかしくない.",
+        "ない behaves like an い-adjective too: its past is なかった."
+      ],
+      "answers": [
+        "むずかしくなかったです",
+        "むずかしくありませんでした",
+        "muzukashiku nakatta desu",
+        "muzukashikunakatta desu",
+        "muzukashiku arimasen deshita"
+      ],
+      "feedback": [
+        { "match": "むずかしくないでした", "message": "Almost: the past goes into the adjective, not into です: むずかしくなかったです." },
+        { "match": "muzukashiku nai deshita", "message": "Almost: the past goes into the adjective, not into *desu*: *muzukashiku nakatta desu*." },
+        { "match": "むずかしいじゃなかったです", "message": "Not yet: じゃなかった is for な-adjectives and nouns. むずかしい is an い-adjective: むずかしくなかったです." }
+      ],
+      "solution": "**むずかしくなかったです** *muzukashiku nakatta desu*, or **むずかしくありませんでした** *muzukashiku arimasen deshita*. The negative くない ends in い and changes like an い-adjective: くない → くなかった."
+    },
+    {
+      "id": "ja-adj-compliment",
+      "type": "choice",
+      "prompt": "A new colleague tells you: にほんごがじょうずですね。 (*Your Japanese is good!*) Which answer is the usual modest one?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Japanese speakers often play down praise of themselves.",
+        "まだまだ means \"still a long way to go\"."
+      ],
+      "options": [
+        { "id": "a", "label": "いいえ、まだまだです。 *Iie, madamada desu.*", "correct": true, "feedback": "Yes: \"No, I still have a long way to go\" is the usual modest answer." },
+        { "id": "b", "label": "はい、とてもじょうずです。 *Hai, totemo jōzu desu.*", "correct": false, "feedback": "Not yet: agreeing that you are very good would sound boastful." },
+        { "id": "c", "label": "どういたしまして。 *Dō itashimashite.*", "correct": false, "feedback": "Not yet: that answers a thank-you, not a compliment." }
+      ],
+      "solution": "**いいえ、まだまだです。** *Iie, madamada desu.* Many speakers play down praise of themselves and praise others freely. A simple ありがとうございます is fine too, especially from a learner; what sounds odd is agreeing outright."
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "lesson": "the-te-form",
+  "exercises": [
+    {
+      "id": "ja-te-kaite",
+      "type": "choice",
+      "prompt": "What is the te-form of 書く (かく, *kaku*, to write)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "書く is group 1, and ends in く.",
+        "く softens to い before て."
+      ],
+      "options": [
+        { "id": "a", "label": "書いて *kaite*", "correct": true, "feedback": "Yes: く → いて." },
+        { "id": "b", "label": "書って *katte*", "correct": false, "feedback": "Not yet: って is for verbs in う, つ and る (and for 行く). 書く softens to 書いて." },
+        { "id": "c", "label": "書んで *kande*", "correct": false, "feedback": "Not yet: んで is for verbs in む, ぶ and ぬ." },
+        { "id": "d", "label": "書きて *kakite*", "correct": false, "feedback": "Almost: that is the ます stem + て, which group 2 verbs use. Group 1 verbs change their sound: 書いて." }
+      ],
+      "solution": "**書いて** *kaite*. Verbs in く make いて: 書く → 書いて, 聞く → 聞いて. The one exception is 行く → 行って."
+    },
+    {
+      "id": "ja-te-nonde",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Give the te-form of 飲む (のむ, *nomu*, to drink). Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "飲む ends in む: one of the three endings that hum.",
+        "む, ぶ and ぬ all become んで."
+      ],
+      "answers": [
+        "飲んで",
+        "のんで",
+        "nonde"
+      ],
+      "feedback": [
+        { "match": "飲みて", "message": "Almost: that is the ます stem + て. Verbs in む make んで: 飲んで." },
+        { "match": "のみて", "message": "Almost: that is the ます stem + て. Verbs in む make んで: 飲んで." },
+        { "match": "飲んて", "message": "Almost: after ん the て becomes voiced: 飲んで." },
+        { "match": "のんて", "message": "Almost: after ん the て becomes voiced: 飲んで." },
+        { "match": "飲って", "message": "Not yet: って is for verbs in う, つ and る. Verbs in む make んで: 飲んで." },
+        { "match": "のって", "message": "Not yet: って is for verbs in う, つ and る. Verbs in む make んで: 飲んで." },
+        { "match": "nomite", "message": "Almost: that is the ます stem + *te*. Verbs in *mu* make *nde*: *nonde*." }
+      ],
+      "solution": "**飲んで** *nonde*. む, ぶ and ぬ all become んで: 読む → 読んで, あそぶ → あそんで. Its plain past is 飲んだ *nonda*."
+    },
+    {
+      "id": "ja-te-matte",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Give the te-form of 待つ (まつ, *matsu*, to wait). Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "待つ ends in つ: one of the three endings that jump.",
+        "う, つ and る become って, with a small っ."
+      ],
+      "answers": [
+        "待って",
+        "まって",
+        "matte"
+      ],
+      "feedback": [
+        { "match": "待ちて", "message": "Almost: that is the ます stem + て. Verbs in つ make って: 待って." },
+        { "match": "まちて", "message": "Almost: that is the ます stem + て. Verbs in つ make って: 待って." },
+        { "match": "待て", "message": "Almost: don't forget the small っ, a beat of silence: 待って." },
+        { "match": "まて", "message": "Almost: don't forget the small っ, a beat of silence: 待って." },
+        { "match": "mate", "message": "Almost: don't forget the doubled consonant, a beat of silence: *matte*." }
+      ],
+      "solution": "**待って** *matte*. う, つ and る all become って: 会う → 会って, 待つ → 待って, 帰る → 帰って. So ちょっと待ってください is \"please wait a moment\"."
+    },
+    {
+      "id": "ja-te-itte",
+      "type": "choice",
+      "prompt": "What is the te-form of 行く (いく, *iku*, to go)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Most verbs in く make いて, but this one is the exception.",
+        "It sounds just like the te-form of 言う (to say)."
+      ],
+      "options": [
+        { "id": "a", "label": "行って *itte*", "correct": true, "feedback": "Yes: 行く is the one exception among verbs in く." },
+        { "id": "b", "label": "行いて *iite*", "correct": false, "feedback": "Not yet: that would follow the rule for く, but 行く breaks it: 行って." },
+        { "id": "c", "label": "行きて *ikite*", "correct": false, "feedback": "Not yet: that is the ます stem + て. 行く makes 行って." },
+        { "id": "d", "label": "行んで *inde*", "correct": false, "feedback": "Not yet: んで is for verbs in む, ぶ and ぬ." }
+      ],
+      "solution": "**行って** *itte*, and its past is 行った *itta*. It is the only verb in く that does not make いて, and it sounds the same as 言って (saying)."
+    },
+    {
+      "id": "ja-te-kite",
+      "type": "choice",
+      "prompt": "What is the te-form of 来る (くる, *kuru*, to come)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "来る is irregular: its vowel changes.",
+        "Think of the ます form, 来ます (きます)."
+      ],
+      "options": [
+        { "id": "a", "label": "来て (きて) *kite*", "correct": true, "feedback": "Yes: 来て is read きて, like 来ます." },
+        { "id": "b", "label": "来て (くて) *kute*", "correct": false, "feedback": "Not yet: the vowel changes to i, as in 来ます: きて." },
+        { "id": "c", "label": "来って (きって) *kitte*", "correct": false, "feedback": "Not yet: there is no small っ. きって is a postage stamp!" },
+        { "id": "d", "label": "来て (こて) *kote*", "correct": false, "feedback": "Not yet: こ is the vowel of the negative, 来ない. The te-form has き." }
+      ],
+      "solution": "**来て** (きて, *kite*). The kanji 来 has three readings in its forms: くる, きます / きて / きた, and こない. Please come is 来てください."
+    },
+    {
+      "id": "ja-te-yonda",
+      "type": "choice",
+      "prompt": "What is the plain past of 読む (よむ, *yomu*, to read)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Make the te-form first.",
+        "Then change て to た, or で to だ."
+      ],
+      "options": [
+        { "id": "a", "label": "読んだ *yonda*", "correct": true, "feedback": "Yes: 読んで → 読んだ." },
+        { "id": "b", "label": "読んた *yonta*", "correct": false, "feedback": "Almost: the te-form has で, so the past has だ: 読んだ." },
+        { "id": "c", "label": "読みた *yomita*", "correct": false, "feedback": "Not yet: that is the ます stem + た, which only group 2 verbs use." },
+        { "id": "d", "label": "読まなかった *yomanakatta*", "correct": false, "feedback": "Not yet: that is the past negative, \"didn't read\"." }
+      ],
+      "solution": "**読んだ** *yonda*. The plain past is the te-form with て → た and で → だ: 読んで → 読んだ, 書いて → 書いた, 食べて → 食べた. Its polite twin is 読みました."
+    },
+    {
+      "id": "ja-te-chotto-matte",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "A shop assistant asks you something and you need to check your bag. Say politely: **Please wait a moment.** Use ちょっと (a little) and 待つ (まつ, to wait). Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A polite request is te-form + ください.",
+        "The te-form of 待つ is 待って."
+      ],
+      "answers": [
+        "ちょっと待ってください",
+        "ちょっとまってください",
+        "少し待ってください",
+        "すこしまってください",
+        "少しまってください",
+        "すこし待ってください",
+        "chotto matte kudasai",
+        "sukoshi matte kudasai"
+      ],
+      "feedback": [
+        { "match": "ちょっと待ちてください", "message": "Almost: 待つ ends in つ, so its te-form is 待って: ちょっと待ってください." },
+        { "match": "ちょっとまちてください", "message": "Almost: 待つ ends in つ, so its te-form is 待って: ちょっと待ってください." },
+        { "match": "ちょっと待って", "message": "Almost: that is what you would say to a friend. To a shop assistant, add ください." },
+        { "match": "ちょっとまって", "message": "Almost: that is what you would say to a friend. To a shop assistant, add ください." },
+        { "match": "chotto matte", "message": "Almost: that is what you would say to a friend. To a shop assistant, add *kudasai*." }
+      ],
+      "solution": "**ちょっと待ってください。** *Chotto matte kudasai.* Te-form + ください is a polite request. Among friends, ちょっと待って on its own is enough."
+    },
+    {
+      "id": "ja-te-shitte-imasu",
+      "type": "choice",
+      "prompt": "Which is the natural way to say **I know Mr Higa**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "知る means \"to come to know\".",
+        "\"Knowing\" is the state after coming to know: te-form + います."
+      ],
+      "options": [
+        { "id": "a", "label": "ひがさんを知っています。 *Higa-san o shitte imasu.*", "correct": true, "feedback": "Yes: \"I know\" is the state 知っています." },
+        { "id": "b", "label": "ひがさんを知ります。 *Higa-san o shirimasu.*", "correct": false, "feedback": "Not yet: 知ります means \"I will come to know\", and is rarely used. \"I know\" is 知っています." },
+        { "id": "c", "label": "ひがさんを知りています。 *Higa-san o shirite imasu.*", "correct": false, "feedback": "Not yet: 知る is group 1, and る makes って: 知っています." }
+      ],
+      "solution": "**ひがさんを知っています。** *Higa-san o shitte imasu.* With verbs of change, ています describes the state that results: 知っています (knows), 住んでいます (lives), けっこんしています (is married). The negative, though, is simply 知りません."
+    },
+    {
+      "id": "ja-te-kekkon",
+      "type": "choice",
+      "prompt": "What does 山本さんはけっこんしています。 (*Yamamoto-san wa kekkon shite imasu.*) mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "けっこんする is \"to marry\", a change from one state to another.",
+        "With a verb of change, ています describes the state after the change."
+      ],
+      "options": [
+        { "id": "a", "label": "Ms Yamamoto is married.", "correct": true, "feedback": "Yes: ています here describes the state that results from getting married." },
+        { "id": "b", "label": "Ms Yamamoto is getting married (the wedding is going on now).", "correct": false, "feedback": "Not yet: with verbs of change, ています is a state, not an action in progress." },
+        { "id": "c", "label": "Ms Yamamoto will get married.", "correct": false, "feedback": "Not yet: that would be けっこんします." }
+      ],
+      "solution": "**Ms Yamamoto is married.** ています means \"-ing\" with actions that go on (読んでいます, \"is reading\"), but with verbs of change it describes the resulting state: けっこんしています, 住んでいます, 来ています (is here)."
+    },
+    {
+      "id": "ja-te-shashin",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "At a museum, ask a guard: **May I take a photo?** (しゃしんをとる *shashin o toru* = to take a photo). Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Asking permission is te-form + もいいですか.",
+        "とる ends in る and is group 1: とって."
+      ],
+      "answers": [
+        "しゃしんをとってもいいですか",
+        "とってもいいですか",
+        "shashin o totte mo ii desu ka",
+        "shashin wo totte mo ii desu ka",
+        "shashin o tottemo ii desu ka",
+        "shashin wo tottemo ii desu ka",
+        "totte mo ii desu ka",
+        "tottemo ii desu ka"
+      ],
+      "feedback": [
+        { "match": "しゃしんをとってください", "message": "Almost: that asks the guard to take a photo. To ask whether you may, use もいいですか: とってもいいですか." },
+        { "match": "shashin o totte kudasai", "message": "Almost: that asks the guard to take a photo. To ask whether you may, use *mo ii desu ka*: *totte mo ii desu ka*." },
+        { "match": "shashin wo totte kudasai", "message": "Almost: that asks the guard to take a photo. To ask whether you may, use *mo ii desu ka*: *totte mo ii desu ka*." },
+        { "match": "しゃしんをとりてもいいですか", "message": "Almost: とる is group 1, so its te-form is とって." }
+      ],
+      "solution": "**しゃしんをとってもいいですか。** *Shashin o totte mo ii desu ka.* Literally \"is it all right even if I take a photo?\" The answer may be ええ、どうぞ, or a soft no: すみません、ちょっと…"
+    },
+    {
+      "id": "ja-te-ikemasen",
+      "type": "choice",
+      "prompt": "Which sentence means **You must not eat here**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Forbidding is te-form + はいけません.",
+        "One of the others gives permission, one asks, and one describes."
+      ],
+      "options": [
+        { "id": "a", "label": "ここで食べてはいけません。 *Koko de tabete wa ikemasen.*", "correct": true, "feedback": "Yes: te-form + はいけません, \"must not\"." },
+        { "id": "b", "label": "ここで食べてもいいです。 *Koko de tabete mo ii desu.*", "correct": false, "feedback": "Not yet: that means \"you may eat here\"." },
+        { "id": "c", "label": "ここで食べてください。 *Koko de tabete kudasai.*", "correct": false, "feedback": "Not yet: that means \"please eat here\"." },
+        { "id": "d", "label": "ここで食べています。 *Koko de tabete imasu.*", "correct": false, "feedback": "Not yet: that means \"I'm eating here\"." }
+      ],
+      "solution": "**ここで食べてはいけません。** The te-form carries all four meanings with a few words after it: てもいいです (may), てはいけません (must not), てください (please), ています (is doing). Signs often prefer the gentler 食べないでください."
+    },
+    {
+      "id": "ja-te-sequence",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Join the two sentences into one: 六時におきます。シャワーをあびます。 (*I get up at six. I take a shower.*) → \"I get up at six and take a shower.\" Type kana, kanji or romaji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The first verb goes into the te-form; the last keeps ます.",
+        "おきる is group 2: drop る and add て."
+      ],
+      "answers": [
+        "六時におきて、シャワーをあびます",
+        "六時におきてシャワーをあびます",
+        "六時におきて,シャワーをあびます",
+        "六時におきて, シャワーをあびます",
+        "ろくじにおきて、シャワーをあびます",
+        "ろくじにおきてシャワーをあびます",
+        "ろくじにおきて,シャワーをあびます",
+        "ろくじにおきて, シャワーをあびます",
+        "rokuji ni okite, shawā o abimasu",
+        "rokuji ni okite shawā o abimasu",
+        "rokuji ni okite, shawā wo abimasu",
+        "rokuji ni okite shawā wo abimasu",
+        "rokuji ni okite, shawâ o abimasu",
+        "rokuji ni okite shawâ o abimasu",
+        "rokuji ni okite, shawâ wo abimasu",
+        "rokuji ni okite shawâ wo abimasu",
+        "rokuji ni okite, shawaa o abimasu",
+        "rokuji ni okite shawaa o abimasu",
+        "rokuji ni okite, shawaa wo abimasu",
+        "rokuji ni okite shawaa wo abimasu"
+      ],
+      "feedback": [
+        { "match": "六時におきます、シャワーをあびます", "message": "Almost: inside the chain, the first verb takes the te-form: おきて." },
+        { "match": "六時におきますシャワーをあびます", "message": "Almost: inside the chain, the first verb takes the te-form: おきて." },
+        { "match": "六時におきます,シャワーをあびます", "message": "Almost: inside the chain, the first verb takes the te-form: おきて." },
+        { "match": "六時におきます, シャワーをあびます", "message": "Almost: inside the chain, the first verb takes the te-form: おきて." },
+        { "match": "ろくじにおきます、シャワーをあびます", "message": "Almost: inside the chain, the first verb takes the te-form: おきて." },
+        { "match": "ろくじにおきますシャワーをあびます", "message": "Almost: inside the chain, the first verb takes the te-form: おきて." },
+        { "match": "ろくじにおきます,シャワーをあびます", "message": "Almost: inside the chain, the first verb takes the te-form: おきて." },
+        { "match": "ろくじにおきます, シャワーをあびます", "message": "Almost: inside the chain, the first verb takes the te-form: おきて." },
+        { "match": "六時におきって、シャワーをあびます", "message": "Almost: おきる is group 2, so just drop る and add て: おきて." },
+        { "match": "六時におきってシャワーをあびます", "message": "Almost: おきる is group 2, so just drop る and add て: おきて." },
+        { "match": "六時におきって,シャワーをあびます", "message": "Almost: おきる is group 2, so just drop る and add て: おきて." },
+        { "match": "六時におきって, シャワーをあびます", "message": "Almost: おきる is group 2, so just drop る and add て: おきて." },
+        { "match": "ろくじにおきって、シャワーをあびます", "message": "Almost: おきる is group 2, so just drop る and add て: おきて." },
+        { "match": "ろくじにおきってシャワーをあびます", "message": "Almost: おきる is group 2, so just drop る and add て: おきて." },
+        { "match": "ろくじにおきって,シャワーをあびます", "message": "Almost: おきる is group 2, so just drop る and add て: おきて." },
+        { "match": "ろくじにおきって, シャワーをあびます", "message": "Almost: おきる is group 2, so just drop る and add て: おきて." },
+        { "match": "rokuji ni okimasu, shawā o abimasu", "message": "Almost: inside the chain, the first verb takes the te-form: *okite*." },
+        { "match": "rokuji ni okimasu shawā o abimasu", "message": "Almost: inside the chain, the first verb takes the te-form: *okite*." },
+        { "match": "rokuji ni okimasu, shawā wo abimasu", "message": "Almost: inside the chain, the first verb takes the te-form: *okite*." },
+        { "match": "rokuji ni okimasu shawā wo abimasu", "message": "Almost: inside the chain, the first verb takes the te-form: *okite*." },
+        { "match": "rokuji ni okimasu, shawâ o abimasu", "message": "Almost: inside the chain, the first verb takes the te-form: *okite*." },
+        { "match": "rokuji ni okimasu shawâ o abimasu", "message": "Almost: inside the chain, the first verb takes the te-form: *okite*." },
+        { "match": "rokuji ni okimasu, shawâ wo abimasu", "message": "Almost: inside the chain, the first verb takes the te-form: *okite*." },
+        { "match": "rokuji ni okimasu shawâ wo abimasu", "message": "Almost: inside the chain, the first verb takes the te-form: *okite*." },
+        { "match": "rokuji ni okimasu, shawaa o abimasu", "message": "Almost: inside the chain, the first verb takes the te-form: *okite*." },
+        { "match": "rokuji ni okimasu shawaa o abimasu", "message": "Almost: inside the chain, the first verb takes the te-form: *okite*." },
+        { "match": "rokuji ni okimasu, shawaa wo abimasu", "message": "Almost: inside the chain, the first verb takes the te-form: *okite*." },
+        { "match": "rokuji ni okimasu shawaa wo abimasu", "message": "Almost: inside the chain, the first verb takes the te-form: *okite*." }
+      ],
+      "solution": "**六時におきて、シャワーをあびます。** *Rokuji ni okite, shawā o abimasu.* The te-form links actions in order; only the last verb carries the tense and the politeness."
+    },
+    {
+      "id": "ja-te-kara",
+      "type": "choice",
+      "prompt": "Which sentence means **I'll eat after I wash my hands**? (あらう *arau* = to wash)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"After doing\" is te-form + から.",
+        "The action that comes first goes first in the sentence."
+      ],
+      "options": [
+        { "id": "a", "label": "手をあらってから、食べます。 *Te o aratte kara, tabemasu.*", "correct": true, "feedback": "Yes: あらってから, \"after washing\", then 食べます." },
+        { "id": "b", "label": "食べてから、手をあらいます。 *Tabete kara, te o araimasu.*", "correct": false, "feedback": "Not yet: this means \"I'll wash my hands after I eat\"." },
+        { "id": "c", "label": "手をあらいますから、食べます。 *Te o araimasu kara, tabemasu.*", "correct": false, "feedback": "Not yet: から after a full sentence means \"because\": \"because I wash my hands, I eat\"." },
+        { "id": "d", "label": "手をあらって、食べました。 *Te o aratte, tabemashita.*", "correct": false, "feedback": "Almost: the order is right, but this is in the past: \"I washed my hands and ate\"." }
+      ],
+      "solution": "**手をあらってから、食べます。** Te-form + から stresses that the first action is finished before the second. あらう ends in う, so its te-form is あらって. Don't confuse it with から after a full sentence, which means \"because\"."
+    }
+  ]
+}
