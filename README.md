@@ -8,8 +8,9 @@ Lumenary Lingua is the language division of [Lumenary Academy](https://lumenary.
 | --- | --- | --- | --- |
 | Spanish, taught in English (`content/lingua/spanish/`) | English | A1 to C2, 36 lessons | `/en/spanish/` |
 | Inglés, enseñado en español (`content/lingua/ingles/`) | Spanish | A1 to C2, 36 lessons | `/es/ingles/` |
+| English, taught in English (`content/lingua/english/`) | English | A1 to C2, 36 lessons | `/en/english/` |
 
-Each course follows the six levels of the Common European Framework of Reference for Languages, six lessons per level. Every lesson was drafted with AI assistance and is awaiting review by a human teacher of the language, as the site says on every course page. More language pairs are planned; the front page lists them.
+Each course follows the six levels of the Common European Framework of Reference for Languages, six lessons per level. English, taught in English, is the one course taught in the language it teaches: it is for people who already read a little English, or who want to learn English through English. Its A1 and A2 lessons explain everything in very plain English (short sentences, the most common words, many examples), and the explanations grow richer level by level. Every lesson was drafted with AI assistance and is awaiting review by a human teacher of the language, as the site says on every course page. More language pairs are planned; the front page lists them.
 
 ## Running it locally
 
@@ -53,7 +54,7 @@ src/i18n/messages/<locale>.json   Lingua's own interface strings, in en, es, ar,
 tests/                            vitest suites
 ```
 
-A course's pages exist only in the locale it is taught in: Spanish (taught in English) at `/en/spanish/`, English (taught in Spanish) at `/es/ingles/`. Links from every other locale point there, and the language menu sends a reader whose course is not taught in the language they pick to that language's front page.
+A course's pages exist only in the locale it is taught in: Spanish (taught in English) at `/en/spanish/`, English (taught in English) at `/en/english/`, English (taught in Spanish) at `/es/ingles/`. Links from every other locale point there, and the language menu sends a reader whose course is not taught in the language they pick to that language's front page.
 
 **Interface languages.** The site is served in eleven locales (`LINGUA_LOCALES` in `src/lib/locales.ts`): @lumenary/core's six (English, Spanish, Arabic, Hindi, Simplified Chinese, Swahili) and five more, French, Portuguese, Bengali, Russian and Indonesian, because planned courses are taught in them (`src/lib/pairs.ts`: English through each of the five, Arabic through French, Spanish through Portuguese) and a course's pages can only exist in a locale the site has. Every locale has the front, about and progress pages; until a course is taught in one of the five, its front page lists the courses taught in other languages, linked to their own locale, and the pairs table shows its pairs as pending. The same list goes to `createI18n`, the routing (and so the language menu) and the root page, which picks among the eleven (`pt-BR` and `pt-PT` read Portuguese, `fr-CA` French, `bn-IN` and `bn-BD` Bengali). Links to lumenary.academy, which has only the six, use English for the five. To add a locale: add it to @lumenary/core first (its metadata and shared strings), then to `LINGUA_LOCALES`, with `src/i18n/messages/<locale>.json` and its loader in `src/lib/site.ts`.
 
@@ -102,10 +103,10 @@ Every non-English interface string is an unreviewed machine draft. Most come fro
 - `nav.courses`, `nav.short.courses`
 - `lingua.eyebrow`, `lingua.coursesTitle`, `lingua.learn`, `lingua.taughtIn`
 - `lingua.howTitle`, `lingua.howLevels`, `lingua.howLessons`, `lingua.howListen`, `lingua.howFree` (reworded on 22 November 2026: it now says "no third-party ads", not "no advertising")
-- `lingua.pairsTitle`, `lingua.pairsLead`, `lingua.pairLearn`, `lingua.pairVia`, `lingua.pairStatus`
+- `lingua.pairsTitle`, `lingua.pairsLead`, `lingua.pairLearn`, `lingua.pairVia`, `lingua.pairStatus` (`lingua.pairsLead` and `lingua.about.what` were reworded on 1 December 2026 to name no count and no list of courses, so a new course never needs them changed)
 - `lingua.academyTitle`, `lingua.here`, `lingua.visitAcademy`, `lingua.footerMission`
 - `lingua.scientiaText` (added on 22 November 2026: the Lumenary Scientia card on the front page, copied from @lumenary/core's `divisions.scientiaText` drafts with "no advertising" changed to "no third-party ads"; the core string itself still says "no advertising")
-- `lingua.about.title`, `lingua.about.lead`, `lingua.about.what`, `lingua.about.free`, `lingua.about.review`, `lingua.about.reflection`, `lingua.about.source` (`lingua.about.free` was reworded on 22 November 2026: it now says "no third-party ads", not "no advertising")
+- `lingua.about.title`, `lingua.about.lead`, `lingua.about.what`, `lingua.about.free`, `lingua.about.review`, `lingua.about.reflection`, `lingua.about.source` (`lingua.about.free` was reworded on 22 November 2026: it now says "no third-party ads", not "no advertising"; `lingua.about.what` on 1 December 2026, to name English taught in English)
 - `lingua.notFound.title`, `lingua.notFound.text`, `lingua.notFound.home`
 - `lingua.tutors.title`, `lingua.tutors.text`, `lingua.tutors.owner`, `lingua.tutors.link` ("Gideon Tasks", "Gideon Solutions, LLC" and "Lumenary Academy" stay untranslated)
 - `lingua.sameOwner.title`, `lingua.sameOwner.disclosure`, `lingua.sameOwner.prep`, `lingua.sameOwner.games`, `lingua.sameOwner.tax`, `lingua.sameOwner.footer` ("Lumenary Academy" stays untranslated, and so do the project names, which are not in the catalogues: "Lumenary Prep", "Peace Cat Games", "Gideon Tax"; keep Prep's price, "$50", as it is)

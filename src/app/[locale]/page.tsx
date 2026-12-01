@@ -14,6 +14,7 @@ import { OWNER_PROJECTS, PREP_URL, SCIENTIA_URL, TUTORING_URL, academyPage } fro
  * the interface language: a Spanish speaker sees "Aprende inglés" on an English page too.
  */
 const START: Record<string, string> = {
+  english: "Learn English",
   ingles: "Aprende inglés",
   spanish: "Learn Spanish",
 };

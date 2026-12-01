@@ -1,0 +1,220 @@
+{
+  "lesson": "oratory",
+  "exercises": [
+    {
+      "id": "of-by-for-tricolon",
+      "type": "choice",
+      "prompt": "*…government of the people, by the people, for the people, shall not perish from the earth.* Which figure is this phrase?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Count the parallel parts.",
+        "Three parallel phrases, each ending in *the people*."
+      ],
+      "solution": "**A tricolon**: three parallel parts (*of… by… for…*). Because each part ends with the same words, it is also an **epistrophe**. Lincoln's whole speech climbs towards this final triple.",
+      "options": [
+        { "id": "a", "label": "a tricolon", "correct": true, "feedback": "Yes! Three parallel phrases (and, with *the people* repeated at the end, an epistrophe too)." },
+        { "id": "b", "label": "a chiasmus", "correct": false, "feedback": "Not yet: chiasmus reverses the order of repeated words (A B, B A). Here the order never reverses." },
+        { "id": "c", "label": "a rhetorical question", "correct": false, "feedback": "Not yet: it is part of a statement, not a question." },
+        { "id": "d", "label": "litotes", "correct": false, "feedback": "Not yet: litotes affirms by denying the opposite. This is a list of three." }
+      ]
+    },
+    {
+      "id": "four-score-seven",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*Four score and seven years ago…* A **score** is twenty. How many years is *four score and seven*? Write the number.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Four twenties, plus seven.",
+        "80 + 7."
+      ],
+      "solution": "**87** (eighty-seven). Lincoln spoke in 1863, so he points back to 1776, the Declaration of Independence. *Score* gives the opening the solemn sound of the King James Bible (*threescore years and ten*).",
+      "answers": ["87", "eighty-seven", "eighty seven"],
+      "feedback": [
+        { "match": "47", "message": "Not yet: a *score* is twenty, not ten. Four score is 80, plus 7." },
+        { "match": "27", "message": "Not yet: *four score* means four twenties, 80. Then add 7." }
+      ]
+    },
+    {
+      "id": "name-chiasmus",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*A town does not keep a library; a library keeps a town.* Name the figure that repeats words in **reverse order** (A B, B A).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Named after the Greek letter chi, X, for the crossing pattern.",
+        "It starts with *chi-*."
+      ],
+      "solution": "**Chiasmus.** *town… library; library… town*: the second half reverses the first, like the crossing strokes of the Greek letter χ (chi). A famous biblical example: *The sabbath was made for man, and not man for the sabbath* (Mark 2:27).",
+      "answers": ["chiasmus", "a chiasmus"],
+      "feedback": [
+        { "match": "antithesis", "message": "Almost: there is a contrast, but the defining feature here is the reversed order of the repeated words: *chiasmus*." },
+        { "match": "chiasma", "message": "Almost: the figure of speech is spelled *chiasmus*." },
+        { "match": "anaphora", "message": "Not yet: anaphora repeats words at the start of clauses. Reversed order is *chiasmus*." }
+      ]
+    },
+    {
+      "id": "sabbath-chiasmus",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete the chiasmus from Mark 2:27 (King James Version): **The sabbath was made for man, and not man for the ______.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Chiasmus reverses A B into B A.",
+        "A = *sabbath*, B = *man*. The second half is *man… ?*"
+      ],
+      "solution": "**sabbath.** *The sabbath was made for man (A B), and not man for the sabbath (B A).* The reversal makes the point unforgettable: rules exist to serve people, not the other way round.",
+      "answers": ["sabbath", "The sabbath was made for man, and not man for the sabbath"],
+      "feedback": [
+        { "match": "man", "message": "Not yet: the second half reverses the first. It ends with the word the first half began with: *sabbath*." },
+        { "match": "sabath", "message": "Almost: *sabbath* has a double *b*." }
+      ]
+    },
+    {
+      "id": "honourable-man-irony",
+      "type": "choice",
+      "prompt": "In *Julius Caesar*, Mark Antony repeats *Brutus is an honourable man* again and again while describing Caesar's good deeds. What is the effect?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Brutus has just helped to murder Caesar.",
+        "What happens to a phrase repeated in a context that contradicts it?"
+      ],
+      "solution": "**The phrase becomes ironic and comes to mean the opposite.** Each repetition sits next to evidence of Caesar's goodness, until the crowd hears *Brutus is a traitor*. Antony never says so; repetition and context do it for him.",
+      "options": [
+        { "id": "a", "label": "Through repetition in a contradicting context, it becomes ironic and turns the crowd against Brutus.", "correct": true, "feedback": "Yes! Repetition used to make a phrase mean its opposite." },
+        { "id": "b", "label": "It sincerely reassures the crowd that Brutus can be trusted.", "correct": false, "feedback": "Not yet: the speech is designed to turn the crowd against Brutus, without saying so directly." },
+        { "id": "c", "label": "It shows that Antony has forgotten his speech.", "correct": false, "feedback": "Not yet: the repetition is deliberate and carefully placed." }
+      ]
+    },
+    {
+      "id": "tilbury-antithesis",
+      "type": "choice",
+      "prompt": "*I know I have the body but of a weak and feeble woman; but I have the heart and stomach of a king.* Which figure organises this sentence?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the two halves on either side of *but*.",
+        "*body* against *heart*; *woman* against *king*."
+      ],
+      "solution": "**Antithesis**: opposed ideas in parallel form (*I have the body… of a… woman; but I have the heart… of a king*). The queen concedes her listeners' doubt in its own terms and overturns it. (*Stomach* here has its old meaning, *courage*.)",
+      "options": [
+        { "id": "a", "label": "antithesis", "correct": true, "feedback": "Yes! Two opposed halves in parallel form." },
+        { "id": "b", "label": "chiasmus", "correct": false, "feedback": "Not yet: the words are not repeated in reverse order. The halves are parallel and opposed: antithesis." },
+        { "id": "c", "label": "hypophora", "correct": false, "feedback": "Not yet: there is no question here." },
+        { "id": "d", "label": "epistrophe", "correct": false, "feedback": "Not yet: the clauses don't end with the same words." }
+      ]
+    },
+    {
+      "id": "pathos-appeal",
+      "type": "choice",
+      "prompt": "A speaker describes a child doing homework at the library's quiet table, to make the audience feel what the town lost. Which of Aristotle's appeals is this?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The aim is to make the audience *feel*.",
+        "The appeal to emotion shares a root with *sympathy* and *pathetic*."
+      ],
+      "solution": "**Pathos**, the appeal to emotion. *Ethos* is the speaker's credibility, and *logos* is reasoning and evidence (*the library lent 40,000 books last year*). Strong speeches combine all three.",
+      "options": [
+        { "id": "a", "label": "pathos", "correct": true, "feedback": "Yes! An image chosen to move the audience." },
+        { "id": "b", "label": "ethos", "correct": false, "feedback": "Not yet: ethos is the speaker's character and credibility." },
+        { "id": "c", "label": "logos", "correct": false, "feedback": "Not yet: logos is the appeal to reason, facts and argument." }
+      ]
+    },
+    {
+      "id": "douglass-hypophora",
+      "type": "choice",
+      "prompt": "Douglass asks *What, to the American slave, is your 4th of July?* and continues at once: *I answer: a day that reveals to him… the gross injustice and cruelty to which he is the constant victim.* What is this device called?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "He asks a question and answers it himself.",
+        "It is a close relative of the rhetorical question, with a Greek name."
+      ],
+      "solution": "**Hypophora**: the speaker asks a question and answers it. A pure rhetorical question expects no answer at all. Hypophora lets the speaker voice the question the audience should be asking, and then control the answer.",
+      "options": [
+        { "id": "a", "label": "hypophora", "correct": true, "feedback": "Yes! A question the speaker answers himself." },
+        { "id": "b", "label": "a tricolon", "correct": false, "feedback": "Not yet: there is no list of three here; the structure is question and answer." },
+        { "id": "c", "label": "chiasmus", "correct": false, "feedback": "Not yet: no words are repeated in reverse order." },
+        { "id": "d", "label": "litotes", "correct": false, "feedback": "Not yet: litotes is understatement by negation. This is a question the speaker answers." }
+      ]
+    },
+    {
+      "id": "name-epistrophe",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*Let these shelves be emptied every week, and filled every week.* Name the figure that repeats words at the **end** of successive clauses or phrases.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is the mirror image of anaphora, which repeats at the start.",
+        "It starts with *epi-*."
+      ],
+      "solution": "**Epistrophe** (also called *epiphora*): repetition at the end (*…every week, …every week*). Its mirror image, repetition at the start, is *anaphora*. Lincoln's *of the people, by the people, for the people* is both a tricolon and an epistrophe.",
+      "answers": ["epistrophe", "an epistrophe", "epiphora"],
+      "feedback": [
+        { "match": "anaphora", "message": "Almost: anaphora repeats words at the *start*. At the end it is *epistrophe*." },
+        { "match": "epistrophy", "message": "Almost: the spelling is *epistrophe*, ending in *-e*." }
+      ]
+    },
+    {
+      "id": "contrastive-stress",
+      "type": "choice",
+      "prompt": "*The world will little note, nor long remember what we say here, but it can never forget what they did here.* Which words carry **contrastive stress** when this is read aloud?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Find the two halves of the antithesis.",
+        "Who is opposed to whom, and what action to what action?"
+      ],
+      "solution": "**we / they and say / did.** The antithesis opposes *what we say* to *what they did*, so the pronouns and the verbs take the stress: *what WE SAY here… what THEY DID here*. Pronouns are normally unstressed in English; a contrast makes them strong.",
+      "options": [
+        { "id": "a", "label": "we and they; say and did", "correct": true, "feedback": "Yes! The contrast is carried by the pronouns and the verbs." },
+        { "id": "b", "label": "the and it", "correct": false, "feedback": "Not yet: articles and *it* are function words and stay unstressed here." },
+        { "id": "c", "label": "here and here", "correct": false, "feedback": "Not yet: *here* is the same in both halves, so it carries no contrast and is usually light." }
+      ]
+    },
+    {
+      "id": "delivery-advice",
+      "type": "choice",
+      "prompt": "Which is the best advice for delivering a speech in English?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "English is stress-timed.",
+        "Pauses should follow the meaning."
+      ],
+      "solution": "**Stress the content words and contrasts, and pause between sense groups.** English rhythm depends on strong stressed syllables and light unstressed ones; equal stress on every syllable is harder to follow. Pausing at the ends of lines in your notes, wherever they fall, breaks the sense, and speed is not fluency.",
+      "options": [
+        { "id": "a", "label": "Stress the content words and the contrasts, and pause between sense groups.", "correct": true, "feedback": "Yes! That is the rhythm of English, and it helps listeners follow." },
+        { "id": "b", "label": "Give every syllable the same stress so that every word is clear.", "correct": false, "feedback": "Not yet: in English, equal stress sounds monotonous and blurs the structure. Let the small words go light." },
+        { "id": "c", "label": "Speak as fast as you can to show fluency.", "correct": false, "feedback": "Not yet: a room needs a slower pace, about 120 to 150 words a minute." },
+        { "id": "d", "label": "Pause at the end of every line of your notes, wherever it falls.", "correct": false, "feedback": "Not yet: pause by sense, not by the layout of the page." }
+      ]
+    },
+    {
+      "id": "peroration",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What is the traditional name, from Latin *peroratio*, for the **closing section** of a speech, which gathers the argument into a final appeal?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Take the Latin word and give it an English ending: *-ation*.",
+        "per-or-…"
+      ],
+      "solution": "**The peroration.** Classical rhetoric divided a speech into the *exordium* (opening), *narratio* (statement of facts), *confirmatio* (proof), *refutatio* (answer to objections) and *peroratio* (close). English still uses *peroration* for the rousing end of a speech.",
+      "answers": ["peroration", "the peroration", "a peroration"],
+      "feedback": [
+        { "match": "exordium", "message": "Not yet: the exordium is the opening. The close is the *peroration*." },
+        { "match": "conclusion", "message": "Almost: that's the meaning, but the traditional rhetorical term is *peroration*." },
+        { "match": "perorration", "message": "Almost: one *r* in the middle: *peroration*." }
+      ]
+    }
+  ]
+}

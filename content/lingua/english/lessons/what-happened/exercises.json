@@ -1,0 +1,228 @@
+{
+  "lesson": "what-happened",
+  "exercises": [
+    {
+      "id": "they-were-at-home",
+      "type": "choice",
+      "prompt": "Choose the right word: **They ______ at home last night.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Last night* is in the past, so you need the past of *be*.",
+        "*Was* goes with I, he, she and it. Which form goes with *they*?"
+      ],
+      "solution": "**were** → *They were at home last night.* The past of *be* has two forms: *was* with I, he, she and it, and *were* with you, we and they.",
+      "options": [
+        { "id": "a", "label": "was", "correct": false, "feedback": "Not yet: *was* goes with I, he, she and it. With *they*, use *were*." },
+        { "id": "b", "label": "were", "correct": true, "feedback": "Yes! *They were at home.*" },
+        { "id": "c", "label": "are", "correct": false, "feedback": "Not yet: *are* is for now. *Last night* is in the past." },
+        { "id": "d", "label": "did", "correct": false, "feedback": "Not yet: here we need the verb *be* in the past, not *did*." }
+      ]
+    },
+    {
+      "id": "past-of-study",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Write the past simple of the verb **study**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Study* ends in a consonant (d) and then *y*.",
+        "Change the *y* to *i* and add *-ed*."
+      ],
+      "solution": "**studied**. When a verb ends in a consonant + *y*, change the *y* to *i* and add *-ed*: *study → studied*, *try → tried*, *carry → carried*. But with a vowel + *y*, just add *-ed*: *play → played*.",
+      "answers": ["studied"],
+      "feedback": [
+        { "match": "studyed", "message": "Almost: after a consonant, the *y* changes to *i*: *studied*." },
+        { "match": "studed", "message": "Almost: keep the *i*: *studied*." }
+      ]
+    },
+    {
+      "id": "yesterday-went-to-market",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with the past simple of **go**: **Yesterday I ______ to the market.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Go* is irregular: it doesn't use *-ed*.",
+        "The past of *go* starts with *w*."
+      ],
+      "solution": "**went** → *Yesterday I went to the market.* *Go* is one of the most common irregular verbs: *go → went*. The word *yesterday* tells you it is the past, but the verb must change too.",
+      "answers": ["went", "Yesterday I went to the market"],
+      "feedback": [
+        { "match": "goed", "message": "Almost: that follows the *-ed* rule, but *go* is irregular. Its past is *went*." },
+        { "match": "go", "message": "Not yet: *yesterday* is in the past, so the verb changes: *went*." },
+        { "match": "gone", "message": "Not yet: *gone* is a different form, for another lesson. The past simple is *went*." }
+      ]
+    },
+    {
+      "id": "didnt-see-the-film",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Make this sentence negative (say \"no\"): **I saw the film.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Use *didn't* (or *did not*).",
+        "After *didn't*, the verb goes back to its basic form: *see*."
+      ],
+      "solution": "**I didn't see the film.** (or *I did not see the film.*) The past is in *didn't*, so the verb goes back to its basic form: *saw → see*.",
+      "answers": ["I didn't see the film", "I did not see the film"],
+      "feedback": [
+        { "match": "I didn't saw the film", "message": "Almost: after *didn't*, use the basic verb: *I didn't see the film*." },
+        { "match": "I did not saw the film", "message": "Almost: after *did not*, use the basic verb: *I did not see the film*." },
+        { "match": "I not saw the film", "message": "Not yet: English needs *didn't* here: *I didn't see the film*." },
+        { "match": "I don't see the film", "message": "Not yet: *don't* is for now. For the past, use *didn't*: *I didn't see the film*." }
+      ]
+    },
+    {
+      "id": "did-you-see-tom",
+      "type": "choice",
+      "prompt": "Which question is right?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Questions in the past use *did*.",
+        "After *did*, the verb is in its basic form."
+      ],
+      "solution": "**Did you see Tom yesterday?** A question in the past simple starts with *did* (after any question word). Then comes the person and the **basic** verb: *Did you see…?*, *Where did you go?*",
+      "options": [
+        { "id": "a", "label": "Did you saw Tom yesterday?", "correct": false, "feedback": "Not yet: after *did*, use the basic verb *see*, not *saw*." },
+        { "id": "b", "label": "Did you see Tom yesterday?", "correct": true, "feedback": "Yes! *Did* + you + the basic verb." },
+        { "id": "c", "label": "Saw you Tom yesterday?", "correct": false, "feedback": "Not yet: English doesn't make past questions by moving the verb. Use *did*: *Did you see…?*" },
+        { "id": "d", "label": "You did see Tom yesterday?", "correct": false, "feedback": "Not yet: in a question, *did* comes first: *Did you see Tom yesterday?*" }
+      ]
+    },
+    {
+      "id": "where-were-you-born",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete the question with one word: **Where ______ you born?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "For the day you came into the world, English uses *be born*.",
+        "Use the past of *be* that goes with *you*."
+      ],
+      "solution": "**were** → *Where were you born?* English says *I was born*, *you were born*, *she was born*. The answer: *I was born in…*",
+      "answers": ["were", "Where were you born"],
+      "feedback": [
+        { "match": "did", "message": "Not yet: with *born* we use the verb *be*: *Where were you born?*" },
+        { "match": "was", "message": "Almost: *was* goes with I, he, she and it. With *you*, use *were*." },
+        { "match": "are", "message": "Not yet: you were born in the past, so use *were*." }
+      ]
+    },
+    {
+      "id": "extra-part-ed",
+      "type": "choice",
+      "prompt": "In which verb is the *-ed* an **extra part**, /ɪd/?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The extra part comes only after one or two sounds.",
+        "Look for a verb that ends in the sound t or d."
+      ],
+      "solution": "**wanted** /ˈwɒntɪd/: *want* ends in t, so *-ed* is an extra part, /ɪd/: WANT-ed. *Played* ends in /d/ (one part), and *stopped* and *worked* end in /t/ (one part).",
+      "options": [
+        { "id": "a", "label": "played", "correct": false, "feedback": "Not yet: *played* has one part. The *-ed* is just /d/." },
+        { "id": "b", "label": "stopped", "correct": false, "feedback": "Not yet: *stopped* has one part. After p, the *-ed* is /t/." },
+        { "id": "c", "label": "wanted", "correct": true, "feedback": "Yes! *Want* ends in t, so you say an extra part: WANT-ed." },
+        { "id": "d", "label": "worked", "correct": false, "feedback": "Not yet: *worked* has one part: \"workt\". After k, the *-ed* is /t/." }
+      ]
+    },
+    {
+      "id": "arrived-three-days-ago",
+      "type": "text",
+      "lang": "en",
+      "prompt": "It's Friday now. You arrived on Tuesday. Complete with one word: **I arrived three days ______.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Count back from now: Tuesday → Friday is three days.",
+        "The word goes after the length of time."
+      ],
+      "solution": "**ago** → *I arrived three days ago.* *Ago* goes after a length of time and counts back from now: *five minutes ago*, *a year ago*.",
+      "answers": ["ago", "I arrived three days ago"],
+      "feedback": [
+        { "match": "before", "message": "Not yet: after a length of time, English uses *ago*: *three days ago*." },
+        { "match": "past", "message": "Not yet: the word is *ago*: *three days ago*." }
+      ]
+    },
+    {
+      "id": "saw-him-last-week",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with one word: **I saw him ______ week.** (= the week before this week)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This word also goes before *night*, *year* and *Monday*.",
+        "It is the opposite of *next*."
+      ],
+      "solution": "**last** → *I saw him last week.* *Last* means the one just before now: *last night*, *last year*, *last Monday*. Use no *the* and no *in* or *on* before it.",
+      "answers": ["last", "I saw him last week"],
+      "feedback": [
+        { "match": "the last", "message": "Almost: just *last*, with no *the*: *I saw him last week*." },
+        { "match": "past", "message": "Almost: people say *the past week*, but here the word is *last*: *last week*." },
+        { "match": "ago", "message": "Not yet: *ago* goes after a length of time (*a week ago*). Before *week*, use *last*." }
+      ]
+    },
+    {
+      "id": "born-in-lagos",
+      "type": "choice",
+      "prompt": "Choose the right words: **My sister ______ in Lagos in 2001.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Being born happened in the past.",
+        "English uses the verb *be* with *born*."
+      ],
+      "solution": "**was born** → *My sister was born in Lagos in 2001.* English talks about birth with *be born*: *I was born*, *they were born*.",
+      "options": [
+        { "id": "a", "label": "born", "correct": false, "feedback": "Not yet: *born* needs the verb *be* before it: *was born*." },
+        { "id": "b", "label": "is born", "correct": false, "feedback": "Not yet: 2001 is in the past, so use *was born*." },
+        { "id": "c", "label": "was born", "correct": true, "feedback": "Yes! *My sister was born in Lagos.*" },
+        { "id": "d", "label": "borned", "correct": false, "feedback": "Not yet: *borned* is not an English word. Say *was born*." }
+      ]
+    },
+    {
+      "id": "question-go-to-party",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Make a question in the past simple with these words: **you / go / to the party**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Start with *Did*.",
+        "After *Did you*, use the basic verb *go*."
+      ],
+      "solution": "**Did you go to the party?** A question in the past simple: *Did* + person + basic verb + the rest. The answer: *Yes, I did* or *No, I didn't*.",
+      "answers": ["Did you go to the party"],
+      "feedback": [
+        { "match": "Did you went to the party", "message": "Almost: after *Did*, use the basic verb: *Did you go to the party?*" },
+        { "match": "You went to the party", "message": "Not yet: that is a sentence, not a question. Start with *Did*: *Did you go to the party?*" },
+        { "match": "Went you to the party", "message": "Not yet: English uses *did* for past questions: *Did you go to the party?*" },
+        { "match": "Do you go to the party", "message": "Almost: *do* is for now. For the past, use *did*: *Did you go to the party?*" }
+      ]
+    },
+    {
+      "id": "travelled-or-traveled",
+      "type": "choice",
+      "prompt": "Which spelling of the past of **travel** is correct?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Think about British and American spelling.",
+        "Both sound exactly the same."
+      ],
+      "solution": "**Both.** British English writes the *l* two times: *travelled*. American English writes it one time: *traveled*. Both are correct and sound the same. Choose one style and use it in all your writing.",
+      "options": [
+        { "id": "a", "label": "Only *travelled*", "correct": false, "feedback": "Not yet: *travelled* is the British spelling, but *traveled* is correct too, in American English." },
+        { "id": "b", "label": "Only *traveled*", "correct": false, "feedback": "Not yet: *traveled* is the American spelling, but *travelled* is correct too, in British English." },
+        { "id": "c", "label": "Both: *travelled* (British) and *traveled* (American)", "correct": true, "feedback": "Yes! Both are correct. Just use one style in one text." },
+        { "id": "d", "label": "Neither: it is *travel* in the past too", "correct": false, "feedback": "Not yet: *travel* is a regular verb, so its past ends in *-ed*." }
+      ]
+    }
+  ]
+}
