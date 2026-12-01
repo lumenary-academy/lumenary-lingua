@@ -1,0 +1,320 @@
+{
+  "lesson": "tu-voce-y-a-gente",
+  "exercises": [
+    {
+      "id": "ptes-voce-lisboa-estacao",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "En **Lisboa** quieres preguntar a un señor mayor, al que no conoces, si sabe dónde está la estación. ¿Qué frases son naturales y corteses? Elige todas las correctas.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "En Portugal, *você* dicho directamente a alguien puede sonar distante.",
+        "Hay dos recursos corteses: *o senhor* y el verbo solo."
+      ],
+      "solution": "Valen **O senhor sabe onde fica a estação?** y **Desculpe, sabe onde fica a estação?** En Portugal, el respeto se expresa con *o senhor*, *a senhora* o el verbo solo en tercera persona. *Tu* es para la confianza, y *você*, dicho a la cara, puede sonar distante.",
+      "options": [
+        { "id": "a", "label": "O senhor sabe onde fica a estação?", "correct": true, "feedback": "Sí: *o senhor* con el verbo en tercera persona es el trato de respeto más seguro." },
+        { "id": "b", "label": "Desculpe, sabe onde fica a estação?", "correct": true, "feedback": "Sí: el verbo solo, sin sujeto, es muy natural y cortés en Portugal." },
+        { "id": "c", "label": "Você sabe onde fica a estação?", "correct": false, "feedback": "Todavía no: es gramatical, pero en Portugal *você* dicho a la cara puede sonar distante o brusco, sobre todo con una persona mayor." },
+        { "id": "d", "label": "Tu sabes onde fica a estação?", "correct": false, "feedback": "Todavía no: *tu* es para la confianza (amigos, familia, niños), no para un señor mayor al que no conoces." }
+      ]
+    },
+    {
+      "id": "ptes-voce-a-gente-vai",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Completa con el presente de *ir*: **Amanhã a gente ____ ao cinema.** (Mañana vamos al cine.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*A gente* significa «nosotros», pero el verbo no va en la forma de *nós*.",
+        "Conjuga como con *ele*."
+      ],
+      "solution": "**vai** → *Amanhã a gente vai ao cinema.* *A gente* equivale a *nós*, pero lleva el verbo en tercera persona del singular: *a gente vai* = *nós vamos*. *A gente vamos* se oye, pero es una forma no estándar.",
+      "answers": ["vai"],
+      "feedback": [
+        { "match": "vamos", "message": "Casi: con *a gente*, el verbo va en tercera persona del singular, como con *ele*: *a gente vai*." },
+        { "match": "va", "message": "Casi: el presente de *ir* con *ele* o *a gente* es *vai*." },
+        { "match": "vão", "message": "Casi: *vão* es plural (*eles vão*). *A gente* lleva singular: *vai*." }
+      ]
+    },
+    {
+      "id": "ptes-voce-a-gente-foi",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Traduce usando *a gente*: **Ayer fuimos a la playa.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "El perfeito de *ir* con *ele* es *foi*.",
+        "«A la» se contrae: *a* + *a* = *à*."
+      ],
+      "solution": "**Ontem a gente foi à praia.** *A gente* lleva el verbo de *ele*: *foi*, perfeito de *ir*. *À* es la contracción de *a* + *a*. En Brasil también se dice *foi pra praia* (*pra* = *para*).",
+      "answers": [
+        "Ontem a gente foi à praia",
+        "Ontem, a gente foi à praia",
+        "A gente foi à praia ontem",
+        "Ontem a gente foi para a praia",
+        "Ontem, a gente foi para a praia",
+        "A gente foi para a praia ontem",
+        "Ontem a gente foi pra praia",
+        "Ontem, a gente foi pra praia",
+        "A gente foi pra praia ontem"
+      ],
+      "feedback": [
+        { "match": "Ontem a gente fomos à praia", "message": "Casi: con *a gente*, tercera persona del singular: *a gente foi*." },
+        { "match": "Ontem a gente foi a praia", "message": "Casi: la preposición *a* + el artículo *a* se contraen en *à*: *foi à praia*." },
+        { "match": "Ontem a gente fue à praia", "message": "Casi: el perfeito de *ir* con *ele* o *a gente* es *foi*." },
+        { "match": "Ontem a gente foi à playa", "message": "Casi: «playa» es *praia*." }
+      ]
+    },
+    {
+      "id": "ptes-voce-as-pessoas",
+      "type": "choice",
+      "prompt": "¿Cómo se dice **«La gente es muy simpática»**, hablando de la gente en general?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*A gente*, sola, no es «la gente».",
+        "Busca la palabra que corresponde a «personas»."
+      ],
+      "solution": "**As pessoas são muito simpáticas.** *A gente*, sola, se entiende como «nosotros»; para «la gente» en general se dice *as pessoas* (en Brasil, en la conversación, también *o pessoal*).",
+      "options": [
+        { "id": "a", "label": "As pessoas são muito simpáticas.", "correct": true, "feedback": "¡Bien! «La gente», en general, es *as pessoas*." },
+        { "id": "b", "label": "A gente é muito simpática.", "correct": false, "feedback": "Todavía no: *a gente*, sola, se entiende como «nosotros»: dirías «somos muy simpáticos»." },
+        { "id": "c", "label": "A gente são muito simpáticos.", "correct": false, "feedback": "Todavía no: *a gente* va con el verbo en singular, y además significa «nosotros». Para «la gente»: *as pessoas*." },
+        { "id": "d", "label": "Os gentes são muito simpáticos.", "correct": false, "feedback": "Todavía no: *gente* es femenino, y para «la gente» en general se dice *as pessoas*." }
+      ]
+    },
+    {
+      "id": "ptes-voce-carro-dele",
+      "type": "text",
+      "lang": "pt-BR",
+      "prompt": "Estás en Brasil hablando de tu amigo Marcos. Traduce: **Su coche es azul.** (el coche de Marcos)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En Brasil, *seu* se refiere sobre todo a *você*.",
+        "Para «de él», contrae *de* + *ele* y ponlo detrás del nombre."
+      ],
+      "solution": "**O carro dele é azul** (o *O carro do Marcos é azul*). En Brasil, *seu carro* significaría «tu coche»; para la tercera persona se usa *dele, dela* detrás del nombre. En Portugal, *o carro dele* también es lo más claro.",
+      "answers": [
+        "O carro dele é azul",
+        "O carro do Marcos é azul"
+      ],
+      "feedback": [
+        { "match": "Seu carro é azul", "message": "Casi: en Brasil, *seu carro* se entiende como «tu coche» (de *você*). Para Marcos: *O carro dele é azul*." },
+        { "match": "O seu carro é azul", "message": "Casi: en Brasil, *o seu carro* se entiende como «tu coche». Para Marcos: *O carro dele é azul*." },
+        { "match": "O carro de ele é azul", "message": "Casi: *de* + *ele* se contraen: *dele*." },
+        { "match": "O coche dele é azul", "message": "Casi: «coche» o «carro» es *carro*: *O carro dele é azul*." }
+      ]
+    },
+    {
+      "id": "ptes-voce-tu-falas",
+      "type": "choice",
+      "prompt": "Una amiga de **Lisboa** te dice que hablas muy bien. Completa: **Tu ____ português muito bem!**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "En Portugal, *tu* lleva su propia terminación, como «tú».",
+        "Piensa en «tú hablas»: la terminación es -as."
+      ],
+      "solution": "**falas** → *Tu falas português muito bem!* En Portugal, *tu* se conjuga en segunda persona: *tu falas, tu és, tu tens, tu vais*. El *tu* con el verbo en tercera persona (*tu fala*) es propio del habla de partes de Brasil.",
+      "options": [
+        { "id": "a", "label": "falas", "correct": true, "feedback": "¡Bien! En Portugal, *tu* va con la segunda persona: *tu falas*." },
+        { "id": "b", "label": "fala", "correct": false, "feedback": "Todavía no: *fala* es la forma de *você* o *ele*. En partes de Brasil hay quien dice *tu fala*, pero en Portugal *tu* va con *falas*." },
+        { "id": "c", "label": "hablas", "correct": false, "feedback": "Todavía no: esa es la forma española. En portugués, *falar*: *tu falas*." },
+        { "id": "d", "label": "falais", "correct": false, "feedback": "Todavía no: *falais* es la forma de *vós* («habláis»), que ya no se usa en la conversación." }
+      ]
+    },
+    {
+      "id": "ptes-voce-queres-cafe",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "En Lisboa, ofreces un café a una amiga. Traduce como se diría allí: **¿Quieres un café?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Con una amiga, en Portugal, *tu*.",
+        "El presente de *querer* con *tu* es como «quieres», pero sin la i."
+      ],
+      "solution": "**Queres um café?** (o *Tu queres um café?*). En Portugal, entre amigos se usa *tu* con la segunda persona: *queres*. En Lisboa también podrías ofrecer *uma bica*, el café solo.",
+      "answers": [
+        "Queres um café",
+        "Tu queres um café",
+        "Queres uma bica",
+        "Tu queres uma bica"
+      ],
+      "feedback": [
+        { "match": "Tu quer um café", "message": "Casi: en Portugal, *tu* va con la segunda persona: *Queres um café?*" },
+        { "match": "Você quer um café", "message": "Casi: es correcto, pero con una amiga en Portugal lo natural es *tu*: *Queres um café?*" },
+        { "match": "Quieres um café", "message": "Casi: «quieres» es *queres*, sin i." },
+        { "match": "Queres un café", "message": "Casi: «un» es *um*, con m." }
+      ]
+    },
+    {
+      "id": "ptes-voce-tu-vai",
+      "type": "choice",
+      "prompt": "En **Porto Alegre**, un amigo te pregunta: **Tu vai à festa hoje?** ¿Qué significa y qué es?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Fíjate en el sujeto: *tu*.",
+        "En el sur de Brasil, *tu* se combina a menudo con la forma verbal de *você*."
+      ],
+      "solution": "Significa **«¿Vas a la fiesta hoy?»**. En Rio Grande do Sul y otras regiones de Brasil, *tu* es el trato de confianza, y en la conversación suele ir con el verbo en tercera persona: *tu vai*, *tu quer*. La gramática escolar pide *tu vais*; en la escritura formal, usa esa forma o *você vai*.",
+      "options": [
+        { "id": "a", "label": "«¿Vas a la fiesta hoy?»: el tu del sur de Brasil con el verbo en tercera persona, normal en la conversación.", "correct": true, "feedback": "¡Exacto! Es *tu* con el verbo de *você*, muy común en el habla del sur de Brasil." },
+        { "id": "b", "label": "«¿Va él a la fiesta hoy?»: habla de otra persona.", "correct": false, "feedback": "Todavía no: el sujeto es *tu*, así que te habla a ti, aunque el verbo esté en tercera persona." },
+        { "id": "c", "label": "Un error que solo cometen los extranjeros.", "correct": false, "feedback": "Todavía no: es la forma natural del habla de millones de brasileños. En un examen escribirías *tu vais* o *você vai*." },
+        { "id": "d", "label": "«¿Vais a la fiesta hoy?», a varias personas.", "correct": false, "feedback": "Todavía no: *tu* es singular. A varias personas sería *Vocês vão à festa hoje?*" }
+      ]
+    },
+    {
+      "id": "ptes-voce-te-ligo",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Traduce: **Te llamo mañana.** (por teléfono)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Llamar por teléfono» es *ligar* (o *telefonar*).",
+        "En Brasil, *te* va delante (*Te ligo*); en Portugal, detrás y con guion (*Ligo-te*)."
+      ],
+      "solution": "**Te ligo amanhã** (Brasil) o **Ligo-te amanhã** (Portugal). *Ligar* es «llamar por teléfono». En Brasil, el pronombre va delante del verbo y *te* sirve también para *você*; también se dice *Ligo pra você amanhã*. En Portugal, en una frase afirmativa, el pronombre va detrás: *Ligo-te*.",
+      "answers": [
+        "Te ligo amanhã",
+        "Eu te ligo amanhã",
+        "Amanhã te ligo",
+        "Amanhã eu te ligo",
+        "Ligo-te amanhã",
+        "Eu ligo-te amanhã",
+        "Amanhã ligo-te",
+        "Amanhã eu ligo-te",
+        "Ligo pra você amanhã",
+        "Eu ligo pra você amanhã",
+        "Ligo para você amanhã",
+        "Eu ligo para você amanhã",
+        "Vou te ligar amanhã",
+        "Eu vou te ligar amanhã",
+        "Vou ligar-te amanhã",
+        "Eu vou ligar-te amanhã",
+        "Vou ligar pra você amanhã",
+        "Vou ligar para você amanhã",
+        "Te telefono amanhã",
+        "Eu te telefono amanhã",
+        "Telefono-te amanhã",
+        "Eu telefono-te amanhã"
+      ],
+      "feedback": [
+        { "match": "Te llamo amanhã", "message": "Casi: para llamar por teléfono, el verbo habitual es *ligar*: *Te ligo amanhã* (BR) o *Ligo-te amanhã* (PT)." },
+        { "match": "Te chamo amanhã", "message": "Casi: *chamar* es sobre todo «llamar» a alguien para que venga. Por teléfono: *Te ligo amanhã* o *Ligo-te amanhã*." },
+        { "match": "Te ligo manhã", "message": "Casi: «mañana» (el día siguiente) es *amanhã*; *a manhã* es «la mañana», la parte del día." },
+        { "match": "Te ligo mañana", "message": "Casi: «mañana» es *amanhã*." }
+      ]
+    },
+    {
+      "id": "ptes-voce-gosto-de-voce",
+      "type": "choice",
+      "prompt": "Quieres decirle a una amiga brasileña, con cariño, **«Te quiero mucho»** (como amiga). ¿Qué es lo más natural?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Querer* a una persona no tiene el mismo matiz que en español.",
+        "El verbo del cariño lleva siempre *de*."
+      ],
+      "solution": "**Gosto muito de você.** En portugués, el «te quiero» del cariño se dice con *gostar de*: *Gosto muito de você* (Brasil), *Gosto muito de ti* (Portugal). *Te quero* suena a deseo. Para el amor, *Eu te amo* (BR) o *Amo-te* (PT); en Brasil, *te amo* también se dice a los amigos.",
+      "options": [
+        { "id": "a", "label": "Gosto muito de você.", "correct": true, "feedback": "¡Muy bien! *Gostar de* es el cariño del «te quiero» español." },
+        { "id": "b", "label": "Te quero muito.", "correct": false, "feedback": "Todavía no: *querer* a una persona suena a «desearla». Para el cariño, *gostar de*." },
+        { "id": "c", "label": "Gosto muito a você.", "correct": false, "feedback": "Casi: *gostar* va siempre con *de*: *gosto de você*." },
+        { "id": "d", "label": "Me gustas muito.", "correct": false, "feedback": "Todavía no: es una mezcla con el español. En portugués, *gostar* se construye al revés: *(Eu) gosto de você*." }
+      ]
+    },
+    {
+      "id": "ptes-voce-a-gente-se-ve",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Traduce usando *a gente*: **Nos vemos mañana.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*A gente* se conjuga como *ele*, también en los reflexivos.",
+        "Con *ele*, «se ve» es *se vê*."
+      ],
+      "solution": "**A gente se vê amanhã** (Brasil) o **A gente vê-se amanhã** (Portugal). *A gente* se comporta en todo como *ele*: verbo en tercera persona del singular y reflexivo *se*. Con *nós* sería *Nós nos vemos amanhã* o, en Portugal, *Vemo-nos amanhã*.",
+      "answers": [
+        "A gente se vê amanhã",
+        "A gente vê-se amanhã",
+        "Amanhã a gente se vê",
+        "Amanhã a gente vê-se"
+      ],
+      "feedback": [
+        { "match": "A gente nos vemos amanhã", "message": "Casi: con *a gente*, el pronombre es *se* y el verbo va en singular: *A gente se vê amanhã*." },
+        { "match": "A gente se vemos amanhã", "message": "Casi: el verbo va en tercera persona del singular: *se vê*." },
+        { "match": "A gente nos vê amanhã", "message": "Casi: con *a gente*, el reflexivo es *se*, como con *ele*: *A gente se vê*." },
+        { "match": "A gente se vê mañana", "message": "Casi: «mañana» es *amanhã*." }
+      ]
+    },
+    {
+      "id": "ptes-voce-vossa-merce",
+      "type": "choice",
+      "prompt": "¿De dónde viene la palabra **você**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Piensa en el origen de «usted».",
+        "Por eso *você* va con el verbo en tercera persona."
+      ],
+      "solution": "**De *Vossa Mercê***. La fórmula de respeto se fue gastando con el uso: *Vossa Mercê*, *vossemecê*, *vosmecê*, *você* (y en Brasil, en el habla rápida, *ocê* y *cê*). «Usted» hizo el mismo camino desde «vuestra merced», y por eso los dos llevan el verbo en tercera persona.",
+      "options": [
+        { "id": "a", "label": "De la fórmula *Vossa Mercê*, igual que «usted» viene de «vuestra merced».", "correct": true, "feedback": "¡Exacto! *Vossa Mercê* → *vossemecê* → *vosmecê* → *você*." },
+        { "id": "b", "label": "Del latín *vos*, como el «vos» de Argentina.", "correct": false, "feedback": "Todavía no: el *vos* rioplatense sí viene del latín *vos*, pero *você* viene de *Vossa Mercê*." },
+        { "id": "c", "label": "Del español «usted».", "correct": false, "feedback": "Todavía no: es un paralelo, no un préstamo. Las dos lenguas gastaron la misma fórmula: *Vossa Mercê* y «vuestra merced»." },
+        { "id": "d", "label": "Del pronombre *tu*, con otra terminación.", "correct": false, "feedback": "Todavía no: *você* no viene de *tu*, sino de *Vossa Mercê*, y por eso va con el verbo en tercera persona." }
+      ]
+    },
+    {
+      "id": "ptes-voce-pode-repetir",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "En una clase en Portugal, pide a la profesora que repita, **sin usar *você***: ¿Puede repetir, por favor?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En Portugal puedes hablarle a alguien en tercera persona con su título.",
+        "También vale el verbo solo, sin sujeto."
+      ],
+      "solution": "**A professora pode repetir?** (o *A senhora pode repetir?*, o simplemente *Pode repetir?*). En Portugal se evita *você* dicho a la cara: se usa el título o *a senhora* con el verbo en tercera persona, o el verbo solo. *Por favor* o *se faz favor* lo hacen más amable.",
+      "answers": [
+        "A professora pode repetir",
+        "A professora pode repetir, por favor",
+        "A professora pode repetir por favor",
+        "A professora pode repetir, se faz favor",
+        "A senhora pode repetir",
+        "A senhora pode repetir, por favor",
+        "A senhora pode repetir por favor",
+        "A senhora pode repetir, se faz favor",
+        "A senhora professora pode repetir",
+        "A senhora professora pode repetir, por favor",
+        "Pode repetir",
+        "Pode repetir, por favor",
+        "Pode repetir por favor",
+        "Pode repetir, se faz favor",
+        "Por favor, pode repetir",
+        "Desculpe, pode repetir",
+        "Desculpe, pode repetir, por favor",
+        "Professora, pode repetir",
+        "Professora, pode repetir, por favor",
+        "Desculpe, professora, pode repetir"
+      ],
+      "feedback": [
+        { "match": "Você pode repetir", "message": "Casi: es correcto, pero en Portugal, dicho a una profesora, *você* puede sonar distante. Prueba *A professora pode repetir?*, *A senhora pode repetir?* o *Pode repetir?*" },
+        { "match": "Tu podes repetir", "message": "Todavía no: *tu* es para la confianza. A una profesora: *A professora pode repetir?* o *Pode repetir?*" },
+        { "match": "Puede repetir", "message": "Casi: «puede» es *pode*: *Pode repetir?*" },
+        { "match": "Pode repitir", "message": "Casi: se escribe *repetir*, con e: *Pode repetir?*" }
+      ]
+    }
+  ]
+}
