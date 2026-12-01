@@ -1,0 +1,268 @@
+{
+  "lesson": "style-and-register",
+  "exercises": [
+    {
+      "id": "hn-style-agni-aag",
+      "type": "choice",
+      "prompt": "Which pair is a **तत्सम** word followed by its **तद्भव** descendant?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "तत्सम means \"the same as that\": the Sanskrit word itself, unchanged.",
+        "A तद्भव word grew out of its ancestor, so the two still share most of their sounds."
+      ],
+      "options": [
+        { "id": "a", "label": "अग्नि → आग", "correct": true, "feedback": "Yes: अग्नि is the Sanskrit word unchanged, and आग is the same word reshaped by two thousand years of speech." },
+        { "id": "b", "label": "आग → अग्नि", "correct": false, "feedback": "Not yet: the order is reversed. अग्नि is the तत्सम ancestor and आग its तद्भव descendant." },
+        { "id": "c", "label": "पुस्तक → किताब", "correct": false, "feedback": "Not yet: these are synonyms from different sources, पुस्तक from Sanskrit and किताब from Arabic. Neither grew out of the other." },
+        { "id": "d", "label": "पेड़ → वृक्ष", "correct": false, "feedback": "Not yet: वृक्ष is तत्सम and पेड़ is traditionally classed as देशज. They are synonyms, not ancestor and descendant." }
+      ],
+      "solution": "**अग्नि → आग.** A तत्सम word is Sanskrit taken over unchanged; a तद्भव word is the same Sanskrit word as it lived on in speech, changed by regular sound laws. Both survive in Hindi, in different registers: आग in daily life, अग्नि in formal and technical words such as अग्निशमन (fire-fighting)."
+    },
+    {
+      "id": "hn-style-hast-haath",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Give the everyday **तद्भव** word that grew out of the तत्सम word **हस्त** (hand). Type it in Devanagari.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is the word you would use for your own hand at the dinner table.",
+        "The cluster स्त is simplified and the vowel before it grows long, as in सप्त → सात."
+      ],
+      "answers": [
+        "हाथ"
+      ],
+      "feedback": [
+        { "match": "हस्त", "message": "Not yet: that is the तत्सम word itself. Simplify the cluster स्त and lengthen the vowel." },
+        { "match": "कर", "message": "Not yet: कर is another Sanskrit word for hand, still तत्सम. The everyday descendant of हस्त is what you are looking for." }
+      ],
+      "solution": "**हाथ.** हस्त → हाथ: the cluster स्त became थ and the short अ grew long, the same change as सप्त → सात and कर्म → काम. हस्त lives on in formal compounds: हस्ताक्षर (signature), हस्तलिखित (handwritten)."
+    },
+    {
+      "id": "hn-style-gram-gaon",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Give the everyday **तद्भव** descendant of **ग्राम** (village). Type it in Devanagari.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is the everyday word in शहर और ___ (town and country).",
+        "The र of ग्र drops, and म turns into a nasal vowel followed by व."
+      ],
+      "answers": [
+        "गाँव",
+        "गांव"
+      ],
+      "feedback": [
+        { "match": "ग्राम", "message": "Not yet: that is the तत्सम word itself, used in formal Hindi (ग्राम पंचायत). Give its everyday descendant." },
+        { "match": "देहात", "message": "Not yet: देहात (the countryside) comes from Persian, not from ग्राम. Give the descendant of ग्राम." }
+      ],
+      "solution": "**गाँव.** ग्राम → गाँव: the cluster ग्र lost its र, and म became nasalisation plus व. ग्राम lives on in official words: ग्राम पंचायत (village council), ग्रामीण (rural)."
+    },
+    {
+      "id": "hn-style-deshaj-khidki",
+      "type": "choice",
+      "prompt": "Which of these words do Hindi grammars traditionally class as **देशज**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "देशज means \"of the land\": not from Sanskrit and not from abroad.",
+        "Rule out the Sanskrit word, its descendant and the Portuguese loan."
+      ],
+      "options": [
+        { "id": "a", "label": "खिड़की", "correct": true, "feedback": "Yes: खिड़की (window) is a standard example of a देशज word, local and of no known Sanskrit or foreign source." },
+        { "id": "b", "label": "सूर्य", "correct": false, "feedback": "Not yet: सूर्य is तत्सम, Sanskrit unchanged." },
+        { "id": "c", "label": "सूरज", "correct": false, "feedback": "Not yet: सूरज is तद्भव, the descendant of सूर्य." },
+        { "id": "d", "label": "अलमारी", "correct": false, "feedback": "Not yet: अलमारी is विदेशी, from Portuguese." }
+      ],
+      "solution": "**खिड़की.** The four layers are तत्सम (सूर्य), तद्भव (सूरज), देशज (खिड़की, पेड़, लोटा) and विदेशी (अलमारी). Etymologists debate the origin of some देशज words, but these are the examples grammars give."
+    },
+    {
+      "id": "hn-style-portuguese-chabi",
+      "type": "choice",
+      "prompt": "Which of these words came into Hindi from **Portuguese**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Portuguese traders and settlers on India's coasts from around 1500 left many household words.",
+        "Think of what opens a cupboard (अलमारी, itself Portuguese)."
+      ],
+      "options": [
+        { "id": "a", "label": "चाबी", "correct": true, "feedback": "Yes: चाबी (key) comes from Portuguese, like अलमारी, बाल्टी and तौलिया." },
+        { "id": "b", "label": "चाकू", "correct": false, "feedback": "Not yet: चाकू (knife) comes from Turkish, like क़ैंची (scissors)." },
+        { "id": "c", "label": "किताब", "correct": false, "feedback": "Not yet: किताब comes from Arabic, through Persian." },
+        { "id": "d", "label": "आवाज़", "correct": false, "feedback": "Not yet: आवाज़ comes from Persian." }
+      ],
+      "solution": "**चाबी.** The विदेशी layer has its own history: Persian (ज़मीन, आवाज़), Arabic, often through Persian (किताब, अदालत), Turkish (चाकू, क़ैंची), Portuguese (चाबी, अलमारी, तौलिया) and English (डॉक्टर, बटन)."
+    },
+    {
+      "id": "hn-style-which-register",
+      "type": "choice",
+      "prompt": "Which register is this line from an invitation card? *कृपया सायं छह बजे समारोह में पधारें।*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the content words: कृपया, सायं, समारोह, पधारें.",
+        "Everyday speech would say शाम and आइए."
+      ],
+      "options": [
+        { "id": "a", "label": "Sanskritised", "correct": true, "feedback": "Yes: कृपया, सायं, समारोह and the honorific पधारें are the marks of a formal, Sanskritised card." },
+        { "id": "b", "label": "Urdu-leaning", "correct": false, "feedback": "Not yet: an Urdu-leaning version would say शाम, a word like जलसा or तक़रीब, and तशरीफ़ लाएँ." },
+        { "id": "c", "label": "Hinglish", "correct": false, "feedback": "Not yet: there is no English word here. Hinglish would say फ़ंक्शन or प्लीज़." },
+        { "id": "d", "label": "Everyday", "correct": false, "feedback": "Almost: the grammar is the same as everyday Hindi, but the words are not. Everyday speech says शाम and ज़रूर आइए." }
+      ],
+      "solution": "**Sanskritised.** Register lives in the content words: सायं (not शाम), समारोह (not फ़ंक्शन or जलसा), पधारें (not आइए or तशरीफ़ लाएँ). The grammar, the polite subjunctive पधारें after कृपया, is shared by every register."
+    },
+    {
+      "id": "hn-style-maujoodgi",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Rewrite the तत्सम noun in *आपकी उपस्थिति ज़रूरी है* in the **Urdu-leaning** register. Type only the noun, in Devanagari.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The Urdu-leaning adjective for \"present\" is मौजूद, as in वह यहाँ मौजूद है।",
+        "Abstract nouns from such adjectives often end in -गी, like ज़िंदगी or ताज़गी."
+      ],
+      "answers": [
+        "मौजूदगी",
+        "हाज़िरी",
+        "हाजिरी"
+      ],
+      "feedback": [
+        { "match": "उपस्थिति", "message": "Not yet: that is the तत्सम word already in the sentence. Its Urdu-leaning equivalent comes from मौजूद, present." },
+        { "match": "आमद", "message": "Almost: आमद is arrival, as in this lesson's invitation. For presence, use the noun made from मौजूद." },
+        { "match": "प्रेज़ेंस", "message": "Not yet: that is the Hinglish choice. The Urdu-leaning word comes from मौजूद." },
+        { "match": "प्रेजेंस", "message": "Not yet: that is the Hinglish choice. The Urdu-leaning word comes from मौजूद." }
+      ],
+      "solution": "**मौजूदगी** (हाज़िरी, attendance, also fits): *आपकी मौजूदगी ज़रूरी है।* The rest of the sentence stays as it is, because Hindi's registers share their grammar."
+    },
+    {
+      "id": "hn-style-ishq",
+      "type": "choice",
+      "prompt": "Which word would sound **wrong** for a mother's love for her baby?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Three of these words cover tender or universal love.",
+        "One is the word of passionate, romantic love, or of a Sufi's love of God."
+      ],
+      "options": [
+        { "id": "a", "label": "इश्क़", "correct": true, "feedback": "Yes: इश्क़ is passionate, romantic love, and in Sufi poetry love of God. For a mother's love it would sound absurd." },
+        { "id": "b", "label": "प्यार", "correct": false, "feedback": "Not yet: प्यार fits every kind of love and is the most natural word here: माँ का प्यार." },
+        { "id": "c", "label": "ममता", "correct": false, "feedback": "Not yet: ममता is the very word for a mother's tender love." },
+        { "id": "d", "label": "प्रेम", "correct": false, "feedback": "Not yet: प्रेम is elevated, but it fits any love, a mother's included." }
+      ],
+      "solution": "**इश्क़.** Synonyms differ in colour: प्रेम is elevated and universal, प्यार everyday and warm, मोहब्बत Urdu-leaning and often romantic, इश्क़ passionate. ममता is a mother's love."
+    },
+    {
+      "id": "hn-style-jeevan-beema",
+      "type": "choice",
+      "prompt": "The national life-insurance corporation is called भारतीय ___ बीमा निगम. Which word fills the gap?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Formal, official compounds take words from the formal layer.",
+        "The same word gives जीवनी, a biography."
+      ],
+      "options": [
+        { "id": "a", "label": "जीवन", "correct": true, "feedback": "Yes: भारतीय जीवन बीमा निगम. जीवन-बीमा is the fixed term for life insurance." },
+        { "id": "b", "label": "ज़िंदगी", "correct": false, "feedback": "Not yet: ज़िंदगी is the everyday, emotional word (ज़िंदगी भर). Formal compounds like this one take the तत्सम word." },
+        { "id": "c", "label": "जान", "correct": false, "feedback": "Not yet: जान is life as breath and dearness (जान बचाना, मेरी जान). It does not form this compound." },
+        { "id": "d", "label": "लाइफ़", "correct": false, "feedback": "Not yet: people do say \"life insurance\" in Hinglish, but the corporation's Hindi name uses the तत्सम word." }
+      ],
+      "solution": "**जीवन.** Compounds lock the register: जीवन-बीमा, जलवायु परिवर्तन, देश-प्रेम. Swapping in the everyday synonym (*ज़िंदगी-बीमा*) sounds wrong, even though ज़िंदगी is the commoner word on its own."
+    },
+    {
+      "id": "hn-style-condolence",
+      "type": "choice",
+      "prompt": "A colleague tells you her father died last month. Which response is kind and fitting?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Avoid the plain word for death when it is someone's own parent.",
+        "Check that the second sentence comforts rather than dismisses."
+      ],
+      "options": [
+        { "id": "a", "label": "मैंने सुना कि आपके पिता जी नहीं रहे। मुझे बहुत दुख हुआ।", "correct": true, "feedback": "Yes: नहीं रहे is gentle and respectful, and मुझे बहुत दुख हुआ says simply that you share her sorrow." },
+        { "id": "b", "label": "मैंने सुना कि आपके पिता जी मर गए। मुझे बहुत दुख हुआ।", "correct": false, "feedback": "Not yet: मर गए is the plain word, and about her own father it sounds harsh. Use नहीं रहे, गुज़र गए or उनका देहांत हो गया." },
+        { "id": "c", "label": "मैंने सुना कि आपके पिता जी पधार गए। मुझे बहुत दुख हुआ।", "correct": false, "feedback": "Not yet: पधारना is the honorific \"to come\", not a word for death." },
+        { "id": "d", "label": "मैंने सुना कि आपके पिता जी चल बसे। कोई बात नहीं।", "correct": false, "feedback": "Not yet: चल बसे is gentle, but कोई बात नहीं (never mind) dismisses her grief." }
+      ],
+      "solution": "**मैंने सुना कि आपके पिता जी नहीं रहे। मुझे बहुत दुख हुआ।** Gentle words for death: नहीं रहना, गुज़र जाना, चल बसना; respectful and formal: देहांत, स्वर्गवास; in headlines, निधन; Urdu-leaning, इंतक़ाल. Note the honorific plural नहीं रहे for a father."
+    },
+    {
+      "id": "hn-style-nidhan",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "A headline announces the death of a famous poet: *प्रसिद्ध कवि का ___।* Type the formal word for death that headlines use, in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is a masculine noun used with होना, neither religious nor plain.",
+        "It is the word of obituaries and news bulletins, as in ___ की ख़बर."
+      ],
+      "answers": [
+        "निधन",
+        "देहांत"
+      ],
+      "feedback": [
+        { "match": "मौत", "message": "Not yet: news uses मौत for accidents and crimes (हादसे में तीन की मौत). For a respected person's death, headlines use a formal word." },
+        { "match": "मृत्यु", "message": "Almost: मृत्यु is formal and neutral, but it is feminine (कवि की मृत्यु), so it does not fit after का. Headlines about a respected person's death prefer a masculine word." },
+        { "match": "इंतक़ाल", "message": "Almost: इंतक़ाल is respectful and right in Urdu-leaning usage; Hindi headlines use another formal word." },
+        { "match": "इंतकाल", "message": "Almost: इंतक़ाल is respectful and right in Urdu-leaning usage; Hindi headlines use another formal word." },
+        { "match": "इन्तक़ाल", "message": "Almost: इंतक़ाल is respectful and right in Urdu-leaning usage; Hindi headlines use another formal word." },
+        { "match": "इन्तकाल", "message": "Almost: इंतक़ाल is respectful and right in Urdu-leaning usage; Hindi headlines use another formal word." },
+        { "match": "स्वर्गवास", "message": "Almost: स्वर्गवास is respectful, but it belongs to family notices and speech. Headlines use a more neutral formal word." }
+      ],
+      "solution": "**निधन** (देहांत is also respectful and formal): *प्रसिद्ध कवि का निधन।* Headlines drop the verb; in full, उनका निधन हो गया। The plain मौत is used for accidents and crimes, स्वर्गवास in family notices, इंतक़ाल in Urdu-leaning usage."
+    },
+    {
+      "id": "hn-style-gareebkhana",
+      "type": "choice",
+      "prompt": "In Urdu-leaning politeness you invite a guest: *कभी हमारे ___ पर तशरीफ़ लाइए।* Which word fits?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Your own home is spoken of humbly.",
+        "The word means \"poor house\", in the oblique case after पर."
+      ],
+      "options": [
+        { "id": "a", "label": "ग़रीबख़ाने", "correct": true, "feedback": "Yes: ग़रीबख़ाना, \"poor house\", is the humble word for your own home; after पर it takes the oblique -ए." },
+        { "id": "b", "label": "दौलतख़ाने", "correct": false, "feedback": "Not yet: दौलतख़ाना, \"house of wealth\", honours someone else's home (आपके दौलतख़ाने पर). Using it of your own home praises yourself." },
+        { "id": "c", "label": "डाकख़ाने", "correct": false, "feedback": "Not yet: डाकख़ाना is the post office." },
+        { "id": "d", "label": "कारख़ाने", "correct": false, "feedback": "Not yet: कारख़ाना is a factory." }
+      ],
+      "solution": "**ग़रीबख़ाने.** Honour the other, lower yourself: आपका दौलतख़ाना, हमारा ग़रीबख़ाना. Both sound old-world today and are often said with a smile; the plain alternative is कभी हमारे घर आइए।"
+    },
+    {
+      "id": "hn-style-virajiye",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "A respected elder arrives at your home. Invite them to sit using the **Sanskrit-based honorific** verb from this lesson, in the polite imperative. Type one word, in Devanagari.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The everyday polite word is बैठिए; you want its ceremonial equivalent.",
+        "The same verb gives विराजमान, \"seated\", said of honoured guests on a stage."
+      ],
+      "answers": [
+        "विराजिए",
+        "विराजिये",
+        "विराजें"
+      ],
+      "feedback": [
+        { "match": "बैठिए", "message": "Almost: बैठिए is polite and perfectly right in daily life. The task asks for the ceremonial honorific, the verb of विराजमान." },
+        { "match": "बैठिये", "message": "Almost: बैठिए is polite and perfectly right in daily life. The task asks for the ceremonial honorific, the verb of विराजमान." },
+        { "match": "पधारिए", "message": "Not yet: पधारिए invites someone to come, or come in, not to sit." },
+        { "match": "पधारिये", "message": "Not yet: पधारिए invites someone to come, or come in, not to sit." },
+        { "match": "तशरीफ़ रखिए", "message": "Almost: that is the Urdu-leaning honorific for \"please sit\". The Sanskrit-based one is the verb of विराजमान." },
+        { "match": "तशरीफ रखिए", "message": "Almost: that is the Urdu-leaning honorific for \"please sit\". The Sanskrit-based one is the verb of विराजमान." },
+        { "match": "तशरीफ़ रखिये", "message": "Almost: that is the Urdu-leaning honorific for \"please sit\". The Sanskrit-based one is the verb of विराजमान." },
+        { "match": "तशरीफ रखिये", "message": "Almost: that is the Urdu-leaning honorific for \"please sit\". The Sanskrit-based one is the verb of विराजमान." }
+      ],
+      "solution": "**विराजिए** (or विराजें): *आइए, यहाँ विराजिए।* Honorific verbs are for the other person only: you never say मैं विराजूँगा or मैं विराजूँगी about yourself."
+    }
+  ]
+}

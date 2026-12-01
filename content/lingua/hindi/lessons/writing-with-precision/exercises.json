@@ -1,0 +1,269 @@
+{
+  "lesson": "writing-with-precision",
+  "exercises": [
+    {
+      "id": "hn-prec-gai-hain",
+      "type": "choice",
+      "prompt": "Which sentence is written correctly? (The girls have gone to the market.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "In a feminine plural, the plural nasal goes on the last word of the verb only.",
+        "Here the last word is the auxiliary."
+      ],
+      "options": [
+        { "id": "a", "label": "लड़कियाँ बाज़ार गई हैं।", "correct": true, "feedback": "Yes: हैं carries the plural, so गई has no nasal." },
+        { "id": "b", "label": "लड़कियाँ बाज़ार गईं हैं।", "correct": false, "feedback": "Almost: the nasal goes only on the last word of the verb. With हैं after it, write गई." },
+        { "id": "c", "label": "लड़कियाँ बाज़ार गए हैं।", "correct": false, "feedback": "Not yet: गए is masculine. The girls take the feminine गई." },
+        { "id": "d", "label": "लड़कियाँ बाज़ार गयी है।", "correct": false, "feedback": "Not yet: the auxiliary must be plural (हैं), and the standard spelling is गई." }
+      ],
+      "solution": "**लड़कियाँ बाज़ार गई हैं।** Without an auxiliary, the participle carries the nasal: लड़कियाँ बाज़ार गईं। With one, only the auxiliary does: गई हैं, गई थीं, जा रही थीं."
+    },
+    {
+      "id": "hn-prec-ki-ki",
+      "type": "choice",
+      "prompt": "Fill the gap: *उसने कहा ___ वह कल आएगी।*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The gap joins a verb of saying to what was said.",
+        "One of these words is a conjunction; the others are forms of का."
+      ],
+      "options": [
+        { "id": "a", "label": "कि", "correct": true, "feedback": "Yes: कि is the conjunction \"that\", joining कहा to the reported words." },
+        { "id": "b", "label": "की", "correct": false, "feedback": "Not yet: की is the feminine of का (\"of\") or the feminine \"did\". The conjunction is कि, with a short इ." },
+        { "id": "c", "label": "के", "correct": false, "feedback": "Not yet: के is the oblique or plural of का." },
+        { "id": "d", "label": "का", "correct": false, "feedback": "Not yet: का means \"of\". Here you need the conjunction." }
+      ],
+      "solution": "**कि.** कि (that) and की (of; did) sound alike in quick speech and are among the commonest slips in writing. मुझे लगा कि तुमने उससे बात की थी uses both."
+    },
+    {
+      "id": "hn-prec-bulaya",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Correct the agreement: *माँ ने बच्चियों को बुलाईं।* Type the whole corrected sentence in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With ने, the verb agrees with the object, unless the object has को.",
+        "Here the object has को, so the verb takes a fixed form."
+      ],
+      "answers": [
+        "माँ ने बच्चियों को बुलाया",
+        "मां ने बच्चियों को बुलाया"
+      ],
+      "feedback": [
+        { "match": "माँ ने बच्चियों को बुलाईं", "message": "Not yet: that is the sentence as given. With को on the object, the verb doesn't agree with it." },
+        { "match": "मां ने बच्चियों को बुलाईं", "message": "Not yet: that is the sentence as given. With को on the object, the verb doesn't agree with it." },
+        { "match": "माँ ने बच्चियों को बुलाई", "message": "Almost: with को on the object, the verb doesn't agree with it at all; it takes the masculine singular." },
+        { "match": "मां ने बच्चियों को बुलाई", "message": "Almost: with को on the object, the verb doesn't agree with it at all; it takes the masculine singular." }
+      ],
+      "solution": "**माँ ने बच्चियों को बुलाया।** ने + को leaves the verb with nothing to agree with, so it takes the default masculine singular: मैंने लड़कियों को देखा, पुलिस ने चोरों को पकड़ा."
+    },
+    {
+      "id": "hn-prec-dhanyavad-diya",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Correct the agreement: *समिति ने सदस्यों को धन्यवाद दिए।* Type the whole corrected sentence in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The verb has two objects. One has को; which one doesn't?",
+        "धन्यवाद is a masculine singular noun."
+      ],
+      "answers": [
+        "समिति ने सदस्यों को धन्यवाद दिया"
+      ],
+      "feedback": [
+        { "match": "समिति ने सदस्यों को धन्यवाद दिए", "message": "Not yet: that is the sentence as given. The verb agrees with the object without को, which is धन्यवाद." },
+        { "match": "समिति ने सदस्यों को धन्यवाद दिये", "message": "Not yet: that is the sentence as given. The verb agrees with the object without को, which is धन्यवाद." },
+        { "match": "समिति ने सदस्यों को धन्यवाद दी", "message": "Almost: समिति is feminine, but with ने the subject doesn't decide. The verb agrees with धन्यवाद." }
+      ],
+      "solution": "**समिति ने सदस्यों को धन्यवाद दिया।** With ने, the verb agrees with the direct object if it has no को: धन्यवाद, masculine singular. सदस्यों को is the indirect object and plays no part."
+    },
+    {
+      "id": "hn-prec-aap-aain",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "You ask an older woman, respectfully, when she arrived: *आप कब ___?* Type the perfective of आना in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "आप always takes a plural verb.",
+        "The feminine plural perfective, with no auxiliary after it, carries a nasal."
+      ],
+      "answers": [
+        "आईं"
+      ],
+      "feedback": [
+        { "match": "आए", "message": "Almost: आए is the masculine plural, right for a man. For a woman, the feminine plural." },
+        { "match": "आये", "message": "Almost: आए is the masculine plural, right for a man. For a woman, the feminine plural." },
+        { "match": "आया", "message": "Not yet: आया is masculine singular. आप takes the plural, and she is a woman." }
+      ],
+      "solution": "**आईं**: आप कब आईं? आप is always plural, so a woman is asked आप कब आईं? and a man आप कब आए? *आप कब आई?* drops the plural nasal."
+    },
+    {
+      "id": "hn-prec-punah-dobara",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Cut the tautology: *हमें पुनः दोबारा मिलना चाहिए।* Type the corrected sentence in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Two words in the sentence mean the same thing.",
+        "Keep one of them; either is fine."
+      ],
+      "answers": [
+        "हमें दोबारा मिलना चाहिए",
+        "हमें दोबारा मिलना चाहिये",
+        "हमें पुनः मिलना चाहिए",
+        "हमें पुनः मिलना चाहिये",
+        "हमें फिर मिलना चाहिए",
+        "हमें फिर मिलना चाहिये",
+        "हमें फिर से मिलना चाहिए",
+        "हमें फिर से मिलना चाहिये",
+        "हमें दुबारा मिलना चाहिए",
+        "हमें दुबारा मिलना चाहिये"
+      ],
+      "feedback": [
+        { "match": "हमें पुनः दोबारा मिलना चाहिए", "message": "Not yet: that is the sentence as given. पुनः and दोबारा both mean \"again\"; keep one." },
+        { "match": "हमें पुनः दोबारा मिलना चाहिये", "message": "Not yet: that is the sentence as given. पुनः and दोबारा both mean \"again\"; keep one." },
+        { "match": "हमें मिलना चाहिए", "message": "Almost: now \"again\" has gone altogether. Keep one of the two words." },
+        { "match": "हमें मिलना चाहिये", "message": "Almost: now \"again\" has gone altogether. Keep one of the two words." }
+      ],
+      "solution": "**हमें दोबारा मिलना चाहिए।** (or पुनः, the more formal word, or फिर). Other tautologies to cut: सभी ही, अनेकों, सर्वश्रेष्ठतम."
+    },
+    {
+      "id": "hn-prec-ashirvad",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Correct the spelling: *आर्शीवाद* (blessing). Type the standard spelling in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The word is आशीः + वाद: the र belongs before the व, not before the श.",
+        "The र sits as a hook above the व."
+      ],
+      "answers": [
+        "आशीर्वाद"
+      ],
+      "feedback": [
+        { "match": "आर्शीवाद", "message": "Not yet: that is the common misspelling. The र comes before व, as a hook above it: -र्वाद." }
+      ],
+      "solution": "**आशीर्वाद.** From आशीः (blessing) + वाद (saying), the visarga becoming र् before व. आर्शीवाद, with the र in the wrong place, is one of the commonest misspellings in Hindi."
+    },
+    {
+      "id": "hn-prec-ujjwal",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Correct the spelling: *उज्वल* (bright). Type the standard spelling in Devanagari.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The word is उत् + ज्वल. What does त् become before ज?",
+        "Compare सत् + जन = सज्जन."
+      ],
+      "answers": [
+        "उज्ज्वल"
+      ],
+      "feedback": [
+        { "match": "उज्वल", "message": "Not yet: that is the common misspelling. उत् + ज्वल: the त् becomes ज्, so there are two ज before the व." }
+      ],
+      "solution": "**उज्ज्वल.** उत् + ज्वल, with consonant sandhi (त् becomes ज्) as in सज्जन. You hear the doubled ज when the word is said carefully: उज्-ज्वल."
+    },
+    {
+      "id": "hn-prec-hans",
+      "type": "choice",
+      "prompt": "Which pair shows that the choice between chandrabindu (ँ) and anusvara (ं) can change the meaning?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In three pairs, both spellings are the same word.",
+        "One pair is two different words: a bird and an action."
+      ],
+      "options": [
+        { "id": "a", "label": "हँस / हंस", "correct": true, "feedback": "Yes: हँस (laugh) has a nasal vowel; हंस (swan) has a nasal consonant. Two different words." },
+        { "id": "b", "label": "हाँ / हां", "correct": false, "feedback": "Not yet: both spell the same word, yes; हां is a common alternative spelling." },
+        { "id": "c", "label": "गाँव / गांव", "correct": false, "feedback": "Not yet: both spell the same word, village." },
+        { "id": "d", "label": "मैं / में", "correct": false, "feedback": "Not yet: these differ in their vowels (ऐ, ए), not in the nasal mark." }
+      ],
+      "solution": "**हँस / हंस.** Writing ं for ँ is common and usually understood, but a few pairs differ only there: हँस and हंस, and सास (mother-in-law) beside साँस (breath), which differ by the nasal itself."
+    },
+    {
+      "id": "hn-prec-saza",
+      "type": "choice",
+      "prompt": "*अदालत ने उसे दो साल की ___ सुनाई।* Which word means **punishment**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The word is from Persian and has a loan sound.",
+        "Without its nukta it means \"decorated\"."
+      ],
+      "options": [
+        { "id": "a", "label": "सज़ा", "correct": true, "feedback": "Yes: सज़ा, with the nukta, is punishment: the court sentenced him to two years." },
+        { "id": "b", "label": "सजा", "correct": false, "feedback": "Almost: many write it so, but सजा without the nukta is also \"decorated\" (सजा हुआ). In formal writing keep the nukta." },
+        { "id": "c", "label": "राज़", "correct": false, "feedback": "Not yet: राज़ is a secret." },
+        { "id": "d", "label": "ज़रा", "correct": false, "feedback": "Not yet: ज़रा is \"a little\"." }
+      ],
+      "solution": "**सज़ा.** The nukta separates words: सज़ा (punishment) and सजा (decorated), राज़ (secret) and राज (rule), ज़रा (a little) and जरा (old age)."
+    },
+    {
+      "id": "hn-prec-kal-hi",
+      "type": "choice",
+      "prompt": "You want to say **I'll come tomorrow itself, no later.** Which sentence says that?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ही stresses exactly the word it follows.",
+        "Which word must be stressed: I, tomorrow, or come?"
+      ],
+      "options": [
+        { "id": "a", "label": "मैं कल ही आऊँगा / आऊँगी।", "correct": true, "feedback": "Yes: ही after कल stresses the day: tomorrow itself." },
+        { "id": "b", "label": "मैं ही कल आऊँगा / आऊँगी।", "correct": false, "feedback": "Not yet: ही after मैं means \"I, and no one else\"." },
+        { "id": "c", "label": "मैं कल आऊँगा / आऊँगी ही।", "correct": false, "feedback": "Not yet: ही after the verb means \"I will certainly come\"." },
+        { "id": "d", "label": "ही मैं कल आऊँगा / आऊँगी।", "correct": false, "feedback": "Not yet: ही follows the word it stresses, so it cannot open a sentence." }
+      ],
+      "solution": "**मैं कल ही आऊँगा / आऊँगी।** ही and भी mark the word right before them: मैं ही (I alone), कल ही (tomorrow itself), आऊँगा ही (certainly); मैं भी (I too), कल भी (tomorrow too)."
+    },
+    {
+      "id": "hn-prec-direct-speech",
+      "type": "choice",
+      "prompt": "Which sentence is punctuated correctly?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Direct speech takes a comma after the verb of saying and quotation marks.",
+        "The danda goes inside the quotation marks, with no space before it."
+      ],
+      "options": [
+        { "id": "a", "label": "उसने कहा, “मैं कल आऊँगी।”", "correct": true, "feedback": "Yes: comma after कहा, quotation marks around her words, and the danda inside them." },
+        { "id": "b", "label": "उसने कहा, “मैं कल आऊँगी” ।", "correct": false, "feedback": "Not yet: the danda goes inside the quotation marks, and never with a space before it." },
+        { "id": "c", "label": "उसने कहा कि, “मैं कल आऊँगी।”", "correct": false, "feedback": "Not yet: avoid a comma straight after कि." },
+        { "id": "d", "label": "उसने कहा “मैं कल आऊँगी।”", "correct": false, "feedback": "Almost: direct speech takes a comma after the verb of saying: उसने कहा, …" }
+      ],
+      "solution": "**उसने कहा, “मैं कल आऊँगी।”** Reported speech with कि needs neither comma nor quotation marks: उसने कहा कि वह कल आएगी।"
+    },
+    {
+      "id": "hn-prec-concise",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Rewrite concisely, in the active with ने: *उनके द्वारा यह कहा गया कि बैठक कल होगी।* Type it in Devanagari.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "उनके द्वारा names the doer; in the active it becomes the subject with ने.",
+        "The ने form of वे (honorific or plural) is उन्होंने."
+      ],
+      "answers": [
+        "उन्होंने कहा कि बैठक कल होगी",
+        "उन्होंने यह कहा कि बैठक कल होगी"
+      ],
+      "feedback": [
+        { "match": "उनके द्वारा कहा गया कि बैठक कल होगी", "message": "Almost: shorter, but still passive. Make the doer the subject: उन्होंने कहा कि …" },
+        { "match": "उनने कहा कि बैठक कल होगी", "message": "Almost: the ने form of वे is irregular: उन्होंने." },
+        { "match": "उन्होंने कहा, कि बैठक कल होगी", "message": "Almost: no comma before or after कि in reported speech." }
+      ],
+      "solution": "**उन्होंने कहा कि बैठक कल होगी।** Passive with द्वारा is the classic padding of official Hindi. Use it when the doer is unknown or unimportant (बैठक रद्द कर दी गई है), not when you can name them."
+    }
+  ]
+}

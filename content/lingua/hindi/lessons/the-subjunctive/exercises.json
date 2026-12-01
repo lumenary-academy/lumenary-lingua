@@ -1,0 +1,331 @@
+{
+  "lesson": "the-subjunctive",
+  "exercises": [
+    {
+      "id": "hn-subj-kya-karun",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word in Devanagari, in the subjunctive of करना: मैं क्या ___? (What shall I do?)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Start from the future, मैं करूँगा or मैं करूँगी.",
+        "Drop the -गा or -गी, and what is left is the subjunctive, the same for men and women."
+      ],
+      "answers": [
+        "करूँ",
+        "करूं"
+      ],
+      "feedback": [
+        { "match": "करूँगा", "message": "Almost: that is the future, \"What will I do?\". For \"What shall I do?\", drop the -गा: करूँ." },
+        { "match": "करूंगा", "message": "Almost: that is the future, \"What will I do?\". For \"What shall I do?\", drop the -गा: करूँ." },
+        { "match": "करूँगी", "message": "Almost: that is the future, \"What will I do?\". For \"What shall I do?\", drop the -गी: करूँ." },
+        { "match": "करूंगी", "message": "Almost: that is the future, \"What will I do?\". For \"What shall I do?\", drop the -गी: करूँ." },
+        { "match": "करता", "message": "Not yet: करता is the habitual. A question about what to do takes the subjunctive: करूँ." },
+        { "match": "करना", "message": "Not yet: that is the infinitive. With मैं, the subjunctive is करूँ." }
+      ],
+      "solution": "**करूँ**: मैं क्या करूँ? The subjunctive is the future without -गा, -गी or -गे, so it has no gender: a man and a woman ask the same question."
+    },
+    {
+      "id": "hn-subj-chalen-shall-we",
+      "type": "choice",
+      "prompt": "Which one means **Shall we go?**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A suggestion is a question in the subjunctive.",
+        "The हम form of the subjunctive ends in a nasal -एँ."
+      ],
+      "options": [
+        { "id": "a", "label": "चलें?", "correct": true, "feedback": "Yes: चलें is the subjunctive for हम, and as a question it makes a suggestion: \"Shall we go?\"." },
+        { "id": "b", "label": "चले?", "correct": false, "feedback": "Not yet: without the nasal, चले is the perfective, \"(they) went?\", or the subjunctive for वह. The subjunctive for हम is चलें." },
+        { "id": "c", "label": "चलना?", "correct": false, "feedback": "Not yet: चलना is the infinitive, \"to go\". For a suggestion, use the subjunctive: चलें?" },
+        { "id": "d", "label": "चल रहे?", "correct": false, "feedback": "Not yet: that is a clipped progressive, \"(are you) going?\". For \"Shall we go?\", use the subjunctive: चलें?" }
+      ],
+      "solution": "**चलें?** A question in the subjunctive suggests or offers: चलें? (Shall we go?), खाना खाएँ? (Shall we eat?), मैं मदद करूँ? (Shall I help?)."
+    },
+    {
+      "id": "hn-subj-want-you-to-come",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Translate into Hindi, speaking to a friend (तुम): *I want you to come.* Type it in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The one who wants and the one who comes are different people, so you need two clauses joined by कि.",
+        "The verb after कि is in the subjunctive, in the तुम form."
+      ],
+      "answers": [
+        "मैं चाहता हूँ कि तुम आओ",
+        "मैं चाहता हूं कि तुम आओ",
+        "मैं चाहती हूँ कि तुम आओ",
+        "मैं चाहती हूं कि तुम आओ",
+        "मैं चाहता हूँ तुम आओ",
+        "मैं चाहता हूं तुम आओ",
+        "मैं चाहती हूँ तुम आओ",
+        "मैं चाहती हूं तुम आओ",
+        "मैं चाहता हूँ कि तुम आ जाओ",
+        "मैं चाहता हूं कि तुम आ जाओ",
+        "मैं चाहता हूँ तुम आ जाओ",
+        "मैं चाहता हूं तुम आ जाओ",
+        "मैं चाहती हूँ कि तुम आ जाओ",
+        "मैं चाहती हूं कि तुम आ जाओ",
+        "मैं चाहती हूँ तुम आ जाओ",
+        "मैं चाहती हूं तुम आ जाओ"
+      ],
+      "feedback": [
+        { "match": "मैं तुम्हें आना चाहता हूँ", "message": "Not yet: that copies the English *want you to*. With two different people, Hindi uses कि and a full clause: मैं चाहता हूँ कि तुम आओ (or चाहती हूँ)." },
+        { "match": "मैं तुम्हें आना चाहता हूं", "message": "Not yet: that copies the English *want you to*. With two different people, Hindi uses कि and a full clause: मैं चाहता हूँ कि तुम आओ (or चाहती हूँ)." },
+        { "match": "मैं तुम्हें आना चाहती हूँ", "message": "Not yet: that copies the English *want you to*. With two different people, Hindi uses कि and a full clause: मैं चाहती हूँ कि तुम आओ (or चाहता हूँ)." },
+        { "match": "मैं तुम्हें आना चाहती हूं", "message": "Not yet: that copies the English *want you to*. With two different people, Hindi uses कि and a full clause: मैं चाहती हूँ कि तुम आओ (or चाहता हूँ)." },
+        { "match": "मैं चाहता हूँ कि तुम आओगे", "message": "Almost: after चाहना कि, use the subjunctive, not the future: मैं चाहता हूँ कि तुम आओ." },
+        { "match": "मैं चाहता हूं कि तुम आओगे", "message": "Almost: after चाहना कि, use the subjunctive, not the future: मैं चाहता हूँ कि तुम आओ." },
+        { "match": "मैं चाहती हूँ कि तुम आओगी", "message": "Almost: after चाहना कि, use the subjunctive, not the future: मैं चाहती हूँ कि तुम आओ." },
+        { "match": "मैं चाहती हूं कि तुम आओगी", "message": "Almost: after चाहना कि, use the subjunctive, not the future: मैं चाहती हूँ कि तुम आओ." },
+        { "match": "मैं चाहता हूँ कि तुम आना", "message": "Almost: after कि, Hindi needs a finite verb in the subjunctive: तुम आओ." },
+        { "match": "मैं चाहता हूं कि तुम आना", "message": "Almost: after कि, Hindi needs a finite verb in the subjunctive: तुम आओ." }
+      ],
+      "solution": "**मैं चाहता हूँ कि तुम आओ** (a man) or **मैं चाहती हूँ कि तुम आओ** (a woman). English *want + you + to* becomes \"want that you come\": a कि clause with its own subject and a subjunctive verb. In speech, कि is sometimes left out."
+    },
+    {
+      "id": "hn-subj-tell-him-to-come",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing verb in Devanagari: उससे कहो कि वह कल ___। (Tell him to come tomorrow.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "An indirect command is कहना कि + the subjunctive.",
+        "The subject of the कि clause is वह."
+      ],
+      "answers": [
+        "आए",
+        "आये",
+        "आ जाए",
+        "आ जाये"
+      ],
+      "feedback": [
+        { "match": "आएगा", "message": "Almost: an indirect command takes the subjunctive, not the future: वह कल आए." },
+        { "match": "आयेगा", "message": "Almost: an indirect command takes the subjunctive, not the future: वह कल आए." },
+        { "match": "आओ", "message": "Not yet: आओ is the तुम form. The subject after कि is वह, so: आए." },
+        { "match": "आना", "message": "Not yet: after कि, Hindi needs a finite verb with its own subject: वह कल आए." }
+      ],
+      "solution": "**आए** (or **आ जाए**): उससे कहो कि वह कल आए। English *tell him to come* becomes \"tell him that he come\": a कि clause with a subjunctive verb. The person who is told takes से."
+    },
+    {
+      "id": "hn-subj-negation-na",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word in Devanagari: धीरे बोलो ताकि बच्चा ___ जागे। (Speak quietly so that the baby doesn't wake up.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "जागे is a subjunctive.",
+        "The subjunctive is negated with a short word, not with नहीं."
+      ],
+      "answers": [
+        "न"
+      ],
+      "feedback": [
+        { "match": "नहीं", "message": "Almost: with the subjunctive, the usual negative is न: ताकि बच्चा न जागे." },
+        { "match": "मत", "message": "Not yet: मत is only for direct commands (मत जाओ!). With the subjunctive, use न." }
+      ],
+      "solution": "**न**: धीरे बोलो ताकि बच्चा न जागे। The subjunctive is negated with न, placed right before the verb; नहीं goes with statements of fact and मत with commands."
+    },
+    {
+      "id": "hn-subj-kahna-takes-se",
+      "type": "choice",
+      "prompt": "In standard Hindi, which form fills the gap? ___ कहो कि वह कल आए। (Tell him to come tomorrow.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With कहना, the person you speak to is marked with a postposition meaning \"from, with\".",
+        "उस + that postposition is written as one word."
+      ],
+      "options": [
+        { "id": "a", "label": "उससे", "correct": true, "feedback": "Yes: with कहना, the person told takes से: उससे कहो कि वह कल आए." },
+        { "id": "b", "label": "उसको", "correct": false, "feedback": "Almost: you will hear उसको or उसे in everyday speech, especially with बोलना (उसे बोलो). With कहना, the standard is से: उससे कहो." },
+        { "id": "c", "label": "उसमें", "correct": false, "feedback": "Not yet: में means \"in\". With कहना, the person told takes से: उससे कहो." },
+        { "id": "d", "label": "उसने", "correct": false, "feedback": "Not yet: ने marks the subject of a perfective transitive verb. The person you speak to takes से: उससे कहो." }
+      ],
+      "solution": "**उससे**: उससे कहो कि वह कल आए। In the standard language, कहना takes से for the person spoken to: मुझसे, आपसे, उनसे. Everyday speech also uses को, above all with बोलना."
+    },
+    {
+      "id": "hn-subj-taki-samajh-saken",
+      "type": "choice",
+      "prompt": "Complete: मैं धीरे बोलूँगी ताकि सब ___। (I'll speak slowly so that everyone can understand.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ताकि always takes one mood.",
+        "सब is plural, so you want the plural form of that mood."
+      ],
+      "options": [
+        { "id": "a", "label": "समझ सकें", "correct": true, "feedback": "Yes: ताकि takes the subjunctive, and सकें is the plural subjunctive of सकना." },
+        { "id": "b", "label": "समझ सकेंगे", "correct": false, "feedback": "Almost: that is the future. After ताकि, drop the -गे: समझ सकें." },
+        { "id": "c", "label": "समझ सकते हैं", "correct": false, "feedback": "Not yet: that is the habitual present, a statement of fact. A purpose after ताकि takes the subjunctive: समझ सकें." },
+        { "id": "d", "label": "समझना", "correct": false, "feedback": "Not yet: after ताकि, Hindi needs a clause with a finite verb: सब समझ सकें." }
+      ],
+      "solution": "**समझ सकें.** ताकि (so that) introduces a purpose and always takes the subjunctive. Here the subjunctive is on सकना, which works like any other verb: सकूँ, सके, सको, सकें."
+    },
+    {
+      "id": "hn-subj-blessing-khush-raho",
+      "type": "choice",
+      "prompt": "You greet your grandmother, and she blesses you. What is she most likely to say?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A blessing wishes for something; it doesn't describe a fact.",
+        "Elders bless younger people in the तुम form, which looks like the imperative."
+      ],
+      "options": [
+        { "id": "a", "label": "ख़ुश रहो!", "correct": true, "feedback": "Yes: ख़ुश रहो, \"be happy\", is one of the commonest blessings from an elder, alongside जीते रहो." },
+        { "id": "b", "label": "ख़ुश थे!", "correct": false, "feedback": "Not yet: थे is the past, \"you were happy\", which is not a wish. The blessing is ख़ुश रहो!" },
+        { "id": "c", "label": "ख़ुश हो रहे हो?", "correct": false, "feedback": "Not yet: that is a question, \"are you getting happy?\". The blessing is ख़ुश रहो!" },
+        { "id": "d", "label": "ख़ुश रहना पड़ेगा।", "correct": false, "feedback": "Not yet: that is an obligation, \"you will have to be happy\". The blessing is ख़ुश रहो!" }
+      ],
+      "solution": "**ख़ुश रहो!** Blessings are wishes, so they use the subjunctive, or the तुम form that looks the same: ख़ुश रहो, जीते रहो, आपका भला हो, जन्मदिन मुबारक हो."
+    },
+    {
+      "id": "hn-subj-ho-sakta-baarish",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word in Devanagari: हो सकता है कि आज बारिश ___। (It may rain today.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "हो सकता है कि is followed by the subjunctive.",
+        "The verb is होना, and its subject बारिश is singular."
+      ],
+      "answers": [
+        "हो"
+      ],
+      "feedback": [
+        { "match": "होगी", "message": "Almost: that is the future. After हो सकता है कि, use the subjunctive: बारिश हो." },
+        { "match": "होए", "message": "Not yet: the subjunctive of होना is simply हो (and हों in the plural)." },
+        { "match": "होती", "message": "Not yet: होती is the habitual or the unreal form. After हो सकता है कि, use the subjunctive: हो." }
+      ],
+      "solution": "**हो**: हो सकता है कि आज बारिश हो। The subjunctive of होना is हो in the singular and हों in the plural. You could also say आज बारिश हो सकती है, with सकना."
+    },
+    {
+      "id": "hn-subj-may-i-come-in",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "At a teacher's door, ask permission with the subjunctive of आना (use अंदर): *May I come in?* Type it in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A question in the subjunctive asks permission, like English *may I* or *shall I*.",
+        "The subjunctive of आना for मैं ends in -ऊँ; क्या and मैं are optional."
+      ],
+      "answers": [
+        "मैं अंदर आऊँ",
+        "मैं अंदर आऊं",
+        "मैं अन्दर आऊँ",
+        "मैं अन्दर आऊं",
+        "क्या मैं अंदर आऊँ",
+        "क्या मैं अंदर आऊं",
+        "क्या मैं अन्दर आऊँ",
+        "क्या मैं अन्दर आऊं",
+        "अंदर आऊँ",
+        "अंदर आऊं",
+        "अन्दर आऊँ",
+        "अन्दर आऊं",
+        "मैं अंदर आ जाऊँ",
+        "मैं अंदर आ जाऊं",
+        "मैं अन्दर आ जाऊँ",
+        "मैं अन्दर आ जाऊं",
+        "क्या मैं अंदर आ जाऊँ",
+        "क्या मैं अंदर आ जाऊं",
+        "क्या मैं अन्दर आ जाऊँ",
+        "क्या मैं अन्दर आ जाऊं",
+        "अंदर आ जाऊँ",
+        "अंदर आ जाऊं",
+        "अन्दर आ जाऊँ",
+        "अन्दर आ जाऊं"
+      ],
+      "feedback": [
+        { "match": "क्या मैं अंदर आ सकता हूँ", "message": "That is good, polite Hindi too: \"Can I come in?\". This exercise practises the subjunctive: मैं अंदर आऊँ?" },
+        { "match": "क्या मैं अंदर आ सकता हूं", "message": "That is good, polite Hindi too: \"Can I come in?\". This exercise practises the subjunctive: मैं अंदर आऊँ?" },
+        { "match": "क्या मैं अन्दर आ सकता हूँ", "message": "That is good, polite Hindi too: \"Can I come in?\". This exercise practises the subjunctive: मैं अंदर आऊँ?" },
+        { "match": "क्या मैं अन्दर आ सकता हूं", "message": "That is good, polite Hindi too: \"Can I come in?\". This exercise practises the subjunctive: मैं अंदर आऊँ?" },
+        { "match": "क्या मैं अंदर आ सकती हूँ", "message": "That is good, polite Hindi too: \"Can I come in?\". This exercise practises the subjunctive: मैं अंदर आऊँ?" },
+        { "match": "क्या मैं अंदर आ सकती हूं", "message": "That is good, polite Hindi too: \"Can I come in?\". This exercise practises the subjunctive: मैं अंदर आऊँ?" },
+        { "match": "क्या मैं अन्दर आ सकती हूँ", "message": "That is good, polite Hindi too: \"Can I come in?\". This exercise practises the subjunctive: मैं अंदर आऊँ?" },
+        { "match": "क्या मैं अन्दर आ सकती हूं", "message": "That is good, polite Hindi too: \"Can I come in?\". This exercise practises the subjunctive: मैं अंदर आऊँ?" },
+        { "match": "मैं अंदर आऊँगा", "message": "Almost: that is the future, \"I will come in\". Drop the -गा to ask permission: मैं अंदर आऊँ?" },
+        { "match": "मैं अंदर आऊंगा", "message": "Almost: that is the future, \"I will come in\". Drop the -गा to ask permission: मैं अंदर आऊँ?" },
+        { "match": "मैं अन्दर आऊँगा", "message": "Almost: that is the future, \"I will come in\". Drop the -गा to ask permission: मैं अंदर आऊँ?" },
+        { "match": "मैं अन्दर आऊंगा", "message": "Almost: that is the future, \"I will come in\". Drop the -गा to ask permission: मैं अंदर आऊँ?" },
+        { "match": "मैं अंदर आऊँगी", "message": "Almost: that is the future, \"I will come in\". Drop the -गी to ask permission: मैं अंदर आऊँ?" },
+        { "match": "मैं अंदर आऊंगी", "message": "Almost: that is the future, \"I will come in\". Drop the -गी to ask permission: मैं अंदर आऊँ?" },
+        { "match": "मैं अन्दर आऊँगी", "message": "Almost: that is the future, \"I will come in\". Drop the -गी to ask permission: मैं अंदर आऊँ?" },
+        { "match": "मैं अन्दर आऊंगी", "message": "Almost: that is the future, \"I will come in\". Drop the -गी to ask permission: मैं अंदर आऊँ?" },
+        { "match": "मैं अंदर आए", "message": "Not yet: आए is the form for वह (or the perfective). With मैं, the subjunctive is आऊँ." },
+        { "match": "मैं अन्दर आए", "message": "Not yet: आए is the form for वह (or the perfective). With मैं, the subjunctive is आऊँ." },
+        { "match": "मैं अंदर आये", "message": "Not yet: आए is the form for वह (or the perfective). With मैं, the subjunctive is आऊँ." },
+        { "match": "मैं अन्दर आये", "message": "Not yet: आए is the form for वह (or the perfective). With मैं, the subjunctive is आऊँ." }
+      ],
+      "solution": "**मैं अंदर आऊँ?** (also क्या मैं अंदर आऊँ?, or with the compound आ जाऊँ). The subjunctive in a question asks permission or offers: no gender, so it is the same for everyone."
+    },
+    {
+      "id": "hn-subj-mother-wants-doctor",
+      "type": "choice",
+      "prompt": "Which sentence means **My mother wants me to become a doctor**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Who wants, and who is to become a doctor? Are they the same person?",
+        "Different subjects need कि and the subjunctive; an elder like माँ takes the respectful plural."
+      ],
+      "options": [
+        { "id": "a", "label": "माँ चाहती हैं कि मैं डॉक्टर बनूँ।", "correct": true, "feedback": "Yes: two different people, so कि + subjunctive (बनूँ), and माँ takes the respectful plural चाहती हैं." },
+        { "id": "b", "label": "माँ मुझे डॉक्टर बनना चाहती हैं।", "correct": false, "feedback": "Not yet: that copies the English *want me to*. Hindi needs a कि clause: माँ चाहती हैं कि मैं डॉक्टर बनूँ." },
+        { "id": "c", "label": "माँ चाहती हैं कि मैं डॉक्टर बनूँगा।", "correct": false, "feedback": "Almost: after चाहना कि, use the subjunctive, which has no -गा: बनूँ." },
+        { "id": "d", "label": "माँ डॉक्टर बनना चाहती हैं।", "correct": false, "feedback": "Not yet: with the infinitive and one subject, this says that Mum herself wants to become a doctor." }
+      ],
+      "solution": "**माँ चाहती हैं कि मैं डॉक्टर बनूँ।** When the person who wants and the person who acts differ, Hindi uses कि + subjunctive. With one subject it uses the infinitive: मैं डॉक्टर बनना चाहता हूँ (I want to become a doctor)."
+    },
+    {
+      "id": "hn-subj-same-subject-infinitive",
+      "type": "choice",
+      "prompt": "Which is the natural way to say **I want to go home** (a man speaking)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The one who wants and the one who goes are the same person.",
+        "With one subject, चाहना takes the infinitive."
+      ],
+      "options": [
+        { "id": "a", "label": "मैं घर जाना चाहता हूँ।", "correct": true, "feedback": "Yes: one subject, so चाहना takes the infinitive: घर जाना चाहता हूँ." },
+        { "id": "b", "label": "मैं चाहता हूँ कि मैं घर जाऊँ।", "correct": false, "feedback": "Almost: this is grammatical, but it sounds odd, as if you were two people. With the same subject, use the infinitive: मैं घर जाना चाहता हूँ." },
+        { "id": "c", "label": "मैं घर जाऊँ चाहता हूँ।", "correct": false, "feedback": "Not yet: a subjunctive cannot sit directly before चाहना. Use the infinitive: घर जाना चाहता हूँ." },
+        { "id": "d", "label": "मुझे घर जाना चाहता है।", "correct": false, "feedback": "Not yet: चाहना takes an ordinary subject, मैं. (You may be thinking of मुझे जाना चाहिए, \"I should go\".)" }
+      ],
+      "solution": "**मैं घर जाना चाहता हूँ।** (A woman says चाहती हूँ.) With one subject, चाहना takes the infinitive; the कि + subjunctive construction is for wanting someone **else** to act."
+    },
+    {
+      "id": "hn-subj-shayad-jaye",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Use the subjunctive of जाना. Type the missing word in Devanagari: शायद वह कल दिल्ली ___। (Perhaps she'll go to Delhi tomorrow.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The future would be जाएगी; the subjunctive drops the -गी.",
+        "The subjunctive has no gender: the same form serves for he and she."
+      ],
+      "answers": [
+        "जाए",
+        "जाये"
+      ],
+      "feedback": [
+        { "match": "जाएगी", "message": "That is correct too, with the future: it sounds more certain. This exercise asks for the subjunctive, which leaves it open: जाए." },
+        { "match": "जायेगी", "message": "That is correct too, with the future: it sounds more certain. This exercise asks for the subjunctive, which leaves it open: जाए." },
+        { "match": "जाओ", "message": "Not yet: जाओ is the तुम form. For वह, the subjunctive is जाए." },
+        { "match": "जाती", "message": "Not yet: जाती is the habitual. After शायद, use the subjunctive: जाए." }
+      ],
+      "solution": "**जाए**: शायद वह कल दिल्ली जाए। After शायद both the subjunctive and the future are correct; the subjunctive (जाए) leaves the matter open, the future (जाएगी) sounds more likely. The subjunctive has no gender."
+    }
+  ]
+}

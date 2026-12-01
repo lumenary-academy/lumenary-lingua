@@ -1,0 +1,249 @@
+{
+  "lesson": "news-and-reported-speech",
+  "exercises": [
+    {
+      "id": "hn-news-thaki-hui-hai",
+      "type": "choice",
+      "prompt": "Priya says: **मैं थकी हुई हूँ।** Which sentence reports it correctly as *Priya said she was tired*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Does Hindi move the tense back in reported speech, as English does?",
+        "Check the little word that introduces the reported clause, too."
+      ],
+      "options": [
+        { "id": "a", "label": "प्रिया ने कहा कि वह थकी हुई है।", "correct": true, "feedback": "Yes: कि introduces the report, and the tense of Priya's words (है) stays as it was." },
+        { "id": "b", "label": "प्रिया ने कहा कि वह थकी हुई थी।", "correct": false, "feedback": "Not yet: Hindi keeps the original tense. थी would mean she said she *had been* tired." },
+        { "id": "c", "label": "प्रिया ने कहा की वह थकी हुई है।", "correct": false, "feedback": "Almost: the conjunction 'that' is कि, with a short ि. की is the feminine of का or of किया." },
+        { "id": "d", "label": "प्रिया ने पूछा कि वह थकी हुई है।", "correct": false, "feedback": "Not yet: पूछा means 'asked'. Priya made a statement: कहा." }
+      ],
+      "solution": "**प्रिया ने कहा कि वह थकी हुई है।** Hindi reports with कि and keeps the tense of the original words. Many speakers would also keep Priya's own 'I': प्रिया ने कहा कि मैं थकी हुई हूँ."
+    },
+    {
+      "id": "hn-news-mujhse-puchha",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word in Devanagari: *उसने ___ पूछा कि मैं कहाँ रहता (रहती) हूँ।* (He asked me where I lived.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The person asked is not in the को form after पूछना.",
+        "पूछना takes the same postposition as कहना."
+      ],
+      "answers": [
+        "मुझसे"
+      ],
+      "feedback": [
+        { "match": "मुझे", "message": "Almost: you will hear मुझे पूछा in speech, but in standard Hindi पूछना takes से: मुझसे." },
+        { "match": "मुझको", "message": "Almost: in standard Hindi पूछना takes से, not को: मुझसे." },
+        { "match": "मैंने", "message": "Not yet: उसने is already the subject. The person asked takes से: मुझसे." }
+      ],
+      "solution": "**मुझसे**: *उसने मुझसे पूछा कि मैं कहाँ रहता हूँ।* कहना and पूछना take से for the listener (मुझसे कहा, मुझसे पूछा); बताना takes को (मुझे बताया)."
+    },
+    {
+      "id": "hn-news-aaram-karne-ko",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "*डॉक्टर ने मुझे आराम ___ कहा।* (The doctor told me to rest.) Type the missing words in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This is the infinitive pattern for a reported command: infinitive + postposition + कहना.",
+        "Before a postposition the infinitive takes its oblique form, in -ने."
+      ],
+      "answers": [
+        "करने को",
+        "करने के लिए",
+        "करने के लिये"
+      ],
+      "feedback": [
+        { "match": "करने", "message": "Almost: the oblique infinitive needs its postposition: करने को or करने के लिए." },
+        { "match": "करने से", "message": "Not yet: with कहना, the infinitive takes को or के लिए: करने को." },
+        { "match": "करो", "message": "Not yet: the imperative goes after कहा कि (डॉक्टर ने कहा कि आराम करो). With मुझे … कहा, use the infinitive: करने को." }
+      ],
+      "solution": "**करने को** (or **करने के लिए**): *डॉक्टर ने मुझे आराम करने को कहा।* The person told takes को (मुझे), and the action is an oblique infinitive with को or के लिए. A negative adds न: देर न करने को कहा."
+    },
+    {
+      "id": "hn-news-ghoshna-ki",
+      "type": "choice",
+      "prompt": "Choose the verb: *मंत्री ने घोषणा ___ कि नया अस्पताल अगले साल खुलेगा।*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With ने, the verb agrees with the object that has no को.",
+        "Here the object is घोषणा, which is feminine."
+      ],
+      "options": [
+        { "id": "a", "label": "की", "correct": true, "feedback": "Yes: घोषणा is feminine, so किया becomes की." },
+        { "id": "b", "label": "किया", "correct": false, "feedback": "Almost: with ने the verb agrees with घोषणा, which is feminine: की." },
+        { "id": "c", "label": "किए", "correct": false, "feedback": "Not yet: the respectful plural for the minister does not apply after ने; the verb agrees with घोषणा (f sg): की." },
+        { "id": "d", "label": "कि", "correct": false, "feedback": "Not yet: कि is the conjunction 'that', which already follows. The verb is की: घोषणा की कि …." }
+      ],
+      "solution": "**की**: *मंत्री ने घोषणा की कि नया अस्पताल अगले साल खुलेगा।* In a noun + करना phrase, the noun is the object, and after ने the verb agrees with it: घोषणा की (f), but दावा किया (m). Note the two words that sound alike: घोषणा की कि …."
+    },
+    {
+      "id": "hn-news-chetavani-di",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "*मौसम विभाग ने भारी बारिश की चेतावनी ___ है।* (The weather department has warned of heavy rain.) Type the missing verb in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "चेतावनी (a warning) is given: it goes with देना.",
+        "With ने the perfective agrees with चेतावनी, which is feminine."
+      ],
+      "answers": [
+        "दी"
+      ],
+      "feedback": [
+        { "match": "दिया", "message": "Almost: the verb agrees with चेतावनी, which is feminine: दी." },
+        { "match": "की", "message": "Not yet: a warning is given in Hindi: चेतावनी देना, so दी. (The news also says चेतावनी जारी की है, 'has issued a warning'.)" },
+        { "match": "किया", "message": "Not yet: चेतावनी goes with देना, and it is feminine: दी." }
+      ],
+      "solution": "**दी**: *मौसम विभाग ने भारी बारिश की चेतावनी दी है।* चेतावनी देना is 'to warn'; after ने the verb agrees with चेतावनी (f). Compare आश्वासन दिया (m), 'gave an assurance'."
+    },
+    {
+      "id": "hn-news-sutron-ke-mutabiq",
+      "type": "choice",
+      "prompt": "A news report begins **सूत्रों के मुताबिक़, …** What does that tell you?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "के मुताबिक़ means the same as के अनुसार.",
+        "सूत्र here is a source of information."
+      ],
+      "options": [
+        { "id": "a", "label": "The information comes from sources the report does not name.", "correct": true, "feedback": "Yes: 'according to sources', the usual phrase for unnamed informants." },
+        { "id": "b", "label": "The information comes from an official announcement.", "correct": false, "feedback": "Not yet: an announcement would be named, as in मंत्री ने घोषणा की कि …." },
+        { "id": "c", "label": "The reporter saw it with her own eyes.", "correct": false, "feedback": "Not yet: सूत्रों के मुताबिक़ points to other people, unnamed, as the source." }
+      ],
+      "solution": "**Unnamed sources.** सूत्रों के मुताबिक़ (or सूत्रों के अनुसार) means 'according to sources'. के मुताबिक़ comes from the Urdu side of the language and के अनुसार from the Sanskrit side; the news uses both."
+    },
+    {
+      "id": "hn-news-headline",
+      "type": "choice",
+      "prompt": "The headline reads **सरकार ने बढ़ाई छात्रवृत्ति**. How would you say it in an ordinary sentence?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Headlines often put the verb before the object. In ordinary Hindi the verb comes last.",
+        "With ने, the verb agrees with छात्रवृत्ति, which is feminine."
+      ],
+      "options": [
+        { "id": "a", "label": "सरकार ने छात्रवृत्ति बढ़ाई।", "correct": true, "feedback": "Yes: the usual order, with the verb last and agreeing with छात्रवृत्ति (f)." },
+        { "id": "b", "label": "सरकार ने छात्रवृत्ति बढ़ाया।", "correct": false, "feedback": "Almost: the order is right, but the verb agrees with छात्रवृत्ति, which is feminine: बढ़ाई." },
+        { "id": "c", "label": "सरकार छात्रवृत्ति बढ़ाई।", "correct": false, "feedback": "Not yet: a transitive verb in the perfective needs ने: सरकार ने." },
+        { "id": "d", "label": "छात्रवृत्ति ने सरकार बढ़ाई।", "correct": false, "feedback": "Not yet: that makes the scholarship the doer. It is the government that raised it." }
+      ],
+      "solution": "**सरकार ने छात्रवृत्ति बढ़ाई।** Hindi headlines often move the verb forward for punch (सरकार ने बढ़ाई छात्रवृत्ति) or drop it altogether (शहर में भारी बारिश, स्कूल बंद). In running text, the verb returns to the end."
+    },
+    {
+      "id": "hn-news-ki-kya",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "*राज ने मुझसे पूछा ___ ___ मैं कल आऊँगा (आऊँगी)।* (Raj asked me whether I would come tomorrow.) Type the two missing words in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The first word introduces the reported clause, as after कहा.",
+        "The second turns it into a yes-or-no question: Hindi uses the same word as at the start of a direct question."
+      ],
+      "answers": [
+        "कि क्या"
+      ],
+      "feedback": [
+        { "match": "कि अगर", "message": "Almost: अगर means 'if' only in conditions. For 'whether', Hindi uses क्या: कि क्या." },
+        { "match": "अगर", "message": "Not yet: अगर is for conditions. A reported yes-or-no question is कि क्या …." },
+        { "match": "क्या", "message": "Almost: put कि first, to introduce the reported clause: कि क्या." }
+      ],
+      "solution": "**कि क्या**: *राज ने मुझसे पूछा कि क्या मैं कल आऊँगा।* (or आऊँगी). A reported yes-or-no question keeps the क्या of the direct question. You can also end with या नहीं: राज ने पूछा कि मैं कल आऊँगा या नहीं."
+    },
+    {
+      "id": "hn-news-who-is-coming",
+      "type": "choice",
+      "prompt": "Vikram's sister tells you: **विक्रम ने कहा कि मैं कल आऊँगा।** Who is coming tomorrow?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Hindi often keeps the person of the original words.",
+        "Look at the verb: आऊँगा is masculine. Is the sister speaking about herself?"
+      ],
+      "options": [
+        { "id": "a", "label": "Vikram: his sister is passing on his own words, 'I'll come tomorrow'.", "correct": true, "feedback": "Yes: the masculine आऊँगा cannot be the sister herself, so मैं is Vikram's own 'I', kept from his words." },
+        { "id": "b", "label": "Vikram's sister.", "correct": false, "feedback": "Not yet: she would say आऊँगी. The masculine आऊँगा shows that मैं is Vikram, quoted." },
+        { "id": "c", "label": "Nobody: it is a question.", "correct": false, "feedback": "Not yet: कहा reports a statement. A question would be reported with पूछा." }
+      ],
+      "solution": "**Vikram.** Hindi often keeps the speaker's own person in reported speech, so मैं here is Vikram's 'I'. The masculine आऊँगा makes it clear; the same report in the reporter's voice would be विक्रम ने कहा कि वह कल आएगा. When gender does not settle it, context does."
+    },
+    {
+      "id": "hn-news-report-ke-anusar",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "How does a news report say **according to the report**? Type it in Devanagari, with रिपोर्ट.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "'According to' is a postposition of two words, after the noun.",
+        "It begins with the oblique के, like के लिए."
+      ],
+      "answers": [
+        "रिपोर्ट के अनुसार",
+        "रिपोर्ट के मुताबिक़",
+        "रिपोर्ट के मुताबिक"
+      ],
+      "feedback": [
+        { "match": "रिपोर्ट अनुसार", "message": "Almost: add के: रिपोर्ट के अनुसार." },
+        { "match": "अनुसार रिपोर्ट", "message": "Not yet: Hindi has postpositions: the noun comes first, रिपोर्ट के अनुसार." }
+      ],
+      "solution": "**रिपोर्ट के अनुसार** (or **रिपोर्ट के मुताबिक़**). Like के लिए and के बाद, the postposition follows the noun and begins with के. The news also writes the formal word for report, प्रतिवेदन, but रिपोर्ट is far more common."
+    },
+    {
+      "id": "hn-news-sweekar-kiya",
+      "type": "choice",
+      "prompt": "In the report: **प्रवक्ता ने स्वीकार किया कि ऊपरी मंज़िल पर कुछ काम बाक़ी है।** What did the spokesperson do?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "स्वीकार करना means to accept, and so to admit something.",
+        "The opposite would be इनकार करना."
+      ],
+      "options": [
+        { "id": "a", "label": "Admitted that some work remained on the upper floor.", "correct": true, "feedback": "Yes: स्वीकार करना, 'to accept, admit'. In conversation, माना." },
+        { "id": "b", "label": "Denied that any work remained.", "correct": false, "feedback": "Not yet: denying is इनकार करना: उन्होंने इस बात से इनकार किया कि …." },
+        { "id": "c", "label": "Claimed that the work was finished.", "correct": false, "feedback": "Not yet: claiming is दावा करना, and the clause says work is बाक़ी, remaining." },
+        { "id": "d", "label": "Announced new work on the upper floor.", "correct": false, "feedback": "Not yet: announcing is घोषणा करना. स्वीकार किया means the spokesperson admitted it." }
+      ],
+      "solution": "**Admitted it.** स्वीकार करना is the formal 'to accept, admit'; everyday Hindi says माना. Its partners in the news: दावा करना (claim), इनकार करना (deny), घोषणा करना (announce)."
+    },
+    {
+      "id": "hn-news-kar-doon",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Mother said to you: *दरवाज़ा बंद कर दो!* Report it with a subjunctive: *माँ ने मुझसे कहा कि मैं दरवाज़ा बंद ___।* Type the missing words in Devanagari.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A reported command with a new subject (मैं) takes the subjunctive.",
+        "The subjunctive of करना with मैं ends in -ऊँ; you may keep the vector देना."
+      ],
+      "answers": [
+        "कर दूँ",
+        "कर दूं",
+        "करूँ",
+        "करूं"
+      ],
+      "feedback": [
+        { "match": "करना", "message": "Not yet: after कहा कि with a subject (मैं), use the subjunctive: कर दूँ." },
+        { "match": "करूँगा", "message": "Almost: that is the future. A command reported after कहा कि takes the subjunctive: कर दूँ." },
+        { "match": "करूंगा", "message": "Almost: that is the future. A command reported after कहा कि takes the subjunctive: कर दूँ." },
+        { "match": "करूँगी", "message": "Almost: that is the future. A command reported after कहा कि takes the subjunctive: कर दूँ." },
+        { "match": "करूंगी", "message": "Almost: that is the future. A command reported after कहा कि takes the subjunctive: कर दूँ." },
+        { "match": "कर दूँगा", "message": "Almost: that is the future. A command reported after कहा कि takes the subjunctive: कर दूँ." },
+        { "match": "कर दूंगा", "message": "Almost: that is the future. A command reported after कहा कि takes the subjunctive: कर दूँ." },
+        { "match": "कर दूँगी", "message": "Almost: that is the future. A command reported after कहा कि takes the subjunctive: कर दूँ." },
+        { "match": "कर दूंगी", "message": "Almost: that is the future. A command reported after कहा कि takes the subjunctive: कर दूँ." }
+      ],
+      "solution": "**कर दूँ** (or **करूँ**): *माँ ने मुझसे कहा कि मैं दरवाज़ा बंद कर दूँ।* The imperative of the original becomes a subjunctive once the person told is the subject (मैं). The subjunctive has the same form for men and women. Other ways to report it: माँ ने कहा कि दरवाज़ा बंद कर दो, or माँ ने मुझे दरवाज़ा बंद करने को कहा."
+    }
+  ]
+}

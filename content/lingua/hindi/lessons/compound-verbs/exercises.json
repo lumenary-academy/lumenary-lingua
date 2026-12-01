@@ -1,0 +1,285 @@
+{
+  "lesson": "compound-verbs",
+  "exercises": [
+    {
+      "id": "hn-cv-which-part-carries-tense",
+      "type": "choice",
+      "prompt": "In वह बैठ गया। (He sat down.), which part carries the tense, the gender and the number?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "One of the two verbs appears as a bare stem, with no ending at all.",
+        "Change the subject to a woman: which word changes?"
+      ],
+      "options": [
+        { "id": "a", "label": "बैठ, the main verb", "correct": false, "feedback": "Not yet: बैठ is the bare stem, and it never changes. It carries the meaning, \"sit\", but not the grammar." },
+        { "id": "b", "label": "गया, the vector verb", "correct": true, "feedback": "Yes: the vector is conjugated. For a woman it becomes वह बैठ गई, and the stem बैठ stays as it is." },
+        { "id": "c", "label": "Both verbs change together", "correct": false, "feedback": "Not yet: only one of them changes. For a woman you say वह बैठ गई, not बैठी गई." },
+        { "id": "d", "label": "Neither: वह shows the gender", "correct": false, "feedback": "Not yet: वह is the same word for he and she. The gender shows on the verb: बैठ गया, बैठ गई." }
+      ],
+      "solution": "The **vector** (गया) carries tense, person, gender and number; the main verb is a bare stem (बैठ) that never changes: वह बैठ गया, वह बैठ गई, वे बैठ गए."
+    },
+    {
+      "id": "hn-cv-radha-kha-li",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Make a compound of **खाना + लेना** in the perfective. Type the missing words in Devanagari: राधा ने रोटी ___। (Radha has eaten the roti.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The stem of खाना is खा, and लेना goes into the perfective after it.",
+        "With ने, the verb agrees with the object. Is रोटी masculine or feminine?"
+      ],
+      "answers": [
+        "खा ली",
+        "खा ली है"
+      ],
+      "feedback": [
+        { "match": "खा लिया", "message": "Almost: with ने, the verb agrees with the object, and रोटी is feminine. Write खा ली." },
+        { "match": "खा गई", "message": "Not yet: खा गई has the intransitive vector जाना, which never takes ने. With राधा ने, use लेना: खा ली." },
+        { "match": "खा गयी", "message": "Not yet: खा गई has the intransitive vector जाना, which never takes ने. With राधा ने, use लेना: खा ली." },
+        { "match": "खाई", "message": "Almost: that is the simple verb, and it is correct Hindi. This exercise asks for the compound with लेना: खा ली." },
+        { "match": "खा लेती", "message": "Not yet: लेती is the habitual. For \"has eaten\", put लेना in the perfective: खा ली." }
+      ],
+      "solution": "**खा ली** (or **खा ली है**): राधा ने रोटी खा ली। The stem खा carries the meaning, the vector लेना carries the grammar. Because लेना is transitive, the sentence takes ने, and the verb agrees with रोटी (feminine): ली."
+    },
+    {
+      "id": "hn-cv-ne-decided-by-vector",
+      "type": "choice",
+      "prompt": "Which sentence is correct?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the vector in each sentence, not at खाना.",
+        "जाना is intransitive; लेना is transitive."
+      ],
+      "options": [
+        { "id": "a", "label": "मोहन ने सारा खाना खा गया।", "correct": false, "feedback": "Not yet: the vector जाना is intransitive, so the sentence cannot take ने. Say मोहन सारा खाना खा गया." },
+        { "id": "b", "label": "मोहन सारा खाना खा गया।", "correct": true, "feedback": "Yes: the vector जाना is intransitive, so there is no ने, and गया agrees with मोहन." },
+        { "id": "c", "label": "मोहन सारा खाना खा लिया।", "correct": false, "feedback": "Not yet: लेना is transitive, so in the perfective it needs ने: मोहन ने सारा खाना खा लिया." },
+        { "id": "d", "label": "मोहन ने सारा खाना खा चुका।", "correct": false, "feedback": "Not yet: चुकना never takes ने, and it is used in perfect forms: मोहन सारा खाना खा चुका है." }
+      ],
+      "solution": "**मोहन सारा खाना खा गया।** With a compound verb, the vector decides about ने. जाना, बैठना, पड़ना and उठना are intransitive and never take ने; लेना, देना, डालना and रखना take ने when the main verb is transitive too: मोहन ने सारा खाना खा लिया."
+    },
+    {
+      "id": "hn-cv-bachche-so-gaye",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Use **सोना + जाना** in the perfective. Type the missing words in Devanagari: बच्चे ___। (The children have fallen asleep.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The stem of सोना is सो.",
+        "जाना in the perfective, masculine plural, to agree with बच्चे."
+      ],
+      "answers": [
+        "सो गए",
+        "सो गये",
+        "सो गए हैं",
+        "सो गये हैं"
+      ],
+      "feedback": [
+        { "match": "सो गया", "message": "Almost: बच्चे is plural, so the vector is plural too: सो गए." },
+        { "match": "सोए", "message": "Almost: सोए is correct but plain. For \"fell asleep\", the change of state, add the vector: सो गए." },
+        { "match": "सो रहे हैं", "message": "Not yet: that means \"are sleeping\". For \"have fallen asleep\", use the vector जाना: सो गए." }
+      ],
+      "solution": "**सो गए** (or **सो गए हैं**): बच्चे सो गए। जाना marks the change of state, from awake to asleep. It is intransitive, so there is no ने, and गए agrees with बच्चे (masculine plural)."
+    },
+    {
+      "id": "hn-cv-khol-dijiye-favour",
+      "type": "choice",
+      "prompt": "You ask a fellow passenger to open the window for you. Which vector makes it a polite favour? ज़रा खिड़की खोल ___।",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One vector sends the action away from the doer, towards someone else.",
+        "The other one of the pair is for the doer's own benefit."
+      ],
+      "options": [
+        { "id": "a", "label": "दीजिए", "correct": true, "feedback": "Yes: देना sends the action towards someone else, here you. Requests for favours usually end in दीजिए or दो." },
+        { "id": "b", "label": "लीजिए", "correct": false, "feedback": "Not yet: लेना turns the action towards the doer, so खोल लीजिए sounds like \"open it for yourself\". For a favour to you, use दीजिए." },
+        { "id": "c", "label": "जाइए", "correct": false, "feedback": "Not yet: जाना is for changes of state, mostly with intransitive verbs (बैठ जाइए). खोलना here takes देना: खोल दीजिए." },
+        { "id": "d", "label": "बैठिए", "correct": false, "feedback": "Not yet: बैठना as a vector means doing something rashly. That is the last thing you want to ask for! Use दीजिए." }
+      ],
+      "solution": "**खोल दीजिए.** देना points the action away from the doer, often as a favour to someone else, so it is the natural vector in requests: ज़रा खिड़की खोल दीजिए। Its partner लेना is for invitations to do something for oneself: कुछ खा लीजिए।"
+    },
+    {
+      "id": "hn-cv-has-pada-burst-out",
+      "type": "choice",
+      "prompt": "How do you say **She suddenly burst out laughing**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You need the vector for something sudden and involuntary.",
+        "The stem comes first, not the infinitive."
+      ],
+      "options": [
+        { "id": "a", "label": "वह अचानक हँस पड़ी।", "correct": true, "feedback": "Yes: the stem हँस with the vector पड़ना is a sudden, involuntary laugh, and पड़ी agrees with a woman." },
+        { "id": "b", "label": "उसे अचानक हँसना पड़ा।", "correct": false, "feedback": "Not yet: the infinitive with पड़ना is obligation, \"she suddenly had to laugh\". Use the stem: वह हँस पड़ी." },
+        { "id": "c", "label": "वह अचानक हँसने गई।", "correct": false, "feedback": "Not yet: the oblique infinitive with जाना means \"went to laugh\", a trip with a purpose. Use the stem with पड़ना: हँस पड़ी." },
+        { "id": "d", "label": "उसने अचानक हँस पड़ी।", "correct": false, "feedback": "Almost: पड़ना is intransitive, so there is no ने: वह अचानक हँस पड़ी." }
+      ],
+      "solution": "**वह अचानक हँस पड़ी।** The vector पड़ना makes an action sudden and involuntary: हँस पड़ना (burst out laughing), रो पड़ना (burst into tears), चल पड़ना (set off). It is intransitive, so no ने. Do not confuse it with the infinitive + पड़ना, which means \"have to\"."
+    },
+    {
+      "id": "hn-cv-kah-baitha-meaning",
+      "type": "choice",
+      "prompt": "What does वह ग़ुस्से में कुछ ग़लत कह बैठा। mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "बैठना as a vector has nothing to do with sitting.",
+        "It is the vector for rash actions that one regrets."
+      ],
+      "options": [
+        { "id": "a", "label": "In anger he sat down and said something wrong.", "correct": false, "feedback": "Not yet: the vector has lost its literal meaning. Nobody sat down." },
+        { "id": "b", "label": "In anger he went and said something wrong (and regrets it).", "correct": true, "feedback": "Yes: बैठना as a vector marks a rash, thoughtless action, usually one the speaker regrets." },
+        { "id": "c", "label": "In anger he was going to say something wrong.", "correct": false, "feedback": "Not yet: कह बैठा is a completed perfective. He did say it." },
+        { "id": "d", "label": "In anger he kept saying something wrong.", "correct": false, "feedback": "Not yet: nothing here repeats. बैठना adds rashness, not repetition." }
+      ],
+      "solution": "**He went and said something wrong.** The vector बैठना makes an action rash or ill-judged: कह बैठना (blurt out), कर बैठना (go and do). It is intransitive, so there is no ने even though कहना is transitive."
+    },
+    {
+      "id": "hn-cv-negative-drops-vector",
+      "type": "choice",
+      "prompt": "क्या वह आ गया? Has he arrived? Choose the natural answer: **No, he hasn't come yet.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A vector presents an action as accomplished.",
+        "Does a plain negative usually keep the vector?"
+      ],
+      "options": [
+        { "id": "a", "label": "नहीं, वह अभी नहीं आया।", "correct": true, "feedback": "Yes: plain negatives usually drop the vector, so the question's आ गया becomes नहीं आया." },
+        { "id": "b", "label": "नहीं, वह अभी नहीं आ गया।", "correct": false, "feedback": "Not yet: a vector presents the action as done, which clashes with a plain negative. Drop it: नहीं आया." },
+        { "id": "c", "label": "नहीं, उसने अभी नहीं आया।", "correct": false, "feedback": "Not yet: आना is intransitive and never takes ने. Say वह अभी नहीं आया." },
+        { "id": "d", "label": "नहीं, वह अभी नहीं आ चुका।", "correct": false, "feedback": "Not yet: चुकना means \"already\", which does not fit \"not yet\". Say वह अभी नहीं आया." }
+      ],
+      "solution": "**नहीं, वह अभी नहीं आया।** Compound verbs are usually left out of plain negative sentences: the vector says the action was accomplished, and the negative says it did not happen. Warnings are the exception: भूल मत जाना! (Don't forget!)"
+    },
+    {
+      "id": "hn-cv-already-eaten-chuka",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Translate with **चुकना**: *I have already eaten.* Type it in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Stem of खाना + a form of चुकना + हूँ.",
+        "Does चुकना take ने?"
+      ],
+      "answers": [
+        "मैं खा चुका हूँ",
+        "मैं खा चुका हूं",
+        "मैं खा चुकी हूँ",
+        "मैं खा चुकी हूं",
+        "मैं खाना खा चुका हूँ",
+        "मैं खाना खा चुका हूं",
+        "मैं खाना खा चुकी हूँ",
+        "मैं खाना खा चुकी हूं",
+        "मैं पहले ही खा चुका हूँ",
+        "मैं पहले ही खा चुका हूं",
+        "मैं पहले ही खा चुकी हूँ",
+        "मैं पहले ही खा चुकी हूं",
+        "मैं पहले ही खाना खा चुका हूँ",
+        "मैं पहले ही खाना खा चुका हूं",
+        "मैं पहले ही खाना खा चुकी हूँ",
+        "मैं पहले ही खाना खा चुकी हूं"
+      ],
+      "feedback": [
+        { "match": "मैंने खा चुका हूँ", "message": "Almost: चुकना never takes ने, even after खा. Write मैं खा चुका हूँ (or चुकी हूँ)." },
+        { "match": "मैंने खा चुका हूं", "message": "Almost: चुकना never takes ने, even after खा. Write मैं खा चुका हूँ (or चुकी हूँ)." },
+        { "match": "मैंने खा चुकी हूँ", "message": "Almost: चुकना never takes ने, even after खा. Write मैं खा चुकी हूँ (or चुका हूँ)." },
+        { "match": "मैंने खा चुकी हूं", "message": "Almost: चुकना never takes ने, even after खा. Write मैं खा चुकी हूँ (or चुका हूँ)." },
+        { "match": "मैंने खाना खा चुका हूँ", "message": "Almost: चुकना never takes ने. Write मैं खाना खा चुका हूँ (or चुकी हूँ)." },
+        { "match": "मैंने खाना खा चुका हूं", "message": "Almost: चुकना never takes ने. Write मैं खाना खा चुका हूँ (or चुकी हूँ)." },
+        { "match": "मैंने खाना खा लिया है", "message": "That is good Hindi for \"I've eaten\". This exercise practises चुकना, which adds \"already\": मैं खाना खा चुका हूँ (or चुकी हूँ)." },
+        { "match": "मैंने खा लिया है", "message": "That is good Hindi for \"I've eaten\". This exercise practises चुकना, which adds \"already\": मैं खा चुका हूँ (or चुकी हूँ)." }
+      ],
+      "solution": "**मैं खा चुका हूँ** (a man) or **मैं खा चुकी हूँ** (a woman); खाना may be added before खा. चुकना means \"already, finished\" and is intransitive: it never takes ने, so the verb agrees with मैं."
+    },
+    {
+      "id": "hn-cv-nahin-pahunch-paya",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Use **पहुँचना + पाना** in the negative past. Type the missing words in Devanagari: मैं समय पर ___। (I didn't manage to get there on time.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "पाना follows the bare stem पहुँच, like a vector.",
+        "नहीं can go before the stem or between the stem and पाना. The speaker is I, so both genders are possible."
+      ],
+      "answers": [
+        "नहीं पहुँच पाया",
+        "नहीं पहुंच पाया",
+        "नहीं पहुञ्च पाया",
+        "नहीं पहुँच पाई",
+        "नहीं पहुंच पाई",
+        "नहीं पहुञ्च पाई",
+        "पहुँच नहीं पाया",
+        "पहुंच नहीं पाया",
+        "पहुञ्च नहीं पाया",
+        "पहुँच नहीं पाई",
+        "पहुंच नहीं पाई",
+        "पहुञ्च नहीं पाई"
+      ],
+      "feedback": [
+        { "match": "नहीं पहुँच सका", "message": "That is correct Hindi too, \"I couldn't get there\". This exercise practises पाना, \"didn't manage\": नहीं पहुँच पाया (or पाई)." },
+        { "match": "नहीं पहुंच सका", "message": "That is correct Hindi too, \"I couldn't get there\". This exercise practises पाना, \"didn't manage\": नहीं पहुँच पाया (or पाई)." },
+        { "match": "नहीं पहुञ्च सका", "message": "That is correct Hindi too, \"I couldn't get there\". This exercise practises पाना, \"didn't manage\": नहीं पहुँच पाया (or पाई)." },
+        { "match": "नहीं पहुँच सकी", "message": "That is correct Hindi too, \"I couldn't get there\". This exercise practises पाना, \"didn't manage\": नहीं पहुँच पाई (or पाया)." },
+        { "match": "नहीं पहुंच सकी", "message": "That is correct Hindi too, \"I couldn't get there\". This exercise practises पाना, \"didn't manage\": नहीं पहुँच पाई (or पाया)." },
+        { "match": "नहीं पहुञ्च सकी", "message": "That is correct Hindi too, \"I couldn't get there\". This exercise practises पाना, \"didn't manage\": नहीं पहुँच पाई (or पाया)." },
+        { "match": "नहीं पहुँचना पाया", "message": "Almost: पाना follows the bare stem, not the infinitive: नहीं पहुँच पाया (or पाई)." },
+        { "match": "नहीं पहुंचना पाया", "message": "Almost: पाना follows the bare stem, not the infinitive: नहीं पहुँच पाया (or पाई)." },
+        { "match": "नहीं पहुञ्चना पाया", "message": "Almost: पाना follows the bare stem, not the infinitive: नहीं पहुँच पाया (or पाई)." },
+        { "match": "नहीं पहुँच गया", "message": "Not yet: the vector जाना does not fit a plain negative, and the sentence needs \"manage to\": नहीं पहुँच पाया (or पाई)." },
+        { "match": "नहीं पहुंच गया", "message": "Not yet: the vector जाना does not fit a plain negative, and the sentence needs \"manage to\": नहीं पहुँच पाया (or पाई)." },
+        { "match": "नहीं पहुञ्च गया", "message": "Not yet: the vector जाना does not fit a plain negative, and the sentence needs \"manage to\": नहीं पहुँच पाया (or पाई)." }
+      ],
+      "solution": "**नहीं पहुँच पाया** (a man) or **नहीं पहुँच पाई** (a woman); नहीं may also stand between the two verbs: पहुँच नहीं पाया. पाना means \"manage to\" and is at home in the negative; like सकना and चुकना, it never takes ने."
+    },
+    {
+      "id": "hn-cv-chitthi-likh-di",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Use **लिखना + देना** in the perfective. Type the missing words in Devanagari: मैंने माँ को चिट्ठी ___। (I wrote Mum a letter.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "देना is transitive, so the sentence has ने, and the verb agrees with the object.",
+        "चिट्ठी is feminine."
+      ],
+      "answers": [
+        "लिख दी"
+      ],
+      "feedback": [
+        { "match": "लिख दिया", "message": "Almost: with ने, the verb agrees with चिट्ठी, which is feminine: लिख दी." },
+        { "match": "लिख दिए", "message": "Almost: with ने, the verb agrees with चिट्ठी, which is feminine singular: लिख दी." },
+        { "match": "लिख दिये", "message": "Almost: with ने, the verb agrees with चिट्ठी, which is feminine singular: लिख दी." },
+        { "match": "लिख ली", "message": "Almost: लिख ली would be a letter written for yourself. A letter to Mum goes out to someone else, so use देना: लिख दी." },
+        { "match": "लिख गई", "message": "Not yet: जाना is intransitive, and the sentence has मैंने. With ने, use देना: लिख दी." },
+        { "match": "लिख गयी", "message": "Not yet: जाना is intransitive, and the sentence has मैंने. With ने, use देना: लिख दी." }
+      ],
+      "solution": "**लिख दी**: मैंने माँ को चिट्ठी लिख दी। देना points the writing outward, to Mum. It is transitive, so the sentence takes ने and the verb agrees with चिट्ठी (feminine)."
+    },
+    {
+      "id": "hn-cv-bana-rakha-meaning",
+      "type": "choice",
+      "prompt": "Your host says मैंने खाना पहले से बना रखा है। What does she mean?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "पहले से means \"in advance\".",
+        "रखना as a vector keeps the result of an action ready."
+      ],
+      "options": [
+        { "id": "a", "label": "I'm going to cook the food first.", "correct": false, "feedback": "Not yet: बना रखा है is a present perfect. The cooking is already done." },
+        { "id": "b", "label": "I've made the food in advance; it's ready.", "correct": true, "feedback": "Yes: रखना as a vector means something was done in advance and its result is being kept." },
+        { "id": "c", "label": "I've put the food away somewhere.", "correct": false, "feedback": "Not yet: on its own रखना means \"put, keep\", but as a vector after बना it adds \"in advance, and ready\"." },
+        { "id": "d", "label": "I used to make the food before.", "correct": false, "feedback": "Not yet: \"used to make\" would be बनाती थी. बना रखा है is a perfect: done and ready." }
+      ],
+      "solution": "**I've made the food in advance; it's ready.** The vector रखना marks an action done ahead of time whose result is kept: बना रखना (have made and ready), सोच रखना (have thought out), ऑर्डर कर रखना (have already ordered). It is transitive, so it takes ने."
+    }
+  ]
+}

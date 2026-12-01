@@ -1,0 +1,296 @@
+{
+  "lesson": "if-and-then",
+  "exercises": [
+    {
+      "id": "hn-if-to-opens-result",
+      "type": "choice",
+      "prompt": "Which word usually opens the result clause after an अगर clause?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "English often has no word here, or says *then*.",
+        "It is a short word that Hindi almost never leaves out when the if-clause comes first."
+      ],
+      "options": [
+        { "id": "a", "label": "तो", "correct": true, "feedback": "Yes: अगर … तो: अगर बारिश हुई तो हम घर पर रहेंगे." },
+        { "id": "b", "label": "कि", "correct": false, "feedback": "Not yet: कि introduces what is said, wanted or thought. The result of a condition starts with तो." },
+        { "id": "c", "label": "जो", "correct": false, "feedback": "Not yet: जो is the relative word \"who, which\". The result of a condition starts with तो." },
+        { "id": "d", "label": "वरना", "correct": false, "feedback": "Not yet: वरना means \"otherwise\". The result of a condition starts with तो." }
+      ],
+      "solution": "**तो**: अगर … तो. When the if-clause comes first, Hindi nearly always marks the result with तो, where English uses a comma or *then*. अगर itself may be dropped: बारिश हुई तो हम घर पर रहेंगे."
+    },
+    {
+      "id": "hn-if-perfective-looks-forward",
+      "type": "choice",
+      "prompt": "What does अगर कल बारिश हुई तो हम घर पर रहेंगे। mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the tense of the result: रहेंगे.",
+        "In an if-clause, the perfective can look forward."
+      ],
+      "options": [
+        { "id": "a", "label": "If it rains tomorrow, we'll stay at home.", "correct": true, "feedback": "Yes: with a future result, the perfective हुई presents the rain as having happened before we stay in. It is about tomorrow." },
+        { "id": "b", "label": "If it rained yesterday, we stayed at home.", "correct": false, "feedback": "Not yet: here कल means tomorrow, as the future रहेंगे shows. The perfective in the if-clause does not make it past." },
+        { "id": "c", "label": "If it had rained yesterday, we would have stayed at home.", "correct": false, "feedback": "Not yet: an unreal past would use होती … रहते. This is a real condition about tomorrow." },
+        { "id": "d", "label": "Whenever it rains, we stay at home.", "correct": false, "feedback": "Not yet: a general habit would use the habitual: जब बारिश होती है, हम घर पर रहते हैं. This one is about tomorrow." }
+      ],
+      "solution": "**If it rains tomorrow, we'll stay at home.** In a real condition, the if-clause can be future (होगी), subjunctive (हो) or perfective (हुई). The perfective is very common and does not put the condition in the past."
+    },
+    {
+      "id": "hn-if-samay-hota",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word in Devanagari: अगर मेरे पास समय ___ तो मैं आता। (If I had time, I would come.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "This is an unreal condition: I don't have time.",
+        "Both halves take the imperfective participle, with no है or था. समय is masculine."
+      ],
+      "answers": [
+        "होता"
+      ],
+      "feedback": [
+        { "match": "होगा", "message": "Not yet: होगा is the future, for a real condition. For an unreal one, use the imperfective participle: होता." },
+        { "match": "था", "message": "Not yet: था states a real past fact. The unreal condition uses the participle, with no था: होता." },
+        { "match": "है", "message": "Not yet: है makes it a real present fact. For an unreal condition, use होता." },
+        { "match": "हो", "message": "Almost: हो (the subjunctive) makes a real but uncertain condition. For an unreal one, use होता." }
+      ],
+      "solution": "**होता**: अगर मेरे पास समय होता तो मैं आता. Unreal conditions take the imperfective participle in both halves, agreeing with the subject (समय, masculine) and with no auxiliary."
+    },
+    {
+      "id": "hn-if-would-buy-kharidta",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing verb in Devanagari: अगर मेरे पास पैसे होते तो मैं नई साइकिल ___। (If I had the money, I'd buy a new bicycle.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The result of an unreal condition takes the same form as the if-clause: the imperfective participle.",
+        "It agrees with मैं, so a man and a woman say it differently. ख़रीद लेना is fine too."
+      ],
+      "answers": [
+        "ख़रीदता",
+        "खरीदता",
+        "ख़रीदती",
+        "खरीदती",
+        "ख़रीद लेता",
+        "खरीद लेता",
+        "ख़रीद लेती",
+        "खरीद लेती"
+      ],
+      "feedback": [
+        { "match": "ख़रीदूँगा", "message": "Not yet: that is the future, \"I will buy\", a real promise. For an unreal result, use the participle: ख़रीदता (or ख़रीदती)." },
+        { "match": "खरीदूँगा", "message": "Not yet: that is the future, \"I will buy\", a real promise. For an unreal result, use the participle: ख़रीदता (or ख़रीदती)." },
+        { "match": "ख़रीदूंगा", "message": "Not yet: that is the future, \"I will buy\", a real promise. For an unreal result, use the participle: ख़रीदता (or ख़रीदती)." },
+        { "match": "खरीदूंगा", "message": "Not yet: that is the future, \"I will buy\", a real promise. For an unreal result, use the participle: ख़रीदता (or ख़रीदती)." },
+        { "match": "ख़रीदूँगी", "message": "Not yet: that is the future, \"I will buy\", a real promise. For an unreal result, use the participle: ख़रीदती (or ख़रीदता)." },
+        { "match": "खरीदूँगी", "message": "Not yet: that is the future, \"I will buy\", a real promise. For an unreal result, use the participle: ख़रीदती (or ख़रीदता)." },
+        { "match": "ख़रीदूंगी", "message": "Not yet: that is the future, \"I will buy\", a real promise. For an unreal result, use the participle: ख़रीदती (or ख़रीदता)." },
+        { "match": "खरीदूंगी", "message": "Not yet: that is the future, \"I will buy\", a real promise. For an unreal result, use the participle: ख़रीदती (or ख़रीदता)." },
+        { "match": "ख़रीदता हूँ", "message": "Almost: in an unreal condition the participle stands alone, with no हूँ: ख़रीदता." },
+        { "match": "खरीदता हूँ", "message": "Almost: in an unreal condition the participle stands alone, with no हूँ: ख़रीदता." },
+        { "match": "ख़रीदता हूं", "message": "Almost: in an unreal condition the participle stands alone, with no हूँ: ख़रीदता." },
+        { "match": "खरीदता हूं", "message": "Almost: in an unreal condition the participle stands alone, with no हूँ: ख़रीदता." },
+        { "match": "ख़रीदती हूँ", "message": "Almost: in an unreal condition the participle stands alone, with no हूँ: ख़रीदती." },
+        { "match": "खरीदती हूँ", "message": "Almost: in an unreal condition the participle stands alone, with no हूँ: ख़रीदती." },
+        { "match": "ख़रीदती हूं", "message": "Almost: in an unreal condition the participle stands alone, with no हूँ: ख़रीदती." },
+        { "match": "खरीदती हूं", "message": "Almost: in an unreal condition the participle stands alone, with no हूँ: ख़रीदती." }
+      ],
+      "solution": "**ख़रीदता** (a man) or **ख़रीदती** (a woman), or with the vector लेना: ख़रीद लेता, ख़रीद लेती. *Would* is never the future in Hindi: an unreal result takes the imperfective participle, agreeing with its subject."
+    },
+    {
+      "id": "hn-if-bataya-hota",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing words in Devanagari: अगर तुमने मुझे ___ तो मैं आ जाता। (If you had told me, I would have come.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "तुमने has ने, so the verb must be built on the perfective of बताना.",
+        "To make an unreal condition clearly past, add होता to the perfective participle."
+      ],
+      "answers": [
+        "बताया होता",
+        "बता दिया होता"
+      ],
+      "feedback": [
+        { "match": "बताया था", "message": "Not yet: बताया था is a plain past perfect, \"you had told me\" as a fact. For the unreal past, use होता: बताया होता." },
+        { "match": "बताते", "message": "Almost: without ने that would work (अगर तुम मुझे बताते). But the sentence has तुमने, which needs the perfective: बताया होता." },
+        { "match": "बताओगे", "message": "Not yet: that is the future, for a real condition. The past unreal is बताया होता." },
+        { "match": "बताया", "message": "Almost: अगर तुमने बताया alone is a real condition, \"if you (do) tell me\". Add होता for the unreal past: बताया होता." }
+      ],
+      "solution": "**बताया होता** (or, with the vector देना, **बता दिया होता**): अगर तुमने मुझे बताया होता तो मैं आ जाता. The perfective participle + होता makes the condition unreal and past. Because it is built on the perfective, a transitive verb keeps ने: तुमने."
+    },
+    {
+      "id": "hn-if-kash-more-time",
+      "type": "choice",
+      "prompt": "Which means **I wish I had more time!**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "काश takes the same form as an unreal if-clause.",
+        "No है, था or future: the imperfective participle alone."
+      ],
+      "options": [
+        { "id": "a", "label": "काश मेरे पास ज़्यादा समय होता!", "correct": true, "feedback": "Yes: काश + the imperfective participle is a wish about something that isn't so." },
+        { "id": "b", "label": "काश मेरे पास ज़्यादा समय है!", "correct": false, "feedback": "Not yet: है states a fact. A wish about what is not so takes होता." },
+        { "id": "c", "label": "काश मेरे पास ज़्यादा समय होगा!", "correct": false, "feedback": "Not yet: the future does not follow काश. For something that is not so, use होता." },
+        { "id": "d", "label": "काश मेरे पास ज़्यादा समय था!", "correct": false, "feedback": "Not yet: था states a real past fact. काश takes the participle alone: होता." }
+      ],
+      "solution": "**काश मेरे पास ज़्यादा समय होता!** काश works like an unreal if-clause with no result: the imperfective participle (होता) for the present, the perfective + होता for the past (काश मैंने पहले सीखा होता)."
+    },
+    {
+      "id": "hn-if-otherwise-varna",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the missing word or words in Devanagari: जल्दी चलो, ___ बस छूट जाएगी। (Hurry up, otherwise we'll miss the bus.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You need \"otherwise, or else\".",
+        "There is a one-word answer and a two-word answer; either will do."
+      ],
+      "answers": [
+        "वरना",
+        "नहीं तो"
+      ],
+      "feedback": [
+        { "match": "तो", "message": "Almost: तो alone means \"then\". For \"otherwise\", say नहीं तो, or वरना." },
+        { "match": "अगर", "message": "Not yet: अगर means \"if\". For \"otherwise\", say वरना or नहीं तो." },
+        { "match": "इसलिए", "message": "Not yet: इसलिए means \"so, therefore\". For \"otherwise\", say वरना or नहीं तो." },
+        { "match": "इसलिये", "message": "Not yet: इसलिए means \"so, therefore\". For \"otherwise\", say वरना or नहीं तो." }
+      ],
+      "solution": "**वरना** or **नहीं तो**: जल्दी चलो, वरना बस छूट जाएगी. Both mean \"otherwise\" and both are everyday words; वरना comes from the Persian side of the language and is just as common in Hindi."
+    },
+    {
+      "id": "hn-if-until-jab-tak-nahin",
+      "type": "choice",
+      "prompt": "Which means **We'll stay inside until the rain stops**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Hindi says \"until\" as \"as long as … not\".",
+        "Look for जब तक together with नहीं."
+      ],
+      "options": [
+        { "id": "a", "label": "जब तक बारिश नहीं रुकती, हम अंदर रहेंगे।", "correct": true, "feedback": "Yes: जब तक … नहीं is \"until\", literally \"as long as the rain doesn't stop\"." },
+        { "id": "b", "label": "जब तक बारिश रुकती है, हम अंदर रहेंगे।", "correct": false, "feedback": "Not yet: without नहीं, जब तक means \"as long as\": \"as long as the rain stops\", which makes no sense here. Add नहीं." },
+        { "id": "c", "label": "जब बारिश रुकेगी, हम अंदर रहेंगे।", "correct": false, "feedback": "Not yet: that says \"when the rain stops, we'll stay inside\", the opposite of what you mean." },
+        { "id": "d", "label": "अगर बारिश रुकी तो हम अंदर रहेंगे।", "correct": false, "feedback": "Not yet: that says \"if the rain stops, we'll stay inside\". For \"until\", use जब तक … नहीं." }
+      ],
+      "solution": "**जब तक बारिश नहीं रुकती, हम अंदर रहेंगे।** English *until* has no negative, but Hindi says \"as long as it does not stop\". Without नहीं, जब तक means \"as long as\": जब तक दुकान खुली है (as long as the shop is open)."
+    },
+    {
+      "id": "hn-if-in-your-place",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Type the if-clause in Devanagari, speaking to a friend (तुम) and using जगह: *If I were you …*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Hindi says \"if I were in your place\": your place = तुम्हारी जगह.",
+        "It is an unreal condition, so the verb is the participle of होना, agreeing with मैं."
+      ],
+      "answers": [
+        "अगर मैं तुम्हारी जगह होता",
+        "अगर मैं तुम्हारी जगह होती",
+        "मैं तुम्हारी जगह होता",
+        "मैं तुम्हारी जगह होती",
+        "यदि मैं तुम्हारी जगह होता",
+        "यदि मैं तुम्हारी जगह होती",
+        "मैं अगर तुम्हारी जगह होता",
+        "मैं अगर तुम्हारी जगह होती"
+      ],
+      "feedback": [
+        { "match": "अगर मैं तुम होता", "message": "Not yet: Hindi doesn't say \"if I were you\" word for word. Put yourself in the other's place: अगर मैं तुम्हारी जगह होता (or होती)." },
+        { "match": "अगर मैं तुम होती", "message": "Not yet: Hindi doesn't say \"if I were you\" word for word. Put yourself in the other's place: अगर मैं तुम्हारी जगह होती (or होता)." },
+        { "match": "अगर मैं तुम्हारी जगह था", "message": "Not yet: था states a real past fact. The unreal condition uses the participle alone: होता." },
+        { "match": "अगर मैं तुम्हारी जगह थी", "message": "Not yet: थी states a real past fact. The unreal condition uses the participle alone: होती." },
+        { "match": "अगर मैं तुम्हारी जगह होऊँ", "message": "Almost: the subjunctive makes it a real possibility. For something that isn't so, use होता (or होती)." },
+        { "match": "अगर मैं तुम्हारी जगह होऊं", "message": "Almost: the subjunctive makes it a real possibility. For something that isn't so, use होता (or होती)." }
+      ],
+      "solution": "**अगर मैं तुम्हारी जगह होता** (a man) or **होती** (a woman); अगर may be left out, or replaced by formal यदि. The result follows in the same form: … तो उससे बात करता / करती."
+    },
+    {
+      "id": "hn-if-clause-second-no-to",
+      "type": "choice",
+      "prompt": "The if-clause comes **second**. Which sentence is correct? (Call me if you're running late.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "तो marks a result that follows an if-clause.",
+        "If the result comes first, is there anything for तो to follow?"
+      ],
+      "options": [
+        { "id": "a", "label": "मुझे फ़ोन करना, अगर देर हो जाए।", "correct": true, "feedback": "Yes: when the if-clause comes second, there is no तो." },
+        { "id": "b", "label": "तो मुझे फ़ोन करना, अगर देर हो जाए।", "correct": false, "feedback": "Not yet: तो follows an if-clause; it cannot open the sentence. Drop it: मुझे फ़ोन करना, अगर देर हो जाए." },
+        { "id": "c", "label": "मुझे फ़ोन करना, तो देर हो जाए।", "correct": false, "feedback": "Not yet: without अगर, nothing marks the condition, and तो is in the wrong place. Say मुझे फ़ोन करना, अगर देर हो जाए." },
+        { "id": "d", "label": "मुझे फ़ोन करना, अगर तो देर हो जाए।", "correct": false, "feedback": "Not yet: अगर and तो belong to different clauses. With the if-clause second, drop तो." }
+      ],
+      "solution": "**मुझे फ़ोन करना, अगर देर हो जाए।** तो marks the result after an if-clause, so it appears only when the if-clause comes first: अगर देर हो जाए तो मुझे फ़ोन करना."
+    },
+    {
+      "id": "hn-if-unreal-implies",
+      "type": "choice",
+      "prompt": "Someone says अगर वह आता तो मैं उससे मिलता। What does this tell you?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "आता and मिलता here have no हूँ, है or था.",
+        "That bare participle in both halves marks an unreal condition."
+      ],
+      "options": [
+        { "id": "a", "label": "He didn't come (or isn't coming), so they didn't meet.", "correct": true, "feedback": "Yes: the bare participles make it unreal: \"if he had come, I would have met him\" or \"if he came, I'd meet him\"." },
+        { "id": "b", "label": "He came, and the speaker met him.", "correct": false, "feedback": "Not yet: that would be a plain past: वह आया और मैं उससे मिला. This sentence is unreal." },
+        { "id": "c", "label": "He comes regularly, and the speaker meets him each time.", "correct": false, "feedback": "Not yet: a habit would need the auxiliary: जब वह आता है, मैं उससे मिलता हूँ. With no auxiliary, the participles are unreal." },
+        { "id": "d", "label": "He will come, and the speaker will meet him.", "correct": false, "feedback": "Not yet: that would be a real condition with the future: अगर वह आएगा तो मैं उससे मिलूँगा." }
+      ],
+      "solution": "**He didn't come, or isn't coming.** The imperfective participle on both sides, with no auxiliary, marks an unreal condition, present or past: context decides between \"if he came\" and \"if he had come\"."
+    },
+    {
+      "id": "hn-if-kash-hope-subjunctive",
+      "type": "choice",
+      "prompt": "What does काश वह जल्दी ठीक हो जाए! express?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "हो जाए is a subjunctive, not a participle.",
+        "काश with the subjunctive is about something that may still happen."
+      ],
+      "options": [
+        { "id": "a", "label": "A hope: I do hope she gets well soon.", "correct": true, "feedback": "Yes: with the subjunctive, काश is a hope that may still come true." },
+        { "id": "b", "label": "A regret: if only she had got well soon (but she didn't).", "correct": false, "feedback": "Not yet: a regret about the past would need the participle: काश वह जल्दी ठीक हो गई होती." },
+        { "id": "c", "label": "A prediction: she will get well soon.", "correct": false, "feedback": "Not yet: a prediction would use the future: वह जल्दी ठीक हो जाएगी. काश marks a wish." },
+        { "id": "d", "label": "A condition: when she gets well soon …", "correct": false, "feedback": "Not yet: काश is not a conjunction; it wishes. With the subjunctive, it is a hope." }
+      ],
+      "solution": "**A hope.** काश + subjunctive (हो जाए) wishes for something still possible; काश + participle (होता, हो गई होती) wishes for what is not so, or did not happen."
+    },
+    {
+      "id": "hn-if-hungry-eat-something",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Finish the result with an imperative of खाना, speaking to a friend (तुम). Type the missing words in Devanagari: अगर तुम्हें भूख लगी है तो कुछ ___। (If you're hungry, eat something.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A real condition can have a command as its result.",
+        "The तुम imperative of खाना, with or without the vector लेना."
+      ],
+      "answers": [
+        "खा लो",
+        "खाओ",
+        "खा लेना"
+      ],
+      "feedback": [
+        { "match": "खाते", "message": "Not yet: खाते would make an unreal result. Here the condition is real, so give a command: खा लो or खाओ." },
+        { "match": "खाएगा", "message": "Not yet: that is the future for वह, not a command to तुम. Say खा लो or खाओ." },
+        { "match": "खायेगा", "message": "Not yet: that is the future for वह, not a command to तुम. Say खा लो or खाओ." },
+        { "match": "खा लीजिए", "message": "That is correct and polite, but it is the आप form. To a friend (तुम), say खा लो or खाओ." },
+        { "match": "खा लीजिये", "message": "That is correct and polite, but it is the आप form. To a friend (तुम), say खा लो or खाओ." }
+      ],
+      "solution": "**खा लो** (or **खाओ**, or the future imperative **खा लेना**). The result of a real condition can be a command. खा लो, with the vector लेना, is the warm, natural choice: eat something, for your own good."
+    }
+  ]
+}
