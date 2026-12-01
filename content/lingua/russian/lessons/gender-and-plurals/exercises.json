@@ -1,0 +1,288 @@
+{
+  "lesson": "gender-and-plurals",
+  "exercises": [
+    {
+      "id": "ru-gender-which-feminine",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these nouns are **feminine**? Choose all that apply.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Feminine nouns usually end in -а or -я; some end in ь.",
+        "Nouns for men are masculine, whatever their ending."
+      ],
+      "options": [
+        { "id": "a", "label": "кни́га (book)", "correct": true, "feedback": "Yes: -а, feminine." },
+        { "id": "b", "label": "па́па (dad)", "correct": false, "feedback": "Not yet: па́па ends in -а, but a dad is a man, so the word is masculine: мой па́па." },
+        { "id": "c", "label": "дверь (door)", "correct": true, "feedback": "Yes: дверь ends in ь and is feminine. Nouns in ь have to be learned with their gender." },
+        { "id": "d", "label": "окно́ (window)", "correct": false, "feedback": "Not yet: -о is the neuter ending." },
+        { "id": "e", "label": "неде́ля (week)", "correct": true, "feedback": "Yes: -я, feminine." },
+        { "id": "f", "label": "день (day)", "correct": false, "feedback": "Not yet: день ends in ь, but it is masculine. Learn the gender of each noun in ь." }
+      ],
+      "solution": "**кни́га, дверь and неде́ля.** -а and -я are feminine, except for nouns for men (па́па). Nouns in ь can be either: дверь is feminine, день masculine. -о and -е are neuter."
+    },
+    {
+      "id": "ru-gender-this-is-my-sister",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Tom shows a photo: **This is my sister.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*This is* is э́то, and there is no *is*.",
+        "сестра́ is feminine, so *my* is моя́, whoever is speaking."
+      ],
+      "answers": [
+        "Э́то моя́ сестра́",
+        "Это моя сестра",
+        "Éto moyá sestrá",
+        "Eto moya sestra"
+      ],
+      "feedback": [
+        { "match": "Это мой сестра", "message": "Almost: *my* agrees with the sister, not with Tom. сестра́ is feminine: моя́ сестра́." },
+        { "match": "Eto moy sestra", "message": "Almost: *my* agrees with the sister, not with Tom. сестра́ is feminine: моя́ сестра́." },
+        { "match": "Это моё сестра", "message": "Almost: моё is neuter. сестра́ is feminine: моя́ сестра́." },
+        { "match": "Это мое сестра", "message": "Almost: моё is neuter. сестра́ is feminine: моя́ сестра́." },
+        { "match": "Eto moyó sestra", "message": "Almost: моё is neuter. сестра́ is feminine: моя́ сестра́." },
+        { "match": "Eto moyo sestra", "message": "Almost: моё is neuter. сестра́ is feminine: моя́ сестра́." },
+        { "match": "Eto moye sestra", "message": "Almost: моё is neuter. сестра́ is feminine: моя́ сестра́." },
+        { "match": "Eto moe sestra", "message": "Almost: моё is neuter. сестра́ is feminine: моя́ сестра́." },
+        { "match": "Это есть моя сестра", "message": "Almost: no *is* in the present: Э́то моя́ сестра́." },
+        { "match": "Eto yest' moya sestra", "message": "Almost: no *is* in the present: Э́то моя́ сестра́." },
+        { "match": "Eto est' moya sestra", "message": "Almost: no *is* in the present: Э́то моя́ сестра́." }
+      ],
+      "solution": "**Э́то моя́ сестра́.** *My* agrees with the noun owned: сестра́ is feminine, so моя́, even when a man is speaking."
+    },
+    {
+      "id": "ru-gender-our-window",
+      "type": "choice",
+      "prompt": "Which word for *our* goes with окно́ (window)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "What is the gender of a noun in -о?",
+        "наш, на́ша, на́ше, на́ши: masculine, feminine, neuter, plural."
+      ],
+      "options": [
+        { "id": "a", "label": "наш", "correct": false, "feedback": "Not yet: наш is masculine. окно́ ends in -о, so it is neuter." },
+        { "id": "b", "label": "на́ша", "correct": false, "feedback": "Not yet: на́ша is feminine. окно́ is neuter." },
+        { "id": "c", "label": "на́ше", "correct": true, "feedback": "Yes: окно́ is neuter, so на́ше окно́." },
+        { "id": "d", "label": "на́ши", "correct": false, "feedback": "Almost: на́ши is plural, for о́кна. One window is на́ше окно́." }
+      ],
+      "solution": "**на́ше окно́.** Nouns in -о and -е are neuter, and the neuter of наш is на́ше, like моё, твоё, ва́ше."
+    },
+    {
+      "id": "ru-gender-his-wife",
+      "type": "choice",
+      "prompt": "Fill the gap: Э́то Тиму́р, а э́то ___ жена́. (This is Timur, and this is **his** wife.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*His* is a form of он.",
+        "*His*, *her* and *their* never change, whatever the noun."
+      ],
+      "options": [
+        { "id": "a", "label": "его́", "correct": true, "feedback": "Yes: его́ means *his* and never changes: его́ жена́, его́ брат, его́ де́ти." },
+        { "id": "b", "label": "её", "correct": false, "feedback": "Not yet: её means *her*. Timur is a man: его́." },
+        { "id": "c", "label": "моя́", "correct": false, "feedback": "Not yet: моя́ means *my*." },
+        { "id": "d", "label": "их", "correct": false, "feedback": "Not yet: их means *their*." }
+      ],
+      "solution": "**его́ жена́.** его́ (said [йиво́]) is *his*, её is *her* and их is *their*. They don't agree with the noun, so жена́ doesn't make его́ feminine."
+    },
+    {
+      "id": "ru-gender-new-flat",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **a new flat** (flat: кварти́ра).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "кварти́ра ends in -а: what gender is it?",
+        "The feminine of но́вый ends like кака́я: но́вая."
+      ],
+      "answers": [
+        "но́вая кварти́ра",
+        "новая квартира",
+        "nóvaya kvartíra",
+        "novaya kvartira"
+      ],
+      "feedback": [
+        { "match": "новый квартира", "message": "Almost: кварти́ра is feminine, so the adjective is feminine too: но́вая кварти́ра." },
+        { "match": "novyy kvartira", "message": "Almost: кварти́ра is feminine, so the adjective is feminine too: но́вая кварти́ра." },
+        { "match": "новое квартира", "message": "Almost: но́вое is neuter. кварти́ра is feminine: но́вая кварти́ра." },
+        { "match": "novoye kvartira", "message": "Almost: но́вое is neuter. кварти́ра is feminine: но́вая кварти́ра." },
+        { "match": "novoe kvartira", "message": "Almost: но́вое is neuter. кварти́ра is feminine: но́вая кварти́ра." },
+        { "match": "новая квартиры", "message": "Almost: кварти́ры is the plural. One flat: но́вая кварти́ра." },
+        { "match": "novaya kvartiry", "message": "Almost: кварти́ры is the plural. One flat: но́вая кварти́ра." }
+      ],
+      "solution": "**но́вая кварти́ра.** The adjective takes the gender of its noun: но́вый дом, но́вая кварти́ра, но́вое окно́, но́вые кварти́ры."
+    },
+    {
+      "id": "ru-gender-the-house-is-big",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **The house is big.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "No *is*, and no *the*: put the adjective after the noun.",
+        "большо́й has its stress on the ending, so its masculine ends in -ой."
+      ],
+      "answers": [
+        "Дом большо́й",
+        "Дом большой",
+        "Dom bol'shóy",
+        "Dom bol'shoy"
+      ],
+      "feedback": [
+        { "match": "Дом большый", "message": "Almost: this adjective has its stress on the ending, so it ends in -ой: большо́й." },
+        { "match": "Dom bol'shyy", "message": "Almost: this adjective has its stress on the ending, so it ends in -ой: большо́й." },
+        { "match": "Дом есть большой", "message": "Almost: no *is* in the present: Дом большо́й." },
+        { "match": "Dom yest' bol'shoy", "message": "Almost: no *is* in the present: Дом большо́й." },
+        { "match": "Dom est' bol'shoy", "message": "Almost: no *is* in the present: Дом большо́й." },
+        { "match": "Большой дом", "message": "Almost: that is *a big house*. To say *the house is big*, put the adjective after the noun: Дом большо́й." },
+        { "match": "Bol'shoy dom", "message": "Almost: that is *a big house*. To say *the house is big*, put the adjective after the noun: Дом большо́й." },
+        { "match": "Дом болшой", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Dom bolshóy", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Dom bolshoy", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." }
+      ],
+      "solution": "**Дом большо́й.** With the adjective after the noun and no verb, it says what the house is like. Большо́й дом, with the adjective first, is *a big house*."
+    },
+    {
+      "id": "ru-gender-good-letter",
+      "type": "choice",
+      "prompt": "Which is the right spelling of **a good letter** (letter: письмо́, neuter)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The neuter ending is the one in но́вое, but look at the letter before it.",
+        "After ж, ш, щ, ч and ц, an unstressed о is written е."
+      ],
+      "options": [
+        { "id": "a", "label": "хоро́шее письмо́", "correct": true, "feedback": "Yes: after ш, the unstressed о of the ending is written е." },
+        { "id": "b", "label": "хоро́шое письмо́", "correct": false, "feedback": "Almost: the ending is unstressed and comes after ш, so о is written е: хоро́шее." },
+        { "id": "c", "label": "хоро́ший письмо́", "correct": false, "feedback": "Not yet: хоро́ший is masculine. письмо́ is neuter." },
+        { "id": "d", "label": "хоро́шая письмо́", "correct": false, "feedback": "Not yet: хоро́шая is feminine. письмо́ ends in -о, so it is neuter." }
+      ],
+      "solution": "**хоро́шее письмо́.** Spelling rule 2: after ж, ш, щ, ч, ц an unstressed о is written е. When the ending is stressed, о stays: большо́е письмо́."
+    },
+    {
+      "id": "ru-gender-plural-books",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "кни́га is *book*. Type **books**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Feminine -а usually becomes -ы in the plural.",
+        "But after г, к, х, ж, ш, щ, ч, Russian writes и, never ы."
+      ],
+      "answers": [
+        "кни́ги",
+        "книги",
+        "knígi",
+        "knigi"
+      ],
+      "feedback": [
+        { "match": "книгы", "message": "Almost: after г, Russian never writes ы. Spelling rule 1 makes it кни́ги." },
+        { "match": "knigy", "message": "Almost: after г, Russian never writes ы. Spelling rule 1 makes it кни́ги." },
+        { "match": "книга", "message": "Not yet: that is one book. For the plural, change -а to -и: кни́ги." },
+        { "match": "kniga", "message": "Not yet: that is one book. For the plural, change -а to -и: кни́ги." }
+      ],
+      "solution": "**кни́ги.** Feminine -а becomes -ы (ко́мната, ко́мнаты), but after г, к, х, ж, ш, щ, ч it is always -и: кни́ги, ру́чки, уро́ки."
+    },
+    {
+      "id": "ru-gender-plural-windows",
+      "type": "choice",
+      "prompt": "окно́ is *window*. Which is **windows**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Neuter -о becomes -а in the plural.",
+        "In this word the stress moves to the first syllable."
+      ],
+      "options": [
+        { "id": "a", "label": "о́кна", "correct": true, "feedback": "Yes: -о becomes -а, and the stress moves forward: окно́, о́кна." },
+        { "id": "b", "label": "окны́", "correct": false, "feedback": "Not yet: -ы is for masculine and feminine nouns. Neuter -о becomes -а." },
+        { "id": "c", "label": "окна́", "correct": false, "feedback": "Almost: the ending is right, but the stress moves to the first syllable: о́кна." },
+        { "id": "d", "label": "о́кны", "correct": false, "feedback": "Almost: the stress is right, but neuter -о becomes -а, not -ы: о́кна." }
+      ],
+      "solution": "**о́кна.** Neuter nouns in -о take -а (письмо́, пи́сьма), and the stress often moves: окно́, о́кна."
+    },
+    {
+      "id": "ru-gender-plural-friends",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "друг is *friend*. Type **friends**: it is one of the irregular plurals.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The г changes to з, and a soft sign comes in.",
+        "It rhymes with семья́."
+      ],
+      "answers": [
+        "друзья́",
+        "друзья",
+        "druz'yá",
+        "druz'ya"
+      ],
+      "feedback": [
+        { "match": "други", "message": "A good guess from the rule, but друг is irregular: друзья́." },
+        { "match": "drugi", "message": "A good guess from the rule, but друг is irregular: друзья́." },
+        { "match": "друзя", "message": "Almost: there is a soft sign before я: друзья́." },
+        { "match": "druzya", "message": "Almost: there is a soft sign before я: друзья́." },
+        { "match": "druzyá", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." }
+      ],
+      "solution": "**друзья́**, friends. A few very common nouns have irregular plurals: брат, бра́тья; стул, сту́лья; ребёнок, де́ти; челове́к, лю́ди."
+    },
+    {
+      "id": "ru-gender-kakaya",
+      "type": "choice",
+      "prompt": "Fill the gap: ___ э́то маши́на? — Но́вая. (What's this car like? New.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "како́й agrees with the noun, like an adjective.",
+        "маши́на ends in -а."
+      ],
+      "options": [
+        { "id": "a", "label": "Кака́я", "correct": true, "feedback": "Yes: маши́на is feminine, so кака́я, and the answer is feminine too: но́вая." },
+        { "id": "b", "label": "Како́й", "correct": false, "feedback": "Not yet: како́й is masculine. маши́на is feminine." },
+        { "id": "c", "label": "Како́е", "correct": false, "feedback": "Not yet: како́е is neuter. маши́на is feminine." },
+        { "id": "d", "label": "Каки́е", "correct": false, "feedback": "Not yet: каки́е is plural, for маши́ны." }
+      ],
+      "solution": "**Кака́я э́то маши́на?** како́й, кака́я, како́е, каки́е agree like adjectives, and the answer agrees too: но́вая."
+    },
+    {
+      "id": "ru-gender-these-are-our-children",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **These are our children.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "э́то also means *these are*: it never changes.",
+        "*Children* is irregular, де́ти, and *our* must be plural."
+      ],
+      "answers": [
+        "Э́то на́ши де́ти",
+        "Это наши дети",
+        "Éto náshi déti",
+        "Eto nashi deti"
+      ],
+      "feedback": [
+        { "match": "Это наш дети", "message": "Almost: де́ти is plural, so *our* is plural too: на́ши де́ти." },
+        { "match": "Eto nash deti", "message": "Almost: де́ти is plural, so *our* is plural too: на́ши де́ти." },
+        { "match": "Это наши ребёнки", "message": "Almost: ребёнок has an irregular plural: де́ти." },
+        { "match": "Это наши ребенки", "message": "Almost: ребёнок has an irregular plural: де́ти." },
+        { "match": "Eto nashi rebyónki", "message": "Almost: ребёнок has an irregular plural: де́ти." },
+        { "match": "Eto nashi rebyonki", "message": "Almost: ребёнок has an irregular plural: де́ти." },
+        { "match": "Eto nashi rebenki", "message": "Almost: ребёнок has an irregular plural: де́ти." },
+        { "match": "Эти наши дети", "message": "Almost: in *these are …*, Russian uses э́то, which never changes: Э́то на́ши де́ти." },
+        { "match": "Eti nashi deti", "message": "Almost: in *these are …*, Russian uses э́то, which never changes: Э́то на́ши де́ти." }
+      ],
+      "solution": "**Э́то на́ши де́ти.** э́то means *this is* and *these are* alike. де́ти is the plural of ребёнок, and на́ши agrees with it."
+    }
+  ]
+}

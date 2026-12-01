@@ -1,0 +1,261 @@
+{
+  "lesson": "russian-across-the-world",
+  "exercises": [
+    {
+      "id": "ru-world-official-status",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "In which of these countries is Russian an official language? Choose all that apply.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "There are four, and in three of them Russian sits alongside the national language.",
+        "Two of the options write their own languages in Cyrillic, but that is a different question."
+      ],
+      "options": [
+        { "id": "a", "label": "Belarus", "correct": true, "feedback": "Yes: alongside Belarusian." },
+        { "id": "b", "label": "Kazakhstan", "correct": true, "feedback": "Yes: alongside Kazakh." },
+        { "id": "c", "label": "Kyrgyzstan", "correct": true, "feedback": "Yes: alongside Kyrgyz." },
+        { "id": "d", "label": "Russia", "correct": true, "feedback": "Yes." },
+        { "id": "e", "label": "Mongolia", "correct": false, "feedback": "Not yet: Mongolian is written in Cyrillic, but Russian is not an official language there." },
+        { "id": "f", "label": "Bulgaria", "correct": false, "feedback": "Not yet: Bulgarian uses Cyrillic, but it is a different language, and Russian has no official status there." }
+      ],
+      "solution": "**Belarus, Kazakhstan, Kyrgyzstan and Russia.** Russian is also one of the six official languages of the United Nations, and widely spoken in many other countries and communities."
+    },
+    {
+      "id": "ru-world-un-six",
+      "type": "choice",
+      "prompt": "Russian is an official language of the United Nations. How many official languages does the UN have?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Arabic, Chinese, English, French, Russian and …",
+        "Count them, with Spanish."
+      ],
+      "options": [
+        { "id": "a", "label": "six", "correct": true, "feedback": "Yes: Arabic, Chinese, English, French, Russian and Spanish." },
+        { "id": "b", "label": "four", "correct": false, "feedback": "Not yet: there are more. Arabic, Chinese, English, French, Russian and Spanish make six." },
+        { "id": "c", "label": "ten", "correct": false, "feedback": "Not yet: there are fewer. Arabic, Chinese, English, French, Russian and Spanish make six." }
+      ],
+      "solution": "**Six**: Arabic, Chinese, English, French, Russian and Spanish."
+    },
+    {
+      "id": "ru-world-hleb-modern",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Write «хлѣбъ» (bread) in today's spelling.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ѣ became е.",
+        "The final ъ after a consonant was dropped."
+      ],
+      "answers": [
+        "хлеб"
+      ],
+      "feedback": [
+        { "match": "хлебъ", "message": "Almost: the reform of 1918 also dropped the ъ at the end of a word: «хлеб»." }
+      ],
+      "solution": "**хлеб.** Two changes of 1918 in one word: ѣ became е, and the final ъ disappeared."
+    },
+    {
+      "id": "ru-world-old-sentence",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Write in today's spelling: «Въ лѣсу было тихо.»",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look for ѣ, and for ъ at the end of a word.",
+        "«Въ» is the preposition «в»."
+      ],
+      "answers": [
+        "В лесу было тихо"
+      ],
+      "feedback": [
+        { "match": "Въ лесу было тихо", "message": "Almost: the final ъ of the preposition goes too: «В лесу было тихо»." },
+        { "match": "В лѣсу было тихо", "message": "Almost: ѣ became е: «В лесу было тихо»." }
+      ],
+      "solution": "**В лесу было тихо.** «Въ» loses its final ъ, and «лѣсу» its ять. Note «в лесу», with the special prepositional ending -у of «лес»."
+    },
+    {
+      "id": "ru-world-1918-letters",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these did the spelling reform of 1918 remove? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Three letters and one use of a fourth.",
+        "Two of the options are letters still in today's alphabet."
+      ],
+      "options": [
+        { "id": "a", "label": "ѣ (ять)", "correct": true, "feedback": "Yes: it became е." },
+        { "id": "b", "label": "ѳ (фита)", "correct": true, "feedback": "Yes: it became ф." },
+        { "id": "c", "label": "і (и десятеричное)", "correct": true, "feedback": "Yes: it became и." },
+        { "id": "d", "label": "ъ at the end of a word", "correct": true, "feedback": "Yes: «столъ» became «стол». Ъ itself stayed, inside words: «подъезд»." },
+        { "id": "e", "label": "ё", "correct": false, "feedback": "Not yet: ё was first proposed in 1783 and is still in the alphabet." },
+        { "id": "f", "label": "й", "correct": false, "feedback": "Not yet: й is still in the alphabet, as in «мой» and «чай»." }
+      ],
+      "solution": "**ѣ, ѳ, і and the final ъ.** The rare ѵ dropped out with them. Ъ itself survives inside words as the hard sign (подъезд, объявление)."
+    },
+    {
+      "id": "ru-world-porebrik",
+      "type": "choice",
+      "prompt": "A friend in St Petersburg says: «Осторожно, там высокий поребрик.» What should you watch out for?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "In Moscow and many other places it is called a «бордюр».",
+        "It runs along the edge of the pavement."
+      ],
+      "options": [
+        { "id": "a", "label": "a high kerb", "correct": true, "feedback": "Yes: «поребрик» is the kerb, «бордюр» in many other places." },
+        { "id": "b", "label": "a high step at the front door", "correct": false, "feedback": "Not yet: a step is «ступенька». «Поребрик» runs along the edge of the pavement." },
+        { "id": "c", "label": "a low ceiling", "correct": false, "feedback": "Not yet: a ceiling is «потолок». «Поребрик» is at your feet, at the edge of the pavement." }
+      ],
+      "solution": "**A high kerb.** «Поребрик» is usual in St Petersburg and «бордюр» in Moscow and many other places. Both are Russian, and neither is a mistake."
+    },
+    {
+      "id": "ru-world-paradnaya-podezd",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "In St Petersburg the entrance of a block of flats is often «парадная». What is the other common word for it?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It begins with the prefix под-.",
+        "It has a hard sign ъ inside it."
+      ],
+      "answers": [
+        "подъезд"
+      ],
+      "feedback": [
+        { "match": "подьезд", "message": "Almost: after a prefix that ends in a consonant, before е, Russian writes the hard sign ъ, not ь: «подъезд»." },
+        { "match": "подезд", "message": "Almost: the prefix под- needs a hard sign before е: «подъезд»." },
+        { "match": "вход", "message": "«Вход» is an entrance in general (and the sign over a door). The word paired with «парадная» is «подъезд»." }
+      ],
+      "solution": "**подъезд.** под- + езд (from «ездить»), with ъ to keep the prefix apart. «Парадная» is usual in St Petersburg, «подъезд» in many other places; both are correct."
+    },
+    {
+      "id": "ru-world-cyril-methodius",
+      "type": "choice",
+      "prompt": "Which statement about Cyril and Methodius is accurate?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "They lived in the ninth century.",
+        "The alphabet named after Cyril was developed by others."
+      ],
+      "options": [
+        { "id": "a", "label": "They created the first Slavonic alphabet, the Glagolitic, and their disciples later developed Cyrillic, named after Cyril.", "correct": true, "feedback": "Yes: Glagolitic was Cyril's; Cyrillic was developed around 900 by their followers in Bulgaria." },
+        { "id": "b", "label": "Cyril designed the Cyrillic alphabet in 1708 for secular books.", "correct": false, "feedback": "Not yet: 1708 is the civil script, eight centuries later. Cyril lived in the ninth century." },
+        { "id": "c", "label": "They were fifteenth-century monks from Novgorod.", "correct": false, "feedback": "Not yet: they were brothers from Thessaloniki, and their mission began in 863." }
+      ],
+      "solution": "**The first statement.** In 863 the brothers began their mission with Cyril's Glagolitic alphabet and translations into Church Slavonic; their disciples developed Cyrillic and named it in his honour."
+    },
+    {
+      "id": "ru-world-sputnik-meaning",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What is the everyday meaning of «спутник», older than the satellite of 1957? Answer in English.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "с- (together) + путь (a way, a journey).",
+        "Someone who goes the same way as you."
+      ],
+      "answers": [
+        "fellow traveller",
+        "a fellow traveller",
+        "fellow traveler",
+        "a fellow traveler",
+        "travelling companion",
+        "a travelling companion",
+        "traveling companion",
+        "a traveling companion",
+        "companion",
+        "a companion",
+        "travel companion",
+        "a travel companion"
+      ],
+      "feedback": [
+        { "match": "satellite", "message": "Almost: that is its meaning in astronomy (a moon), and since 1957 also the artificial kind. Its everyday meaning, then and now, is a fellow traveller, a companion." }
+      ],
+      "solution": "**A fellow traveller, a companion**: с- (together) + путь (a way). The satellite took its name from the everyday word, and Russian uses it for both: «мой спутник в поезде»."
+    },
+    {
+      "id": "ru-world-lomonosov-styles",
+      "type": "choice",
+      "prompt": "Into what did Lomonosov sort the words of Russian?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Think of the functional styles in «Style and register».",
+        "He wrote in the eighteenth century, about genres such as the ode and the comedy."
+      ],
+      "options": [
+        { "id": "a", "label": "Three styles: high, middle and low", "correct": true, "feedback": "Yes: each style suited its own genres, from the solemn ode to comedy and letters." },
+        { "id": "b", "label": "Five cases and two numbers", "correct": false, "feedback": "Not yet: that is grammar, and Russian has six cases. His theory sorted words by style." },
+        { "id": "c", "label": "Regional dialects, ranked from best to worst", "correct": false, "feedback": "Not yet: his theory was about style and genre, not regions." }
+      ],
+      "solution": "**Three styles: high, middle and low.** Lomonosov matched each to genres and to how many Church Slavonic words it used, an ancestor of the functional styles."
+    },
+    {
+      "id": "ru-world-shaverma-shaurma",
+      "type": "choice",
+      "prompt": "«Шаверма или шаурма: как правильно?» What is the best answer?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Both words are in the dictionaries.",
+        "One is typical of one city."
+      ],
+      "options": [
+        { "id": "a", "label": "Both: «шаверма» is usual in St Petersburg, «шаурма» in many other places.", "correct": true, "feedback": "Yes: two regional names for one dish, both Russian." },
+        { "id": "b", "label": "Only «шаурма»; «шаверма» is a spelling mistake.", "correct": false, "feedback": "Not yet: «шаверма» is not a mistake but a regional word, usual in St Petersburg." },
+        { "id": "c", "label": "Only «шаверма»; «шаурма» is slang.", "correct": false, "feedback": "Not yet: «шаурма» is not slang; it is the usual word in many places. Both are correct." }
+      ],
+      "solution": "**Both.** Regional words sit side by side in Russian: «шаверма» and «шаурма», «поребрик» and «бордюр», «парадная» and «подъезд»."
+    },
+    {
+      "id": "ru-world-fyodor",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Write the name «Ѳедоръ» in today's spelling.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Ѳ (фита) became Ф.",
+        "Drop the final ъ. Today the name is usually written with ё."
+      ],
+      "answers": [
+        "Фёдор",
+        "Федор"
+      ],
+      "feedback": [
+        { "match": "Тедор", "message": "Not yet: ѳ came from Greek theta, but Russian said it as ф: «Фёдор»." },
+        { "match": "Фёдоръ", "message": "Almost: the final ъ goes too: «Фёдор»." },
+        { "match": "Федоръ", "message": "Almost: the final ъ goes too: «Фёдор»." }
+      ],
+      "solution": "**Фёдор.** Ѳ became Ф, and the final ъ disappeared. Before 1918 ё was rarely printed, which is why the old form shows е."
+    },
+    {
+      "id": "ru-world-vokzal",
+      "type": "choice",
+      "prompt": "Where does «вокзал» (a railway station) come from?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "It is a place name.",
+        "Russia's first railway line ended at a music hall in Pavlovsk."
+      ],
+      "options": [
+        { "id": "a", "label": "From Vauxhall, a London pleasure garden with concerts", "correct": true, "feedback": "Yes: the Pavlovsk music hall copied the name, and the station took it over." },
+        { "id": "b", "label": "From a German word for a waiting room", "correct": false, "feedback": "Not yet: a good guess, since many railway words are German (шлагбаум), but this one is English: Vauxhall." },
+        { "id": "c", "label": "From a Russian root meaning \"to call\" (звать)", "correct": false, "feedback": "Not yet: it only sounds a little like «звать». It comes from London's Vauxhall." }
+      ],
+      "solution": "**From Vauxhall.** In the 1830s a music hall at Pavlovsk, at the end of Russia's first railway line, was named after London's Vauxhall Gardens, and the word moved from the music to the station."
+    }
+  ]
+}

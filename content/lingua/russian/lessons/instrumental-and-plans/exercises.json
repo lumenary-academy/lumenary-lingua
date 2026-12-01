@@ -1,0 +1,295 @@
+{
+  "lesson": "instrumental-and-plans",
+  "exercises": [
+    {
+      "id": "ru-instr-coffee-with-milk",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **coffee with milk**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"With\" is с + the instrumental.",
+        "молоко́ is neuter: add -м to the ending."
+      ],
+      "answers": [
+        "ко́фе с молоко́м",
+        "кофе с молоком"
+      ],
+      "feedback": [
+        { "match": "ко́фе с молоко́", "message": "Almost: с takes the instrumental, so молоко́ becomes молоко́м." },
+        { "match": "кофе с молоко", "message": "Almost: с takes the instrumental, so молоко́ becomes молоко́м." },
+        { "match": "ко́фе с молока́", "message": "Almost: молока́ is the genitive. After с meaning \"with\", use the instrumental: молоко́м." },
+        { "match": "кофе с молока", "message": "Almost: молока́ is the genitive. After с meaning \"with\", use the instrumental: молоко́м." },
+        { "match": "ко́фе и молоко́", "message": "Not yet: that is \"coffee and milk\", two things. Coffee with milk in it is ко́фе с молоко́м." },
+        { "match": "кофе и молоко", "message": "Not yet: that is \"coffee and milk\", two things. Coffee with milk in it is ко́фе с молоко́м." }
+      ],
+      "solution": "**ко́фе с молоко́м.** с + the instrumental: чай с лимо́ном, хлеб с ма́слом, блины́ со смета́ной."
+    },
+    {
+      "id": "ru-instr-with-mum",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **ма́ма** in the instrumental: *Я иду́ в кино́ с ___.* (I'm going to the cinema with Mum.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "с meaning \"together with\" takes the instrumental.",
+        "Nouns in -а take -ой."
+      ],
+      "answers": [
+        "ма́мой",
+        "мамой"
+      ],
+      "feedback": [
+        { "match": "ма́ма", "message": "Almost: after с, use the instrumental: ма́мой." },
+        { "match": "мама", "message": "Almost: after с, use the instrumental: ма́мой." },
+        { "match": "ма́мы", "message": "Almost: ма́мы is the genitive. With someone, use the instrumental: ма́мой." },
+        { "match": "мамы", "message": "Almost: ма́мы is the genitive. With someone, use the instrumental: ма́мой." },
+        { "match": "ма́мом", "message": "Almost: -ом is for masculine and neuter nouns. Nouns in -а take -ой: ма́мой." },
+        { "match": "мамом", "message": "Almost: -ом is for masculine and neuter nouns. Nouns in -а take -ой: ма́мой." }
+      ],
+      "solution": "**ма́мой**: *Я иду́ в кино́ с ма́мой.* Nouns in -а take -ой in the instrumental, nouns in -я take -ей (с Та́ней)."
+    },
+    {
+      "id": "ru-instr-come-with-me",
+      "type": "choice",
+      "prompt": "*Пойдём ___!* (Come with me!)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"With me\" is с + the instrumental of я.",
+        "Before мной, с becomes со."
+      ],
+      "options": [
+        { "id": "a", "label": "со мной", "correct": true, "feedback": "Yes: со + мной, the instrumental of я." },
+        { "id": "b", "label": "с мной", "correct": false, "feedback": "Almost: before мной, с becomes со, which is easier to say: со мной." },
+        { "id": "c", "label": "с меня́", "correct": false, "feedback": "Not yet: меня́ is the genitive or accusative. \"With me\" is со мной." },
+        { "id": "d", "label": "с мне", "correct": false, "feedback": "Not yet: мне is the dative. \"With me\" is со мной." }
+      ],
+      "solution": "**Пойдём со мной!** The instrumental pronouns are мной, тобо́й, им, ей, на́ми, ва́ми, и́ми; с becomes со before мной."
+    },
+    {
+      "id": "ru-instr-brother-and-i",
+      "type": "choice",
+      "prompt": "How do you say **My brother and I are going to the dacha**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Russian says \"we with brother\".",
+        "The verb agrees with мы."
+      ],
+      "options": [
+        { "id": "a", "label": "Мы с бра́том е́дем на да́чу.", "correct": true, "feedback": "Yes: мы с бра́том is \"my brother and I\", with a plural verb." },
+        { "id": "b", "label": "Я с бра́том е́дем на да́чу.", "correct": false, "feedback": "Almost: with я the verb would be е́ду. The usual way is мы с бра́том е́дем." },
+        { "id": "c", "label": "Мы с брат е́дем на да́чу.", "correct": false, "feedback": "Almost: after с, брат goes into the instrumental: с бра́том." },
+        { "id": "d", "label": "Мы с бра́том е́ду на да́чу.", "correct": false, "feedback": "Almost: the subject is мы, so the verb is е́дем." }
+      ],
+      "solution": "**Мы с бра́том е́дем на да́чу.** мы с … + instrumental means \"X and I\", usually two people, and the verb is plural."
+    },
+    {
+      "id": "ru-instr-works-as-doctor",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **She works as a doctor.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"As\" is not translated: the job goes into the instrumental.",
+        "врач has its stress on the ending: врачо́м."
+      ],
+      "answers": [
+        "Она́ рабо́тает врачо́м",
+        "Она работает врачом",
+        "Она́ рабо́тает до́ктором",
+        "Она работает доктором"
+      ],
+      "feedback": [
+        { "match": "Она́ рабо́тает как врач", "message": "Almost: for a job, Russian uses the instrumental with no word for \"as\": Она́ рабо́тает врачо́м." },
+        { "match": "Она работает как врач", "message": "Almost: for a job, Russian uses the instrumental with no word for \"as\": Она́ рабо́тает врачо́м." },
+        { "match": "Она́ рабо́тает врач", "message": "Almost: after рабо́тать, the job goes into the instrumental: врачо́м." },
+        { "match": "Она работает врач", "message": "Almost: after рабо́тать, the job goes into the instrumental: врачо́м." },
+        { "match": "Она́ рабо́тает враче́м", "message": "Almost: the ending of врач is stressed, so its о is kept: врачо́м." },
+        { "match": "Она работает врачем", "message": "Almost: the ending of врач is stressed, so its о is kept: врачо́м." }
+      ],
+      "solution": "**Она́ рабо́тает врачо́м.** рабо́тать, быть (past and future) and стать take the instrumental: Кем вы рабо́таете? — Я рабо́таю перево́дчиком. До́ктором is also heard in conversation, but врач is the usual word for the job."
+    },
+    {
+      "id": "ru-instr-used-to-be-student",
+      "type": "choice",
+      "prompt": "*Ра́ньше он был ___.* (He used to be a student.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The past of быть usually takes the instrumental for a role.",
+        "Masculine nouns take -ом."
+      ],
+      "options": [
+        { "id": "a", "label": "студе́нтом", "correct": true, "feedback": "Yes: был + the instrumental, for a role that is over." },
+        { "id": "b", "label": "студе́нта", "correct": false, "feedback": "Not yet: студе́нта is the genitive or accusative. After был, use the instrumental: студе́нтом." },
+        { "id": "c", "label": "студе́нту", "correct": false, "feedback": "Not yet: студе́нту is the dative. After был, use the instrumental: студе́нтом." },
+        { "id": "d", "label": "студе́нте", "correct": false, "feedback": "Not yet: студе́нте is the prepositional (о студе́нте). After был: студе́нтом." }
+      ],
+      "solution": "**Ра́ньше он был студе́нтом.** In the past and future, быть takes the instrumental for a role; the present has no verb and keeps the nominative: Он студе́нт."
+    },
+    {
+      "id": "ru-instr-i-do-sport",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **спорт** in the instrumental: *Я занима́юсь ___.* (I do sport.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "занима́ться takes the instrumental, with no preposition.",
+        "Masculine nouns take -ом."
+      ],
+      "answers": [
+        "спо́ртом",
+        "спортом"
+      ],
+      "feedback": [
+        { "match": "спорт", "message": "Almost: занима́ться takes the instrumental: спо́ртом." },
+        { "match": "с спо́ртом", "message": "Almost: no preposition is needed: Я занима́юсь спо́ртом." },
+        { "match": "с спортом", "message": "Almost: no preposition is needed: Я занима́юсь спо́ртом." },
+        { "match": "спо́рта", "message": "Almost: спо́рта is the genitive. занима́ться takes the instrumental: спо́ртом." },
+        { "match": "спорта", "message": "Almost: спо́рта is the genitive. занима́ться takes the instrumental: спо́ртом." }
+      ],
+      "solution": "**спо́ртом**: *Я занима́юсь спо́ртом.* занима́ться and интересова́ться take the instrumental with no preposition: Она́ занима́ется му́зыкой."
+    },
+    {
+      "id": "ru-instr-we-do-music",
+      "type": "choice",
+      "prompt": "*Мы ___ му́зыкой.* (We do music.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Conjugate занима́ть for мы, then add the reflexive ending.",
+        "After a consonant it is -ся; after a vowel, -сь."
+      ],
+      "options": [
+        { "id": "a", "label": "занима́емся", "correct": true, "feedback": "Yes: занима́ем + ся, after the consonant м." },
+        { "id": "b", "label": "занима́емсь", "correct": false, "feedback": "Almost: after a consonant the ending is -ся: занима́емся." },
+        { "id": "c", "label": "занима́ем", "correct": false, "feedback": "Not yet: without -ся, занима́ть means \"to occupy\". Doing music is занима́емся." },
+        { "id": "d", "label": "занима́ются", "correct": false, "feedback": "Almost: занима́ются is for они́. For мы: занима́емся." }
+      ],
+      "solution": "**Мы занима́емся му́зыкой.** занима́юсь, занима́ешься, занима́ется, занима́емся, занима́етесь, занима́ются: -сь after a vowel, -ся after a consonant."
+    },
+    {
+      "id": "ru-instr-under-the-table",
+      "type": "choice",
+      "prompt": "*Ко́шка спит под ___.* (The cat is sleeping under the table.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "под answers где? with the instrumental.",
+        "стол puts its stress on the ending: столо́м."
+      ],
+      "options": [
+        { "id": "a", "label": "столо́м", "correct": true, "feedback": "Yes: под + the instrumental for where something is." },
+        { "id": "b", "label": "стол", "correct": false, "feedback": "Almost: под стол is \"under the table\" as a direction (куда́?). For where she is sleeping: под столо́м." },
+        { "id": "c", "label": "стола́", "correct": false, "feedback": "Not yet: стола́ is the genitive. под takes the instrumental here: столо́м." },
+        { "id": "d", "label": "столе́", "correct": false, "feedback": "Not yet: столе́ is the prepositional (на столе́, on the table). Under it: под столо́м." }
+      ],
+      "solution": "**Ко́шка спит под столо́м.** за, под, над, ме́жду and пе́ред take the instrumental for where something is: за до́мом, над две́рью, пе́ред теа́тром."
+    },
+    {
+      "id": "ru-instr-working-all-day",
+      "type": "choice",
+      "prompt": "*За́втра я ___ весь день.* (Tomorrow I'll be working all day.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "весь день is a duration: imperfective.",
+        "The imperfective future is бу́ду + infinitive."
+      ],
+      "options": [
+        { "id": "a", "label": "бу́ду рабо́тать", "correct": true, "feedback": "Yes: бу́ду + the imperfective infinitive, for an activity that will last." },
+        { "id": "b", "label": "рабо́тал", "correct": false, "feedback": "Not yet: рабо́тал is the past. За́втра needs the future: бу́ду рабо́тать." },
+        { "id": "c", "label": "бу́ду рабо́таю", "correct": false, "feedback": "Almost: after бу́ду, use the infinitive: бу́ду рабо́тать." },
+        { "id": "d", "label": "бу́дет рабо́тать", "correct": false, "feedback": "Almost: бу́дет is for он or она́. With я: бу́ду рабо́тать." }
+      ],
+      "solution": "**За́втра я бу́ду рабо́тать весь день.** бу́ду, бу́дешь, бу́дет … + an imperfective infinitive makes the future of a process or a habit."
+    },
+    {
+      "id": "ru-instr-ill-read-this-book",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian with the perfective: **I'll read this book** (all of it).",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "One result: the perfective прочита́ть.",
+        "A perfective's present-looking form is its future: я прочита́ю."
+      ],
+      "answers": [
+        "Я прочита́ю э́ту кни́гу",
+        "Я прочитаю эту книгу",
+        "Прочита́ю э́ту кни́гу",
+        "Прочитаю эту книгу",
+        "Э́ту кни́гу я прочита́ю",
+        "Эту книгу я прочитаю"
+      ],
+      "feedback": [
+        { "match": "Я бу́ду прочита́ть э́ту кни́гу", "message": "Almost: бу́ду never goes with a perfective. The perfective future is simply Я прочита́ю э́ту кни́гу." },
+        { "match": "Я буду прочитать эту книгу", "message": "Almost: бу́ду never goes with a perfective. The perfective future is simply Я прочита́ю э́ту кни́гу." },
+        { "match": "Я бу́ду чита́ть э́ту кни́гу", "message": "That is correct Russian, with the imperfective (\"I'll be reading this book\"). The prompt asks for the perfective: Я прочита́ю э́ту кни́гу." },
+        { "match": "Я буду читать эту книгу", "message": "That is correct Russian, with the imperfective (\"I'll be reading this book\"). The prompt asks for the perfective: Я прочита́ю э́ту кни́гу." },
+        { "match": "Я прочита́ю э́та кни́га", "message": "Almost: the book is the object, so it goes into the accusative: э́ту кни́гу." },
+        { "match": "Я прочитаю эта книга", "message": "Almost: the book is the object, so it goes into the accusative: э́ту кни́гу." }
+      ],
+      "solution": "**Я прочита́ю э́ту кни́гу.** The \"present\" forms of a perfective verb mean the future: one result, still to come."
+    },
+    {
+      "id": "ru-instr-planning-bishkek",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian with собира́ться and пое́хать: **I'm planning to go to Bishkek.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "собира́ться in the я form, then the infinitive пое́хать.",
+        "Where to: в + accusative, and Бишке́к, a masculine thing, doesn't change."
+      ],
+      "answers": [
+        "Я собира́юсь пое́хать в Бишке́к",
+        "Я собираюсь поехать в Бишкек",
+        "Собира́юсь пое́хать в Бишке́к",
+        "Собираюсь поехать в Бишкек",
+        "Я собира́юсь в Бишке́к пое́хать",
+        "Я собираюсь в Бишкек поехать"
+      ],
+      "feedback": [
+        { "match": "Я собира́ю пое́хать в Бишке́к", "message": "Almost: the verb needs its reflexive ending: собира́юсь." },
+        { "match": "Я собираю поехать в Бишкек", "message": "Almost: the verb needs its reflexive ending: собира́юсь." },
+        { "match": "Я собира́юсь пое́хать в Бишке́ке", "message": "Almost: в Бишке́ке is \"in Bishkek\". Going there: в Бишке́к." },
+        { "match": "Я собираюсь поехать в Бишкеке", "message": "Almost: в Бишке́ке is \"in Bishkek\". Going there: в Бишке́к." },
+        { "match": "Я собира́юсь пое́ду в Бишке́к", "message": "Almost: after собира́юсь, use the infinitive: пое́хать." },
+        { "match": "Я собираюсь поеду в Бишкек", "message": "Almost: after собира́юсь, use the infinitive: пое́хать." },
+        { "match": "Я собираюс поехат в Бишкек", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Собираюс поехат в Бишкек", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Я собираюс в Бишкек поехат", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Я собира́юсь пое́хать в Бишке́к.** собира́ться + infinitive is \"to be going to, to plan to\"; куда́? takes в + accusative."
+    },
+    {
+      "id": "ru-instr-when-words",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these words are instrumental forms used to say when? Choose all that are.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look for the endings -ом, -ой and -ью.",
+        "They come from nouns: ле́то, зима́, ве́чер."
+      ],
+      "options": [
+        { "id": "a", "label": "ле́том", "correct": true, "feedback": "Yes: from ле́то, summer: \"in summer\"." },
+        { "id": "b", "label": "зимо́й", "correct": true, "feedback": "Yes: from зима́, winter: \"in winter\"." },
+        { "id": "c", "label": "ве́чером", "correct": true, "feedback": "Yes: from ве́чер, evening: \"in the evening\"." },
+        { "id": "d", "label": "за́втра", "correct": false, "feedback": "Not this one: за́втра is an adverb, not a case form." },
+        { "id": "e", "label": "вчера́", "correct": false, "feedback": "Not this one: вчера́ is an adverb, not a case form." }
+      ],
+      "solution": "**ле́том, зимо́й, ве́чером.** Like у́тром, днём, но́чью, весно́й and о́сенью, they are instrumentals of nouns that became words for \"when\"."
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "lesson": "word-building",
+  "exercises": [
+    {
+      "id": "ru-words-druzhba-alternation",
+      "type": "choice",
+      "prompt": "«Друг» and «дружба» share a root. Which alternation links them?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Compare the last consonant of «друг» with the consonant before -ба.",
+        "The same change gives «нога → ножка» and «могу → можешь»."
+      ],
+      "options": [
+        { "id": "a", "label": "г / ж", "correct": true, "feedback": "Yes: друг → дружба, like нога → ножка." },
+        { "id": "b", "label": "к / ч", "correct": false, "feedback": "Not yet: к / ч is рука → ручка. «Друг» ends in г." },
+        { "id": "c", "label": "д / ж", "correct": false, "feedback": "Not yet: д / ж is ходить → хожу. Here the root ends in г: друг." },
+        { "id": "d", "label": "з / ж", "correct": false, "feedback": "Not yet: з / ж is возить → вожу. «Друг» ends in г." }
+      ],
+      "solution": "**г / ж.** The root друг- becomes друж- before the suffix -б(а), just as нога gives ножка and могу gives можешь."
+    },
+    {
+      "id": "ru-words-nozhka",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Make the diminutive of «нога» with the suffix -к(а). (It also means the leg of a table.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Before -к-, the г of the root alternates.",
+        "г / ж, as in друг → дружба."
+      ],
+      "answers": [
+        "ножка"
+      ],
+      "feedback": [
+        { "match": "ногка", "message": "Almost: before the suffix -к-, г alternates with ж: «ножка»." },
+        { "match": "ножечка", "message": "That is a real word, a diminutive of «ножка» itself (an even smaller, fonder leg). With -к(а) alone, the answer is «ножка»." }
+      ],
+      "solution": "**ножка.** нога → нож- + -к(а). Like «ручка», it has become a word of its own: «ножка стола», the leg of a table."
+    },
+    {
+      "id": "ru-words-perevodchik",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Name the person who translates (переводить, перевод) with the suffix -чик or -щик.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Start from the noun «перевод».",
+        "After д, т, з, с and ж, the suffix is spelled -чик."
+      ],
+      "answers": [
+        "переводчик"
+      ],
+      "feedback": [
+        { "match": "переводщик", "message": "Almost: after д the suffix is spelled -чик: «переводчик» (дч sounds like a long [ч], but the spelling keeps the parts)." },
+        { "match": "переводитель", "message": "Not yet: -тель makes many agent nouns, but this one uses -чик: «переводчик»." },
+        { "match": "переводник", "message": "Not yet: this one uses -чик: «переводчик»." }
+      ],
+      "solution": "**переводчик.** перевод + -чик, spelled -чик after д, т, з, с, ж (лётчик, заказчик) and -щик elsewhere (каменщик). A woman is «переводчица»."
+    },
+    {
+      "id": "ru-words-molodost",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Make the noun for the quality from «молодой» (young) with -ость.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Take the stem молод- and add -ость.",
+        "Nouns in -ость are feminine and end in a soft sign."
+      ],
+      "answers": [
+        "молодость"
+      ],
+      "feedback": [
+        { "match": "молодство", "message": "Not yet: -ство makes states and groups (детство, братство). For a quality from an adjective, -ость: «молодость»." },
+        { "match": "молодост", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**молодость** (youth, the quality of being young). Like «радость» and «свежесть», a noun in -ость is feminine."
+    },
+    {
+      "id": "ru-words-prospal",
+      "type": "choice",
+      "prompt": "What does «Я проспал и опоздал на поезд» mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "про- means \"through\", and also \"past, missing something\".",
+        "Look at what happened next: he was late for the train."
+      ],
+      "options": [
+        { "id": "a", "label": "I overslept and missed the train.", "correct": true, "feedback": "Yes: «проспать» is to sleep past the time you should have woken." },
+        { "id": "b", "label": "I fell asleep and missed the train.", "correct": false, "feedback": "Almost: to fall asleep is «заснуть, уснуть». «Проспать» is to sleep through the moment." },
+        { "id": "c", "label": "I couldn't sleep and missed the train.", "correct": false, "feedback": "Not yet: that would be «Я не мог уснуть». «Проспать» is the opposite: too much sleep." }
+      ],
+      "solution": "**I overslept and missed the train.** про- adds \"through, past\": «проспать» (to oversleep, or to sleep for a stretch: «проспал десять часов»), «проехать свою остановку» (to miss your stop)."
+    },
+    {
+      "id": "ru-words-church-slavonic-glava",
+      "type": "choice",
+      "prompt": "Which of these words is the Church Slavonic member of a doublet?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "East Slavic has -оро-, -оло-; Church Slavonic has -ра-, -ла-.",
+        "Its East Slavic partner is «голова»."
+      ],
+      "options": [
+        { "id": "a", "label": "глава", "correct": true, "feedback": "Yes: «глава» (a chapter, a head of an organisation) is the Church Slavonic partner of «голова»." },
+        { "id": "b", "label": "город", "correct": false, "feedback": "Not yet: «город», with -оро-, is the East Slavic form. Its Church Slavonic partner is «град»." },
+        { "id": "c", "label": "ворота", "correct": false, "feedback": "Not yet: «ворота» is East Slavic; the Church Slavonic form is «врата»." },
+        { "id": "d", "label": "молоко", "correct": false, "feedback": "Not yet: «молоко» is East Slavic; its Church Slavonic cousin survives in «Млечный Путь»." }
+      ],
+      "solution": "**глава.** -ла- against the East Slavic -оло- (голова). The Church Slavonic member is usually more abstract or bookish: «глава книги», «глава семьи»."
+    },
+    {
+      "id": "ru-words-proshche",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Give the comparative of «простой» (simple): «Это решение ___» (simpler).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The comparative ends in -е, and the root's last consonants change.",
+        "ст / щ, as in чистый → чище."
+      ],
+      "answers": [
+        "проще",
+        "Это решение проще"
+      ],
+      "feedback": [
+        { "match": "простее", "message": "Almost: a good guess from «новее», but stems in -ст- take -е and change ст to щ: «проще»." },
+        { "match": "более простое", "message": "That works in writing, but here we want the one-word comparative that speech uses: «проще»." }
+      ],
+      "solution": "**проще.** ст alternates with щ: простой → проще, чистый → чище, густой → гуще."
+    },
+    {
+      "id": "ru-words-mgu-gender",
+      "type": "choice",
+      "prompt": "Complete: «МГУ ___ в 1755 году.» (Moscow State University was founded in 1755.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "An abbreviation read letter by letter takes the gender of its main word.",
+        "What is the main word in «Московский государственный университет»?"
+      ],
+      "options": [
+        { "id": "a", "label": "основан", "correct": true, "feedback": "Yes: «университет» is masculine, so «МГУ основан»." },
+        { "id": "b", "label": "основано", "correct": false, "feedback": "Not yet: an abbreviation that ends in -у may look neuter, but МГУ takes the gender of «университет»: «основан»." },
+        { "id": "c", "label": "основана", "correct": false, "feedback": "Not yet: nothing feminine here. The main word is «университет»: «основан»." }
+      ],
+      "solution": "**МГУ основан в 1755 году.** An abbreviation read as letters usually takes the gender of its main word (университет, masculine) and does not decline: «учиться в МГУ»."
+    },
+    {
+      "id": "ru-words-zarplata-full",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "«Зарплата» is a syllable abbreviation. What is its full, official form? (Two words.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "зар- comes from an adjective, плата is a noun (payment).",
+        "The adjective comes from «заработать», to earn."
+      ],
+      "answers": [
+        "заработная плата"
+      ],
+      "feedback": [
+        { "match": "зарабатываемая плата", "message": "Almost: the adjective is «заработная»: «заработная плата», the form you see in contracts." }
+      ],
+      "solution": "**заработная плата**, wages, earned pay. Speech and most writing use «зарплата»; contracts and laws keep the full form."
+    },
+    {
+      "id": "ru-words-laiknut",
+      "type": "choice",
+      "prompt": "New verbs get an aspect pair at once. What is the perfective partner of «лайкать» (to like a post, again and again)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A single quick act often takes the suffix -ну-.",
+        "Compare «кликать / кликнуть»."
+      ],
+      "options": [
+        { "id": "a", "label": "лайкнуть", "correct": true, "feedback": "Yes: -ну- makes a single act, like «кликнуть» and «крикнуть»." },
+        { "id": "b", "label": "полайкать", "correct": false, "feedback": "Not yet: по- here would mean \"to like things for a while\", not one like. The single act is «лайкнуть»." },
+        { "id": "c", "label": "лайкаться", "correct": false, "feedback": "Not yet: -ся does not change aspect. The perfective of a single act is «лайкнуть»." }
+      ],
+      "solution": "**лайкнуть.** A borrowed root takes Russian grammar: «лайкать / лайкнуть», «кликать / кликнуть», like the native «кричать / крикнуть»."
+    },
+    {
+      "id": "ru-words-big-and-bad",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these are augmentatives or pejoratives (not diminutives)? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "-ищ- makes things bigger; -ишк- makes them shabbier.",
+        "-ик and -ышк- are fond and small."
+      ],
+      "options": [
+        { "id": "a", "label": "домище", "correct": true, "feedback": "Yes: -ищ- is augmentative, a huge house (and still masculine)." },
+        { "id": "b", "label": "городишко", "correct": true, "feedback": "Yes: -ишк- is pejorative, a dreary little town (masculine)." },
+        { "id": "c", "label": "ручища", "correct": true, "feedback": "Yes: -ищ- again, a big strong hand." },
+        { "id": "d", "label": "домик", "correct": false, "feedback": "Not yet: -ик is diminutive, a small, cosy house." },
+        { "id": "e", "label": "солнышко", "correct": false, "feedback": "Not yet: -ышк- is a fond diminutive, also said to a child: «солнышко»." }
+      ],
+      "solution": "**домище, городишко, ручища.** -ищ- is augmentative, -ишк- pejorative; -ик and -ышк- are diminutive and fond. The gender follows the base word: «огромный домище», «старый городишко»."
+    },
+    {
+      "id": "ru-words-moskvichka",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "What is a woman from Moscow called? One word.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A man from Moscow is «москвич».",
+        "Add the feminine suffix -к(а)."
+      ],
+      "answers": [
+        "москвичка"
+      ],
+      "feedback": [
+        { "match": "москвичница", "message": "Almost: the feminine adds -к(а) to «москвич»: «москвичка»." },
+        { "match": "москвич", "message": "Almost: that is a man. A woman is «москвичка»." }
+      ],
+      "solution": "**москвичка** (a man: «москвич»). Residents' names are irregular («петербурженка», «минчанка», «алматинка»); when unsure, «жительница Москвы» is always correct."
+    },
+    {
+      "id": "ru-words-podpisat-meaning",
+      "type": "text",
+      "lang": "en",
+      "prompt": "под- means \"under\". What does «подписать» mean? Answer in English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You write your name under a letter or a contract.",
+        "The noun is «подпись»."
+      ],
+      "answers": [
+        "to sign",
+        "sign",
+        "to sign something",
+        "to sign it"
+      ],
+      "feedback": [
+        { "match": "to describe", "message": "Not yet: to describe is «описать» (о- = all around). под- is under: you write your name under a text." },
+        { "match": "to rewrite", "message": "Not yet: to rewrite is «переписать». «Подписать» is to put your name under a text." }
+      ],
+      "solution": "**To sign.** под- (under) + писать: to write your name under a text. Its imperfective is «подписывать», and the noun «подпись» is a signature."
+    }
+  ]
+}

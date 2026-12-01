@@ -1,0 +1,275 @@
+{
+  "lesson": "going-places",
+  "exercises": [
+    {
+      "id": "ru-motion-where-is-she-going",
+      "type": "choice",
+      "prompt": "You see Anna walking down the street. *Куда́ она́ ___?* (Where is she going?)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "She is on foot, on her way, in one direction.",
+        "One direction on foot is идти́."
+      ],
+      "options": [
+        { "id": "a", "label": "идёт", "correct": true, "feedback": "Yes: on foot, one direction, right now." },
+        { "id": "b", "label": "хо́дит", "correct": false, "feedback": "Almost: хо́дит is for round trips and habits (Куда́ она́ хо́дит по суббо́там? Where does she go on Saturdays?). On her way now: идёт." },
+        { "id": "c", "label": "е́дет", "correct": false, "feedback": "Not yet: е́дет means by vehicle. Anna is walking: идёт." },
+        { "id": "d", "label": "е́здит", "correct": false, "feedback": "Not yet: е́здит is by vehicle, and for habits. On foot, now: идёт." }
+      ],
+      "solution": "**Куда́ она́ идёт?** идти́ is for one trip in one direction on foot, seen as it happens."
+    },
+    {
+      "id": "ru-motion-every-day-school",
+      "type": "choice",
+      "prompt": "*Ка́ждый день я ___ в шко́лу пешко́м.* (Every day I walk to school.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ка́ждый день: a habit, there and back.",
+        "пешко́м: on foot."
+      ],
+      "options": [
+        { "id": "a", "label": "хожу́", "correct": true, "feedback": "Yes: a habit, on foot." },
+        { "id": "b", "label": "иду́", "correct": false, "feedback": "Almost: иду́ is one trip, now. For something you do every day: хожу́." },
+        { "id": "c", "label": "е́зжу", "correct": false, "feedback": "Not yet: е́зжу is by vehicle, but пешко́м means on foot: хожу́." },
+        { "id": "d", "label": "е́ду", "correct": false, "feedback": "Not yet: е́ду is by vehicle and one direction. On foot, every day: хожу́." }
+      ],
+      "solution": "**Ка́ждый день я хожу́ в шко́лу пешко́м.** Habits and round trips take ходи́ть (on foot) or е́здить (by vehicle)."
+    },
+    {
+      "id": "ru-motion-going-to-kazan",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Complete: *За́втра мы ___ в Каза́нь на по́езде.* (Tomorrow we're going to Kazan by train.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "By train means by vehicle.",
+        "One trip in one direction: е́хать, in the мы form."
+      ],
+      "answers": [
+        "е́дем",
+        "едем"
+      ],
+      "feedback": [
+        { "match": "идём", "message": "Almost: идём is on foot. By train, use е́хать: е́дем." },
+        { "match": "идем", "message": "Almost: идём is on foot. By train, use е́хать: е́дем." },
+        { "match": "е́здим", "message": "Almost: е́здим is for habits and round trips. One planned trip: е́дем." },
+        { "match": "ездим", "message": "Almost: е́здим is for habits and round trips. One planned trip: е́дем." },
+        { "match": "е́дим", "message": "Almost: е́хать is first conjugation: е́ду, е́дешь, е́дем. (еди́м is \"we eat\".)" },
+        { "match": "едим", "message": "Almost: е́хать is first conjugation: е́ду, е́дешь, е́дем. (еди́м is \"we eat\".)" }
+      ],
+      "solution": "**е́дем**: *За́втра мы е́дем в Каза́нь на по́езде.* One trip by vehicle, in one direction; like English \"we're going\", the present can describe a plan."
+    },
+    {
+      "id": "ru-motion-i-often-go",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **е́здить** in the я form: *Я ча́сто ___ на да́чу.* (I often go to the dacha.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The я form of е́здить changes its consonants.",
+        "зд becomes зж, said as a long ж."
+      ],
+      "answers": [
+        "е́зжу",
+        "езжу"
+      ],
+      "feedback": [
+        { "match": "е́здю", "message": "Almost: in the я form, зд becomes зж: е́зжу." },
+        { "match": "ездю", "message": "Almost: in the я form, зд becomes зж: е́зжу." },
+        { "match": "е́ду", "message": "Almost: е́ду is one trip, now. ча́сто (often) is a habit: е́зжу." },
+        { "match": "еду", "message": "Almost: е́ду is one trip, now. ча́сто (often) is a habit: е́зжу." },
+        { "match": "хожу́", "message": "Almost: хожу́ is on foot. A dacha is usually reached by car or train: е́зжу." },
+        { "match": "хожу", "message": "Almost: хожу́ is on foot. A dacha is usually reached by car or train: е́зжу." }
+      ],
+      "solution": "**е́зжу**: *Я ча́сто е́зжу на да́чу.* е́здить: е́зжу, е́здишь, е́здит … The я form changes зд to зж, like ходи́ть → хожу́."
+    },
+    {
+      "id": "ru-motion-going-home",
+      "type": "choice",
+      "prompt": "*Уже́ по́здно, я иду́ ___.* (It's late, I'm going home.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "After a verb of motion you need \"where to\".",
+        "до́ма answers где?; the other word answers куда́?"
+      ],
+      "options": [
+        { "id": "a", "label": "домо́й", "correct": true, "feedback": "Yes: домо́й answers куда́? (where to?)." },
+        { "id": "b", "label": "до́ма", "correct": false, "feedback": "Almost: до́ма means \"at home\" (где?). After иду́, use домо́й." },
+        { "id": "c", "label": "в дом", "correct": false, "feedback": "Not yet: в дом is \"into the house\", any house. Home is домо́й." }
+      ],
+      "solution": "**Я иду́ домо́й.** до́ма = at home (Я до́ма); домо́й = (to) home, after a verb of motion."
+    },
+    {
+      "id": "ru-motion-where-to-question",
+      "type": "choice",
+      "prompt": "*___ ты идёшь? — В апте́ку.* (— To the chemist's.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The answer is в + accusative: a direction.",
+        "Which question word asks \"where to\"?"
+      ],
+      "options": [
+        { "id": "a", "label": "Куда́", "correct": true, "feedback": "Yes: куда́ asks where to, and в апте́ку answers it." },
+        { "id": "b", "label": "Где", "correct": false, "feedback": "Almost: где asks where something is (в апте́ке). With идёшь, ask куда́." },
+        { "id": "c", "label": "Отку́да", "correct": false, "feedback": "Not yet: отку́да asks where from; the answer would be из апте́ки." }
+      ],
+      "solution": "**Куда́ ты идёшь?** куда́ (where to) + в / на + accusative; где (where) + в / на + prepositional; отку́да (where from) + из / с + genitive."
+    },
+    {
+      "id": "ru-motion-by-metro",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "How do you say **by metro** in Russian? (just the phrase)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Means of transport: на + the prepositional.",
+        "метро́ never changes."
+      ],
+      "answers": [
+        "на метро́",
+        "на метро"
+      ],
+      "feedback": [
+        { "match": "в метро́", "message": "Almost: в метро́ means \"in the metro\". \"By metro\" is на метро́." },
+        { "match": "в метро", "message": "Almost: в метро́ means \"in the metro\". \"By metro\" is на метро́." },
+        { "match": "метро́", "message": "Almost: you need на before it: на метро́." },
+        { "match": "метро", "message": "Almost: you need на before it: на метро́." }
+      ],
+      "solution": "**на метро́.** Transport takes на + the prepositional: на авто́бусе, на по́езде, на трамва́е, на метро́ (which never changes). On foot is пешко́м."
+    },
+    {
+      "id": "ru-motion-went-to-cinema",
+      "type": "choice",
+      "prompt": "*Вчера́ мы ___ в кино́.* (Yesterday we went to the cinema, and came back.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A completed trip there and back, in the past.",
+        "Round trips take ходи́ть."
+      ],
+      "options": [
+        { "id": "a", "label": "ходи́ли", "correct": true, "feedback": "Yes: the past of ходи́ть is a visit, there and back." },
+        { "id": "b", "label": "шли", "correct": false, "feedback": "Almost: шли describes the way there, as background (\"we were going\"). For the whole visit: ходи́ли." },
+        { "id": "c", "label": "хо́дим", "correct": false, "feedback": "Not yet: хо́дим is the present. Вчера́ needs the past: ходи́ли." }
+      ],
+      "solution": "**Вчера́ мы ходи́ли в кино́.** The past of the round-trip verb means \"went and came back\", the same as Вчера́ мы бы́ли в кино́."
+    },
+    {
+      "id": "ru-motion-was-at-cinema",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Say the same with быть, as a woman: *Вчера́ я ___ в кино́.* (Yesterday I was at the cinema.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The past of быть agrees with the speaker.",
+        "A woman: the feminine past."
+      ],
+      "answers": [
+        "была́",
+        "была"
+      ],
+      "feedback": [
+        { "match": "был", "message": "Almost: был is for a man. A woman says была́." },
+        { "match": "ходи́ла", "message": "That means the same, and it is correct Russian! But the prompt asks for быть: была́." },
+        { "match": "ходила", "message": "That means the same, and it is correct Russian! But the prompt asks for быть: была́." }
+      ],
+      "solution": "**была́**: *Вчера́ я была́ в кино́* means the same as *Вчера́ я ходи́ла в кино́*: you went and came back. Note the prepositional (в кино́, unchanged) after был, but the accusative after ходи́ла."
+    },
+    {
+      "id": "ru-motion-flying-to-london",
+      "type": "choice",
+      "prompt": "*За́втра я ___ в Ло́ндон.* (Tomorrow I'm flying to London.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One trip, by air, in one direction.",
+        "лете́ть: лечу́, лети́шь …"
+      ],
+      "options": [
+        { "id": "a", "label": "лечу́", "correct": true, "feedback": "Yes: one flight, in one direction." },
+        { "id": "b", "label": "лета́ю", "correct": false, "feedback": "Almost: лета́ю is for flying in general or often. One flight tomorrow: лечу́." },
+        { "id": "c", "label": "иду́", "correct": false, "feedback": "Not yet: иду́ is on foot. To London from far away: лечу́ (or е́ду)." },
+        { "id": "d", "label": "лечу́сь", "correct": false, "feedback": "Not yet: лечу́сь means \"I'm being treated\" (by a doctor). Flying is лечу́." }
+      ],
+      "solution": "**За́втра я лечу́ в Ло́ндон.** лете́ть (one flight, one direction): лечу́, лети́шь … лета́ть (in general, often): Я ча́сто лета́ю."
+    },
+    {
+      "id": "ru-motion-directions",
+      "type": "choice",
+      "prompt": "A passer-by tells you: *Иди́те пря́мо, пото́м напра́во.* Which way do you go?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "пря́мо is straight on.",
+        "напра́во is right; нале́во is left."
+      ],
+      "options": [
+        { "id": "a", "label": "Straight on, then right", "correct": true, "feedback": "Yes: пря́мо, then напра́во." },
+        { "id": "b", "label": "Straight on, then left", "correct": false, "feedback": "Almost: left would be нале́во. напра́во is right." },
+        { "id": "c", "label": "Right, then straight on", "correct": false, "feedback": "Not yet: пото́м means \"then\", so пря́мо comes first." }
+      ],
+      "solution": "**Straight on, then right.** Иди́те (the вы command of идти́) пря́мо (straight on), пото́м (then) напра́во (to the right)."
+    },
+    {
+      "id": "ru-motion-walk-to-work",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian, as a habit: **I walk to work.** (Use пешко́м.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A habit on foot: ходи́ть.",
+        "рабо́та takes на: на рабо́ту (where to)."
+      ],
+      "answers": [
+        "Я хожу́ на рабо́ту пешко́м",
+        "Я хожу на работу пешком",
+        "Я хожу́ пешко́м на рабо́ту",
+        "Я хожу пешком на работу",
+        "На рабо́ту я хожу́ пешко́м",
+        "На работу я хожу пешком",
+        "Хожу́ на рабо́ту пешко́м",
+        "Хожу на работу пешком",
+        "Я пешко́м хожу́ на рабо́ту",
+        "Я пешком хожу на работу"
+      ],
+      "feedback": [
+        { "match": "Я иду́ на рабо́ту пешко́м", "message": "Almost: иду́ is one trip, now (\"I'm walking to work\"). As a habit: Я хожу́ на рабо́ту пешко́м." },
+        { "match": "Я иду на работу пешком", "message": "Almost: иду́ is one trip, now (\"I'm walking to work\"). As a habit: Я хожу́ на рабо́ту пешко́м." },
+        { "match": "Я хожу́ в рабо́ту пешко́м", "message": "Almost: рабо́та takes на: на рабо́ту." },
+        { "match": "Я хожу в работу пешком", "message": "Almost: рабо́та takes на: на рабо́ту." },
+        { "match": "Я хожу́ на рабо́те пешко́м", "message": "Almost: after a verb of motion, use the accusative (куда́?): на рабо́ту." },
+        { "match": "Я хожу на работе пешком", "message": "Almost: after a verb of motion, use the accusative (куда́?): на рабо́ту." },
+        { "match": "Я е́зжу на рабо́ту пешко́м", "message": "Almost: е́здить needs a vehicle. On foot: хожу́." },
+        { "match": "Я езжу на работу пешком", "message": "Almost: е́здить needs a vehicle. On foot: хожу́." }
+      ],
+      "solution": "**Я хожу́ на рабо́ту пешко́м.** A habit takes the round-trip verb, on foot ходи́ть; and куда́? takes на + accusative."
+    },
+    {
+      "id": "ru-motion-he-set-off",
+      "type": "choice",
+      "prompt": "What does *Он пошёл домо́й* mean?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "пошёл is the past of пойти́, the perfective \"set off\".",
+        "Is he there yet? The sentence doesn't say."
+      ],
+      "options": [
+        { "id": "a", "label": "He set off for home.", "correct": true, "feedback": "Yes: пойти́ means to set off, to go away somewhere." },
+        { "id": "b", "label": "He walks home every day.", "correct": false, "feedback": "Not yet: that would be Он ка́ждый день хо́дит домо́й пешко́м." },
+        { "id": "c", "label": "He was at home.", "correct": false, "feedback": "Not yet: that would be Он был до́ма." },
+        { "id": "d", "label": "He was walking home.", "correct": false, "feedback": "Almost: that is the background of the journey, Он шёл домо́й. пошёл is the moment of setting off." }
+      ],
+      "solution": "**He set off for home** (he went off home). по- + the one-direction verb makes a perfective of setting off: пойти́, пое́хать, полете́ть. B1 has the whole family of prefixed verbs."
+    }
+  ]
+}

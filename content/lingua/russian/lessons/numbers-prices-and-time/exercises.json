@@ -1,0 +1,323 @@
+{
+  "lesson": "numbers-prices-and-time",
+  "exercises": [
+    {
+      "id": "ru-numbers-type-seven",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Write the number **7** in Russian words.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "One syllable, ending in a soft м.",
+        "с, е, м, and the soft sign."
+      ],
+      "answers": [
+        "семь",
+        "sem'"
+      ],
+      "feedback": [
+        { "match": "сем", "message": "Almost: the м is soft, so it needs the soft sign: семь." },
+        { "match": "sem", "message": "Almost: the м is soft, so it needs the soft sign: семь." },
+        { "match": "шесть", "message": "Not yet: шесть is 6. Seven is семь." },
+        { "match": "shest'", "message": "Not yet: шесть is 6. Seven is семь." }
+      ],
+      "solution": "**семь**, 7. Like 5, 6, 8, 9 and 10 (пять, шесть, во́семь, де́вять, де́сять), it ends in a soft sign."
+    },
+    {
+      "id": "ru-numbers-which-is-fifteen",
+      "type": "choice",
+      "prompt": "Which of these is **15**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "11 to 19 end in -дцать.",
+        "The tens from 50 to 80 are built with де́сять."
+      ],
+      "options": [
+        { "id": "a", "label": "пятна́дцать", "correct": true, "feedback": "Yes: пят- + на́дцать, \"five on ten\"." },
+        { "id": "b", "label": "пятьдеся́т", "correct": false, "feedback": "Not yet: пятьдеся́т is 50, \"five tens\"." },
+        { "id": "c", "label": "пятьсо́т", "correct": false, "feedback": "Not yet: пятьсо́т is 500." },
+        { "id": "d", "label": "пять", "correct": false, "feedback": "Not yet: пять is 5." }
+      ],
+      "solution": "**пятна́дцать**, 15. Compare пять (5), пятна́дцать (15), пятьдеся́т (50), пятьсо́т (500)."
+    },
+    {
+      "id": "ru-numbers-two-rubles",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Write in Russian words: **2 ₽** (two rubles).",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "After 2, 3 and 4 the noun takes its second form.",
+        "рубль, рубля́, рубле́й: 1, 2–4, 5+."
+      ],
+      "answers": [
+        "два рубля́",
+        "два рубля",
+        "dva rublyá",
+        "dva rublya"
+      ],
+      "feedback": [
+        { "match": "два рублей", "message": "Almost: рубле́й is the form for 5 and above. After 2, 3, 4, say два рубля́." },
+        { "match": "dva rubley", "message": "Almost: рубле́й is the form for 5 and above. After 2, 3, 4, say два рубля́." },
+        { "match": "два рубль", "message": "Almost: рубль is the form for 1. After 2, 3, 4, say два рубля́." },
+        { "match": "dva rubl'", "message": "Almost: рубль is the form for 1. After 2, 3, 4, say два рубля́." },
+        { "match": "две рубля", "message": "Almost: две is for feminine nouns. рубль is masculine: два рубля́." },
+        { "match": "dve rublya", "message": "Almost: две is for feminine nouns. рубль is masculine: два рубля́." }
+      ],
+      "solution": "**два рубля́.** The pattern is оди́н рубль, два (три, четы́ре) рубля́, пять рубле́й."
+    },
+    {
+      "id": "ru-numbers-five-rubles",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Write in Russian words: **5 ₽** (five rubles).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "5 and above take the third form.",
+        "рубль, рубля́, рубле́й."
+      ],
+      "answers": [
+        "пять рубле́й",
+        "пять рублей",
+        "pyat' rubléy",
+        "pyat' rubley"
+      ],
+      "feedback": [
+        { "match": "пять рубля", "message": "Almost: рубля́ is the form for 2, 3 and 4. From 5 on, say пять рубле́й." },
+        { "match": "pyat' rublya", "message": "Almost: рубля́ is the form for 2, 3 and 4. From 5 on, say пять рубле́й." },
+        { "match": "пять рубль", "message": "Almost: рубль is the form for 1. From 5 on, say пять рубле́й." },
+        { "match": "pyat' rubl'", "message": "Almost: рубль is the form for 1. From 5 on, say пять рубле́й." },
+        { "match": "пять рубли", "message": "Almost: рубли́ is the plural you would use without a number. After 5, the form is рубле́й." },
+        { "match": "pyat' rubli", "message": "Almost: рубли́ is the plural you would use without a number. After 5, the form is рубле́й." },
+        { "match": "пят рублей", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "pyat rubléy", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "pyat rubley", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." }
+      ],
+      "solution": "**пять рубле́й.** 5 to 20, the round numbers and 11 to 14 all take the third form: пять рубле́й, сто рубле́й, двена́дцать рубле́й."
+    },
+    {
+      "id": "ru-numbers-eleven-rubles",
+      "type": "choice",
+      "prompt": "A bun costs **11 ₽**. Which is right?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "оди́ннадцать is one word: it doesn't end in оди́н.",
+        "11 to 14 take the form for 5 and above."
+      ],
+      "options": [
+        { "id": "a", "label": "оди́ннадцать рубле́й", "correct": true, "feedback": "Yes: 11 to 14 take the 5+ form." },
+        { "id": "b", "label": "оди́ннадцать рубль", "correct": false, "feedback": "Almost: оди́ннадцать looks as if it ends in 1, but it is a single word and takes the 5+ form: рубле́й." },
+        { "id": "c", "label": "оди́ннадцать рубля́", "correct": false, "feedback": "Not yet: рубля́ is for numbers that end in 2, 3 or 4. 11 takes рубле́й." }
+      ],
+      "solution": "**оди́ннадцать рубле́й.** The trap of the pattern: 11, 12, 13 and 14 take the 5+ form, while 21, 22, 23 and 24 follow their last word (два́дцать оди́н рубль, два́дцать два рубля́)."
+    },
+    {
+      "id": "ru-numbers-twenty-one-years",
+      "type": "choice",
+      "prompt": "Fill the gap: Мне два́дцать оди́н ___. (I'm twenty-one.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The last word of the number decides the form.",
+        "21 ends in оди́н."
+      ],
+      "options": [
+        { "id": "a", "label": "год", "correct": true, "feedback": "Yes: 21 ends in оди́н, so the noun takes its first form: два́дцать оди́н год." },
+        { "id": "b", "label": "го́да", "correct": false, "feedback": "Not yet: го́да is for numbers ending in 2, 3, 4, as in два́дцать два го́да." },
+        { "id": "c", "label": "лет", "correct": false, "feedback": "Almost: лет is right for 20 (два́дцать лет), but 21 ends in оди́н: два́дцать оди́н год." }
+      ],
+      "solution": "**Мне два́дцать оди́н год.** The pattern: год, го́да, лет. 20 is два́дцать лет, 21 два́дцать оди́н год, 22 два́дцать два го́да."
+    },
+    {
+      "id": "ru-numbers-i-am-twenty",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Say in Russian: **I'm twenty (years old).**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Russian says *to me twenty years*.",
+        "Мне …, and after 20 the word for *years* is лет."
+      ],
+      "answers": [
+        "Мне два́дцать лет",
+        "Мне двадцать лет",
+        "Mne dvádtsat' let",
+        "Mne dvadtsat' let",
+        "Мне 20 лет",
+        "Mne 20 let"
+      ],
+      "feedback": [
+        { "match": "Я двадцать лет", "message": "Almost: Russian starts with мне, *to me*: Мне два́дцать лет." },
+        { "match": "Ya dvadtsat' let", "message": "Almost: Russian starts with мне, *to me*: Мне два́дцать лет." },
+        { "match": "Мне двадцать год", "message": "Almost: год is the form for 1. After 20, *years* is лет: Мне два́дцать лет." },
+        { "match": "Mne dvadtsat' god", "message": "Almost: год is the form for 1. After 20, *years* is лет: Мне два́дцать лет." },
+        { "match": "Мне двадцать года", "message": "Almost: го́да is for numbers ending in 2, 3, 4. After 20, it is лет." },
+        { "match": "Mne dvadtsat' goda", "message": "Almost: го́да is for numbers ending in 2, 3, 4. After 20, it is лет." },
+        { "match": "Мне двадцать годов", "message": "Almost: after 5 and above, *years* is a different word: лет." },
+        { "match": "Mne dvadtsat' godov", "message": "Almost: after 5 and above, *years* is a different word: лет." },
+        { "match": "Мне двадцат лет", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Mne dvádtsat let", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Mne dvadtsat let", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." }
+      ],
+      "solution": "**Мне два́дцать лет.** Literally *to me twenty years*. With 21: Мне два́дцать оди́н год; with 23: Мне два́дцать три го́да."
+    },
+    {
+      "id": "ru-numbers-how-much",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Pointing at a scarf in a shop, ask: **How much does this cost?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*How much* is ско́лько; *this* is э́то.",
+        "For one thing, *costs* is сто́ит."
+      ],
+      "answers": [
+        "Ско́лько э́то сто́ит",
+        "Сколько это стоит",
+        "Skól'ko éto stóit",
+        "Skol'ko eto stoit",
+        "Ско́лько сто́ит",
+        "Сколько стоит",
+        "Skól'ko stóit",
+        "Skol'ko stoit",
+        "Ско́лько сто́ит э́то",
+        "Сколько стоит это",
+        "Skól'ko stóit éto",
+        "Skol'ko stoit eto"
+      ],
+      "feedback": [
+        { "match": "Сколько это стоят", "message": "Almost: сто́ят is for several things. For one scarf: Ско́лько э́то сто́ит?" },
+        { "match": "Skol'ko eto stoyat", "message": "Almost: сто́ят is for several things. For one scarf: Ско́лько э́то сто́ит?" },
+        { "match": "Как много это стоит", "message": "Almost: *how much* is one word, ско́лько: Ско́лько э́то сто́ит?" },
+        { "match": "Kak mnogo eto stoit", "message": "Almost: *how much* is one word, ско́лько: Ско́лько э́то сто́ит?" },
+        { "match": "Сколко это стоит", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Сколко стоит", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Сколко стоит это", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Skólko éto stóit", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Skolko eto stoit", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Skólko stóit", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Skolko stoit", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Skólko stóit éto", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Skolko stoit eto", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." }
+      ],
+      "solution": "**Ско́лько э́то сто́ит?** For several things: Ско́лько сто́ят …? The answer is simply the price: Ты́сяча рубле́й."
+    },
+    {
+      "id": "ru-numbers-ask-the-time",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these ask **what time it is**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "There are two common ways.",
+        "One means *which hour?*, the other *how much of time?*"
+      ],
+      "options": [
+        { "id": "a", "label": "Кото́рый час?", "correct": true, "feedback": "Yes: literally *which hour?*" },
+        { "id": "b", "label": "Ско́лько вре́мени?", "correct": true, "feedback": "Yes: literally *how much of time?*, and just as common." },
+        { "id": "c", "label": "Ско́лько сто́ит?", "correct": false, "feedback": "Not yet: that asks *how much does it cost?*" },
+        { "id": "d", "label": "Како́й сего́дня день?", "correct": false, "feedback": "Not yet: that asks *what day is it today?*" }
+      ],
+      "solution": "**Кото́рый час?** and **Ско́лько вре́мени?** Both mean *what time is it?* The answer: Сейча́с три часа́, or simply Три пятна́дцать."
+    },
+    {
+      "id": "ru-numbers-three-oclock",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Someone asks Кото́рый час? Answer: **It's three o'clock.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "час follows the 1, 2–4, 5+ pattern: час, часа́, часо́в.",
+        "You may start with сейча́с (now)."
+      ],
+      "answers": [
+        "Три часа́",
+        "Три часа",
+        "Tri chasá",
+        "Tri chasa",
+        "Сейча́с три часа́",
+        "Сейчас три часа",
+        "Seychás tri chasá",
+        "Seychas tri chasa",
+        "3 часа́",
+        "3 часа",
+        "3 chasá",
+        "3 chasa",
+        "Сейча́с 3 часа́",
+        "Сейчас 3 часа",
+        "Seychás 3 chasá",
+        "Seychas 3 chasa"
+      ],
+      "feedback": [
+        { "match": "Три часов", "message": "Almost: часо́в is for 5 and above. After 3, it is часа́: Три часа́." },
+        { "match": "Tri chasov", "message": "Almost: часо́в is for 5 and above. After 3, it is часа́: Три часа́." },
+        { "match": "Три час", "message": "Almost: after 2, 3 and 4, час becomes часа́: Три часа́." },
+        { "match": "Tri chas", "message": "Almost: after 2, 3 and 4, час becomes часа́: Три часа́." }
+      ],
+      "solution": "**Три часа́.** (or **Сейча́с три часа́.**) Час, два часа́, пять часо́в; one o'clock is just час."
+    },
+    {
+      "id": "ru-numbers-after-tuesday",
+      "type": "choice",
+      "prompt": "Which day comes after вто́рник?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "вто́рник is Tuesday.",
+        "The Russian week starts on понеде́льник."
+      ],
+      "options": [
+        { "id": "a", "label": "среда́", "correct": true, "feedback": "Yes: среда́, Wednesday, the middle of the week." },
+        { "id": "b", "label": "понеде́льник", "correct": false, "feedback": "Not yet: понеде́льник (Monday) comes before вто́рник." },
+        { "id": "c", "label": "четве́рг", "correct": false, "feedback": "Almost: четве́рг (Thursday) comes after среда́." },
+        { "id": "d", "label": "суббо́та", "correct": false, "feedback": "Not yet: суббо́та is Saturday." }
+      ],
+      "solution": "**среда́**, Wednesday. The week: понеде́льник, вто́рник, среда́, четве́рг, пя́тница, суббо́та, воскресе́нье."
+    },
+    {
+      "id": "ru-numbers-on-wednesday",
+      "type": "choice",
+      "prompt": "How do you say **on Wednesday**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*On* a day is в.",
+        "Feminine days change -а to -у, and среда́ also moves its stress."
+      ],
+      "options": [
+        { "id": "a", "label": "в сре́ду", "correct": true, "feedback": "Yes: в, and среда́ becomes сре́ду, with the stress moved forward." },
+        { "id": "b", "label": "в среда́", "correct": false, "feedback": "Almost: after в, the feminine days change -а to -у: в сре́ду." },
+        { "id": "c", "label": "на сре́ду", "correct": false, "feedback": "Not yet: на сре́ду means *for* Wednesday, as in plans for it. *On* Wednesday is в сре́ду." },
+        { "id": "d", "label": "сре́ду", "correct": false, "feedback": "Almost: Russian needs в here: в сре́ду." }
+      ],
+      "solution": "**в сре́ду.** Likewise в пя́тницу, в суббо́ту; the others don't change: в понеде́льник, во вто́рник, в четве́рг, в воскресе́нье."
+    },
+    {
+      "id": "ru-numbers-phone-pairs",
+      "type": "text",
+      "lang": "en",
+      "prompt": "A friend tells you that her phone number ends in **со́рок пять, шестьдеся́т семь**. Type those last four digits.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The last four digits are said as two pairs.",
+        "со́рок is 40 and шестьдеся́т is 60."
+      ],
+      "answers": [
+        "4567",
+        "45-67",
+        "45 67"
+      ],
+      "solution": "**45-67.** со́рок пять is 45 and шестьдеся́т семь is 67. Russian phone numbers are read in groups, and the last four digits as two pairs."
+    }
+  ]
+}

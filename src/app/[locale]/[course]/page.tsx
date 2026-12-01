@@ -22,5 +22,10 @@ export default async function CoursePage({ params }: Params) {
   const locale = await i18n.resolveLocale(params);
   const c = courses.getCourse(course, "lingua");
   if (!c || c.course.locale !== locale) notFound();
-  return <CourseOverview c={c} locale={locale} site={courseSite} />;
+  // data-learn names the language taught, for the styles some scripts need (globals.css).
+  return (
+    <div data-learn={c.course.learn}>
+      <CourseOverview c={c} locale={locale} site={courseSite} />
+    </div>
+  );
 }

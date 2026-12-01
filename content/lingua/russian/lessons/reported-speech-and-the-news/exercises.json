@@ -1,0 +1,288 @@
+{
+  "lesson": "reported-speech-and-the-news",
+  "exercises": [
+    {
+      "id": "ru-repsp-zhivyot",
+      "type": "choice",
+      "prompt": "Marat said: «Я живу в Казани». Which report is right?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Russian keeps the tense of the original words.",
+        "The person changes: я becomes он."
+      ],
+      "options": [
+        { "id": "a", "label": "Марат сказал, что живёт в Казани.", "correct": true, "feedback": "Yes: he said *I live*, so the report keeps the present: живёт." },
+        { "id": "b", "label": "Марат сказал, что жил в Казани.", "correct": false, "feedback": "Not yet: жил would mean he *had lived* there before. Russian keeps the tense of his words: живёт." },
+        { "id": "c", "label": "Марат сказал, если живёт в Казани.", "correct": false, "feedback": "Not yet: a statement is reported with что. Если is the *if* of conditions." },
+        { "id": "d", "label": "Марат сказал, что я живу в Казани.", "correct": false, "feedback": "Almost: the tense is right, but the person must change, as in English: Marat lives there, so живёт." }
+      ],
+      "solution": "**Марат сказал, что живёт в Казани.** Russian reported speech keeps the tense of the original words; only the persons change (я → он). English moves back: he said he *lived* in Kazan."
+    },
+    {
+      "id": "ru-repsp-govoryat",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What does **Говорят, что …** mean in «Говорят, что зима будет тёплой»?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Говорят is the они-form with no subject.",
+        "No particular people are meant."
+      ],
+      "answers": [
+        "they say",
+        "they say that",
+        "people say",
+        "people say that",
+        "it is said that",
+        "it's said that",
+        "it is said",
+        "rumour has it",
+        "rumor has it"
+      ],
+      "solution": "**They say (that) …** The они-form with no subject is the everyday passive of speech: Говорят, что зима будет тёплой, *they say the winter will be mild*."
+    },
+    {
+      "id": "ru-repsp-pridu-li",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Report this question: «Ты придёшь?» — спросила Анна. (Start with Анна спросила …)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A yes/no question is reported with ли, never with если.",
+        "The word in question (приду) comes first, ли right after it, and the tense stays future."
+      ],
+      "answers": [
+        "Анна спросила, приду ли я",
+        "Анна спросила приду ли я",
+        "Анна спросила меня, приду ли я",
+        "Анна спросила меня приду ли я"
+      ],
+      "feedback": [
+        { "match": "Анна спросила, если я приду", "message": "Almost: Russian never uses если for *whether*. Use ли after the verb: приду ли я." },
+        { "match": "Анна спросила если я приду", "message": "Almost: Russian never uses если for *whether*. Use ли after the verb: приду ли я." },
+        { "match": "Анна спросила, я приду ли", "message": "Almost: the word in question goes first, with ли straight after it: приду ли я." },
+        { "match": "Анна спросила я приду ли", "message": "Almost: the word in question goes first, with ли straight after it: приду ли я." },
+        { "match": "Анна спросила, пришёл ли я", "message": "Almost: keep the tense of her question, which was future: приду ли я." },
+        { "match": "Анна спросила пришёл ли я", "message": "Almost: keep the tense of her question, which was future: приду ли я." },
+        { "match": "Анна спросила, пришел ли я", "message": "Almost: keep the tense of her question, which was future: приду ли я." },
+        { "match": "Анна спросила пришел ли я", "message": "Almost: keep the tense of her question, which was future: приду ли я." },
+        { "match": "Анна спросила, придёшь ли ты", "message": "Almost: the person changes, as in English. She asked about you, the speaker: приду ли я." },
+        { "match": "Анна спросила придёшь ли ты", "message": "Almost: the person changes, as in English. She asked about you, the speaker: приду ли я." },
+        { "match": "Анна спросила, придешь ли ты", "message": "Almost: the person changes, as in English. She asked about you, the speaker: приду ли я." },
+        { "match": "Анна спросила придешь ли ты", "message": "Almost: the person changes, as in English. She asked about you, the speaker: приду ли я." }
+      ],
+      "solution": "**Анна спросила, приду ли я.** A yes/no question is reported with ли, placed after the word in question, which moves to the front. The tense stays as in the original (придёшь → приду), and the person changes."
+    },
+    {
+      "id": "ru-repsp-po-slovam",
+      "type": "choice",
+      "prompt": "Complete: *По словам ___, библиотека откроется в мае.* (According to the director …)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Словам *of* someone: which case?",
+        "по словам + genitive."
+      ],
+      "options": [
+        { "id": "a", "label": "директора", "correct": true, "feedback": "Yes: по словам + genitive: the words of the director." },
+        { "id": "b", "label": "директор", "correct": false, "feedback": "Not yet: the director is the owner of the words, so the genitive: директора." },
+        { "id": "c", "label": "директору", "correct": false, "feedback": "Not yet: the dative would follow по, but here по goes with словам. The director takes the genitive: директора." },
+        { "id": "d", "label": "директором", "correct": false, "feedback": "Not yet: по словам takes the genitive: директора." }
+      ],
+      "solution": "**По словам директора, …** По словам + genitive gives the source of a statement, and it is set off by a comma. With a pronoun: по его словам."
+    },
+    {
+      "id": "ru-repsp-gde-zhivu",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Report this question: «Где ты живёшь?» — спросил Марат. (You are the one he asked. Start with Марат спросил …)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Keep the question word.",
+        "Keep the tense, and change the person: ты живёшь → я живу."
+      ],
+      "answers": [
+        "Марат спросил, где я живу",
+        "Марат спросил где я живу",
+        "Марат спросил меня, где я живу",
+        "Марат спросил меня где я живу"
+      ],
+      "feedback": [
+        { "match": "Марат спросил, где я жил", "message": "Almost: keep the tense of his question, the present: где я живу." },
+        { "match": "Марат спросил где я жил", "message": "Almost: keep the tense of his question, the present: где я живу." },
+        { "match": "Марат спросил, где ты живёшь", "message": "Almost: the person changes, as in English. He asked about you: где я живу." },
+        { "match": "Марат спросил где ты живёшь", "message": "Almost: the person changes, as in English. He asked about you: где я живу." },
+        { "match": "Марат спросил, где ты живешь", "message": "Almost: the person changes, as in English. He asked about you: где я живу." },
+        { "match": "Марат спросил где ты живешь", "message": "Almost: the person changes, as in English. He asked about you: где я живу." },
+        { "match": "Марат спросил, где живу ли я", "message": "Almost: ли is only for yes/no questions. With a question word, keep the word and drop ли: где я живу." },
+        { "match": "Марат спросил где живу ли я", "message": "Almost: ли is only for yes/no questions. With a question word, keep the word and drop ли: где я живу." }
+      ],
+      "solution": "**Марат спросил, где я живу.** A question with a question word keeps it, after a comma. The tense stays; the person changes."
+    },
+    {
+      "id": "ru-repsp-pridyot",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate: **She said she would come.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "What were her own words? «Я приду».",
+        "Keep that future; don't use бы."
+      ],
+      "answers": [
+        "Она сказала, что придёт",
+        "Она сказала что придёт",
+        "Она сказала, что придет",
+        "Она сказала что придет",
+        "Она сказала, что она придёт",
+        "Она сказала что она придёт",
+        "Она сказала, что она придет",
+        "Она сказала что она придет"
+      ],
+      "feedback": [
+        { "match": "Она сказала, что пришла бы", "message": "Almost: пришла бы is a condition, *she would come if …*. Her words were «Я приду», so keep the future: придёт." },
+        { "match": "Она сказала что пришла бы", "message": "Almost: пришла бы is a condition, *she would come if …*. Her words were «Я приду», so keep the future: придёт." },
+        { "match": "Она сказала, что приходит", "message": "Almost: приходит is present. Her words were the perfective future «Я приду», so: придёт." },
+        { "match": "Она сказала что приходит", "message": "Almost: приходит is present. Her words were the perfective future «Я приду», so: придёт." },
+        { "match": "Она сказала, что будет прийти", "message": "Not yet: будет goes only with an imperfective infinitive. Прийти is perfective, so its future is придёт." },
+        { "match": "Она сказала что будет прийти", "message": "Not yet: будет goes only with an imperfective infinitive. Прийти is perfective, so its future is придёт." }
+      ],
+      "solution": "**Она сказала, что придёт.** English *would* in reported speech is a future seen from the past. Russian simply keeps the future of her words, «Я приду»: что придёт."
+    },
+    {
+      "id": "ru-repsp-chtoby",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Report this request with **попросила** and **чтобы**: «Позвони мне!» — сказала мама. The speaker is a man.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "After чтобы with its own subject, the verb is in the past form.",
+        "мне becomes ей, because now it is the mother."
+      ],
+      "answers": [
+        "Мама попросила, чтобы я ей позвонил",
+        "Мама попросила чтобы я ей позвонил",
+        "Мама попросила, чтобы я позвонил ей",
+        "Мама попросила чтобы я позвонил ей"
+      ],
+      "feedback": [
+        { "match": "Мама попросила, чтобы я ей позвоню", "message": "Almost: after чтобы, the verb takes the past form, whatever the time: чтобы я ей позвонил." },
+        { "match": "Мама попросила чтобы я ей позвоню", "message": "Almost: after чтобы, the verb takes the past form, whatever the time: чтобы я ей позвонил." },
+        { "match": "Мама спросила, чтобы я ей позвонил", "message": "Almost: спросить asks a question. To ask someone to do something: попросила." },
+        { "match": "Мама спросила чтобы я ей позвонил", "message": "Almost: спросить asks a question. To ask someone to do something: попросила." },
+        { "match": "Мама попросила, чтобы я ей позвонила", "message": "Almost: the speaker is a man: позвонил." },
+        { "match": "Мама попросила чтобы я ей позвонила", "message": "Almost: the speaker is a man: позвонил." },
+        { "match": "Мама попросила, чтобы я мне позвонил", "message": "Almost: the mother is no longer *me*: чтобы я ей позвонил." },
+        { "match": "Мама попросила чтобы я мне позвонил", "message": "Almost: the mother is no longer *me*: чтобы я ей позвонил." }
+      ],
+      "solution": "**Мама попросила, чтобы я ей позвонил.** A request is reported with чтобы + the past form, or with an infinitive: Мама попросила меня позвонить ей."
+    },
+    {
+      "id": "ru-repsp-poobeshchal",
+      "type": "choice",
+      "prompt": "«Я обязательно приду», — сказал Тимур. Which report fits his words best?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Обязательно makes it a commitment.",
+        "Which verb means *to promise*?"
+      ],
+      "options": [
+        { "id": "a", "label": "Тимур пообещал, что придёт.", "correct": true, "feedback": "Yes: «Я обязательно приду» is a promise, so пообещал, and the future stays." },
+        { "id": "b", "label": "Тимур попросил, что придёт.", "correct": false, "feedback": "Not yet: попросить is to ask for something, and takes чтобы or an infinitive. Тимур made a promise: пообещал." },
+        { "id": "c", "label": "Тимур спросил, что придёт.", "correct": false, "feedback": "Not yet: спросить is to ask a question, and Timur asked nothing. He promised: пообещал." }
+      ],
+      "solution": "**Тимур пообещал, что придёт.** The news reports words with exact verbs: сообщить, заявить, отметить, подчеркнуть, пообещать. Each keeps the tense of the original words."
+    },
+    {
+      "id": "ru-repsp-po-ego-slovam",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate: **according to him**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "по словам + the owner of the words.",
+        "With a pronoun, the possessive comes first."
+      ],
+      "answers": [
+        "по его словам"
+      ],
+      "feedback": [
+        { "match": "по словам его", "message": "Almost: with a pronoun, the possessive goes before словам: по его словам." },
+        { "match": "по его слову", "message": "Almost: the phrase uses the plural, словам: по его словам." },
+        { "match": "по словам него", "message": "Almost: use the possessive его, before словам: по его словам." }
+      ],
+      "solution": "**по его словам.** With a noun, по словам comes first (по словам директора); with a pronoun, the possessive goes first: по его словам, по её словам, по их словам."
+    },
+    {
+      "id": "ru-repsp-retell",
+      "type": "choice",
+      "prompt": "A sign says «В связи с проведением ремонтных работ библиотека закрыта». How would you say it to a friend?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Проведение ремонтных работ is *the carrying out of repair works*.",
+        "In speech, turn the nouns back into a verb."
+      ],
+      "options": [
+        { "id": "a", "label": "Библиотека закрыта, потому что там идёт ремонт.", "correct": true, "feedback": "Yes: the chain of nouns becomes a simple clause with a verb." },
+        { "id": "b", "label": "Библиотека закрыта, потому что там нет работы.", "correct": false, "feedback": "Not yet: работы here are works, the repair works themselves. The library is closed for repairs." },
+        { "id": "c", "label": "Библиотека откроется после ремонта.", "correct": false, "feedback": "Almost: that is likely true, but the sign says why it is closed now: потому что там идёт ремонт." },
+        { "id": "d", "label": "Библиотеку закрыли, чтобы провести праздник.", "correct": false, "feedback": "Not yet: провести is in the sign (проведение), but here it means carrying out the repair works, not holding a celebration." }
+      ],
+      "solution": "**Библиотека закрыта, потому что там идёт ремонт.** News and notices pack actions into nouns (проведение работ); speech unpacks them into verbs."
+    },
+    {
+      "id": "ru-repsp-mozhno-li",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Report this question: «Можно открыть окно?» — спросил он. (Start with Он спросил …)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A yes/no question: ли.",
+        "Ли goes straight after the word in question, here можно."
+      ],
+      "answers": [
+        "Он спросил, можно ли открыть окно",
+        "Он спросил можно ли открыть окно"
+      ],
+      "feedback": [
+        { "match": "Он спросил, если можно открыть окно", "message": "Almost: *whether* is ли, never если: можно ли открыть окно." },
+        { "match": "Он спросил если можно открыть окно", "message": "Almost: *whether* is ли, never если: можно ли открыть окно." },
+        { "match": "Он спросил, ли можно открыть окно", "message": "Almost: ли never comes first. It follows the word in question: можно ли." },
+        { "match": "Он спросил ли можно открыть окно", "message": "Almost: ли never comes first. It follows the word in question: можно ли." },
+        { "match": "Он спросил, можно открыть окно", "message": "Almost: without ли, the question disappears. Add it after можно: можно ли открыть окно." },
+        { "match": "Он спросил можно открыть окно", "message": "Almost: without ли, the question disappears. Add it after можно: можно ли открыть окно." },
+        { "match": "Он спросил, можно ли открыт окно", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Он спросил можно ли открыт окно", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**Он спросил, можно ли открыть окно.** The word the question is about (можно) comes first in the clause, and ли follows it."
+    },
+    {
+      "id": "ru-repsp-genitive-chain",
+      "type": "choice",
+      "prompt": "Which is **the opening of the new building of the city library**, in news style?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Each noun hangs on the one before it in the genitive.",
+        "The adjectives agree with their nouns: нового здания, городской библиотеки."
+      ],
+      "options": [
+        { "id": "a", "label": "открытие нового здания городской библиотеки", "correct": true, "feedback": "Yes: здания is the genitive of здание, belonging to открытие; библиотеки the genitive of библиотека, belonging to здания." },
+        { "id": "b", "label": "открытие новое здание городская библиотека", "correct": false, "feedback": "Not yet: Russian joins these nouns with the genitive, not by putting them side by side: нового здания городской библиотеки." },
+        { "id": "c", "label": "открытие новому зданию городской библиотеки", "correct": false, "feedback": "Almost: the building is what is opened, so it is genitive, not dative: нового здания." },
+        { "id": "d", "label": "открытие нового здания городскую библиотеку", "correct": false, "feedback": "Almost: the library is the owner of the building, so genitive, not accusative: городской библиотеки." }
+      ],
+      "solution": "**открытие нового здания городской библиотеки.** In a genitive chain, each noun takes the next one in the genitive: открытие (чего?) здания (чего?) библиотеки. Read it from the left."
+    }
+  ]
+}

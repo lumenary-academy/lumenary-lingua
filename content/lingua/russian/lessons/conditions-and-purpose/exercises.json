@@ -1,0 +1,311 @@
+{
+  "lesson": "conditions-and-purpose",
+  "exercises": [
+    {
+      "id": "ru-esli-if-it-rains",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **быть** in the right form: *Е́сли за́втра ___ дождь, мы оста́немся до́ма.* (If it rains tomorrow, we'll stay at home.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "English uses a present after *if*; Russian uses the tense the meaning needs.",
+        "Tomorrow is the future: the future of быть, for он."
+      ],
+      "answers": [
+        "бу́дет",
+        "будет"
+      ],
+      "feedback": [
+        { "match": "есть", "message": "Not yet: за́втра points to the future, and Russian uses the future after е́сли: бу́дет." },
+        { "match": "был", "message": "Not yet: был is past. For tomorrow: бу́дет." },
+        { "match": "будут", "message": "Almost: дождь is singular: бу́дет." }
+      ],
+      "solution": "**бу́дет.** *Е́сли за́втра бу́дет дождь, мы оста́немся до́ма.* In a real condition about the future, both halves are in the future, though English uses a present after *if*."
+    },
+    {
+      "id": "ru-esli-if-you-come-at-seven",
+      "type": "choice",
+      "prompt": "How do you say **If you come at seven, we'll make it in time for the film**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This could well happen: a real condition.",
+        "Coming once, with a result: the perfective future."
+      ],
+      "options": [
+        { "id": "a", "label": "Е́сли ты придёшь в семь, мы успе́ем на фильм.", "correct": true, "feedback": "Yes: a real condition about the future, with the perfective future in both halves." },
+        { "id": "b", "label": "Е́сли ты прихо́дишь в семь, мы успе́ем на фильм.", "correct": false, "feedback": "Not yet: the present copies English. For one future event, Russian uses the future: придёшь." },
+        { "id": "c", "label": "Е́сли бы ты пришёл в семь, мы бы успе́ли на фильм.", "correct": false, "feedback": "Not quite: with бы, the condition becomes unreal: \"if you came / had come at seven\"." },
+        { "id": "d", "label": "Е́сли ты придёшь в семь, мы успева́ем на фильм.", "correct": false, "feedback": "Almost: the main clause is about the future too: мы успе́ем." }
+      ],
+      "solution": "**Е́сли ты придёшь в семь, мы успе́ем на фильм.** Real conditions about the future take the future in both halves; the aspect follows the meaning, here one event with a result."
+    },
+    {
+      "id": "ru-esli-if-i-had-time",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **быть** in the right form: *Е́сли бы у меня́ ___ вре́мя, я бы пое́хал в Каза́нь.* (If I had time, I'd go to Kazan.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "е́сли бы takes the past tense.",
+        "The subject is вре́мя, which is neuter."
+      ],
+      "answers": [
+        "бы́ло",
+        "было"
+      ],
+      "feedback": [
+        { "match": "был", "message": "Almost: the past agrees with its subject, and the subject here is вре́мя, which is neuter: бы́ло." },
+        { "match": "будет", "message": "Not yet: бы always takes the past form, even about the present or the future: бы́ло." },
+        { "match": "есть", "message": "Not yet: after е́сли бы, the past form: бы́ло." }
+      ],
+      "solution": "**бы́ло.** *Е́сли бы у меня́ бы́ло вре́мя, я бы пое́хал в Каза́нь.* Unreal conditions take бы + the past, which agrees with its subject: вре́мя is neuter (it ends in -мя), so бы́ло."
+    },
+    {
+      "id": "ru-esli-if-i-had-known",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian (a woman is speaking): **If I had known, I would have come.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Unreal, and too late: е́сли бы + past, then бы + past.",
+        "A woman: зна́ла, пришла́."
+      ],
+      "answers": [
+        "Е́сли бы я зна́ла, я бы пришла́",
+        "Если бы я знала, я бы пришла",
+        "Если бы я знала я бы пришла",
+        "Е́сли бы я зна́ла, я пришла́ бы",
+        "Если бы я знала, я пришла бы",
+        "Если бы я знала я пришла бы",
+        "Е́сли бы я зна́ла, то я бы пришла́",
+        "Если бы я знала, то я бы пришла",
+        "Если бы я знала то я бы пришла",
+        "Е́сли бы я зна́ла, я бы прие́хала",
+        "Если бы я знала, я бы приехала",
+        "Если бы я знала я бы приехала",
+        "Я бы пришла́, е́сли бы я зна́ла",
+        "Я бы пришла, если бы я знала",
+        "Я бы пришла если бы я знала",
+        "Я бы пришла́, е́сли бы зна́ла",
+        "Я бы пришла, если бы знала",
+        "Я бы пришла если бы знала",
+        "Е́сли бы я зна́ла, пришла́ бы",
+        "Если бы я знала, пришла бы",
+        "Если бы я знала пришла бы"
+      ],
+      "feedback": [
+        { "match": "Если бы я знала, я пришла", "message": "Almost: the second half needs бы too: я бы пришла́." },
+        { "match": "Если бы я знала я пришла", "message": "Almost: the second half needs бы too: я бы пришла́." },
+        { "match": "Если я знала, я бы пришла", "message": "Almost: the е́сли half needs бы straight after е́сли: Е́сли бы я зна́ла." },
+        { "match": "Если я знала я бы пришла", "message": "Almost: the е́сли half needs бы straight after е́сли: Е́сли бы я зна́ла." },
+        { "match": "Если бы я знал, я бы пришёл", "message": "Almost: that is right for a man. A woman says: Е́сли бы я зна́ла, я бы пришла́." },
+        { "match": "Если бы я знал я бы пришёл", "message": "Almost: that is right for a man. A woman says: Е́сли бы я зна́ла, я бы пришла́." },
+        { "match": "Если бы я знал, я бы пришел", "message": "Almost: that is right for a man. A woman says: Е́сли бы я зна́ла, я бы пришла́." },
+        { "match": "Если бы я знал я бы пришел", "message": "Almost: that is right for a man. A woman says: Е́сли бы я зна́ла, я бы пришла́." },
+        { "match": "Если бы я знала, я бы буду прийти", "message": "Not yet: бы always takes the past form: я бы пришла́." },
+        { "match": "Если бы я знала я бы буду прийти", "message": "Not yet: бы always takes the past form: я бы пришла́." }
+      ],
+      "solution": "**Е́сли бы я зна́ла, я бы пришла́.** The same words also mean \"If I knew, I would come\": Russian uses бы + past for both, and the context decides. The past agrees with the speaker: a woman says зна́ла, пришла́."
+    },
+    {
+      "id": "ru-esli-would-like-coffee",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "In a café: which of these mean **I'd like a coffee**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "бы + the past tense softens a wish.",
+        "бы can go before or after the verb."
+      ],
+      "options": [
+        { "id": "a", "label": "Я бы хоте́л ко́фе.", "correct": true, "feedback": "Yes: бы + past, a polite wish." },
+        { "id": "b", "label": "Я хоте́л бы ко́фе.", "correct": true, "feedback": "Yes: бы can also follow the verb." },
+        { "id": "c", "label": "Я бы хочу́ ко́фе.", "correct": false, "feedback": "Not this one: бы never goes with the present. Use the past: Я бы хоте́л." },
+        { "id": "d", "label": "Я бу́ду хоте́ть ко́фе.", "correct": false, "feedback": "Not this one: that is a plain future, \"I will want\". A polite wish takes бы: Я бы хоте́л ко́фе." }
+      ],
+      "solution": "**Я бы хоте́л ко́фе** and **Я хоте́л бы ко́фе.** Бы + past makes a wish softer and politer; a woman says хоте́ла. Simply Да́йте, пожа́луйста, ко́фе is polite too."
+    },
+    {
+      "id": "ru-esli-learn-to-read-chekhov",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Fill the gap: *Я учу́ ру́сский, ___ чита́ть Че́хова.* (I'm learning Russian in order to read Chekhov.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"In order to\", with the same subject in both parts.",
+        "что + бы, written as one word."
+      ],
+      "answers": [
+        "что́бы",
+        "чтобы"
+      ],
+      "feedback": [
+        { "match": "что бы", "message": "Almost: for \"in order to\", write it as one word: что́бы." },
+        { "match": "для", "message": "Almost: для alone needs a noun. Before an infinitive: что́бы (or, formally, для того́, что́бы)." },
+        { "match": "если", "message": "Not yet: е́сли means if. For purpose: что́бы." }
+      ],
+      "solution": "**что́бы.** *Я учу́ ру́сский, что́бы чита́ть Че́хова.* With the same subject in both parts, что́бы takes the infinitive."
+    },
+    {
+      "id": "ru-esli-want-you-to-come",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian, to a friend who is a man: **I want you to come.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Two different subjects: I want, you come.",
+        "хоте́ть, что́бы + the past tense, which keeps no past meaning here."
+      ],
+      "answers": [
+        "Я хочу́, что́бы ты пришёл",
+        "Я хочу, чтобы ты пришёл",
+        "Я хочу чтобы ты пришёл",
+        "Я хочу, чтобы ты пришел",
+        "Я хочу чтобы ты пришел",
+        "Хочу́, что́бы ты пришёл",
+        "Хочу, чтобы ты пришёл",
+        "Хочу чтобы ты пришёл",
+        "Хочу, чтобы ты пришел",
+        "Хочу чтобы ты пришел"
+      ],
+      "feedback": [
+        { "match": "Я хочу, что ты придёшь", "message": "Almost: to want something of someone else, use что́бы + the past: Я хочу́, что́бы ты пришёл." },
+        { "match": "Я хочу что ты придёшь", "message": "Almost: to want something of someone else, use что́бы + the past: Я хочу́, что́бы ты пришёл." },
+        { "match": "Я хочу, что ты придешь", "message": "Almost: to want something of someone else, use что́бы + the past: Я хочу́, что́бы ты пришёл." },
+        { "match": "Я хочу что ты придешь", "message": "Almost: to want something of someone else, use что́бы + the past: Я хочу́, что́бы ты пришёл." },
+        { "match": "Я хочу ты прийти", "message": "Not yet: Russian can't say \"want you to come\" with an infinitive. Use что́бы + past: Я хочу́, что́бы ты пришёл." },
+        { "match": "Я хочу, чтобы ты придёшь", "message": "Almost: after что́бы, the past form: пришёл." },
+        { "match": "Я хочу чтобы ты придёшь", "message": "Almost: after что́бы, the past form: пришёл." },
+        { "match": "Я хочу, чтобы ты придешь", "message": "Almost: after что́бы, the past form: пришёл." },
+        { "match": "Я хочу чтобы ты придешь", "message": "Almost: after что́бы, the past form: пришёл." },
+        { "match": "Я хочу, чтобы ты пришла", "message": "Almost: that is right for a woman friend. Your friend is a man: пришёл." },
+        { "match": "Я хочу чтобы ты пришла", "message": "Almost: that is right for a woman friend. Your friend is a man: пришёл." }
+      ],
+      "solution": "**Я хочу́, что́бы ты пришёл.** When the person who wants and the person who acts are different, что́бы + past tense. With one subject, the infinitive: Я хочу́ прийти́."
+    },
+    {
+      "id": "ru-esli-mum-asked-me-to-call",
+      "type": "choice",
+      "prompt": "How do you say **Mum asked me to call** (the speaker is a man)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Asking someone to do something: проси́ть, что́бы …",
+        "After что́бы, the past form."
+      ],
+      "options": [
+        { "id": "a", "label": "Ма́ма проси́ла, что́бы я позвони́л.", "correct": true, "feedback": "Yes: a request passed on, with что́бы + past." },
+        { "id": "b", "label": "Ма́ма проси́ла, что я позвони́л.", "correct": false, "feedback": "Not yet: with что, this would report a fact, that I had called. A request needs что́бы." },
+        { "id": "c", "label": "Ма́ма проси́ла, что́бы я позвоню́.", "correct": false, "feedback": "Almost: after что́бы, the past form: позвони́л." },
+        { "id": "d", "label": "Ма́ма проси́ла, е́сли я позвони́л.", "correct": false, "feedback": "Not yet: е́сли is \"if\" in a condition. A request: что́бы." }
+      ],
+      "solution": "**Ма́ма проси́ла, что́бы я позвони́л.** Requests and instructions passed on take что́бы + past: Он сказа́л, что́бы мы подожда́ли (he told us to wait). With что, the same verb reports a fact."
+    },
+    {
+      "id": "ru-esli-whether-he-will-come",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **I don't know if he'll come.** (if = whether)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This *if* means whether, so Russian doesn't use е́сли.",
+        "The word in question first, then ли: придёт ли он."
+      ],
+      "answers": [
+        "Я не зна́ю, придёт ли он",
+        "Я не знаю, придёт ли он",
+        "Я не знаю придёт ли он",
+        "Я не знаю, придет ли он",
+        "Я не знаю придет ли он",
+        "Не зна́ю, придёт ли он",
+        "Не знаю, придёт ли он",
+        "Не знаю придёт ли он",
+        "Не знаю, придет ли он",
+        "Не знаю придет ли он"
+      ],
+      "feedback": [
+        { "match": "Я не знаю, если он придёт", "message": "Almost: this is the classic trap. Е́сли is only for conditions. For whether: Я не зна́ю, придёт ли он." },
+        { "match": "Я не знаю если он придёт", "message": "Almost: this is the classic trap. Е́сли is only for conditions. For whether: Я не зна́ю, придёт ли он." },
+        { "match": "Я не знаю, если он придет", "message": "Almost: this is the classic trap. Е́сли is only for conditions. For whether: Я не зна́ю, придёт ли он." },
+        { "match": "Я не знаю если он придет", "message": "Almost: this is the classic trap. Е́сли is only for conditions. For whether: Я не зна́ю, придёт ли он." },
+        { "match": "Я не знаю, ли он придёт", "message": "Almost: ли follows the word in question, so the verb comes first: придёт ли он." },
+        { "match": "Я не знаю ли он придёт", "message": "Almost: ли follows the word in question, so the verb comes first: придёт ли он." },
+        { "match": "Я не знаю, ли он придет", "message": "Almost: ли follows the word in question, so the verb comes first: придёт ли он." },
+        { "match": "Я не знаю ли он придет", "message": "Almost: ли follows the word in question, so the verb comes first: придёт ли он." },
+        { "match": "Я не знаю, он придёт ли", "message": "Almost: put the verb first, straight before ли: придёт ли он." },
+        { "match": "Я не знаю он придёт ли", "message": "Almost: put the verb first, straight before ли: придёт ли он." },
+        { "match": "Я не знаю, он придет ли", "message": "Almost: put the verb first, straight before ли: придёт ли он." },
+        { "match": "Я не знаю он придет ли", "message": "Almost: put the verb first, straight before ли: придёт ли он." },
+        { "match": "Я не знаю, приходит ли он", "message": "Almost: he'll come is one future event: придёт ли он." },
+        { "match": "Я не знаю приходит ли он", "message": "Almost: he'll come is one future event: придёт ли он." }
+      ],
+      "solution": "**Я не зна́ю, придёт ли он.** For \"whether\", Russian puts the word in question at the start of the clause and ли straight after it. Е́сли is never used this way."
+    },
+    {
+      "id": "ru-esli-in-my-opinion",
+      "type": "choice",
+      "prompt": "Which phrase means **in my opinion**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It comes from мой, with по- and a hyphen.",
+        "Its partner for someone you say ты to is по-тво́ему."
+      ],
+      "options": [
+        { "id": "a", "label": "по-мо́ему", "correct": true, "feedback": "Yes: по-мо́ему, in my opinion. To someone you say ты to: по-тво́ему?" },
+        { "id": "b", "label": "к сожале́нию", "correct": false, "feedback": "Not yet: к сожале́нию means unfortunately." },
+        { "id": "c", "label": "к сча́стью", "correct": false, "feedback": "Not yet: к сча́стью means fortunately." },
+        { "id": "d", "label": "жаль", "correct": false, "feedback": "Not yet: жаль means it's a pity." }
+      ],
+      "solution": "**по-мо́ему.** Other ways to give an opinion: мне ка́жется, что … (it seems to me), я ду́маю, что …, я счита́ю, что … (I believe)."
+    },
+    {
+      "id": "ru-esli-glad-woman",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "A woman says: *Я о́чень ___, что вы пришли́.* (I'm very glad you came.) Fill the gap.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Glad\" has only a short form: рад.",
+        "It agrees with the speaker, a woman."
+      ],
+      "answers": [
+        "ра́да",
+        "рада"
+      ],
+      "feedback": [
+        { "match": "рад", "message": "Almost: рад is a man's form. A woman says ра́да." },
+        { "match": "радая", "message": "Almost: рад has only short forms: ра́да." },
+        { "match": "рады", "message": "Almost: ра́ды is for мы or вы. A woman speaking of herself: ра́да." }
+      ],
+      "solution": "**ра́да.** *Я о́чень ра́да, что вы пришли́.* Рад exists only as a short form: рад, ра́да, ра́ды, agreeing with the subject."
+    },
+    {
+      "id": "ru-esli-if-not-for-the-rain",
+      "type": "choice",
+      "prompt": "What does **Е́сли бы не дождь, мы бы пошли́ гуля́ть** mean?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "е́сли бы не + a noun: if it weren't for …",
+        "бы in both halves: an unreal condition."
+      ],
+      "options": [
+        { "id": "a", "label": "If it weren't for the rain, we would go (or would have gone) for a walk.", "correct": true, "feedback": "Yes: е́сли бы не + nominative, and an unreal condition, true now or then." },
+        { "id": "b", "label": "If it rains, we won't go for a walk.", "correct": false, "feedback": "Not yet: a real condition about the future would be Е́сли бу́дет дождь, мы не пойдём гуля́ть." },
+        { "id": "c", "label": "Although it rained, we went for a walk.", "correct": false, "feedback": "Not yet: бы in both halves means it didn't happen: the rain stopped the walk." },
+        { "id": "d", "label": "We'd like to go for a walk in the rain.", "correct": false, "feedback": "Not yet: не дождь means \"not the rain\", the thing that stops the walk." }
+      ],
+      "solution": "**If it weren't for the rain, we would go (or would have gone) for a walk.** Е́сли бы не + nominative names what stands in the way. Like every бы clause, it can be about now or about the past."
+    }
+  ]
+}

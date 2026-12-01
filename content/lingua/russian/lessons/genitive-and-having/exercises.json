@@ -1,0 +1,296 @@
+{
+  "lesson": "genitive-and-having",
+  "exercises": [
+    {
+      "id": "ru-gen-i-have-a-dog",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **I have a dog.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Say \"by me there is a dog\": у + меня́ + есть.",
+        "The dog is the subject, so it stays in the nominative: соба́ка."
+      ],
+      "answers": [
+        "У меня́ есть соба́ка",
+        "У меня есть собака",
+        "У меня́ соба́ка",
+        "У меня собака"
+      ],
+      "feedback": [
+        { "match": "Я име́ю соба́ку", "message": "Almost: име́ть exists, but nobody uses it for pets or family. Say У меня́ есть соба́ка." },
+        { "match": "Я имею собаку", "message": "Almost: име́ть exists, but nobody uses it for pets or family. Say У меня́ есть соба́ка." },
+        { "match": "У меня́ есть соба́ку", "message": "Almost: the dog is the subject of есть, so it stays in the nominative: соба́ка." },
+        { "match": "У меня есть собаку", "message": "Almost: the dog is the subject of есть, so it stays in the nominative: соба́ка." },
+        { "match": "У я есть соба́ка", "message": "Almost: after у, я becomes меня́: У меня́ есть соба́ка." },
+        { "match": "У я есть собака", "message": "Almost: after у, я becomes меня́: У меня́ есть соба́ка." },
+        { "match": "У меня ест собака", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**У меня́ есть соба́ка.** The owner goes after у in the genitive (меня́), and the thing you have is the subject. Without есть, У меня́ соба́ка is also heard, when you mention it in passing."
+    },
+    {
+      "id": "ru-gen-no-sister",
+      "type": "choice",
+      "prompt": "*У меня́ нет ___.* (I don't have a sister.) The dictionary form is **сестра́**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "After нет, the missing person goes into the genitive.",
+        "Nouns in -а take -ы in the genitive."
+      ],
+      "options": [
+        { "id": "a", "label": "сестра́", "correct": false, "feedback": "Not yet: after нет, the noun can't stay in the dictionary form. It goes into the genitive." },
+        { "id": "b", "label": "сестру́", "correct": false, "feedback": "Not yet: that is the accusative, for an object. After нет, use the genitive: сестры́." },
+        { "id": "c", "label": "сестры́", "correct": true, "feedback": "Yes: нет + the genitive, and -а becomes -ы." },
+        { "id": "d", "label": "сёстры", "correct": false, "feedback": "Almost: that is the plural, \"sisters\". The genitive singular is сестры́, with е and the stress on the end." }
+      ],
+      "solution": "**У меня́ нет сестры́.** нет takes the genitive, and a noun in -а takes -ы. Watch the stress: сестры́ (of a sister) and сёстры (sisters) are different words."
+    },
+    {
+      "id": "ru-gen-no-bread",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Put **хлеб** in the genitive: *У нас нет ___.* (We've got no bread.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "хлеб is masculine.",
+        "Masculine nouns add -а in the genitive."
+      ],
+      "answers": [
+        "хле́ба",
+        "хлеба"
+      ],
+      "feedback": [
+        { "match": "хлеб", "message": "Almost: after нет, the noun goes into the genitive. For a masculine noun, add -а: хле́ба." },
+        { "match": "хле́бы", "message": "Not yet: -ы is for nouns in -а. A masculine noun adds -а: хле́ба." },
+        { "match": "хлебы", "message": "Not yet: -ы is for nouns in -а. A masculine noun adds -а: хле́ба." }
+      ],
+      "solution": "**хле́ба**: *У нас нет хле́ба.* Masculine and neuter nouns take -а in the genitive (soft -я)."
+    },
+    {
+      "id": "ru-gen-no-brother",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **I don't have a brother.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Start like \"I have\", У меня́ …, and replace есть with нет.",
+        "After нет, брат goes into the genitive."
+      ],
+      "answers": [
+        "У меня́ нет бра́та",
+        "У меня нет брата"
+      ],
+      "feedback": [
+        { "match": "У меня́ нет брат", "message": "Almost: after нет, the missing person is in the genitive: бра́та." },
+        { "match": "У меня нет брат", "message": "Almost: after нет, the missing person is in the genitive: бра́та." },
+        { "match": "У меня́ не есть брат", "message": "Almost: Russian uses нет instead of не есть, and the genitive after it: У меня́ нет бра́та." },
+        { "match": "У меня не есть брат", "message": "Almost: Russian uses нет instead of не есть, and the genitive after it: У меня́ нет бра́та." },
+        { "match": "У меня́ нет есть бра́та", "message": "Almost: нет replaces есть, so leave есть out: У меня́ нет бра́та." },
+        { "match": "У меня нет есть брата", "message": "Almost: нет replaces есть, so leave есть out: У меня́ нет бра́та." },
+        { "match": "Я не име́ю бра́та", "message": "Almost: for family, Russians say У меня́ нет бра́та." },
+        { "match": "Я не имею брата", "message": "Almost: for family, Russians say У меня́ нет бра́та." }
+      ],
+      "solution": "**У меня́ нет бра́та.** нет takes the place of есть, and the person or thing you don't have goes into the genitive."
+    },
+    {
+      "id": "ru-gen-he-has-a-car",
+      "type": "choice",
+      "prompt": "Complete: *___ есть маши́на.* (He has a car.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You need у and the genitive of он.",
+        "After a preposition, его́ takes an н-."
+      ],
+      "options": [
+        { "id": "a", "label": "У него́", "correct": true, "feedback": "Yes: у + него́, with the н- that pronouns take after a preposition." },
+        { "id": "b", "label": "У его́", "correct": false, "feedback": "Almost: after a preposition, его́ (him) becomes него́: У него́ есть маши́на." },
+        { "id": "c", "label": "У он", "correct": false, "feedback": "Not yet: у needs the genitive. он becomes него́ after it." },
+        { "id": "d", "label": "Его́", "correct": false, "feedback": "Not yet: \"he has\" needs у: У него́ есть маши́на. Его́ маши́на would mean \"his car\"." }
+      ],
+      "solution": "**У него́ есть маши́на.** After у and the other prepositions, его́, её and их become него́, неё and них. The possessive его́ (his) never changes: у его́ бра́та, at his brother's."
+    },
+    {
+      "id": "ru-gen-sisters-car",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **my sister's car** (just the phrase)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Say \"the car of my sister\": the owner comes after the thing.",
+        "сестра́ goes into the genitive; моя́ goes with it: мое́й."
+      ],
+      "answers": [
+        "маши́на мое́й сестры́",
+        "машина моей сестры",
+        "маши́на сестры́",
+        "машина сестры"
+      ],
+      "feedback": [
+        { "match": "сестры́ маши́на", "message": "Almost: the owner follows the thing in Russian: маши́на сестры́." },
+        { "match": "сестры машина", "message": "Almost: the owner follows the thing in Russian: маши́на сестры́." },
+        { "match": "маши́на моя́ сестра́", "message": "Almost: the owner goes into the genitive: маши́на мое́й сестры́." },
+        { "match": "машина моя сестра", "message": "Almost: the owner goes into the genitive: маши́на мое́й сестры́." },
+        { "match": "маши́на моя́ сестры́", "message": "Almost: моя́ must be genitive too, like сестры́: маши́на мое́й сестры́." },
+        { "match": "машина моя сестры", "message": "Almost: моя́ must be genitive too, like сестры́: маши́на мое́й сестры́." },
+        { "match": "маши́на мое́й сестра́", "message": "Almost: сестра́ goes into the genitive too: маши́на мое́й сестры́." },
+        { "match": "машина моей сестра", "message": "Almost: сестра́ goes into the genitive too: маши́на мое́й сестры́." }
+      ],
+      "solution": "**маши́на мое́й сестры́** (or simply маши́на сестры́, as Russian often leaves out \"my\"). The owner follows the thing, in the genitive, and a feminine possessive takes -ей: мое́й."
+    },
+    {
+      "id": "ru-gen-five-minutes",
+      "type": "choice",
+      "prompt": "Which is right for **five minutes**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "After 5–20 comes the genitive plural.",
+        "Most nouns in -а have no ending at all in the genitive plural."
+      ],
+      "options": [
+        { "id": "a", "label": "пять мину́т", "correct": true, "feedback": "Yes: after пять, the genitive plural, which for мину́та has no ending." },
+        { "id": "b", "label": "пять мину́ты", "correct": false, "feedback": "Almost: мину́ты is the genitive singular, for 2, 3 and 4. After 5, use мину́т." },
+        { "id": "c", "label": "пять мину́та", "correct": false, "feedback": "Not yet: the dictionary form goes only after 1 (одна́ мину́та)." },
+        { "id": "d", "label": "пять мину́тов", "correct": false, "feedback": "Almost: -ов is for most masculine nouns. Nouns in -а usually have no ending: мину́т." }
+      ],
+      "solution": "**пять мину́т.** одна́ мину́та, две мину́ты, пять мину́т: nominative singular after 1, genitive singular after 2–4, genitive plural after 5–20. Most nouns in -а lose their ending in the genitive plural."
+    },
+    {
+      "id": "ru-gen-two-hours",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Write in Russian words: **2 hours**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "час is masculine, so two is два.",
+        "After 2, 3 and 4 comes the genitive singular."
+      ],
+      "answers": [
+        "два часа́",
+        "два часа"
+      ],
+      "feedback": [
+        { "match": "два часо́в", "message": "Almost: часо́в is for 5 and more. After 2–4, use the genitive singular: два часа́." },
+        { "match": "два часов", "message": "Almost: часо́в is for 5 and more. After 2–4, use the genitive singular: два часа́." },
+        { "match": "два час", "message": "Almost: after 2–4, the noun goes into the genitive singular: два часа́." },
+        { "match": "две часа́", "message": "Almost: две is for feminine nouns. час is masculine: два часа́." },
+        { "match": "две часа", "message": "Almost: две is for feminine nouns. час is masculine: два часа́." }
+      ],
+      "solution": "**два часа́.** оди́н час, два часа́, пять часо́в. After 2, 3 and 4, the genitive singular; and два, not две, with a masculine noun."
+    },
+    {
+      "id": "ru-gen-tea-without-sugar",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **tea without sugar**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"Without\" is без, which takes the genitive.",
+        "са́хар is masculine: add -а."
+      ],
+      "answers": [
+        "чай без са́хара",
+        "чай без сахара"
+      ],
+      "feedback": [
+        { "match": "чай без са́хар", "message": "Almost: без takes the genitive, so са́хар adds -а: без са́хара." },
+        { "match": "чай без сахар", "message": "Almost: без takes the genitive, so са́хар adds -а: без са́хара." },
+        { "match": "чай без са́хары", "message": "Almost: -ы is for nouns in -а. са́хар is masculine and adds -а: без са́хара." },
+        { "match": "чай без сахары", "message": "Almost: -ы is for nouns in -а. са́хар is masculine and adds -а: без са́хара." },
+        { "match": "чай с без са́хара", "message": "Almost: без alone means \"without\": чай без са́хара." },
+        { "match": "чай с без сахара", "message": "Almost: без alone means \"without\": чай без са́хара." }
+      ],
+      "solution": "**чай без са́хара.** без (without) is one of the many prepositions that take the genitive; so are из, от, до, для, о́коло, у and по́сле."
+    },
+    {
+      "id": "ru-gen-from-moscow",
+      "type": "choice",
+      "prompt": "*Отку́да вы? — Я из ___.* (I'm from Moscow.) The dictionary form is **Москва́**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "из takes the genitive.",
+        "A noun in -а takes -ы."
+      ],
+      "options": [
+        { "id": "a", "label": "Москва́", "correct": false, "feedback": "Not yet: из takes the genitive, so the ending changes." },
+        { "id": "b", "label": "Москвы́", "correct": true, "feedback": "Yes: из + the genitive. Now you know why it was Я из Москвы́ in A1." },
+        { "id": "c", "label": "Москве́", "correct": false, "feedback": "Not yet: Москве́ is the prepositional, for в Москве́ (in Moscow)." },
+        { "id": "d", "label": "Москву́", "correct": false, "feedback": "Not yet: Москву́ is the accusative, for в Москву́ (to Moscow)." }
+      ],
+      "solution": "**Я из Москвы́.** в Москве́ (in Moscow: prepositional), в Москву́ (to Moscow: accusative), из Москвы́ (from Moscow: genitive). Three cases, three questions: где, куда́, отку́да."
+    },
+    {
+      "id": "ru-gen-which-prepositions",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these prepositions take the genitive? Choose all that do.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "In this lesson's table: from, until, without, for, near, at someone's, after.",
+        "в and о went with other cases in earlier lessons."
+      ],
+      "options": [
+        { "id": "a", "label": "без", "correct": true, "feedback": "Yes: без са́хара, without sugar." },
+        { "id": "b", "label": "для", "correct": true, "feedback": "Yes: для бра́та, for my brother." },
+        { "id": "c", "label": "о́коло", "correct": true, "feedback": "Yes: о́коло до́ма, near the house." },
+        { "id": "d", "label": "по́сле", "correct": true, "feedback": "Yes: по́сле рабо́ты, after work." },
+        { "id": "e", "label": "о", "correct": false, "feedback": "Not this one: о (about) takes the prepositional: о бра́те." },
+        { "id": "f", "label": "в", "correct": false, "feedback": "Not this one: в takes the prepositional (в шко́ле) or the accusative (в шко́лу)." }
+      ],
+      "solution": "**без, для, о́коло, по́сле** take the genitive, like из, от, до and у. о takes the prepositional; в and на take the prepositional for \"where\" and the accusative for \"where to\"."
+    },
+    {
+      "id": "ru-gen-glass-of-water",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **a glass of water**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"Glass\" is стака́н; Russian has no word for \"of\" here.",
+        "вода́ goes into the genitive, with the stress on the end."
+      ],
+      "answers": [
+        "стака́н воды́",
+        "стакан воды"
+      ],
+      "feedback": [
+        { "match": "стака́н вода́", "message": "Almost: after a container, the contents go into the genitive: стака́н воды́." },
+        { "match": "стакан вода", "message": "Almost: after a container, the contents go into the genitive: стака́н воды́." },
+        { "match": "стака́н во́ду", "message": "Almost: во́ду is the accusative. After стака́н, use the genitive: воды́." },
+        { "match": "стакан воду", "message": "Almost: во́ду is the accusative. After стака́н, use the genitive: воды́." },
+        { "match": "стака́н из воды́", "message": "Almost: из means \"out of\". \"Of\" for contents is the genitive alone: стака́н воды́." },
+        { "match": "стакан из воды", "message": "Almost: из means \"out of\". \"Of\" for contents is the genitive alone: стака́н воды́." }
+      ],
+      "solution": "**стака́н воды́.** The genitive does the work of English \"of\": стака́н воды́, ча́шка ча́я, кусо́к хле́ба."
+    },
+    {
+      "id": "ru-gen-not-at-home",
+      "type": "choice",
+      "prompt": "*Где Ива́н? — ___ нет до́ма.* (He isn't at home.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Not there\" is нет + the genitive.",
+        "There is no preposition here, so no н-."
+      ],
+      "options": [
+        { "id": "a", "label": "Его́", "correct": true, "feedback": "Yes: нет + the genitive of он, with no н- because there is no preposition." },
+        { "id": "b", "label": "Он", "correct": false, "feedback": "Not yet: with нет, the person who isn't there goes into the genitive: его́." },
+        { "id": "c", "label": "Него́", "correct": false, "feedback": "Almost: the н- appears only after a preposition (у него́). Here: Его́ нет до́ма." },
+        { "id": "d", "label": "У него́", "correct": false, "feedback": "Not yet: У него́ нет до́ма would mean \"He has no house\"." }
+      ],
+      "solution": "**Его́ нет до́ма.** нет also says that someone isn't there, with the genitive: Ма́мы нет. Её нет. The н- is only for pronouns after a preposition."
+    }
+  ]
+}

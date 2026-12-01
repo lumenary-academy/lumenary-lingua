@@ -1,0 +1,292 @@
+{
+  "lesson": "aspect-pairs",
+  "exercises": [
+    {
+      "id": "ru-pairs-partner-of-pisat",
+      "type": "choice",
+      "prompt": "Which verb is the perfective partner of **писа́ть** (to write)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The partner names the same action, seen as one finished whole.",
+        "For this verb the perfective is made with a prefix that adds no meaning of its own."
+      ],
+      "options": [
+        { "id": "a", "label": "написа́ть", "correct": true, "feedback": "Yes: писа́ть / написа́ть. The prefix на- only makes the verb perfective: Я написа́л письмо́, I wrote the letter (it's done)." },
+        { "id": "b", "label": "переписа́ть", "correct": false, "feedback": "Not yet: переписа́ть is perfective, but it means rewrite or copy out, a new verb with its own partner, перепи́сывать." },
+        { "id": "c", "label": "перепи́сывать", "correct": false, "feedback": "Not yet: перепи́сывать is imperfective (look at the suffix), and it means rewrite. It is the partner of переписа́ть." },
+        { "id": "d", "label": "почита́ть", "correct": false, "feedback": "Not yet: почита́ть comes from a different verb (чита́ть) and means read for a while." }
+      ],
+      "solution": "**написа́ть.** Most simple verbs are imperfective, and a prefix makes the perfective: писа́ть / написа́ть, де́лать / сде́лать, чита́ть / прочита́ть. Other prefixes change the meaning and make new verbs, such as переписа́ть (rewrite), whose imperfective is перепи́сывать."
+    },
+    {
+      "id": "ru-pairs-suffix-imperfectives",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "In which of these pairs is the **imperfective** made with a suffix? Choose all that apply. (The imperfective comes first.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look for -ыв-, -ив- or -ва- in the first verb.",
+        "In one of the other pairs a prefix makes the perfective; in another, the two verbs are unrelated."
+      ],
+      "options": [
+        { "id": "a", "label": "расска́зывать / рассказа́ть", "correct": true, "feedback": "Yes: the perfective рассказа́ть takes the suffix -ыв- to make расска́зывать, stressed just before the suffix." },
+        { "id": "b", "label": "дава́ть / дать", "correct": true, "feedback": "Yes: дать takes -ва- to make дава́ть, which drops it again in the present: даю́, даёшь." },
+        { "id": "c", "label": "де́лать / сде́лать", "correct": false, "feedback": "Not this one: here the perfective is the longer verb, made with the prefix с-." },
+        { "id": "d", "label": "говори́ть / сказа́ть", "correct": false, "feedback": "Not this one: these are two different verbs that serve as a pair." },
+        { "id": "e", "label": "спра́шивать / спроси́ть", "correct": true, "feedback": "Yes: спроси́ть makes спра́шивать with -ив-, and the root о becomes а, as often happens." }
+      ],
+      "solution": "**расска́зывать, дава́ть and спра́шивать** are imperfectives made with a suffix (-ыв-, -ва-, -ив-). In де́лать / сде́лать a prefix makes the perfective, and говори́ть / сказа́ть are two different verbs."
+    },
+    {
+      "id": "ru-pairs-rasskazyvat",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Give the **imperfective** partner of **рассказа́ть** (to tell a story).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A prefixed perfective makes its imperfective with the suffix -ыв- or -ив-.",
+        "The stress moves to the syllable just before the suffix: расска́…"
+      ],
+      "answers": [
+        "расска́зывать",
+        "рассказывать"
+      ],
+      "feedback": [
+        { "match": "рассказать", "message": "Not yet: that is the perfective itself. Add the suffix -ыв- to make its partner: расска́зывать." },
+        { "match": "сказать", "message": "Not yet: сказа́ть is perfective too (the partner of говори́ть). Build the imperfective from рассказа́ть with -ыв-: расска́зывать." },
+        { "match": "говорить", "message": "Almost: говори́ть is the partner of сказа́ть. Рассказа́ть has a partner of its own, with -ыв-: расска́зывать." },
+        { "match": "рассказывает", "message": "Almost: that is the third person (he or she tells). The question asks for the infinitive: расска́зывать." },
+        { "match": "расказывать", "message": "Almost: the word has a double с, from the prefix рас- and the root сказ-: расска́зывать." },
+        { "match": "рассказыват", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**расска́зывать.** A perfective with a meaningful prefix (рас- + сказа́ть) makes its imperfective with the suffix -ыв- / -ив-, and the stress falls just before the suffix: рассказа́ть → расска́зывать, показа́ть → пока́зывать."
+    },
+    {
+      "id": "ru-pairs-skazat",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Give the **perfective** partner of **говори́ть** in the meaning \"say, tell\".",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "This pair is made of two different verbs.",
+        "Its future is скажу́, ска́жешь."
+      ],
+      "answers": [
+        "сказа́ть",
+        "сказать"
+      ],
+      "feedback": [
+        { "match": "поговорить", "message": "Almost: поговори́ть is perfective, but it means have a talk, for a while. In the meaning say or tell, the partner is a different verb: сказа́ть." },
+        { "match": "сговорить", "message": "Not yet: no prefix works here. The partner is an unrelated verb: сказа́ть (скажу́, ска́жешь)." },
+        { "match": "рассказать", "message": "Almost: рассказа́ть means tell a story, and its own partner is расска́зывать. The partner of говори́ть is сказа́ть." },
+        { "match": "скажу", "message": "Almost: скажу́ is its future, I will say. The infinitive is сказа́ть." },
+        { "match": "сказат", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**сказа́ть.** A few everyday pairs are two different verbs: говори́ть / сказа́ть, брать / взять, класть / положи́ть, лови́ть / пойма́ть. Learn them together, with the future of the perfective: скажу́, ска́жешь."
+    },
+    {
+      "id": "ru-pairs-for-two-hours",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Fill the gap with **чита́ть** or **прочита́ть** in the past (the speaker is a man): *Вчера́ я два часа́ ___.* (Yesterday I read for two hours.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Два часа́ says how long the action went on.",
+        "A stretch of time, with no result in view, asks for the imperfective."
+      ],
+      "answers": [
+        "чита́л",
+        "читал"
+      ],
+      "feedback": [
+        { "match": "прочитал", "message": "Not yet: два часа́ gives the length of a process, which is the imperfective's job: чита́л. The perfective would need за два часа́ and an object: Я прочита́л статью́ за два часа́." },
+        { "match": "читала", "message": "Almost: that is right for a woman. The speaker here is a man, so the past ends in -л: чита́л." },
+        { "match": "читаю", "message": "Not yet: вчера́ asks for the past tense: чита́л." }
+      ],
+      "solution": "**чита́л.** *Вчера́ я два часа́ чита́л.* A length of time (два часа́, весь ве́чер, до́лго) describes a process, so the imperfective fits. Whether the reading came to an end is not the point."
+    },
+    {
+      "id": "ru-pairs-in-two-days",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Fill the gap with **чита́ть** or **прочита́ть** in the past (the speaker is a woman): *Я ___ э́ту кни́гу за два дня.* (I read this book in two days.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "За два дня is the time it took to finish.",
+        "A woman's past ends in -ла."
+      ],
+      "answers": [
+        "прочита́ла",
+        "прочитала"
+      ],
+      "feedback": [
+        { "match": "читала", "message": "Not yet: за + a length of time means \"in\", the time taken to reach the end, so the perfective is needed: прочита́ла." },
+        { "match": "прочитал", "message": "Almost: the aspect is right, but the speaker is a woman: прочита́ла." },
+        { "match": "прочитаю", "message": "Almost: that is the future, I will read it. In the past, a woman says прочита́ла." }
+      ],
+      "solution": "**прочита́ла.** *Я прочита́ла э́ту кни́гу за два дня.* За + accusative gives the time it took to complete the action, and completion is the perfective's job. Compare *Я два дня чита́ла*, I was reading for two days."
+    },
+    {
+      "id": "ru-pairs-general-fact",
+      "type": "choice",
+      "prompt": "Someone asks you: **Вы чита́ли «Войну́ и мир»?** What are they asking?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Чита́ли is imperfective. Which of its uses fits a question like this?",
+        "The imperfective can state a plain fact: did it happen at all?"
+      ],
+      "options": [
+        { "id": "a", "label": "Have you (ever) read *War and Peace*?", "correct": true, "feedback": "Yes: this is the imperfective of plain fact. The question is whether the reading ever happened, not whether it was completed. The answer is Да, чита́л or Да, чита́ла." },
+        { "id": "b", "label": "Were you in the middle of reading *War and Peace*?", "correct": false, "feedback": "Not yet: the imperfective can describe a process, but with no time named, a question like this asks about experience: have you ever read it?" },
+        { "id": "c", "label": "Did you finish reading *War and Peace*?", "correct": false, "feedback": "Not yet: to ask about finishing, Russian uses the perfective: Вы прочита́ли «Войну́ и мир»?" },
+        { "id": "d", "label": "Will you read *War and Peace*?", "correct": false, "feedback": "Not yet: чита́ли is past. The future would be Вы бу́дете чита́ть … or Вы прочита́ете …" }
+      ],
+      "solution": "**Have you (ever) read *War and Peace*?** The imperfective past states a plain fact: the action happened, or it didn't. It says nothing against completion; it simply doesn't focus on the result. Кто гото́вил э́тот суп? (Who made this soup?) works the same way."
+    },
+    {
+      "id": "ru-pairs-background-event",
+      "type": "choice",
+      "prompt": "Choose the verb: *Я ___, когда́ позвони́л друг.* (I was having dinner when my friend called.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One action is the scene; the other happens in the middle of it.",
+        "The scene takes the imperfective."
+      ],
+      "options": [
+        { "id": "a", "label": "у́жинал", "correct": true, "feedback": "Yes: у́жинал is the background, a process going on; позвони́л is the event that breaks into it." },
+        { "id": "b", "label": "поу́жинал", "correct": false, "feedback": "Not yet: with the perfective, the dinner would be finished, one event in a row: \"I had dinner when my friend called\". For \"was having dinner\", use у́жинал." },
+        { "id": "c", "label": "бу́ду у́жинать", "correct": false, "feedback": "Not yet: позвони́л is past, so the scene is past too: у́жинал." }
+      ],
+      "solution": "**у́жинал.** *Я у́жинал, когда́ позвони́л друг.* The imperfective sets the scene (was having dinner); the perfective (позвони́л) is the event that happens in it. English marks this with *was …-ing*; Russian with aspect."
+    },
+    {
+      "id": "ru-pairs-when-finished",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Fill the gap with the right aspect of **чита́ть / прочита́ть** (the speaker is a man): *Когда́ я ___ письмо́, я позвони́л ма́ме.* (When I had read the letter, I called Mum.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "First the reading ended, then the call came.",
+        "One event after another: perfective after perfective."
+      ],
+      "answers": [
+        "прочита́л",
+        "прочитал"
+      ],
+      "feedback": [
+        { "match": "читал", "message": "Not yet: Когда́ я чита́л письмо́ would mean \"while I was reading the letter\". Here the reading is over before the call: прочита́л." },
+        { "match": "прочитала", "message": "Almost: the aspect is right, but the speaker is a man (позвони́л): прочита́л." },
+        { "match": "прочитаю", "message": "Almost: прочита́ю is future. The story is in the past: прочита́л." }
+      ],
+      "solution": "**прочита́л.** *Когда́ я прочита́л письмо́, я позвони́л ма́ме.* English needs *had read*; Russian simply uses two perfectives, which come one after the other. With the imperfective, *Когда́ я чита́л письмо́, позвони́ла ма́ма* means the call came during the reading."
+    },
+    {
+      "id": "ru-pairs-future-letter",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **Tomorrow I'll write the letter.** (One letter, finished.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "One result in the future: the perfective future.",
+        "The perfective of писа́ть is написа́ть; it conjugates like пишу́, пи́шешь."
+      ],
+      "answers": [
+        "За́втра я напишу́ письмо́",
+        "Завтра я напишу письмо",
+        "Я за́втра напишу́ письмо́",
+        "Я завтра напишу письмо",
+        "Я напишу́ письмо́ за́втра",
+        "Я напишу письмо завтра",
+        "За́втра напишу́ письмо́",
+        "Завтра напишу письмо",
+        "Письмо́ я напишу́ за́втра",
+        "Письмо я напишу завтра"
+      ],
+      "feedback": [
+        { "match": "Завтра я буду написать письмо", "message": "Not yet: бу́ду goes only with an imperfective infinitive. The perfective needs no helper: За́втра я напишу́ письмо́." },
+        { "match": "Завтра я буду писать письмо", "message": "Almost: that is good Russian, but it means \"I'll be writing the letter\", busy with it. For one finished letter, use the perfective: За́втра я напишу́ письмо́." },
+        { "match": "Завтра я пишу письмо", "message": "Almost: Russian can use a present for a plan, but the prompt wants a result: За́втра я напишу́ письмо́." },
+        { "match": "Завтра я написал письмо", "message": "Not yet: написа́л is past. The future of a perfective looks like a present: напишу́." },
+        { "match": "Завтра я напишу писмо", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Я завтра напишу писмо", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Я напишу писмо завтра", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Завтра напишу писмо", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Писмо я напишу завтра", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." }
+      ],
+      "solution": "**За́втра я напишу́ письмо́.** The perfective has no present tense: its present-looking form напишу́ means \"I will write (and finish)\". За́втра я бу́ду писа́ть письмо́ would be \"I'll be writing the letter\", the process."
+    },
+    {
+      "id": "ru-pairs-not-russian",
+      "type": "choice",
+      "prompt": "Which sentence is **not** correct Russian?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Three of the sentences are fine; look at the future forms.",
+        "Which verb can follow бу́ду?"
+      ],
+      "options": [
+        { "id": "a", "label": "Я бу́ду отве́тить на письмо́.", "correct": true, "feedback": "Yes, this one is wrong: бу́ду never goes with a perfective. Say Я отве́чу на письмо́ (I'll answer) or Я бу́ду отвеча́ть на пи́сьма (I'll be answering letters)." },
+        { "id": "b", "label": "Я отве́чу на письмо́ за́втра.", "correct": false, "feedback": "This one is correct: отве́чу is the perfective future of отве́тить, I'll answer." },
+        { "id": "c", "label": "Ле́том я бу́ду отдыха́ть на да́че.", "correct": false, "feedback": "This one is correct: бу́ду + the imperfective отдыха́ть, I'll be resting at the dacha in the summer." },
+        { "id": "d", "label": "Когда́ я отдохну́, я тебе́ позвоню́.", "correct": false, "feedback": "This one is correct: two perfective futures, one after the other: when I've had a rest, I'll call you." }
+      ],
+      "solution": "**Я бу́ду отве́тить на письмо́** is not Russian. The perfective forms its future by itself (отве́чу); бу́ду + infinitive is the future of imperfectives only (бу́ду отвеча́ть)."
+    },
+    {
+      "id": "ru-pairs-sequence-masha",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Masha's morning, one thing after another. Fill both gaps, separated by a comma: *Ма́ша ___ (встава́ть / встать), ___ (пить / вы́пить) ко́фе и пошла́ на рабо́ту.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Each action ends before the next begins.",
+        "A sequence of completed events takes perfectives. Ма́ша is a woman: -ла."
+      ],
+      "answers": [
+        "вста́ла, вы́пила",
+        "встала, выпила",
+        "встала выпила"
+      ],
+      "feedback": [
+        { "match": "вставала, пила", "message": "Not yet: the imperfectives would describe a habit or a scene. Here the actions follow one another and each is completed: вста́ла, вы́пила." },
+        { "match": "вставала пила", "message": "Not yet: the imperfectives would describe a habit or a scene. Here the actions follow one another and each is completed: вста́ла, вы́пила." },
+        { "match": "встала, пила", "message": "Almost: вста́ла is right. With пила́ the coffee becomes a scene rather than the next step; for one step in the sequence use вы́пила." },
+        { "match": "встала пила", "message": "Almost: вста́ла is right. With пила́ the coffee becomes a scene rather than the next step; for one step in the sequence use вы́пила." },
+        { "match": "вставала, выпила", "message": "Almost: вы́пила is right. The getting up is a step in the sequence too: вста́ла." },
+        { "match": "вставала выпила", "message": "Almost: вы́пила is right. The getting up is a step in the sequence too: вста́ла." },
+        { "match": "встал, выпил", "message": "Almost: the aspect is right, but Ма́ша is a woman: вста́ла, вы́пила." },
+        { "match": "встал выпил", "message": "Almost: the aspect is right, but Ма́ша is a woman: вста́ла, вы́пила." }
+      ],
+      "solution": "**вста́ла, вы́пила.** *Ма́ша вста́ла, вы́пила ко́фе и пошла́ на рабо́ту.* Perfective after perfective tells events in order. Note вы́пила: the prefix вы- always takes the stress."
+    },
+    {
+      "id": "ru-pairs-kriknul",
+      "type": "choice",
+      "prompt": "What does **Он кри́кнул** mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Кри́кнуть is the -ну- partner of крича́ть.",
+        "The suffix -ну- often makes a perfective of one single act."
+      ],
+      "options": [
+        { "id": "a", "label": "He gave a shout (once).", "correct": true, "feedback": "Yes: the -ну- perfective names one single act: one shout." },
+        { "id": "b", "label": "He was shouting.", "correct": false, "feedback": "Not yet: that would be the imperfective, Он крича́л." },
+        { "id": "c", "label": "He will shout.", "correct": false, "feedback": "Not yet: кри́кнул is past. The future would be Он кри́кнет." }
+      ],
+      "solution": "**He gave a shout.** Крича́ть / кри́кнуть is a -ну- pair: the perfective is one single act, like сту́кнуть (knock once) and чихну́ть (sneeze once). Он крича́л means he was shouting, or shouted for a while."
+    }
+  ]
+}

@@ -27,6 +27,7 @@ const START: Record<string, string> = {
   chinese: "Learn Chinese",
   arabic: "Learn Arabic",
   japanese: "Learn Japanese",
+  russian: "Learn Russian",
   yingyu: "学英语",
 };
 
