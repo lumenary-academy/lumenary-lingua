@@ -1,0 +1,470 @@
+{
+  "lesson": "formal-writing",
+  "exercises": [
+    {
+      "id": "fen-fw-greeting-unknown-recipient",
+      "type": "choice",
+      "prompt": "You are writing to a company's customer service and don't know who will read your letter. How do you begin?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "French does not use *cher* with people it doesn't know.",
+        "When the reader could be a woman or a man, name both."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Madame, Monsieur,",
+          "correct": true,
+          "feedback": "Yes. *Madame, Monsieur,* is the standard greeting when the reader is unknown."
+        },
+        {
+          "id": "b",
+          "label": "Cher Monsieur Martin,",
+          "correct": false,
+          "feedback": "Not yet: you don't know the reader, *cher* is for people you know well, and in France the surname does not go in the greeting."
+        },
+        {
+          "id": "c",
+          "label": "Salut,",
+          "correct": false,
+          "feedback": "Not yet: *salut* is for friends. A formal letter opens with *Madame, Monsieur,*."
+        },
+        {
+          "id": "d",
+          "label": "Chers Madame et Monsieur,",
+          "correct": false,
+          "feedback": "Not yet: this imitates English *Dear Sir or Madam*. French says simply *Madame, Monsieur,*."
+        }
+      ],
+      "solution": "To an unknown reader, write ***Madame, Monsieur,*** (or *Mesdames, Messieurs,* to a group), followed by a comma; the first paragraph then starts with a capital. *Cher* or *chère* is kept for people you know well."
+    },
+    {
+      "id": "fen-fw-salutations-distinguees-gap",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete the closing formula with one word: *Je vous prie d'agréer, Madame, mes ___ distinguées.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look at the ending of *distinguées*: the noun is feminine plural.",
+        "It is the noun that also appears in the short closing *Meilleures ___*."
+      ],
+      "answers": [
+        "salutations"
+      ],
+      "feedback": [
+        {
+          "match": "sentiments",
+          "message": "Almost: *sentiments* is masculine, so it would be *mes sentiments distingués*. With *distinguées*, the noun is *salutations*."
+        },
+        {
+          "match": "salutation",
+          "message": "Almost: *mes* and *distinguées* are plural, so *salutations* takes an *s*."
+        }
+      ],
+      "solution": "*Je vous prie d'agréer, Madame, mes **salutations** distinguées.* The adjective agrees with the noun: *mes salutations distinguées* (feminine plural), *mes sentiments distingués* (masculine plural). Both are classic closings."
+    },
+    {
+      "id": "fen-fw-closing-repeats-greeting",
+      "type": "choice",
+      "prompt": "Your letter opens with *Madame la Directrice,*. Which closing fits?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The long formula repeats the greeting between commas.",
+        "Repeat it exactly as you wrote it at the top."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Je vous prie d'agréer, Madame la Directrice, mes salutations distinguées.",
+          "correct": true,
+          "feedback": "Yes: the greeting *Madame la Directrice* is repeated exactly, between commas."
+        },
+        {
+          "id": "b",
+          "label": "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+          "correct": false,
+          "feedback": "Not yet: the closing must repeat the greeting you used, *Madame la Directrice*."
+        },
+        {
+          "id": "c",
+          "label": "Je vous prie d'agréer, chère Directrice, mes salutations distinguées.",
+          "correct": false,
+          "feedback": "Not yet: you opened without *chère*, and the closing must repeat the greeting exactly: *Madame la Directrice*."
+        },
+        {
+          "id": "d",
+          "label": "Cordialement, Madame la Directrice.",
+          "correct": false,
+          "feedback": "Not yet: a short closing like *Cordialement* stands alone, and a letter to a director calls for the full formula."
+        }
+      ],
+      "solution": "The traditional closing has three parts: a request (*Je vous prie d'agréer*), the **greeting repeated exactly** between commas (*Madame la Directrice*) and the sentiment (*mes salutations distinguées*)."
+    },
+    {
+      "id": "fen-fw-cv-attached-translate",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into formal French, using *CV*: **Please find attached my CV.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Start with the polite imperative of *vouloir*, or with *Vous trouverez…*",
+        "*Attached* is *ci-joint* (or *en pièce jointe*)."
+      ],
+      "answers": [
+        "Veuillez trouver ci-joint mon CV",
+        "Veuillez trouver mon CV ci-joint",
+        "Vous trouverez ci-joint mon CV",
+        "Vous trouverez mon CV ci-joint",
+        "Veuillez trouver en pièce jointe mon CV",
+        "Veuillez trouver mon CV en pièce jointe",
+        "Vous trouverez en pièce jointe mon CV",
+        "Vous trouverez mon CV en pièce jointe",
+        "Je vous prie de trouver ci-joint mon CV",
+        "Je vous prie de trouver mon CV ci-joint",
+        "Ci-joint mon CV",
+        "Ci-joint, mon CV",
+        "Je vous prie de bien vouloir trouver ci-joint mon CV",
+        "Je vous prie de trouver en pièce jointe mon CV",
+        "Je vous prie de trouver mon CV en pièce jointe"
+      ],
+      "feedback": [
+        {
+          "match": "S'il vous plaît trouvez ci-joint mon CV",
+          "message": "Understandable, but French letters don't use *s'il vous plaît* + imperative here. Write *Veuillez trouver ci-joint mon CV.*"
+        },
+        {
+          "match": "Veuillez trouver attaché mon CV",
+          "message": "Almost: *attaché* is a calque of English *attached*. Use *ci-joint* or *en pièce jointe*."
+        },
+        {
+          "match": "Veuillez trouver ci-jointe mon CV",
+          "message": "Almost: *CV* is masculine, and *ci-joint* before the noun usually stays invariable: *ci-joint mon CV*."
+        }
+      ],
+      "solution": "The standard frames are ***Veuillez trouver ci-joint…*** and ***Vous trouverez ci-joint…***, with *ci-joint* before or after the noun (*en pièce jointe* works too). *Ci-joint* stays invariable at the start of a sentence (*Ci-joint mon CV*) and agrees when it follows the noun (*la facture ci-jointe*)."
+    },
+    {
+      "id": "fen-fw-solliciter-appointment",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Replace *demander* with its formal equivalent, in the infinitive: *Je vous écris pour ___ un rendez-vous.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The verb is close to an English word for asking formally.",
+        "It also gives *une candidature sollicitée*, and the English *solicit*."
+      ],
+      "answers": [
+        "solliciter"
+      ],
+      "feedback": [
+        {
+          "match": "soliciter",
+          "message": "Almost: French writes it with two *l*: *solliciter*."
+        },
+        {
+          "match": "demander",
+          "message": "*Demander* is correct, but the exercise asks for the formal equivalent: *solliciter*."
+        },
+        {
+          "match": "requérir",
+          "message": "Not quite: *requérir* belongs to legal language. For an appointment, write *solliciter*."
+        }
+      ],
+      "solution": "In a formal letter, ***solliciter*** often replaces *demander*: *Je vous écris pour solliciter un rendez-vous*, *Je sollicite un entretien*. It takes a direct object. Note the spelling with *ll*."
+    },
+    {
+      "id": "fen-fw-reconnaissante-agreement",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "You are a woman writing to an office. Fill the gap with one adjective: *Je vous serais ___ de bien vouloir me faire parvenir la facture.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*I would be grateful…*",
+        "The adjective describes you, the writer, so it agrees with you."
+      ],
+      "answers": [
+        "reconnaissante",
+        "obligée"
+      ],
+      "feedback": [
+        {
+          "match": "reconnaissant",
+          "message": "Almost: the adjective describes the writer, who is a woman here: *reconnaissante*."
+        },
+        {
+          "match": "obligé",
+          "message": "Almost: the adjective agrees with the writer, a woman: *obligée*."
+        }
+      ],
+      "solution": "*Je vous serais **reconnaissante** de bien vouloir…* (I would be grateful if you would kindly…). The conditional *serais* makes it polite, and the adjective agrees with the writer: *reconnaissant* for a man, *reconnaissante* for a woman. *Je vous serais obligée de…* is also correct, a little more old-fashioned."
+    },
+    {
+      "id": "fen-fw-closing-sentences-correct",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these closing sentences are correct? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With a participle or a gérondif at the start, check who is doing the action and who is the subject of the main verb.",
+        "Check the agreement of *distingué* with its noun."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Dans l'attente de votre réponse, je vous prie d'agréer, Madame, mes salutations distinguées.",
+          "correct": true,
+          "feedback": "Yes: a common, correct lead-in, with no participle to agree."
+        },
+        {
+          "id": "b",
+          "label": "Espérant une réponse favorable, je vous prie d'agréer, Madame, mes salutations distinguées.",
+          "correct": true,
+          "feedback": "Yes: the one hoping (*espérant*) is *je*, the subject of *prie*."
+        },
+        {
+          "id": "c",
+          "label": "En vous remerciant par avance, veuillez agréer, Madame, mes salutations distinguées.",
+          "correct": false,
+          "feedback": "Not yet: the subject of *veuillez* is the reader, but the one thanking is you. Write *Je vous remercie par avance et vous prie d'agréer…*"
+        },
+        {
+          "id": "d",
+          "label": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes sentiments distingués.",
+          "correct": true,
+          "feedback": "Yes: a classic formula, with *distingués* agreeing with *sentiments*."
+        },
+        {
+          "id": "e",
+          "label": "Je vous prie d'agréer, Madame, mes sentiments distinguées.",
+          "correct": false,
+          "feedback": "Not yet: *sentiments* is masculine: *mes sentiments distingués*."
+        }
+      ],
+      "solution": "The correct ones are the sentences beginning *Dans l'attente de votre réponse*, *Espérant une réponse favorable*, and *Je vous prie d'agréer, Madame, Monsieur, l'expression de mes sentiments distingués*. A participle or gérondif at the start must share the subject of the main verb, which rules out *En vous remerciant…, veuillez agréer*; and *distingué* agrees with its noun."
+    },
+    {
+      "id": "fen-fw-des-reception-nominal",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Rewrite in the nominal style of administrations: *Dès que vous recevrez ce courrier, …* → *___ de ce courrier, …* (two or three words)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Turn *recevoir* into its noun.",
+        "Keep the idea of *as soon as*."
+      ],
+      "answers": [
+        "dès réception",
+        "dès la réception",
+        "à réception",
+        "à la réception",
+        "après réception"
+      ],
+      "feedback": [
+        {
+          "match": "dès recevoir",
+          "message": "Almost: the nominal style needs the noun, *réception*: *dès réception de ce courrier*."
+        },
+        {
+          "match": "dès recette",
+          "message": "Not yet: *une recette* is a recipe or takings. The noun of *recevoir* here is *réception*."
+        }
+      ],
+      "solution": "The noun of *recevoir* (a letter, a parcel) is ***réception***, and administrations use it without an article: ***Dès réception** de ce courrier, …* (as soon as you receive this letter). *À réception* is also common. The same noun gives *accuser réception de* (to acknowledge receipt of)."
+    },
+    {
+      "id": "fen-fw-monsieur-abbreviation",
+      "type": "choice",
+      "prompt": "How is *Monsieur* abbreviated in an address, as in *___ Hugo Lemoine*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is a single letter.",
+        "*Mr* is the English abbreviation of *Mister*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "M.",
+          "correct": true,
+          "feedback": "Yes: *M. Hugo Lemoine*, with a full stop, because the abbreviation keeps only the first letter."
+        },
+        {
+          "id": "b",
+          "label": "Mr",
+          "correct": false,
+          "feedback": "Not yet: *Mr* is English. The French abbreviation is *M.*"
+        },
+        {
+          "id": "c",
+          "label": "Msr",
+          "correct": false,
+          "feedback": "Not yet: the French abbreviation of *Monsieur* is *M.*"
+        },
+        {
+          "id": "d",
+          "label": "Mons.",
+          "correct": false,
+          "feedback": "Not yet: the French abbreviation of *Monsieur* is *M.*"
+        }
+      ],
+      "solution": "*Monsieur* is abbreviated ***M.***, *Messieurs* *MM.*, *Madame* *Mme* and *Mesdames* *Mmes* (no full stop when the last letter of the word is kept). In the greeting itself, the word is always written in full: *Monsieur,*."
+    },
+    {
+      "id": "fen-fw-courriel-word",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Give the French word for an email (the message) that was coined in Québec and is also the official recommendation in France.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It blends *courrier* and *électronique*.",
+        "It ends in *-iel*, like *logiciel* (software)."
+      ],
+      "answers": [
+        "courriel",
+        "un courriel",
+        "le courriel"
+      ],
+      "feedback": [
+        {
+          "match": "mail",
+          "message": "Very common in speech in France, but the word coined in Québec and officially recommended is *courriel*."
+        },
+        {
+          "match": "e-mail",
+          "message": "Widely understood, but the word coined in Québec and officially recommended is *courriel*."
+        },
+        {
+          "match": "mél",
+          "message": "Not quite: *Mél.* is an abbreviation written before an email address, like *Tél.* before a phone number. The message is a *courriel*."
+        },
+        {
+          "match": "courrielle",
+          "message": "Almost: the word is masculine and has no final *-le*: *un courriel*."
+        }
+      ],
+      "solution": "***Un courriel*** (from *courrier électronique*) was coined in Québec and has been recommended in France by its official terminology commission since 2003. In speech in France you will also hear *un mail*. *Mél.* is only an abbreviation, written before an address."
+    },
+    {
+      "id": "fen-fw-endeans-belgium",
+      "type": "choice",
+      "prompt": "A letter from a Belgian administration says: *Veuillez nous répondre endéans les quinze jours.* What does it ask?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Endéans* sets a deadline.",
+        "It is a Belgian (and Luxembourg) word for *dans un délai de*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "To reply within fifteen days",
+          "correct": true,
+          "feedback": "Yes: *endéans* means *within*, a deadline: *dans un délai de quinze jours*."
+        },
+        {
+          "id": "b",
+          "label": "To reply after fifteen days",
+          "correct": false,
+          "feedback": "Not yet: *endéans* means within a period, not after it."
+        },
+        {
+          "id": "c",
+          "label": "To reply every fortnight",
+          "correct": false,
+          "feedback": "Not yet: *endéans* sets one deadline: within fifteen days."
+        },
+        {
+          "id": "d",
+          "label": "To reply to a letter sent fifteen days ago",
+          "correct": false,
+          "feedback": "Not yet: *endéans* looks forward: reply within fifteen days."
+        }
+      ],
+      "solution": "***Endéans*** is used in Belgium and Luxembourg, especially in administrative writing, to mean *within* a time limit: *endéans les quinze jours* = *dans un délai de quinze jours*. In France, the same letter would say *dans un délai de quinze jours* or *sous quinzaine*."
+    },
+    {
+      "id": "fen-fw-candidature-subject-line",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete the subject line of an application: *Objet : ___* (**Application for the post of accountant**)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Application* is a false friend here.",
+        "*The post of* is *le poste de*, and French usually says *au poste de* after this noun."
+      ],
+      "answers": [
+        "candidature au poste de comptable",
+        "candidature pour le poste de comptable",
+        "candidature à un poste de comptable",
+        "candidature pour un poste de comptable"
+      ],
+      "feedback": [
+        {
+          "match": "application pour le poste de comptable",
+          "message": "Not yet: *une application* is an app. A job application is *une candidature*: *candidature au poste de comptable*."
+        },
+        {
+          "match": "application au poste de comptable",
+          "message": "Not yet: *une application* is an app. A job application is *une candidature*."
+        },
+        {
+          "match": "candidature au post de comptable",
+          "message": "Almost: *le poste* (a job) ends in *-e*; *la poste* is the post office and *post* is English."
+        },
+        {
+          "match": "demande d'emploi",
+          "message": "Understood, but that is a general request for work. For a specific advertised post, write *candidature au poste de comptable*."
+        }
+      ],
+      "solution": "A job application is ***une candidature***, and the subject line is a noun phrase: *Objet : **Candidature au poste de comptable***. *Une application* is an app, and *le poste* (masculine) is a job, while *la poste* is the post office."
+    },
+    {
+      "id": "fen-fw-complaint-first-line",
+      "type": "choice",
+      "prompt": "Your order arrived damaged. Which sentence best opens a formal complaint?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Look for *vous*, precise facts and a neutral tone.",
+        "A formal complaint is firm but never rude."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Je me permets de vous écrire au sujet de ma commande n° 4521, livrée endommagée le 3 mars.",
+          "correct": true,
+          "feedback": "Yes: polite frame, order number, what happened and when."
+        },
+        {
+          "id": "b",
+          "label": "Je vous écris parce que votre colis est arrivé tout cassé, c'est n'importe quoi !",
+          "correct": false,
+          "feedback": "Not yet: *tout cassé* and *c'est n'importe quoi* belong to conversation, and the complaint gives no order number or date."
+        },
+        {
+          "id": "c",
+          "label": "Salut, ma commande est arrivée cassée, tu peux me rembourser ?",
+          "correct": false,
+          "feedback": "Not yet: *salut* and *tu* are for friends. A formal letter uses *Madame, Monsieur,* and *vous*."
+        },
+        {
+          "id": "d",
+          "label": "Suite à ma commande, je voudrais savoir pourquoi vous êtes si peu sérieux.",
+          "correct": false,
+          "feedback": "Not yet: attacking the reader rarely gets results. State the facts first: order number, date, the damage."
+        }
+      ],
+      "solution": "A good complaint opens with a polite frame (*Je me permets de vous écrire au sujet de…*) and the **facts**: the order number, what went wrong and when. The request and the evidence come next, and the tone stays neutral throughout."
+    }
+  ]
+}

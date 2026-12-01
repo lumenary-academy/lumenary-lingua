@@ -1,0 +1,511 @@
+{
+  "lesson": "media-and-rhetoric",
+  "exercises": [
+    {
+      "id": "fen-faire-la-une-meaning",
+      "type": "choice",
+      "prompt": "*L'affaire fait la une de tous les journaux.* What does this mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*La une* is page one.",
+        "Where does the most important story go?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "The affair is on the front page of every paper.",
+          "correct": true,
+          "feedback": "Yes. *La une* is the front page, and *faire la une* is to make the headlines."
+        },
+        {
+          "id": "b",
+          "label": "The affair is mentioned in only one paper.",
+          "correct": false,
+          "feedback": "Not yet: *une* here is not the number but the front page (*la page une*)."
+        },
+        {
+          "id": "c",
+          "label": "The affair unites all the papers.",
+          "correct": false,
+          "feedback": "Not yet: *la une* is the front page; *faire la une* means \"to make the headlines\"."
+        },
+        {
+          "id": "d",
+          "label": "The affair is the subject of every editorial.",
+          "correct": false,
+          "feedback": "Not yet: an editorial is *un éditorial*. *Faire la une* is to be on the front page."
+        }
+      ],
+      "solution": "***La une*** is the front page (*la page une*), and ***faire la une*** is to make the headlines: *L'affaire fait la une de tous les journaux.* Under the headline (*le titre*) comes the standfirst, *le chapeau*."
+    },
+    {
+      "id": "fen-nominal-headline-loyers",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Turn into a nominal headline, with no verb and no article at the start: *Les loyers augmentent à Valmont.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Which noun names the action of *augmenter*? There are two common ones.",
+        "Headlines usually drop the article: *… des loyers à Valmont*."
+      ],
+      "answers": [
+        "Hausse des loyers à Valmont",
+        "Augmentation des loyers à Valmont",
+        "Montée des loyers à Valmont",
+        "Envolée des loyers à Valmont",
+        "Flambée des loyers à Valmont",
+        "Valmont : hausse des loyers",
+        "Valmont: hausse des loyers",
+        "Valmont : augmentation des loyers",
+        "Valmont: augmentation des loyers",
+        "Loyers en hausse à Valmont",
+        "Valmont : loyers en hausse",
+        "Valmont: loyers en hausse",
+        "Valmont : les loyers en hausse",
+        "Valmont: les loyers en hausse"
+      ],
+      "feedback": [
+        {
+          "match": "La hausse des loyers à Valmont",
+          "message": "Correct French; headlines usually drop the article: *Hausse des loyers à Valmont*."
+        },
+        {
+          "match": "L'augmentation des loyers à Valmont",
+          "message": "Correct French; headlines usually drop the article: *Augmentation des loyers à Valmont*."
+        },
+        {
+          "match": "Hausse de loyers à Valmont",
+          "message": "Almost: these are specific rents, so *des loyers* (*de* + *les*): *Hausse des loyers à Valmont*."
+        }
+      ],
+      "solution": "The nominal headline turns the verb into a noun and drops the article: ***Hausse des loyers à Valmont*** (or *Augmentation des loyers à Valmont*, *Loyers en hausse à Valmont*). Note that *envolée* or *flambée* (\"soaring\", \"blaze\") already frame the rise as dramatic: word choice is never neutral."
+    },
+    {
+      "id": "fen-conditional-demissionnerait",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Give the verb in the form a newspaper uses for unconfirmed information (the verb only): *Selon une source proche du dossier, le maire (démissionner) dans les prochains jours.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The paper has not confirmed this itself.",
+        "Use the mood of caution: future stem + imparfait endings."
+      ],
+      "answers": [
+        "démissionnerait"
+      ],
+      "feedback": [
+        {
+          "match": "démissionnera",
+          "message": "Not yet: the future presents the resignation as certain. For unconfirmed information, the press uses the conditional: *démissionnerait*."
+        },
+        {
+          "match": "va démissionner",
+          "message": "Not yet: that presents it as certain. The conditional marks unconfirmed information: *démissionnerait*."
+        },
+        {
+          "match": "démissionne",
+          "message": "Not yet: the present presents it as fact. Use the conditional: *démissionnerait*."
+        },
+        {
+          "match": "démissionerait",
+          "message": "Almost: *démissionner* has a double *n*: *démissionnerait*."
+        }
+      ],
+      "solution": "The **conditional of caution** marks information the paper has not confirmed: *Selon une source proche du dossier, le maire **démissionnerait** dans les prochains jours.* An unnamed source and a conditional together tell the reader to treat the news with care."
+    },
+    {
+      "id": "fen-conditional-aurait-coute",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Now for a past event (the verb only, in the past form of the same mood): *D'après nos informations, le chantier (coûter) deux fois plus que prévu.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The past conditional is the auxiliary in the conditional + the past participle.",
+        "*Coûter* takes *avoir*."
+      ],
+      "answers": [
+        "aurait coûté",
+        "aurait couté"
+      ],
+      "feedback": [
+        {
+          "match": "a coûté",
+          "message": "Not yet: the passé composé presents the cost as confirmed. For unconfirmed information: *aurait coûté*."
+        },
+        {
+          "match": "coûterait",
+          "message": "Almost: that is the present conditional. For a past event, use the past conditional: *aurait coûté*."
+        },
+        {
+          "match": "serait coûté",
+          "message": "Not yet: *coûter* takes *avoir*: *aurait coûté*."
+        }
+      ],
+      "solution": "For a past event, the press uses the **past conditional**: *D'après nos informations, le chantier **aurait coûté** deux fois plus que prévu* (\"reportedly cost\"). *A coûté* would present the figure as established."
+    },
+    {
+      "id": "fen-pretend-shows-doubt",
+      "type": "choice",
+      "prompt": "Which verb tells the reader that the journalist does **not** believe the mayor? *Le maire ___ que la ville n'a reçu aucune plainte.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Three of these verbs are neutral.",
+        "One is a false friend of an English verb meaning \"to make believe\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "prétend",
+          "correct": true,
+          "feedback": "Yes: *prétendre* means \"to claim\", and puts the claim in doubt."
+        },
+        {
+          "id": "b",
+          "label": "indique",
+          "correct": false,
+          "feedback": "Not yet: *indiquer* is neutral; it reports without judging."
+        },
+        {
+          "id": "c",
+          "label": "précise",
+          "correct": false,
+          "feedback": "Not yet: *préciser* is neutral; it adds a detail."
+        },
+        {
+          "id": "d",
+          "label": "annonce",
+          "correct": false,
+          "feedback": "Not yet: *annoncer* is neutral; it presents news."
+        }
+      ],
+      "solution": "***Prétendre*** means \"to claim\", with a hint that the claim is false: the journalist distances himself or herself. *Indiquer*, *préciser* and *annoncer* are neutral. Remember that \"to pretend\" is *faire semblant*."
+    },
+    {
+      "id": "fen-verbs-of-admission",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which verbs present a statement as an **admission** of something unfavourable to the speaker? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Imagine each verb in *Le ministre ___ que le projet a pris du retard.*",
+        "Which ones suggest he would rather not have said it?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "reconnaître",
+          "correct": true,
+          "feedback": "Yes: *il reconnaît que…* presents a fact he has to accept."
+        },
+        {
+          "id": "b",
+          "label": "admettre",
+          "correct": true,
+          "feedback": "Yes: *admettre* is an admission."
+        },
+        {
+          "id": "c",
+          "label": "concéder",
+          "correct": true,
+          "feedback": "Yes: *concéder* is to grant a point to the other side."
+        },
+        {
+          "id": "d",
+          "label": "marteler",
+          "correct": false,
+          "feedback": "Not yet: *marteler* is to hammer a point home, with insistence, not reluctance."
+        },
+        {
+          "id": "e",
+          "label": "se féliciter de",
+          "correct": false,
+          "feedback": "Not yet: *se féliciter de* is to be pleased with something."
+        },
+        {
+          "id": "f",
+          "label": "souligner",
+          "correct": false,
+          "feedback": "Not yet: *souligner* is to stress a point the speaker wants heard."
+        }
+      ],
+      "solution": "***Reconnaître***, ***admettre*** and ***concéder*** present the statement as an admission, and as true; *avouer* goes further and suggests a fault. *Marteler* and *souligner* insist; *se féliciter de* expresses satisfaction."
+    },
+    {
+      "id": "fen-incise-a-t-elle-declare",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete with *déclarer* in the passé composé and the pronoun *elle*: *« La réforme est nécessaire », ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "After a quotation, the subject comes after the verb.",
+        "Between two vowels, add *-t-*."
+      ],
+      "answers": [
+        "a-t-elle déclaré"
+      ],
+      "feedback": [
+        {
+          "match": "elle a déclaré",
+          "message": "Almost: after a quotation, the subject and verb are inverted: *a-t-elle déclaré*."
+        },
+        {
+          "match": "a-elle déclaré",
+          "message": "Almost: between *a* and *elle*, add *-t-*: *a-t-elle déclaré*."
+        },
+        {
+          "match": "a t-elle déclaré",
+          "message": "Almost: a hyphen on each side of the *t*: *a-t-elle déclaré*."
+        },
+        {
+          "match": "a-t'elle déclaré",
+          "message": "Almost: the *t* takes hyphens, not an apostrophe: *a-t-elle déclaré*."
+        },
+        {
+          "match": "déclare-t-elle",
+          "message": "Good French, in the present. The prompt asks for the passé composé: *a-t-elle déclaré*."
+        }
+      ],
+      "solution": "In an *incise* after a quotation, the subject follows the verb: *« La réforme est nécessaire », **a-t-elle déclaré**.* With a noun: *…, a déclaré la ministre.* The *-t-* separates two vowels, with a hyphen on each side."
+    },
+    {
+      "id": "fen-name-the-litote",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Name the figure, in French (one word, with or without the article): Chimène says to Rodrigue *Va, je ne te hais point*, meaning *I love you*.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "She says less, in order to mean more.",
+        "The figure is feminine in French and starts with *l*."
+      ],
+      "answers": [
+        "litote",
+        "la litote",
+        "une litote",
+        "c'est une litote"
+      ],
+      "feedback": [
+        {
+          "match": "euphémisme",
+          "message": "Not yet: a euphemism softens; this figure says less in order to mean **more**. It is a *litote*."
+        },
+        {
+          "match": "un euphémisme",
+          "message": "Not yet: a euphemism softens; this figure says less in order to mean **more**. It is a *litote*."
+        },
+        {
+          "match": "antithèse",
+          "message": "Not yet: an antithesis sets opposites side by side. Saying less to mean more is a *litote*."
+        },
+        {
+          "match": "ironie",
+          "message": "Not yet: irony says the opposite of what it means. Chimène means what she says, and more: a *litote*."
+        }
+      ],
+      "solution": "It is a ***litote***: saying less in order to mean more. *Je ne te hais point* (\"I do not hate you\") means *I love you*, the only way Chimène's honour allows her to say it (Corneille, *Le Cid*, III, 4). Everyday litotes: *Ce n'est pas bête*, *Ce n'est pas une mince affaire*."
+    },
+    {
+      "id": "fen-spot-the-preterition",
+      "type": "choice",
+      "prompt": "*Je ne parlerai pas du budget, qui a doublé, ni des promesses non tenues.* Which figure is this?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The speaker says he will not mention something…",
+        "…and mentions it in the same breath."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "la prétérition",
+          "correct": true,
+          "feedback": "Yes: claiming not to speak of something while speaking of it."
+        },
+        {
+          "id": "b",
+          "label": "l'anaphore",
+          "correct": false,
+          "feedback": "Not yet: an anaphora repeats a word at the start of successive phrases. Here the speaker says what he claims he will not say."
+        },
+        {
+          "id": "c",
+          "label": "la litote",
+          "correct": false,
+          "feedback": "Not yet: a litote says less to mean more. This is a *prétérition*."
+        },
+        {
+          "id": "d",
+          "label": "l'hyperbole",
+          "correct": false,
+          "feedback": "Not yet: an hyperbole exaggerates. Here the trick is announcing silence while speaking."
+        }
+      ],
+      "solution": "***La prétérition*** says what it claims not to say: *Je ne parlerai pas du budget, qui a doublé…* It lets a writer slip in an attack while seeming above it. The Valmont op-ed opens with two: *Je ne reviendrai pas sur… Je ne parlerai pas non plus…*"
+    },
+    {
+      "id": "fen-plan-social-euphemism",
+      "type": "choice",
+      "prompt": "A news report says that a factory has announced *un plan social*. What has it announced?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This is a euphemism of the business pages.",
+        "It softens bad news for the employees."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Job cuts",
+          "correct": true,
+          "feedback": "Yes: *un plan social* is a programme of redundancies, with measures to accompany them."
+        },
+        {
+          "id": "b",
+          "label": "A new welfare programme for its staff",
+          "correct": false,
+          "feedback": "Not yet: that is what the words seem to say, which is the point of a euphemism. It means job cuts."
+        },
+        {
+          "id": "c",
+          "label": "A staff party",
+          "correct": false,
+          "feedback": "Not yet: *social* here refers to employment. *Un plan social* means job cuts."
+        },
+        {
+          "id": "d",
+          "label": "A plan to build social housing",
+          "correct": false,
+          "feedback": "Not yet: social housing is *le logement social*. *Un plan social* means job cuts."
+        }
+      ],
+      "solution": "***Un plan social*** (officially in France, *un plan de sauvegarde de l'emploi*, a \"job-saving plan\") means **job cuts**. It is a euphemism: it softens something unpleasant. Others from the news: *un ajustement tarifaire* (a price rise), *il nous a quittés* (he died)."
+    },
+    {
+      "id": "fen-french-acronym-for-nato",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Give the French acronym for **NATO**, with its article.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "In French it is the *Organisation du traité de l'Atlantique Nord*.",
+        "Take the initials in French order."
+      ],
+      "answers": [
+        "l'OTAN",
+        "OTAN"
+      ],
+      "feedback": [
+        {
+          "match": "l'NATO",
+          "message": "Not yet: French uses its own acronym, from *Organisation du traité de l'Atlantique Nord*: *l'OTAN*."
+        },
+        {
+          "match": "le NATO",
+          "message": "Not yet: French uses its own acronym, *l'OTAN* (*Organisation du traité de l'Atlantique Nord*)."
+        },
+        {
+          "match": "la NATO",
+          "message": "Not yet: French uses its own acronym, *l'OTAN* (*Organisation du traité de l'Atlantique Nord*)."
+        }
+      ],
+      "solution": "NATO is ***l'OTAN***, *Organisation du traité de l'Atlantique Nord*: the letters come in French order because adjectives follow the noun. Likewise the UN is *l'ONU*, DNA *l'ADN*, AI *l'IA*. *L'OTAN* is read as a word and is feminine, like *organisation*."
+    },
+    {
+      "id": "fen-zola-quon-ose-subjunctive",
+      "type": "choice",
+      "prompt": "Zola ends his letter: *Qu'on ose donc me traduire en cour d'assises et que l'enquête ait lieu au grand jour !* What are *ose* and *ait*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Ait* can only be one mood.",
+        "There is no main verb such as *je veux*: the *que* clause stands alone."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Subjunctives used alone, to express a challenge or an order to a third person",
+          "correct": true,
+          "feedback": "Yes: *Qu'on ose…!* means \"Let them dare…!\""
+        },
+        {
+          "id": "b",
+          "label": "Present indicatives",
+          "correct": false,
+          "feedback": "Not yet: *ait* is the subjunctive of *avoir*; the indicative would be *a*."
+        },
+        {
+          "id": "c",
+          "label": "Imperatives",
+          "correct": false,
+          "feedback": "Not yet: the imperative has no third person. French uses *que* + subjunctive instead."
+        },
+        {
+          "id": "d",
+          "label": "Conditionals",
+          "correct": false,
+          "feedback": "Not yet: the conditional of *avoir* is *aurait*. *Ait* is a subjunctive."
+        }
+      ],
+      "solution": "With no main verb, ***que* + subjunctive** gives an order or a wish to a third person, where the imperative cannot: *Qu'on ose donc me traduire en cour d'assises* (\"Let them dare to bring me before the assize court\"), *que l'enquête ait lieu au grand jour*. Zola follows it with two words: *J'attends.*"
+    },
+    {
+      "id": "fen-wire-story-features",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which features belong to the **wire story** about Valmont-sur-Lac, rather than to the op-ed? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A wire story reports facts and signals what is unconfirmed.",
+        "An op-ed argues, and uses figures of rhetoric."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "The vote count: par 21 voix contre 12",
+          "correct": true,
+          "feedback": "Yes: a precise, checkable fact in the opening sentence."
+        },
+        {
+          "id": "b",
+          "label": "The conditional envisagerait, with an unnamed source",
+          "correct": true,
+          "feedback": "Yes: it marks information the agency has not confirmed."
+        },
+        {
+          "id": "c",
+          "label": "The place and date at the start: Valmont-sur-Lac, 14 mars",
+          "correct": true,
+          "feedback": "Yes: the dateline of a news story."
+        },
+        {
+          "id": "d",
+          "label": "Je ne reviendrai pas sur la manière dont cette décision a été prise",
+          "correct": false,
+          "feedback": "Not yet: this prétérition opens the op-ed."
+        },
+        {
+          "id": "e",
+          "label": "On nous promet une ville apaisée ; nous aurons une ville vide.",
+          "correct": false,
+          "feedback": "Not yet: this antithesis belongs to the op-ed."
+        },
+        {
+          "id": "f",
+          "label": "Faut-il vraiment sacrifier le cœur de Valmont à une idée à la mode ?",
+          "correct": false,
+          "feedback": "Not yet: this rhetorical question closes the op-ed."
+        }
+      ],
+      "solution": "The wire story opens with a **dateline**, gives **checkable facts** (who, what, when, *21 voix contre 12*), quotes and names its sources, and marks the unconfirmed with a **conditional** (*envisagerait*). The op-ed argues openly with a prétérition, an antithesis, hyperbole and a rhetorical question. The first three features belong to the wire story."
+    }
+  ]
+}

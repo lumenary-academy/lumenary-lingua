@@ -1,0 +1,471 @@
+{
+  "lesson": "spoken-french-and-humour",
+  "exercises": [
+    {
+      "id": "fen-chais-pas-in-writing",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Write in standard written French: *Chais pas.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Chais* is two words run together, and one word has disappeared.",
+        "In writing, negation has two parts."
+      ],
+      "answers": [
+        "Je ne sais pas"
+      ],
+      "feedback": [
+        {
+          "match": "Je sais pas",
+          "message": "Almost: that is still the spoken form. In writing, keep *ne*: *Je ne sais pas.*"
+        },
+        {
+          "match": "Je ne sais",
+          "message": "That is correct, but literary (*ne* without *pas*). The everyday written form is *Je ne sais pas.*"
+        },
+        {
+          "match": "J'sais pas",
+          "message": "Almost: in writing, restore the *e* and the *ne*: *Je ne sais pas.*"
+        }
+      ],
+      "solution": "*Chais pas* is ***je ne sais pas*** with the *ne* dropped and *je sais* shrunk to one *ch* sound. You will hear it constantly; in writing, use *Je ne sais pas.*"
+    },
+    {
+      "id": "fen-du-coup-means-so",
+      "type": "choice",
+      "prompt": "*J'ai raté le bus, du coup je suis venue à pied.* What does *du coup* mean here?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look at the link between the two halves of the sentence.",
+        "Missing the bus is the cause; walking is the…?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "so, as a result",
+          "correct": true,
+          "feedback": "Yes. *Du coup* introduces a consequence."
+        },
+        {
+          "id": "b",
+          "label": "suddenly",
+          "correct": false,
+          "feedback": "Not yet: \"suddenly\" is *tout à coup* or *soudain*. *Du coup* means \"so\"."
+        },
+        {
+          "id": "c",
+          "label": "at once",
+          "correct": false,
+          "feedback": "Not yet: \"at once\" is *tout de suite* or *d'un coup*. *Du coup* means \"so, as a result\"."
+        },
+        {
+          "id": "d",
+          "label": "by chance",
+          "correct": false,
+          "feedback": "Not yet: \"by chance\" is *par hasard*. *Du coup* introduces a consequence."
+        }
+      ],
+      "solution": "***Du coup*** means \"so, as a result\": *J'ai raté le bus, du coup je suis venue à pied.* It is extremely common in speech in France. In careful writing, use *donc*, *par conséquent* or *si bien que*. Don't confuse it with *tout à coup*, \"suddenly\"."
+    },
+    {
+      "id": "fen-undo-dislocation-cafe",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Rewrite in careful written French, **without dislocation** (no element set apart by a comma): *Le café, je l'aime pas.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Put *le café* back in its place as the object, so you no longer need *l'*.",
+        "And restore the written negation."
+      ],
+      "answers": [
+        "Je n'aime pas le café"
+      ],
+      "feedback": [
+        {
+          "match": "Le café, je ne l'aime pas",
+          "message": "Correct written French, and the negation is right, but the sentence is still dislocated. Put *le café* after the verb: *Je n'aime pas le café.*"
+        },
+        {
+          "match": "Je l'aime pas le café",
+          "message": "Not yet: drop *l'* once *le café* is the object, and restore *ne*: *Je n'aime pas le café.*"
+        },
+        {
+          "match": "Je ne l'aime pas, le café",
+          "message": "Almost: that is a dislocation to the right. Write *Je n'aime pas le café.*"
+        },
+        {
+          "match": "J'aime pas le café",
+          "message": "Almost: in writing, restore *ne*: *Je n'aime pas le café.*"
+        },
+        {
+          "match": "Je ne aime pas le café",
+          "message": "Almost: *ne* elides before a vowel: *Je n'aime pas le café.*"
+        }
+      ],
+      "solution": "Spoken French names the topic first (*le café*) and repeats it with a pronoun (*l'*). Written French puts the noun in its normal place and keeps *ne*: ***Je n'aime pas le café.***"
+    },
+    {
+      "id": "fen-spot-the-dislocations",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which sentences contain a dislocation (an element set apart and taken up, or announced, by a pronoun)? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look for a noun or stressed pronoun set apart by a comma.",
+        "Is the same person or thing mentioned twice, once by a pronoun?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Il est sympa, ton frère.",
+          "correct": true,
+          "feedback": "Yes: *il* announces *ton frère*, which comes at the end."
+        },
+        {
+          "id": "b",
+          "label": "Ce film, je l'ai vu trois fois.",
+          "correct": true,
+          "feedback": "Yes: *ce film* is the topic, taken up by *l'*."
+        },
+        {
+          "id": "c",
+          "label": "Moi, je préfère le thé.",
+          "correct": true,
+          "feedback": "Yes: the stressed *moi* is set apart and taken up by *je*."
+        },
+        {
+          "id": "d",
+          "label": "Ton frère est sympa.",
+          "correct": false,
+          "feedback": "Not yet: this is ordinary word order, with nothing set apart."
+        },
+        {
+          "id": "e",
+          "label": "J'ai vu ce film trois fois.",
+          "correct": false,
+          "feedback": "Not yet: *ce film* is in its normal place as the object."
+        }
+      ],
+      "solution": "In a **dislocation**, an element is detached, at the start or the end, and a pronoun stands for it inside the sentence: *Ce film, je **l'**ai vu*; ***Il** est sympa, ton frère*; *Moi, **je** préfère le thé.* The first three sentences are dislocated; the last two use plain written word order."
+    },
+    {
+      "id": "fen-on-est-arrives-en-retard",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Say it as most people would in conversation, with *on* instead of *nous*: *Nous sommes arrivés en retard.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*On* takes the same verb form as *il* or *elle*.",
+        "The participle may still agree with the people meant."
+      ],
+      "answers": [
+        "On est arrivés en retard",
+        "On est arrivé en retard"
+      ],
+      "feedback": [
+        {
+          "match": "On sont arrivés en retard",
+          "message": "Not yet: *on* always takes a singular verb: *on est*."
+        },
+        {
+          "match": "On a arrivé en retard",
+          "message": "Not yet: *arriver* takes *être*: *On est arrivés en retard.*"
+        },
+        {
+          "match": "On a arrivés en retard",
+          "message": "Not yet: *arriver* takes *être*: *On est arrivés en retard.*"
+        },
+        {
+          "match": "On est arrivées en retard",
+          "message": "Almost: that would be right for a group of women, but *arrivés* in the original shows a masculine or mixed group: *On est arrivés en retard.*"
+        }
+      ],
+      "solution": "With ***on*** meaning *nous*, the verb is singular (*on est*), and the participle usually agrees with the people meant: ***On est arrivés en retard.*** The masculine singular *arrivé* is also found. For a group of women: *On est arrivées.*"
+    },
+    {
+      "id": "fen-faut-que-jy-aille-written",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Write in standard written French: *Faut que j'y aille.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Falloir* is impersonal: what subject has disappeared?",
+        "Keep the subjunctive *aille*."
+      ],
+      "answers": [
+        "Il faut que j'y aille"
+      ],
+      "feedback": [
+        {
+          "match": "Il faut que j'y vais",
+          "message": "Not yet: *il faut que* takes the subjunctive: *que j'y aille*."
+        },
+        {
+          "match": "Il faut que je y aille",
+          "message": "Almost: *je* elides before *y*: *que j'y aille*."
+        },
+        {
+          "match": "Il faut que j'aille",
+          "message": "Almost: keep *y*, which stands for the place: *Il faut que j'y aille.*"
+        }
+      ],
+      "solution": "In speech, impersonal ***il*** often drops: *Faut que…*, *Paraît que…*, *Y a…*. In writing it comes back: ***Il faut que j'y aille.*** The subjunctive *aille* stays as it was."
+    },
+    {
+      "id": "fen-cest-plate-montreal",
+      "type": "choice",
+      "prompt": "A friend in Montréal says about a film: *C'est plate, ce film-là.* What does she think of it?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Plate* is a Québec word for a feeling, not a shape.",
+        "It is the opposite of *c'est le fun*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "It's boring.",
+          "correct": true,
+          "feedback": "Yes. In Québec, *c'est plate* means \"it's boring\" (or \"too bad\")."
+        },
+        {
+          "id": "b",
+          "label": "It's very sad.",
+          "correct": false,
+          "feedback": "Not yet: \"sad\" is *triste*. In Québec, *c'est plate* means \"it's boring\"."
+        },
+        {
+          "id": "c",
+          "label": "It's great fun.",
+          "correct": false,
+          "feedback": "Not yet: that would be *c'est le fun*. *C'est plate* is the opposite."
+        },
+        {
+          "id": "d",
+          "label": "It's very short.",
+          "correct": false,
+          "feedback": "Not yet: \"short\" is *court*. *C'est plate* means \"it's boring\"."
+        }
+      ],
+      "solution": "In Québec, ***c'est plate*** means \"it's boring\" (and *c'est plate que…*, \"it's too bad that…\"); its opposite is *c'est le fun*. Note also the dislocation: *ce film-là* comes at the end, announced by *c'*."
+    },
+    {
+      "id": "fen-boulot-in-standard-french",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Replace the familiar word with a standard one, and write the whole sentence: *J'ai trouvé un boulot à Genève.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Boulot* is familiar for a job.",
+        "Two standard nouns will do, one of them from the CV vocabulary."
+      ],
+      "answers": [
+        "J'ai trouvé un travail à Genève",
+        "J'ai trouvé un emploi à Genève",
+        "J'ai trouvé du travail à Genève",
+        "J'ai trouvé un poste à Genève"
+      ],
+      "feedback": [
+        {
+          "match": "J'ai trouvé un job à Genève",
+          "message": "Common, but *job* is familiar too (and an anglicism). In standard French: *un emploi*, *un travail* or *un poste*."
+        },
+        {
+          "match": "J'ai trouvé une job à Genève",
+          "message": "That is the Québec gender of a familiar word. In standard French: *un emploi*, *un travail* or *un poste*."
+        },
+        {
+          "match": "J'ai trouvé une travail à Genève",
+          "message": "Almost: *travail* is masculine: *un travail*."
+        }
+      ],
+      "solution": "*Le boulot* is familiar for ***le travail*** or ***un emploi***: *J'ai trouvé un emploi à Genève* (or *un travail*, *un poste*, *du travail*). *Bosser* is likewise familiar for *travailler*."
+    },
+    {
+      "id": "fen-how-chelou-was-made",
+      "type": "choice",
+      "prompt": "*Chelou* (shady, weird) is a verlan word. How was it made?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Verlan is itself a verlan word, from *l'envers*.",
+        "Say *chelou* backwards, syllable by syllable."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "By reversing the syllables of louche",
+          "correct": true,
+          "feedback": "Yes: *lou-che* → *che-lou*."
+        },
+        {
+          "id": "b",
+          "label": "From an English word",
+          "correct": false,
+          "feedback": "Not yet: verlan works inside French, by turning words back to front: *louche* → *chelou*."
+        },
+        {
+          "id": "c",
+          "label": "By shortening chez lui",
+          "correct": false,
+          "feedback": "Not yet: it comes from *louche*, with its syllables reversed."
+        },
+        {
+          "id": "d",
+          "label": "By putting l in front and adding -em, as butchers did",
+          "correct": false,
+          "feedback": "Not yet: that is *louchébem*, the butchers' code. Verlan reverses syllables: *louche* → *chelou*."
+        }
+      ],
+      "solution": "**Verlan** reverses the syllables of a word (*l'envers* → *verlan*): *louche* → *chelou*, *fou* → *ouf*, *femme* → *meuf*. Recognise these words; they mark age, group and place, and are best left to those who grew up with them."
+    },
+    {
+      "id": "fen-where-the-sacres-come-from",
+      "type": "choice",
+      "prompt": "Québec's strongest swear words, the *sacres*, are mostly distorted forms of which kind of word?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Think of what was most sacred in traditional Québec society.",
+        "*Tabernacle*, *calice*, *hostie*…"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Words for objects of the Catholic Mass",
+          "correct": true,
+          "feedback": "Yes: the tabernacle, the chalice, the host, the ciborium."
+        },
+        {
+          "id": "b",
+          "label": "English borrowings",
+          "correct": false,
+          "feedback": "Not yet: the *sacres* come from the vocabulary of the Catholic Church."
+        },
+        {
+          "id": "c",
+          "label": "Words for parts of the body",
+          "correct": false,
+          "feedback": "Not yet: that is where many languages find their swear words, but Québec's strongest come from the Church."
+        },
+        {
+          "id": "d",
+          "label": "Words from Indigenous languages",
+          "correct": false,
+          "feedback": "Not yet: the *sacres* are distorted words of the Catholic liturgy."
+        }
+      ],
+      "solution": "The ***sacres*** are distorted names of objects of the Catholic Mass (*tabernacle*, *calice*, *hostie*, *ciboire*). Because the Church shaped daily life in Québec for centuries, profaning its words was the strongest taboo; they can still give real offence. France once swore in the same spirit with *morbleu* and *parbleu*, where *bleu* disguises *Dieu*."
+    },
+    {
+      "id": "fen-comble-boulanger-petrin",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete the joke with one word: *Quel est le comble pour un boulanger ? D'être dans le ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The word names the trough where a baker kneads dough.",
+        "*Être dans le …* also means \"to be in a fix\"."
+      ],
+      "answers": [
+        "pétrin"
+      ],
+      "feedback": [
+        {
+          "match": "four",
+          "message": "A baker's word, but not the idiom. The joke needs *être dans le pétrin*, \"to be in a fix\"."
+        },
+        {
+          "match": "pain",
+          "message": "Not yet: the joke rests on an idiom, *être dans le pétrin*, \"to be in a fix\"."
+        }
+      ],
+      "solution": "***Le pétrin*** is the kneading trough, and ***être dans le pétrin*** means \"to be in a fix\": the height of bad luck for a baker is to be stuck in his own trough. *Combles* play on idioms in the same way: a gardener *raconte des salades* (tells tall stories)."
+    },
+    {
+      "id": "fen-cyrano-lettres-two-meanings",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Cyrano ends his tirade: *« …et de lettres / Vous n'avez que les trois qui forment le mot : sot ! »* Which meanings of *lettres* does the joke use? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Avoir des lettres* is an old way of saying someone is cultivated.",
+        "Count the letters in *sot*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "learning, literary culture",
+          "correct": true,
+          "feedback": "Yes: *avoir des lettres* is to be well read, which the viscount is not."
+        },
+        {
+          "id": "b",
+          "label": "letters of the alphabet",
+          "correct": true,
+          "feedback": "Yes: the only \"letters\" he has are *s*, *o*, *t*."
+        },
+        {
+          "id": "c",
+          "label": "letters sent by post",
+          "correct": false,
+          "feedback": "Not yet: correspondence plays no part here. The pun is between learning and the alphabet."
+        },
+        {
+          "id": "d",
+          "label": "titles of nobility",
+          "correct": false,
+          "feedback": "Not yet: those are *lettres de noblesse*, but the joke turns on learning and the alphabet."
+        }
+      ],
+      "solution": "The pun works on two meanings of ***lettres***: \"learning, literature\" (*un homme de lettres*) and \"letters of the alphabet\". The viscount has no learning, only the three letters of ***sot*** (fool). The passé simple *vous n'en eûtes* adds to the joke: Cyrano insults him in the loftiest style."
+    },
+    {
+      "id": "fen-cetait-du-second-degre",
+      "type": "choice",
+      "prompt": "After a remark that falls flat, your colleague says: *Mais c'était du second degré !* What does she mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Au premier degré* means \"literally\".",
+        "What is the second level of meaning?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "I was being ironic; don't take it literally.",
+          "correct": true,
+          "feedback": "Yes. *Le second degré* is irony that is not announced."
+        },
+        {
+          "id": "b",
+          "label": "It was a second-rate joke.",
+          "correct": false,
+          "feedback": "Not yet: she is not judging the joke's quality, but saying it was ironic."
+        },
+        {
+          "id": "c",
+          "label": "I had already said it once.",
+          "correct": false,
+          "feedback": "Not yet: *second degré* is about irony, not repetition."
+        },
+        {
+          "id": "d",
+          "label": "It was a quotation.",
+          "correct": false,
+          "feedback": "Not yet: a quotation is *une citation*. *Du second degré* means \"ironic\"."
+        }
+      ],
+      "solution": "***Le second degré*** is irony: saying something you don't mean and trusting the listener to hear it. *Prendre quelque chose **au premier degré*** is to take it literally. A *pince-sans-rire* is a deadpan joker."
+    }
+  ]
+}

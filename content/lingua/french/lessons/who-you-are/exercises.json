@@ -1,0 +1,514 @@
+{
+  "lesson": "who-you-are",
+  "exercises": [
+    {
+      "id": "fen-we-are-students",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **We are students.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"We are\" is *nous sommes*, or *on est* in everyday speech.",
+        "After *être*, a job or status takes no article, and it agrees in the plural."
+      ],
+      "answers": [
+        "Nous sommes étudiants",
+        "Nous sommes étudiantes",
+        "On est étudiants",
+        "On est étudiantes",
+        "Nous sommes des étudiants",
+        "Nous sommes des étudiantes",
+        "On est des étudiants",
+        "On est des étudiantes"
+      ],
+      "feedback": [
+        {
+          "match": "Nous sommes étudiant",
+          "message": "Almost: there are several of you, so add a (silent) *-s*: *étudiants*."
+        },
+        {
+          "match": "Nous êtes étudiants",
+          "message": "Not yet: *êtes* goes with *vous*. With *nous*, the form is *sommes*."
+        },
+        {
+          "match": "Nous sont étudiants",
+          "message": "Not yet: *sont* goes with *ils* and *elles*. With *nous*, the form is *sommes*."
+        }
+      ],
+      "solution": "**Nous sommes étudiants** (or *étudiantes* if the group is all women). In everyday speech, *On est étudiants*: *on* means \"we\" and takes the *il / elle* verb form, *est*. There is no article after *être* with a job or status, and the noun agrees: plural *-s*, feminine *-e*. (*Nous sommes des étudiants* is also correct; it classes you as \"some students\" rather than naming your status, and it is the form to use as soon as you add a description: *Nous sommes des étudiants de Dakar.*)"
+    },
+    {
+      "id": "fen-she-is-a-doctor",
+      "type": "choice",
+      "prompt": "Which sentence correctly says **She's a doctor**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "English puts *a* before the job. Does French, after *être*?",
+        "*Médecin* has one form; the article, when there is one, shows who is meant."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Elle est médecin.",
+          "correct": true,
+          "feedback": "Yes. After *être*, a bare job takes no article."
+        },
+        {
+          "id": "b",
+          "label": "Elle est une médecin.",
+          "correct": false,
+          "feedback": "Not yet: after *il / elle est*, French drops the article before a job. (With *c'est* it returns: *C'est une médecin.*)"
+        },
+        {
+          "id": "c",
+          "label": "Elle est un médecin.",
+          "correct": false,
+          "feedback": "Not yet: no article after *elle est* with a job."
+        },
+        {
+          "id": "d",
+          "label": "C'est médecin.",
+          "correct": false,
+          "feedback": "Not yet: *c'est* needs an article before a noun: *C'est une médecin.*"
+        }
+      ],
+      "solution": "**Elle est médecin.** With *il / elle est*, a job works like an adjective, with no article. With *c'est*, the article comes back: *C'est une médecin*, *C'est un ingénieur*. That is the pattern to use as soon as you add a description: *C'est une bonne médecin.*"
+    },
+    {
+      "id": "fen-i-live-in-senegal",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **I live in Senegal.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"I live\" is *j'habite*.",
+        "*Le Sénégal* is masculine: which little word means \"in\" before a masculine country?"
+      ],
+      "answers": [
+        "J'habite au Sénégal",
+        "Moi, j'habite au Sénégal",
+        "Moi j'habite au Sénégal",
+        "Je vis au Sénégal",
+        "Moi, je vis au Sénégal",
+        "Moi je vis au Sénégal"
+      ],
+      "feedback": [
+        {
+          "match": "J'habite en Sénégal",
+          "message": "Almost: *en* is for feminine countries. *Le Sénégal* is masculine, so it's *au Sénégal*."
+        },
+        {
+          "match": "J'habite à Sénégal",
+          "message": "Almost: *à* is for cities (*à Dakar*). For a masculine country, use *au*: *au Sénégal*."
+        },
+        {
+          "match": "J'habite à le Sénégal",
+          "message": "Almost: *à* + *le* always contracts to *au*: *au Sénégal*."
+        },
+        {
+          "match": "Je habite au Sénégal",
+          "message": "Almost: *je* becomes *j'* before a vowel or an *h muet*: *j'habite*."
+        }
+      ],
+      "solution": "**J'habite au Sénégal.** Masculine countries take *au* (à + le): *au Sénégal, au Canada, au Cameroun*. Feminine countries take *en* (*en France, en Côte d'Ivoire*), plural ones *aux* (*aux États-Unis*), and cities *à* (*à Dakar*)."
+    },
+    {
+      "id": "fen-country-prepositions",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these phrases meaning \"in…\" are correct? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Cities take *à*; feminine countries *en*; masculine countries *au*; plural countries *aux*.",
+        "*La Belgique* is feminine; *le Cameroun* is masculine."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "en France",
+          "correct": true,
+          "feedback": "Yes: *la France* is feminine, so *en*."
+        },
+        {
+          "id": "b",
+          "label": "au Canada",
+          "correct": true,
+          "feedback": "Yes: *le Canada* is masculine, so *au*."
+        },
+        {
+          "id": "c",
+          "label": "à Genève",
+          "correct": true,
+          "feedback": "Yes: a city takes *à*."
+        },
+        {
+          "id": "d",
+          "label": "aux États-Unis",
+          "correct": true,
+          "feedback": "Yes: *les États-Unis* is plural, so *aux*."
+        },
+        {
+          "id": "e",
+          "label": "en Cameroun",
+          "correct": false,
+          "feedback": "Not this one: *le Cameroun* is masculine, so *au Cameroun*."
+        },
+        {
+          "id": "f",
+          "label": "au Belgique",
+          "correct": false,
+          "feedback": "Not this one: *la Belgique* is feminine, so *en Belgique*."
+        }
+      ],
+      "solution": "**en France, au Canada, à Genève, aux États-Unis.** The choice depends on the place: *à* + city; *en* + feminine country (most end in *-e*); *au* + masculine country; *aux* + plural country. So *au Cameroun* and *en Belgique*."
+    },
+    {
+      "id": "fen-marie-eve-is-canadian",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **Marie-Ève is Canadian.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Use *est*, the *il / elle* form of *être*.",
+        "Marie-Ève is a woman, and *canadien* follows the *-ien → -ienne* pattern."
+      ],
+      "answers": [
+        "Marie-Ève est canadienne"
+      ],
+      "feedback": [
+        {
+          "match": "Marie-Ève est canadien",
+          "message": "Almost: the nationality agrees with Marie-Ève, a woman: *canadien* becomes *canadienne*."
+        },
+        {
+          "match": "Marie-Ève est canadiene",
+          "message": "Almost: *-ien* becomes *-ienne*, with a double *n*: *canadienne*."
+        },
+        {
+          "match": "Marie-Ève est une canadienne",
+          "message": "Almost: after *être*, a nationality takes no article: *Marie-Ève est canadienne.*"
+        }
+      ],
+      "solution": "**Marie-Ève est canadienne.** Nationalities agree with the person: *-ien* becomes *-ienne* (*canadien → canadienne*, *ivoirien → ivoirienne*). In French the nationality adjective has no capital letter, and no article after *être*."
+    },
+    {
+      "id": "fen-fatou-is-a-nurse",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **Fatou is a nurse.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The word for a nurse is *infirmier* for a man. What is it for a woman?",
+        "Remember what happens to *a* after *être* with a job."
+      ],
+      "answers": [
+        "Fatou est infirmière"
+      ],
+      "feedback": [
+        {
+          "match": "Fatou est une infirmière",
+          "message": "Almost: after *être*, a job has no article: *Fatou est infirmière.*"
+        },
+        {
+          "match": "Fatou est infirmier",
+          "message": "Almost: Fatou is a woman, so *infirmier* becomes *infirmière*."
+        }
+      ],
+      "solution": "**Fatou est infirmière.** Two rules meet here: *-ier* becomes *-ière* in the feminine (*infirmier → infirmière*), and a job after *être* takes no article. With *c'est*, you would say *C'est une infirmière.*"
+    },
+    {
+      "id": "fen-three-ways-are-you-french",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "You meet a man you don't know. Which of these correctly ask him **Are you French?** Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "French has three ways to ask a yes/no question.",
+        "Check the small words: *est-ce que* has three parts, and inversion needs a hyphen."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Vous êtes français ?",
+          "correct": true,
+          "feedback": "Yes: a statement with a rising voice. The most common way in conversation."
+        },
+        {
+          "id": "b",
+          "label": "Est-ce que vous êtes français ?",
+          "correct": true,
+          "feedback": "Yes: *est-ce que* in front of an ordinary sentence."
+        },
+        {
+          "id": "c",
+          "label": "Êtes-vous français ?",
+          "correct": true,
+          "feedback": "Yes: inversion, verb before pronoun, with a hyphen. More formal."
+        },
+        {
+          "id": "d",
+          "label": "Est-ce vous êtes français ?",
+          "correct": false,
+          "feedback": "Not this one: the phrase is *est-ce que*, all three parts."
+        },
+        {
+          "id": "e",
+          "label": "Êtes vous français ?",
+          "correct": false,
+          "feedback": "Not this one: in inversion the verb and pronoun are joined by a hyphen: *Êtes-vous*."
+        }
+      ],
+      "solution": "All three patterns work: **intonation** (*Vous êtes français ?*), **est-ce que** (*Est-ce que vous êtes français ?*) and **inversion** (*Êtes-vous français ?*). None needs a word for *do*. Intonation is the most common in speech; inversion is the most formal and is usual in writing."
+    },
+    {
+      "id": "fen-where-do-you-live-inversion",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Ask a stranger **Where do you live?**, using inversion (the verb before the pronoun).",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Start with the question word *où*.",
+        "With *vous*, the verb is *habitez*; put it before *vous* and join them with a hyphen."
+      ],
+      "answers": [
+        "Où habitez-vous",
+        "Où vivez-vous"
+      ],
+      "feedback": [
+        {
+          "match": "Où vous habitez",
+          "message": "That's correct, everyday French, but the exercise asks for inversion: put the verb first, *Où habitez-vous ?*"
+        },
+        {
+          "match": "Vous habitez où",
+          "message": "That's correct, everyday French, but the exercise asks for inversion: *Où habitez-vous ?*"
+        },
+        {
+          "match": "Où est-ce que vous habitez",
+          "message": "That's correct French, but the exercise asks for inversion: *Où habitez-vous ?*"
+        },
+        {
+          "match": "Où habitez vous",
+          "message": "Almost: join the verb and the pronoun with a hyphen: *habitez-vous*."
+        },
+        {
+          "match": "Où habites-tu",
+          "message": "That's the *tu* form. With a stranger, use *vous*: *Où habitez-vous ?*"
+        }
+      ],
+      "solution": "**Où habitez-vous ?** In inversion, the verb comes before the pronoun and the two are joined by a hyphen. The same question by intonation is *Vous habitez où ?*, and with *est-ce que*, *Où est-ce que vous habitez ?*. All three are correct; inversion is the most formal."
+    },
+    {
+      "id": "fen-on-means-we",
+      "type": "choice",
+      "prompt": "A student in Douala tells you: *On est de Douala.* What does she mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "In everyday speech, *on* very often replaces another pronoun.",
+        "She is talking about herself and her friends."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "We're from Douala.",
+          "correct": true,
+          "feedback": "Yes. In speech, *on* is the usual word for \"we\"."
+        },
+        {
+          "id": "b",
+          "label": "One is from Douala.",
+          "correct": false,
+          "feedback": "Not yet: *on* can mean \"one\", but in everyday speech like this it means \"we\"."
+        },
+        {
+          "id": "c",
+          "label": "He's from Douala.",
+          "correct": false,
+          "feedback": "Not yet: \"he\" is *il*. *On* takes the same verb form, but it doesn't mean \"he\"."
+        },
+        {
+          "id": "d",
+          "label": "You're from Douala.",
+          "correct": false,
+          "feedback": "Not yet: \"you\" would be *tu* or *vous*."
+        }
+      ],
+      "solution": "**We're from Douala.** *On* takes the *il / elle* verb form (*on est*), but in everyday speech it means \"we\": *On est de Douala* = *Nous sommes de Douala*. It can also mean \"people in general\": *Ici, on parle français.*"
+    },
+    {
+      "id": "fen-i-come-from-cameroon",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **I come from Cameroon.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"I come\" is *je viens*, from *venir*.",
+        "*Le Cameroun* is masculine, and *de* + *le* contracts."
+      ],
+      "answers": [
+        "Je viens du Cameroun",
+        "Moi, je viens du Cameroun",
+        "Moi je viens du Cameroun",
+        "Je suis du Cameroun",
+        "Moi, je suis du Cameroun",
+        "Moi je suis du Cameroun"
+      ],
+      "feedback": [
+        {
+          "match": "Je viens de Cameroun",
+          "message": "Almost: *le Cameroun* is masculine, and keeps its article: *de* + *le* = *du*: *du Cameroun*."
+        },
+        {
+          "match": "Je viens de le Cameroun",
+          "message": "Almost: *de* + *le* always contracts to *du*: *Je viens du Cameroun.*"
+        },
+        {
+          "match": "Je viens au Cameroun",
+          "message": "Not yet: that means \"I'm coming to Cameroon\". \"From\" is *de*, and *de* + *le* = *du*."
+        },
+        {
+          "match": "Je viens du Cameroon",
+          "message": "Almost: in French the country is spelled *Cameroun*."
+        }
+      ],
+      "solution": "**Je viens du Cameroun.** \"From\" a masculine country is *du* (de + le): *du Canada, du Sénégal*. From a feminine country it's *de* without the article (*de France, d'Allemagne*), from a plural one *des* (*des États-Unis*), and from a city *de* (*de Douala*)."
+    },
+    {
+      "id": "fen-cest-un-ingenieur",
+      "type": "choice",
+      "prompt": "Fill the gap: **___ un ingénieur de Moncton.** (He's an engineer from Moncton.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the word right after the gap: *un*.",
+        "Which phrase takes an article before a job?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "C'est",
+          "correct": true,
+          "feedback": "Yes: *c'est* + *un / une* + job."
+        },
+        {
+          "id": "b",
+          "label": "Il est",
+          "correct": false,
+          "feedback": "Not yet: after *il est*, a job has no article (*Il est ingénieur*). With *un*, use *c'est*."
+        },
+        {
+          "id": "c",
+          "label": "Il",
+          "correct": false,
+          "feedback": "Not yet: the sentence needs a verb."
+        },
+        {
+          "id": "d",
+          "label": "Est",
+          "correct": false,
+          "feedback": "Not yet: French always needs a subject: *il est* or *c'est*."
+        }
+      ],
+      "solution": "**C'est un ingénieur de Moncton.** The pattern is *il / elle est* + bare job (*Il est ingénieur*), but *c'est* + *un / une* + job, especially when more information follows (*de Moncton*, *très bon*)."
+    },
+    {
+      "id": "fen-languages-without-capitals",
+      "type": "choice",
+      "prompt": "Which sentence is written correctly?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the capital letters.",
+        "After *parler*, the article before a language is usually left out."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Je parle français et anglais.",
+          "correct": true,
+          "feedback": "Yes: languages take no capital, and *parler* is usually followed by the bare language."
+        },
+        {
+          "id": "b",
+          "label": "Je parle Français et Anglais.",
+          "correct": false,
+          "feedback": "Not yet: in French, languages are written without a capital: *français, anglais*."
+        },
+        {
+          "id": "c",
+          "label": "Je parle le Français et l'Anglais.",
+          "correct": false,
+          "feedback": "Not yet: no capitals for languages; and after *parler* the article is usually dropped."
+        },
+        {
+          "id": "d",
+          "label": "Je Parle français et anglais.",
+          "correct": false,
+          "feedback": "Not yet: a verb inside a sentence takes no capital."
+        }
+      ],
+      "solution": "**Je parle français et anglais.** Languages and nationality adjectives are written in small letters in French (*le français*, *elle est anglaise*). Only nouns naming people take a capital: *les Français, une Anglaise*."
+    },
+    {
+      "id": "fen-feminine-noun-endings",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Using the endings as clues, which of these nouns are **feminine**? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*-tion*, *-té* and *-ure* usually go with feminine nouns.",
+        "*-age*, *-ment* and *-eau* usually go with masculine nouns."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "information",
+          "correct": true,
+          "feedback": "Yes: *-tion*, feminine: *une information*."
+        },
+        {
+          "id": "b",
+          "label": "culture",
+          "correct": true,
+          "feedback": "Yes: *-ure*, feminine: *la culture*."
+        },
+        {
+          "id": "c",
+          "label": "université",
+          "correct": true,
+          "feedback": "Yes: *-té*, feminine: *l'université* (feminine, though *l'* hides it)."
+        },
+        {
+          "id": "d",
+          "label": "garage",
+          "correct": false,
+          "feedback": "Not this one: *-age*, masculine: *le garage*."
+        },
+        {
+          "id": "e",
+          "label": "gouvernement",
+          "correct": false,
+          "feedback": "Not this one: *-ment*, masculine: *le gouvernement*."
+        },
+        {
+          "id": "f",
+          "label": "gâteau (cake)",
+          "correct": false,
+          "feedback": "Not this one: *-eau*, masculine: *le gâteau*."
+        }
+      ],
+      "solution": "**information, culture, université** are feminine. Endings are good clues, though not rules: *-tion, -té, -ure* are usually feminine; *-age, -ment, -eau* usually masculine. There are exceptions (*la page, l'eau* f., *l'été* m.), so the safest habit is to learn every noun with *un* or *une*."
+    }
+  ]
+}

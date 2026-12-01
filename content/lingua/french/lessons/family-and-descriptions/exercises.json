@@ -1,0 +1,480 @@
+{
+  "lesson": "family-and-descriptions",
+  "exercises": [
+    {
+      "id": "fen-nous-avons-trois-enfants",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Fill the gap with **avoir**: *Nous ___ trois enfants.* (We have three children.) Type only the verb.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The *nous* form of most verbs ends in *-ons*.",
+        "Start from *av-*."
+      ],
+      "answers": [
+        "avons"
+      ],
+      "feedback": [
+        {
+          "match": "avez",
+          "message": "Almost: *avez* goes with *vous*. With *nous*, it's *avons*."
+        },
+        {
+          "match": "ont",
+          "message": "Almost: *ont* goes with *ils* and *elles*. With *nous*, it's *avons*."
+        },
+        {
+          "match": "sommes",
+          "message": "Not yet: *sommes* is from *être* (we are). Having children takes *avoir*: *avons*."
+        }
+      ],
+      "solution": "**avons**: *Nous avons trois enfants.* The present of *avoir*: *j'ai, tu as, il / elle / on a, nous avons, vous avez, ils / elles ont*."
+    },
+    {
+      "id": "fen-ils-ont-not-ils-sont",
+      "type": "choice",
+      "prompt": "Which sentence means **They have two dogs**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You need *avoir*, not *être*.",
+        "Listen for the z sound that links *ils* to the verb."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ils ont deux chiens.",
+          "correct": true,
+          "feedback": "Yes: *ils ont* (\"eel-zon\") is \"they have\"."
+        },
+        {
+          "id": "b",
+          "label": "Ils sont deux chiens.",
+          "correct": false,
+          "feedback": "Not yet: *ils sont* is \"they are\", so this says \"they are two dogs\"."
+        },
+        {
+          "id": "c",
+          "label": "Ils a deux chiens.",
+          "correct": false,
+          "feedback": "Not yet: *a* is the form for *il* or *elle*. With *ils*, it's *ont*."
+        },
+        {
+          "id": "d",
+          "label": "Ils avez deux chiens.",
+          "correct": false,
+          "feedback": "Not yet: *avez* goes with *vous*. With *ils*, it's *ont*."
+        }
+      ],
+      "solution": "**Ils ont deux chiens.** *Ils ont* (they have) and *ils sont* (they are) differ by one sound: the liaison *z* in *ils‿ont*, against the *s* of *sont*."
+    },
+    {
+      "id": "fen-i-have-two-sisters",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **I have two sisters.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Je* + *ai* contracts.",
+        "Sister is *sœur* (you may type *soeur*); make it plural."
+      ],
+      "answers": [
+        "J'ai deux sœurs",
+        "J'ai deux soeurs",
+        "Moi, j'ai deux sœurs",
+        "Moi, j'ai deux soeurs",
+        "Moi j'ai deux sœurs",
+        "Moi j'ai deux soeurs",
+        "J'ai 2 sœurs",
+        "J'ai 2 soeurs"
+      ],
+      "feedback": [
+        {
+          "match": "Je ai deux sœurs",
+          "message": "Almost: before a vowel, *je* becomes *j'*: *J'ai deux sœurs*."
+        },
+        {
+          "match": "J'ai deux sœur",
+          "message": "Almost: two sisters, so the noun takes a (silent) *-s*: *deux sœurs*."
+        },
+        {
+          "match": "J'ai deux frères",
+          "message": "Almost: *frères* are brothers. Sisters are *sœurs*."
+        },
+        {
+          "match": "Je suis deux sœurs",
+          "message": "Not yet: having sisters takes *avoir*: *J'ai deux sœurs*."
+        }
+      ],
+      "solution": "**J'ai deux sœurs.** *Je* + *ai* becomes *j'ai*; *sœur* takes a silent *-s* in the plural. (*J'ai deux frères* would be two brothers.)"
+    },
+    {
+      "id": "fen-mon-amie-fatou",
+      "type": "choice",
+      "prompt": "Complete: *Je vous présente ___ amie Fatou.* (Let me introduce my friend Fatou.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Amie* is feminine, but look at its first letter.",
+        "Two vowels side by side are avoided: what does French do instead?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "mon",
+          "correct": true,
+          "feedback": "Yes: before a vowel sound, *ma* becomes *mon*, with a liaison: *mon‿amie*."
+        },
+        {
+          "id": "b",
+          "label": "ma",
+          "correct": false,
+          "feedback": "Not yet: *amie* is feminine, but it begins with a vowel, so *ma* becomes *mon*."
+        },
+        {
+          "id": "c",
+          "label": "m'",
+          "correct": false,
+          "feedback": "Not yet: *ma* is not elided like *la*. French uses *mon* instead: *mon amie*."
+        },
+        {
+          "id": "d",
+          "label": "mes",
+          "correct": false,
+          "feedback": "Not yet: *mes* is for several things or people. Fatou is one friend."
+        }
+      ],
+      "solution": "**mon**: *Je vous présente mon amie Fatou.* Before a feminine noun beginning with a vowel or silent *h*, *ma, ta, sa* become *mon, ton, son*. The noun stays feminine: *mon amie est sénégalaise*."
+    },
+    {
+      "id": "fen-lea-and-her-father",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete with one word: *Léa est avec ___ père.* (Léa is with her father.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The possessive agrees with the thing owned, not with the owner.",
+        "Is *père* masculine or feminine?"
+      ],
+      "answers": [
+        "son"
+      ],
+      "feedback": [
+        {
+          "match": "sa",
+          "message": "Almost: Léa is a woman, but the possessive agrees with *père*, which is masculine: *son père*."
+        },
+        {
+          "match": "ses",
+          "message": "Almost: *ses* is for several things. One father: *son*."
+        },
+        {
+          "match": "leur",
+          "message": "Not yet: *leur* means \"their\". For one owner (Léa), use *son, sa, ses*."
+        }
+      ],
+      "solution": "**son**: *Léa est avec son père.* *Son* agrees with *père* (masculine); it says nothing about Léa being a woman. *Son* can mean his or her; so can *sa* (*sa mère*) and *ses* (*ses parents*)."
+    },
+    {
+      "id": "fen-our-children-nos-enfants",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **our children**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Our\" has a singular form and a plural form.",
+        "Several children: use the plural form."
+      ],
+      "answers": [
+        "nos enfants"
+      ],
+      "feedback": [
+        {
+          "match": "notre enfants",
+          "message": "Almost: *notre* is for one thing. With a plural noun, use *nos*: *nos enfants*."
+        },
+        {
+          "match": "nos enfant",
+          "message": "Almost: the noun is plural too: *nos enfants*."
+        },
+        {
+          "match": "les enfants",
+          "message": "Not yet: *les enfants* is \"the children\". \"Our\" is *nos*."
+        }
+      ],
+      "solution": "**nos enfants.** *Notre* goes with one thing (*notre fils, notre fille*), *nos* with several (*nos enfants*). The *s* of *nos* links to *enfants* with a z sound: \"no-zon-fon\"."
+    },
+    {
+      "id": "fen-leurs-enfants-a-dakar",
+      "type": "choice",
+      "prompt": "*Monsieur et Madame Diallo habitent à Dakar avec ___ quatre enfants.* (Mr and Mrs Diallo live in Dakar with their four children.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "There are two owners: the word for \"their\".",
+        "How many children?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "leurs",
+          "correct": true,
+          "feedback": "Yes: \"their\" + a plural noun = *leurs*."
+        },
+        {
+          "id": "b",
+          "label": "leur",
+          "correct": false,
+          "feedback": "Not yet: *leur* is for one thing (*leur fille*). Four children need *leurs*."
+        },
+        {
+          "id": "c",
+          "label": "ses",
+          "correct": false,
+          "feedback": "Not yet: *ses* is \"his\" or \"her\", for one owner. Here there are two owners: *leurs*."
+        },
+        {
+          "id": "d",
+          "label": "nos",
+          "correct": false,
+          "feedback": "Not yet: *nos* is \"our\". The owners are the Diallos: *leurs*."
+        }
+      ],
+      "solution": "**leurs**: *avec leurs quatre enfants.* *Leur* means \"their\" with one thing (*leur maison*), *leurs* with several (*leurs enfants*)."
+    },
+    {
+      "id": "fen-a-small-house",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **a small house** (*maison* is feminine)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Petit* is one of the BAGS adjectives (size).",
+        "It must agree with *maison*."
+      ],
+      "answers": [
+        "une petite maison"
+      ],
+      "feedback": [
+        {
+          "match": "une maison petite",
+          "message": "Almost: *petit* is a size adjective (BAGS), so it goes before the noun: *une petite maison*."
+        },
+        {
+          "match": "une petit maison",
+          "message": "Almost: *maison* is feminine, so *petite*: *une petite maison*."
+        },
+        {
+          "match": "un petit maison",
+          "message": "Almost: *maison* is feminine: *une petite maison*."
+        },
+        {
+          "match": "un petite maison",
+          "message": "Almost: the article agrees too: *une petite maison*."
+        }
+      ],
+      "solution": "**une petite maison.** Most adjectives follow the noun, but BAGS adjectives (beauty, age, goodness, size) come before it, and every word agrees: *une* (feminine) + *petite* (feminine) + *maison*."
+    },
+    {
+      "id": "fen-un-vieil-ami",
+      "type": "choice",
+      "prompt": "*Thibault est un ___ ami de mon père.* (Thibault is an old friend of my father's.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Ami* is masculine and begins with a vowel.",
+        "*Beau, vieux* and *nouveau* have a special form for that case."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "vieil",
+          "correct": true,
+          "feedback": "Yes: before a masculine noun with a vowel sound, *vieux* becomes *vieil*: *un vieil ami*."
+        },
+        {
+          "id": "b",
+          "label": "vieux",
+          "correct": false,
+          "feedback": "Not yet: before a vowel sound, *vieux* takes its special form *vieil* (like *bel*, *nouvel*)."
+        },
+        {
+          "id": "c",
+          "label": "vieille",
+          "correct": false,
+          "feedback": "Not yet: *vieille* is feminine; it sounds the same, but *ami* here is masculine: *vieil*."
+        },
+        {
+          "id": "d",
+          "label": "vieilles",
+          "correct": false,
+          "feedback": "Not yet: *vieilles* is feminine plural. *Un ami* is masculine singular."
+        }
+      ],
+      "solution": "**un vieil ami.** *Beau, vieux, nouveau* become *bel, vieil, nouvel* before a masculine noun starting with a vowel or silent *h*: *un bel homme, un vieil ami, un nouvel appartement*. They sound like the feminine forms."
+    },
+    {
+      "id": "fen-grandmother-sportive",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Make the adjective agree: *Ma grand-mère est très ___* (sportif).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Grand-mère* is feminine.",
+        "Adjectives in *-if* change their ending in the feminine."
+      ],
+      "answers": [
+        "sportive"
+      ],
+      "feedback": [
+        {
+          "match": "sportif",
+          "message": "Almost: *grand-mère* is feminine, so the adjective must be too."
+        },
+        {
+          "match": "sportife",
+          "message": "Almost: *-if* becomes *-ive* in the feminine: *sportive*."
+        },
+        {
+          "match": "sportives",
+          "message": "Almost: one grandmother, so singular: *sportive*."
+        }
+      ],
+      "solution": "**sportive**: *Ma grand-mère est très sportive.* Adjectives in *-if* make their feminine in *-ive*: *sportif → sportive*, *actif → active*. (Don't be misled by *grand* in *grand-mère*: the noun is feminine.)"
+    },
+    {
+      "id": "fen-adjective-order-choose",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which phrases have the adjective in the usual place? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Most adjectives follow the noun: colours and nationalities always do.",
+        "BAGS adjectives (beauty, age, goodness, size) usually come first."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "un chat noir",
+          "correct": true,
+          "feedback": "Yes: colours go after the noun."
+        },
+        {
+          "id": "b",
+          "label": "une jolie robe",
+          "correct": true,
+          "feedback": "Yes: *joli* is a beauty adjective, so it goes first."
+        },
+        {
+          "id": "c",
+          "label": "un ami canadien",
+          "correct": true,
+          "feedback": "Yes: nationalities go after the noun."
+        },
+        {
+          "id": "d",
+          "label": "une rouge voiture",
+          "correct": false,
+          "feedback": "Not yet: colours go after: *une voiture rouge*."
+        },
+        {
+          "id": "e",
+          "label": "une famille grande",
+          "correct": false,
+          "feedback": "Not yet: *grand* is a size adjective, so it goes first: *une grande famille*."
+        }
+      ],
+      "solution": "**un chat noir, une jolie robe, un ami canadien.** Most adjectives, including all colours and nationalities, follow the noun. The BAGS group (*beau, joli, jeune, vieux, nouveau, bon, mauvais, grand, petit, gros*) usually comes first: *une voiture rouge*, *une grande famille*."
+    },
+    {
+      "id": "fen-cest-or-il-est",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which sentences are correct? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*C'est* comes before *un, une, le, mon*… + a noun, or before a name.",
+        "*Il est, elle est* come before an adjective alone, or a job with no article."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "C'est mon frère.",
+          "correct": true,
+          "feedback": "Yes: a possessive + noun takes *c'est*."
+        },
+        {
+          "id": "b",
+          "label": "Elle est infirmière.",
+          "correct": true,
+          "feedback": "Yes: a job with no article takes *il est, elle est*."
+        },
+        {
+          "id": "c",
+          "label": "Il est un médecin.",
+          "correct": false,
+          "feedback": "Not yet: with *un*, use *c'est*: *C'est un médecin*. Or drop the article: *Il est médecin*."
+        },
+        {
+          "id": "d",
+          "label": "Elle est très gentille.",
+          "correct": true,
+          "feedback": "Yes: an adjective alone takes *elle est*."
+        },
+        {
+          "id": "e",
+          "label": "C'est une femme très drôle.",
+          "correct": true,
+          "feedback": "Yes: *une* + noun + adjective takes *c'est*."
+        }
+      ],
+      "solution": "**C'est mon frère. Elle est infirmière. Elle est très gentille. C'est une femme très drôle.** Use *c'est* before a determiner + noun (*un, une, mon, le*…) or a name; use *il est, elle est* before an adjective alone or a job with no article. *Il est un médecin* mixes the two: say *Il est médecin* or *C'est un médecin*."
+    },
+    {
+      "id": "fen-she-has-blue-eyes",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **She has blue eyes.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "French describes features with *avoir* and the definite article: \"she has the eyes…\".",
+        "*Yeux* is masculine plural; make *bleu* agree."
+      ],
+      "answers": [
+        "Elle a les yeux bleus"
+      ],
+      "feedback": [
+        {
+          "match": "Elle a les yeux bleu",
+          "message": "Almost: *yeux* is plural, so the adjective is too: *bleus*."
+        },
+        {
+          "match": "Elle a les bleus yeux",
+          "message": "Almost: colours go after the noun: *les yeux bleus*."
+        },
+        {
+          "match": "Elle a des yeux bleus",
+          "message": "Understandable, but to describe someone's features French uses *les*: *Elle a les yeux bleus*."
+        },
+        {
+          "match": "Elle a yeux bleus",
+          "message": "Almost: French needs an article here: *Elle a les yeux bleus*."
+        },
+        {
+          "match": "Elle est les yeux bleus",
+          "message": "Not yet: features take *avoir*: *Elle a les yeux bleus*."
+        }
+      ],
+      "solution": "**Elle a les yeux bleus.** Physical features use *avoir* + *le, la, les* + noun + adjective: *Il a les cheveux courts*, *Elle a les yeux bleus*. *Bleus* agrees with *yeux* (masculine plural) and follows it, like every colour."
+    }
+  ]
+}

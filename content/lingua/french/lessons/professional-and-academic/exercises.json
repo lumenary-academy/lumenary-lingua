@@ -1,0 +1,500 @@
+{
+  "lesson": "professional-and-academic",
+  "exercises": [
+    {
+      "id": "fen-resume-means-abstract",
+      "type": "choice",
+      "prompt": "A colleague in Lyon writes: *Tu peux m'envoyer le résumé de ton article avant vendredi ?* What is she asking for?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Résumé* is a false friend.",
+        "Think of the paragraph that opens a research paper."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "The abstract, a short summary of the article",
+          "correct": true,
+          "feedback": "Yes. *Un résumé* is a summary; for a research paper, the abstract."
+        },
+        {
+          "id": "b",
+          "label": "Your CV",
+          "correct": false,
+          "feedback": "Not yet: a CV is *un CV* (*curriculum vitæ*). *Un résumé* is a summary."
+        },
+        {
+          "id": "c",
+          "label": "The list of references",
+          "correct": false,
+          "feedback": "Not yet: that is *la bibliographie*. *Le résumé* is the summary that opens the article."
+        },
+        {
+          "id": "d",
+          "label": "A revised version of the article",
+          "correct": false,
+          "feedback": "Not yet: a revised version is *une version révisée*. *Le résumé* is a summary."
+        }
+      ],
+      "solution": "In French, ***un résumé*** is a summary, and in research the **abstract** (with its *mots-clés*, keywords). The document you send with a job application is ***un CV***: *Je vous joins mon CV.*"
+    },
+    {
+      "id": "fen-agenda-of-a-meeting",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate, with the article: **the agenda** (the list of points for a meeting)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*L'agenda* is a false friend here.",
+        "The French phrase means, word for word, \"the order of the day\"."
+      ],
+      "answers": [
+        "l'ordre du jour",
+        "ordre du jour",
+        "un ordre du jour"
+      ],
+      "feedback": [
+        {
+          "match": "l'agenda",
+          "message": "Not yet: *un agenda* is a diary or planner. The agenda of a meeting is *l'ordre du jour*."
+        },
+        {
+          "match": "l'ordre de jour",
+          "message": "Almost: *de + le* contracts: *l'ordre **du** jour*."
+        },
+        {
+          "match": "la ordre du jour",
+          "message": "Almost: *ordre* is masculine and starts with a vowel: *l'ordre du jour*."
+        }
+      ],
+      "solution": "***L'ordre du jour*** is the agenda of a meeting: *Nous avons trois points à l'ordre du jour.* *Un agenda* is a diary. Its partner is ***le compte rendu***, the minutes written afterwards."
+    },
+    {
+      "id": "fen-un-memoire-masculine",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate, with the indefinite article: **a master's thesis**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The noun is the same as the word for \"memory\", but not the same gender.",
+        "*Une thèse* is the doctoral thesis."
+      ],
+      "answers": [
+        "un mémoire",
+        "un mémoire de master",
+        "un mémoire de maîtrise",
+        "un mémoire de fin d'études",
+        "un mémoire de recherche"
+      ],
+      "feedback": [
+        {
+          "match": "une mémoire",
+          "message": "Almost: the thesis is masculine, *un mémoire*. *La mémoire* is memory."
+        },
+        {
+          "match": "une mémoire de master",
+          "message": "Almost: the thesis is masculine, *un mémoire de master*. *La mémoire* is memory."
+        },
+        {
+          "match": "une thèse",
+          "message": "Not yet: *une thèse* is a doctoral thesis. For a master's, French says *un mémoire*."
+        },
+        {
+          "match": "une thèse de master",
+          "message": "Not yet: for a master's, French says *un mémoire*; *une thèse* is doctoral."
+        }
+      ],
+      "solution": "A master's thesis is ***un mémoire*** (*un mémoire de master*; in Québec, often *un mémoire de maîtrise*), masculine; *la mémoire* is memory. The doctoral thesis is *une thèse*, which one *soutient* at *la soutenance*."
+    },
+    {
+      "id": "fen-bac-in-sherbrooke",
+      "type": "choice",
+      "prompt": "Marie-Ève, from Québec, writes on her CV: *Baccalauréat en génie civil, Université de Sherbrooke*. What does she hold?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The same word names different things in France and in Québec.",
+        "Look at where she obtained it."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "A university bachelor's degree in civil engineering",
+          "correct": true,
+          "feedback": "Yes. In Québec, *le bac* (*baccalauréat*) is the first university degree."
+        },
+        {
+          "id": "b",
+          "label": "A secondary-school leaving diploma, like the French bac",
+          "correct": false,
+          "feedback": "Not yet: that is the French meaning. In Québec, secondary school ends with the *DES*, and *le bac* is a university degree."
+        },
+        {
+          "id": "c",
+          "label": "A two-year cégep diploma",
+          "correct": false,
+          "feedback": "Not yet: the cégep diploma is the *DEC*. Hers comes from a university."
+        },
+        {
+          "id": "d",
+          "label": "A master's degree",
+          "correct": false,
+          "feedback": "Not yet: in Québec a master's is *une maîtrise*. *Le baccalauréat* comes first."
+        }
+      ],
+      "solution": "In Québec, ***le baccalauréat*** (*le bac*) is a **bachelor's degree**, followed by *la maîtrise* and *le doctorat*. In France, *le bac* is the exam that closes secondary school, and the first university degree is *la licence*. On a CV, say what the degree is, not only its name."
+    },
+    {
+      "id": "fen-first-call-with-lome",
+      "type": "choice",
+      "prompt": "You are opening your first video meeting with the director of a partner school in Lomé, whom you have never met. Which opening fits?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "First contact, a senior person, a professional setting.",
+        "Think of *vous* and of titles."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Bonjour, Monsieur le Directeur, et merci de prendre le temps de nous rencontrer.",
+          "correct": true,
+          "feedback": "Yes: *vous*-register, a title, and thanks for his time."
+        },
+        {
+          "id": "b",
+          "label": "Salut, ça va ? On commence ?",
+          "correct": false,
+          "feedback": "Not yet: *salut* and this tone suit colleagues you know well, not a first meeting with a director."
+        },
+        {
+          "id": "c",
+          "label": "Bonjour ! Tu peux te présenter rapidement ?",
+          "correct": false,
+          "feedback": "Not yet: *tu* with a senior person you have never met is too familiar. Let him propose *tu* if he wishes."
+        },
+        {
+          "id": "d",
+          "label": "Coucou tout le monde !",
+          "correct": false,
+          "feedback": "Not yet: *coucou* is for friends and family."
+        }
+      ],
+      "solution": "With a senior person you are meeting for the first time, use ***vous*** and, where it is customary, a title: *Monsieur le Directeur*, *Madame la Directrice*. In many workplaces in West and Central Africa, as in many French ones, this marks respect for position. Let the senior person propose *tu*."
+    },
+    {
+      "id": "fen-possible-que-sinverse",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Give the verb in the right form (the verb only): *Il est possible que la tendance (s'inverser) l'an prochain.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "How sure is *il est possible que*?",
+        "A mere possibility calls for the subjunctive. Keep the pronoun *s'*."
+      ],
+      "answers": [
+        "s'inverse"
+      ],
+      "feedback": [
+        {
+          "match": "s'inversera",
+          "message": "Not yet: the future would suit *il est probable que*. *Il est possible que* takes the subjunctive: *s'inverse*."
+        },
+        {
+          "match": "s'inverserait",
+          "message": "Not yet: *il est possible que* takes the subjunctive: *s'inverse*."
+        },
+        {
+          "match": "inverse",
+          "message": "Almost: the verb is pronominal, so keep *se*: *s'inverse*."
+        }
+      ],
+      "solution": "*Il est possible que* (and *il se peut que*) expresses a mere possibility and takes the **subjunctive**: *Il est possible que la tendance **s'inverse** l'an prochain.* Compare *Il est **probable** que la tendance **s'inversera***, with the indicative."
+    },
+    {
+      "id": "fen-probable-possible-moods",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which sentences are correct in careful writing? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Place each expression on the scale of certainty.",
+        "*Probable* is close to certain; *possible*, *se peut* and *peu probable* are not."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Il est probable que la réunion sera reportée.",
+          "correct": true,
+          "feedback": "Yes: *il est probable que* takes the indicative."
+        },
+        {
+          "id": "b",
+          "label": "Il est possible que la réunion soit reportée.",
+          "correct": true,
+          "feedback": "Yes: a mere possibility, so the subjunctive."
+        },
+        {
+          "id": "c",
+          "label": "Il est possible que la réunion sera reportée.",
+          "correct": false,
+          "feedback": "Not yet: *il est possible que* takes the subjunctive: *soit reportée*."
+        },
+        {
+          "id": "d",
+          "label": "Il est peu probable que la réunion sera reportée.",
+          "correct": false,
+          "feedback": "Not yet: *peu probable* means unlikely, and takes the subjunctive: *soit reportée*."
+        },
+        {
+          "id": "e",
+          "label": "Il se peut que la réunion soit reportée.",
+          "correct": true,
+          "feedback": "Yes: *il se peut que* takes the subjunctive."
+        }
+      ],
+      "solution": "The mood follows the degree of certainty. ***Il est probable que*** (likely) takes the **indicative**: *sera reportée*. ***Il est possible que***, ***il se peut que*** and ***il est peu probable que*** take the **subjunctive**: *soit reportée*. The first, second and last sentences are correct."
+    },
+    {
+      "id": "fen-suggerer-que-indicate-or-propose",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which sentences are correct? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Ask what *suggérer* means in each sentence: \"indicate\" or \"propose\"?",
+        "Results indicate; researchers propose."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Les résultats suggèrent que la méthode est efficace.",
+          "correct": true,
+          "feedback": "Yes: here *suggérer* means \"indicate\", so the indicative."
+        },
+        {
+          "id": "b",
+          "label": "Nous suggérons que l'étude soit reproduite à plus grande échelle.",
+          "correct": true,
+          "feedback": "Yes: here *suggérer* means \"propose\", so the subjunctive."
+        },
+        {
+          "id": "c",
+          "label": "Les résultats suggèrent que la méthode soit efficace.",
+          "correct": false,
+          "feedback": "Not yet: the results are not proposing anything; they indicate a fact, so the indicative: *est efficace*."
+        },
+        {
+          "id": "d",
+          "label": "Nous suggérons que l'étude est reproduite à plus grande échelle.",
+          "correct": false,
+          "feedback": "Not yet: a proposal for action takes the subjunctive: *soit reproduite*."
+        }
+      ],
+      "solution": "***Suggérer que*** has two meanings. \"To indicate\" takes the **indicative**: *Les résultats suggèrent que la méthode **est** efficace.* \"To propose\" takes the **subjunctive**, like *proposer que*: *Nous suggérons que l'étude **soit** reproduite.* The first two sentences are correct."
+    },
+    {
+      "id": "fen-nous-de-modestie-convaincue",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Léa is the only author of her thesis and writes with the *nous* of authorship. Complete with the right form of *convaincu*: *Nous sommes ___ que cette piste mérite d'être explorée.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The verb *sommes* stays plural. What about the adjective?",
+        "The adjective agrees with the real author: how many, and which gender?"
+      ],
+      "answers": [
+        "convaincue"
+      ],
+      "feedback": [
+        {
+          "match": "convaincues",
+          "message": "Not yet: with the *nous* of authorship, the verb is plural but the adjective agrees with the one real author: one woman, *convaincue*."
+        },
+        {
+          "match": "convaincus",
+          "message": "Not yet: there is one author, a woman, so the adjective is feminine singular: *convaincue*."
+        },
+        {
+          "match": "convaincu",
+          "message": "Almost: the singular is right, but Léa is a woman: *convaincue*."
+        }
+      ],
+      "solution": "With the ***nous de modestie***, the verb is plural (*nous sommes*), but adjectives and participles agree with the real author, in the **singular** and in the author's **gender**: Léa writes *Nous sommes **convaincue***; a man writing alone, *Nous sommes convaincu*; two authors, *Nous sommes convaincus*."
+    },
+    {
+      "id": "fen-it-should-be-noted-that",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Give an impersonal formula beginning with *Il* for: **It should be noted that…** (stop after *que*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "French does not use a passive \"should be noted\" here.",
+        "Try *Il convient de…* or *Il est à…*"
+      ],
+      "answers": [
+        "Il convient de noter que",
+        "Il convient de souligner que",
+        "Il convient de signaler que",
+        "Il convient de remarquer que",
+        "Il convient de préciser que",
+        "Il convient de rappeler que",
+        "Il est à noter que",
+        "Il est à souligner que",
+        "Il faut noter que",
+        "Il faut souligner que",
+        "Il faut signaler que",
+        "Il faut préciser que",
+        "Il importe de noter que",
+        "Il importe de souligner que",
+        "Il importe de préciser que",
+        "Il est important de noter que",
+        "Il est important de souligner que",
+        "Il y a lieu de noter que",
+        "Il y a lieu de souligner que",
+        "Il est à remarquer que",
+        "Il faut remarquer que",
+        "Il est à signaler que",
+        "Il est à préciser que"
+      ],
+      "feedback": [
+        {
+          "match": "Il devrait être noté que",
+          "message": "Not yet: that is a word-for-word calque. French says *Il convient de noter que* or *Il est à noter que*."
+        },
+        {
+          "match": "Il doit être noté que",
+          "message": "Not yet: that is a calque of the English passive. Say *Il convient de noter que* or *Il est à noter que*."
+        },
+        {
+          "match": "Notons que",
+          "message": "Good French, and elegant: but the prompt asks for a formula beginning with *Il*, such as *Il convient de noter que*."
+        }
+      ],
+      "solution": "The usual impersonal formulas are ***Il convient de noter que…***, ***Il est à noter que…***, *Il importe de souligner que…* and *Il faut noter que…*. Without *il*, the imperative of *nous* does the same job: *Notons que…*, *Soulignons que…*"
+    },
+    {
+      "id": "fen-cest-nous-qui-soulignons",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "You have put part of a quotation in italics. Your paper is written with the *nous* of authorship. What do you add in brackets to say **my emphasis**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Use the verb *souligner*.",
+        "A cleft sentence, *c'est… qui…*, is the classic form."
+      ],
+      "answers": [
+        "c'est nous qui soulignons",
+        "nous soulignons",
+        "souligné par nous",
+        "(c'est nous qui soulignons)",
+        "(nous soulignons)",
+        "(souligné par nous)"
+      ],
+      "feedback": [
+        {
+          "match": "c'est moi qui souligne",
+          "message": "Correct French for a writer who uses *je*. In a paper written with *nous*, write *c'est nous qui soulignons*."
+        },
+        {
+          "match": "c'est nous qui soulignent",
+          "message": "Almost: after *c'est nous qui*, the verb agrees with *nous*: *soulignons*."
+        },
+        {
+          "match": "mon emphase",
+          "message": "Not yet: *emphase* means pomposity. Say *c'est nous qui soulignons*."
+        },
+        {
+          "match": "notre emphase",
+          "message": "Not yet: *emphase* means pomposity. Say *c'est nous qui soulignons*."
+        }
+      ],
+      "solution": "French writes ***(c'est nous qui soulignons)*** or *(nous soulignons)*, *(souligné par nous)*. With *je*: *(c'est moi qui souligne)*. After *c'est nous qui*, the verb agrees with *nous*. For a translation of your own, add *(notre traduction)*."
+    },
+    {
+      "id": "fen-address-the-housing-shortage",
+      "type": "choice",
+      "prompt": "How do you say **This report addresses the housing shortage**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In French you *adresser* something *to* someone.",
+        "Which verb means \"to deal with a subject\"?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ce rapport traite de la pénurie de logements.",
+          "correct": true,
+          "feedback": "Yes: *traiter de* means \"to deal with\" a subject."
+        },
+        {
+          "id": "b",
+          "label": "Ce rapport adresse la pénurie de logements.",
+          "correct": false,
+          "feedback": "Not yet: *adresser* means to send or direct something to someone. This is a calque of English."
+        },
+        {
+          "id": "c",
+          "label": "Ce rapport s'adresse à la pénurie de logements.",
+          "correct": false,
+          "feedback": "Not yet: *s'adresser à* means \"to be aimed at\" (people): *ce rapport s'adresse aux élus*."
+        },
+        {
+          "id": "d",
+          "label": "Ce rapport adresse le problème de la pénurie de logements.",
+          "correct": false,
+          "feedback": "Not yet: \"address a problem\" is a calque; say *aborde*, *traite de* or *se penche sur*."
+        }
+      ],
+      "solution": "To address an issue is ***traiter de***, ***aborder***, ***s'attaquer à*** or ***se pencher sur***: *Ce rapport traite de la pénurie de logements.* *Adresser* means to send or direct something to someone (*adresser une lettre, une critique à quelqu'un*), and *s'adresser à* means to speak to, or be aimed at, people."
+    },
+    {
+      "id": "fen-abstract-limitation-move",
+      "type": "choice",
+      "prompt": "In the lesson's abstract on electric bikes in Lausanne, which sentence states a **limitation** of the study?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A limitation tells the reader how far the results can be trusted.",
+        "Look for a hedge and a reason."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ces résultats doivent toutefois être interprétés avec prudence, l'échantillon n'étant pas représentatif de l'ensemble de la population active.",
+          "correct": true,
+          "feedback": "Yes: *toutefois*, *avec prudence* and the reason, a sample that is not representative."
+        },
+        {
+          "id": "b",
+          "label": "Le présent article vise à évaluer dans quelle mesure l'acquisition d'un VAE modifie le choix du mode de transport.",
+          "correct": false,
+          "feedback": "Not yet: this is the aim (*vise à*)."
+        },
+        {
+          "id": "c",
+          "label": "Une enquête par questionnaire a été menée auprès de 412 salariés, complétée par vingt entretiens semi-directifs.",
+          "correct": false,
+          "feedback": "Not yet: this is the method, in the passive."
+        },
+        {
+          "id": "d",
+          "label": "Nous en concluons que le développement d'aménagements cyclables sécurisés pourrait constituer un levier plus décisif que les aides à l'achat.",
+          "correct": false,
+          "feedback": "Not yet: this is the conclusion, hedged with the conditional *pourrait*."
+        }
+      ],
+      "solution": "An abstract moves through **context and gap, aim, method, results, limitation, conclusion**. The limitation is the sentence with *toutefois… avec prudence*, explained by a participle clause: *l'échantillon n'étant pas représentatif* (as the sample is not representative)."
+    }
+  ]
+}

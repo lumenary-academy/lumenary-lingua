@@ -1,0 +1,541 @@
+{
+  "lesson": "what-happened",
+  "exercises": [
+    {
+      "id": "fen-children-ont-fini-devoirs",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Put **finir** in the passé composé: *Les enfants ___ leurs devoirs.* (The children have finished their homework.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Les enfants* = *ils*. Which form of *avoir* goes with *ils*?",
+        "Verbs like *finir* make their participle in *-i*."
+      ],
+      "answers": [
+        "ont fini"
+      ],
+      "feedback": [
+        {
+          "match": "ont finis",
+          "message": "Almost: with *avoir*, the participle does not agree with the subject. Write *ont fini*, without *s*."
+        },
+        {
+          "match": "ont finit",
+          "message": "Almost: *il finit* is the present. The participle of *finir* is *fini*, with no *t*: *ont fini*."
+        },
+        {
+          "match": "sont fini",
+          "message": "Not yet: *finir* takes *avoir*, not *être*: *ont fini*."
+        },
+        {
+          "match": "finissent",
+          "message": "Not yet: that is the present, \"they finish\". For \"have finished\", use *avoir* + participle: *ont fini*."
+        },
+        {
+          "match": "ont finé",
+          "message": "Not yet: *-é* is for *-er* verbs. *Finir* gives *fini*: *ont fini*."
+        }
+      ],
+      "solution": "**ont fini**: *Les enfants ont fini leurs devoirs.* The passé composé is the present of *avoir* (*ils ont*) + the past participle. Verbs like *finir* make their participle in *-i*, and with *avoir* it does not change for a plural subject."
+    },
+    {
+      "id": "fen-nadia-a-pris-le-metro",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Put **prendre** in the passé composé: *Hier, Nadia ___ le métro.* (Yesterday, Nadia took the metro.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Nadia* = *elle*: *elle a…*",
+        "*Prendre* has an irregular participle, the same one as in *appris* and *compris*."
+      ],
+      "answers": [
+        "a pris"
+      ],
+      "feedback": [
+        {
+          "match": "a prendu",
+          "message": "A good guess from *attendre → attendu*, but *prendre* is irregular: *pris*. So *a pris*."
+        },
+        {
+          "match": "a prit",
+          "message": "Almost: the participle ends in *-is*, not *-it*: *a pris*."
+        },
+        {
+          "match": "a prise",
+          "message": "Almost: here the participle doesn't change, even though Nadia is a woman: with *avoir*, write *a pris*."
+        },
+        {
+          "match": "à pris",
+          "message": "Almost: *a* (has) takes no accent; *à* is the preposition \"to, at\". Write *a pris*."
+        },
+        {
+          "match": "prend",
+          "message": "Not yet: that is the present. For yesterday, use the passé composé: *a pris*."
+        }
+      ],
+      "solution": "**a pris**: *Hier, Nadia a pris le métro.* *Prendre* has the irregular participle *pris*, like its family *apprendre → appris* and *comprendre → compris*. With *avoir* the participle stays the same for a woman."
+    },
+    {
+      "id": "fen-i-didnt-eat-ne-pas-around-avoir",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **I didn't eat.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "One French tense covers *I ate* and *I didn't eat*: *avoir* + participle.",
+        "*Ne… pas* goes around the form of *avoir*, and *je* becomes *j'* only before a vowel."
+      ],
+      "answers": [
+        "Je n'ai pas mangé"
+      ],
+      "feedback": [
+        {
+          "match": "J'ai pas mangé",
+          "message": "That is exactly how many people say it! In writing, keep the *ne*: *Je n'ai pas mangé*."
+        },
+        {
+          "match": "Je n'ai mangé pas",
+          "message": "Almost: *ne… pas* wraps *avoir*, not the participle: *Je n'ai pas mangé*."
+        },
+        {
+          "match": "Je ne ai pas mangé",
+          "message": "Almost: *ne* becomes *n'* before a vowel: *Je n'ai pas mangé*."
+        },
+        {
+          "match": "Je n'ai pas manger",
+          "message": "Almost: after *avoir*, write the participle *mangé*, not the infinitive *manger*."
+        },
+        {
+          "match": "Je n'ai pas fait manger",
+          "message": "Not yet: French has no helper *do*. *I didn't eat* is simply *Je n'ai pas mangé*."
+        }
+      ],
+      "solution": "**Je n'ai pas mangé.** In the passé composé, *avoir* carries the person, so the negation wraps it: *ne* + *ai* + *pas*, then the participle. There is no French equivalent of the helper *did*."
+    },
+    {
+      "id": "fen-nobody-goes-after-participle",
+      "type": "choice",
+      "prompt": "How do you say **I didn't see anybody**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Personne* replaces *pas*.",
+        "*Rien* goes before the participle, but *personne* doesn't."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Je n'ai vu personne.",
+          "correct": true,
+          "feedback": "Yes. *Personne* comes after the participle: *je n'ai vu personne*."
+        },
+        {
+          "id": "b",
+          "label": "Je n'ai personne vu.",
+          "correct": false,
+          "feedback": "Not yet: that is the place of *rien* (*je n'ai rien vu*). *Personne* goes after the participle."
+        },
+        {
+          "id": "c",
+          "label": "Je n'ai pas vu personne.",
+          "correct": false,
+          "feedback": "Not yet: *personne* takes the place of *pas*, so don't use both: *je n'ai vu personne*."
+        },
+        {
+          "id": "d",
+          "label": "Je n'ai rien vu.",
+          "correct": false,
+          "feedback": "Not yet: this is correct French, but it means \"I didn't see anything\"."
+        }
+      ],
+      "solution": "**Je n'ai vu personne.** *Ne… jamais*, *ne… plus* and *ne… rien* put their second word before the participle, like *pas*; *ne… personne* puts *personne* after it. Compare: *Je n'ai rien vu* (I saw nothing), *Je n'ai vu personne* (I saw nobody)."
+    },
+    {
+      "id": "fen-never-seen-the-sea",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **I have never seen the sea.** (the sea = *la mer*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Never* is *ne… jamais*, and it goes where *ne… pas* would go.",
+        "The participle of *voir* is irregular and very short."
+      ],
+      "answers": [
+        "Je n'ai jamais vu la mer"
+      ],
+      "feedback": [
+        {
+          "match": "J'ai jamais vu la mer",
+          "message": "That's how it sounds in everyday speech. In writing, keep the *ne*: *Je n'ai jamais vu la mer*."
+        },
+        {
+          "match": "Je n'ai pas jamais vu la mer",
+          "message": "Almost: *jamais* replaces *pas*, so drop *pas*: *Je n'ai jamais vu la mer*."
+        },
+        {
+          "match": "Je n'ai vu jamais la mer",
+          "message": "Almost: *jamais* goes between *avoir* and the participle: *Je n'ai jamais vu la mer*."
+        },
+        {
+          "match": "Je n'ai jamais voir la mer",
+          "message": "Almost: after *avoir*, use the participle of *voir*, which is *vu*."
+        },
+        {
+          "match": "Je n'ai jamais vu le mer",
+          "message": "Almost: *mer* is feminine: *la mer*."
+        }
+      ],
+      "solution": "**Je n'ai jamais vu la mer.** *Ne… jamais* wraps *avoir* like *ne… pas*, and *vu* is the irregular participle of *voir*. English *have never seen* and *never saw* are both *n'ai jamais vu*."
+    },
+    {
+      "id": "fen-called-my-mother-two-days-ago",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **I called my mother two days ago.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Ago* is *il y a*, placed before the length of time.",
+        "*Appeler* takes its object directly; *téléphoner* needs *à*. The participle of *appeler* has one *l*."
+      ],
+      "answers": [
+        "J'ai appelé ma mère il y a deux jours",
+        "Il y a deux jours, j'ai appelé ma mère",
+        "Il y a deux jours j'ai appelé ma mère",
+        "J'ai téléphoné à ma mère il y a deux jours",
+        "Il y a deux jours, j'ai téléphoné à ma mère",
+        "Il y a deux jours j'ai téléphoné à ma mère"
+      ],
+      "feedback": [
+        {
+          "match": "J'ai appelé ma mère deux jours il y a",
+          "message": "Almost: *il y a* comes before the time, unlike English *ago*: *il y a deux jours*."
+        },
+        {
+          "match": "J'ai appelé ma mère depuis deux jours",
+          "message": "Not yet: *depuis* means \"for, since\" for something still going on. For *ago*, use *il y a deux jours*."
+        },
+        {
+          "match": "J'ai téléphoné ma mère il y a deux jours",
+          "message": "Almost: *téléphoner* needs *à* before the person: *J'ai téléphoné à ma mère*."
+        },
+        {
+          "match": "J'ai appelé à ma mère il y a deux jours",
+          "message": "Almost: *appeler* takes its object directly, without *à*: *J'ai appelé ma mère*."
+        },
+        {
+          "match": "J'ai appellé ma mère il y a deux jours",
+          "message": "Almost: the double *l* is only in some present forms (*j'appelle*). The participle has one: *appelé*."
+        }
+      ],
+      "solution": "**J'ai appelé ma mère il y a deux jours** (or *J'ai téléphoné à ma mère…*). *Il y a* + a length of time = *ago*, and it can also open the sentence: *Il y a deux jours, j'ai appelé ma mère.*"
+    },
+    {
+      "id": "fen-jai-lu-three-english-pasts",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "*J'ai lu ce livre.* Which English sentences can it translate? Choose all that apply.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The passé composé covers more English tenses than you might expect.",
+        "It is about completed actions, not actions in progress."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "I read this book (last year).",
+          "correct": true,
+          "feedback": "Yes: the simple past is the passé composé in speech."
+        },
+        {
+          "id": "b",
+          "label": "I have read this book.",
+          "correct": true,
+          "feedback": "Yes: the present perfect is the passé composé too."
+        },
+        {
+          "id": "c",
+          "label": "I did read this book!",
+          "correct": true,
+          "feedback": "Yes: the emphatic *did* is also *j'ai lu*; French may add *mais si* or stress the voice instead."
+        },
+        {
+          "id": "d",
+          "label": "I am reading this book.",
+          "correct": false,
+          "feedback": "Not this one: that is happening now, so French uses the present, *je lis ce livre*."
+        },
+        {
+          "id": "e",
+          "label": "I was reading this book.",
+          "correct": false,
+          "feedback": "Not this one: an action in progress in the past takes another tense, the imparfait (*je lisais*), coming in lesson 9."
+        }
+      ],
+      "solution": "**I read, I have read, I did read.** The passé composé covers all three English forms of a completed past action. *I am reading* is the present (*je lis*), and *I was reading* is the imparfait (*je lisais*)."
+    },
+    {
+      "id": "fen-did-you-finish-to-a-friend",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate, speaking to a friend (*tu*): **Did you finish?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "There is no French *did*: use *avoir* + participle.",
+        "Any of the three question forms works: intonation, *est-ce que*, or inversion with a hyphen."
+      ],
+      "answers": [
+        "Tu as fini",
+        "Est-ce que tu as fini",
+        "As-tu fini",
+        "Tu as terminé",
+        "Est-ce que tu as terminé",
+        "As-tu terminé"
+      ],
+      "feedback": [
+        {
+          "match": "As tu fini",
+          "message": "Almost: inversion needs a hyphen between the verb and the pronoun: *As-tu fini ?*"
+        },
+        {
+          "match": "Tu as finis",
+          "message": "Almost: the participle has no *s*: *Tu as fini ?*"
+        },
+        {
+          "match": "Tu as finir",
+          "message": "Almost: after *avoir*, use the participle *fini*, not the infinitive."
+        },
+        {
+          "match": "T'as fini",
+          "message": "That's how it often sounds in conversation! In writing, keep *tu as*: *Tu as fini ?*"
+        },
+        {
+          "match": "Est-ce que tu fais finir",
+          "message": "Not yet: French has no helper *do*. Just use the passé composé: *Est-ce que tu as fini ?*"
+        }
+      ],
+      "solution": "**Tu as fini ?**, **Est-ce que tu as fini ?** or **As-tu fini ?** (*terminer* works too). English *did* has no French equivalent: the passé composé already says it."
+    },
+    {
+      "id": "fen-which-participles-are-right",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these past participles are correct? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Many common verbs have short, irregular participles.",
+        "Think of *-it*, *-is* and *-u* families: *dit*, *mis*, *vu*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "faire → fait",
+          "correct": true,
+          "feedback": "Yes: *Qu'est-ce que tu as fait ?*"
+        },
+        {
+          "id": "b",
+          "label": "voir → vu",
+          "correct": true,
+          "feedback": "Yes: *J'ai vu Fatou hier.*"
+        },
+        {
+          "id": "c",
+          "label": "mettre → metté",
+          "correct": false,
+          "feedback": "Not this one: *mettre* gives *mis*: *J'ai mis un manteau.*"
+        },
+        {
+          "id": "d",
+          "label": "boire → bu",
+          "correct": true,
+          "feedback": "Yes: *J'ai bu un café.*"
+        },
+        {
+          "id": "e",
+          "label": "écrire → écrivé",
+          "correct": false,
+          "feedback": "Not this one: *écrire* gives *écrit*: *J'ai écrit à Léa.*"
+        },
+        {
+          "id": "f",
+          "label": "avoir → eu",
+          "correct": true,
+          "feedback": "Yes: *J'ai eu de la chance.* It is said like the *u* of *tu*."
+        }
+      ],
+      "solution": "**fait, vu, bu, eu** are correct. *Mettre* gives **mis** and *écrire* gives **écrit**. Irregular participles come in families: *-it* (*fait, dit, écrit*), *-is* (*pris, mis*), *-u* (*vu, bu, lu, eu, pu, voulu, dû*)."
+    },
+    {
+      "id": "fen-eu-sounds-like-tu",
+      "type": "choice",
+      "prompt": "In *J'ai eu de la chance* (I was lucky), how is **eu** pronounced?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is the participle of *avoir*, and it is a single short vowel.",
+        "It rhymes with *vu*, *bu* and *lu*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Like the *u* of *tu*",
+          "correct": true,
+          "feedback": "Yes: *eu* is said exactly like *u*, and rhymes with *vu* and *bu*."
+        },
+        {
+          "id": "b",
+          "label": "Like the *eu* of *deux*",
+          "correct": false,
+          "feedback": "Not yet: that is how *eu* usually sounds, but the participle *eu* is an exception: it sounds like *u*."
+        },
+        {
+          "id": "c",
+          "label": "Like English *you*",
+          "correct": false,
+          "feedback": "Not yet: there is no *y* glide. It is the French *u*, as in *tu*."
+        },
+        {
+          "id": "d",
+          "label": "Like the *ou* of *vous*",
+          "correct": false,
+          "feedback": "Not yet: *ou* is a different vowel. *Eu* here sounds like the *u* of *tu*."
+        }
+      ],
+      "solution": "**Like the *u* of *tu*.** The participle *eu* (and *j'ai eu*, *il a eu*) is pronounced as the single vowel *u*, the same sound as in *tu*, *vu* and *bu*, not like the *eu* of *deux* or *peu*."
+    },
+    {
+      "id": "fen-last-week-dernier-after-noun",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these mean **last week**, the week before this one? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "For \"last\" in this sense, the adjective comes after the noun.",
+        "Before the noun, *dernier* means \"final\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "la semaine dernière",
+          "correct": true,
+          "feedback": "Yes: *dernière* after the noun, agreeing with *semaine*."
+        },
+        {
+          "id": "b",
+          "label": "la semaine passée",
+          "correct": true,
+          "feedback": "Yes: *passée* means the same here, and it is common too."
+        },
+        {
+          "id": "c",
+          "label": "la dernière semaine",
+          "correct": false,
+          "feedback": "Not this one: before the noun, *dernière* means \"final\": *la dernière semaine des vacances*, the last week of the holidays."
+        },
+        {
+          "id": "d",
+          "label": "il y a semaine",
+          "correct": false,
+          "feedback": "Not this one: *il y a* needs a length of time: *il y a une semaine* means \"a week ago\"."
+        }
+      ],
+      "solution": "**la semaine dernière** and **la semaine passée**. With *semaine, mois, année*, \"last\" is *dernier / dernière* (or *passé / passée*) after the noun. *La dernière semaine* is the final week of something."
+    },
+    {
+      "id": "fen-we-understood-nothing",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French, using *nous*: **We didn't understand anything.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Not anything* is *ne… rien*.",
+        "*Rien* sits where *pas* would sit, before the participle. The participle of *comprendre* is like that of *prendre*."
+      ],
+      "answers": [
+        "Nous n'avons rien compris"
+      ],
+      "feedback": [
+        {
+          "match": "Nous n'avons pas rien compris",
+          "message": "Almost: *rien* replaces *pas*, so drop *pas*: *Nous n'avons rien compris*."
+        },
+        {
+          "match": "Nous n'avons compris rien",
+          "message": "Almost: *rien* goes before the participle: *Nous n'avons rien compris*."
+        },
+        {
+          "match": "Nous avons rien compris",
+          "message": "Almost: in writing, keep the *ne*: *Nous n'avons rien compris*."
+        },
+        {
+          "match": "Nous n'avons rien comprit",
+          "message": "Almost: the participle ends in *-is*: *compris*."
+        },
+        {
+          "match": "On n'a rien compris",
+          "message": "Correct French, and very common in speech! Here the prompt asks for *nous*: *Nous n'avons rien compris*."
+        }
+      ],
+      "solution": "**Nous n'avons rien compris.** *Ne… rien* wraps *avoir* like *ne… pas*, with *rien* before the participle. *Comprendre* has the participle *compris*, like *prendre → pris*."
+    },
+    {
+      "id": "fen-what-did-you-do-on-saturday",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate, speaking to a friend: **What did you do on Saturday?**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*What did you do?* = *Qu'est-ce que tu as fait ?* (or with inversion, *Qu'as-tu fait ?*)",
+        "French needs no word for \"on\" before a day, and no article for one particular Saturday."
+      ],
+      "answers": [
+        "Qu'est-ce que tu as fait samedi",
+        "Samedi, qu'est-ce que tu as fait",
+        "Samedi qu'est-ce que tu as fait",
+        "Qu'as-tu fait samedi",
+        "Samedi, qu'as-tu fait",
+        "Samedi qu'as-tu fait",
+        "Tu as fait quoi samedi",
+        "Samedi, tu as fait quoi",
+        "Samedi tu as fait quoi",
+        "Qu'est-ce que tu as fait samedi dernier",
+        "Qu'as-tu fait samedi dernier",
+        "Tu as fait quoi samedi dernier"
+      ],
+      "feedback": [
+        {
+          "match": "Qu'est-ce que tu as fait le samedi",
+          "message": "Almost: *le samedi* means \"on Saturdays\", every Saturday. For last Saturday, just *samedi*."
+        },
+        {
+          "match": "Qu'est-ce que tu as fait sur samedi",
+          "message": "Almost: French uses no preposition before a day: *samedi*."
+        },
+        {
+          "match": "Qu'est-ce que tu fais samedi",
+          "message": "Not yet: that is the present (and often means \"this coming Saturday\"). In the past: *Qu'est-ce que tu as fait samedi ?*"
+        },
+        {
+          "match": "Qu'est-ce que t'as fait samedi",
+          "message": "That's how it sounds in conversation! In writing, keep *tu as*: *Qu'est-ce que tu as fait samedi ?*"
+        },
+        {
+          "match": "Qu'as tu fait samedi",
+          "message": "Almost: inversion needs a hyphen: *Qu'as-tu fait samedi ?*"
+        }
+      ],
+      "solution": "**Qu'est-ce que tu as fait samedi ?** (or *Qu'as-tu fait samedi ?*, or relaxed *Tu as fait quoi samedi ?*). *Fait* is the participle of *faire*; *samedi* alone means the Saturday just gone, while *le samedi* would mean every Saturday."
+    }
+  ]
+}

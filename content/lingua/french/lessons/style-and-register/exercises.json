@@ -1,0 +1,489 @@
+{
+  "lesson": "style-and-register",
+  "exercises": [
+    {
+      "id": "fen-most-formal-ouvrage-letter",
+      "type": "choice",
+      "prompt": "You are ending a formal letter: *Je vous retourne, avec mes remerciements, ___ que vous avez eu l'amabilité de me prêter.* Which choice is the **most formal**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Three words for the same object sit at three points on the scale of registers.",
+        "Which one would you find in a bibliography?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "l'ouvrage",
+          "correct": true,
+          "feedback": "Yes. *Un ouvrage* is the soutenu word for a book (or any substantial piece of work), at home in letters and bibliographies."
+        },
+        {
+          "id": "b",
+          "label": "le livre",
+          "correct": false,
+          "feedback": "Not yet: *le livre* is correct and would not shock anyone here, but it is courant. The question asks for the most formal choice."
+        },
+        {
+          "id": "c",
+          "label": "le bouquin",
+          "correct": false,
+          "feedback": "Not yet: *bouquin* is familier, perfect among friends but out of place after *avec mes remerciements* and *l'amabilité*."
+        }
+      ],
+      "solution": "***L'ouvrage.*** The three words mean the same thing at three registers: *bouquin* (familier), *livre* (courant), *ouvrage* (soutenu). The rest of the sentence (*avec mes remerciements*, *eu l'amabilité de*) is soutenu, so *ouvrage* keeps the letter in one register. *Le livre* would still be correct, just less formal."
+    },
+    {
+      "id": "fen-proofread-email-registers",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "You are proofreading an email to a university office. Which phrases are **out of register** and should be changed? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look for words of conversation and for a missing *ne*.",
+        "Polite conditionals and the closing formula belong in a formal email."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "du coup, je vous écris",
+          "correct": true,
+          "feedback": "Yes: *du coup* is a connector of conversation. Start directly, or use *je me permets de vous écrire*."
+        },
+        {
+          "id": "b",
+          "label": "j'ai pas reçu mon attestation",
+          "correct": true,
+          "feedback": "Yes: dropping *ne* is normal in speech, but formal writing keeps it: *je n'ai pas reçu*."
+        },
+        {
+          "id": "c",
+          "label": "si vous pouviez me l'envoyer vite fait",
+          "correct": true,
+          "feedback": "Yes: *vite fait* is familier. Say *dès que possible*."
+        },
+        {
+          "id": "d",
+          "label": "Pourriez-vous me la faire parvenir ?",
+          "correct": false,
+          "feedback": "Not yet: this is just right. Inversion and the polite conditional are at home in a formal email."
+        },
+        {
+          "id": "e",
+          "label": "je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées",
+          "correct": false,
+          "feedback": "Not yet: this is the standard formal closing. The problem is the rest of the email, which doesn't match it."
+        }
+      ],
+      "solution": "The familier phrases are ***du coup***, ***j'ai pas*** and ***vite fait***. *Pourriez-vous me la faire parvenir ?* and the closing formula are formal and should stay. The fault in such an email is **drift**: it starts in conversation and ends in ceremony. Keep one register from the first line to the last."
+    },
+    {
+      "id": "fen-passe-simple-nous-allames",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Put *aller* in the **passé simple**: *Le lendemain, nous ___ à Québec.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Aller* follows the pattern of *parler* in the passé simple.",
+        "The *nous* form ends in *-âmes*, with a circumflex."
+      ],
+      "answers": [
+        "allâmes"
+      ],
+      "feedback": [
+        {
+          "match": "sommes allés",
+          "message": "That's the passé composé, the right tense in conversation. The prompt asks for the literary passé simple: *nous allâmes*."
+        },
+        {
+          "match": "sommes allées",
+          "message": "That's the passé composé, the right tense in conversation. The prompt asks for the literary passé simple: *nous allâmes*."
+        },
+        {
+          "match": "allions",
+          "message": "Not yet: *allions* is the imparfait, for background. The passé simple of an event is *allâmes*."
+        },
+        {
+          "match": "allâtes",
+          "message": "Almost: *allâtes* is the *vous* form. For *nous*, use *-âmes*."
+        }
+      ],
+      "solution": "Verbs in *-er*, and *aller*, take **-ai, -as, -a, -âmes, -âtes, -èrent** in the passé simple: *nous **allâmes***. The *nous* and *vous* forms always carry a circumflex. In conversation you would say *nous sommes allés*; in a written first-person narrative, *nous allâmes*."
+    },
+    {
+      "id": "fen-passe-simple-vous-fites",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Put *faire* in the **passé simple**: *Ce jour-là, vous ___ preuve d'un grand courage.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Faire* takes the endings of *finir* in the passé simple: *je fis, il fit*.",
+        "The *vous* form ends in *-îtes*."
+      ],
+      "answers": [
+        "fîtes"
+      ],
+      "feedback": [
+        {
+          "match": "faisâtes",
+          "message": "Not yet: the passé simple of *faire* is built on *fi-*, not on *fais-*: *je fis, nous fîmes, vous fîtes*."
+        },
+        {
+          "match": "faites",
+          "message": "Not yet: *vous faites* is the present. The passé simple has an *î*: *vous fîtes*."
+        },
+        {
+          "match": "avez fait",
+          "message": "That's the passé composé, natural in speech. The prompt asks for the passé simple: *vous fîtes*."
+        },
+        {
+          "match": "fîmes",
+          "message": "Almost: *fîmes* goes with *nous*. For *vous*, use *fîtes*."
+        }
+      ],
+      "solution": "*Faire* goes like *finir*: *je fis, tu fis, il fit, nous fîmes, **vous fîtes**, ils firent*. Note how *vous fîtes* (passé simple) differs from *vous faites* (present) only by the circumflexed *î*. *Faire preuve de* = to show (courage, patience)."
+    },
+    {
+      "id": "fen-passe-simple-je-vins-je-vis",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Caesar's *Veni, vidi, vici* is often given in French in the passé simple. Fill the gap with *venir*: *Je ___, je vis, je vainquis.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Venir* and *tenir* have their own passé simple, in *-in-*.",
+        "Third person: *il vint*. What is the first person?"
+      ],
+      "answers": [
+        "vins"
+      ],
+      "feedback": [
+        {
+          "match": "suis venu",
+          "message": "That's the passé composé, the usual translation in speech (*je suis venu, j'ai vu, j'ai vaincu*). Here the other two verbs are in the passé simple, so keep it: *je vins*."
+        },
+        {
+          "match": "vint",
+          "message": "Almost: *vint* is the third person. With *je*, it ends in *-s*: *je vins*."
+        },
+        {
+          "match": "venis",
+          "message": "Not yet: *venir* doesn't follow *finir*. Its passé simple is *je vins, il vint, nous vînmes*."
+        }
+      ],
+      "solution": "***Je vins**, je vis, je vainquis.* *Venir*: *je vins, tu vins, il vint, nous vînmes, vous vîntes, ils vinrent*. *Vis* is from *voir*, *vainquis* from *vaincre*. All three are first-person passés simples: a row of events, as in Phèdre's *Je le vis, je rougis, je pâlis*."
+    },
+    {
+      "id": "fen-imperfect-subjunctive-fut-circumflex",
+      "type": "choice",
+      "prompt": "In a nineteenth-century novel: *Il fallait qu'il ___ là avant l'aube.* Which form is the **imperfect subjunctive** of *être*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One small mark separates the subjunctive from the passé simple.",
+        "*Il fallait que* calls for a subjunctive."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "fût",
+          "correct": true,
+          "feedback": "Yes. *Qu'il fût* is the imperfect subjunctive: the classical concordance after the past *il fallait*."
+        },
+        {
+          "id": "b",
+          "label": "fut",
+          "correct": false,
+          "feedback": "Not yet: without the circumflex, *il fut* is the passé simple, an indicative. *Il fallait que* needs a subjunctive."
+        },
+        {
+          "id": "c",
+          "label": "était",
+          "correct": false,
+          "feedback": "Not yet: *était* is the imparfait of the indicative. *Il fallait que* needs a subjunctive."
+        },
+        {
+          "id": "d",
+          "label": "serait",
+          "correct": false,
+          "feedback": "Not yet: *serait* is a conditional. *Il fallait que* needs a subjunctive."
+        }
+      ],
+      "solution": "After a past main verb, classical and literary French put the subjunctive in the imperfect: *Il fallait qu'il **fût** là.* Only the circumflex distinguishes *qu'il fût* from the passé simple *il fut*. In modern French, *Il fallait qu'il **soit** là* (present subjunctive) is standard in every register; *fût* is a literary choice."
+    },
+    {
+      "id": "fen-jourdain-sans-que-j-en-susse",
+      "type": "choice",
+      "prompt": "Monsieur Jourdain: *il y a plus de quarante ans que je dis de la prose sans que j'en susse rien.* What does *sans que j'en susse rien* mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Susse* is a subjunctive. Of which verb? Think of *que je sache*.",
+        "*En* refers to the fact that he speaks prose."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "without my knowing anything about it",
+          "correct": true,
+          "feedback": "Yes. *Susse* is the imperfect subjunctive of *savoir*; today you would say *sans que j'en sache rien*."
+        },
+        {
+          "id": "b",
+          "label": "without my being sure of it",
+          "correct": false,
+          "feedback": "Not yet: that would be *sans que j'en sois sûr*. *Susse* comes from *savoir*."
+        },
+        {
+          "id": "c",
+          "label": "without anyone telling me",
+          "correct": false,
+          "feedback": "Not yet: the subject of *susse* is *je*. *Susse* comes from *savoir*, to know."
+        },
+        {
+          "id": "d",
+          "label": "without my saying anything",
+          "correct": false,
+          "feedback": "Not yet: *dire* would give *disse*. *Susse* comes from *savoir*."
+        }
+      ],
+      "solution": "*Sans que* takes the subjunctive, and the imperfect subjunctive of *savoir* is *que je **susse**, qu'il sût*. So: \"I've been speaking prose for more than forty years **without knowing anything about it**.\" In 1670 *susse* was ordinary grammar; today it makes readers smile."
+    },
+    {
+      "id": "fen-cleopatra-eut-ete-modern",
+      "type": "choice",
+      "prompt": "Pascal: *Le nez de Cléopâtre : s'il eût été plus court, toute la face de la terre aurait changé.* Which modern form means the same as *s'il eût été*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The main clause is a conditionnel passé: the condition is about the past, and unreal.",
+        "After *si* meaning \"if\", French never uses the conditional."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "s'il avait été",
+          "correct": true,
+          "feedback": "Yes. The literary pluperfect subjunctive after *si* stands for the plus-que-parfait: *s'il avait été plus court*."
+        },
+        {
+          "id": "b",
+          "label": "s'il aurait été",
+          "correct": false,
+          "feedback": "Not yet: never a conditional after *si* meaning \"if\". *Eût été* looks like *aurait été*, but after *si* it replaces *avait été*."
+        },
+        {
+          "id": "c",
+          "label": "s'il était",
+          "correct": false,
+          "feedback": "Not yet: *s'il était* is about the present (if it were). The nose belongs to the past: *s'il avait été*."
+        },
+        {
+          "id": "d",
+          "label": "s'il a été",
+          "correct": false,
+          "feedback": "Not yet: *s'il a été* states a real possibility. Pascal imagines an unreal past: *s'il avait été*."
+        }
+      ],
+      "solution": "In literary French the **pluperfect subjunctive** (*eût été*) can replace the plus-que-parfait after *si* and the conditionnel passé in the main clause. Pascal uses it after *si*: *s'il eût été* = ***s'il avait été***. The main clause could equally have been *eût changé* (= *aurait changé*). This literary form is the one exception to the indicative after *si* meaning \"if\", and it is a subjunctive, not a conditional."
+    },
+    {
+      "id": "fen-peut-etre-a-t-elle-raison",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Rewrite in a soutenu written style, keeping *peut-être* at the start and **inverting the subject**: *Peut-être qu'elle a raison.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Drop *que* and put the pronoun after the verb.",
+        "Between two vowels, add *-t-*."
+      ],
+      "answers": [
+        "Peut-être a-t-elle raison"
+      ],
+      "feedback": [
+        {
+          "match": "Peut-être elle a raison",
+          "message": "Not yet: this mixes two constructions. After *peut-être* at the start, careful writing uses either *que* (*Peut-être qu'elle a raison*) or inversion (*Peut-être a-t-elle raison*)."
+        },
+        {
+          "match": "Peut-être a-elle raison",
+          "message": "Almost: between two vowels, add *-t-*: *a-t-elle*."
+        },
+        {
+          "match": "Peut-être a t elle raison",
+          "message": "Almost: the inverted pronoun is joined with hyphens: *a-t-elle*."
+        },
+        {
+          "match": "Peut-être qu'elle a raison",
+          "message": "That's the sentence you were given: correct and courant. The prompt asks for inversion: *Peut-être a-t-elle raison*."
+        },
+        {
+          "match": "Elle a peut-être raison",
+          "message": "Correct and natural, with *peut-être* after the verb. The prompt asks you to keep *peut-être* first and invert: *Peut-être a-t-elle raison*."
+        }
+      ],
+      "solution": "With *peut-être* (and *sans doute*) at the head of a clause, written French inverts the subject: ***Peut-être a-t-elle raison.*** The *-t-* goes between two vowels. Two courant alternatives avoid the inversion: *Peut-être qu'elle a raison* and *Elle a peut-être raison*. What careful writing avoids is *Peut-être elle a raison*."
+    },
+    {
+      "id": "fen-a-peine-etait-il-sorti",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Fill the gap with the **plus-que-parfait** of *sortir* (subject *il*), with inversion: *À peine ___ qu'il se mit à pleuvoir.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Sortir* takes *être*.",
+        "In writing, *à peine* at the start inverts the subject: auxiliary, hyphen, pronoun, then the participle."
+      ],
+      "answers": [
+        "était-il sorti"
+      ],
+      "feedback": [
+        {
+          "match": "il était sorti",
+          "message": "Correct French, and common, but the prompt asks for inversion, the usual written choice after *à peine* at the head of the clause: *À peine était-il sorti*."
+        },
+        {
+          "match": "était il sorti",
+          "message": "Almost: join the inverted pronoun with a hyphen: *était-il sorti*."
+        },
+        {
+          "match": "avait-il sorti",
+          "message": "Not yet: *sortir* (to go out) takes *être*: *était-il sorti*."
+        },
+        {
+          "match": "était-il sortit",
+          "message": "Almost: the participle is *sorti*, without *-t*. *Il sortit* is the passé simple."
+        }
+      ],
+      "solution": "***À peine était-il sorti** qu'il se mit à pleuvoir*: \"No sooner had he gone out than it began to rain.\" *À peine… que* links two events in quick succession; at the head of the clause it inverts the subject, as *peut-être* does. *Sortir* takes *être*, so the plus-que-parfait is *il était sorti*, inverted as *était-il sorti*. Without inversion, place *à peine* after the auxiliary: *Il était à peine sorti qu'il se mit à pleuvoir.*"
+    },
+    {
+      "id": "fen-aussi-avons-nous-means-so",
+      "type": "choice",
+      "prompt": "*Le dernier train était parti ; aussi avons-nous dormi à Namur.* What does *aussi* mean here?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look at what follows *aussi*: the subject is inverted.",
+        "What is the link between the missed train and the night in Namur?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "so, therefore",
+          "correct": true,
+          "feedback": "Yes. At the head of a clause, with inversion, *aussi* draws a consequence: so, that is why."
+        },
+        {
+          "id": "b",
+          "label": "also",
+          "correct": false,
+          "feedback": "Not yet: \"also\" is the meaning of *aussi* inside a clause (*Nous avons aussi dormi à Namur*). At the head of the clause, with inversion, it means \"so\"."
+        },
+        {
+          "id": "c",
+          "label": "too, as well",
+          "correct": false,
+          "feedback": "Not yet: that is *aussi* after the verb (*moi aussi*). At the head of the clause, with inversion, it means \"so\"."
+        },
+        {
+          "id": "d",
+          "label": "even so",
+          "correct": false,
+          "feedback": "Not yet: \"even so\" would be *pourtant* or *malgré tout*. Sleeping in Namur is the consequence, not a contrast."
+        }
+      ],
+      "solution": "*Aussi* at the head of a clause, followed by inversion, means **so, therefore**: *aussi avons-nous dormi à Namur* = so we spent the night in Namur. It belongs to written, soutenu French; in conversation you'd say *du coup* or *alors on a dormi à Namur*. For English \"Also,\" at the start of a sentence, use *De plus* or *En outre*."
+    },
+    {
+      "id": "fen-je-ne-saurais-vous-dire",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate in a very formal register, using **savoir** and **ne without pas**, to someone you address as *vous*: *I couldn't tell you.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The conditional of *savoir* can mean \"could\" in this construction.",
+        "Keep *ne*, drop *pas*."
+      ],
+      "answers": [
+        "Je ne saurais vous le dire",
+        "Je ne saurais vous dire",
+        "Je ne saurais le dire"
+      ],
+      "feedback": [
+        {
+          "match": "Je ne saurais pas vous le dire",
+          "message": "Correct French, but the prompt asks for *ne* alone: in this soutenu construction, *ne saurais* needs no *pas*: *Je ne saurais vous le dire*."
+        },
+        {
+          "match": "Je ne saurais pas vous dire",
+          "message": "Correct French, but the prompt asks for *ne* alone: *Je ne saurais vous dire*."
+        },
+        {
+          "match": "Je ne pourrais vous le dire",
+          "message": "Correct and formal, but the prompt asks for *savoir*: *Je ne saurais vous le dire*."
+        },
+        {
+          "match": "Je ne pourrais pas vous le dire",
+          "message": "Correct French, but the prompt asks for *savoir* and *ne* alone: *Je ne saurais vous le dire*."
+        },
+        {
+          "match": "Je ne sais vous le dire",
+          "message": "Almost: the present is possible but blunter. \"Couldn't\" calls for the conditional: *Je ne saurais vous le dire*."
+        }
+      ],
+      "solution": "***Je ne saurais vous le dire*** (or *vous dire*). *Ne saurais* (conditional of *savoir*, with *ne* alone) means \"I could not\", a very polite way to admit or decline. Compare *Je ne saurais trop vous remercier* (I cannot thank you enough). In courant French: *Je ne pourrais pas vous le dire*, *Je ne sais pas*."
+    },
+    {
+      "id": "fen-ne-alone-which-sentences",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which sentences use *ne* without *pas* correctly, in literary French? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Ne* alone works only with a few verbs (*cesser, oser, pouvoir, savoir*) and in set phrases.",
+        "With an ordinary verb, *ne* alone is not a negation."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Je n'ose le lui demander.",
+          "correct": true,
+          "feedback": "Yes: *oser* is one of the four verbs that allow *ne* alone."
+        },
+        {
+          "id": "b",
+          "label": "Il ne cesse de neiger depuis hier.",
+          "correct": true,
+          "feedback": "Yes: *ne cesser de* is the classic case; it means it hasn't stopped snowing."
+        },
+        {
+          "id": "c",
+          "label": "Si je ne me trompe, elle habite à Genève.",
+          "correct": true,
+          "feedback": "Yes: *si je ne me trompe* is a set phrase that never takes *pas*."
+        },
+        {
+          "id": "d",
+          "label": "Nous ne travaillons le dimanche.",
+          "correct": false,
+          "feedback": "Not yet: *travailler* is not one of the verbs that allow *ne* alone. Say *Nous ne travaillons pas le dimanche*."
+        },
+        {
+          "id": "e",
+          "label": "Elle n'aime le café.",
+          "correct": false,
+          "feedback": "Not yet: *aimer* needs *ne… pas*: *Elle n'aime pas le café*. (*Elle n'aime que le café* would mean she likes only coffee.)"
+        }
+      ],
+      "solution": "Correct: ***Je n'ose le lui demander***, ***Il ne cesse de neiger*** and ***Si je ne me trompe***. *Ne* alone is a soutenu construction with *cesser, oser, pouvoir* and *savoir*, and in set phrases (*si je ne me trompe, n'importe, qu'à cela ne tienne*). With other verbs (*travailler, aimer*) the negation needs *pas* or another second word."
+    }
+  ]
+}

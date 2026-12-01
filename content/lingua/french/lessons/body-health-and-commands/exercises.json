@@ -1,0 +1,477 @@
+{
+  "lesson": "body-health-and-commands",
+  "exercises": [
+    {
+      "id": "fen-i-have-a-headache",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate: **I've got a headache.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Use *avoir mal à* + the part that hurts.",
+        "French says *the* head, not *my* head; *la tête* is feminine."
+      ],
+      "answers": [
+        "J'ai mal à la tête",
+        "J'ai un mal de tête"
+      ],
+      "feedback": [
+        {
+          "match": "J'ai mal à ma tête",
+          "message": "Almost: with *avoir mal à*, French uses the article, not *my*: *J'ai mal à la tête*."
+        },
+        {
+          "match": "Je suis mal à la tête",
+          "message": "Almost: pain is something you *have*: *J'ai mal à la tête*."
+        },
+        {
+          "match": "J'ai mal au tête",
+          "message": "Almost: *tête* is feminine, so *à la* stays: *à la tête*. (*Au* is *à + le*.)"
+        },
+        {
+          "match": "Ma tête fait mal",
+          "message": "Not quite: you'd need *me* (*Ma tête me fait mal*), and the everyday way is *J'ai mal à la tête*."
+        }
+      ],
+      "solution": "**J'ai mal à la tête.** *Avoir mal à* + the definite article: it's already clear whose head it is, so French doesn't say *ma tête*."
+    },
+    {
+      "id": "fen-mal-aux-dents",
+      "type": "choice",
+      "prompt": "Complete: *J'ai mal ___ dents.* (I've got toothache.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Les dents* is plural.",
+        "*À* + *les* always contracts."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "aux",
+          "correct": true,
+          "feedback": "Yes: *à + les = aux*: *j'ai mal aux dents*."
+        },
+        {
+          "id": "b",
+          "label": "à les",
+          "correct": false,
+          "feedback": "Not yet: *à les* always contracts to *aux*."
+        },
+        {
+          "id": "c",
+          "label": "au",
+          "correct": false,
+          "feedback": "Not yet: *au* is *à + le*, for a masculine singular word (*au dos*). *Les dents* is plural: *aux*."
+        },
+        {
+          "id": "d",
+          "label": "à mes",
+          "correct": false,
+          "feedback": "Not yet: with *avoir mal*, French uses the article, not *my*: *aux dents*."
+        }
+      ],
+      "solution": "**J'ai mal aux dents.** The four forms: *à la* (*à la tête*), *au* (*au dos*), *à l'* (*à l'oreille*), *aux* (*aux dents, aux pieds*)."
+    },
+    {
+      "id": "fen-son-has-stomach-ache",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete with one word: *Mon fils a mal ___ ventre.* (My son has stomach ache.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Le ventre* is masculine and starts with a consonant.",
+        "*À* + *le* contracts."
+      ],
+      "answers": [
+        "au"
+      ],
+      "feedback": [
+        {
+          "match": "à le",
+          "message": "Almost: *à + le* always becomes *au*."
+        },
+        {
+          "match": "à la",
+          "message": "Not quite: *ventre* is masculine: *le ventre*, so *au ventre*."
+        },
+        {
+          "match": "à son",
+          "message": "Not quite: with *avoir mal*, use the article, not *his*: *au ventre*."
+        }
+      ],
+      "solution": "**au** (*Mon fils a mal au ventre*). *Le ventre* is masculine, and *à + le = au*."
+    },
+    {
+      "id": "fen-she-broke-her-arm",
+      "type": "choice",
+      "prompt": "How do you say **She broke her arm**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Use the reflexive verb *se casser* + the article.",
+        "Does the participle agree when the thing broken comes after the verb?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Elle s'est cassé le bras.",
+          "correct": true,
+          "feedback": "Yes: reflexive *se casser*, the article *le*, and no agreement, because *le bras* comes after the verb."
+        },
+        {
+          "id": "b",
+          "label": "Elle s'est cassée le bras.",
+          "correct": false,
+          "feedback": "Not yet: a very common slip, even among native speakers. The thing broken, *le bras*, comes after the verb, so *cassé* doesn't agree."
+        },
+        {
+          "id": "c",
+          "label": "Elle a cassé son bras.",
+          "correct": false,
+          "feedback": "Not yet: this sounds as if she broke an arm that belonged to something else. For your own body, French uses *se casser* + the article."
+        },
+        {
+          "id": "d",
+          "label": "Elle s'est cassé son bras.",
+          "correct": false,
+          "feedback": "Not yet: the reflexive *se* already says whose arm it is, so use the article: *le bras*."
+        }
+      ],
+      "solution": "**Elle s'est cassé le bras.** Breaking a bone is *se casser* + the definite article. The past takes *être*, as reflexive verbs do, but *cassé* has no *-e*: the direct object, *le bras*, comes after the verb. Compare *elle s'est lavée* (she washed herself) with *elle s'est lavé les mains*."
+    },
+    {
+      "id": "fen-eat-slowly-tu",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Tell a child to eat slowly: *___ lentement !* (*manger*, *tu*; type only the verb.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Start from *tu manges* and drop *tu*.",
+        "*-er* verbs lose something in the *tu* imperative."
+      ],
+      "answers": [
+        "Mange"
+      ],
+      "feedback": [
+        {
+          "match": "Manges",
+          "message": "Almost: *-er* verbs drop the *s* in the *tu* imperative: *Mange !*"
+        },
+        {
+          "match": "Tu manges",
+          "message": "Not quite: that's a statement. The imperative drops *tu* and the *s*: *Mange !*"
+        },
+        {
+          "match": "Mangez",
+          "message": "That's the *vous* form, for several children or someone you say *vous* to. For one child: *Mange !*"
+        }
+      ],
+      "solution": "**Mange** lentement ! The *tu* imperative is the present without *tu*, and *-er* verbs (and *aller*: *va*) drop the final *s*."
+    },
+    {
+      "id": "fen-be-patient-children",
+      "type": "choice",
+      "prompt": "A teacher says to a group of children: **Be patient!** Which is correct?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Être* has an irregular imperative.",
+        "A group of children: which person, and does the adjective agree?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Soyez patients !",
+          "correct": true,
+          "feedback": "Yes: *soyez* is the *vous* imperative of *être*, and *patients* agrees with the group."
+        },
+        {
+          "id": "b",
+          "label": "Êtes patients !",
+          "correct": false,
+          "feedback": "Not yet: *être* has an irregular imperative: *sois, soyons, soyez*."
+        },
+        {
+          "id": "c",
+          "label": "Sois patients !",
+          "correct": false,
+          "feedback": "Not yet: *sois* is the *tu* form, for one child. For a group: *soyez*."
+        },
+        {
+          "id": "d",
+          "label": "Soyons patient !",
+          "correct": false,
+          "feedback": "Not yet: *soyons* means \"let's be\", which includes the teacher; and the adjective would be plural."
+        }
+      ],
+      "solution": "**Soyez patients !** *Être* has an irregular imperative: *sois* (tu), *soyons* (let's), *soyez* (vous). The adjective agrees with the people addressed: *patients* (or *patientes* for a group of girls)."
+    },
+    {
+      "id": "fen-get-up-leve-toi",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Tell your brother to get up: *se lever*, *tu*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In an affirmative command, the reflexive pronoun goes after the verb, with a hyphen.",
+        "After the verb, *te* becomes *toi*; and *-er* verbs have no *s*."
+      ],
+      "answers": [
+        "Lève-toi"
+      ],
+      "feedback": [
+        {
+          "match": "Lève-te",
+          "message": "Almost: after the verb, *te* becomes *toi*: *Lève-toi !*"
+        },
+        {
+          "match": "Te lève",
+          "message": "Almost: in an affirmative command, the pronoun goes after the verb: *Lève-toi !*"
+        },
+        {
+          "match": "Lève toi",
+          "message": "Almost: join the verb and the pronoun with a hyphen: *Lève-toi !*"
+        },
+        {
+          "match": "Lèves-toi",
+          "message": "Almost: *-er* verbs drop the *s* in the *tu* imperative: *Lève-toi !*"
+        }
+      ],
+      "solution": "**Lève-toi !** With a reflexive verb, the pronoun comes after the imperative, joined by a hyphen, and *te* becomes *toi*. The *è* is the same as in *je me lève*."
+    },
+    {
+      "id": "fen-dont-get-up",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Now the opposite, to the same brother: **Don't get up!** (*se lever*, *tu*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In the negative, the pronoun goes back to its usual place.",
+        "Put *ne… pas* around the pronoun and the verb together."
+      ],
+      "answers": [
+        "Ne te lève pas"
+      ],
+      "feedback": [
+        {
+          "match": "Ne lève-toi pas",
+          "message": "Almost: in the negative, the pronoun goes back before the verb, as *te*: *Ne te lève pas !*"
+        },
+        {
+          "match": "Ne lève pas toi",
+          "message": "Almost: the pronoun goes before the verb in the negative: *Ne te lève pas !*"
+        },
+        {
+          "match": "Te lève pas",
+          "message": "That's how it often sounds in speech, without *ne*. In writing: *Ne te lève pas !*"
+        }
+      ],
+      "solution": "**Ne te lève pas !** Negative commands keep the normal order: *ne* + pronoun + verb + *pas*. Only affirmative commands move the pronoun after the verb (*Lève-toi !*)."
+    },
+    {
+      "id": "fen-il-ne-faut-pas-fumer",
+      "type": "choice",
+      "prompt": "A sign says: *Il ne faut pas fumer ici.* What does it mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Il faut* = it is necessary. What does putting it in the negative do in French?",
+        "This is a classic trap for English speakers."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "You mustn't smoke here.",
+          "correct": true,
+          "feedback": "Yes: *il ne faut pas* forbids."
+        },
+        {
+          "id": "b",
+          "label": "You don't have to smoke here.",
+          "correct": false,
+          "feedback": "Not yet: that's the English trap. *Il ne faut pas* means \"you must not\". \"You don't have to\" is *ce n'est pas la peine de* or *vous n'êtes pas obligé de*."
+        },
+        {
+          "id": "c",
+          "label": "Nobody smokes here.",
+          "correct": false,
+          "feedback": "Not yet: that would be *Personne ne fume ici*. *Il ne faut pas* is about what's allowed."
+        },
+        {
+          "id": "d",
+          "label": "You can smoke here if you like.",
+          "correct": false,
+          "feedback": "Not yet: it says the opposite. *Il ne faut pas* forbids."
+        }
+      ],
+      "solution": "**You mustn't smoke here.** *Il ne faut pas* and *tu ne dois pas / vous ne devez pas* mean \"must not\". For \"you don't have to\", French says *ce n'est pas la peine de* or *tu n'es pas obligé / obligée de*."
+    },
+    {
+      "id": "fen-you-must-rest-devoir",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "A doctor to a patient, with *devoir* and *vous*: **You must rest.** (*se reposer*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Devoir* with *vous* is *vous devez*, then the infinitive.",
+        "The reflexive pronoun before the infinitive matches the person: *vous*."
+      ],
+      "answers": [
+        "Vous devez vous reposer"
+      ],
+      "feedback": [
+        {
+          "match": "Vous devez reposer",
+          "message": "Almost: *se reposer* keeps its pronoun, which matches the person: *vous devez vous reposer*."
+        },
+        {
+          "match": "Vous devez se reposer",
+          "message": "Almost: the reflexive pronoun matches the person, so with *vous* it's *vous*: *Vous devez vous reposer*."
+        },
+        {
+          "match": "Vous devez vous reposez",
+          "message": "Almost: after *devoir*, the verb stays in the infinitive: *reposer*."
+        },
+        {
+          "match": "Il faut vous reposer",
+          "message": "That's heard too, but the prompt asks for *devoir*: *Vous devez vous reposer*."
+        }
+      ],
+      "solution": "**Vous devez vous reposer.** *Devoir* + infinitive; a reflexive infinitive takes the pronoun of the person concerned: *je dois me reposer, tu dois te reposer, vous devez vous reposer*."
+    },
+    {
+      "id": "fen-correct-imperatives",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these commands are correctly written? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*-er* verbs, *aller*, and *ouvrir* lose the *s* of the *tu* form; other verbs keep it.",
+        "*Avoir* has an irregular imperative: *aie, ayons, ayez*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Va à la pharmacie !",
+          "correct": true,
+          "feedback": "Yes: *aller* drops the *s* like an *-er* verb: *va*."
+        },
+        {
+          "id": "b",
+          "label": "Prends ce comprimé !",
+          "correct": true,
+          "feedback": "Yes: *prendre* is not an *-er* verb, so it keeps its *s*: *prends*."
+        },
+        {
+          "id": "c",
+          "label": "Vas à la pharmacie !",
+          "correct": false,
+          "feedback": "Not yet: the *tu* imperative of *aller* is *va*, with no *s* (except before *y*: *vas-y*)."
+        },
+        {
+          "id": "d",
+          "label": "N'aie pas peur !",
+          "correct": true,
+          "feedback": "Yes: *aie* is the *tu* imperative of *avoir*."
+        },
+        {
+          "id": "e",
+          "label": "Ouvres la bouche !",
+          "correct": false,
+          "feedback": "Not yet: *ouvrir* takes *-er* endings in the present, so it drops the *s*: *Ouvre la bouche !*"
+        },
+        {
+          "id": "f",
+          "label": "Finis tes légumes !",
+          "correct": true,
+          "feedback": "Yes: *finir* keeps its *s*: *finis*."
+        }
+      ],
+      "solution": "Correct: **Va à la pharmacie !, Prends ce comprimé !, N'aie pas peur !, Finis tes légumes !** The *tu* imperative drops the *s* only for *-er* verbs, *aller* (*va*) and verbs like *ouvrir* (*ouvre*); other verbs keep it (*prends, finis*). *Avoir* is irregular: *aie*."
+    },
+    {
+      "id": "fen-ambulance-in-montreal",
+      "type": "choice",
+      "prompt": "You're in Montréal and someone near you needs an ambulance. Which number do you call?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Montréal is in Canada.",
+        "Canada shares its emergency number with the United States."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "911",
+          "correct": true,
+          "feedback": "Yes: 911 is the emergency number throughout Canada, Québec included."
+        },
+        {
+          "id": "b",
+          "label": "112",
+          "correct": false,
+          "feedback": "Not yet: 112 is the European number (France, Belgium, Switzerland and beyond). In Canada, call 911."
+        },
+        {
+          "id": "c",
+          "label": "15",
+          "correct": false,
+          "feedback": "Not yet: 15 reaches the SAMU in France. In Canada, call 911."
+        },
+        {
+          "id": "d",
+          "label": "144",
+          "correct": false,
+          "feedback": "Not yet: 144 is the ambulance number in Switzerland. In Canada, call 911."
+        }
+      ],
+      "solution": "**911**, everywhere in Canada. In Europe, 112 works from any phone; France also has 15 (SAMU) and Switzerland 144 (ambulance). In Québec, 811 (Info-Santé) is for a nurse's advice when it isn't an emergency."
+    },
+    {
+      "id": "fen-mal-au-coeur-meaning",
+      "type": "choice",
+      "prompt": "After a boat trip, Camille says: *J'ai mal au cœur.* What does she most likely mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Think of how people often feel after a rough boat trip.",
+        "The phrase is not usually about the heart itself."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "I feel sick (as if I might vomit).",
+          "correct": true,
+          "feedback": "Yes: *avoir mal au cœur* usually means to feel nauseous."
+        },
+        {
+          "id": "b",
+          "label": "I have chest pain.",
+          "correct": false,
+          "feedback": "Not yet: for pain in the chest, French says *J'ai mal à la poitrine*."
+        },
+        {
+          "id": "c",
+          "label": "I'm heartbroken.",
+          "correct": false,
+          "feedback": "Not yet: that would be *J'ai le cœur brisé*."
+        },
+        {
+          "id": "d",
+          "label": "I loved the boat trip.",
+          "correct": false,
+          "feedback": "Not yet: *mal* points to something unpleasant. *Avoir mal au cœur* is about feeling sick."
+        }
+      ],
+      "solution": "**I feel sick.** *Avoir mal au cœur* usually means feeling nauseous, not heart pain. For chest pain, say *J'ai mal à la poitrine*; for a broken heart, *J'ai le cœur brisé*."
+    }
+  ]
+}
