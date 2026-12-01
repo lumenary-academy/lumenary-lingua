@@ -108,6 +108,7 @@ Every non-English interface string is an unreviewed machine draft. Most come fro
 - `lingua.tutors.title`, `lingua.tutors.text`, `lingua.tutors.owner`, `lingua.tutors.link` ("Gideon Tasks", "Gideon Solutions, LLC" and "Lumenary Academy" stay untranslated)
 - `lingua.sameOwner.title`, `lingua.sameOwner.disclosure`, `lingua.sameOwner.prep`, `lingua.sameOwner.games`, `lingua.sameOwner.tax`, `lingua.sameOwner.footer` ("Lumenary Academy" stays untranslated, and so do the project names, which are not in the catalogues: "Lumenary Prep", "Peace Cat Games", "Gideon Tax"; keep Prep's price, "$50", as it is)
 - `nav.progress`, `nav.short.progress`, `achievements.titles.*`, `achievements.descriptions.*` (added on 1 December 2026, with the achievements)
+- `lingua.privacy`, the footer's link to the privacy page (added on 1 December 2026; the page itself is in English only)
 - in @lumenary/core: `footer.openSource`, `footer.sourceCode`, `footer.codeLicence`, `footer.contentLicence`; `achievements.*` (added in 0.2.0); `progress.*` (copied in 0.2.0 from Lumenary Scientia's own unreviewed drafts)
 
 Language names (Spanish, inglés, 西班牙语…) are not translated by hand: they come from the Unicode CLDR data built into Node.js (`Intl.DisplayNames`) when the site is built. The 404 page and the language-picking root page are in English, because they cannot know the reader's language; they link every locale's front page by its own name.
