@@ -1,0 +1,340 @@
+{
+  "lesson": "numbers-time-and-the-day",
+  "exercises": [
+    {
+      "id": "ce-nums-read-305",
+      "type": "integer",
+      "prompt": "Write in figures: 三百零五 *sānbǎi líng wǔ*.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "三百 is three hundred.",
+        "零 fills the empty tens place."
+      ],
+      "answer": 305,
+      "feedback": [
+        { "match": "350", "message": "Almost: 350 would be 三百五十 (or 三百五). The 零 means there are no tens: 3 hundreds, 0 tens, 5 units." },
+        { "match": "3005", "message": "Not yet: 百 is a hundred, not a thousand. 三百 = 300." }
+      ],
+      "solution": "**305.** 三百 = 300; 零 marks the empty tens; 五 = 5. Compare 三百五 (350), where the missing 十 is understood."
+    },
+    {
+      "id": "ce-nums-wan",
+      "type": "integer",
+      "prompt": "A flat in a small city costs 八十万 *bāshí wàn* yuan. Write the price in figures.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "万 is ten thousand.",
+        "Eighty ten-thousands: 80 × 10,000."
+      ],
+      "answer": 800000,
+      "feedback": [
+        { "match": "80000", "message": "Almost: that is 八万 (8 ten-thousands). 八十万 is 80 ten-thousands." },
+        { "match": "8000000", "message": "Not yet: that would be 八百万. 八十万 is 80 × 10,000." }
+      ],
+      "solution": "**800,000.** 万 is 10,000, so 八十万 = 80 × 10,000 = 800,000. In Chinese thinking, 800,000 is \"80 ten-thousands\", 80 0000."
+    },
+    {
+      "id": "ce-nums-two-people",
+      "type": "choice",
+      "prompt": "How do you say **two people**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "个 *gè* is a measure word, between the number and the noun.",
+        "Before a measure word, \"two\" has a special form."
+      ],
+      "options": [
+        { "id": "a", "label": "二个人 *èr gè rén*", "correct": false, "feedback": "Not yet: before a measure word such as 个, use 两, not 二." },
+        { "id": "b", "label": "两个人 *liǎng gè rén*", "correct": true, "feedback": "Yes: 两 before measure words." },
+        { "id": "c", "label": "二人 *èr rén*", "correct": false, "feedback": "Not in everyday speech: it needs a measure word. (二人 does appear in some fixed, formal expressions.)" },
+        { "id": "d", "label": "两人个 *liǎng rén gè*", "correct": false, "feedback": "Not yet: the measure word comes between the number and the noun: number + 个 + 人." }
+      ],
+      "solution": "**两个人** *liǎng gè rén*. Number + measure word + noun, and \"two\" before a measure word is 两. 二 is used for counting, in larger numbers (十二, 二十) and for order (第二)."
+    },
+    {
+      "id": "ce-nums-yi-ge",
+      "type": "choice",
+      "prompt": "How is 一个 (*one*, with the measure word 个) pronounced?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "个 is a fourth tone (often said lightly).",
+        "Before a fourth tone, 一 rises."
+      ],
+      "options": [
+        { "id": "a", "label": "yī gè", "correct": false, "feedback": "Not yet: *yī* is for 一 on its own, in counting and in ordinals." },
+        { "id": "b", "label": "yí gè", "correct": true, "feedback": "Yes: before a fourth tone, 一 becomes second tone." },
+        { "id": "c", "label": "yì gè", "correct": false, "feedback": "Not yet: *yì* is used before first, second and third tones." }
+      ],
+      "solution": "**yí gè.** 一 is *yí* before a fourth tone (一个, 一万, 一样) and *yì* before the other tones (一天, 一年, 一百). On its own, in counting and in ordinals it is *yī*."
+    },
+    {
+      "id": "ce-nums-yi-tian",
+      "type": "choice",
+      "prompt": "How is 一天 (*one day*) pronounced?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "天 *tiān* is a first tone.",
+        "Before tones one, two and three, 一 falls."
+      ],
+      "options": [
+        { "id": "a", "label": "yī tiān", "correct": false, "feedback": "Not yet: 一 changes before another syllable." },
+        { "id": "b", "label": "yí tiān", "correct": false, "feedback": "Not yet: *yí* is only before a fourth tone." },
+        { "id": "c", "label": "yì tiān", "correct": true, "feedback": "Yes: before a first tone, 一 becomes fourth tone." }
+      ],
+      "solution": "**yì tiān.** Before first, second and third tones, 一 is said *yì*: 一天 *yì tiān*, 一年 *yì nián*, 一百 *yìbǎi*."
+    },
+    {
+      "id": "ce-nums-half-past",
+      "type": "choice",
+      "prompt": "Which means **half past three**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "半 *bàn* means half.",
+        "Hour first, then the half."
+      ],
+      "options": [
+        { "id": "a", "label": "三点半 *sān diǎn bàn*", "correct": true, "feedback": "Yes: three o'clock and a half." },
+        { "id": "b", "label": "半三点 *bàn sān diǎn*", "correct": false, "feedback": "Not yet: 半 follows the hour, from big to small." },
+        { "id": "c", "label": "三点一刻 *sān diǎn yí kè*", "correct": false, "feedback": "Not yet: 一刻 is a quarter: that is 3:15." },
+        { "id": "d", "label": "差三点半 *chà sān diǎn bàn*", "correct": false, "feedback": "Not yet: 差 means \"short of\", for times like \"five to three\"." }
+      ],
+      "solution": "**三点半** *sān diǎn bàn*, 3:30. You could also say 三点三十 *sān diǎn sānshí*. 一刻 is a quarter (三点一刻 = 3:15)."
+    },
+    {
+      "id": "ce-nums-tomorrow-order",
+      "type": "choice",
+      "prompt": "Which sentences mean **I'm going tomorrow**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Where do time words go in Chinese?",
+        "Before the verb."
+      ],
+      "options": [
+        { "id": "a", "label": "我去明天。", "correct": false, "feedback": "Not yet: this follows English order. Time words go before the verb." },
+        { "id": "b", "label": "我明天去。", "correct": true, "feedback": "Yes: subject, time, verb." },
+        { "id": "c", "label": "明天我去。", "correct": true, "feedback": "Yes: the time word can also start the sentence, which stresses it a little." },
+        { "id": "d", "label": "去我明天。", "correct": false, "feedback": "Not yet: the subject and the time come before the verb." }
+      ],
+      "multiple": true,
+      "solution": "**我明天去** and **明天我去** are both right. Time words go before the verb, either after the subject or at the very start. Never at the end, as in English."
+    },
+    {
+      "id": "ce-nums-year",
+      "type": "choice",
+      "prompt": "How do you say the year in 2026年?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Years are not read as one big number.",
+        "Read the digits one by one."
+      ],
+      "options": [
+        { "id": "a", "label": "*liǎngqiān líng èrshíliù nián*", "correct": false, "feedback": "Not yet: that is how you would count 2,026 things. Years are read digit by digit." },
+        { "id": "b", "label": "*èr líng èr liù nián*", "correct": true, "feedback": "Yes: two, zero, two, six, year." },
+        { "id": "c", "label": "*èrshí èrshíliù nián*", "correct": false, "feedback": "Not yet: \"twenty twenty-six\" is the English way." }
+      ],
+      "solution": "***èr líng èr liù nián***, digit by digit. 1998 is *yī jiǔ jiǔ bā nián*, and 2000 is *èr líng líng líng nián*."
+    },
+    {
+      "id": "ce-nums-what-time",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Ask: **What time is it now?** Type characters or pinyin.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"Now\" is 现在 *xiànzài*.",
+        "\"How many o'clock?\" is 几点 *jǐ diǎn*."
+      ],
+      "answers": [
+        "现在几点",
+        "现在几点。",
+        "现在几点？",
+        "现在几点！",
+        "xiànzài jǐ diǎn",
+        "xiàn zài jǐ diǎn",
+        "xiànzàijǐdiǎn",
+        "xian4zai4 ji3 dian3",
+        "xian4 zai4 ji3 dian3",
+        "xian4zai4ji3dian3",
+        "现在几点了",
+        "现在几点了。",
+        "现在几点了？",
+        "现在几点了！",
+        "xiànzài jǐ diǎn le",
+        "xiàn zài jǐ diǎn le",
+        "xian4zai4 ji3 dian3 le",
+        "xian4 zai4 ji3 dian3 le",
+        "xian4zai4 ji3 dian3 le5",
+        "xian4 zai4 ji3 dian3 le5",
+        "几点了",
+        "几点了。",
+        "几点了？",
+        "几点了！",
+        "jǐ diǎn le",
+        "jǐdiǎnle",
+        "ji3 dian3 le",
+        "ji3dian3le",
+        "ji3 dian3 le5",
+        "ji3dian3le5"
+      ],
+      "feedback": [
+        { "match": "现在几点吗", "message": "Almost: 几 already makes it a question, so drop 吗." },
+        { "match": "现在几点吗。", "message": "Almost: 几 already makes it a question, so drop 吗." },
+        { "match": "现在几点吗？", "message": "Almost: 几 already makes it a question, so drop 吗." },
+        { "match": "现在几点吗！", "message": "Almost: 几 already makes it a question, so drop 吗." }
+      ],
+      "solution": "**现在几点？** *Xiànzài jǐ diǎn?* 几 asks \"how many\" for small numbers. People also say 现在几点了？ or simply 几点了？, with 了 suggesting \"what time has it got to?\"."
+    },
+    {
+      "id": "ce-nums-wednesday",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Write **Wednesday**. Type characters or pinyin.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Weekdays are numbered from Monday.",
+        "\"Week\" + three."
+      ],
+      "answers": [
+        "星期三",
+        "星期三。",
+        "星期三？",
+        "星期三！",
+        "xīngqīsān",
+        "xīng qī sān",
+        "xing1qi1san1",
+        "xing1 qi1 san1",
+        "周三",
+        "周三。",
+        "周三？",
+        "周三！",
+        "zhōusān",
+        "zhōu sān",
+        "zhou1san1",
+        "zhou1 san1",
+        "礼拜三",
+        "礼拜三。",
+        "礼拜三？",
+        "礼拜三！",
+        "lǐbàisān",
+        "lǐ bài sān",
+        "li3bai4san1",
+        "li3 bai4 san1"
+      ],
+      "solution": "**星期三** *xīngqīsān*, \"week three\". 周三 *zhōusān* is shorter and very common in writing; 礼拜三 *lǐbàisān* is colloquial in the south and in Taiwan."
+    },
+    {
+      "id": "ce-nums-twenty-five",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Write the number **25** in Chinese. Type characters or pinyin.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Tens first, as \"two ten\".",
+        "Then the units."
+      ],
+      "answers": [
+        "二十五",
+        "二十五。",
+        "二十五？",
+        "二十五！",
+        "èrshíwǔ",
+        "èr shí wǔ",
+        "er4shi2wu3",
+        "er4 shi2 wu3"
+      ],
+      "feedback": [
+        { "match": "两十五", "message": "Almost: inside larger numbers, two is 二: 二十五." },
+        { "match": "两十五。", "message": "Almost: inside larger numbers, two is 二: 二十五." },
+        { "match": "两十五？", "message": "Almost: inside larger numbers, two is 二: 二十五." },
+        { "match": "两十五！", "message": "Almost: inside larger numbers, two is 二: 二十五." },
+        { "match": "五二十", "message": "Almost: tens come first: 二十五." },
+        { "match": "五二十。", "message": "Almost: tens come first: 二十五." },
+        { "match": "五二十？", "message": "Almost: tens come first: 二十五." },
+        { "match": "五二十！", "message": "Almost: tens come first: 二十五." }
+      ],
+      "solution": "**二十五** *èrshíwǔ*: two, ten, five. Every number to 99 works this way."
+    },
+    {
+      "id": "ce-nums-afternoon",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What does 下午 *xiàwǔ* mean? Answer in English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "上午 is the morning; 中午 is midday.",
+        "下 means \"below, after\"."
+      ],
+      "answers": [
+        "afternoon",
+        "the afternoon",
+        "in the afternoon",
+        "pm",
+        "p.m.",
+        "p.m"
+      ],
+      "solution": "**Afternoon.** 午 is noon: 上午 is before noon (morning), 中午 midday, 下午 after noon. 下午三点 is 3 p.m."
+    },
+    {
+      "id": "ce-nums-see-you-three",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "Say: **See you at three this afternoon.** (Start with *this afternoon* or with *we*.) Type characters or pinyin.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "From big to small: afternoon, then three o'clock.",
+        "End with 见 *jiàn*."
+      ],
+      "answers": [
+        "下午三点见",
+        "下午三点见。",
+        "下午三点见？",
+        "下午三点见！",
+        "xiàwǔ sān diǎn jiàn",
+        "xià wǔ sān diǎn jiàn",
+        "xia4wu3 san1 dian3 jian4",
+        "xia4 wu3 san1 dian3 jian4",
+        "我们下午三点见",
+        "我们下午三点见。",
+        "我们下午三点见？",
+        "我们下午三点见！",
+        "wǒmen xiàwǔ sān diǎn jiàn",
+        "wǒ men xià wǔ sān diǎn jiàn",
+        "wo3men xia4wu3 san1 dian3 jian4",
+        "wo3 men xia4 wu3 san1 dian3 jian4",
+        "wo3men5 xia4wu3 san1 dian3 jian4",
+        "wo3 men5 xia4 wu3 san1 dian3 jian4",
+        "今天下午三点见",
+        "今天下午三点见。",
+        "今天下午三点见？",
+        "今天下午三点见！",
+        "jīntiān xiàwǔ sān diǎn jiàn",
+        "jīn tiān xià wǔ sān diǎn jiàn",
+        "jin1tian1 xia4wu3 san1 dian3 jian4",
+        "jin1 tian1 xia4 wu3 san1 dian3 jian4"
+      ],
+      "feedback": [
+        { "match": "三点下午见", "message": "Almost: the larger unit comes first: 下午三点." },
+        { "match": "三点下午见。", "message": "Almost: the larger unit comes first: 下午三点." },
+        { "match": "三点下午见？", "message": "Almost: the larger unit comes first: 下午三点." },
+        { "match": "三点下午见！", "message": "Almost: the larger unit comes first: 下午三点." },
+        { "match": "见下午三点", "message": "Almost: time words go before the verb: 下午三点见." },
+        { "match": "见下午三点。", "message": "Almost: time words go before the verb: 下午三点见." },
+        { "match": "见下午三点？", "message": "Almost: time words go before the verb: 下午三点见." },
+        { "match": "见下午三点！", "message": "Almost: time words go before the verb: 下午三点见." }
+      ],
+      "solution": "**下午三点见** *xiàwǔ sān diǎn jiàn*. Time goes before the verb 见, from the larger unit (afternoon) to the smaller (three o'clock). 我们下午三点见 is also natural."
+    }
+  ]
+}
