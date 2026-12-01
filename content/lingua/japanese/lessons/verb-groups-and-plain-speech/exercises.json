@@ -1,0 +1,265 @@
+{
+  "lesson": "verb-groups-and-plain-speech",
+  "exercises": [
+    {
+      "id": "ja-plain-which-group2",
+      "type": "choice",
+      "prompt": "Which of these verbs is in **group 2** (a ru-verb, ichidan)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A group 2 verb ends in -iru or -eru.",
+        "Two of the others end in -mu and -uru; one ends in -eru but is a famous exception."
+      ],
+      "options": [
+        { "id": "a", "label": "食べる *taberu* (eat)", "correct": true, "feedback": "Yes: 食べる ends in -eru and is group 2: 食べます, 食べない." },
+        { "id": "b", "label": "飲む *nomu* (drink)", "correct": false, "feedback": "Not yet: 飲む doesn't end in る, so it is group 1: 飲みます, 飲まない." },
+        { "id": "c", "label": "作る *tsukuru* (make)", "correct": false, "feedback": "Not yet: 作る ends in -uru, not -iru or -eru, so it is group 1: 作ります, 作らない." },
+        { "id": "d", "label": "帰る *kaeru* (go home)", "correct": false, "feedback": "Not yet: 帰る looks like group 2, but it is one of the exceptions: 帰ります, 帰らない." }
+      ],
+      "solution": "**食べる** is group 2: drop る and add the ending (食べます, 食べない). 飲む and 作る are ordinary group 1 verbs, and 帰る is one of the few group 1 verbs in -eru."
+    },
+    {
+      "id": "ja-plain-exception",
+      "type": "choice",
+      "prompt": "Which verb ends in -iru or -eru but is in **group 1**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Think of its ます form: does it end in -rimasu?",
+        "It means \"to go in\"."
+      ],
+      "options": [
+        { "id": "a", "label": "入る *hairu*", "correct": true, "feedback": "Yes: 入る is group 1: 入ります, 入らない." },
+        { "id": "b", "label": "見る *miru*", "correct": false, "feedback": "Not yet: 見る is an ordinary group 2 verb: 見ます, 見ない." },
+        { "id": "c", "label": "出る *deru*", "correct": false, "feedback": "Not yet: 出る is group 2: 出ます, 出ない." },
+        { "id": "d", "label": "おきる *okiru*", "correct": false, "feedback": "Not yet: おきる is group 2: おきます, おきない." }
+      ],
+      "solution": "**入る** *hairu* is group 1, like 帰る, 知る and はしる: its ます form is 入ります, not *入ます*. When you learn a verb in -iru or -eru, learn its ます form with it, and the group is never in doubt."
+    },
+    {
+      "id": "ja-plain-nomimasu",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "飲む (のむ, *nomu*) means \"to drink\". Give its polite ます form. Type kana, kanji or romaji.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "飲む is group 1: it doesn't end in る.",
+        "Change the last u-sound to the i-sound: む → み, then add ます."
+      ],
+      "answers": [
+        "飲みます",
+        "のみます",
+        "nomimasu"
+      ],
+      "feedback": [
+        { "match": "飲むます", "message": "Almost: change む to み first: 飲みます." },
+        { "match": "のむます", "message": "Almost: change む to み first: 飲みます." },
+        { "match": "nomumasu", "message": "Almost: change *mu* to *mi* first: *nomimasu*." }
+      ],
+      "solution": "**飲みます** *nomimasu*. Group 1 verbs move their last sound from the u column to the i column before ます: 飲む → 飲みます, 書く → 書きます, 待つ → 待ちます."
+    },
+    {
+      "id": "ja-plain-kawanai",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Give the plain negative of 買う (かう, *kau*, to buy): \"I don't buy\". Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "買う is group 1: the u-sound moves to the a-sound before ない.",
+        "But verbs in う take わ, not あ."
+      ],
+      "answers": [
+        "買わない",
+        "かわない",
+        "kawanai"
+      ],
+      "feedback": [
+        { "match": "買あない", "message": "Almost: verbs in う take わ, not あ: 買わない." },
+        { "match": "かあない", "message": "Almost: verbs in う take わ, not あ: 買わない." },
+        { "match": "kaanai", "message": "Almost: verbs in *u* take *wa*, not *a*: *kawanai*." },
+        { "match": "買わません", "message": "Not yet: that mixes two forms. The plain negative is 買わない; the polite one is 買いません." },
+        { "match": "かわません", "message": "Not yet: that mixes two forms. The plain negative is 買わない; the polite one is 買いません." }
+      ],
+      "solution": "**買わない** *kawanai*. Verbs in う make the negative with わ: 買う → 買わない, 会う → 会わない, 使う → 使わない, 言う → 言わない."
+    },
+    {
+      "id": "ja-plain-matanai",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Give the plain negative of 待つ (まつ, *matsu*, to wait): \"I won't wait\". Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "待つ is group 1. Its last kana, つ, is in the T row: た ち つ て と.",
+        "Move つ to the a-sound of its row, then add ない."
+      ],
+      "answers": [
+        "待たない",
+        "またない",
+        "matanai"
+      ],
+      "feedback": [
+        { "match": "待つない", "message": "Almost: change つ to its a-sound, た, before ない: 待たない." },
+        { "match": "まつない", "message": "Almost: change つ to its a-sound, た, before ない: 待たない." },
+        { "match": "待ちない", "message": "Almost: ち is the sound before ます. Before ない you need the a-sound: 待たない." },
+        { "match": "まちない", "message": "Almost: ち is the sound before ます. Before ない you need the a-sound: 待たない." },
+        { "match": "matsunai", "message": "Almost: change *tsu* to its a-sound, *ta*, before *nai*: *matanai*." }
+      ],
+      "solution": "**待たない** *matanai*. The T row is た ち つ て と, so 待つ makes 待ちます (i-sound) and 待たない (a-sound). Likewise 持つ → 持たない, 立つ → 立たない."
+    },
+    {
+      "id": "ja-plain-konai",
+      "type": "choice",
+      "prompt": "What is the plain negative of 来る (くる, *kuru*, to come)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "来る is one of the two irregular verbs.",
+        "Its vowel changes three times: くる, きます, and one more."
+      ],
+      "options": [
+        { "id": "a", "label": "来ない (こない) *konai*", "correct": true, "feedback": "Yes: 来ない is read こない." },
+        { "id": "b", "label": "きない *kinai*", "correct": false, "feedback": "Not yet: き is the vowel of 来ます. The negative has こ." },
+        { "id": "c", "label": "くない *kunai*", "correct": false, "feedback": "Not yet: the negative of 来る changes its vowel to こ." },
+        { "id": "d", "label": "こらない *koranai*", "correct": false, "feedback": "Not yet: 来る is irregular, not group 1. Just こ + ない." }
+      ],
+      "solution": "**来ない** (こない, *konai*). The kanji 来 stays the same, but its reading changes: 来る (くる), 来ます (きます), 来ない (こない). The other irregular verb is する: します, しない."
+    },
+    {
+      "id": "ja-plain-aru",
+      "type": "choice",
+      "prompt": "How do you say **There's no time** in plain speech? (じかん *jikan* = time)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"There is\" for things is ある.",
+        "ある has a negative of its own, the shortest one there is."
+      ],
+      "options": [
+        { "id": "a", "label": "じかんがない。 *Jikan ga nai.*", "correct": true, "feedback": "Yes: the plain negative of ある is just ない." },
+        { "id": "b", "label": "じかんがあらない。 *Jikan ga aranai.*", "correct": false, "feedback": "Not yet: ある looks like group 1, but its negative is simply ない." },
+        { "id": "c", "label": "じかんがいない。 *Jikan ga inai.*", "correct": false, "feedback": "Not yet: いない is the negative of いる, used for people and animals. Time is a thing: ない." },
+        { "id": "d", "label": "じかんがありない。 *Jikan ga arinai.*", "correct": false, "feedback": "Not yet: there is no such form. Just ない." }
+      ],
+      "solution": "**じかんがない。** *Jikan ga nai.* ある (there is, for things) has the plain negative ない; its polite negative is ありません. For people and animals, いる → いない."
+    },
+    {
+      "id": "ja-plain-tabenai",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Turn this polite verb into the plain style a friend would use: 食べません (たべません, *tabemasen*, I don't eat). Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "食べる is group 2.",
+        "Drop る and add ない."
+      ],
+      "answers": [
+        "食べない",
+        "たべない",
+        "tabenai"
+      ],
+      "feedback": [
+        { "match": "食べらない", "message": "Almost: 食べる is group 2, so just drop る and add ない: 食べない." },
+        { "match": "たべらない", "message": "Almost: 食べる is group 2, so just drop る and add ない: 食べない." },
+        { "match": "taberanai", "message": "Almost: *taberu* is group 2, so just drop *ru* and add *nai*: *tabenai*." }
+      ],
+      "solution": "**食べない** *tabenai*. Group 2 verbs keep their stem and swap る for the ending: 食べる → 食べます → 食べない. The polite and the plain negative mean the same; only the relationship differs."
+    },
+    {
+      "id": "ja-plain-ja-nai",
+      "type": "choice",
+      "prompt": "Which is the plain form of 学生じゃありません (*gakusei ja arimasen*, I'm not a student)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "学生 is a noun. Nouns work like な-adjectives.",
+        "じゃありません becomes じゃ + the plain negative of ある."
+      ],
+      "options": [
+        { "id": "a", "label": "学生じゃない *gakusei ja nai*", "correct": true, "feedback": "Yes: じゃありません → じゃない." },
+        { "id": "b", "label": "学生くない *gakusei kunai*", "correct": false, "feedback": "Not yet: くない is for い-adjectives. A noun takes じゃない." },
+        { "id": "c", "label": "学生だない *gakusei da nai*", "correct": false, "feedback": "Not yet: だ has no such negative. Use じゃない." },
+        { "id": "d", "label": "学生じゃなかった *gakusei ja nakatta*", "correct": false, "feedback": "Almost: that is the past, \"I wasn't a student\"." }
+      ],
+      "solution": "**学生じゃない** *gakusei ja nai*. After a noun or a な-adjective: です → だ, じゃありません → じゃない, でした → だった, じゃありませんでした → じゃなかった."
+    },
+    {
+      "id": "ja-plain-hima",
+      "type": "choice",
+      "prompt": "You want to ask a close friend **Are you free?** in casual speech. Which is the most natural?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In casual questions, the voice rises at the end.",
+        "After a noun or a な-adjective, だ drops out of a casual question."
+      ],
+      "options": [
+        { "id": "a", "label": "ひま？ *Hima?*", "correct": true, "feedback": "Yes: just ひま with a rising voice." },
+        { "id": "b", "label": "ひまだ？ *Hima da?*", "correct": false, "feedback": "Almost: in a casual question, だ drops out: ひま？" },
+        { "id": "c", "label": "ひまですか。 *Hima desu ka.*", "correct": false, "feedback": "Not yet: correct and polite, but to a close friend it sounds distant." },
+        { "id": "d", "label": "ひまか。 *Hima ka.*", "correct": false, "feedback": "Not yet: a plain question with か can sound blunt." }
+      ],
+      "solution": "**ひま？** *Hima?*, with the voice rising. Casual questions drop だ and usually か too: 行く？, 食べない？, 学生？"
+    },
+    {
+      "id": "ja-plain-uun",
+      "type": "choice",
+      "prompt": "A friend asks あした、ひま？ (*Are you free tomorrow?*). You are busy. Which word starts your answer?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You are saying no, casually.",
+        "Casual yes and no look alike; no has an extra beat."
+      ],
+      "options": [
+        { "id": "a", "label": "ううん *uun*", "correct": true, "feedback": "Yes: ううん is a casual no." },
+        { "id": "b", "label": "うん *un*", "correct": false, "feedback": "Not yet: うん is a casual yes." },
+        { "id": "c", "label": "はい *hai*", "correct": false, "feedback": "Not yet: はい is a polite yes." }
+      ],
+      "solution": "**ううん** *uun*, a casual no, said with an extra beat and a different melody from うん *un*, a casual yes. In polite speech, no is いいえ."
+    },
+    {
+      "id": "ja-plain-polite-or-plain",
+      "type": "choice",
+      "prompt": "You are staying with a friend's family and meet her mother for the first time. Which do you say?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Polite or plain depends on the relationship, not on how well you know the grammar.",
+        "She is older than you, and you have just met."
+      ],
+      "options": [
+        { "id": "a", "label": "はじめまして。ソフィアです。よろしくおねがいします。 *Hajimemashite. Sofia desu. Yoroshiku onegai shimasu.*", "correct": true, "feedback": "Yes: polite speech is right for a friend's parent, especially at a first meeting." },
+        { "id": "b", "label": "はじめまして。ソフィアだよ。よろしく。 *Hajimemashite. Sofia da yo. Yoroshiku.*", "correct": false, "feedback": "Not yet: this is how you might talk to a new classmate of your own age, not to your friend's mother." }
+      ],
+      "solution": "**The polite one.** Plain speech is for family, close friends and often classmates of your own age; polite speech for people older than you whom you do not know well, including your friends' parents. When in doubt, stay polite."
+    },
+    {
+      "id": "ja-plain-shiranai",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Sofia tells a friend that she doesn't know Yamamoto's house. Give the plain negative of 知る (しる, *shiru*). Type kana, kanji or romaji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "知る ends in -iru, but it is one of the group 1 exceptions.",
+        "Group 1: the u-sound る moves to the a-sound, ら."
+      ],
+      "answers": [
+        "知らない",
+        "しらない",
+        "shiranai"
+      ],
+      "feedback": [
+        { "match": "知ない", "message": "Almost: that would be right for a group 2 verb (and しない is the negative of する), but 知る is group 1: 知らない." },
+        { "match": "しない", "message": "Almost: that would be right for a group 2 verb (and しない is the negative of する), but 知る is group 1: 知らない." },
+        { "match": "shinai", "message": "Not yet: *shinai* is the negative of *suru*. 知る is group 1: *shiranai*." }
+      ],
+      "solution": "**知らない** *shiranai*. 知る is one of the verbs that look like group 2 but are group 1, like 帰る (帰らない) and 入る (入らない). Its polite form is 知りません."
+    }
+  ]
+}

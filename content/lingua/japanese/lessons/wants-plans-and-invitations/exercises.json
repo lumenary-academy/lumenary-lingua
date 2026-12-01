@@ -1,0 +1,447 @@
+{
+  "lesson": "wants-plans-and-invitations",
+  "exercises": [
+    {
+      "id": "ja-plan-tabetai",
+      "type": "choice",
+      "prompt": "Which sentence means **I want to eat sushi**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"Want to\" is the ます stem + たい.",
+        "The ます stem of 食べる is 食べ."
+      ],
+      "options": [
+        { "id": "a", "label": "すしが食べたいです。 *Sushi ga tabetai desu.*", "correct": true, "feedback": "Yes: ます stem + たい. (すしを食べたいです is natural too.)" },
+        { "id": "b", "label": "すしが食べるたいです。 *Sushi ga taberutai desu.*", "correct": false, "feedback": "Not yet: たい goes after the ます stem, 食べ, not after the dictionary form." },
+        { "id": "c", "label": "すしが食べほしいです。 *Sushi ga tabehoshii desu.*", "correct": false, "feedback": "Not yet: ほしい is for things you want to have, after a noun. For wanting to do, use たい." },
+        { "id": "d", "label": "すしを食べましょう。 *Sushi o tabemashō.*", "correct": false, "feedback": "Not yet: that means \"let's eat sushi\"." }
+      ],
+      "solution": "**すしが食べたいです。** Take the ます stem (食べ) and add たい. The object can take が or を: すしが食べたい and すしを食べたい are both natural."
+    },
+    {
+      "id": "ja-plan-ikitai",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say politely: **I want to go to Japan.** (日本 にほん *Nihon*, 行く いく *iku*). Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The ます stem of 行く is 行き.",
+        "Add たい, then です for politeness. The destination takes に or へ."
+      ],
+      "answers": [
+        "日本に行きたいです",
+        "にほんにいきたいです",
+        "日本にいきたいです",
+        "にほんに行きたいです",
+        "日本へ行きたいです",
+        "にほんへいきたいです",
+        "日本へいきたいです",
+        "にほんへ行きたいです",
+        "わたしは日本に行きたいです",
+        "わたしはにほんにいきたいです",
+        "わたしは日本にいきたいです",
+        "わたしはにほんに行きたいです",
+        "私は日本に行きたいです",
+        "私は日本にいきたいです",
+        "私はにほんに行きたいです",
+        "私はにほんにいきたいです",
+        "わたしは日本へ行きたいです",
+        "わたしはにほんへいきたいです",
+        "わたしは日本へいきたいです",
+        "わたしはにほんへ行きたいです",
+        "Nihon ni ikitai desu",
+        "Nihon e ikitai desu",
+        "watashi wa Nihon ni ikitai desu",
+        "watashi wa Nihon e ikitai desu"
+      ],
+      "feedback": [
+        { "match": "日本に行くたいです", "message": "Almost: たい goes after the ます stem: 行きたいです." },
+        { "match": "にほんにいくたいです", "message": "Almost: たい goes after the ます stem: 行きたいです." },
+        { "match": "日本にいくたいです", "message": "Almost: たい goes after the ます stem: 行きたいです." },
+        { "match": "にほんに行くたいです", "message": "Almost: たい goes after the ます stem: 行きたいです." },
+        { "match": "Nihon ni ikutai desu", "message": "Almost: *-tai* goes after the ます stem: *ikitai desu*." },
+        { "match": "日本に行きたい", "message": "Almost: correct among friends. To be polite, add です: 行きたいです." },
+        { "match": "にほんにいきたい", "message": "Almost: correct among friends. To be polite, add です: 行きたいです." },
+        { "match": "日本にいきたい", "message": "Almost: correct among friends. To be polite, add です: 行きたいです." },
+        { "match": "にほんに行きたい", "message": "Almost: correct among friends. To be polite, add です: 行きたいです." }
+      ],
+      "solution": "**日本に行きたいです。** *Nihon ni ikitai desu.* 行きます → 行き + たい. です makes it polite; among friends, 日本に行きたい is enough."
+    },
+    {
+      "id": "ja-plan-ikitaku-nai",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "It is raining hard. Say politely: **I don't want to go.** Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "行きたい ends in い and changes like an い-adjective.",
+        "い → くない, then です."
+      ],
+      "answers": [
+        "行きたくないです",
+        "いきたくないです",
+        "行きたくありません",
+        "いきたくありません",
+        "ikitaku nai desu",
+        "ikitakunai desu",
+        "ikitaku arimasen"
+      ],
+      "feedback": [
+        { "match": "行きたいじゃありません", "message": "Almost: たい behaves like an い-adjective, so its negative is たくない: 行きたくないです." },
+        { "match": "いきたいじゃありません", "message": "Almost: たい behaves like an い-adjective, so its negative is たくない: 行きたくないです." },
+        { "match": "行きませんたい", "message": "Not yet: the negative goes on たい, not on the verb: 行きたくないです." },
+        { "match": "いきませんたい", "message": "Not yet: the negative goes on たい, not on the verb: 行きたくないです." },
+        { "match": "ikitai ja arimasen", "message": "Almost: *-tai* behaves like an い-adjective, so its negative is *-taku nai*: *ikitaku nai desu*." }
+      ],
+      "solution": "**行きたくないです** *ikitaku nai desu* (or 行きたくありません). 〜たい changes like 高い: 行きたくない, 行きたかった, 行きたくなかった."
+    },
+    {
+      "id": "ja-plan-others",
+      "type": "choice",
+      "prompt": "Your friend Ken keeps talking about Okinawa. Which is the natural way to tell someone **Ken wants to go to Okinawa**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Japanese avoids stating someone else's feelings as a fact.",
+        "Say what you can see: he shows signs of wanting to go."
+      ],
+      "options": [
+        { "id": "a", "label": "ケンさんはおきなわに行きたがっています。 *Ken-san wa Okinawa ni ikitagatte imasu.*", "correct": true, "feedback": "Yes: たがっています describes what you can see, that he wants to go." },
+        { "id": "b", "label": "ケンさんはおきなわに行きたいです。 *Ken-san wa Okinawa ni ikitai desu.*", "correct": false, "feedback": "Almost: understandable, but it sounds as if you could read Ken's mind. Use 行きたがっています, or 行きたいと言っています." },
+        { "id": "c", "label": "ケンさんはおきなわに行きましょう。 *Ken-san wa Okinawa ni ikimashō.*", "correct": false, "feedback": "Not yet: ましょう means \"let's\"." }
+      ],
+      "solution": "**ケンさんはおきなわに行きたがっています。** For other people, use ます stem + たがっています (he shows that he wants to) or 〜たいと言っています (he says he wants to). たい on its own is for your own wishes, and for questions to friends."
+    },
+    {
+      "id": "ja-plan-hoshii",
+      "type": "choice",
+      "prompt": "Which sentence means **I want a new bag**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You want to have a thing, so use ほしい.",
+        "The thing wanted takes が."
+      ],
+      "options": [
+        { "id": "a", "label": "新しいかばんがほしいです。 *Atarashii kaban ga hoshii desu.*", "correct": true, "feedback": "Yes: noun + が + ほしい." },
+        { "id": "b", "label": "新しいかばんがたいです。 *Atarashii kaban ga tai desu.*", "correct": false, "feedback": "Not yet: たい goes after a verb's ます stem, not after a noun." },
+        { "id": "c", "label": "新しいかばんを買うほしいです。 *Atarashii kaban o kau hoshii desu.*", "correct": false, "feedback": "Not yet: to want to buy is 買いたい. ほしい follows a noun." }
+      ],
+      "solution": "**新しいかばんがほしいです。** ほしい is an い-adjective for things you want to have: ほしくないです, ほしかったです. \"I want to buy a new bag\" would be 新しいかばんを買いたいです."
+    },
+    {
+      "id": "ja-plan-invite",
+      "type": "choice",
+      "prompt": "You want to invite a colleague, politely, to see a film with you. Which do you say?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The gentlest invitation is a negative question.",
+        "It ends in ませんか."
+      ],
+      "options": [
+        { "id": "a", "label": "いっしょに映画を見ませんか。 *Issho ni eiga o mimasen ka.*", "correct": true, "feedback": "Yes: 〜ませんか is the polite invitation, and easy to decline." },
+        { "id": "b", "label": "いっしょに映画を見たいですか。 *Issho ni eiga o mitai desu ka.*", "correct": false, "feedback": "Almost: this asks about her wishes directly, which can sound probing. Invite with 〜ませんか." },
+        { "id": "c", "label": "いっしょに映画を見ましたか。 *Issho ni eiga o mimashita ka.*", "correct": false, "feedback": "Not yet: that asks \"did we see a film together?\"" }
+      ],
+      "solution": "**いっしょに映画を見ませんか。** \"Won't you see a film with me?\" The negative question leaves room for a polite no. If she agrees, you can go on with ましょう: じゃあ、土曜日に行きましょう."
+    },
+    {
+      "id": "ja-plan-offer",
+      "type": "choice",
+      "prompt": "A colleague is carrying a heavy box. Offer to help: **Shall I carry it?** (持つ もつ *motsu* = to hold, carry)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "An offer is ます stem + ましょうか.",
+        "ませんか would invite her to do it herself."
+      ],
+      "options": [
+        { "id": "a", "label": "持ちましょうか。 *Mochimashō ka.*", "correct": true, "feedback": "Yes: ましょうか offers your help: \"shall I carry it?\"" },
+        { "id": "b", "label": "持ちませんか。 *Mochimasen ka.*", "correct": false, "feedback": "Not yet: that invites her to carry it, which she is already doing!" },
+        { "id": "c", "label": "持ってください。 *Motte kudasai.*", "correct": false, "feedback": "Not yet: that asks her to carry it." },
+        { "id": "d", "label": "持ちたいです。 *Mochitai desu.*", "correct": false, "feedback": "Not yet: \"I want to carry it\" sounds odd as an offer of help." }
+      ],
+      "solution": "**持ちましょうか。** *Mochimashō ka.* ましょうか is \"shall we?\" for a suggestion and \"shall I?\" for an offer. The polite answer is すみません、おねがいします (thank you, please) or だいじょうぶです (I'm fine)."
+    },
+    {
+      "id": "ja-plan-iko",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Your friend is still looking at her phone and the train is about to leave. Say casually: **Let's go!** Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The casual \"let's\" is the plain volitional.",
+        "行く is group 1: く → こ, then add う."
+      ],
+      "answers": [
+        "行こう",
+        "いこう",
+        "ikō",
+        "ikô",
+        "ikoo",
+        "ikou"
+      ],
+      "feedback": [
+        { "match": "行きましょう", "message": "Almost: correct and polite, but to a friend the plain volitional is more natural: 行こう." },
+        { "match": "いきましょう", "message": "Almost: correct and polite, but to a friend the plain volitional is more natural: 行こう." },
+        { "match": "ikimashō", "message": "Almost: correct and polite, but to a friend the plain volitional is more natural: *ikō*." },
+        { "match": "ikimashô", "message": "Almost: correct and polite, but to a friend the plain volitional is more natural: *ikō*." },
+        { "match": "ikimashoo", "message": "Almost: correct and polite, but to a friend the plain volitional is more natural: *ikō*." },
+        { "match": "ikimashou", "message": "Almost: correct and polite, but to a friend the plain volitional is more natural: *ikō*." },
+        { "match": "行こ", "message": "Almost: the volitional has a long vowel: 行こう." },
+        { "match": "いこ", "message": "Almost: the volitional has a long vowel: 行こう." },
+        { "match": "iko", "message": "Almost: the volitional has a long vowel: *ikō* (or *ikou*)." }
+      ],
+      "solution": "**行こう！** *Ikō!* Group 1 verbs change u to o and add う: 行く → 行こう, 飲む → 飲もう, 帰る → 帰ろう. It is the plain form of 行きましょう."
+    },
+    {
+      "id": "ja-plan-tabeyo",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Give the plain volitional of 食べる (たべる, *taberu*): \"let's eat\". Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "食べる is group 2.",
+        "Drop る and add よう."
+      ],
+      "answers": [
+        "食べよう",
+        "たべよう",
+        "tabeyō",
+        "tabeyô",
+        "tabeyoo",
+        "tabeyou"
+      ],
+      "feedback": [
+        { "match": "食べろう", "message": "Almost: 食べる is group 2, so drop る and add よう: 食べよう." },
+        { "match": "たべろう", "message": "Almost: 食べる is group 2, so drop る and add よう: 食べよう." },
+        { "match": "taberō", "message": "Almost: *taberu* is group 2, so drop *ru* and add *yō*: *tabeyō*." },
+        { "match": "taberô", "message": "Almost: *taberu* is group 2, so drop *ru* and add *yō*: *tabeyō*." },
+        { "match": "taberoo", "message": "Almost: *taberu* is group 2, so drop *ru* and add *yō*: *tabeyō*." },
+        { "match": "taberou", "message": "Almost: *taberu* is group 2, so drop *ru* and add *yō*: *tabeyō*." },
+        { "match": "食べよ", "message": "Almost: the ending has a long vowel: よう." },
+        { "match": "たべよ", "message": "Almost: the ending has a long vowel: よう." }
+      ],
+      "solution": "**食べよう** *tabeyō*. Group 2 verbs drop る and add よう: 見よう, ねよう. The irregular verbs give しよう and 来よう (こよう)."
+    },
+    {
+      "id": "ja-plan-koyo",
+      "type": "choice",
+      "prompt": "What is the plain volitional of 来る (くる, *kuru*)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "来る is irregular, but its volitional looks like a group 2 ending.",
+        "Its vowel is the same as in the negative, 来ない (こない)."
+      ],
+      "options": [
+        { "id": "a", "label": "来よう (こよう) *koyō*", "correct": true, "feedback": "Yes: 来よう is read こよう." },
+        { "id": "b", "label": "来よう (きよう) *kiyō*", "correct": false, "feedback": "Not yet: き is the vowel of 来ます. The volitional has こ, like 来ない." },
+        { "id": "c", "label": "来ろう (くろう) *kurō*", "correct": false, "feedback": "Not yet: that would treat 来る as group 1. It is irregular: こよう." }
+      ],
+      "solution": "**来よう** (こよう, *koyō*). 来る has three vowels in its forms: くる, きます / きて, こない / こよう. The other irregular verb gives しよう."
+    },
+    {
+      "id": "ja-plan-mi-ni",
+      "type": "choice",
+      "prompt": "Which sentence means **I'm going to Kyoto to see the temples**? (おてら *otera* = temple, きょうと *Kyōto*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The purpose of a movement is ます stem + に + 行く.",
+        "The ます stem of 見る is 見."
+      ],
+      "options": [
+        { "id": "a", "label": "おてらを見にきょうとへ行きます。 *Otera o mi ni Kyōto e ikimasu.*", "correct": true, "feedback": "Yes: 見 (the ます stem) + に + 行きます." },
+        { "id": "b", "label": "おてらを見るにきょうとへ行きます。 *Otera o miru ni Kyōto e ikimasu.*", "correct": false, "feedback": "Not yet: に goes after the ます stem, 見, not the dictionary form." },
+        { "id": "c", "label": "おてらを見てにきょうとへ行きます。 *Otera o mite ni Kyōto e ikimasu.*", "correct": false, "feedback": "Not yet: the te-form doesn't take に. Use the ます stem: 見に." },
+        { "id": "d", "label": "おてらを見たいにきょうとへ行きます。 *Otera o mitai ni Kyōto e ikimasu.*", "correct": false, "feedback": "Not yet: に goes straight after the ます stem: 見に行きます." }
+      ],
+      "solution": "**おてらを見にきょうとへ行きます。** ます stem + に + 行く / 来る / 帰る gives the purpose: 食べに行く, べんきょうしに来る. An activity noun can take に directly: 買いものに行く."
+    },
+    {
+      "id": "ja-plan-yotei",
+      "type": "choice",
+      "prompt": "Your company has put a meeting in the calendar for three o'clock. Which sentence fits best? (かいぎ *kaigi* = meeting)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Is this someone's personal intention, or something on the schedule?",
+        "予定 is for arrangements; つもり for what a person has decided to do."
+      ],
+      "options": [
+        { "id": "a", "label": "かいぎは三時からの予定です。 *Kaigi wa sanji kara no yotei desu.*", "correct": true, "feedback": "Yes: 予定 is for something arranged and on the calendar." },
+        { "id": "b", "label": "かいぎは三時からのつもりです。 *Kaigi wa sanji kara no tsumori desu.*", "correct": false, "feedback": "Not yet: つもり is a person's own intention, and a meeting has no intentions of its own." },
+        { "id": "c", "label": "かいぎは三時から行こうとおもっています。 *Kaigi wa sanji kara ikō to omotte imasu.*", "correct": false, "feedback": "Not yet: that would mean the meeting is thinking of going somewhere." }
+      ],
+      "solution": "**かいぎは三時からの予定です。** 予定 means it is scheduled. つもり states a person's intention (国に帰るつもりです), and 〜(よ)うとおもっています a plan you are still turning over (旅行しようとおもっています)."
+    },
+    {
+      "id": "ja-plan-thinking-of",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say politely: **I'm thinking of travelling next year.** (来年 らいねん *rainen* = next year, 旅行する りょこうする *ryokō suru* = to travel). Type kana, kanji or romaji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"I'm thinking of doing\" is the volitional + とおもっています.",
+        "The volitional of 旅行する is 旅行しよう."
+      ],
+      "answers": [
+        "来年、旅行しようとおもっています",
+        "来年旅行しようとおもっています",
+        "来年,旅行しようとおもっています",
+        "来年, 旅行しようとおもっています",
+        "らいねん、りょこうしようとおもっています",
+        "らいねんりょこうしようとおもっています",
+        "らいねん,りょこうしようとおもっています",
+        "らいねん, りょこうしようとおもっています",
+        "来年、りょこうしようとおもっています",
+        "来年りょこうしようとおもっています",
+        "来年,りょこうしようとおもっています",
+        "来年, りょこうしようとおもっています",
+        "らいねん、旅行しようとおもっています",
+        "らいねん旅行しようとおもっています",
+        "らいねん,旅行しようとおもっています",
+        "らいねん, 旅行しようとおもっています",
+        "来年、旅行しようと思っています",
+        "来年旅行しようと思っています",
+        "来年,旅行しようと思っています",
+        "来年, 旅行しようと思っています",
+        "来年、りょこうしようと思っています",
+        "来年りょこうしようと思っています",
+        "来年,りょこうしようと思っています",
+        "来年, りょこうしようと思っています",
+        "らいねん、旅行しようと思っています",
+        "らいねん旅行しようと思っています",
+        "らいねん,旅行しようと思っています",
+        "らいねん, 旅行しようと思っています",
+        "らいねん、りょこうしようと思っています",
+        "らいねんりょこうしようと思っています",
+        "らいねん,りょこうしようと思っています",
+        "らいねん, りょこうしようと思っています",
+        "来年、旅行に行こうとおもっています",
+        "来年旅行に行こうとおもっています",
+        "来年,旅行に行こうとおもっています",
+        "来年, 旅行に行こうとおもっています",
+        "らいねん、りょこうにいこうとおもっています",
+        "らいねんりょこうにいこうとおもっています",
+        "らいねん,りょこうにいこうとおもっています",
+        "らいねん, りょこうにいこうとおもっています",
+        "来年、旅行にいこうとおもっています",
+        "来年旅行にいこうとおもっています",
+        "来年,旅行にいこうとおもっています",
+        "来年, 旅行にいこうとおもっています",
+        "来年、りょこうに行こうとおもっています",
+        "来年りょこうに行こうとおもっています",
+        "来年,りょこうに行こうとおもっています",
+        "来年, りょこうに行こうとおもっています",
+        "来年、りょこうにいこうとおもっています",
+        "来年りょこうにいこうとおもっています",
+        "来年,りょこうにいこうとおもっています",
+        "来年, りょこうにいこうとおもっています",
+        "らいねん、旅行に行こうとおもっています",
+        "らいねん旅行に行こうとおもっています",
+        "らいねん,旅行に行こうとおもっています",
+        "らいねん, 旅行に行こうとおもっています",
+        "らいねん、旅行にいこうとおもっています",
+        "らいねん旅行にいこうとおもっています",
+        "らいねん,旅行にいこうとおもっています",
+        "らいねん, 旅行にいこうとおもっています",
+        "らいねん、りょこうに行こうとおもっています",
+        "らいねんりょこうに行こうとおもっています",
+        "らいねん,りょこうに行こうとおもっています",
+        "らいねん, りょこうに行こうとおもっています",
+        "来年、旅行しようとおもいます",
+        "来年旅行しようとおもいます",
+        "来年,旅行しようとおもいます",
+        "来年, 旅行しようとおもいます",
+        "らいねん、りょこうしようとおもいます",
+        "らいねんりょこうしようとおもいます",
+        "らいねん,りょこうしようとおもいます",
+        "らいねん, りょこうしようとおもいます",
+        "来年、りょこうしようとおもいます",
+        "来年りょこうしようとおもいます",
+        "来年,りょこうしようとおもいます",
+        "来年, りょこうしようとおもいます",
+        "らいねん、旅行しようとおもいます",
+        "らいねん旅行しようとおもいます",
+        "らいねん,旅行しようとおもいます",
+        "らいねん, 旅行しようとおもいます",
+        "rainen, ryokō shiyō to omotte imasu",
+        "rainen ryokō shiyō to omotte imasu",
+        "rainen, ryokô shiyô to omotte imasu",
+        "rainen ryokô shiyô to omotte imasu",
+        "rainen, ryokoo shiyoo to omotte imasu",
+        "rainen ryokoo shiyoo to omotte imasu",
+        "rainen, ryokou shiyou to omotte imasu",
+        "rainen ryokou shiyou to omotte imasu",
+        "rainen, ryokō ni ikō to omotte imasu",
+        "rainen ryokō ni ikō to omotte imasu",
+        "rainen, ryokô ni ikô to omotte imasu",
+        "rainen ryokô ni ikô to omotte imasu",
+        "rainen, ryokoo ni ikoo to omotte imasu",
+        "rainen ryokoo ni ikoo to omotte imasu",
+        "rainen, ryokou ni ikou to omotte imasu",
+        "rainen ryokou ni ikou to omotte imasu",
+        "rainen, ryokō shiyō to omoimasu",
+        "rainen ryokō shiyō to omoimasu",
+        "rainen, ryokô shiyô to omoimasu",
+        "rainen ryokô shiyô to omoimasu",
+        "rainen, ryokoo shiyoo to omoimasu",
+        "rainen ryokoo shiyoo to omoimasu",
+        "rainen, ryokou shiyou to omoimasu",
+        "rainen ryokou shiyou to omoimasu"
+      ],
+      "feedback": [
+        { "match": "来年、旅行するとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "来年旅行するとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "来年,旅行するとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "来年, 旅行するとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "らいねん、りょこうするとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "らいねんりょこうするとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "らいねん,りょこうするとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "らいねん, りょこうするとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "来年、りょこうするとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "来年りょこうするとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "来年,りょこうするとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "来年, りょこうするとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "らいねん、旅行するとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "らいねん旅行するとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "らいねん,旅行するとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "らいねん, 旅行するとおもっています", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: 旅行しよう." },
+        { "match": "rainen, ryokō suru to omotte imasu", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: *ryokō shiyō*." },
+        { "match": "rainen ryokō suru to omotte imasu", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: *ryokō shiyō*." },
+        { "match": "rainen, ryokô suru to omotte imasu", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: *ryokō shiyō*." },
+        { "match": "rainen ryokô suru to omotte imasu", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: *ryokō shiyō*." },
+        { "match": "rainen, ryokoo suru to omotte imasu", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: *ryokō shiyō*." },
+        { "match": "rainen ryokoo suru to omotte imasu", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: *ryokō shiyō*." },
+        { "match": "rainen, ryokou suru to omotte imasu", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: *ryokō shiyō*." },
+        { "match": "rainen ryokou suru to omotte imasu", "message": "Almost: with the dictionary form this means \"I think I will travel\". For \"I'm thinking of travelling\", use the volitional: *ryokō shiyō*." },
+        { "match": "来年、旅行したいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "来年旅行したいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "来年,旅行したいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "来年, 旅行したいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "らいねん、りょこうしたいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "らいねんりょこうしたいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "らいねん,りょこうしたいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "らいねん, りょこうしたいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "来年、りょこうしたいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "来年りょこうしたいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "来年,りょこうしたいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "来年, りょこうしたいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "らいねん、旅行したいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "らいねん旅行したいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "らいねん,旅行したいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." },
+        { "match": "らいねん, 旅行したいです", "message": "Good Japanese, but it means \"I want to travel\". For \"I'm thinking of travelling\", use the volitional + とおもっています." }
+      ],
+      "solution": "**来年、旅行しようとおもっています。** *Rainen, ryokō shiyō to omotte imasu.* The volitional + とおもっています is a plan you have been considering; 旅行するつもりです would be firmer, and 旅行する予定です would mean it is already arranged."
+    }
+  ]
+}

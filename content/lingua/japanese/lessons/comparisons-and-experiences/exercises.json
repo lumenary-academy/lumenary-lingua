@@ -1,0 +1,421 @@
+{
+  "lesson": "comparisons-and-experiences",
+  "exercises": [
+    {
+      "id": "ja-comp-yori",
+      "type": "choice",
+      "prompt": "Which sentence means **The train is faster than the bus**? (はやい *hayai* = fast)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "より means \"than\" and goes after the thing you compare against.",
+        "The faster thing is the topic: A は B より + adjective."
+      ],
+      "options": [
+        { "id": "a", "label": "電車はバスよりはやいです。 *Densha wa basu yori hayai desu.*", "correct": true, "feedback": "Yes: the train (は) is faster than (より) the bus." },
+        { "id": "b", "label": "バスは電車よりはやいです。 *Basu wa densha yori hayai desu.*", "correct": false, "feedback": "Not yet: this says the bus is faster than the train. より goes on the \"than\" side." },
+        { "id": "c", "label": "電車よりバスのほうがはやいです。 *Densha yori basu no hō ga hayai desu.*", "correct": false, "feedback": "Not yet: this also says the bus is faster. ほう marks the faster one." },
+        { "id": "d", "label": "電車はバスよりはやくないです。 *Densha wa basu yori hayaku nai desu.*", "correct": false, "feedback": "Not yet: this says the train is not faster than the bus." }
+      ],
+      "solution": "**電車はバスよりはやいです。** より marks what you compare against (\"than the bus\"), and the adjective stays as it is. The same idea with ほう: バスより電車のほうがはやいです."
+    },
+    {
+      "id": "ja-comp-hou",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "A shop assistant asks: このかばんとあのかばんと、どちらが安いですか。 Answer: **This bag is cheaper.** (安い やすい *yasui* = cheap). Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The answer to どちら uses ほう: \"this side\".",
+        "このかばん + のほうが + adjective."
+      ],
+      "answers": [
+        "このかばんのほうが安いです",
+        "このかばんのほうがやすいです",
+        "こちらのほうが安いです",
+        "こちらのほうがやすいです",
+        "こっちのほうが安いです",
+        "こっちのほうがやすいです",
+        "kono kaban no hō ga yasui desu",
+        "kono kaban no hô ga yasui desu",
+        "kono kaban no hoo ga yasui desu",
+        "kono kaban no hou ga yasui desu",
+        "kochira no hō ga yasui desu",
+        "kochira no hô ga yasui desu",
+        "kochira no hoo ga yasui desu",
+        "kochira no hou ga yasui desu",
+        "kotchi no hō ga yasui desu",
+        "kotchi no hô ga yasui desu",
+        "kotchi no hoo ga yasui desu",
+        "kotchi no hou ga yasui desu"
+      ],
+      "feedback": [
+        { "match": "このかばんは安いです", "message": "Almost: that just says this bag is cheap. To answer どちら, use のほうが: このかばんのほうが安いです." },
+        { "match": "このかばんはやすいです", "message": "Almost: that just says this bag is cheap. To answer どちら, use のほうが: このかばんのほうが安いです." },
+        { "match": "kono kaban wa yasui desu", "message": "Almost: that just says this bag is cheap. To answer *dochira*, use *no hō ga*: *kono kaban no hō ga yasui desu*." },
+        { "match": "このかばんのほうは安いです", "message": "Almost: the answer to a question word takes が: このかばんのほうが安いです." },
+        { "match": "このかばんのほうはやすいです", "message": "Almost: the answer to a question word takes が: このかばんのほうが安いです." }
+      ],
+      "solution": "**このかばんのほうが安いです。** *Kono kaban no hō ga yasui desu.* どちら asks which of two; the answer names the winner with のほうが. Like every answer to a question word, it takes が."
+    },
+    {
+      "id": "ja-comp-dare",
+      "type": "choice",
+      "prompt": "Fill the gap: かぞくの中で、＿＿がいちばんせが高いですか。 (*Who is the tallest in your family?*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "There are more than two people, and you are asking about a person.",
+        "どちら is only for two."
+      ],
+      "options": [
+        { "id": "a", "label": "だれ *dare*", "correct": true, "feedback": "Yes: だれ for people, with 〜の中で and いちばん." },
+        { "id": "b", "label": "どちら *dochira*", "correct": false, "feedback": "Not yet: どちら is for choosing between two. A family usually has more members!" },
+        { "id": "c", "label": "どれ *dore*", "correct": false, "feedback": "Not yet: どれ is for things. For people, use だれ." },
+        { "id": "d", "label": "いつ *itsu*", "correct": false, "feedback": "Not yet: いつ is for times, such as seasons." }
+      ],
+      "solution": "**だれ**: かぞくの中で、だれがいちばんせが高いですか。 For three or more, use 〜の中で + a question word that fits: 何 or どれ (things), だれ (people), どこ (places), いつ (times) + が + いちばん."
+    },
+    {
+      "id": "ja-comp-ichiban",
+      "type": "choice",
+      "prompt": "Which sentence means **Of all the mountains in Japan, Mount Fuji is the highest**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "For the most of a group, use 〜の中で and いちばん.",
+        "ほう is for comparing two things."
+      ],
+      "options": [
+        { "id": "a", "label": "日本の山の中で、ふじさんがいちばん高いです。 *Nihon no yama no naka de, Fuji-san ga ichiban takai desu.*", "correct": true, "feedback": "Yes: 〜の中で (among) + いちばん (most)." },
+        { "id": "b", "label": "日本の山の中で、ふじさんのほうが高いです。 *Nihon no yama no naka de, Fuji-san no hō ga takai desu.*", "correct": false, "feedback": "Not yet: ほう compares two things. For the most of many, use いちばん." },
+        { "id": "c", "label": "ふじさんは日本の山より高いです。 *Fuji-san wa Nihon no yama yori takai desu.*", "correct": false, "feedback": "Almost: this compares Fuji with \"the mountains of Japan\", as if it were not one of them. Use 〜の中で〜がいちばん." }
+      ],
+      "solution": "**日本の山の中で、ふじさんがいちばん高いです。** 〜の中で means \"among\", and いちばん (number one) makes the adjective a superlative. The adjective itself never changes."
+    },
+    {
+      "id": "ja-comp-itta-koto",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say politely: **I have been to Japan.** (日本 にほん, 行く いく). Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Experience is the plain past + ことがあります.",
+        "The plain past of 行く is 行った."
+      ],
+      "answers": [
+        "日本に行ったことがあります",
+        "にほんにいったことがあります",
+        "日本にいったことがあります",
+        "にほんに行ったことがあります",
+        "日本へ行ったことがあります",
+        "にほんへいったことがあります",
+        "日本へいったことがあります",
+        "にほんへ行ったことがあります",
+        "わたしは日本に行ったことがあります",
+        "わたしはにほんにいったことがあります",
+        "わたしは日本にいったことがあります",
+        "わたしはにほんに行ったことがあります",
+        "Nihon ni itta koto ga arimasu",
+        "Nihon e itta koto ga arimasu",
+        "watashi wa Nihon ni itta koto ga arimasu"
+      ],
+      "feedback": [
+        { "match": "日本に行きたことがあります", "message": "Almost: ことがあります follows the plain past. The plain past of 行く is 行った." },
+        { "match": "にほんにいきたことがあります", "message": "Almost: ことがあります follows the plain past. The plain past of 行く is 行った." },
+        { "match": "日本にいきたことがあります", "message": "Almost: ことがあります follows the plain past. The plain past of 行く is 行った." },
+        { "match": "にほんに行きたことがあります", "message": "Almost: ことがあります follows the plain past. The plain past of 行く is 行った." },
+        { "match": "日本に行いたことがあります", "message": "Almost: 行く is the exception: its past is 行った, not 行いた." },
+        { "match": "にほんにいいたことがあります", "message": "Almost: 行く is the exception: its past is 行った, not 行いた." },
+        { "match": "日本にいいたことがあります", "message": "Almost: 行く is the exception: its past is 行った, not 行いた." },
+        { "match": "にほんに行いたことがあります", "message": "Almost: 行く is the exception: its past is 行った, not 行いた." },
+        { "match": "Nihon ni ikita koto ga arimasu", "message": "Almost: *koto ga arimasu* follows the plain past. The plain past of *iku* is *itta*." },
+        { "match": "日本に行きました", "message": "Correct, but it means \"I went to Japan\", at some particular time. For \"I have been\", use 行ったことがあります." },
+        { "match": "にほんにいきました", "message": "Correct, but it means \"I went to Japan\", at some particular time. For \"I have been\", use 行ったことがあります." },
+        { "match": "日本にいきました", "message": "Correct, but it means \"I went to Japan\", at some particular time. For \"I have been\", use 行ったことがあります." },
+        { "match": "にほんに行きました", "message": "Correct, but it means \"I went to Japan\", at some particular time. For \"I have been\", use 行ったことがあります." }
+      ],
+      "solution": "**日本に行ったことがあります。** *Nihon ni itta koto ga arimasu.* Plain past + ことがあります means \"I have (ever) done\". Add how often with 回: 日本に二回行ったことがあります."
+    },
+    {
+      "id": "ja-comp-never",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say politely: **I have never eaten natto.** (なっとう *nattō* = fermented soybeans). Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Start from 食べたことがあります.",
+        "For \"never\", make ある negative: ありません. You can add 一度も (not even once)."
+      ],
+      "answers": [
+        "なっとうを食べたことがありません",
+        "なっとうをたべたことがありません",
+        "一度もなっとうを食べたことがありません",
+        "いちどもなっとうをたべたことがありません",
+        "一度もなっとうをたべたことがありません",
+        "いちどもなっとうを食べたことがありません",
+        "なっとうは食べたことがありません",
+        "なっとうはたべたことがありません",
+        "nattō o tabeta koto ga arimasen",
+        "nattō wo tabeta koto ga arimasen",
+        "nattô o tabeta koto ga arimasen",
+        "nattô wo tabeta koto ga arimasen",
+        "nattoo o tabeta koto ga arimasen",
+        "nattoo wo tabeta koto ga arimasen",
+        "nattou o tabeta koto ga arimasen",
+        "nattou wo tabeta koto ga arimasen",
+        "ichido mo nattō o tabeta koto ga arimasen",
+        "ichido mo nattō wo tabeta koto ga arimasen",
+        "ichido mo nattô o tabeta koto ga arimasen",
+        "ichido mo nattô wo tabeta koto ga arimasen",
+        "ichido mo nattoo o tabeta koto ga arimasen",
+        "ichido mo nattoo wo tabeta koto ga arimasen",
+        "ichido mo nattou o tabeta koto ga arimasen",
+        "ichido mo nattou wo tabeta koto ga arimasen",
+        "nattō wa tabeta koto ga arimasen",
+        "nattô wa tabeta koto ga arimasen",
+        "nattoo wa tabeta koto ga arimasen",
+        "nattou wa tabeta koto ga arimasen",
+        "なっとうを食べたことがないです",
+        "なっとうをたべたことがないです",
+        "nattō o tabeta koto ga nai desu",
+        "nattō wo tabeta koto ga nai desu",
+        "nattô o tabeta koto ga nai desu",
+        "nattô wo tabeta koto ga nai desu",
+        "nattoo o tabeta koto ga nai desu",
+        "nattoo wo tabeta koto ga nai desu",
+        "nattou o tabeta koto ga nai desu",
+        "nattou wo tabeta koto ga nai desu"
+      ],
+      "feedback": [
+        { "match": "なっとうを食べないことがあります", "message": "Not yet: the negative goes on ある, not on the verb: 食べたことがありません." },
+        { "match": "なっとうをたべないことがあります", "message": "Not yet: the negative goes on ある, not on the verb: 食べたことがありません." },
+        { "match": "nattō o tabenai koto ga arimasu", "message": "Not yet: the negative goes on *aru*, not on the verb: *tabeta koto ga arimasen*." },
+        { "match": "nattō wo tabenai koto ga arimasu", "message": "Not yet: the negative goes on *aru*, not on the verb: *tabeta koto ga arimasen*." },
+        { "match": "nattô o tabenai koto ga arimasu", "message": "Not yet: the negative goes on *aru*, not on the verb: *tabeta koto ga arimasen*." },
+        { "match": "nattô wo tabenai koto ga arimasu", "message": "Not yet: the negative goes on *aru*, not on the verb: *tabeta koto ga arimasen*." },
+        { "match": "nattoo o tabenai koto ga arimasu", "message": "Not yet: the negative goes on *aru*, not on the verb: *tabeta koto ga arimasen*." },
+        { "match": "nattoo wo tabenai koto ga arimasu", "message": "Not yet: the negative goes on *aru*, not on the verb: *tabeta koto ga arimasen*." },
+        { "match": "nattou o tabenai koto ga arimasu", "message": "Not yet: the negative goes on *aru*, not on the verb: *tabeta koto ga arimasen*." },
+        { "match": "nattou wo tabenai koto ga arimasu", "message": "Not yet: the negative goes on *aru*, not on the verb: *tabeta koto ga arimasen*." }
+      ],
+      "solution": "**なっとうを食べたことがありません。** *Nattō o tabeta koto ga arimasen.* \"There is no experience of having eaten it.\" Add 一度も for \"not even once\": 一度もなっとうを食べたことがありません."
+    },
+    {
+      "id": "ja-comp-yesterday",
+      "type": "choice",
+      "prompt": "You want to say **I ate sushi yesterday**. Which is natural?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "〜たことがあります is about life experience, not a single event.",
+        "Yesterday is a specific time."
+      ],
+      "options": [
+        { "id": "a", "label": "きのう、すしを食べました。 *Kinō, sushi o tabemashita.*", "correct": true, "feedback": "Yes: a single event at a known time takes the ordinary past." },
+        { "id": "b", "label": "きのう、すしを食べたことがあります。 *Kinō, sushi o tabeta koto ga arimasu.*", "correct": false, "feedback": "Not yet: ことがあります means \"I have ever…\", which doesn't fit with a specific time like きのう." }
+      ],
+      "solution": "**きのう、すしを食べました。** 〜たことがあります talks about whether something has ever happened in your life (すしを食べたことがありますか, \"have you ever eaten sushi?\"). For a particular day, use the past."
+    },
+    {
+      "id": "ja-comp-tari",
+      "type": "choice",
+      "prompt": "Which sentence means **At weekends I do things like reading books and watching films**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Each verb takes the plain past + り.",
+        "The list ends with する, which carries the tense and politeness."
+      ],
+      "options": [
+        { "id": "a", "label": "週末は本を読んだり、映画を見たりします。 *Shūmatsu wa hon o yondari, eiga o mitari shimasu.*", "correct": true, "feedback": "Yes: 読んだり, 見たり, and します at the end." },
+        { "id": "b", "label": "週末は本を読んだり、映画を見たります。 *Shūmatsu wa hon o yondari, eiga o mitarimasu.*", "correct": false, "feedback": "Not yet: たり is not a verb ending. Finish the list with します." },
+        { "id": "c", "label": "週末は本を読みたり、映画を見たりします。 *Shūmatsu wa hon o yomitari, eiga o mitari shimasu.*", "correct": false, "feedback": "Almost: たり is built on the plain past, and the past of 読む is 読んだ: 読んだり." },
+        { "id": "d", "label": "週末は本を読んで、映画を見ます。 *Shūmatsu wa hon o yonde, eiga o mimasu.*", "correct": false, "feedback": "Almost: good Japanese, but it lists actions in order (\"I read, then watch a film\"), not examples." }
+      ],
+      "solution": "**週末は本を読んだり、映画を見たりします。** Plain past + り for each example, then する: 読んだり, 見たり, します. The order doesn't matter, and there may be other things too."
+    },
+    {
+      "id": "ja-comp-sangai",
+      "type": "choice",
+      "prompt": "The lift doors open and the sign says 3階. How is \"the third floor\" usually said?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The counter for floors changes its sound after 3.",
+        "So does \"which floor\": なんがい."
+      ],
+      "options": [
+        { "id": "a", "label": "さんがい *sangai*", "correct": true, "feedback": "Yes: after さん, the floor counter becomes がい." },
+        { "id": "b", "label": "さんかい *sankai*", "correct": false, "feedback": "Almost: you will hear さんかい too, more and more, but さんがい is the usual form. (For \"three times\", 三回, it is always さんかい.)" },
+        { "id": "c", "label": "みかい *mikai*", "correct": false, "feedback": "Not yet: み is the native \"three\" of みっつ, which counters like this one don't use." }
+      ],
+      "solution": "**さんがい** *sangai*. The floor counter かい (階) voices after さん: さんがい, and also なんがい (which floor?). The counter for times, 回, does not: さんかい, なんかい."
+    },
+    {
+      "id": "ja-comp-satsu",
+      "type": "choice",
+      "prompt": "You buy two books. How do you count them?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Books have their own counter, さつ.",
+        "Two is regular: に + counter."
+      ],
+      "options": [
+        { "id": "a", "label": "にさつ *nisatsu*", "correct": true, "feedback": "Yes: さつ (冊) counts books and magazines." },
+        { "id": "b", "label": "にほん *nihon*", "correct": false, "feedback": "Not yet: ほん (本) as a counter is for long, thin things such as pens and bottles." },
+        { "id": "c", "label": "にだい *nidai*", "correct": false, "feedback": "Not yet: だい (台) counts machines and vehicles." },
+        { "id": "d", "label": "ふたつ *futatsu*", "correct": false, "feedback": "Almost: you would be understood, but books have their own counter: にさつ." }
+      ],
+      "solution": "**にさつ** *nisatsu*. The counter さつ (冊) is for books, magazines and notebooks, with sound changes at 1, 8 and 10: いっさつ, はっさつ, じゅっさつ."
+    },
+    {
+      "id": "ja-comp-hatachi",
+      "type": "choice",
+      "prompt": "Your friend turns twenty today. Which word means **twenty years old**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Twenty years of age has a word of its own.",
+        "Many towns hold their coming-of-age ceremony for people of this age."
+      ],
+      "options": [
+        { "id": "a", "label": "はたち *hatachi*", "correct": true, "feedback": "Yes: はたち is twenty years old." },
+        { "id": "b", "label": "にじゅっさい *nijussai*", "correct": false, "feedback": "Almost: にじゅっさい is understood and sometimes heard, but the usual word for twenty years old is はたち." },
+        { "id": "c", "label": "にじゅっかい *nijukkai*", "correct": false, "feedback": "Not yet: that is \"twenty times\" or \"the twentieth floor\"." }
+      ],
+      "solution": "**はたち** *hatachi*. Other ages use the counter さい: いっさい, はっさい, じゅっさい, にじゅういっさい (21). To ask an adult's age politely, say おいくつですか."
+    },
+    {
+      "id": "ja-comp-aki",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Which season is 秋 (あき, *aki*)? Answer in English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is the season of fine, cool days and red leaves.",
+        "It comes after 夏 (summer)."
+      ],
+      "answers": [
+        "autumn",
+        "fall",
+        "the autumn",
+        "the fall"
+      ],
+      "feedback": [
+        { "match": "spring", "message": "Not yet: spring is 春 (はる). 秋 is the season after summer." },
+        { "match": "winter", "message": "Not yet: winter is 冬 (ふゆ). 秋 comes just before it." },
+        { "match": "summer", "message": "Not yet: summer is 夏 (なつ). 秋 comes after it." }
+      ],
+      "solution": "**Autumn** (fall). The four seasons are 春 (はる, spring), 夏 (なつ, summer), 秋 (あき, autumn) and 冬 (ふゆ, winter). In Japanese they are usually listed in that order, starting with spring."
+    },
+    {
+      "id": "ja-comp-summer-tari",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Say politely: **In the summer I did things like swimming and climbing mountains.** Use 夏 (なつ), およぐ *oyogu* (swim) and 山にのぼる *yama ni noboru* (climb a mountain). Type kana, kanji or romaji.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Plain past + り for each example: およいだり, のぼったり.",
+        "End with the past of する, politely: しました."
+      ],
+      "answers": [
+        "夏はおよいだり、山にのぼったりしました",
+        "夏はおよいだり山にのぼったりしました",
+        "夏はおよいだり,山にのぼったりしました",
+        "夏はおよいだり, 山にのぼったりしました",
+        "なつはおよいだり、やまにのぼったりしました",
+        "なつはおよいだりやまにのぼったりしました",
+        "なつはおよいだり,やまにのぼったりしました",
+        "なつはおよいだり, やまにのぼったりしました",
+        "夏はおよいだり、やまにのぼったりしました",
+        "夏はおよいだりやまにのぼったりしました",
+        "夏はおよいだり,やまにのぼったりしました",
+        "夏はおよいだり, やまにのぼったりしました",
+        "なつはおよいだり、山にのぼったりしました",
+        "なつはおよいだり山にのぼったりしました",
+        "なつはおよいだり,山にのぼったりしました",
+        "なつはおよいだり, 山にのぼったりしました",
+        "夏に、およいだり、山にのぼったりしました",
+        "夏におよいだり山にのぼったりしました",
+        "夏に,およいだり,山にのぼったりしました",
+        "夏に, およいだり, 山にのぼったりしました",
+        "なつに、およいだり、やまにのぼったりしました",
+        "なつにおよいだりやまにのぼったりしました",
+        "なつに,およいだり,やまにのぼったりしました",
+        "なつに, およいだり, やまにのぼったりしました",
+        "夏に、およいだり、やまにのぼったりしました",
+        "夏におよいだりやまにのぼったりしました",
+        "夏に,およいだり,やまにのぼったりしました",
+        "夏に, およいだり, やまにのぼったりしました",
+        "なつに、およいだり、山にのぼったりしました",
+        "なつにおよいだり山にのぼったりしました",
+        "なつに,およいだり,山にのぼったりしました",
+        "なつに, およいだり, 山にのぼったりしました",
+        "natsu wa oyoidari, yama ni nobottari shimashita",
+        "natsu wa oyoidari yama ni nobottari shimashita",
+        "natsu ni, oyoidari, yama ni nobottari shimashita",
+        "natsu ni oyoidari yama ni nobottari shimashita"
+      ],
+      "feedback": [
+        { "match": "夏はおよいだり、山にのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "夏はおよいだり山にのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "夏はおよいだり,山にのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "夏はおよいだり, 山にのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "なつはおよいだり、やまにのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "なつはおよいだりやまにのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "なつはおよいだり,やまにのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "なつはおよいだり, やまにのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "夏はおよいだり、やまにのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "夏はおよいだりやまにのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "夏はおよいだり,やまにのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "夏はおよいだり, やまにのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "なつはおよいだり、山にのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "なつはおよいだり山にのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "なつはおよいだり,山にのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "なつはおよいだり, 山にのぼったりします", "message": "Almost: this is about every summer. For a summer in the past, end with しました." },
+        { "match": "夏はおよいで、山にのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "夏はおよいで山にのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "夏はおよいで,山にのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "夏はおよいで, 山にのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "なつはおよいで、やまにのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "なつはおよいでやまにのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "なつはおよいで,やまにのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "なつはおよいで, やまにのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "夏はおよいで、やまにのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "夏はおよいでやまにのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "夏はおよいで,やまにのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "夏はおよいで, やまにのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "なつはおよいで、山にのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "なつはおよいで山にのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "なつはおよいで,山にのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "なつはおよいで, 山にのぼりました", "message": "Almost: good Japanese, but it tells what you did in order. For examples, use たり: およいだり、のぼったりしました." },
+        { "match": "夏はおよぎたり、山にのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "夏はおよぎたり山にのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "夏はおよぎたり,山にのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "夏はおよぎたり, 山にのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "なつはおよぎたり、やまにのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "なつはおよぎたりやまにのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "なつはおよぎたり,やまにのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "なつはおよぎたり, やまにのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "夏はおよぎたり、やまにのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "夏はおよぎたりやまにのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "夏はおよぎたり,やまにのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "夏はおよぎたり, やまにのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "なつはおよぎたり、山にのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "なつはおよぎたり山にのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "なつはおよぎたり,山にのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "なつはおよぎたり, 山にのぼったりしました", "message": "Almost: およぐ ends in ぐ, so its past is およいだ: およいだり." },
+        { "match": "natsu wa oyoidari, yama ni nobottari shimasu", "message": "Almost: this is about every summer. For a summer in the past, end with *shimashita*." },
+        { "match": "natsu wa oyoidari yama ni nobottari shimasu", "message": "Almost: this is about every summer. For a summer in the past, end with *shimashita*." }
+      ],
+      "solution": "**夏はおよいだり、山にのぼったりしました。** *Natsu wa oyoidari, yama ni nobottari shimashita.* Each example takes the plain past + り (およぐ → およいだ → およいだり; のぼる → のぼった → のぼったり), and the past tense goes on する at the end."
+    }
+  ]
+}
