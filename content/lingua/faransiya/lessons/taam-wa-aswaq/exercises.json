@@ -1,0 +1,434 @@
+{
+  "lesson": "taam-wa-aswaq",
+  "exercises": [
+    {
+      "id": "fa-taam-wa-aswaq-de-la-viande",
+      "type": "choice",
+      "prompt": "أكمل: *Le soir, je mange ______ viande.* (اللحم مؤنث في الفرنسية: *la viande*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هل تتكلم عن اللحم كله بوجه عام، أم عن «شيء من» اللحم؟",
+        "*viande* مؤنثة، فأيّ أداة تبعيض تناسب المؤنث؟"
+      ],
+      "solution": "**de la**: *Le soir, je mange de la viande.* بعد *manger* تتكلم عن مقدار غير محدد، فتستعمل أداة التبعيض، و*viande* مؤنثة فتأخذ *de la*. ومع المذكّر *du*: *du poulet*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*de la*",
+          "correct": true,
+          "feedback": "أحسنت! *de la viande*: شيء من اللحم، و*viande* مؤنثة."
+        },
+        {
+          "id": "b",
+          "label": "*du*",
+          "correct": false,
+          "feedback": "قريب: *du* أداة التبعيض للمذكّر، كما في *du poulet*. و*viande* مؤنثة: *de la viande*."
+        },
+        {
+          "id": "c",
+          "label": "*la*",
+          "correct": false,
+          "feedback": "ليس بعد: *la viande* تعني اللحم كله أو لحمًا معيّنًا، وتأتي بعد أفعال الذوق: *J'aime la viande*. أما بعد *manger* فـ*de la viande*."
+        },
+        {
+          "id": "d",
+          "label": "*des*",
+          "correct": false,
+          "feedback": "ليس بعد: *des* لأسماء الجمع، مثل *des légumes*. و*viande* مفرد مؤنث: *de la viande*."
+        }
+      ]
+    },
+    {
+      "id": "fa-taam-wa-aswaq-du-pain",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم إلى الفرنسية: **أشتري خبزًا كل صباح.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الفعل *acheter*: *j'achète*.",
+        "«خبزًا» نكرة في العربية: أيّ أداة تحتاجها الفرنسية قبل *pain* المذكّر؟"
+      ],
+      "solution": "**J'achète du pain tous les matins.** العربية تكتفي بالتنكير («خبزًا»)، أما الفرنسية فتحتاج إلى أداة التبعيض: *du pain*. ويصحّ *chaque matin* بدل *tous les matins*.",
+      "answers": [
+        "J'achète du pain tous les matins",
+        "J'achète du pain chaque matin",
+        "Tous les matins, j'achète du pain",
+        "Chaque matin, j'achète du pain",
+        "Tous les matins j'achète du pain",
+        "Chaque matin j'achète du pain"
+      ],
+      "feedback": [
+        {
+          "match": "J'achète pain tous les matins",
+          "message": "قريب: الفرنسية لا تترك الاسم من غير أداة. «خبزًا» ← *du pain*."
+        },
+        {
+          "match": "J'achète le pain tous les matins",
+          "message": "قريب: *le pain* تعني الخبز كله أو خبزًا معيّنًا. لـ«خبزًا»، أي شيئًا من الخبز، قل *du pain*."
+        },
+        {
+          "match": "J'achète un pain tous les matins",
+          "message": "يُفهم المعنى، فـ*un pain* رغيف واحد. لكن «خبزًا» بلا عدد أقرب إلى *du pain*."
+        }
+      ]
+    },
+    {
+      "id": "fa-taam-wa-aswaq-de-l-eau",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل بأداة التبعيض المناسبة: *Tu veux ______ eau ?* (*l'eau* مؤنثة، وتبدأ بحرف علة)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "قبل حرف العلة لا نكتب *de la* كاملة.",
+        "*de la* تصير *de l'* أمام حرف العلة، كما تصير *la* ← *l'*."
+      ],
+      "solution": "**de l'**: *Tu veux de l'eau ?* قبل اسم يبدأ بحرف علة أو *h* صامتة تصير *du* و*de la* كلتاهما *de l'*: *de l'eau*، *de l'huile*.",
+      "answers": [
+        "de l'",
+        "de l'eau",
+        "Tu veux de l'eau"
+      ],
+      "feedback": [
+        {
+          "match": "de la",
+          "message": "قريب: أمام حرف العلة تُختصر *la* ← *l'*: *de l'eau*."
+        },
+        {
+          "match": "du",
+          "message": "ليس بعد: *l'eau* مؤنثة، وتبدأ بحرف علة: *de l'eau*."
+        }
+      ]
+    },
+    {
+      "id": "fa-taam-wa-aswaq-pas-de",
+      "type": "choice",
+      "prompt": "أكمل الجملة المنفية: *Il n'y a pas ______ lait dans le frigo.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الجملة منفية: ماذا يحدث لأداة التبعيض بعد النفي؟",
+        "بعد النفي تصير *du* و*de la* و*des* كلمة واحدة قصيرة."
+      ],
+      "solution": "**de**: *Il n'y a pas de lait.* بعد النفي تصير أداة التبعيض *de* وحدها (أو *d'* قبل حرف العلة)، لأنك لا تتكلم عن أي مقدار.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*de*",
+          "correct": true,
+          "feedback": "أحسنت! *pas de lait*: بعد النفي *de* وحدها."
+        },
+        {
+          "id": "b",
+          "label": "*du*",
+          "correct": false,
+          "feedback": "قريب: في الإثبات نقول *Il y a du lait*. أما بعد النفي فـ*pas de lait*."
+        },
+        {
+          "id": "c",
+          "label": "*le*",
+          "correct": false,
+          "feedback": "ليس بعد: *le lait* للكلام العام أو عن حليب معيّن. بعد *il n'y a pas* تأتي *de*."
+        }
+      ]
+    },
+    {
+      "id": "fa-taam-wa-aswaq-pas-de-cafe",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **لا أشرب القهوة.** (أي: ليس من عادتي أن أشرب قهوة)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ابدأ بـ*Je ne bois pas…*",
+        "المعنى «لا أشرب أيّ قهوة»: بعد النفي تأتي *de*."
+      ],
+      "solution": "**Je ne bois pas de café.** الإثبات *Je bois du café*، وفي النفي تصير *du* ← *de*. ستسمع في الحديث *Je bois pas de café* بلا *ne*، لكن اكتبها كاملة.",
+      "answers": [
+        "Je ne bois pas de café"
+      ],
+      "feedback": [
+        {
+          "match": "Je ne bois pas du café",
+          "message": "قريب جدًا: بعد النفي تصير *du* ← *de*: *Je ne bois pas de café*."
+        },
+        {
+          "match": "Je ne bois pas le café",
+          "message": "قريب: *le café* هنا قهوة معيّنة («لا أشرب هذه القهوة»). للعادة قل *Je ne bois pas de café*."
+        },
+        {
+          "match": "Je bois pas de café",
+          "message": "صحيحة في الحديث اليومي، لكن في الكتابة لا تحذف *ne*: *Je ne bois pas de café*."
+        }
+      ]
+    },
+    {
+      "id": "fa-taam-wa-aswaq-aime-le",
+      "type": "choice",
+      "prompt": "كيف تقول بالفرنسية: **أحبّ الشاي بالنعناع**؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*aimer* فعل من أفعال الذوق.",
+        "بعد أفعال الذوق تتكلم عن الشيء كله بوجه عام، كما في العربية."
+      ],
+      "solution": "**J'aime le thé à la menthe.** بعد *aimer* و*adorer* و*préférer* و*détester* تأتي أداة التعريف، لأنك تتكلم عن الشاي بوجه عام، تمامًا كما تقول العربية «الشاي». أما *du thé* فبعد *boire* و*prendre*: *Je bois du thé*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*J'aime le thé à la menthe.*",
+          "correct": true,
+          "feedback": "أحسنت! بعد *aimer* أداة التعريف، كما في العربية."
+        },
+        {
+          "id": "b",
+          "label": "*J'aime du thé à la menthe.*",
+          "correct": false,
+          "feedback": "ليس بعد: *du* لـ«شيء من» الشاي، بعد *boire* مثلًا. لتقول إنك تحبّه قل *le thé*."
+        },
+        {
+          "id": "c",
+          "label": "*J'aime thé à la menthe.*",
+          "correct": false,
+          "feedback": "ليس بعد: الفرنسية لا تترك الاسم من غير أداة: *J'aime le thé à la menthe*."
+        }
+      ]
+    },
+    {
+      "id": "fa-taam-wa-aswaq-kilo-tomates",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "تخاطب البائع في السوق. قل: **كيلو من الطماطم، من فضلك.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«من الطماطم» بعد كلمة كمية: *un kilo …*",
+        "بعد كلمات الكمية تأتي *de* وحدها، و*tomates* بالجمع."
+      ],
+      "solution": "**Un kilo de tomates, s'il vous plaît.** بعد كلمة الكمية *un kilo* تأتي *de* وحدها، لا *des*. وتخاطب البائع بـ*vous*. ويجوز أن تبدأ بـ*Je voudrais*.",
+      "answers": [
+        "Un kilo de tomates, s'il vous plaît",
+        "Un kilo de tomates, s'il vous plait",
+        "Un kilo de tomates s'il vous plaît",
+        "Un kilo de tomates s'il vous plait",
+        "Je voudrais un kilo de tomates, s'il vous plaît",
+        "Je voudrais un kilo de tomates, s'il vous plait",
+        "Je voudrais un kilo de tomates s'il vous plaît",
+        "Je voudrais un kilo de tomates s'il vous plait"
+      ],
+      "feedback": [
+        {
+          "match": "Un kilo des tomates, s'il vous plaît",
+          "message": "قريب: بعد كلمة الكمية *un kilo* تأتي *de* وحدها: *un kilo de tomates*."
+        },
+        {
+          "match": "Un kilo de tomate, s'il vous plaît",
+          "message": "قريب جدًا: في الكيلو طماطم كثيرة، فالاسم بالجمع: *tomates*."
+        },
+        {
+          "match": "Un kilo de tomates, s'il te plaît",
+          "message": "قريب: *s'il te plaît* لصديق. للبائع الذي لا تعرفه قل *s'il vous plaît*."
+        }
+      ]
+    },
+    {
+      "id": "fa-taam-wa-aswaq-je-voudrais",
+      "type": "choice",
+      "prompt": "أنت في مقهى في جنيف لأول مرة. أيّ طلب هو الأكثر أدبًا وطبيعية؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "أيّ الصيغ تعني «أودّ» لا «أريد»؟",
+        "وأيّ ضمير تستعمل مع نادل لا تعرفه؟"
+      ],
+      "solution": "**Je voudrais un thé, s'il vous plaît.** *Je voudrais* («أودّ») هي صيغة الأدب الأولى، مع *s'il vous plaît*. أما *Je veux* فجافّة، و*Donne-moi* أمرٌ بـ*tu*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Je voudrais un thé, s'il vous plaît.*",
+          "correct": true,
+          "feedback": "أحسنت! *Je voudrais* و*s'il vous plaît*: مهذّب وطبيعي."
+        },
+        {
+          "id": "b",
+          "label": "*Je veux un thé.*",
+          "correct": false,
+          "feedback": "ليس بعد: الجملة صحيحة في القواعد، لكنها تبدو أمرًا جافًّا. قل *Je voudrais un thé, s'il vous plaît*."
+        },
+        {
+          "id": "c",
+          "label": "*Donne-moi un thé.*",
+          "correct": false,
+          "feedback": "ليس بعد: هذا أمر بـ*tu*، كأنك تخاطب صديقًا قريبًا بحدّة. مع النادل: *Je voudrais un thé, s'il vous plaît*."
+        }
+      ]
+    },
+    {
+      "id": "fa-taam-wa-aswaq-addition",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "انتهيت من الطعام في مطعم في ليون. اطلب الحساب: **الحساب من فضلك.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الكلمة الفرنسية للحساب في المطعم تبدأ بـ*add…*",
+        "وهي مؤنثة تبدأ بحرف علة: *l'…*"
+      ],
+      "solution": "**L'addition, s'il vous plaît.** وفي كيبيك يُقال كثيرًا *La facture, s'il vous plaît*، وفي فرنسا يُسمع *la note* أيضًا، خاصةً في الفنادق. كلها مفهومة.",
+      "answers": [
+        "L'addition, s'il vous plaît",
+        "L'addition, s'il vous plait",
+        "L'addition s'il vous plaît",
+        "L'addition s'il vous plait",
+        "La facture, s'il vous plaît",
+        "La facture, s'il vous plait",
+        "La facture s'il vous plaît",
+        "La facture s'il vous plait",
+        "La note, s'il vous plaît",
+        "La note, s'il vous plait",
+        "La note s'il vous plaît",
+        "La note s'il vous plait"
+      ],
+      "feedback": [
+        {
+          "match": "Le compte, s'il vous plaît",
+          "message": "قريب: *le compte* «الحساب» في المصرف. في المطعم قل *L'addition, s'il vous plaît*."
+        },
+        {
+          "match": "L'addition, s'il te plaît",
+          "message": "قريب: *s'il te plaît* لصديق. للنادل قل *s'il vous plaît*."
+        }
+      ]
+    },
+    {
+      "id": "fa-taam-wa-aswaq-buvons",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "صرّف الفعل *boire* (شرب): *Le matin, nous ______ du thé.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*boire* فعل شاذ: *je bois*، لكن مع *nous* يتغير الجذر.",
+        "الجذر مع *nous* و*vous* هو *buv-*."
+      ],
+      "solution": "**buvons**: *nous buvons*. والفعل *boire* شاذ: *je bois*، *tu bois*، *il boit*، *nous buvons*، *vous buvez*، *ils boivent*.",
+      "answers": [
+        "buvons",
+        "nous buvons",
+        "Le matin, nous buvons du thé"
+      ],
+      "feedback": [
+        {
+          "match": "boivons",
+          "message": "قريب: *boiv-* لـ*ils* وحدهم (*ils boivent*). مع *nous*: *buvons*."
+        },
+        {
+          "match": "boirons",
+          "message": "ليس بعد: *boirons* للمستقبل («سنشرب»). في المضارع: *nous buvons*."
+        },
+        {
+          "match": "bois",
+          "message": "ليس بعد: *bois* مع *je* و*tu*. مع *nous*: *buvons*."
+        }
+      ]
+    },
+    {
+      "id": "fa-taam-wa-aswaq-carte",
+      "type": "choice",
+      "prompt": "في مطعم فرنسي تريد أن ترى **كل** الأطباق لتختار منها. ماذا تطلب؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "إحدى الكلمتين في الفرنسية تعني غالبًا وجبة كاملة بسعر ثابت.",
+        "الكلمة الأخرى مؤنثة، ومعناها الأصلي «البطاقة»."
+      ],
+      "solution": "**La carte, s'il vous plaît.** *la carte* قائمة كل الأطباق، أما *le menu* في مطعم فرنسي فغالبًا وجبة كاملة بسعر ثابت: مقبّلات وطبق رئيسي وحلوى.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*La carte, s'il vous plaît.*",
+          "correct": true,
+          "feedback": "أحسنت! *la carte* هي قائمة الأطباق كلها."
+        },
+        {
+          "id": "b",
+          "label": "*Le menu, s'il vous plaît.*",
+          "correct": false,
+          "feedback": "قريب: في مطاعم كثيرة سيفهمك النادل، لكن *le menu* غالبًا وجبة بسعر ثابت. لكل الأطباق قل *la carte*."
+        },
+        {
+          "id": "c",
+          "label": "*L'addition, s'il vous plaît.*",
+          "correct": false,
+          "feedback": "ليس بعد: *l'addition* هي الحساب، تطلبه في آخر الوجبة لا في أولها."
+        }
+      ]
+    },
+    {
+      "id": "fa-taam-wa-aswaq-diner-midi",
+      "type": "choice",
+      "prompt": "صديقك في مونتريال يقول لك: *Viens dîner chez nous samedi !* ماذا تفعل قبل أن تذهب؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "هل لـ*dîner* المعنى نفسه في كل البلدان الناطقة بالفرنسية؟",
+        "تذكّر أسماء الوجبات في كيبيك وبلجيكا وسويسرا."
+      ],
+      "solution": "**تسأله عن الساعة.** في فرنسا *le dîner* عشاء المساء، أما في كيبيك وبلجيكا وسويسرا فكثيرًا ما يعني *le dîner* غداء الظهيرة، والعشاء *le souper*. والاستعمالان صحيحان كلٌّ في بلده.",
+      "options": [
+        {
+          "id": "a",
+          "label": "تسأله عن الساعة، لأن *dîner* قد يعني الغداء في كيبيك.",
+          "correct": true,
+          "feedback": "أحسنت! في كيبيك قد يكون *le dîner* ظهرًا، فالسؤال عن الساعة في محلّه."
+        },
+        {
+          "id": "b",
+          "label": "تذهب في الثامنة مساءً، فـ*dîner* هو العشاء دائمًا.",
+          "correct": false,
+          "feedback": "ليس بعد: هذا معناه في فرنسا. في كيبيك وبلجيكا وسويسرا كثيرًا ما يعني *dîner* الغداء. اسأل عن الساعة."
+        },
+        {
+          "id": "c",
+          "label": "تذهب صباحًا، فـ*dîner* هو الفطور.",
+          "correct": false,
+          "feedback": "ليس بعد: الفطور في كيبيك *le déjeuner*. أما *le dîner* فهناك غداء الظهيرة غالبًا."
+        }
+      ]
+    },
+    {
+      "id": "fa-taam-wa-aswaq-sucre",
+      "type": "choice",
+      "prompt": "أيّ هذه الكلمات الفرنسية أصلها كلمة عربية؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "فكّر في كلمة عربية تقولها كل يوم مع الشاي.",
+        "تبدأ الكلمة العربية بالسين، وفيها كاف مشدّدة."
+      ],
+      "solution": "**le sucre**، من العربية «سُكَّر»، عبر الإيطالية. ومن العربية أيضًا *le sirop* (شراب) و*le safran* (زعفران) و*l'abricot* (البرقوق). أما *le sel* و*le beurre* فمن اللاتينية.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*le sucre*",
+          "correct": true,
+          "feedback": "أحسنت! *sucre* من «سُكَّر»."
+        },
+        {
+          "id": "b",
+          "label": "*le sel*",
+          "correct": false,
+          "feedback": "ليس بعد: *sel* «ملح» من اللاتينية *sal*. أما *sucre* فمن «سُكَّر»."
+        },
+        {
+          "id": "c",
+          "label": "*le beurre*",
+          "correct": false,
+          "feedback": "ليس بعد: *beurre* «زبدة» من اللاتينية. ابحث عن «سُكَّر»: *sucre*."
+        }
+      ]
+    }
+  ]
+}

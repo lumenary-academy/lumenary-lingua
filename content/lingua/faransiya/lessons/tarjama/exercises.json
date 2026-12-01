@@ -1,0 +1,412 @@
+{
+  "lesson": "tarjama",
+  "exercises": [
+    {
+      "id": "fa-tarjama-il-y-a",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم إلى فرنسية طبيعية: **في البيت ثلاث غرف.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الجملة الاسمية العربية تحتاج في الفرنسية إلى فعل.",
+        "للوجود: *Il y a…*، أو فعل أدقّ مثل *compter* و*avoir*."
+      ],
+      "solution": "**Il y a trois pièces dans la maison.** ويصحّ *La maison a trois pièces* و*La maison compte trois pièces* و*Dans la maison, il y a trois pièces*. و*pièce* أي غرفة في البيت، و*chambre* غرفة النوم خاصة.",
+      "answers": [
+        "Il y a trois pièces dans la maison",
+        "Dans la maison, il y a trois pièces",
+        "Dans la maison il y a trois pièces",
+        "La maison a trois pièces",
+        "La maison compte trois pièces",
+        "La maison comporte trois pièces",
+        "Il y a trois chambres dans la maison",
+        "La maison a trois chambres",
+        "La maison compte trois chambres"
+      ],
+      "feedback": [
+        {
+          "match": "Dans la maison trois pièces",
+          "message": "قريب: هذه جملة اسمية منسوخة عن العربية. الفرنسية تحتاج إلى فعل: *Il y a trois pièces dans la maison*."
+        },
+        {
+          "match": "Dans la maison sont trois pièces",
+          "message": "قريب: للوجود تقول الفرنسية *il y a*، لا *sont*: *Il y a trois pièces dans la maison*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tarjama-faillir",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **كاد يسقط.** (وقع ذلك أمس.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "للفعل «كاد» مقابل فرنسي جميل يأتي بعده المصدر.",
+        "*faillir* بالـ*passé composé*، ثم *tomber*."
+      ],
+      "solution": "**Il a failli tomber.** فـ*faillir* + مصدر تقابل «كاد» تمامًا: حدث قارب الوقوع ولم يقع. وفي الأسلوب الأدبي: *Il faillit tomber*. ويصحّ أيضًا *Il a manqué de tomber*، و*Il est presque tombé*، وإن كانت *faillir* أدقّ وأجمل.",
+      "answers": [
+        "Il a failli tomber",
+        "Il faillit tomber",
+        "Il a manqué de tomber",
+        "Il a manqué tomber",
+        "Il est presque tombé"
+      ],
+      "feedback": [
+        {
+          "match": "Il a presque tombé",
+          "message": "قريب: *tomber* يأخذ *être*، والأجمل هنا *faillir*: *Il a failli tomber*."
+        },
+        {
+          "match": "Il a failli de tomber",
+          "message": "قريب جدًا: لا حرف بعد *faillir*: *Il a failli tomber*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tarjama-idafa",
+      "type": "choice",
+      "prompt": "ترجم «بابُ البيت» في جملة: «… مفتوح».",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "المضاف في العربية بلا «ال». هل يبقى بلا أداة في الفرنسية؟",
+        "الفرنسية تضع الأداة قبل كل اسم."
+      ],
+      "solution": "**La porte de la maison est ouverte.** الفرنسية تضع الأداة قبل الاسمين معًا: *la porte* و*la maison*. وانتبه: *porte* مؤنثة، فالصفة *ouverte*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*La porte de la maison est ouverte.*",
+          "correct": true,
+          "feedback": "أحسنت! أداة قبل كل اسم، والصفة مؤنثة."
+        },
+        {
+          "id": "b",
+          "label": "*Porte de la maison est ouverte.*",
+          "correct": false,
+          "feedback": "قريب: هذا نسخ للإضافة العربية. ينقص المضافَ أداتُه: *La porte de la maison…*"
+        },
+        {
+          "id": "c",
+          "label": "*La porte de maison est ouvert.*",
+          "correct": false,
+          "feedback": "ليس بعد: تنقص *la* قبل *maison*، و*porte* مؤنثة فالصفة *ouverte*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tarjama-soleil",
+      "type": "choice",
+      "prompt": "تترجم نصًا: «طلعت الشمس. إنها حمراء هذا الصباح.» أكمل: *Le soleil s'est levé. ___ est rouge ce matin.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الضمير يتبع جنس الكلمة الفرنسية، لا العربية.",
+        "*soleil* في الفرنسية مذكّر."
+      ],
+      "solution": "**Il.** *le soleil* مذكّر في الفرنسية، مع أن «الشمس» مؤنثة في العربية. فالضمير *il*. وأخطر موضع لهذا الفخ هو الجملة الثانية، بعد أن تنسى جنس الكلمة التي اخترتها.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Il*",
+          "correct": true,
+          "feedback": "أحسنت! *le soleil… il*."
+        },
+        {
+          "id": "b",
+          "label": "*Elle*",
+          "correct": false,
+          "feedback": "ليس بعد: هذا جنس «الشمس» في العربية. في الفرنسية *le soleil* مذكّر: *Il est rouge*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tarjama-exposition",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم إلى فرنسية طبيعية، من غير نسخ «تمّ»: **تمّ افتتاح المعرض أمس.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ابحث عن الفعل المختبئ في المصدر «افتتاح».",
+        "*inaugurer* أو *ouvrir*: بالمبني للمجهول، أو بـ*on*، أو بفعل لازم."
+      ],
+      "solution": "**L'exposition a été inaugurée hier.** ويصحّ *On a inauguré l'exposition hier* و*L'exposition a ouvert ses portes hier* و*L'exposition a ouvert hier*. أما *Il a été procédé à l'ouverture de l'exposition* فصحيحة نحويًا لكنها أثقل ما في الفرنسية الإدارية.",
+      "answers": [
+        "L'exposition a été inaugurée hier",
+        "Hier, l'exposition a été inaugurée",
+        "On a inauguré l'exposition hier",
+        "Hier, on a inauguré l'exposition",
+        "L'exposition a ouvert hier",
+        "L'exposition a ouvert ses portes hier",
+        "Hier, l'exposition a ouvert ses portes",
+        "L'exposition a été ouverte hier",
+        "L'exposition s'est ouverte hier"
+      ],
+      "feedback": [
+        {
+          "match": "Il a été procédé à l'ouverture de l'exposition hier",
+          "message": "صحيح نحويًا، لكنه النسخ الثقيل لـ«تمّ». اجعل المصدر فعلًا: *L'exposition a été inaugurée hier*."
+        },
+        {
+          "match": "L'ouverture de l'exposition a été faite hier",
+          "message": "قريب: *faire une ouverture* نسخ لـ«تمّ الافتتاح». الفعل المختبئ هو *ouvrir* أو *inaugurer*: *L'exposition a été inaugurée hier*."
+        },
+        {
+          "match": "L'exposition a été inauguré hier",
+          "message": "قريب جدًا: مع *être* يطابق اسم المفعول الفاعل المؤنث: *inaugurée*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tarjama-viendrait",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **قال إنه سيأتي، لكنه لم يأتِ.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«سيأتي» مستقبل بالنسبة إلى لحظة القول، لكن لحظة القول نفسها في الماضي.",
+        "المستقبل في الماضي في الفرنسية بالـ*conditionnel*: *il viendr…*"
+      ],
+      "solution": "**Il a dit qu'il viendrait, mais il n'est pas venu.** بعد فعل قول في الماضي يصير المستقبل *conditionnel* (*viendrait*)، وهو «المستقبل في الماضي». ويصحّ *Il avait dit qu'il viendrait* و*Il a dit qu'il allait venir*.",
+      "answers": [
+        "Il a dit qu'il viendrait, mais il n'est pas venu",
+        "Il avait dit qu'il viendrait, mais il n'est pas venu",
+        "Il a dit qu'il allait venir, mais il n'est pas venu",
+        "Il avait dit qu'il allait venir, mais il n'est pas venu",
+        "Il a dit qu'il viendrait, mais il n'est jamais venu",
+        "Il avait dit qu'il viendrait, mais il n'est jamais venu"
+      ],
+      "feedback": [
+        {
+          "match": "Il a dit qu'il viendra, mais il n'est pas venu",
+          "message": "قريب: لحظة المجيء صارت في الماضي (لم يأتِ)، فالمستقبل بعد *il a dit* يصير *conditionnel*: *qu'il viendrait*."
+        },
+        {
+          "match": "Il a dit qu'il vient, mais il n'est pas venu",
+          "message": "قريب: «سيأتي» بعد فعل قول ماضٍ: *qu'il viendrait*."
+        },
+        {
+          "match": "Il a dit qu'il viendrait, mais il n'a pas venu",
+          "message": "قريب جدًا: *venir* يأخذ *être*: *il n'est pas venu*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tarjama-qad",
+      "type": "choice",
+      "prompt": "ما أفضل ترجمة لـ«قد يتأخر القطار بسبب الثلج.»؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«قد» مع المضارع هنا للاحتمال، لا للتحقيق.",
+        "والتأخر احتمال غير مرغوب فيه: للفرنسية فعل خاص به."
+      ],
+      "solution": "**Le train risque d'être en retard à cause de la neige.** *risquer de* لاحتمال غير مرغوب فيه، وهي من أدقّ مقابلات «قد» مع المضارع. ويصحّ أيضًا *Le train sera peut-être en retard* و*Il se peut que le train soit en retard*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Le train risque d'être en retard à cause de la neige.*",
+          "correct": true,
+          "feedback": "أحسنت! *risquer de* لاحتمال لا نرغب فيه."
+        },
+        {
+          "id": "b",
+          "label": "*Le train a déjà été en retard à cause de la neige.*",
+          "correct": false,
+          "feedback": "ليس بعد: هذه ترجمة «قد» مع الماضي (للتحقيق). أما «قد يتأخر» فاحتمال في المستقبل."
+        },
+        {
+          "id": "c",
+          "label": "*Le train doit être en retard à cause de la neige.*",
+          "correct": false,
+          "feedback": "قريب: *doit* هنا استنتاج شبه مؤكد («لا بدّ أنه متأخر»). «قد» أضعف من ذلك: *risque de* أو *peut-être*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tarjama-mains",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **غسلتُ يديّ.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "لا مثنى في الفرنسية، ولا ضمير متصل مع أعضاء الجسم في هذا التركيب.",
+        "الفعل الانعكاسي *se laver* مع أداة التعريف: *Je me suis lavé les…*"
+      ],
+      "solution": "**Je me suis lavé les mains.** الفرنسية تستعمل الفعل الانعكاسي مع أداة التعريف لأعضاء الجسم، لا الضمير المتصل: لا *J'ai lavé mes mains*. ويبقى *lavé* بلا *e* حتى لو كانت المتكلمة امرأة، لأن المفعول به *les mains* يأتي بعد الفعل؛ وسترى هذه القاعدة في درس الكتابة الدقيقة.",
+      "answers": [
+        "Je me suis lavé les mains"
+      ],
+      "feedback": [
+        {
+          "match": "J'ai lavé mes mains",
+          "message": "قريب: يُفهم المقصود، لكن الفرنسية تقول مع أعضاء الجسم *Je me suis lavé les mains*: فعل انعكاسي وأداة تعريف."
+        },
+        {
+          "match": "J'ai lavé mes deux mains",
+          "message": "قريب: لا مثنى في الفرنسية، و*deux* هنا زائدة. قل *Je me suis lavé les mains*."
+        },
+        {
+          "match": "Je me suis lavée les mains",
+          "message": "قريب جدًا: المفعول به *les mains* بعد الفعل، فلا يطابق اسم المفعول المتكلمة: *Je me suis lavé les mains*، للمرأة والرجل."
+        }
+      ]
+    },
+    {
+      "id": "fa-tarjama-actuellement",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **أعمل حاليًا في تونس.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "كلمة فرنسية تشبه *actually* الإنجليزية، ومعناها غير معناها.",
+        "*actuellement* أو *en ce moment*."
+      ],
+      "solution": "**Je travaille actuellement à Tunis.** *actuellement* = «حاليًا»، لا «في الواقع» (*en fait*). ويصحّ *En ce moment, je travaille à Tunis* و*Actuellement, je travaille à Tunis*.",
+      "answers": [
+        "Je travaille actuellement à Tunis",
+        "Actuellement, je travaille à Tunis",
+        "Actuellement je travaille à Tunis",
+        "Je travaille en ce moment à Tunis",
+        "En ce moment, je travaille à Tunis",
+        "En ce moment je travaille à Tunis",
+        "Je travaille à Tunis en ce moment",
+        "Je travaille à Tunis actuellement"
+      ],
+      "feedback": [
+        {
+          "match": "En fait, je travaille à Tunis",
+          "message": "ليس بعد: *en fait* «في الواقع». أما «حاليًا» فـ*actuellement* أو *en ce moment*."
+        },
+        {
+          "match": "Je travaille actuellement en Tunis",
+          "message": "قريب جدًا: قبل اسم المدينة *à*: *à Tunis*. و*en Tunisie* للبلد."
+        }
+      ]
+    },
+    {
+      "id": "fa-tarjama-bibliotheque",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل: **J'emprunte des livres à la ______ municipale.** (أستعير الكتب من مكتبة البلدية.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "المكتبة التي تُعير الكتب، لا التي تبيعها.",
+        "الكلمة تبدأ بـ*biblio-*."
+      ],
+      "solution": "**bibliothèque**: *la bibliothèque municipale*. أما *la librairie* فمتجر لبيع الكتب. ومن يعرف الإنجليزية يخلط بين *librairie* و*library*.",
+      "answers": [
+        "bibliothèque",
+        "J'emprunte des livres à la bibliothèque municipale"
+      ],
+      "feedback": [
+        {
+          "match": "librairie",
+          "message": "ليس بعد: *la librairie* متجر يبيع الكتب، ولا يُعيرها. للإعارة: *la bibliothèque*."
+        },
+        {
+          "match": "bibliotèque",
+          "message": "قريب جدًا: تُكتب *bibliothèque* بـ*th*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tarjama-et-et-et",
+      "type": "choice",
+      "prompt": "أيّ النصين أقرب إلى الفرنسية الطبيعية؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "كثرة *et* في جملة واحدة طويلة من علامات النص المترجم عن العربية.",
+        "الفرنسية تفضّل جملًا أقصر وأدوات تبيّن العلاقة بين الأحداث."
+      ],
+      "solution": "**النص الذي يبدأ بـ*À notre arrivée*.** في النص الآخر خمس *et* في جملة واحدة، كما تُوصل الجمل في العربية بالواو. أما هنا فصار الوصول ظرفًا، والحدث الأخير نتيجة: نص أقصر وأوضح.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Et nous sommes arrivés à la gare et le train était parti et nous avons attendu et nous étions fatigués.*",
+          "correct": false,
+          "feedback": "ليس بعد: نحوه سليم، لكن سلسلة *et* منسوخة عن الواو العربية."
+        },
+        {
+          "id": "b",
+          "label": "*À notre arrivée à la gare, le train était déjà parti : nous avons dû attendre, épuisés.*",
+          "correct": true,
+          "feedback": "أحسنت! ظرف، ثم نتيجة بعد النقطتين: هكذا تُبنى الجملة الفرنسية."
+        }
+      ]
+    },
+    {
+      "id": "fa-tarjama-colis",
+      "type": "choice",
+      "prompt": "تكتب رسالة عمل إلى زبون في ليون لا يعرف العربية. كيف تترجم: «الحمد لله، وصل الطرد سالمًا»؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "من يقرأ؟ وفي أيّ مقام؟",
+        "في رسالة عمل يحسن أن تكيّف العبارة، لا أن تنقلها حرفيًا."
+      ],
+      "solution": "**Bonne nouvelle : le colis est arrivé en parfait état.** في رسالة عمل لقارئ لا يعرف العربية، الأوضح أن تكيّف المعنى. *Louange à Dieu* تبدو غريبة في هذا المقام، و*Hamdoulillah* تناسب صديقًا يشاركك العبارة. ويصحّ أيضًا *Dieu merci*، وهي عبارة فرنسية حيّة، وإن كانت أقل رسمية.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Bonne nouvelle : le colis est arrivé en parfait état.*",
+          "correct": true,
+          "feedback": "أحسنت! كيّفت المعنى للقارئ وللمقام."
+        },
+        {
+          "id": "b",
+          "label": "*Louange à Dieu, le colis est arrivé en paix.*",
+          "correct": false,
+          "feedback": "ليس بعد: ترجمة حرفية تناسب نصًا دينيًا، لا رسالة عمل. و*en paix* لا تقال عن طرد: *en bon état*."
+        },
+        {
+          "id": "c",
+          "label": "*Hamdoulillah, le colis est arrivé.*",
+          "correct": false,
+          "feedback": "قريب: مناسبة لصديق يعرف العبارة، أو في رواية. أما زبون لا يعرف العربية فيحسن أن تكيّفها له."
+        }
+      ]
+    },
+    {
+      "id": "fa-tarjama-madame",
+      "type": "choice",
+      "prompt": "تودّع زميلًا فرنسيًا في آخر لقاء عمل، وتريد أن تقول له ما يقوله المصري أو الشامي: «سلّم لي على المدام». ماذا تقول؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«المدام» في اللهجة تعني «الزوجة». فماذا تعني *madame* في الفرنسية؟",
+        "في الفرنسية عبارة ثابتة لإبلاغ التحية: *Mes amitiés à…*"
+      ],
+      "solution": "**Mes amitiés à votre épouse.** في اللهجة صارت «المدام» تعني الزوجة، أما *madame* في الفرنسية فلقب أو نداء. ومع زميل تخاطبه بـ*vous*: *votre épouse*. وبين أصدقاء: *Bonjour à ta femme !*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Mes amitiés à votre épouse.*",
+          "correct": true,
+          "feedback": "أحسنت! تحية مهذبة بالعبارة الفرنسية الثابتة."
+        },
+        {
+          "id": "b",
+          "label": "*Salue la madame pour moi.*",
+          "correct": false,
+          "feedback": "ليس بعد: *la madame* نسخ للهجة، ولا تُقال في الفرنسية بمعنى «الزوجة». وفيها *tu* مع زميل في لقاء عمل."
+        },
+        {
+          "id": "c",
+          "label": "*Mes amitiés à madame.*",
+          "correct": false,
+          "feedback": "قريب: قد يفهمها السامع، لكنها قديمة ومبهمة. الأوضح *à votre épouse*."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "lesson": "rasmiyya",
+  "exercises": [
+    {
+      "id": "fa-rasmiyya-madame-monsieur",
+      "type": "choice",
+      "prompt": "تكتب رسالة رسمية إلى قسم الموارد البشرية في شركة، ولا تعرف من سيقرؤها. كيف تبدأ؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "لا تعرف اسم القارئ ولا جنسه.",
+        "النداء الرسمي يذكر الاحتمالين معًا."
+      ],
+      "solution": "**Madame, Monsieur,** هو النداء المعتاد حين لا تعرف المرسَل إليه. و*Salut* للأصدقاء، و*Cher ami* لمن بينك وبينه مودّة.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Madame, Monsieur,*",
+          "correct": true,
+          "feedback": "أحسنت! هذا النداء الرسمي لمن لا تعرفه."
+        },
+        {
+          "id": "b",
+          "label": "*Salut,*",
+          "correct": false,
+          "feedback": "ليس بعد: *Salut* بين الأصدقاء والزملاء المقرّبين، لا في رسالة إلى إدارة."
+        },
+        {
+          "id": "c",
+          "label": "*Cher ami,*",
+          "correct": false,
+          "feedback": "ليس بعد: *Cher ami* لصديق. في رسالة رسمية إلى مجهول: *Madame, Monsieur,*"
+        }
+      ]
+    },
+    {
+      "id": "fa-rasmiyya-distinguees",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل صيغة الختام: **Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations ______.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "صفة معناها «المتميّزة»، تتفق مع *salutations* (مؤنث جمع).",
+        "تبدأ بـ*dis-* وتنتهي بـ*-ées*."
+      ],
+      "solution": "**distinguées**: *l'expression de mes salutations distinguées.* وهي الصيغة الأكثر استعمالًا في الرسائل الرسمية. والصفة مؤنثة جمع لأنها تصف *salutations*.",
+      "answers": [
+        "distinguées"
+      ],
+      "feedback": [
+        {
+          "match": "distingués",
+          "message": "قريب جدًا: *salutations* مؤنثة، فتأخذ الصفة *e* قبل *s*: *distinguées*."
+        },
+        {
+          "match": "respectueuses",
+          "message": "قريب: *respectueuses* تُسمع مع *sentiments* (*mes sentiments respectueux*). أما الصيغة المعتادة مع *salutations* فـ*distinguées*."
+        }
+      ]
+    },
+    {
+      "id": "fa-rasmiyya-pourriez-vous",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "اجعل هذا الطلب مهذّبًا، بسؤال يبدأ بالـ*conditionnel* من *pouvoir*: *Envoyez-moi le formulaire.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الـ*conditionnel* من *pouvoir* مع *vous*: *pourriez*.",
+        "السؤال بالقلب: *Pourriez-vous…*، والضمير *m'* قبل المصدر."
+      ],
+      "solution": "**Pourriez-vous m'envoyer le formulaire ?** فالـ*conditionnel* يليّن الطلب. ويصحّ أيضًا *Pourriez-vous me faire parvenir le formulaire ?* (أكثر رسمية)، و*Est-ce que vous pourriez m'envoyer le formulaire ?*",
+      "answers": [
+        "Pourriez-vous m'envoyer le formulaire",
+        "Pourriez-vous m'envoyer le formulaire, s'il vous plaît",
+        "Pourriez-vous m'envoyer le formulaire, s'il vous plait",
+        "Pourriez-vous me faire parvenir le formulaire",
+        "Pourriez-vous m'adresser le formulaire",
+        "Est-ce que vous pourriez m'envoyer le formulaire",
+        "Vous pourriez m'envoyer le formulaire"
+      ],
+      "feedback": [
+        {
+          "match": "Pouvez-vous m'envoyer le formulaire",
+          "message": "قريب: هذا مهذّب ومقبول، لكن التمرين يطلب الـ*conditionnel*، وهو أليَن: *Pourriez-vous…*"
+        },
+        {
+          "match": "Pourriez-vous envoyer moi le formulaire",
+          "message": "قريب: الضمير يأتي قبل المصدر: *m'envoyer*."
+        },
+        {
+          "match": "Pourriez vous m'envoyer le formulaire",
+          "message": "قريب جدًا: في السؤال بالقلب تربط شَرطة بين الفعل والضمير: *Pourriez-vous*."
+        }
+      ]
+    },
+    {
+      "id": "fa-rasmiyya-ci-joint",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترسل سيرتك الذاتية مرفقة ببريد إلكتروني. أكمل: **Vous trouverez ______ mon CV.** (مرفقًا)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "كلمة مركّبة بشَرطة، معناها «المرفق هنا».",
+        "*ci-…*، أو بثلاث كلمات: *en pièce …*."
+      ],
+      "solution": "**ci-joint**: *Vous trouverez ci-joint mon CV.* ويصحّ أيضًا *Vous trouverez mon CV en pièce jointe.* وفي الأسلوب الأكثر رسمية: *Veuillez trouver ci-joint mon CV.*",
+      "answers": [
+        "ci-joint",
+        "en pièce jointe",
+        "Vous trouverez ci-joint mon CV",
+        "Vous trouverez en pièce jointe mon CV"
+      ],
+      "feedback": [
+        {
+          "match": "ci joint",
+          "message": "قريب جدًا: تُكتب بشَرطة: *ci-joint*."
+        },
+        {
+          "match": "attaché",
+          "message": "ليس بعد: *attaché* ترجمة من الإنجليزية *attached*. بالفرنسية: *ci-joint* أو *en pièce jointe*."
+        }
+      ]
+    },
+    {
+      "id": "fa-rasmiyya-cordialement",
+      "type": "choice",
+      "prompt": "تكتب بريدًا قصيرًا إلى زميل في قسم آخر من شركتك، لا تعرفه جيدًا. كيف تختم؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "بريد مهني عادي، لا رسالة رسمية طويلة، ولا رسالة إلى صديق.",
+        "الكلمة الأكثر استعمالًا في البريد المهني."
+      ],
+      "solution": "**Cordialement,** أو *Bien cordialement,* هي الختام المعتاد للبريد المهني. أما *Bisous* فللأهل والأصدقاء المقرّبين، و*Je vous prie d'agréer…* ثقيلة على بريد قصير بين زملاء.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Cordialement,*",
+          "correct": true,
+          "feedback": "أحسنت! الختام المهني المعتاد."
+        },
+        {
+          "id": "b",
+          "label": "*Bisous,*",
+          "correct": false,
+          "feedback": "ليس بعد: *Bisous* («قبلات») للأهل والأصدقاء المقرّبين، لا للعمل."
+        },
+        {
+          "id": "c",
+          "label": "*Je vous prie d'agréer, Monsieur, l'expression de ma haute considération.*",
+          "correct": false,
+          "feedback": "ليس بعد: هذه صيغة لرسالة إلى صاحب منصب رفيع. في بريد قصير إلى زميل تبدو ثقيلة جدًا."
+        }
+      ]
+    },
+    {
+      "id": "fa-rasmiyya-meme-appel",
+      "type": "choice",
+      "prompt": "بدأت رسالتك بـ*Madame la Directrice,* أيّ صيغة ختام تناسبها؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "القاعدة الذهبية: صيغة الختام تكرّر النداء.",
+        "النداء يُكرّر كما هو، بين فاصلتين."
+      ],
+      "solution": "**Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées.** فصيغة الختام تكرّر النداء نفسه بين فاصلتين.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées.*",
+          "correct": true,
+          "feedback": "أحسنت! النداء نفسه بين فاصلتين."
+        },
+        {
+          "id": "b",
+          "label": "*Je vous prie d'agréer, Monsieur, l'expression de mes salutations distinguées.*",
+          "correct": false,
+          "feedback": "ليس بعد: بدأت بـ*Madame la Directrice*، فلا تختم بـ*Monsieur*. كرّر النداء كما هو."
+        },
+        {
+          "id": "c",
+          "label": "*Je vous prie d'agréer, ma chère, l'expression de mes salutations distinguées.*",
+          "correct": false,
+          "feedback": "ليس بعد: *ma chère* للمقرّبين، وهي لا تتّفق مع رسالة رسمية بدأت بـ*Madame la Directrice*."
+        }
+      ]
+    },
+    {
+      "id": "fa-rasmiyya-je-me-permets",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم أول جملة في رسالتك: **أكتب إليكم لأطلب موعدًا.** (ابدأ بـ*Je me permets de…*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Je me permets de vous écrire…* ثم الغاية.",
+        "«لأطلب»: *pour* أو *afin de* + *demander* أو *solliciter*، و«موعدًا» *un rendez-vous*."
+      ],
+      "solution": "**Je me permets de vous écrire afin de solliciter un rendez-vous.** و*afin de* أكثر رسمية من *pour*، و*solliciter* أكثر رسمية من *demander*. ويصحّ أيضًا *pour vous demander un rendez-vous*.",
+      "answers": [
+        "Je me permets de vous écrire afin de solliciter un rendez-vous",
+        "Je me permets de vous écrire pour solliciter un rendez-vous",
+        "Je me permets de vous écrire afin de vous demander un rendez-vous",
+        "Je me permets de vous écrire pour vous demander un rendez-vous",
+        "Je me permets de vous écrire afin de demander un rendez-vous",
+        "Je me permets de vous écrire pour demander un rendez-vous",
+        "Je me permets de vous écrire afin d'obtenir un rendez-vous",
+        "Je me permets de vous écrire pour obtenir un rendez-vous"
+      ],
+      "feedback": [
+        {
+          "match": "Je me permets à vous écrire pour demander un rendez-vous",
+          "message": "قريب: *se permettre* يليها *de*: *Je me permets de vous écrire*."
+        },
+        {
+          "match": "Je me permets de vous écrire pour demander un rendezvous",
+          "message": "قريب جدًا: *rendez-vous* تُكتب بشَرطة."
+        },
+        {
+          "match": "Je me permets de écrire à vous pour demander un rendez-vous",
+          "message": "قريب: الضمير *vous* يأتي قبل المصدر: *de vous écrire*."
+        }
+      ]
+    },
+    {
+      "id": "fa-rasmiyya-reconnaissant",
+      "type": "choice",
+      "prompt": "ما معنى *Je vous serais reconnaissant de bien vouloir me répondre rapidement.*؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*serais* هو *être* في الـ*conditionnel*: «سأكون».",
+        "*reconnaissant* هنا من «الامتنان»، لا من «الاعتراف»."
+      ],
+      "solution": "**سأكون ممتنًا لكم لو تفضّلتم بالرد عليّ سريعًا.** فـ*reconnaissant* تعني «ممتنّ»، و*bien vouloir* «تفضّل بـ»، والـ*conditionnel* *serais* يجعل الطلب مهذّبًا.",
+      "options": [
+        {
+          "id": "a",
+          "label": "سأكون ممتنًا لكم لو تفضّلتم بالرد عليّ سريعًا.",
+          "correct": true,
+          "feedback": "أحسنت! *reconnaissant* = ممتنّ."
+        },
+        {
+          "id": "b",
+          "label": "أعترف بأنكم أجبتموني سريعًا.",
+          "correct": false,
+          "feedback": "ليس بعد: *reconnaître* قد تعني «اعترف»، لكن *être reconnaissant* تعني «كان ممتنًّا». والجملة طلب لم يحدث بعد."
+        },
+        {
+          "id": "c",
+          "label": "أشكركم لأنكم أجبتموني سريعًا.",
+          "correct": false,
+          "feedback": "قريب في الجوّ، لكن الجواب لم يأتِ بعد: *serais* «سأكون»، فهي طلب مهذّب لا شكر على ما حدث."
+        }
+      ]
+    },
+    {
+      "id": "fa-rasmiyya-monsieur-prononciation",
+      "type": "choice",
+      "prompt": "كيف تُنطق كلمة *Monsieur*؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الكلمة لا تُنطق كما تُكتب.",
+        "الـ*on* في أولها ليست صوتًا أنفيًا، والـ*r* في آخرها صامتة."
+      ],
+      "solution": "**/məsjø/**: الـ*on* تُنطق صوتًا خفيفًا /ə/، والـ*r* في آخرها لا تُنطق. وجمعها *Messieurs* /mesjø/.",
+      "options": [
+        {
+          "id": "a",
+          "label": "/məsjø/",
+          "correct": true,
+          "feedback": "أحسنت! /məsjø/."
+        },
+        {
+          "id": "b",
+          "label": "/mɔ̃sjœʁ/",
+          "correct": false,
+          "feedback": "ليس بعد: هذا نطق الكلمة كما تُكتب. الـ*on* هنا ليست أنفية، والـ*r* صامتة: /məsjø/."
+        },
+        {
+          "id": "c",
+          "label": "/mɔ̃sjø/",
+          "correct": false,
+          "feedback": "قريب: الـ*r* صامتة فعلًا، لكن الـ*on* في أولها ليست أنفية: /məsjø/."
+        }
+      ]
+    },
+    {
+      "id": "fa-rasmiyya-piece-justificative",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "تطلب منك الإدارة وثيقة تُثبت ما كتبته في ملفك، ككشف حساب أو فاتورة كهرباء. ما اسم هذه الوثيقة بالفرنسية؟ (المستند الثبوتي)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "كلمتان: «قطعة» و«مُثبِتة».",
+        "*une pièce …*، ويقال اختصارًا *un justificatif*."
+      ],
+      "solution": "**une pièce justificative**، ويقال أيضًا *un justificatif*. فإن كانت تُثبت السكن فهي *un justificatif de domicile*.",
+      "answers": [
+        "une pièce justificative",
+        "pièce justificative",
+        "un justificatif",
+        "justificatif",
+        "des pièces justificatives",
+        "un justificatif de domicile"
+      ],
+      "feedback": [
+        {
+          "match": "une preuve",
+          "message": "قريب في المعنى، لكن الإدارة تقول *une pièce justificative* أو *un justificatif*."
+        },
+        {
+          "match": "une pièce justificatif",
+          "message": "قريب جدًا: *pièce* مؤنثة، فتصير الصفة *justificative*."
+        }
+      ]
+    },
+    {
+      "id": "fa-rasmiyya-entretien",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **مقابلة عمل**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "في فرنسا: *un entretien d'…*",
+        "و«التوظيف» هنا *l'embauche*. وفي كيبيك كلمة أخرى للمقابلة."
+      ],
+      "solution": "**un entretien d'embauche** في فرنسا وبلدان كثيرة، و**une entrevue** أو *une entrevue d'emploi* في كيبيك. وكلها مفهومة.",
+      "answers": [
+        "un entretien d'embauche",
+        "entretien d'embauche",
+        "un entretien",
+        "une entrevue",
+        "une entrevue d'emploi",
+        "entrevue d'emploi"
+      ],
+      "feedback": [
+        {
+          "match": "une interview",
+          "message": "قريب: *interview* تُستعمل للصحافة غالبًا. لمقابلة العمل: *un entretien d'embauche* (أو *une entrevue* في كيبيك)."
+        },
+        {
+          "match": "un rendez-vous de travail",
+          "message": "قريب: *un rendez-vous* موعد عام. مقابلة التوظيف تسمّى *un entretien d'embauche*."
+        }
+      ]
+    },
+    {
+      "id": "fa-rasmiyya-sauf-erreur",
+      "type": "choice",
+      "prompt": "وجدت خطأ في الأرقام التي أرسلتها مديرتك. أيّ جملة تنبّهها بها بأدب؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "في الفرنسية المهنية يُليَّن الاعتراض كثيرًا.",
+        "ابحث عن «إن لم أكن مخطئًا»."
+      ],
+      "solution": "**Sauf erreur de ma part, le chiffre du mois de mars semble inexact.** فـ*Sauf erreur de ma part* («إن لم أكن مخطئًا») و*semble* («يبدو») تليّنان الاعتراض. أما الجملتان الأخريان فمباشرتان جدًا، والثالثة عامية.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Sauf erreur de ma part, le chiffre du mois de mars semble inexact.*",
+          "correct": true,
+          "feedback": "أحسنت! اعتراض واضح ومهذّب."
+        },
+        {
+          "id": "b",
+          "label": "*Vous vous êtes trompée : le chiffre de mars est faux.*",
+          "correct": false,
+          "feedback": "ليس بعد: الجملة صحيحة لغويًا، لكنها مباشرة جدًا مع مديرة. ليّنها: *Sauf erreur de ma part…*"
+        },
+        {
+          "id": "c",
+          "label": "*Le chiffre de mars, c'est n'importe quoi.*",
+          "correct": false,
+          "feedback": "ليس بعد: *n'importe quoi* («كلام فارغ») عامية، ولا تصلح في العمل."
+        }
+      ]
+    },
+    {
+      "id": "fa-rasmiyya-veuillez",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "تكتب إعلانًا على شبّاك إدارة: **يُرجى ملء هذه الاستمارة.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«يُرجى» بأدب رسمي: *Veuillez* ثم المصدر، أو *Merci de* ثم المصدر.",
+        "«ملأ استمارة» *remplir un formulaire*."
+      ],
+      "solution": "**Veuillez remplir ce formulaire.** ويصحّ *Merci de remplir ce formulaire* (أخفّ)، و*Prière de remplir ce formulaire* (أسلوب الإعلانات). ويقال أيضًا *compléter un formulaire*.",
+      "answers": [
+        "Veuillez remplir ce formulaire",
+        "Merci de remplir ce formulaire",
+        "Prière de remplir ce formulaire",
+        "Veuillez compléter ce formulaire",
+        "Merci de compléter ce formulaire",
+        "Prière de compléter ce formulaire",
+        "Veuillez remplir le formulaire",
+        "Merci de remplir le formulaire"
+      ],
+      "feedback": [
+        {
+          "match": "Remplissez ce formulaire",
+          "message": "قريب: هذا أمر صحيح، لكنه مباشر. على شبّاك إدارة: *Veuillez remplir ce formulaire* أو *Merci de remplir…*"
+        },
+        {
+          "match": "Veuillez remplissez ce formulaire",
+          "message": "قريب جدًا: بعد *Veuillez* يأتي المصدر: *remplir*."
+        },
+        {
+          "match": "Merci pour remplir ce formulaire",
+          "message": "قريب: للطلب يقال *Merci de* + المصدر: *Merci de remplir…*"
+        }
+      ]
+    }
+  ]
+}

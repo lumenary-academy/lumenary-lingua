@@ -1,0 +1,422 @@
+{
+  "lesson": "tawkid-wa-taqdim",
+  "exercises": [
+    {
+      "id": "fa-tawkid-wa-taqdim-moi-qui-ai",
+      "type": "choice",
+      "prompt": "أكمل: *C'est moi qui ______ raison.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الفعل بعد *qui* يطابق ما قبله، لا ضمير الغائب.",
+        "ما قبل *qui* هو *moi*، أي «أنا»."
+      ],
+      "solution": "**ai**: *C'est moi qui ai raison.* الفعل بعد *qui* يطابق الضمير المُبرَز: *moi* ← *ai*، و*toi* ← *as*، و*nous* ← *avons*. أما *C'est moi qui a raison* فخطأ شائع حتى في الكلام السريع.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*ai*",
+          "correct": true,
+          "feedback": "أحسنت! *moi* يطابقه *ai*: *C'est moi qui ai raison.*"
+        },
+        {
+          "id": "b",
+          "label": "*a*",
+          "correct": false,
+          "feedback": "ليس بعد: *a* لضمير الغائب. هنا المُبرَز *moi*، فالفعل *ai*."
+        },
+        {
+          "id": "c",
+          "label": "*est*",
+          "correct": false,
+          "feedback": "ليس بعد: «أكون على حق» في الفرنسية *avoir raison*، لا *être raison*. ومع *moi*: *ai*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tawkid-wa-taqdim-cest-leila",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم مع إبراز الفاعل: **ليلى هي التي فازت بالجائزة.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ضع *Leïla* بين *C'est* و*qui*.",
+        "«فاز بـ» هنا *gagner*، و«الجائزة» *le prix*، والزمن *passé composé*."
+      ],
+      "solution": "**C'est Leïla qui a gagné le prix.** ويصحّ *remporté* بدل *gagné*. والتركيب *c'est… qui* يقابل «هي التي» العربية مقابلة شبه تامة: الضوء على ليلى، لا على غيرها.",
+      "answers": [
+        "C'est Leïla qui a gagné le prix",
+        "C'est Leila qui a gagné le prix",
+        "C'est Leïla qui a remporté le prix",
+        "C'est Leila qui a remporté le prix"
+      ],
+      "feedback": [
+        {
+          "match": "C'est Leïla que a gagné le prix",
+          "message": "قريب: ليلى هي الفاعل، فالأداة *qui* لا *que*: *C'est Leïla qui a gagné le prix.*"
+        },
+        {
+          "match": "Leïla est qui a gagné le prix",
+          "message": "قريب من الترتيب العربي، لكن الفرنسية تبدأ بـ*C'est*: *C'est Leïla qui a gagné le prix.*"
+        },
+        {
+          "match": "Leïla a gagné le prix",
+          "message": "صحيحة في المعنى، لكنها محايدة لا إبراز فيها. أبرز ليلى بـ*C'est… qui*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tawkid-wa-taqdim-tunis-que",
+      "type": "choice",
+      "prompt": "أكمل: *C'est à Tunis ______ je l'ai rencontrée.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "المُبرَز هنا مكان، ومعه حرف الجرّ *à*.",
+        "في تركيب الإبراز، ما سوى الفاعل يأخذ أداة واحدة دائمًا، حتى مع المكان."
+      ],
+      "solution": "**que**: *C'est à Tunis que je l'ai rencontrée.* حرف الجرّ *à* يحمل معنى المكان، و*que* أداة الإبراز وحدها. أما *où* فللجمل الموصولة: *la ville où je l'ai rencontrée*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*que*",
+          "correct": true,
+          "feedback": "أحسنت! مع المكان المُبرَز تُستعمل *que*."
+        },
+        {
+          "id": "b",
+          "label": "*où*",
+          "correct": false,
+          "feedback": "قريب، وهذا خطأ شائع: *où* للجمل الموصولة (*la ville où…*). في تركيب الإبراز: *C'est à Tunis que…*"
+        },
+        {
+          "id": "c",
+          "label": "*qui*",
+          "correct": false,
+          "feedback": "ليس بعد: *qui* لإبراز الفاعل. تونس هنا مكان، فالأداة *que*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tawkid-wa-taqdim-ce-qui-me-plait",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم بتركيب يؤجّل المهمّ إلى آخر الجملة: **ما يعجبني هو هدوء المدينة.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«ما» هنا فاعل للفعل «يعجب»، فابدأ بـ*Ce qui…*",
+        "ثم فاصلة و*c'est* مكان «هو»، و«الهدوء» *le calme*."
+      ],
+      "solution": "**Ce qui me plaît, c'est le calme de la ville.** فـ*ce qui* لأن «ما» فاعل للفعل *plaire*، و*c'est* تقوم مقام ضمير الفصل «هو». ويصحّ *la tranquillité* بدل *le calme*، و*Ce que j'aime, c'est…* (هنا «ما» مفعول به للفعل *aimer*، فالأداة *que*).",
+      "answers": [
+        "Ce qui me plaît, c'est le calme de la ville",
+        "Ce qui me plait, c'est le calme de la ville",
+        "Ce qui me plaît, c'est la tranquillité de la ville",
+        "Ce qui me plait, c'est la tranquillité de la ville",
+        "Ce que j'aime, c'est le calme de la ville",
+        "Ce que j'aime, c'est la tranquillité de la ville"
+      ],
+      "feedback": [
+        {
+          "match": "Ce que me plaît, c'est le calme de la ville",
+          "message": "قريب: «ما» هنا فاعل للفعل *plaire* («يعجبني»)، فالأداة *ce qui*: *Ce qui me plaît, c'est…*"
+        },
+        {
+          "match": "Ce qui me plaît est le calme de la ville",
+          "message": "صحيحة نحويًا، لكنها أثقل. في الإبراز يُقال بعد فاصلة: *Ce qui me plaît, c'est le calme de la ville.*"
+        }
+      ]
+    },
+    {
+      "id": "fa-tawkid-wa-taqdim-ce-dont",
+      "type": "choice",
+      "prompt": "أكمل: *Ce ______ j'ai besoin, c'est de temps.* (ما أحتاج إليه هو الوقت.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الفعل هو *avoir besoin de*: بأيّ حرف جرّ؟",
+        "الأداة التي تحمل معنى *de* هي…"
+      ],
+      "solution": "**dont**: *Ce dont j'ai besoin, c'est de temps.* لأن الفعل *avoir besoin* يأخذ *de*، و*dont* تحمل هذا الحرف. ولاحظ أن *de* تتكرر بعد *c'est*: *c'est de temps*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*dont*",
+          "correct": true,
+          "feedback": "أحسنت! *avoir besoin de* ← *ce dont*."
+        },
+        {
+          "id": "b",
+          "label": "*que*",
+          "correct": false,
+          "feedback": "ليس بعد: *que* للمفعول به المباشر. *avoir besoin* يأخذ *de*، فالأداة *dont*."
+        },
+        {
+          "id": "c",
+          "label": "*qui*",
+          "correct": false,
+          "feedback": "ليس بعد: *ce qui* حين يكون «ما» فاعلًا. هنا الفاعل *je*، والفعل يأخذ *de*: *ce dont*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tawkid-wa-taqdim-ce-livre",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أعد كتابة الجملة بفصل المفعول به إلى أولها، كما في «الكتابُ قرأتُه»: **J'ai lu ce livre.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ابدأ بـ*Ce livre,* ثم الجملة.",
+        "لا تنسَ الضمير العائد قبل الفعل المساعد: *l'*."
+      ],
+      "solution": "**Ce livre, je l'ai lu.** الاسم المفصول تتبعه فاصلة، ويحلّ محلّه في الجملة ضمير يعود إليه (*l'*)، كما تقول العربية «الكتابُ قرأتُه» بالهاء. ومن غير الضمير تكون الجملة ناقصة.",
+      "answers": [
+        "Ce livre, je l'ai lu"
+      ],
+      "feedback": [
+        {
+          "match": "Ce livre, j'ai lu",
+          "message": "قريب: ينقصها الضمير العائد. كما تقول العربية «قرأتُه»، قل *je l'ai lu*: *Ce livre, je l'ai lu.*"
+        },
+        {
+          "match": "Ce livre je l'ai lu",
+          "message": "قريب جدًا: ضع فاصلة بعد الاسم المفصول: *Ce livre, je l'ai lu.*"
+        },
+        {
+          "match": "Ce livre, je le ai lu",
+          "message": "قريب جدًا: *le* تُختصر أمام حرف العلة: *je l'ai lu*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tawkid-wa-taqdim-quant-a-moi",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ذهب أصدقاؤك إلى الشاطئ. ترجم: **أمّا أنا فسأبقى هنا.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«أمّا… فـ» تقابلها في الفرنسية عبارة من كلمتين، ثم الضمير المؤكِّد.",
+        "*Quant à…* ثم فاصلة، ثم *je…*"
+      ],
+      "solution": "**Quant à moi, je vais rester ici.** فـ*quant à* تقابل «أمّا… فـ»، ويأتي بعدها الضمير المؤكِّد *moi*، ثم الجملة بضميرها *je*. ويصحّ *je reste ici* و*je resterai ici*، وفي الحديث *Moi, je reste ici.*",
+      "answers": [
+        "Quant à moi, je vais rester ici",
+        "Quant à moi, je reste ici",
+        "Quant à moi, je resterai ici",
+        "Moi, je vais rester ici",
+        "Moi, je reste ici",
+        "Moi, je resterai ici"
+      ],
+      "feedback": [
+        {
+          "match": "Quand à moi, je vais rester ici",
+          "message": "قريب جدًا: النطق واحد، لكن «أمّا» تُكتب *quant à* بحرف *t*. أما *quand* فمعناها «حين»."
+        },
+        {
+          "match": "Quant à je, je vais rester ici",
+          "message": "قريب: بعد *quant à* يأتي الضمير المؤكِّد *moi*: *Quant à moi, je…*"
+        },
+        {
+          "match": "Quant à moi, vais rester ici",
+          "message": "قريب: *moi* لا تغني عن الضمير الفاعل. أضف *je*: *Quant à moi, je vais rester ici.*"
+        }
+      ]
+    },
+    {
+      "id": "fa-tawkid-wa-taqdim-peut-etre",
+      "type": "choice",
+      "prompt": "في تقرير رسمي، أيّ الجمل الثلاث صحيحة بمعنى «ربما يأتي غدًا»؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "بعد *peut-être* في أول الجملة، في الكتابة الرسمية، ينقلب الفعل والضمير.",
+        "وبين الفعل المنتهي بحرف علة والضمير *il* حرف يربط بينهما."
+      ],
+      "solution": "**Peut-être viendra-t-il demain.** في الكتابة الرسمية يقلب *peut-être* في أول الجملة الفعلَ والضمير، ويُزاد *-t-* بين *viendra* و*il*. وفي الحديث يُقال *Peut-être qu'il viendra demain* أو *Il viendra peut-être demain*. أما *Peut-être il viendra* فخليط لا يقبله أيّ من الأسلوبين.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Peut-être viendra-t-il demain.*",
+          "correct": true,
+          "feedback": "أحسنت! قلب بعد *peut-être*، مع *-t-*."
+        },
+        {
+          "id": "b",
+          "label": "*Peut-être il viendra demain.*",
+          "correct": false,
+          "feedback": "ليس بعد: بعد *peut-être* في أول الجملة إما القلب (*viendra-t-il*) وإما *que* (*Peut-être qu'il viendra*)."
+        },
+        {
+          "id": "c",
+          "label": "*Peut-être viendra-il demain.*",
+          "correct": false,
+          "feedback": "قريب جدًا: القلب صحيح، لكن ينقصه *-t-* بين الفعل المنتهي بحرف علة والضمير: *viendra-t-il*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tawkid-wa-taqdim-aussi",
+      "type": "choice",
+      "prompt": "قرأت في مقال: *Les loyers ont doublé en dix ans. Aussi faut-il construire davantage de logements.* ما معنى *Aussi* هنا؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "لاحظ القلب بعدها: *faut-il*.",
+        "الجملة الثانية نتيجة للأولى."
+      ],
+      "solution": "**«ولذلك».** *aussi* في أول الجملة، مع القلب بعدها، أداة نتيجة بمعنى «ولذلك، ومن ثَمّ». أما بمعنى «أيضًا» فتأتي في وسط الجملة: *Il faut aussi construire…*",
+      "options": [
+        {
+          "id": "a",
+          "label": "ولذلك",
+          "correct": true,
+          "feedback": "أحسنت! *aussi* + القلب = «ولذلك»."
+        },
+        {
+          "id": "b",
+          "label": "أيضًا",
+          "correct": false,
+          "feedback": "ليس بعد: هذا معناها في وسط الجملة. في أولها ومع القلب (*faut-il*) معناها «ولذلك»."
+        },
+        {
+          "id": "c",
+          "label": "ومع ذلك",
+          "correct": false,
+          "feedback": "ليس بعد: «ومع ذلك» *pourtant* أو *cependant*. هنا الجملة الثانية نتيجة للأولى: «ولذلك»."
+        }
+      ]
+    },
+    {
+      "id": "fa-tawkid-wa-taqdim-dit-leila",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "في قصة مكتوبة، أكمل بفعل «قال» وبعده الفاعل: **« Je reviens tout de suite », ______ Leïla.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "بعد الكلام المنقول بين علامتَي التنصيص يأتي الفعل قبل الفاعل.",
+        "فعل «قال» هو *dire*."
+      ],
+      "solution": "**dit**: *« Je reviens tout de suite », dit Leïla.* في العبارة المعترضة يأتي الفعل قبل الفاعل دائمًا، كما في العربية «قالت ليلى». ويصحّ في الصحافة *a dit Leïla*.",
+      "answers": [
+        "dit",
+        "a dit",
+        "dit Leïla",
+        "a dit Leïla",
+        "dit Leila",
+        "a dit Leila"
+      ],
+      "feedback": [
+        {
+          "match": "Leïla dit",
+          "message": "قريب: في العبارة المعترضة ينقلب الترتيب: الفعل ثم الفاعل: *dit Leïla*."
+        },
+        {
+          "match": "dit-elle",
+          "message": "قريب: *dit-elle* صحيحة إذا لم يُذكر الاسم. هنا الاسم *Leïla* بعد الفراغ، فيكفي الفعل: *dit*."
+        }
+      ]
+    },
+    {
+      "id": "fa-tawkid-wa-taqdim-de-cela",
+      "type": "choice",
+      "prompt": "في رسالة رسمية، أيّ الجمل الثلاث تُبرز *de cela* إبرازًا صحيحًا؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*il s'agit de*: حرف الجرّ *de* يبقى مع المُبرَز.",
+        "هل تحتاج بعد ذلك إلى *dont*، وهي تحمل *de* أيضًا؟"
+      ],
+      "solution": "**C'est de cela qu'il s'agit.** حرف الجرّ يبقى مع المُبرَز، وأداة الإبراز *que*. أما *C'est de cela dont il s'agit* فتكرّر *de* مرتين (*de* و*dont*)، وتنتقدها المعاجم وإن كثرت في الكلام. ويجوز أيضًا *C'est cela dont il s'agit*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*C'est de cela qu'il s'agit.*",
+          "correct": true,
+          "feedback": "أحسنت! *de* مع المُبرَز، ثم *que*."
+        },
+        {
+          "id": "b",
+          "label": "*C'est de cela dont il s'agit.*",
+          "correct": false,
+          "feedback": "قريب، وكثيرًا ما تُسمع: لكن *de* و*dont* تحملان الشيء نفسه، فهذا تكرار تنتقده المعاجم. قل *C'est de cela qu'il s'agit.*"
+        },
+        {
+          "id": "c",
+          "label": "*C'est cela qu'il s'agit.*",
+          "correct": false,
+          "feedback": "ليس بعد: ضاع حرف الجرّ *de* الذي يطلبه *il s'agit*. قل *C'est de cela qu'il s'agit.*"
+        }
+      ]
+    },
+    {
+      "id": "fa-tawkid-wa-taqdim-laqad-qultu",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "صديقك نسي مفاتيحه مرة أخرى، وكنت قد نبّهته. ترجم لائمًا: **لقد قلتُ لك!**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«لقد» هنا لا تُترجم بكلمة؛ التوكيد يأتي من *bien* ومن الزمن.",
+        "*Je te l'avais…* ثم كلمة التوكيد ثم الفعل."
+      ],
+      "solution": "**Je te l'avais bien dit !** الـ*plus-que-parfait* يذكّر بأن القول سبق، و*bien* تحمل معنى التوكيد واللوم الذي تحمله «لقد». ويصحّ *Je te l'avais dit* و*Je te l'ai bien dit*، ومع *vous*: *Je vous l'avais bien dit*.",
+      "answers": [
+        "Je te l'avais bien dit",
+        "Je te l'avais dit",
+        "Je te l'ai bien dit",
+        "Je te l'ai dit",
+        "Je vous l'avais bien dit",
+        "Je vous l'avais dit",
+        "Je vous l'ai bien dit",
+        "Je vous l'ai dit"
+      ],
+      "feedback": [
+        {
+          "match": "Il est certain que je t'ai dit",
+          "message": "قريب في المعنى، لكنها ترجمة حرفية ثقيلة لـ«لقد». الفرنسية تقول ببساطة *Je te l'avais bien dit !*"
+        },
+        {
+          "match": "Je t'ai dit",
+          "message": "قريب: ينقصها الضمير *l'* (ذلك): *Je te l'ai dit*، وأقوى منها *Je te l'avais bien dit !*"
+        }
+      ]
+    },
+    {
+      "id": "fa-tawkid-wa-taqdim-qiraa",
+      "type": "choice",
+      "prompt": "في مقال القراءة: *Car ce dont une ville a besoin, c'est de rencontres.* ما الذي يُبرزه الكاتب؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "في تركيب *ce dont… c'est…* المهمّ يأتي في آخر الجملة.",
+        "ما الذي يأتي بعد *c'est* هنا؟"
+      ],
+      "solution": "**أن المدينة تحتاج إلى اللقاءات بين الناس.** في *ce dont…, c'est de…* يؤجَّل المهمّ إلى ما بعد *c'est*، وهو هنا *de rencontres*: «ما تحتاج إليه المدينة هو اللقاءات». وهذا يقابل ضمير الفصل «هو» في العربية.",
+      "options": [
+        {
+          "id": "a",
+          "label": "أن المدينة تحتاج إلى اللقاءات بين الناس",
+          "correct": true,
+          "feedback": "أحسنت! المهمّ بعد *c'est*: *de rencontres*."
+        },
+        {
+          "id": "b",
+          "label": "أن المدينة تحتاج إلى معالم وأسوار",
+          "correct": false,
+          "feedback": "ليس بعد: الكاتب يقول في أول المقال إن المعالم ليست ما يصنع المدينة. المُبرَز بعد *c'est* هو *de rencontres*."
+        },
+        {
+          "id": "c",
+          "label": "أن المحلات الكبرى أكثر عملية",
+          "correct": false,
+          "feedback": "ليس بعد: هذا ما يعترف به الكاتب في جملة سابقة (*Sans doute les supermarchés sont-ils plus pratiques*)، لكنه ليس ما يُبرزه هنا."
+        }
+      ]
+    }
+  ]
+}

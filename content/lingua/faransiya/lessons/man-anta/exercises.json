@@ -1,0 +1,425 @@
+{
+  "lesson": "man-anta",
+  "exercises": [
+    {
+      "id": "fa-man-anta-je-suis-etudiant",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم إلى الفرنسية: **أنا طالب.** (أو: أنا طالبة.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "العربية لا تحتاج إلى فعل هنا، أما الفرنسية فتحتاج إلى *être*.",
+        "ابدأ بـ*Je suis…*، ولا تضع أداة قبل المهنة."
+      ],
+      "solution": "**Je suis étudiant.** أو **Je suis étudiante.** للمتكلّمة. الفعل *suis* يقوم مقام الرابط الذي لا تكتبه الجملة الاسمية العربية، ولا أداة قبل المهنة، كما في «أنا طالب».",
+      "answers": [
+        "Je suis étudiant",
+        "Je suis étudiante"
+      ],
+      "feedback": [
+        {
+          "match": "Je étudiant",
+          "message": "قريب: ينقصها الفعل *suis*. الفرنسية لا تقبل الجملة الاسمية: *Je suis étudiant*."
+        },
+        {
+          "match": "Moi étudiant",
+          "message": "قريب: ينقصها الضمير *je* والفعل *suis*: *Je suis étudiant*."
+        },
+        {
+          "match": "Je suis un étudiant",
+          "message": "قريب: بعد *être* تأتي المهنة بلا أداة، كما في العربية: *Je suis étudiant*."
+        }
+      ]
+    },
+    {
+      "id": "fa-man-anta-sommes",
+      "type": "choice",
+      "prompt": "أكمل: *Nous ______ à Tunis.* (نحن في تونس.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الضمير *nous*: «نحن».",
+        "صيغة *être* مع *nous* تنتهي بـ*-es* ولا تشبه غيرها."
+      ],
+      "solution": "**sommes**: *Nous sommes à Tunis.* أما *sont* فمع *ils* و*elles*، و*êtes* مع *vous*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*sommes*",
+          "correct": true,
+          "feedback": "أحسنت! *nous sommes*."
+        },
+        {
+          "id": "b",
+          "label": "*sont*",
+          "correct": false,
+          "feedback": "ليس بعد: *sont* مع *ils* و*elles* (هم، هنّ). مع *nous*: *sommes*."
+        },
+        {
+          "id": "c",
+          "label": "*êtes*",
+          "correct": false,
+          "feedback": "ليس بعد: *êtes* مع *vous*. مع *nous*: *sommes*."
+        },
+        {
+          "id": "d",
+          "label": "*est*",
+          "correct": false,
+          "feedback": "قريب في المعنى إن قلت *on est*، لكن مع *nous* تُقال *sommes*."
+        }
+      ]
+    },
+    {
+      "id": "fa-man-anta-vous-etes",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "تسأل موظفة لا تعرفها. أكمل بصيغة *être* المناسبة: *Vous ______ libanaise ?*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "الضمير *vous*، هنا للاحترام.",
+        "الصيغة فيها علامة *accent circonflexe* على حرفها الأول."
+      ],
+      "solution": "**êtes**: *Vous êtes libanaise ?* وتُنطق مع الوصل /vuzɛt/. ولاحظ أن الصفة *libanaise* مفردة مؤنثة، لأن *vous* هنا لامرأة واحدة.",
+      "answers": [
+        "êtes",
+        "Vous êtes libanaise"
+      ],
+      "feedback": [
+        {
+          "match": "est",
+          "message": "قريب: *est* مع *il* و*elle*. مع *vous*: *êtes*."
+        },
+        {
+          "match": "sont",
+          "message": "ليس بعد: *sont* مع *ils* و*elles*. مع *vous*: *êtes*."
+        }
+      ]
+    },
+    {
+      "id": "fa-man-anta-marocaine",
+      "type": "choice",
+      "prompt": "أكمل: *Leïla est ______.* (ليلى مغربية.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ليلى امرأة واحدة.",
+        "المؤنث يضيف *-e*، والجمع *-s*."
+      ],
+      "solution": "**marocaine**: الصفة تطابق صاحبها، كما في «مغربية». وتُسمع النون في المؤنث، أما المذكر *marocain* ففيه صوت أنفي.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*marocaine*",
+          "correct": true,
+          "feedback": "أحسنت! مفرد مؤنث."
+        },
+        {
+          "id": "b",
+          "label": "*marocain*",
+          "correct": false,
+          "feedback": "ليس بعد: هذا المذكر، كأنك قلت «ليلى مغربي». أضف *-e*: *marocaine*."
+        },
+        {
+          "id": "c",
+          "label": "*marocaines*",
+          "correct": false,
+          "feedback": "قريب: هذا جمع المؤنث، «مغربيات». ليلى واحدة: *marocaine*."
+        },
+        {
+          "id": "d",
+          "label": "*Marocaine*",
+          "correct": false,
+          "feedback": "قريب: الحرف الكبير للاسم مع أداة (*une Marocaine*). بعد *être* الجنسية صفة بحرف صغير: *marocaine*."
+        }
+      ]
+    },
+    {
+      "id": "fa-man-anta-ils",
+      "type": "choice",
+      "prompt": "تتحدث عن نور وسلمى وكريم معًا. أيّ ضمير تستعمل؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "في المجموعة امرأتان ورجل.",
+        "كيف تتحدث العربية عن مجموعة مختلطة؟"
+      ],
+      "solution": "**ils**: المجموعة المختلطة تُعامَل بالمذكر، كما نقول في العربية «هم» لمجموعة فيها رجال ونساء. أما *elles* فللنساء وحدهن.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*ils*",
+          "correct": true,
+          "feedback": "أحسنت! رجل واحد يكفي لتصير المجموعة *ils*، كما في العربية."
+        },
+        {
+          "id": "b",
+          "label": "*elles*",
+          "correct": false,
+          "feedback": "ليس بعد: *elles* للنساء وحدهن. في المجموعة رجل، فتصير *ils*."
+        },
+        {
+          "id": "c",
+          "label": "*il*",
+          "correct": false,
+          "feedback": "ليس بعد: *il* لشخص واحد أو شيء واحد. هم ثلاثة: *ils*."
+        }
+      ]
+    },
+    {
+      "id": "fa-man-anta-table",
+      "type": "choice",
+      "prompt": "أكمل: *La table est grande. ______ est neuve.* (الطاولة كبيرة. وهي جديدة.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ليس في الفرنسية ضمير مثل *it* الإنجليزية.",
+        "*la table* مؤنثة، كما نقول في العربية «هي» للطاولة."
+      ],
+      "solution": "**Elle**. الأشياء في الفرنسية مذكرة أو مؤنثة، و*la table* مؤنثة، فضميرها *elle*، تمامًا كما نقول «الطاولة… هي». ولا يوجد في الفرنسية ضمير للأشياء وحدها.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Elle*",
+          "correct": true,
+          "feedback": "أحسنت! *la table* مؤنثة، فضميرها *elle*."
+        },
+        {
+          "id": "b",
+          "label": "*Il*",
+          "correct": false,
+          "feedback": "ليس بعد: *il* للمذكر. *la table* مؤنثة، كما تدل الأداة *la*."
+        },
+        {
+          "id": "c",
+          "label": "*On*",
+          "correct": false,
+          "feedback": "ليس بعد: *on* يعني «نحن» أو «المرء»، لا الأشياء. للطاولة: *elle*."
+        }
+      ]
+    },
+    {
+      "id": "fa-man-anta-medecin",
+      "type": "choice",
+      "prompt": "أيّ جملة صحيحة بمعنى «هي طبيبة»؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "بعد *être* لا أداة قبل المهنة.",
+        "وتذكّر أن الجملة الفرنسية تحتاج إلى فعل."
+      ],
+      "solution": "**Elle est médecin.** بعد *être* تأتي المهنة بلا أداة، كما في العربية «هي طبيبة». أما مع *c'est* فتعود الأداة: *C'est une médecin* أو *C'est un médecin*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Elle est médecin.*",
+          "correct": true,
+          "feedback": "أحسنت! فعل، وبلا أداة."
+        },
+        {
+          "id": "b",
+          "label": "*Elle est une médecin.*",
+          "correct": false,
+          "feedback": "قريب: بعد *elle est* لا أداة قبل المهنة. الأداة مع *c'est*."
+        },
+        {
+          "id": "c",
+          "label": "*Elle médecin.*",
+          "correct": false,
+          "feedback": "ليس بعد: ينقصها الفعل *est*. الجملة الاسمية لا تكفي في الفرنسية."
+        }
+      ]
+    },
+    {
+      "id": "fa-man-anta-negation",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **لستُ فرنسيًا.** (أو: لستُ فرنسية.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "النفي كلمتان حول الفعل: *ne* قبله و*pas* بعده.",
+        "الفعل *suis*، والجنسية بحرف صغير."
+      ],
+      "solution": "**Je ne suis pas français.** أو **Je ne suis pas française.** للمتكلّمة. *ne* قبل الفعل و*pas* بعده، كأنهما يحيطان بـ*suis*.",
+      "answers": [
+        "Je ne suis pas français",
+        "Je ne suis pas française"
+      ],
+      "feedback": [
+        {
+          "match": "Je ne suis français",
+          "message": "قريب: ينقصها *pas* بعد الفعل: *Je ne suis pas français*."
+        },
+        {
+          "match": "Je suis pas français",
+          "message": "قريب: هكذا يقولها كثيرون في الحديث، لكن في الكتابة لا تُحذف *ne*: *Je ne suis pas français*."
+        },
+        {
+          "match": "Je ne pas suis français",
+          "message": "قريب: *pas* تأتي بعد الفعل: *Je ne suis pas français*."
+        }
+      ]
+    },
+    {
+      "id": "fa-man-anta-est-ce-que",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "حوّل هذه الجملة إلى سؤال بـ*est-ce que* (التي تعمل عمل «هل»): *Tu es algérien.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ضع *est-ce que* في أول الجملة، ولا تغيّر شيئًا آخر.",
+        "لا يُحذف حرف العلة من *que* هنا، لأن *tu* تبدأ بحرف ساكن."
+      ],
+      "solution": "**Est-ce que tu es algérien ?** كما تضع «هل» في أول الجملة العربية، تضع *est-ce que* في أول الجملة الفرنسية، ويبقى الباقي كما هو. وأمام حرف العلة: *Est-ce qu'il est algérien ?*",
+      "answers": [
+        "Est-ce que tu es algérien"
+      ],
+      "feedback": [
+        {
+          "match": "Est-ce que es-tu algérien",
+          "message": "قريب: مع *est-ce que* لا يتقدّم الفعل على الضمير: *Est-ce que tu es algérien ?*"
+        },
+        {
+          "match": "Est ce que tu es algérien",
+          "message": "قريب جدًا: تُكتب *est-ce que* بشَرطة: *Est-ce que tu es algérien ?*"
+        },
+        {
+          "match": "Es-tu algérien",
+          "message": "صحيح في الفرنسية الرسمية، لكن المطلوب هنا السؤال بـ*est-ce que*: *Est-ce que tu es algérien ?*"
+        }
+      ]
+    },
+    {
+      "id": "fa-man-anta-si",
+      "type": "choice",
+      "prompt": "يسألك زميل: *Tu n'es pas étudiant ?* (ألستَ طالبًا؟) وأنت **طالب**. بماذا تجيب؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "السؤال منفي، وأنت تريد أن تثبت.",
+        "في العربية الفصحى نقول هنا «بلى»."
+      ],
+      "solution": "**Si, je suis étudiant !** *si* هي «بلى» الفرنسية: تثبت بها جوابًا عن سؤال منفي. أما *oui* فتترك السامع حائرًا، و*non* تعني أنك لست طالبًا.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Si, je suis étudiant !*",
+          "correct": true,
+          "feedback": "أحسنت! *si* = «بلى»."
+        },
+        {
+          "id": "b",
+          "label": "*Oui, je suis étudiant !*",
+          "correct": false,
+          "feedback": "قريب: سيُفهم من بقية الجملة، لكن بعد سؤال منفي تقول الفرنسية *si*، كـ«بلى» في العربية."
+        },
+        {
+          "id": "c",
+          "label": "*Non, je suis étudiant !*",
+          "correct": false,
+          "feedback": "ليس بعد: *non* هنا توافق النفي، أي «صحيح، لست طالبًا»، ثم تناقضها بقية الجملة. قل *Si !*"
+        }
+      ]
+    },
+    {
+      "id": "fa-man-anta-c-est",
+      "type": "choice",
+      "prompt": "تقدّم صديقك لزميلتك: *______ mon ami Sami.* (هذا صديقي سامي.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "بعد الفراغ اسم معه *mon*، لا صفة ولا مهنة وحدها.",
+        "للتقديم بالاسم: «هذا…»."
+      ],
+      "solution": "**C'est** *mon ami Sami.* تأتي *c'est* قبل الاسم مع أداة أو *mon* أو قبل اسم العلم. أما *il est* فقبل الصفة أو المهنة بلا أداة: *Il est ingénieur.*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*C'est*",
+          "correct": true,
+          "feedback": "أحسنت! *C'est* قبل *mon ami*."
+        },
+        {
+          "id": "b",
+          "label": "*Il est*",
+          "correct": false,
+          "feedback": "قريب: *il est* قبل الصفة أو المهنة (*Il est syrien*، *Il est ingénieur*). قبل *mon ami*: *C'est*."
+        },
+        {
+          "id": "c",
+          "label": "*Il*",
+          "correct": false,
+          "feedback": "ليس بعد: ينقصها الفعل. للتقديم: *C'est mon ami Sami.*"
+        }
+      ]
+    },
+    {
+      "id": "fa-man-anta-d-ou",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "اسأل صديقة جديدة في مقهى اللغات: **من أين أنتِ؟** (بـ*tu*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "في الحوار سألت عَوا سامي السؤال نفسه.",
+        "الفعل *venir* (جاء) مع *tu*: *tu viens*، و«من أين» *d'où*."
+      ],
+      "solution": "**Tu viens d'où ?** كما في الحوار. ويصحّ أيضًا *D'où viens-tu ?* و*D'où est-ce que tu viens ?* و*Tu es d'où ?* والعلامة على *où* ضرورية.",
+      "answers": [
+        "Tu viens d'où",
+        "D'où viens-tu",
+        "D'où est-ce que tu viens",
+        "Tu es d'où",
+        "D'où es-tu",
+        "D'où tu viens"
+      ],
+      "feedback": [
+        {
+          "match": "Vous venez d'où",
+          "message": "صحيح مع شخص تخاطبه باحترام، لكنها صديقة جديدة في مقهى، والمطلوب *tu*: *Tu viens d'où ?*"
+        },
+        {
+          "match": "Tu viens de où",
+          "message": "قريب جدًا: *de* تصير *d'* أمام حرف العلة: *d'où*."
+        },
+        {
+          "match": "Où tu viens",
+          "message": "قريب: *où* وحدها «أين». «من أين» *d'où*: *Tu viens d'où ?*"
+        }
+      ]
+    },
+    {
+      "id": "fa-man-anta-syrienne",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم: **هي سورية.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "ثلاث كلمات: ضمير، وفعل، وصفة.",
+        "المذكر *syrien*. ماذا يحدث للنون في المؤنث؟"
+      ],
+      "solution": "**Elle est syrienne.** في المؤنث تتضاعف النون ويُضاف *-e*، فيزول الصوت الأنفي وتُسمع النون. والجنسية بعد *être* صفة بحرف صغير.",
+      "answers": [
+        "Elle est syrienne"
+      ],
+      "feedback": [
+        {
+          "match": "Elle est syrien",
+          "message": "قريب: الصفة تطابق *elle*: *syrienne*، بنونين و*e*."
+        },
+        {
+          "match": "Elle est syriene",
+          "message": "قريب جدًا: في المؤنث تتضاعف النون: *syrienne*."
+        },
+        {
+          "match": "Elle syrienne",
+          "message": "قريب: ينقصها الفعل *est*: *Elle est syrienne*."
+        }
+      ]
+    }
+  ]
+}

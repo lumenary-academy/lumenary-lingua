@@ -1,0 +1,427 @@
+{
+  "lesson": "ilam-wa-iqna",
+  "exercises": [
+    {
+      "id": "fa-ilam-wa-iqna-aurait-fui",
+      "type": "choice",
+      "prompt": "قرأت في جريدة: *Le suspect aurait fui à l'étranger.* ما معناها؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هذا هو الشرطي الصحفي، لا الشرطي الافتراضي.",
+        "الجريدة تنقل خبرًا لم تتأكد منه بعد."
+      ],
+      "solution": "**«يُقال إنّ المشتبه به فرّ إلى الخارج».** الـ*conditionnel* المركّب (*aurait fui*) في الصحافة لما يُقال عن الماضي من غير تأكيد. وليس افتراضًا («كان سيفرّ لو…»)، ولا مستقبلًا.",
+      "options": [
+        {
+          "id": "a",
+          "label": "يُقال إنّ المشتبه به فرّ إلى الخارج",
+          "correct": true,
+          "feedback": "أحسنت! خبر غير مؤكَّد عن الماضي."
+        },
+        {
+          "id": "b",
+          "label": "كان المشتبه به سيفرّ إلى الخارج لو استطاع",
+          "correct": false,
+          "feedback": "ليس بعد: هذه قراءة افتراضية تقلب الخبر. في الصحافة *aurait fui* = «يُقال إنه فرّ»."
+        },
+        {
+          "id": "c",
+          "label": "سيفرّ المشتبه به إلى الخارج",
+          "correct": false,
+          "feedback": "ليس بعد: *aurait fui* صيغة مركّبة تتحدث عن الماضي، وفي الصحافة معناها «يُقال إنه فرّ»."
+        }
+      ]
+    },
+    {
+      "id": "fa-ilam-wa-iqna-demission",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أعد بناء العنوان جملةً كاملة بفعل: **Démission du ministre de la Santé**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*démission* اسم من الفعل *démissionner*.",
+        "*du ministre* يصير الفاعل: *Le ministre de la Santé…*"
+      ],
+      "solution": "**Le ministre de la Santé a démissionné.** الاسم *démission* ← الفعل *démissionner*، والمضاف إليه (*du ministre*) ← الفاعل. ويصحّ المضارع على عادة العناوين: *Le ministre de la Santé démissionne*.",
+      "answers": [
+        "Le ministre de la Santé a démissionné",
+        "Le ministre de la Santé démissionne",
+        "Le ministre de la Santé vient de démissionner"
+      ],
+      "feedback": [
+        {
+          "match": "Le ministre de la Santé a démission",
+          "message": "قريب: *démission* اسم. الفعل *démissionner*، واسم المفعول *démissionné*."
+        },
+        {
+          "match": "Le ministre de la Santé est démissionné",
+          "message": "قريب: *démissionner* يأخذ *avoir*: *Le ministre de la Santé a démissionné.*"
+        }
+      ]
+    },
+    {
+      "id": "fa-ilam-wa-iqna-hausse-essence",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ترجم العنوان على طريقة الصحافة الفرنسية: **ارتفاع أسعار البنزين في تونس**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ابدأ بالاسم بلا أداة: *Hausse…*، ثم *des prix de l'essence*.",
+        "«تونس» هنا: المدينة (*à Tunis*) أم البلد (*en Tunisie*)؟ العربية لا تفرّق، والفرنسية تفرّق."
+      ],
+      "solution": "**Hausse des prix de l'essence en Tunisie** (أو *à Tunis* إن كان المقصود المدينة). العنوان يبدأ بالمصدر بلا أداة، والمضاف إليه يُربط بـ*de* مع أداته: *des prix*، *de l'essence*. ويصحّ *Augmentation* بدل *Hausse*، و*du prix* بدل *des prix*.",
+      "answers": [
+        "Hausse des prix de l'essence en Tunisie",
+        "Hausse des prix de l'essence à Tunis",
+        "Hausse du prix de l'essence en Tunisie",
+        "Hausse du prix de l'essence à Tunis",
+        "Augmentation des prix de l'essence en Tunisie",
+        "Augmentation des prix de l'essence à Tunis",
+        "Augmentation du prix de l'essence en Tunisie",
+        "Augmentation du prix de l'essence à Tunis"
+      ],
+      "feedback": [
+        {
+          "match": "Hausse de prix d'essence en Tunisie",
+          "message": "قريب: الأسعار والبنزين معرّفان، فتأتي الأدوات مع *de*: *des prix de l'essence*."
+        },
+        {
+          "match": "Hausse des prix de l'essence à Tunisie",
+          "message": "قريب: مع اسم البلد المؤنث *en Tunisie*، ومع المدينة *à Tunis*."
+        },
+        {
+          "match": "Hausse des prix de l'essence en Tunis",
+          "message": "قريب: *Tunis* مدينة، فتأخذ *à*: *à Tunis*. أما البلد فـ*en Tunisie*."
+        }
+      ]
+    },
+    {
+      "id": "fa-ilam-wa-iqna-couterait",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "الرقم لم يتأكد بعد. أعد كتابة الجملة بالشرطي الصحفي: **Le projet coûte deux milliards d'euros.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "غيّر صيغة الفعل وحدها: *conditionnel présent*.",
+        "جذر المستقبل *coûter-* + نهاية *imparfait* *-ait*."
+      ],
+      "solution": "**Le projet coûterait deux milliards d'euros.** الـ*conditionnel* البسيط يعلن أن الرقم «بحسب ما يُتداول»، من غير أن تتحمّل الجريدة مسؤوليته. ويجوز أن يُكتب *couterait* بلا علامة بحسب تصحيحات 1990.",
+      "answers": [
+        "Le projet coûterait deux milliards d'euros",
+        "Le projet couterait deux milliards d'euros",
+        "Le projet coûterait 2 milliards d'euros",
+        "Le projet couterait 2 milliards d'euros"
+      ],
+      "feedback": [
+        {
+          "match": "Le projet coûtera deux milliards d'euros",
+          "message": "قريب: هذا المستقبل، وهو يؤكّد الرقم. لنقله بحذر: *coûterait*."
+        },
+        {
+          "match": "Le projet aurait coûté deux milliards d'euros",
+          "message": "قريب: هذه الصيغة المركّبة لما يُقال عن الماضي. الجملة الأصلية في الحاضر، فقل *coûterait*."
+        },
+        {
+          "match": "Le projet coûtait deux milliards d'euros",
+          "message": "قريب: هذا *imparfait*. الشرطي يأخذ جذر المستقبل: *coûterait*."
+        }
+      ]
+    },
+    {
+      "id": "fa-ilam-wa-iqna-demissionnerait",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل بفعل *démissionner* بصيغة تجعل الخبر غير مؤكَّد: **Selon nos informations, le ministre ______ dans les prochains jours.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Selon nos informations* تنبيه إلى أن الخبر لم يُعلَن رسميًا.",
+        "*conditionnel présent*: *démissionner-* + *-ait*."
+      ],
+      "solution": "**démissionnerait**: «سيستقيل الوزير، بحسب معلوماتنا، في الأيام المقبلة». الـ*conditionnel* يحمل الحذر في صيغة الفعل نفسها. أما *démissionnera* فتقطع بالخبر.",
+      "answers": [
+        "démissionnerait"
+      ],
+      "feedback": [
+        {
+          "match": "démissionnera",
+          "message": "قريب: المستقبل يقطع بأن الاستقالة ستقع. للخبر غير المؤكَّد: *démissionnerait*."
+        },
+        {
+          "match": "démissionnait",
+          "message": "قريب جدًا: هذا *imparfait*. الشرطي يحتفظ بجذر المصدر كاملًا: *démissionnerait*."
+        },
+        {
+          "match": "démissionne",
+          "message": "قريب: الحاضر يقطع بالخبر. للحذر: *démissionnerait*."
+        }
+      ]
+    },
+    {
+      "id": "fa-ilam-wa-iqna-reconnait",
+      "type": "choice",
+      "prompt": "أيّ جملة توحي بأن المديرة **أقرّت بأمر ليس في صالحها**؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "فعل النقل يحمل حكمًا على المتكلم.",
+        "ابحث عن فعل معناه «أقرّ»."
+      ],
+      "solution": "***La directrice reconnaît que des erreurs ont été commises.*** *reconnaître* «أقرّ»: تنازل عن أمر ليس في صالح المتكلم. أما *affirme* فثقة، و*dénonce* إدانة لغيرها، و*se félicite* رضا.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*La directrice reconnaît que des erreurs ont été commises.*",
+          "correct": true,
+          "feedback": "أحسنت! *reconnaître* = «أقرّ»."
+        },
+        {
+          "id": "b",
+          "label": "*La directrice affirme que tout s'est bien passé.*",
+          "correct": false,
+          "feedback": "ليس بعد: *affirmer* «أكّد»، بثقة، ولا إقرار فيها بخطأ."
+        },
+        {
+          "id": "c",
+          "label": "*La directrice dénonce les erreurs de ses concurrents.*",
+          "correct": false,
+          "feedback": "ليس بعد: *dénoncer* «ندّد»: الخطأ هنا خطأ غيرها."
+        },
+        {
+          "id": "d",
+          "label": "*La directrice se félicite des résultats.*",
+          "correct": false,
+          "feedback": "ليس بعد: *se féliciter de* «أبدى ارتياحه»: رضا لا إقرار."
+        }
+      ]
+    },
+    {
+      "id": "fa-ilam-wa-iqna-pretend",
+      "type": "choice",
+      "prompt": "ما معنى *Il prétend être médecin.*؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "احذر الصديق المزيّف: الكلمة الإنجليزية *pretend* معناها شيء آخر.",
+        "*prétendre* فعل نقل يحمل شكّ الكاتب."
+      ],
+      "solution": "**«يزعم أنه طبيب».** *prétendre* = «زعم»، والكاتب يوحي بأنه لا يصدّقه. أما «يتظاهر بأنه طبيب» فـ*Il fait semblant d'être médecin*، و«يطمح إلى أن يصير طبيبًا» *Il aspire à devenir médecin*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "يزعم أنه طبيب",
+          "correct": true,
+          "feedback": "أحسنت! *prétendre* = «زعم»."
+        },
+        {
+          "id": "b",
+          "label": "يتظاهر بأنه طبيب",
+          "correct": false,
+          "feedback": "ليس بعد: هذا معنى *pretend* الإنجليزية. بالفرنسية «يتظاهر» *faire semblant*."
+        },
+        {
+          "id": "c",
+          "label": "يطمح إلى أن يصير طبيبًا",
+          "correct": false,
+          "feedback": "ليس بعد: «يطمح» *aspirer à*. أما *prétendre* فمعناها «زعم»."
+        }
+      ]
+    },
+    {
+      "id": "fa-ilam-wa-iqna-fail-ghaib",
+      "type": "choice",
+      "prompt": "في بيان رسمي: *Des erreurs ont été commises.* ما الذي لا تقوله الجملة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الجملة مبنية للمجهول.",
+        "اسأل: من فعل ذلك؟"
+      ],
+      "solution": "**من ارتكب الأخطاء.** المبني للمجهول يسمح بالاعتراف بالخطأ من غير ذكر الفاعل، كما في «ارتُكبت أخطاء» في العربية. والقارئ اليقظ يسأل: من الفاعل الغائب؟",
+      "options": [
+        {
+          "id": "a",
+          "label": "من ارتكب الأخطاء",
+          "correct": true,
+          "feedback": "أحسنت! الفاعل غائب."
+        },
+        {
+          "id": "b",
+          "label": "أنّ أخطاء وقعت",
+          "correct": false,
+          "feedback": "ليس بعد: هذا بالضبط ما تقوله الجملة. ما لا تقوله هو من ارتكبها."
+        },
+        {
+          "id": "c",
+          "label": "أنّ الأخطاء وقعت في الماضي",
+          "correct": false,
+          "feedback": "ليس بعد: *ont été commises* زمن ماضٍ، فالجملة تقول ذلك. الغائب هو الفاعل."
+        }
+      ]
+    },
+    {
+      "id": "fa-ilam-wa-iqna-procede",
+      "type": "choice",
+      "prompt": "في مقال الرأي: *Qui peut sérieusement soutenir qu'un abonnement de vingt euros est un détail ?* ما الأداة المستعملة هنا؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هل ينتظر الكاتب جوابًا؟",
+        "جوابها المفهوم: «لا أحد»."
+      ],
+      "solution": "**سؤال بلاغي** (*question rhétorique*): الكاتب لا ينتظر جوابًا، بل يوحي بأن الجواب «لا أحد»، أي أن العشرين يورو ليست أمرًا هيّنًا. ويقابله في البلاغة العربية الاستفهام الإنكاري.",
+      "options": [
+        {
+          "id": "a",
+          "label": "سؤال بلاغي",
+          "correct": true,
+          "feedback": "أحسنت! *une question rhétorique*، كالاستفهام الإنكاري."
+        },
+        {
+          "id": "b",
+          "label": "تكرار في أول الجمل",
+          "correct": false,
+          "feedback": "ليس بعد: التكرار (*anaphore*) يأتي بعدها: *cent euros… Cent euros*. هذه الجملة سؤال بلاغي."
+        },
+        {
+          "id": "c",
+          "label": "تلطيف",
+          "correct": false,
+          "feedback": "ليس بعد: التلطيف يخفّف حقيقة مزعجة. هنا الكاتب يشدّد، بسؤال لا ينتظر جوابًا."
+        }
+      ]
+    },
+    {
+      "id": "fa-ilam-wa-iqna-euphemisme",
+      "type": "choice",
+      "prompt": "أعلنت شركة عن *un plan de sauvegarde de l'emploi*. ماذا يعني هذا في الواقع؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الاسم يتحدث عن «حماية الوظائف». هل هذا كل شيء؟",
+        "إنها من أشهر عبارات التلطيف في الفرنسية الإدارية."
+      ],
+      "solution": "**خطة لتسريح عدد من العمّال.** هذا الاسم الرسمي في فرنسا لخطط التسريح الجماعي، وهي تتضمن تدابير لمساعدة المسرَّحين، لكنها تبقى خطة تسريح. وهو مثال واضح على التلطيف (*euphémisme*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "خطة لتسريح عدد من العمّال",
+          "correct": true,
+          "feedback": "أحسنت! تلطيف لخطة تسريح."
+        },
+        {
+          "id": "b",
+          "label": "خطة لتوظيف عمّال جدد",
+          "correct": false,
+          "feedback": "ليس بعد: الاسم يوحي بالحماية، لكنه في الواقع الاسم الرسمي لخطط التسريح."
+        },
+        {
+          "id": "c",
+          "label": "زيادة في الرواتب",
+          "correct": false,
+          "feedback": "ليس بعد: لا علاقة لها بالرواتب. إنها تلطيف لخطة تسريح."
+        }
+      ]
+    },
+    {
+      "id": "fa-ilam-wa-iqna-infox",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "ما الكلمة الفرنسية الواحدة التي نُحتت في فرنسا لتقابل *fake news*؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "نُحتت من *information* و*intoxication*.",
+        "تبدأ بـ*inf-* وتنتهي بـ*-ox*."
+      ],
+      "solution": "**infox** (*une infox*)، من *information* و*intoxication*. ويُقال أيضًا *une fausse information*، وفي كيبيك *une fausse nouvelle*.",
+      "answers": [
+        "infox",
+        "une infox",
+        "l'infox",
+        "les infox"
+      ],
+      "feedback": [
+        {
+          "match": "fake news",
+          "message": "تُسمع كثيرًا في الحديث، لكننا نبحث عن الكلمة الفرنسية المنحوتة: *infox*."
+        },
+        {
+          "match": "fausse information",
+          "message": "صحيحة في المعنى، لكنها كلمتان. الكلمة المنحوتة الواحدة: *infox*."
+        },
+        {
+          "match": "intox",
+          "message": "قريب جدًا: *intox* كلمة عامية قديمة بمعنى «التضليل». أما المقابل الرسمي لـ*fake news* فـ*infox*."
+        }
+      ]
+    },
+    {
+      "id": "fa-ilam-wa-iqna-a-t-on",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أكمل بعبارة النقل المقلوبة (بمعنى «علمنا»): **La mairie envisagerait de supprimer l'abonnement, ______ appris lundi de source municipale.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الفاعل *on*، والفعل المساعد *a*، والترتيب مقلوب لأنها عبارة معترضة.",
+        "بين *a* و*on* حرف يُزاد لأن الفعل ينتهي بحرف علة."
+      ],
+      "solution": "**a-t-on**: *…, a-t-on appris lundi de source municipale.* العبارة المعترضة تقلب الفعل والفاعل، ويُزاد *-t-* بين *a* و*on*. وهي صيغة صحفية ثابتة بمعنى «علمنا».",
+      "answers": [
+        "a-t-on",
+        "a-t-on appris"
+      ],
+      "feedback": [
+        {
+          "match": "on a",
+          "message": "قريب: في العبارة المعترضة ينقلب الترتيب: *a-t-on appris*."
+        },
+        {
+          "match": "a-on",
+          "message": "قريب جدًا: ينقصها *-t-* بين *a* و*on*: *a-t-on*."
+        },
+        {
+          "match": "a t on",
+          "message": "قريب جدًا: تُكتب بشَرطتين: *a-t-on*."
+        }
+      ]
+    },
+    {
+      "id": "fa-ilam-wa-iqna-ni-ni",
+      "type": "choice",
+      "prompt": "في الخبر: *l'adjointe à la culture n'a ni confirmé ni démenti cette information.* ماذا فعلت المسؤولة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*ni… ni…* نفي لأمرين معًا.",
+        "*confirmer* «أكّد»، و*démentir* «نفى»."
+      ],
+      "solution": "**لم تؤكّد الخبر ولم تنفه.** *ne… ni… ni…* تنفي الفعلين معًا. وقولها بعد ذلك *« Aucune décision n'a été prise »* لا يحسم شيئًا، ولهذا يبقى الخبر بالشرطي الصحفي.",
+      "options": [
+        {
+          "id": "a",
+          "label": "لم تؤكّد الخبر ولم تنفه",
+          "correct": true,
+          "feedback": "أحسنت! *ni… ni…* تنفي الأمرين."
+        },
+        {
+          "id": "b",
+          "label": "أكّدت الخبر",
+          "correct": false,
+          "feedback": "ليس بعد: *n'a ni confirmé* تعني أنها لم تؤكّد."
+        },
+        {
+          "id": "c",
+          "label": "نفت الخبر",
+          "correct": false,
+          "feedback": "ليس بعد: *ni démenti* تعني أنها لم تنفه أيضًا. لم تؤكّد ولم تنفِ."
+        }
+      ]
+    }
+  ]
+}
