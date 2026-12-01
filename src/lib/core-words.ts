@@ -1,10 +1,12 @@
 import "server-only";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { LOCALE_META, type Locale } from "@lumenary/core/i18n";
 import { acceptedForms, answerKey, meaningKey, type VocabEntry } from "../../scripts/vocab-answers.mjs";
 import { courses } from "@/lib/site";
 import type { LevelWord } from "@/lib/vocab-round";
+import { PACKS_ORIGIN, type Pack, type PackManifest } from "@/lib/word-packs";
 
 /**
  * Core words, on the server: each course's frequency-ranked vocabulary, A1 to C2, in sets of 100
@@ -156,4 +158,23 @@ export function coreSummary(coursePath: string): { words: number; coverage: numb
   if (!index || !shipped.length) return null;
   const last = shipped.at(-1)!;
   return { words: shipped.reduce((a, l) => a + l.count, 0), coverage: last.coverage, full: last.id === "c2" && shipped.length === index.levels.length, levels: shipped.map((l) => l.id) };
+}
+
+/** A set file's path on the site. */
+export const setPath = (course: string, level: string, n: number) => `/vocabulary/${course}/core/${setName(level, n)}.json`;
+
+/**
+ * The word packs (src/lib/word-packs.ts): one per shipped level of each course, listing its set files with
+ * their total size and the SHA-256 of their contents (each exactly as the set route serves it).
+ */
+export function packManifest(): PackManifest {
+  const packs: Pack[] = [];
+  for (const c of courses.getCourses())
+    for (const l of shippedLevels(c.path)) {
+      const files = l.sets.map((s) => setPath(c.path, l.id, s.n));
+      const bodies = l.sets.map((s) => JSON.stringify(coreSetFile(c.path, l.id, s.n)));
+      const all = bodies.join("");
+      packs.push({ id: `${c.path}/${l.id}`, course: c.path, level: l.id, files, bytes: Buffer.byteLength(all, "utf8"), hash: createHash("sha256").update(all, "utf8").digest("hex") });
+    }
+  return { version: 1, origin: PACKS_ORIGIN, packs };
 }

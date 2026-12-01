@@ -37,6 +37,9 @@ jobs:
         run: npm run build
       - name: Add the app shell (mobile/www)
         run: npm run mobile:web
+      # The core words are word packs, downloaded in the app (src/lib/word-packs.ts): never in the app itself.
+      - name: No core-word set files in the apps
+        run: test -z "$(find mobile/www/vocabulary -path '*/core/*' -print -quit)" && test -f mobile/www/vocabulary/packs.json
       - uses: actions/upload-artifact@v4
         with:
           name: mobile-www

@@ -6,6 +6,7 @@ import { checkText } from "@lumenary/core/exercises";
 import { useI18n } from "@lumenary/core/i18n/client";
 import { Say } from "@lumenary/core/lesson/client";
 import { loadVocab, recordWord } from "@/lib/vocab-progress";
+import { PACKS_MANIFEST, PackError, anonymousFetch, downloadPack, idbStore, inApp, packSize, packState, readPackFile, removePack, type Pack, type PackState, type PackStore } from "@/lib/word-packs";
 import { meaningKey, pickRound, readChoices, readKey, requeue, vocabKey, writeAnswers, type LevelWord, type Mode, type VocabLevelFile } from "@/lib/vocab-round";
 
 export interface VocabLevelInfo {
@@ -52,16 +53,29 @@ interface Scope {
   title: string;
 }
 
-/** Each level's words (or a set of core words), loaded once per visit, one file at a time. */
+/** The apps' downloaded word packs (src/lib/word-packs.ts), opened on first use. */
+let packStore: PackStore | null = null;
+const packs = () => (packStore ??= idbStore());
+
+/**
+ * Each level's words (or a set of core words), loaded once per visit, one file at a time. In the apps, a
+ * set of core words comes from its downloaded pack, not from the app (which no longer carries them).
+ */
 const loaded = new Map<string, Promise<VocabLevelFile>>();
 function loadLevel(course: string, level: string, file?: string): Promise<VocabLevelFile> {
   const url = file ?? `/vocabulary/${course}/${level}.json`;
   let p = loaded.get(url);
   if (!p) {
-    p = fetch(url).then((r) => {
-      if (!r.ok) throw new Error(String(r.status));
-      return r.json() as Promise<VocabLevelFile>;
-    });
+    p =
+      file && inApp()
+        ? readPackFile(file, packs()).then((text) => {
+            if (text === undefined) throw new Error("not downloaded");
+            return JSON.parse(text) as VocabLevelFile;
+          })
+        : fetch(url).then((r) => {
+            if (!r.ok) throw new Error(String(r.status));
+            return r.json() as Promise<VocabLevelFile>;
+          });
     p.catch(() => loaded.delete(url));
     loaded.set(url, p);
   }
@@ -99,9 +113,22 @@ export function VocabPractice({
   const [round, setRound] = useState<{ scope: Scope; mode: Mode; key: number } | null>(null);
   // the set chosen at each level of core words
   const [sets, setSets] = useState<Record<string, number>>({});
+  // in the apps: the word packs the app knows (its bundled /vocabulary/packs.json), by "<course>/<level>"
+  const [app, setApp] = useState(false);
+  const [packList, setPackList] = useState<Record<string, Pack>>({});
+  const [packStates, setPackStates] = useState<Record<string, PackState>>({});
   // Words missed during this visit come back sooner, in this round and the next.
   const missed = useRef(new Set<string>());
   const panel = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!inApp() || !core?.levels.length) return;
+    setApp(true);
+    fetch(PACKS_MANIFEST)
+      .then((r) => r.json() as Promise<{ packs: Pack[] }>)
+      .then((m) => setPackList(Object.fromEntries(m.packs.filter((p) => p.course === course).map((p) => [p.level, p]))))
+      .catch(() => {});
+  }, [course, core]);
 
   useEffect(() => {
     setReady(true);
@@ -221,7 +248,8 @@ export function VocabPractice({
                       {t("vocab.core.title")} · {l.title}
                     </h3>
                     <p className="mt-1 text-sm text-muted">{l.note}</p>
-                    {ready && (
+                    {ready && app && packList[l.id] && <PackControls pack={packList[l.id]!} onChange={(state) => setPackStates((prev) => ({ ...prev, [l.id]: state }))} />}
+                    {ready && (!app || packStates[l.id] === "ready") && (
                       <div className="mt-4">
                         <label className="block text-sm font-semibold text-ink-2" htmlFor={`core-${l.id}-set`}>
                           {t("vocab.core.set")}
@@ -236,13 +264,82 @@ export function VocabPractice({
                         {buttons({ level: l.id, file, focus: `core-${l.id}-title`, title: t("vocab.core.round", { level: l.short, n: String(set.n) }) }, set.count)}
                       </div>
                     )}
-                    {core.tables[l.id]}
+                    {!app && core.tables[l.id]}
                   </section>
                 </li>
               );
             })}
           </ol>
         </section>
+      )}
+    </div>
+  );
+}
+
+/**
+ * In the apps: one level's word pack, with its size, and Download, Downloaded ✓, Update and Remove. The
+ * level's practice appears once the pack is on the device.
+ */
+function PackControls({ pack, onChange }: { pack: Pack; onChange: (state: PackState) => void }) {
+  const { t, locale } = useI18n();
+  const [state, setState] = useState<PackState | null>(null);
+  const [busy, setBusy] = useState<{ done: number; total: number } | null>(null);
+  const [error, setError] = useState<"failed" | "changed" | null>(null);
+  const report = useRef(onChange);
+  report.current = onChange;
+  const show = useCallback((s: PackState) => {
+    setState(s);
+    report.current(s);
+  }, []);
+  useEffect(() => {
+    packState(pack, packs())
+      .then(show)
+      .catch(() => show("none"));
+  }, [pack, show]);
+  const size = packSize(pack.bytes, locale);
+  const download = async () => {
+    setError(null);
+    setBusy({ done: 0, total: pack.files.length });
+    try {
+      await downloadPack(pack, { fetchText: anonymousFetch, store: packs(), onProgress: (done, total) => setBusy({ done, total }) });
+      show("ready");
+    } catch (e) {
+      setError(e instanceof PackError && e.reason === "changed" ? "changed" : "failed");
+    } finally {
+      setBusy(null);
+    }
+  };
+  const remove = async () => {
+    await removePack(pack, packs()).catch(() => {});
+    show("none");
+  };
+  if (state === null) return null;
+  return (
+    <div className="mt-4 space-y-2" aria-live="polite">
+      {state !== "ready" && <p className="text-sm text-ink-2">{t(state === "outdated" ? "vocab.core.pack.outdated" : "vocab.core.pack.note")}</p>}
+      <div className="flex flex-wrap items-center gap-2">
+        {busy ? (
+          <p className="text-sm text-muted" role="status">
+            {t("vocab.core.pack.downloading", { done: String(busy.done), total: String(busy.total) })}
+          </p>
+        ) : state === "ready" ? (
+          <>
+            <span className="text-sm font-semibold text-good">{t("vocab.core.pack.downloaded")}</span>
+            <span className="text-sm text-muted">{size}</span>
+            <button type="button" className="btn btn-ghost btn-sm" onClick={remove}>
+              {t("vocab.core.pack.remove")}
+            </button>
+          </>
+        ) : (
+          <button type="button" className="btn btn-primary btn-sm" onClick={download}>
+            {t(state === "outdated" ? "vocab.core.pack.update" : "vocab.core.pack.download", { size })}
+          </button>
+        )}
+      </div>
+      {error && (
+        <p className="text-sm text-warn" role="alert">
+          {t(`vocab.core.pack.${error}`)}
+        </p>
       )}
     </div>
   );
