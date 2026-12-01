@@ -691,8 +691,8 @@ def rank_language(lang: str):
             unique[next(iter(h | o))] += f
     # Each lemma's evidence: the forms that are only its own, and its headword (a word is mostly itself:
     # "como" is mostly the conjunction, not a form of comer). Shared forms are split in proportion to it.
-    # A token that is also one of the language's proper nouns (mateo, rosa) is shared with the name, which
-    # is counted as known.
+    # A token that is also one of the language's proper nouns, and no common word's headword, is shared with the
+    # name, which is counted as known.
     evidence = dict(unique)
     for tok, f, h, o in items:
         for d in h:
@@ -701,8 +701,12 @@ def rank_language(lang: str):
     for tok, f, h, o in items:
         ws = {d: evidence.get(d, 0.0) for d in h | o}
         if tok in own_names:
-            ws = {d: w for d, w in ws.items() if not all(set(t) & MINOR_TAGS for r in lem[d]["recs"] for _, t in r["s"])}
-            ws["\0name"] = f
+            # a common word that is also a name (to, will, rosa) keeps its token; the name takes it only from
+            # inflected forms and from words known only in archaic or literary senses (中国 the royal court)
+            live = {d: w for d, w in ws.items() if not all(set(t) & MINOR_TAGS for r in lem[d]["recs"] for _, t in r["s"])}
+            if not (h & live.keys()):
+                ws = live
+                ws["\0name"] = f
         s = sum(ws.values())
         for d, w in ws.items():
             if d == "\0name":
