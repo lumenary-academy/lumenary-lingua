@@ -1,0 +1,272 @@
+{
+  "lesson": "classical-poetry",
+  "exercises": [
+    {
+      "id": "ae-poetry-halves",
+      "type": "choice",
+      "prompt": "What are the two halves of a classical Arabic line called, in order?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Each half is a شطر; the two halves have names taken from the body.",
+        "The first is the \"chest\", the second the \"rump\"."
+      ],
+      "options": [
+        { "id": "a", "label": "صدر then عجز", "correct": true, "feedback": "Yes: the صدر (chest) comes first and the عجز (rump) second." },
+        { "id": "b", "label": "عجز then صدر", "correct": false, "feedback": "Not yet: the order is the other way round. The \"chest\" comes first." },
+        { "id": "c", "label": "قافية then رويّ", "correct": false, "feedback": "Not yet: those are the rhyme and the rhyme letter, not the halves of a line." },
+        { "id": "d", "label": "بيت then ديوان", "correct": false, "feedback": "Not yet: a بيت is the whole line, and a ديوان a poet's collected poems." }
+      ],
+      "solution": "**صدر** then **عجز**: the first half-line and the second. Each half is a شطر, and the whole line a بيت."
+    },
+    {
+      "id": "ae-poetry-monorhyme",
+      "type": "choice",
+      "prompt": "A classical poem is \"monorhymed\". What does that mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Think of the رويّ, the rhyme letter.",
+        "It does not change from the first line to the last."
+      ],
+      "options": [
+        { "id": "a", "label": "Each pair of lines rhymes together", "correct": false, "feedback": "Not yet: that is the rhyming couplet of much English verse. An Arabic ode keeps one rhyme throughout." },
+        { "id": "b", "label": "Every line ends on the same rhyme letter, from first to last", "correct": true, "feedback": "Yes: one rhyme for the whole poem, however long." },
+        { "id": "c", "label": "The two halves of each line rhyme with each other", "correct": false, "feedback": "Not yet: that happens in a poem's first line, but the rule is about the ends of all the lines." },
+        { "id": "d", "label": "The poem has no rhyme, only metre", "correct": false, "feedback": "Not yet: classical Arabic poetry always rhymes." }
+      ],
+      "solution": "**Every line ends on the same rhyme letter**, the رويّ, usually with the same vowel after it. Poems are often named after it: a poem rhyming in ل is a لامية, in م a ميمية."
+    },
+    {
+      "id": "ae-poetry-khalil",
+      "type": "choice",
+      "prompt": "Who first described the metres of Arabic poetry and gave the science of metre (علم العروض) its name?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "He was a grammarian of Basra in the eighth century.",
+        "He also wrote the first Arabic dictionary, arranged by sound."
+      ],
+      "options": [
+        { "id": "a", "label": "Al-Mutanabbi", "correct": false, "feedback": "Not yet: al-Mutanabbi was a poet of the tenth century, who wrote in the metres long after they were described." },
+        { "id": "b", "label": "Al-Khalil ibn Ahmad", "correct": true, "feedback": "Yes: al-Khalil described fifteen metres; a sixteenth was added after him." },
+        { "id": "c", "label": "Imruʾ al-Qays", "correct": false, "feedback": "Not yet: Imruʾ al-Qays composed in the metres two centuries before anyone described them." },
+        { "id": "d", "label": "Ibn Khaldun", "correct": false, "feedback": "Not yet: Ibn Khaldun was a historian of the fourteenth century." }
+      ],
+      "solution": "**Al-Khalil ibn Ahmad**, of Basra, in the eighth century. He named the feet with words built on ف ع ل, such as فَعُولُنْ and مَفَاعِيلُنْ, the pattern of the metre called الطويل."
+    },
+    {
+      "id": "ae-poetry-qifa",
+      "type": "choice",
+      "prompt": "Imruʾ al-Qays's ode opens with قِفَا. What form is it?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The verb is وَقَفَ, to stop; its singular imperative is قِفْ.",
+        "The ending -ā on a verb addressed to people means \"you two\"."
+      ],
+      "options": [
+        { "id": "a", "label": "A past tense: \"they stopped\"", "correct": false, "feedback": "Not yet: \"they stopped\" is وَقَفُوا. قِفَا has no prefix and starts like the imperative قِفْ." },
+        { "id": "b", "label": "A dual imperative: \"stop, you two\"", "correct": true, "feedback": "Yes: the singular is قِفْ; the dual adds -ā." },
+        { "id": "c", "label": "A noun: \"a stop, a halt\"", "correct": false, "feedback": "Not yet: \"a halt\" would be وُقُوف or مَوْقِف. قِفَا is a command." },
+        { "id": "d", "label": "A feminine imperative: \"stop!\" to a woman", "correct": false, "feedback": "Not yet: to a woman it would be قِفِي, with -ī." }
+      ],
+      "solution": "**A dual imperative**, \"stop, you two\". وَقَفَ is assimilated: its و disappears in the present (يَقِفُ) and the imperative (قِفْ). Commentators debated whether the poet speaks to two companions or follows an old habit of addressing one companion in the dual."
+    },
+    {
+      "id": "ae-poetry-nabki",
+      "type": "choice",
+      "prompt": "In قِفَا نَبْكِ, why is it نَبْكِ and not نَبْكِي?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Which mood shortens a final long vowel in a defective verb?",
+        "A verb that follows an imperative and gives its result takes that mood."
+      ],
+      "options": [
+        { "id": "a", "label": "It is in the jussive, as the result of the imperative", "correct": true, "feedback": "Yes: \"stop, and (so) let us weep\". The jussive cuts the final -ī to -i." },
+        { "id": "b", "label": "The metre forced the poet to drop a letter", "correct": false, "feedback": "Not yet: it is regular grammar, not poetic licence. The jussive of نَبْكِي is نَبْكِ." },
+        { "id": "c", "label": "It is a past tense", "correct": false, "feedback": "Not yet: the prefix نَـ shows a present (imperfect) form: \"we weep\"." },
+        { "id": "d", "label": "It is the subjunctive after an unwritten أَنْ", "correct": false, "feedback": "Not yet: the subjunctive of نَبْكِي is نَبْكِيَ, which keeps its ي. Only the jussive drops it." }
+      ],
+      "solution": "**The jussive.** After an imperative, a verb that gives the result goes into the jussive (in Arabic grammar, جواب الطلب). نَبْكِي is defective, so its jussive shortens the final long vowel: نَبْكِ, \"let us weep\"."
+    },
+    {
+      "id": "ae-poetry-tarifuni",
+      "type": "choice",
+      "prompt": "In al-Mutanabbi's line الخيل والليل والبيداء تعرفني, why is the verb تعرفني feminine singular?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Are horses, night and desert people?",
+        "Remember the agreement rule for plurals and groups of things that are not human."
+      ],
+      "options": [
+        { "id": "a", "label": "Because it agrees with the last noun only", "correct": false, "feedback": "Not yet: البيداء is indeed feminine, but the real reason is the general rule for groups of things that are not people." },
+        { "id": "b", "label": "Because a group of things that are not people takes feminine singular agreement", "correct": true, "feedback": "Yes: the same rule that gives الكتب جديدة." },
+        { "id": "c", "label": "Because the poet is a woman", "correct": false, "feedback": "Not yet: the ending -nī (me) does not show gender. The subjects are the horses, the night and the desert." },
+        { "id": "d", "label": "It is a mistake made for the metre", "correct": false, "feedback": "Not yet: it is perfectly regular Arabic." }
+      ],
+      "solution": "**Non-human plurals and groups take feminine singular agreement**, as in الكتب جديدة. One verb, تَعْرِفُنِي (they know me), serves all the nouns of the line, and in the second half it is simply understood."
+    },
+    {
+      "id": "ae-poetry-winds",
+      "type": "choice",
+      "prompt": "When do people quote تجري الرياح بما لا تشتهي السفن?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Translate it: the winds blow in a way the ships do not desire.",
+        "Ships want a favourable wind. What happens when it blows the other way?"
+      ],
+      "options": [
+        { "id": "a", "label": "When plans go wrong through no fault of one's own", "correct": true, "feedback": "Yes: things do not always go as we wish." },
+        { "id": "b", "label": "When the weather is good for travel", "correct": false, "feedback": "Not yet: the winds here blow the way the ships do not want." },
+        { "id": "c", "label": "When someone boasts of their courage", "correct": false, "feedback": "Not yet: that is the other line, الخيل والليل والبيداء تعرفني." },
+        { "id": "d", "label": "When someone arrives at the ruins of a campsite", "correct": false, "feedback": "Not yet: that is the theme of the opening of Imruʾ al-Qays's ode." }
+      ],
+      "solution": "**When plans go wrong.** \"Not everything a man wishes for does he attain: the winds blow in ways the ships do not desire.\" The second half of al-Mutanabbi's line has become one of the commonest sayings in Arabic."
+    },
+    {
+      "id": "ae-poetry-two-ma",
+      "type": "choice",
+      "prompt": "In ما كل ما يتمنى المرء يدركه, what do the two ما mean, in order?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Translate: \"___ every ___ a man wishes for does he attain.\"",
+        "One ما denies, the other means \"that which\"."
+      ],
+      "options": [
+        { "id": "a", "label": "\"what?\" then \"not\"", "correct": false, "feedback": "Not yet: the line is not a question. The first ما denies the whole sentence." },
+        { "id": "b", "label": "\"not\" then \"what, that which\"", "correct": true, "feedback": "Yes: \"Not all that a man wishes for does he attain.\"" },
+        { "id": "c", "label": "\"what, that which\" then \"not\"", "correct": false, "feedback": "Not yet: the order is the other way round. كل ما is \"all that\"." },
+        { "id": "d", "label": "Both mean \"not\"", "correct": false, "feedback": "Not yet: two negatives would cancel out. The second ما follows كل: \"all that\"." }
+      ],
+      "solution": "**\"Not\", then \"that which\".** مَا كُلُّ مَا يَتَمَنَّى الْمَرْءُ يُدْرِكُهُ: \"not all that a man wishes for does he attain\". The pronoun ـه in يدركه points back to the second ما."
+    },
+    {
+      "id": "ae-poetry-recite",
+      "type": "choice",
+      "prompt": "A line ends with الْقَلَمُ. How is the last word said when the line is recited?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Poetry keeps its endings even at a pause.",
+        "The last short vowel is not dropped but drawn out."
+      ],
+      "options": [
+        { "id": "a", "label": "As الْقَلَمْ, with the ending dropped as in prose", "correct": false, "feedback": "Not yet: that is the pause of prose. Poetry keeps the ending." },
+        { "id": "b", "label": "As if written الْقَلَمُو, with the last vowel drawn out", "correct": true, "feedback": "Yes: the final vowel is lengthened, which is called الإشباع." },
+        { "id": "c", "label": "As الْقَلَمٌ, with tanwin", "correct": false, "feedback": "Not yet: the word has the article, so it never takes tanwin, and a line never ends in tanwin anyway." }
+      ],
+      "solution": "**As if written الْقَلَمُو.** At the end of a line the final short vowel is drawn out into a long one (الإشباع), and tanwin is dropped. Inside the line, every ending is pronounced."
+    },
+    {
+      "id": "ae-poetry-paper-pen",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate into English: القرطاس والقلم",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "القرطاس comes from the Greek word that gave English *chart*.",
+        "Al-Mutanabbi pairs it with the tool you write with."
+      ],
+      "answers": [
+        "the paper and the pen",
+        "paper and pen",
+        "the paper and pen",
+        "the papyrus and the pen",
+        "papyrus and pen",
+        "the parchment and the pen",
+        "parchment and pen",
+        "the sheet and the pen",
+        "the page and the pen"
+      ],
+      "feedback": [
+        { "match": "the pen and the paper", "message": "Almost: keep the order of the Arabic, القرطاس first: \"the paper and the pen\"." },
+        { "match": "pen and paper", "message": "Almost: keep the order of the Arabic, القرطاس first: \"paper and pen\"." }
+      ],
+      "solution": "**The paper and the pen.** القِرْطَاس is paper or papyrus, an old loanword from Greek *chartēs*; القَلَم is the pen (originally a reed pen). Al-Mutanabbi names them last, after the sword and the spear: he is a man of letters as well as of action."
+    },
+    {
+      "id": "ae-poetry-line-word",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "What is the Arabic word for **a line of poetry** (singular)? Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is the everyday word for a house or a tent.",
+        "Its plural, in this sense, is أبيات."
+      ],
+      "answers": [
+        "بَيْت",
+        "بيت",
+        "بَيْتٌ",
+        "الْبَيْت",
+        "البيت"
+      ],
+      "feedback": [
+        { "match": "أَبْيَات", "message": "Almost: that is the plural, lines. The singular is the word for house: بيت." },
+        { "match": "أبيات", "message": "Almost: that is the plural, lines. The singular is the word for house: بيت." },
+        { "match": "شَطْر", "message": "Almost: a شطر is half a line. The whole line is a بيت." },
+        { "match": "شطر", "message": "Almost: a شطر is half a line. The whole line is a بيت." },
+        { "match": "قَصِيدَة", "message": "Almost: a قصيدة is a whole poem. One line is a بيت." },
+        { "match": "قصيدة", "message": "Almost: a قصيدة is a whole poem. One line is a بيت." }
+      ],
+      "solution": "**بيت**, the word for a house or tent. As a line of poetry its plural is أبيات; as a house, بيوت."
+    },
+    {
+      "id": "ae-poetry-poets",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "شاعر is \"a poet\". What is its plural, \"poets\"? Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is a broken plural on the pattern فُعَلَاء, like أصدقاء (friends).",
+        "The root is ش ع ر."
+      ],
+      "answers": [
+        "شُعَرَاء",
+        "شعراء",
+        "الشُّعَرَاء",
+        "الشعراء"
+      ],
+      "feedback": [
+        { "match": "شَاعِرُون", "message": "Almost: a sound plural looks logical, but شاعر has a broken plural on the pattern فعلاء: شعراء." },
+        { "match": "شاعرون", "message": "Almost: a sound plural looks logical, but شاعر has a broken plural on the pattern فعلاء: شعراء." },
+        { "match": "شَاعِرِين", "message": "Almost: a sound plural looks logical, but شاعر has a broken plural on the pattern فعلاء: شعراء." },
+        { "match": "شاعرين", "message": "Almost: a sound plural looks logical, but شاعر has a broken plural on the pattern فعلاء: شعراء." },
+        { "match": "أَشْعَار", "message": "Almost: أشعار is the plural of شعر, poems or poetry. The poets themselves are شعراء." },
+        { "match": "أشعار", "message": "Almost: أشعار is the plural of شعر, poems or poetry. The poets themselves are شعراء." }
+      ],
+      "solution": "**شعراء**, on the pattern فُعَلَاء, like أصدقاء and وزراء. Do not confuse it with أشعار, poems."
+    },
+    {
+      "id": "ae-poetry-complete",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Complete al-Mutanabbi's half-line: **ما كل ما يتمنى المرء …** (\"Not all that a man wishes for … he attains it\"). Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The verb is أَدْرَكَ, \"to reach, to attain\", Form IV.",
+        "Present, third person masculine singular, with the pronoun \"it\" attached."
+      ],
+      "answers": [
+        "يُدْرِكُهُ",
+        "يدركه"
+      ],
+      "feedback": [
+        { "match": "يُدْرِكُ", "message": "Almost: add the pronoun that points back to \"all that\": يدركه, \"attains it\"." },
+        { "match": "يدرك", "message": "Almost: add the pronoun that points back to \"all that\": يدركه, \"attains it\"." },
+        { "match": "أَدْرَكَهُ", "message": "Almost: the line uses the present, not the past: يدركه." },
+        { "match": "أدركه", "message": "Almost: the line uses the present, not the past: يدركه." }
+      ],
+      "solution": "**يدركه**, \"he attains it\": the present of the Form IV verb أَدْرَكَ, with the prefix vowel u (يُدْرِكُ) and the pronoun ـه. The full line: مَا كُلُّ مَا يَتَمَنَّى الْمَرْءُ يُدْرِكُهُ … تَجْرِي الرِّيَاحُ بِمَا لَا تَشْتَهِي السُّفُنُ."
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "lesson": "emphasis-and-word-order",
+  "exercises": [
+    {
+      "id": "ae-emphasis-focus",
+      "type": "choice",
+      "prompt": "What does putting the object first do in الكتابَ قرأتُ، لا المجلةَ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The neutral order would be قرأتُ الكتابَ.",
+        "The sentence goes on: \"not the magazine\"."
+      ],
+      "options": [
+        { "id": "a", "label": "It focuses on the book, in contrast: \"It was the book I read, not the magazine\"", "correct": true, "feedback": "Yes: a fronted object in the accusative is a focus, often a contrast." },
+        { "id": "b", "label": "It makes the sentence a question", "correct": false, "feedback": "Not yet: word order does not make a question in Arabic. Fronting gives emphasis." },
+        { "id": "c", "label": "It makes the book the subject: \"The book read me\"", "correct": false, "feedback": "Not yet: the accusative ending keeps الكتابَ the object wherever it stands." },
+        { "id": "d", "label": "Nothing: it is a mistake", "correct": false, "feedback": "Not yet: it is good Arabic. The case ending shows the role; the position shows the emphasis." }
+      ],
+      "solution": "**It focuses on the book.** The case ending keeps الكتابَ the object, so the word is free to move, and moving it to the front puts it in focus, often in contrast: \"it was the book I read, not the magazine\"."
+    },
+    {
+      "id": "ae-emphasis-topic",
+      "type": "choice",
+      "prompt": "How does الكتابُ قرأتُه differ from الكتابَ قرأتُ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the ending of الكتاب and at the end of the verb.",
+        "A pronoun that points back to the fronted noun is the sign of a topic."
+      ],
+      "options": [
+        { "id": "a", "label": "The first makes the book the topic (\"as for the book, I read it\"); the second focuses on it", "correct": true, "feedback": "Yes: nominative plus a pronoun is a topic; accusative without a pronoun is a focus." },
+        { "id": "b", "label": "The first is past, the second present", "correct": false, "feedback": "Not yet: both verbs are past (قرأتُ). The difference is in how the book is presented." },
+        { "id": "c", "label": "There is no difference", "correct": false, "feedback": "Not yet: the case of الكتاب and the pronoun ـه make a difference of emphasis." }
+      ],
+      "solution": "**Topic versus focus.** الكتابُ قرأتُه: the book is nominative and picked up by the pronoun ـه, so it is the topic, \"as for the book, I read it\". الكتابَ قرأتُ: accusative, no pronoun, a focus, \"it was the book I read\"."
+    },
+    {
+      "id": "ae-emphasis-only",
+      "type": "choice",
+      "prompt": "What does ما نجح إلا المجتهدون mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Literally: \"not passed except the hard-working\".",
+        "ما … إلا is how Arabic often says \"only\"."
+      ],
+      "options": [
+        { "id": "a", "label": "Only the hard-working passed", "correct": true, "feedback": "Yes: restriction, ما … إلا." },
+        { "id": "b", "label": "The hard-working did not pass", "correct": false, "feedback": "Not yet: إلا makes an exception to the negation: none passed except the hard-working." },
+        { "id": "c", "label": "Everyone passed except the hard-working", "correct": false, "feedback": "Not yet: the sentence starts with a negation, ما: \"none passed, except…\"." }
+      ],
+      "solution": "**Only the hard-working passed.** ما … إلا denies everything and then excepts one: \"none passed except the hard-working\". المجتهدون is nominative because it is the subject of نجح, as if إلا were not there."
+    },
+    {
+      "id": "ae-emphasis-illa-acc",
+      "type": "choice",
+      "prompt": "Choose the right form: حضر الطلاب إلا ___ واحدًا (The students came, except one student)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The sentence is affirmative and complete before إلا.",
+        "In that case the excepted word is accusative."
+      ],
+      "options": [
+        { "id": "a", "label": "طالبٌ", "correct": false, "feedback": "Not yet: in a complete affirmative sentence, the word after إلا is accusative." },
+        { "id": "b", "label": "طالبًا", "correct": true, "feedback": "Yes: accusative, as the adjective واحدًا shows too." },
+        { "id": "c", "label": "طالبٍ", "correct": false, "feedback": "Not yet: the genitive follows غير and سوى, not إلا." }
+      ],
+      "solution": "**طالبًا.** In a complete affirmative sentence, the excepted word after إلا is accusative: حضر الطلابُ إلا طالبًا واحدًا. With غير or سوى it would be genitive: غيرَ طالبٍ واحدٍ."
+    },
+    {
+      "id": "ae-emphasis-illa-nom",
+      "type": "choice",
+      "prompt": "Choose the right form: **ما حضر إلا ___** (Only one student came)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Here the sentence is negated, and nothing before إلا is the subject of حضر.",
+        "In a restriction, the word after إلا takes the case of its role in the sentence."
+      ],
+      "options": [
+        { "id": "a", "label": "طالبٌ", "correct": true, "feedback": "Yes: it is the subject of حضر, so nominative." },
+        { "id": "b", "label": "طالبًا", "correct": false, "feedback": "Not yet: the accusative is for a complete affirmative sentence. Here the word is the subject of حضر." },
+        { "id": "c", "label": "طالبٍ", "correct": false, "feedback": "Not yet: nothing here calls for the genitive." }
+      ],
+      "solution": "**طالبٌ.** In a restriction (ما … إلا), the word after إلا takes the case its role needs, as if إلا were not there: here the subject, nominative. Compare حضر الطلاب إلا طالبًا, a complete affirmative sentence, where it is accusative."
+    },
+    {
+      "id": "ae-emphasis-shukran",
+      "type": "choice",
+      "prompt": "شكرًا جزيلًا is accusative. Why?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Which verb comes from the same root as شكر?",
+        "It is left unsaid: (I thank you) a plentiful thanks."
+      ],
+      "options": [
+        { "id": "a", "label": "It is the absolute object of an unsaid verb, أشكرك", "correct": true, "feedback": "Yes: (أشكرك) شكرًا جزيلًا, \"I thank you a plentiful thanks\"." },
+        { "id": "b", "label": "It is the object of the verb جزل", "correct": false, "feedback": "Not yet: جزيلًا is an adjective, \"plentiful\", agreeing with شكرًا." },
+        { "id": "c", "label": "Everything is accusative at the end of a sentence", "correct": false, "feedback": "Not yet: at the end of a sentence endings are simply dropped in pause. The accusative here has a grammatical reason." },
+        { "id": "d", "label": "It is an accusative of specification", "correct": false, "feedback": "Not yet: a تمييز answers \"in what respect?\". Here a masdar repeats its verb: an absolute object." }
+      ],
+      "solution": "**An absolute object.** The full sentence would be أشكرك شكرًا جزيلًا, \"I thank you a plentiful thanks\": the verb's own masdar, in the accusative, with an adjective. Everyday Arabic keeps only the accusative."
+    },
+    {
+      "id": "ae-emphasis-tamyiz",
+      "type": "choice",
+      "prompt": "What does ثقةً do in ازداد الفريق ثقةً بعد الفوز?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The team increased … in what respect?",
+        "An accusative that answers \"in what respect?\" is a تمييز."
+      ],
+      "options": [
+        { "id": "a", "label": "It says in what respect the team grew: \"grew in confidence\"", "correct": true, "feedback": "Yes: an accusative of specification (تمييز)." },
+        { "id": "b", "label": "It is the object: \"the team increased confidence\"", "correct": false, "feedback": "Not yet: ازداد, Form VIII, is intransitive here: the team itself grew, in confidence." },
+        { "id": "c", "label": "It says when: \"the team grew at the moment of confidence\"", "correct": false, "feedback": "Not yet: the time is بعد الفوز. ثقةً says in what respect." }
+      ],
+      "solution": "**It specifies.** ثقةً is a تمييز: the team grew, in confidence. The same accusative follows comparatives (أكثر منا خبرةً, more experienced than us) and the numbers 11 to 99 (عشرون طالبًا)."
+    },
+    {
+      "id": "ae-emphasis-indefinite",
+      "type": "choice",
+      "prompt": "Why does the predicate come first in في الدار رجل (There is a man in the house)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Is رجل definite or indefinite?",
+        "Arabic avoids starting this kind of sentence with an indefinite noun."
+      ],
+      "options": [
+        { "id": "a", "label": "For emphasis: \"in the house, of all places\"", "correct": false, "feedback": "Not yet: here the order is not a choice but a rule, so it adds no special emphasis." },
+        { "id": "b", "label": "Because the subject is indefinite, the place phrase must come first", "correct": true, "feedback": "Yes: as in عندي سؤال (I have a question)." },
+        { "id": "c", "label": "Because في always starts a sentence", "correct": false, "feedback": "Not yet: الرجل في الدار (the man is in the house) is perfectly normal. The indefinite subject is what forces the order." }
+      ],
+      "solution": "**The indefinite subject.** With an indefinite subject and a predicate of place or possession, the predicate comes first: في الدار رجل، عندي سؤال، لكل مشكلة حل. With a definite subject the normal order returns: الرجل في الدار."
+    },
+    {
+      "id": "ae-emphasis-never",
+      "type": "choice",
+      "prompt": "Which is the careful way to say \"I have never seen him\"?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The sentence is about the past.",
+        "One \"never\" belongs with a negated past, the other with the present and future."
+      ],
+      "options": [
+        { "id": "a", "label": "ما رأيته قطّ", "correct": true, "feedback": "Yes: قطّ with a negated past." },
+        { "id": "b", "label": "لن أراه قطّ", "correct": false, "feedback": "Not yet: لن is future, \"I will never see him\", and future never takes أبدًا: لن أراه أبدًا." },
+        { "id": "c", "label": "رأيته أبدًا", "correct": false, "feedback": "Not yet: there is no negation here, and careful writers keep أبدًا for the present and future." }
+      ],
+      "solution": "**ما رأيته قطّ.** قطّ follows a negated past; أبدًا goes with the present and the future: لن أنساه أبدًا (I will never forget him). Many writers use أبدًا for the past too, but the distinction is worth keeping."
+    },
+    {
+      "id": "ae-emphasis-himself",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Write **the manager himself** (manager: المدير). Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Use نفس after the noun.",
+        "It needs a pronoun that agrees with the manager: \"his self\"."
+      ],
+      "answers": [
+        "الْمُدِيرُ نَفْسُهُ",
+        "المدير نفسه",
+        "الْمُدِيرُ عَيْنُهُ",
+        "المدير عينه"
+      ],
+      "feedback": [
+        { "match": "نَفْسُ الْمُدِيرِ", "message": "Almost: before the noun, نفس means \"the same\" (the same manager). For \"himself\", put it after: المدير نفسه." },
+        { "match": "نفس المدير", "message": "Almost: before the noun, نفس means \"the same\" (the same manager). For \"himself\", put it after: المدير نفسه." },
+        { "match": "الْمُدِيرُ نَفْس", "message": "Almost: نفس needs a pronoun that agrees with the manager: المدير نفسه." },
+        { "match": "المدير نفس", "message": "Almost: نفس needs a pronoun that agrees with the manager: المدير نفسه." }
+      ],
+      "solution": "**المدير نفسه** (or المدير عينه). After the noun, with a pronoun, نفس means \"himself\" and agrees in case: جاء المدير نفسُه. Before the noun, نفس المدير means \"the same manager\"."
+    },
+    {
+      "id": "ae-emphasis-ghayr",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Using غير, write **except one student** (one student: طالب واحد), as in \"they all came except one student\". Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "غير is a noun: what follows it is the second term of an idafa.",
+        "So طالب واحد goes into the genitive."
+      ],
+      "answers": [
+        "غَيْرَ طَالِبٍ وَاحِدٍ",
+        "غير طالب واحد",
+        "سِوَى طَالِبٍ وَاحِدٍ",
+        "سوى طالب واحد"
+      ],
+      "feedback": [
+        { "match": "غَيْرَ طَالِبًا وَاحِدًا", "message": "Almost: after غير the noun is genitive, the second term of an idafa: غيرَ طالبٍ واحدٍ." },
+        { "match": "غير طالبا واحدا", "message": "Almost: after غير the noun is genitive, the second term of an idafa: غيرَ طالبٍ واحدٍ." },
+        { "match": "غَيْرَ الطَّالِبِ الْوَاحِدِ", "message": "Almost: keep it indefinite, \"one student\": غير طالب واحد." },
+        { "match": "غير الطالب الواحد", "message": "Almost: keep it indefinite, \"one student\": غير طالب واحد." },
+        { "match": "إِلَّا طَالِبًا وَاحِدًا", "message": "That is correct Arabic, but the task asks you to use غير: غير طالب واحد." },
+        { "match": "إلا طالبا واحدا", "message": "That is correct Arabic, but the task asks you to use غير: غير طالب واحد." },
+        { "match": "سوي طالب واحد", "message": "Almost: at the end of this word the letter is ى (alif maqsura, no dots), said *ā*. ي with two dots below is *yāʾ*." }
+      ],
+      "solution": "**غيرَ طالبٍ واحدٍ.** غير is a noun, so the excepted word follows it in the genitive; غير itself takes the accusative that إلا would have given: حضروا غيرَ طالبٍ واحدٍ. سوى works the same way."
+    },
+    {
+      "id": "ae-emphasis-thanks",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate into natural English: شكرًا جزيلًا",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "جزيل means \"plentiful, abundant\".",
+        "It is the everyday formal \"thank you\" with extra warmth."
+      ],
+      "answers": [
+        "thank you very much",
+        "thanks very much",
+        "many thanks",
+        "thank you so much",
+        "thanks a lot",
+        "thank you very much indeed",
+        "thanks so much",
+        "much obliged"
+      ],
+      "solution": "**Thank you very much** (or many thanks). Literally \"(I thank you) a plentiful thanks\": an absolute object whose verb, أشكرك, is left unsaid."
+    }
+  ]
+}
