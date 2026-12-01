@@ -1,0 +1,259 @@
+{
+  "lesson": "inna-and-kana",
+  "exercises": [
+    {
+      "id": "ae-inna-kana-predicate",
+      "type": "choice",
+      "prompt": "Which word completes **كَانَ الْجَوُّ ___** (the weather was beautiful)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "كَانَ leaves the subject alone and changes the predicate.",
+        "The predicate of كَانَ is accusative."
+      ],
+      "options": [
+        { "id": "a", "label": "جَمِيلٌ", "correct": false, "feedback": "Not yet: without كَانَ the predicate would be nominative, الْجَوُّ جَمِيلٌ. كَانَ makes it accusative." },
+        { "id": "b", "label": "جَمِيلًا", "correct": true, "feedback": "Yes: the predicate of كَانَ is accusative, with the tanwin ًا." },
+        { "id": "c", "label": "جَمِيلٍ", "correct": false, "feedback": "Not yet: the kasra tanwin is genitive, for a noun after a preposition. كَانَ takes an accusative predicate." }
+      ],
+      "solution": "**كَانَ الْجَوُّ جَمِيلًا.** كَانَ keeps its subject (الْجَوُّ) nominative and makes its predicate accusative: جَمِيلًا, written with an alif even without the marks."
+    },
+    {
+      "id": "ae-inna-inna-subject",
+      "type": "choice",
+      "prompt": "Which word completes **إِنَّ ___ جَمِيلٌ** (the weather is indeed beautiful)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "إِنَّ is the mirror image of كَانَ.",
+        "إِنَّ changes the subject, not the predicate."
+      ],
+      "options": [
+        { "id": "a", "label": "الْجَوُّ", "correct": false, "feedback": "Not yet: that is the nominative. After إِنَّ the subject is accusative." },
+        { "id": "b", "label": "الْجَوَّ", "correct": true, "feedback": "Yes: إِنَّ makes its subject accusative; the predicate جَمِيلٌ stays nominative." },
+        { "id": "c", "label": "الْجَوِّ", "correct": false, "feedback": "Not yet: that is the genitive. After إِنَّ the subject is accusative, with a fatha." }
+      ],
+      "solution": "**إِنَّ الْجَوَّ جَمِيلٌ.** إِنَّ and its sisters make the subject accusative and leave the predicate nominative: the opposite of كَانَ."
+    },
+    {
+      "id": "ae-inna-after-said",
+      "type": "choice",
+      "prompt": "Which word completes **قَالَ الْمُدِيرُ ___ الْمَكْتَبَ مُغْلَقٌ** (the director said that the office is closed)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the verb: it is \"said\".",
+        "After قَالَ, Arabic uses the form of \"that\" with a kasra."
+      ],
+      "options": [
+        { "id": "a", "label": "إِنَّ", "correct": true, "feedback": "Yes: after قَالَ, \"that\" is إِنَّ." },
+        { "id": "b", "label": "أَنَّ", "correct": false, "feedback": "Not yet: أَنَّ follows verbs such as \"know\", \"think\" and \"hear\". After قَالَ it is إِنَّ." },
+        { "id": "c", "label": "لِأَنَّ", "correct": false, "feedback": "Not yet: لِأَنَّ means \"because\", which doesn't fit here." }
+      ],
+      "solution": "**قَالَ الْمُدِيرُ إِنَّ الْمَكْتَبَ مُغْلَقٌ.** After قَالَ (to say), \"that\" is إِنَّ; after verbs of knowing, thinking and hearing it is أَنَّ. Both make the subject accusative: الْمَكْتَبَ."
+    },
+    {
+      "id": "ae-inna-after-know",
+      "type": "choice",
+      "prompt": "Which word completes **أَعْرِفُ ___ الْمَكْتَبَ مُغْلَقٌ** (I know that the office is closed)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The verb is \"know\", not \"say\".",
+        "After verbs of knowing, \"that\" begins with a hamza on top of the alif."
+      ],
+      "options": [
+        { "id": "a", "label": "إِنَّ", "correct": false, "feedback": "Not yet: إِنَّ follows قَالَ. After أَعْرِفُ it is أَنَّ." },
+        { "id": "b", "label": "أَنَّ", "correct": true, "feedback": "Yes: after verbs of knowing, thinking and hearing, \"that\" is أَنَّ." },
+        { "id": "c", "label": "كَأَنَّ", "correct": false, "feedback": "Not yet: كَأَنَّ means \"as if\"." }
+      ],
+      "solution": "**أَعْرِفُ أَنَّ الْمَكْتَبَ مُغْلَقٌ.** أَنَّ is the \"that\" of knowing, thinking, hearing and seeing; إِنَّ is the \"that\" of saying."
+    },
+    {
+      "id": "ae-inna-used-to",
+      "type": "choice",
+      "prompt": "How do you say \"My grandfather used to grow olives\"?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Used to\" is كَانَ followed by a verb.",
+        "The second verb is in the present tense."
+      ],
+      "options": [
+        { "id": "a", "label": "كَانَ جَدِّي يَزْرَعُ الزَّيْتُونَ", "correct": true, "feedback": "Yes: كَانَ + a present verb describes a habit in the past." },
+        { "id": "b", "label": "سَيَزْرَعُ جَدِّي الزَّيْتُونَ", "correct": false, "feedback": "Not yet: سَـ makes the future, \"will grow\"." },
+        { "id": "c", "label": "يَكُونُ جَدِّي زَيْتُونًا", "correct": false, "feedback": "Not yet: that would say that the grandfather is (usually) olives!" }
+      ],
+      "solution": "**كَانَ جَدِّي يَزْرَعُ الزَّيْتُونَ.** كَانَ followed by a verb in the present describes something ongoing or habitual in the past: \"used to\" or \"was doing\". Both verbs agree with the subject: كَانَتْ جَدَّتِي تَخْبِزُ."
+    },
+    {
+      "id": "ae-inna-laysa",
+      "type": "choice",
+      "prompt": "Which word completes **لَسْتُ ___** (I am not tired)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "لَيْسَ is a sister of كَانَ.",
+        "Its predicate is accusative."
+      ],
+      "options": [
+        { "id": "a", "label": "مُتْعَبٌ", "correct": false, "feedback": "Not yet: لَيْسَ works like كَانَ, so its predicate is accusative." },
+        { "id": "b", "label": "مُتْعَبًا", "correct": true, "feedback": "Yes: the predicate of لَيْسَ is accusative." },
+        { "id": "c", "label": "مُتْعَبٍ", "correct": false, "feedback": "Not yet: the kasra tanwin would need بِـ before it: لَسْتُ بِمُتْعَبٍ. Without بِـ, the predicate is accusative." }
+      ],
+      "solution": "**لَسْتُ مُتْعَبًا.** لَيْسَ is a sister of كَانَ, so its predicate is accusative. Formal writing often uses بِـ instead, and then the predicate is genitive: لَسْتُ بِمُتْعَبٍ. A woman says لَسْتُ مُتْعَبَةً."
+    },
+    {
+      "id": "ae-inna-laalla",
+      "type": "choice",
+      "prompt": "What does **لَعَلَّ الْقِطَارَ يَصِلُ قَرِيبًا** mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "لَعَلَّ is a sister of إِنَّ.",
+        "It expresses a hope: something may well happen."
+      ],
+      "options": [
+        { "id": "a", "label": "If only the train would arrive soon", "correct": false, "feedback": "Not yet: \"if only\" is لَيْتَ, for a wish. لَعَلَّ is more hopeful." },
+        { "id": "b", "label": "Perhaps the train will arrive soon", "correct": true, "feedback": "Yes: لَعَلَّ means \"perhaps\", with a note of hope." },
+        { "id": "c", "label": "As if the train were arriving soon", "correct": false, "feedback": "Not yet: \"as if\" is كَأَنَّ." },
+        { "id": "d", "label": "Because the train is arriving soon", "correct": false, "feedback": "Not yet: \"because\" is لِأَنَّ." }
+      ],
+      "solution": "**Perhaps the train will arrive soon.** لَعَلَّ (perhaps) is a sister of إِنَّ, so الْقِطَارَ is accusative. Its other sisters: أَنَّ (that), لٰكِنَّ (but), لِأَنَّ (because), كَأَنَّ (as if), لَيْتَ (if only)."
+    },
+    {
+      "id": "ae-inna-innama",
+      "type": "choice",
+      "prompt": "In Shawqi's line **وَإِنَّمَا الْأُمَمُ الْأَخْلَاقُ مَا بَقِيَتْ**, why is الْأُمَمُ (the nations) nominative and not accusative?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Look at what is attached to إِنَّ.",
+        "The added مَا stops إِنَّ from working."
+      ],
+      "options": [
+        { "id": "a", "label": "The مَا of إِنَّمَا cancels the effect of إِنَّ", "correct": true, "feedback": "Yes: إِنَّمَا means \"only\", and the noun after it is nominative." },
+        { "id": "b", "label": "Poetry ignores case endings", "correct": false, "feedback": "Not yet: poetry keeps every case ending. Here the grammar itself explains the damma." },
+        { "id": "c", "label": "الْأُمَمُ is the object of a verb", "correct": false, "feedback": "Not yet: an object would be accusative. الْأُمَمُ is the subject of a nominal sentence." }
+      ],
+      "solution": "**The مَا cancels إِنَّ.** إِنَّ + مَا = إِنَّمَا, \"only\", and the nominal sentence after it keeps both nominatives: الْأُمَمُ الْأَخْلَاقُ, \"nations are (only) their character\"."
+    },
+    {
+      "id": "ae-inna-we-were",
+      "type": "choice",
+      "prompt": "How do you say \"We were students\"?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "كَانَ takes a personal ending for \"we\".",
+        "Its predicate is accusative: the plural طُلَّاب with the accusative tanwin."
+      ],
+      "options": [
+        { "id": "a", "label": "كُنَّا طُلَّابًا", "correct": true, "feedback": "Yes: كُنَّا (we were) + an accusative predicate." },
+        { "id": "b", "label": "كُنَّا طُلَّابٌ", "correct": false, "feedback": "Not yet: the predicate of كَانَ is accusative: طُلَّابًا." },
+        { "id": "c", "label": "كَانَ نَحْنُ طُلَّابًا", "correct": false, "feedback": "Not yet: كَانَ takes the ending for \"we\" itself: كُنَّا. No separate pronoun is needed." }
+      ],
+      "solution": "**كُنَّا طُلَّابًا.** The \"we\" is in the verb's ending (كُنَّا), and the predicate is accusative. The past of كَانَ: **كُنْتُ، كُنْتَ، كُنْتِ، كَانَ، كَانَتْ، كُنَّا، كُنْتُمْ، كَانُوا**."
+    },
+    {
+      "id": "ae-inna-there-is",
+      "type": "choice",
+      "prompt": "Which word completes **إِنَّ فِي الْبَيْتِ ___** (there is a guest in the house)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The place comes first here, but the guest is still the subject of إِنَّ.",
+        "The subject of إِنَّ is accusative, wherever it stands."
+      ],
+      "options": [
+        { "id": "a", "label": "ضَيْفٌ", "correct": false, "feedback": "Not yet: without إِنَّ it would be فِي الْبَيْتِ ضَيْفٌ. With إِنَّ, the subject is accusative." },
+        { "id": "b", "label": "ضَيْفًا", "correct": true, "feedback": "Yes: the subject of إِنَّ is accusative even when it comes after the place." },
+        { "id": "c", "label": "ضَيْفٍ", "correct": false, "feedback": "Not yet: the guest does not depend on فِي; الْبَيْتِ does. The guest is the subject of إِنَّ." }
+      ],
+      "solution": "**إِنَّ فِي الْبَيْتِ ضَيْفًا.** When the predicate is a place, it can come first; the subject after it is still accusative. This is a formal way of saying \"there is\"."
+    },
+    {
+      "id": "ae-inna-was-cold",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Write **The weather was cold.** Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"The weather\" is الْجَوُّ (or الطَّقْسُ); \"cold\" is بَارِد.",
+        "After كَانَ, the predicate is accusative: it ends in an alif."
+      ],
+      "answers": [
+        "كَانَ الْجَوُّ بَارِدًا",
+        "كان الجو باردا",
+        "الْجَوُّ كَانَ بَارِدًا",
+        "الجو كان باردا",
+        "كَانَ الطَّقْسُ بَارِدًا",
+        "كان الطقس باردا",
+        "الطَّقْسُ كَانَ بَارِدًا",
+        "الطقس كان باردا"
+      ],
+      "feedback": [
+        { "match": "كَانَ الْجَوُّ بَارِدٌ", "message": "Almost: after كَانَ the predicate is accusative: بَارِدًا, with an alif." },
+        { "match": "كان الجو بارد", "message": "Almost: after كَانَ the predicate is accusative: بَارِدًا, with an alif." },
+        { "match": "كَانَ الطَّقْسُ بَارِدٌ", "message": "Almost: after كَانَ the predicate is accusative: بَارِدًا, with an alif." },
+        { "match": "كان الطقس بارد", "message": "Almost: after كَانَ the predicate is accusative: بَارِدًا, with an alif." },
+        { "match": "الْجَوُّ بَارِدٌ", "message": "Almost: that is \"the weather is cold\". For the past, start with كَانَ, and make the predicate accusative: كَانَ الْجَوُّ بَارِدًا." },
+        { "match": "الجو بارد", "message": "Almost: that is \"the weather is cold\". For the past, start with كَانَ, and make the predicate accusative: كَانَ الْجَوُّ بَارِدًا." }
+      ],
+      "solution": "**كَانَ الْجَوُّ بَارِدًا.** The subject stays nominative and the predicate becomes accusative, written with an alif. الطَّقْسُ is also fine for \"the weather\", and the subject may come first: الْجَوُّ كَانَ بَارِدًا."
+    },
+    {
+      "id": "ae-inna-engineers-inna",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Begin the sentence **الْمُهَنْدِسُونَ مَشْغُولُونَ** (the engineers are busy) with إِنَّ, and type the whole sentence. Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "إِنَّ makes the subject accusative and leaves the predicate alone.",
+        "The accusative of the sound masculine plural ends in ـِينَ."
+      ],
+      "answers": [
+        "إِنَّ الْمُهَنْدِسِينَ مَشْغُولُونَ",
+        "إن المهندسين مشغولون"
+      ],
+      "feedback": [
+        { "match": "إِنَّ الْمُهَنْدِسُونَ مَشْغُولُونَ", "message": "Almost: after إِنَّ the subject is accusative: الْمُهَنْدِسِينَ." },
+        { "match": "إن المهندسون مشغولون", "message": "Almost: after إِنَّ the subject is accusative: الْمُهَنْدِسِينَ." },
+        { "match": "إِنَّ الْمُهَنْدِسِينَ مَشْغُولِينَ", "message": "Almost: only the subject changes after إِنَّ. The predicate stays nominative: مَشْغُولُونَ." },
+        { "match": "إن المهندسين مشغولين", "message": "Almost: only the subject changes after إِنَّ. The predicate stays nominative: مَشْغُولُونَ." },
+        { "match": "إِنَّ الْمُهَنْدِسُونَ مَشْغُولِينَ", "message": "Almost, but the other way round: إِنَّ changes the subject (الْمُهَنْدِسِينَ) and leaves the predicate nominative (مَشْغُولُونَ). That swap is what كَانَ does." },
+        { "match": "إن المهندسون مشغولين", "message": "Almost, but the other way round: إِنَّ changes the subject (الْمُهَنْدِسِينَ) and leaves the predicate nominative (مَشْغُولُونَ). That swap is what كَانَ does." }
+      ],
+      "solution": "**إِنَّ الْمُهَنْدِسِينَ مَشْغُولُونَ.** The subject of إِنَّ is accusative (ـِينَ) and the predicate stays nominative (ـُونَ). Because these endings are whole syllables, the difference is heard in every kind of reading."
+    },
+    {
+      "id": "ae-inna-engineers-kana",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Now begin **الْمُهَنْدِسُونَ مَشْغُولُونَ** with كَانَ: \"the engineers were busy\". Type the whole sentence. Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "كَانَ leaves the subject nominative and makes the predicate accusative.",
+        "If كَانَ comes first, it stays singular; if the subject comes first, it agrees: كَانُوا."
+      ],
+      "answers": [
+        "كَانَ الْمُهَنْدِسُونَ مَشْغُولِينَ",
+        "كان المهندسون مشغولين",
+        "الْمُهَنْدِسُونَ كَانُوا مَشْغُولِينَ",
+        "المهندسون كانوا مشغولين"
+      ],
+      "feedback": [
+        { "match": "كَانَ الْمُهَنْدِسُونَ مَشْغُولُونَ", "message": "Almost: after كَانَ the predicate is accusative: مَشْغُولِينَ." },
+        { "match": "كان المهندسون مشغولون", "message": "Almost: after كَانَ the predicate is accusative: مَشْغُولِينَ." },
+        { "match": "كَانَ الْمُهَنْدِسِينَ مَشْغُولِينَ", "message": "Almost: كَانَ leaves its subject nominative: الْمُهَنْدِسُونَ. Only the predicate becomes accusative." },
+        { "match": "كان المهندسين مشغولين", "message": "Almost: كَانَ leaves its subject nominative: الْمُهَنْدِسُونَ. Only the predicate becomes accusative." },
+        { "match": "كَانُوا الْمُهَنْدِسُونَ مَشْغُولِينَ", "message": "Almost: a verb that comes before its subject stays singular: كَانَ الْمُهَنْدِسُونَ. It takes the plural كَانُوا only after the subject." },
+        { "match": "كانوا المهندسون مشغولين", "message": "Almost: a verb that comes before its subject stays singular: كَانَ الْمُهَنْدِسُونَ. It takes the plural كَانُوا only after the subject." }
+      ],
+      "solution": "**كَانَ الْمُهَنْدِسُونَ مَشْغُولِينَ.** The subject stays nominative (ـُونَ) and the predicate becomes accusative (ـِينَ): the mirror image of إِنَّ. With the subject first: الْمُهَنْدِسُونَ كَانُوا مَشْغُولِينَ."
+    }
+  ]
+}

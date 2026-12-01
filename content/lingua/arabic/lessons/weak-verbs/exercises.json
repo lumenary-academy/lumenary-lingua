@@ -1,0 +1,265 @@
+{
+  "lesson": "weak-verbs",
+  "exercises": [
+    {
+      "id": "ae-weak-root-qala",
+      "type": "choice",
+      "prompt": "What is the root of قَالَ (he said)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "An alif is never a root letter of a verb.",
+        "Look at the present, يَقُولُ, and the noun قَوْل (saying)."
+      ],
+      "options": [
+        { "id": "a", "label": "ق ا ل", "correct": false, "feedback": "Not yet: the alif is a long vowel standing in for a weak root letter." },
+        { "id": "b", "label": "ق و ل", "correct": true, "feedback": "Yes: the middle و shows itself in يَقُولُ and قَوْل." },
+        { "id": "c", "label": "ق ل ل", "correct": false, "feedback": "Not yet: ق ل ل is the root of قَلِيل (few, little), a different word." }
+      ],
+      "solution": "**ق و ل.** قَالَ is a hollow verb: its middle root letter, و, appears as a long ā in the past and a long ū in the present (يَقُولُ), and as a consonant in the noun قَوْل."
+    },
+    {
+      "id": "ae-weak-i-said",
+      "type": "choice",
+      "prompt": "How do you say \"I said\"?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Before an ending that begins with a consonant, the long vowel shortens.",
+        "The present يَقُولُ has a long ū, so the short vowel is u."
+      ],
+      "options": [
+        { "id": "a", "label": "قَالْتُ", "correct": false, "feedback": "Not yet: a long ā cannot stand before a consonant with sukun. It shortens." },
+        { "id": "b", "label": "قُلْتُ", "correct": true, "feedback": "Yes: the long vowel shortens to u, because the present is يَقُولُ." },
+        { "id": "c", "label": "قِلْتُ", "correct": false, "feedback": "Not yet: the short vowel follows the present. يَقُولُ has ū, so it is u, not i." },
+        { "id": "d", "label": "قَالَتْ", "correct": false, "feedback": "Not yet: قَالَتْ is \"she said\"." }
+      ],
+      "solution": "**قُلْتُ.** In hollow verbs the long vowel shortens before ـْتُ, ـْتَ, ـْنَا and the like. It becomes u when the present has ū (قُلْتُ, زُرْتُ, كُنْتُ), and i when the present has ī or ā (بِعْتُ, نِمْتُ)."
+    },
+    {
+      "id": "ae-weak-i-sold",
+      "type": "choice",
+      "prompt": "بَاعَ, يَبِيعُ means \"to sell\". How do you say \"I sold\"?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The present يَبِيعُ has a long ī.",
+        "A long ī in the present gives a short i in the past."
+      ],
+      "options": [
+        { "id": "a", "label": "بِعْتُ", "correct": true, "feedback": "Yes: the present has ī, so the short vowel is i." },
+        { "id": "b", "label": "بُعْتُ", "correct": false, "feedback": "Not yet: u is for verbs whose present has ū, like قُلْتُ. يَبِيعُ has ī." },
+        { "id": "c", "label": "بَاعْتُ", "correct": false, "feedback": "Not yet: the long ā shortens before a consonant ending." }
+      ],
+      "solution": "**بِعْتُ.** The middle root letter of بَاعَ is ي (ب ي ع), and its present has a long ī, so the short vowel in بِعْتُ is i."
+    },
+    {
+      "id": "ae-weak-didnt-say",
+      "type": "choice",
+      "prompt": "How do you say \"he didn't say\"?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "لَمْ takes the jussive, which ends in a sukun.",
+        "Before that sukun, the long vowel of a hollow verb shortens."
+      ],
+      "options": [
+        { "id": "a", "label": "لَمْ يَقُلْ", "correct": true, "feedback": "Yes: the jussive ends in a sukun, and the long ū shortens to u." },
+        { "id": "b", "label": "لَمْ يَقُولُ", "correct": false, "feedback": "Not yet: لَمْ takes the jussive, which ends in a sukun, and then the long vowel shortens." },
+        { "id": "c", "label": "لَا يَقُولُ", "correct": false, "feedback": "Not yet: لَا with the present means \"he doesn't say\"." }
+      ],
+      "solution": "**لَمْ يَقُلْ.** The jussive ends in a sukun (يَقُولُ → يَقُولْ), and a long vowel cannot stand before it, so it shortens: يَقُلْ. The command works the same way: قُلْ (say!)."
+    },
+    {
+      "id": "ae-weak-didnt-walk",
+      "type": "choice",
+      "prompt": "How do you write \"he didn't walk\" in careful Arabic?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "مَشَى, يَمْشِي is a defective verb.",
+        "In the jussive, the final long vowel falls away."
+      ],
+      "options": [
+        { "id": "a", "label": "لَمْ يَمْشِي", "correct": false, "feedback": "Not yet: a common slip, even among native writers. In the jussive, the final ي falls away." },
+        { "id": "b", "label": "لَمْ يَمْشِ", "correct": true, "feedback": "Yes: the jussive drops the final long vowel and keeps its short partner, a kasra." },
+        { "id": "c", "label": "لَمْ مَشَى", "correct": false, "feedback": "Not yet: لَمْ is always followed by a present-tense form in the jussive." }
+      ],
+      "solution": "**لَمْ يَمْشِ.** Defective verbs lose their final long vowel in the jussive: لَمْ يَمْشِ, لَمْ يَدْعُ, لَمْ يَنْسَ. The command too: اِمْشِ (walk!)."
+    },
+    {
+      "id": "ae-weak-arrives",
+      "type": "choice",
+      "prompt": "وَصَلَ means \"he arrived\". Which is \"he arrives\"?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "وَصَلَ is an assimilated verb: its root begins with و.",
+        "The و disappears in the present."
+      ],
+      "options": [
+        { "id": "a", "label": "يَوْصَلُ", "correct": false, "feedback": "Not yet: in verbs like وَصَلَ, the و disappears in the present." },
+        { "id": "b", "label": "يَصِلُ", "correct": true, "feedback": "Yes: the و drops, and the present has a kasra before the last letter." },
+        { "id": "c", "label": "يُوَصِّلُ", "correct": false, "feedback": "Not yet: that is Form II, \"he delivers, connects\"." }
+      ],
+      "solution": "**يَصِلُ.** Assimilated verbs lose their first root letter, و, in the present: وَصَلَ, يَصِلُ; وَجَدَ, يَجِدُ; وَقَفَ, يَقِفُ. The past keeps it: وَصَلْتُ (I arrived)."
+    },
+    {
+      "id": "ae-weak-stop-sign",
+      "type": "choice",
+      "prompt": "Arabic stop signs say قِفْ. Which verb is it the command of?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A command with only two letters may have lost a root letter.",
+        "Its present is يَقِفُ, \"he stops\"."
+      ],
+      "options": [
+        { "id": "a", "label": "قَفَزَ (to jump)", "correct": false, "feedback": "Not yet: the command of قَفَزَ would keep the ز." },
+        { "id": "b", "label": "وَقَفَ (to stop, to stand)", "correct": true, "feedback": "Yes: an assimilated verb. The و drops in the present يَقِفُ and in the command قِفْ." },
+        { "id": "c", "label": "قَافَ (no such verb)", "correct": false, "feedback": "Not yet: there is no such verb. Think of a root that begins with و." }
+      ],
+      "solution": "**وَقَفَ** (root و ق ف). Its present is يَقِفُ, and its command, without the و, is قِفْ: stop!"
+    },
+    {
+      "id": "ae-weak-i-replied",
+      "type": "choice",
+      "prompt": "رَدَّ, يَرُدُّ means \"to reply\". How do you say \"I replied\"?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "رَدَّ is a doubled verb: its root is ر د د.",
+        "Before an ending that begins with a consonant, the two letters separate."
+      ],
+      "options": [
+        { "id": "a", "label": "رَدَّتُ", "correct": false, "feedback": "Not yet: before ـْتُ the doubled letters separate: two dals, the second with a sukun." },
+        { "id": "b", "label": "رَدَدْتُ", "correct": true, "feedback": "Yes: the two letters of the root separate before ـْتُ." },
+        { "id": "c", "label": "رَدَّتْ", "correct": false, "feedback": "Not yet: رَدَّتْ means \"she replied\"." }
+      ],
+      "solution": "**رَدَدْتُ.** Doubled verbs write their two identical letters as one, with a shadda (رَدَّ, رَدَّتْ, رَدُّوا), but before an ending that begins with a consonant, they separate: رَدَدْتُ, رَدَدْنَا."
+    },
+    {
+      "id": "ae-weak-they-forgot",
+      "type": "choice",
+      "prompt": "نَسِيَ, يَنْسَى means \"to forget\". How do you say \"they forgot\"?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Defective verbs change their final vowel before the ending ـُوا.",
+        "For نَسِيَ, the ي falls away and the ending follows the س."
+      ],
+      "options": [
+        { "id": "a", "label": "نَسِيُوا", "correct": false, "feedback": "Not yet: the ي does not stay before ـُوا." },
+        { "id": "b", "label": "نَسُوا", "correct": true, "feedback": "Yes: the ي falls away: نَسُوا." },
+        { "id": "c", "label": "نَسَوْا", "correct": false, "feedback": "Not yet: that pattern belongs to verbs like مَشَى (مَشَوْا) and دَعَا (دَعَوْا). Verbs like نَسِيَ give نَسُوا." }
+      ],
+      "solution": "**نَسُوا.** In the past, verbs like نَسِيَ lose their ي before ـُوا (نَسُوا), while verbs like مَشَى and دَعَا keep a diphthong (مَشَوْا, دَعَوْا)."
+    },
+    {
+      "id": "ae-weak-visited-tangier",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Write **I visited Tangier.** (Tangier is طَنْجَة.) Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"To visit\" is زَارَ, يَزُورُ, a hollow verb.",
+        "Before ـْتُ the long ā shortens to u, because the present has ū."
+      ],
+      "answers": [
+        "زُرْتُ طَنْجَةَ",
+        "زرت طنجة"
+      ],
+      "feedback": [
+        { "match": "زَارَتْ طَنْجَةَ", "message": "Almost: زَارَتْ is \"she visited\". For \"I visited\", the long vowel shortens: زُرْتُ." },
+        { "match": "زارت طنجة", "message": "Almost: زَارَتْ is \"she visited\". For \"I visited\", the long vowel shortens: زُرْتُ." },
+        { "match": "زَارْتُ طَنْجَةَ", "message": "Almost: before ـْتُ the long vowel of a hollow verb shortens: زُرْتُ." },
+        { "match": "زُرْتُ", "message": "Almost: now add the city, طَنْجَةَ." },
+        { "match": "زرت", "message": "Almost: now add the city, طَنْجَةَ." },
+        { "match": "زرت طنجه", "message": "Almost: the word ends in ة (taa marbuta, the \"tied t\"), with its two dots. ه is the letter *hāʾ*." }
+      ],
+      "solution": "**زُرْتُ طَنْجَةَ.** The past of زَارَ: زُرْتُ, زُرْتَ, زُرْتِ, زَارَ, زَارَتْ, زُرْنَا, زُرْتُمْ, زَارُوا. Tangier is a diptote, so even as an object it takes a plain fatha."
+    },
+    {
+      "id": "ae-weak-say",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Tell a man **Say!** (the command of قَالَ). Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Start from the present, يَقُولُ, and drop the prefix.",
+        "The command ends in a sukun, so the long vowel shortens."
+      ],
+      "answers": [
+        "قُلْ",
+        "قل"
+      ],
+      "feedback": [
+        { "match": "قُولْ", "message": "Almost: before the final sukun, the long ū shortens: قُلْ. (قُولِي, with a long ū, is the form for a woman.)" },
+        { "match": "قول", "message": "Almost: before the final sukun, the long ū shortens: قُلْ. (قُولِي, with a long ū, is the form for a woman.)" },
+        { "match": "قُولِي", "message": "Almost: that is the command to a woman. To a man it is قُلْ." },
+        { "match": "قولي", "message": "Almost: that is the command to a woman. To a man it is قُلْ." },
+        { "match": "قَالَ", "message": "Almost: that is \"he said\". The command is قُلْ." },
+        { "match": "قال", "message": "Almost: that is \"he said\". The command is قُلْ." }
+      ],
+      "solution": "**قُلْ!** The command of a hollow verb shortens its long vowel before the final sukun: قُلْ, زُرْ, بِعْ, نَمْ. When an ending with a vowel follows, the long vowel returns: قُولِي (to a woman), قُولُوا (to several)."
+    },
+    {
+      "id": "ae-weak-didnt-forget",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Write **He didn't forget.** (\"To forget\" is نَسِيَ, يَنْسَى.) Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"Didn't\" is لَمْ + the jussive.",
+        "In the jussive, a defective verb loses its final long vowel."
+      ],
+      "answers": [
+        "لَمْ يَنْسَ",
+        "لم ينس"
+      ],
+      "feedback": [
+        { "match": "لَمْ يَنْسَى", "message": "Almost: in the jussive the final ى falls away: لَمْ يَنْسَ." },
+        { "match": "لم ينسى", "message": "Almost: in the jussive the final ى falls away: لَمْ يَنْسَ." },
+        { "match": "مَا نَسِيَ", "message": "That is correct Arabic too, \"he didn't forget\" with مَا and the past. Here, practise the jussive: لَمْ يَنْسَ." },
+        { "match": "ما نسي", "message": "That is correct Arabic too, \"he didn't forget\" with مَا and the past. Here, practise the jussive: لَمْ يَنْسَ." },
+        { "match": "لَا يَنْسَى", "message": "Almost: that is \"he doesn't forget\". For the past, use لَمْ + the jussive: لَمْ يَنْسَ." },
+        { "match": "لا ينسى", "message": "Almost: that is \"he doesn't forget\". For the past, use لَمْ + the jussive: لَمْ يَنْسَ." }
+      ],
+      "solution": "**لَمْ يَنْسَ.** لَمْ takes the jussive, and a defective verb loses its final long vowel there: لَمْ يَنْسَ, like لَمْ يَمْشِ and لَمْ يَدْعُ."
+    },
+    {
+      "id": "ae-weak-translate",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate into English: **وَجَدْتُ مَقْهًى صَغِيرًا عَلَى الْبَحْرِ**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "وَجَدْتُ is \"I found\", from the assimilated verb وَجَدَ, يَجِدُ.",
+        "مَقْهًى is a café, and عَلَى الْبَحْرِ means \"on the sea\", by the sea."
+      ],
+      "answers": [
+        "i found a small cafe on the sea",
+        "i found a small café on the sea",
+        "i found a small cafe by the sea",
+        "i found a small café by the sea",
+        "i found a little cafe by the sea",
+        "i found a little café by the sea",
+        "i found a little cafe on the sea",
+        "i found a little café on the sea",
+        "i found a small cafe on the seafront",
+        "i found a small café on the seafront",
+        "i found a small cafe overlooking the sea",
+        "i found a small café overlooking the sea",
+        "i found a small coffee shop by the sea",
+        "i found a small coffee shop on the sea",
+        "i found a small cafe on the coast",
+        "i found a small café on the coast"
+      ],
+      "solution": "**I found a small café by the sea.** وَجَدْتُ is the regular past of the assimilated verb وَجَدَ; its present, يَجِدُ, has lost the و. مَقْهًى ends in alif maqsura: such nouns look the same in all three cases, ending in -an when indefinite."
+    }
+  ]
+}

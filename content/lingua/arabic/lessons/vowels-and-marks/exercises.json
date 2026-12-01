@@ -1,0 +1,264 @@
+{
+  "lesson": "vowels-and-marks",
+  "exercises": [
+    {
+      "id": "ae-vowels-damma",
+      "type": "choice",
+      "prompt": "Which of these is read *bu*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The damma is a small wāw above the letter.",
+        "A stroke above is *a*, a stroke below is *i*, a small circle means no vowel."
+      ],
+      "options": [
+        { "id": "a", "label": "بَ", "correct": false, "feedback": "Not yet: the stroke above is a fatha, so this is *ba*." },
+        { "id": "b", "label": "بُ", "correct": true, "feedback": "Yes: the small wāw above is a damma, *u*." },
+        { "id": "c", "label": "بِ", "correct": false, "feedback": "Not yet: the stroke below is a kasra, so this is *bi*." },
+        { "id": "d", "label": "بْ", "correct": false, "feedback": "Not yet: the small circle is a sukun: *b* with no vowel after it." }
+      ],
+      "solution": "**بُ** is *bu*: the damma looks like a little wāw. بَ is *ba* (fatha, a stroke above), بِ is *bi* (kasra, a stroke below) and بْ is a plain *b* with a sukun."
+    },
+    {
+      "id": "ae-vowels-kataba",
+      "type": "choice",
+      "prompt": "How is كَتَبَ read?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Each of the three letters carries a fatha.",
+        "Fatha is *a*: *k-a-t-a-b-a*."
+      ],
+      "options": [
+        { "id": "a", "label": "*kataba*, he wrote", "correct": true, "feedback": "Yes: three fathas, *ka-ta-ba*." },
+        { "id": "b", "label": "*kutub*, books", "correct": false, "feedback": "Not yet: *kutub* is written كُتُب, with dammas." },
+        { "id": "c", "label": "*kutiba*, it was written", "correct": false, "feedback": "Not yet: *kutiba* is كُتِبَ, with a damma and a kasra." },
+        { "id": "d", "label": "*kātib*, writer", "correct": false, "feedback": "Not yet: *kātib* has a long *ā*, written with an alif: كَاتِب." }
+      ],
+      "solution": "*kataba*, he wrote. With no marks, كتب could also be كُتُب (*kutub*, books) or كُتِبَ (*kutiba*, it was written); the harakat tell them apart."
+    },
+    {
+      "id": "ae-vowels-long",
+      "type": "choice",
+      "prompt": "Which word has a long *ī*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A long *ī* is a kasra followed by the letter yāʾ.",
+        "Look for ـِيـ in the middle of the word."
+      ],
+      "options": [
+        { "id": "a", "label": "بِنْت (*bint*, girl)", "correct": false, "feedback": "Not yet: the kasra in بِنْت is short; no yāʾ follows it." },
+        { "id": "b", "label": "كَبِير (*kabīr*, big)", "correct": true, "feedback": "Yes: kasra + yāʾ makes the long *ī* of *kabīr*." },
+        { "id": "c", "label": "نُور (*nūr*, light)", "correct": false, "feedback": "Not yet: نُور has a long *ū*, damma + wāw." },
+        { "id": "d", "label": "بَيْت (*bayt*, house)", "correct": false, "feedback": "Not yet: in بَيْت the yāʾ has a sukun, so it makes the diphthong *ay*, not *ī*." }
+      ],
+      "solution": "كَبِير (*kabīr*). A long vowel is a short vowel plus its letter: fatha + ا = *ā*, damma + و = *ū*, kasra + ي = *ī*. In بَيْت the yāʾ carries a sukun after a fatha, which makes the diphthong *ay*."
+    },
+    {
+      "id": "ae-vowels-shadda",
+      "type": "choice",
+      "prompt": "In مُعَلِّم (*muʿallim*, teacher), which letter is doubled?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look for the shadda, the small *w*-like sign.",
+        "The transliteration shows the doubled letter twice."
+      ],
+      "options": [
+        { "id": "a", "label": "م", "correct": false, "feedback": "Not yet: the م carries a damma, not a shadda." },
+        { "id": "b", "label": "ع", "correct": false, "feedback": "Not yet: the ع carries a fatha." },
+        { "id": "c", "label": "ل", "correct": true, "feedback": "Yes: the ل carries a shadda (with a kasra): *-ll-*." }
+      ],
+      "solution": "**The ل.** It carries a shadda and a kasra, so it is held long: *mu-ʿal-lim*. The shadda can change a word completely: حَمَام (*ḥamām*) are doves, حَمَّام (*ḥammām*) a bathroom."
+    },
+    {
+      "id": "ae-vowels-sun-letter",
+      "type": "choice",
+      "prompt": "In which word is the *l* of the article not pronounced?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Before a sun letter, the *l* melts into the next consonant.",
+        "In a fully vocalised word, the sun letter after the article carries a shadda."
+      ],
+      "options": [
+        { "id": "a", "label": "الْقَمَر (the moon)", "correct": false, "feedback": "Not yet: ق is a moon letter, so the *l* is said: *al-qamar*." },
+        { "id": "b", "label": "الْبَيْت (the house)", "correct": false, "feedback": "Not yet: ب is a moon letter: *al-bayt*." },
+        { "id": "c", "label": "الشَّمْس (the sun)", "correct": true, "feedback": "Yes: ش is a sun letter: *ash-shams*." },
+        { "id": "d", "label": "الْكِتَاب (the book)", "correct": false, "feedback": "Not yet: ك is a moon letter: *al-kitāb*." }
+      ],
+      "solution": "الشَّمْس, *ash-shams*. ش is a sun letter, so the *l* is not said and the ش is doubled (it carries a shadda). The other three begin with moon letters, so their *l* has a sukun and is said."
+    },
+    {
+      "id": "ae-vowels-fi-l-bayt",
+      "type": "choice",
+      "prompt": "How is فِي الْبَيْتِ (in the house) said?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "After a vowel, the *a* of the article disappears.",
+        "ب is a moon letter, so the *l* stays."
+      ],
+      "options": [
+        { "id": "a", "label": "*fī al-bayt*", "correct": false, "feedback": "Not yet: after the vowel of *fī*, the *a* of *al-* is not said." },
+        { "id": "b", "label": "*fī l-bayt*", "correct": true, "feedback": "Yes: the alif of the article is written but not said after a vowel." },
+        { "id": "c", "label": "*fī b-bayt*", "correct": false, "feedback": "Not yet: ب is a moon letter, so the *l* is still said." }
+      ],
+      "solution": "*fī l-bayt*. The alif of *al-* is a joining hamza (hamzat al-wasl): after a vowel you go straight to the *l*. Before a sun letter, you go straight to the doubled letter: مَعَ السَّلَامَةِ, *maʿa s-salāma*."
+    },
+    {
+      "id": "ae-vowels-extra-alif",
+      "type": "choice",
+      "prompt": "Which tanwin ending is written with an extra alif after the letter?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Think of شُكْرًا (*shukran*).",
+        "It is the ending with *a*."
+      ],
+      "options": [
+        { "id": "a", "label": "-un", "correct": false, "feedback": "Not yet: *-un* is just a double damma on the last letter: كِتَابٌ." },
+        { "id": "b", "label": "-an", "correct": true, "feedback": "Yes: كِتَابًا, with the double fatha on the letter before the alif." },
+        { "id": "c", "label": "-in", "correct": false, "feedback": "Not yet: *-in* is a double kasra under the last letter: كِتَابٍ." }
+      ],
+      "solution": "**-an.** It is written with an extra alif, as in كِتَابًا and شُكْرًا, except after ة (مَدْرَسَةً) and after a hamza that follows alif (مَاءً)."
+    },
+    {
+      "id": "ae-vowels-taa-marbuta",
+      "type": "choice",
+      "prompt": "How is مَدْرَسَةٌ كَبِيرَةٌ (a big school) said in careful Arabic?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Before an ending, the taa marbuta is a *t*.",
+        "At the end of a sentence the ending is dropped."
+      ],
+      "options": [
+        { "id": "a", "label": "*madrasa kabīra*", "correct": false, "feedback": "Not quite: that is how many people say it casually, but in careful reading the first ة has an ending after it, so its *t* is heard." },
+        { "id": "b", "label": "*madrasatun kabīra*", "correct": true, "feedback": "Yes: *-tun* inside the phrase, and the last ending dropped at the pause." },
+        { "id": "c", "label": "*madrasah kabīrah*", "correct": false, "feedback": "Not yet: ة is a *t*, not an *h*." }
+      ],
+      "solution": "*madrasatun kabīra*. Inside the phrase, the ة of *madrasa* is followed by its ending, so its *t* is said; at the pause, the last word loses its ending and ends in *-a*."
+    },
+    {
+      "id": "ae-vowels-tafaddali",
+      "type": "choice",
+      "prompt": "You hand a cup of tea to a woman. What do you say?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The word means \"here you are\", and it changes with the person you speak to.",
+        "The form for a woman ends in *-ī*."
+      ],
+      "options": [
+        { "id": "a", "label": "تَفَضَّلْ (*tafaḍḍal*)", "correct": false, "feedback": "Not yet: *tafaḍḍal* is what you say to a man." },
+        { "id": "b", "label": "تَفَضَّلِي (*tafaḍḍalī*)", "correct": true, "feedback": "Yes: *tafaḍḍalī*, here you are, to a woman." },
+        { "id": "c", "label": "عَفْوًا (*ʿafwan*)", "correct": false, "feedback": "Not yet: *ʿafwan* answers \"thank you\", or means \"excuse me\"." },
+        { "id": "d", "label": "آسِفَة (*āsifa*)", "correct": false, "feedback": "Not yet: *āsifa* means \"sorry\", said by a woman." }
+      ],
+      "solution": "تَفَضَّلِي, *tafaḍḍalī*. To a man it is تَفَضَّلْ (*tafaḍḍal*), and to several people تَفَضَّلُوا (*tafaḍḍalū*). It also means \"please come in\" or \"please, go ahead\"."
+    },
+    {
+      "id": "ae-vowels-thank-you",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Write **thank you** in Arabic. Type Arabic script (vowel marks optional) or transliteration.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It ends in the tanwin *-an*, written with an extra alif.",
+        "*sh-u-k-r-an*."
+      ],
+      "answers": [
+        "شُكْرًا",
+        "شكرا",
+        "شُكْرًا جَزِيلًا",
+        "شكرا جزيلا",
+        "shukran",
+        "shukran jazīlan",
+        "shukran jazilan",
+        "shukran jaziilan"
+      ],
+      "solution": "شُكْرًا, *shukran*. Notice the sukun on the ك and the double fatha before the final alif. To thank someone warmly, say شُكْرًا جَزِيلًا (*shukran jazīlan*), thank you very much."
+    },
+    {
+      "id": "ae-vowels-youre-welcome",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Someone thanks you. Answer **You're welcome.** Type Arabic script (vowel marks optional) or transliteration.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It starts with the letter ʿayn.",
+        "Like *shukran*, it ends in *-an*."
+      ],
+      "answers": [
+        "عَفْوًا",
+        "عفوا",
+        "ʿafwan",
+        "'afwan",
+        "afwan"
+      ],
+      "feedback": [
+        { "match": "شُكْرًا", "message": "Almost: that is \"thank you\" itself. The answer to it is عَفْوًا (*ʿafwan*)." },
+        { "match": "شكرا", "message": "Almost: that is \"thank you\" itself. The answer to it is عَفْوًا (*ʿafwan*)." },
+        { "match": "shukran", "message": "Almost: that is \"thank you\" itself. The answer to it is *ʿafwan*." }
+      ],
+      "solution": "عَفْوًا, *ʿafwan*. It also means \"excuse me\" or \"pardon?\". Begin it with a real ʿayn, squeezed in the throat; lesson 3 shows you how."
+    },
+    {
+      "id": "ae-vowels-please-man",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Ask a waiter (a man) for water: say **please**. Type Arabic script (vowel marks optional) or transliteration.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Of your kindness\": *min* + *faḍl* + the ending for \"your\" (to a man).",
+        "Or \"if you allow\": *law samaḥta*."
+      ],
+      "answers": [
+        "مِنْ فَضْلِكَ",
+        "من فضلك",
+        "لَوْ سَمَحْتَ",
+        "لو سمحت",
+        "min faḍlika",
+        "min fadlika",
+        "min faḍlak",
+        "min fadlak",
+        "law samaḥta",
+        "law samahta",
+        "law samaḥt",
+        "law samaht"
+      ],
+      "feedback": [
+        { "match": "min faḍliki", "message": "Almost: *-ki* is for a woman. To a man, say *min faḍlika*." },
+        { "match": "min fadliki", "message": "Almost: *-ki* is for a woman. To a man, say *min faḍlika*." },
+        { "match": "law samaḥti", "message": "Almost: *-ti* is for a woman. To a man, say *law samaḥta*." },
+        { "match": "law samahti", "message": "Almost: *-ti* is for a woman. To a man, say *law samaḥta*." }
+      ],
+      "solution": "مِنْ فَضْلِكَ (*min faḍlika*) or لَوْ سَمَحْتَ (*law samaḥta*). To a woman: مِنْ فَضْلِكِ (*min faḍliki*) and لَوْ سَمَحْتِ (*law samaḥti*). Without vowel marks, the man's and the woman's forms are written alike."
+    },
+    {
+      "id": "ae-vowels-meaning-asifa",
+      "type": "text",
+      "lang": "en",
+      "prompt": "A woman bumps into you and says آسِفَة (*āsifa*). What does she mean? Answer in English.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It begins with a madda: a hamza followed by a long *ā*.",
+        "A man would say آسِف (*āsif*)."
+      ],
+      "answers": [
+        "sorry",
+        "i'm sorry",
+        "i am sorry",
+        "excuse me",
+        "pardon me"
+      ],
+      "solution": "**Sorry.** آسِف (*āsif*) describes the speaker, so a woman says آسِفَة (*āsifa*). A kind reply is لَا بَأْسَ (*lā baʾs*), no problem."
+    }
+  ]
+}

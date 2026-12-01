@@ -1,0 +1,364 @@
+{
+  "lesson": "the-past-tense",
+  "exercises": [
+    {
+      "id": "ae-past-i-wrote",
+      "type": "choice",
+      "prompt": "Which form means **I wrote**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The past uses suffixes only.",
+        "\"I\" ends in *-tu*."
+      ],
+      "options": [
+        { "id": "a", "label": "كَتَبْتُ (*katabtu*)", "correct": true, "feedback": "Yes: *katab-* + *-tu*, I wrote." },
+        { "id": "b", "label": "كَتَبَ (*kataba*)", "correct": false, "feedback": "Not yet: *kataba* is \"he wrote\", the dictionary form." },
+        { "id": "c", "label": "أَكْتُبُ (*aktubu*)", "correct": false, "feedback": "Not yet: *aktubu*, with a prefix, is the present: \"I write\"." },
+        { "id": "d", "label": "كَتَبْنَا (*katabnā*)", "correct": false, "feedback": "Not yet: *katabnā* is \"we wrote\"." }
+      ],
+      "solution": "**كَتَبْتُ** (*katabtu*), I wrote. In the past, the endings carry the person: *-tu* I, *-ta* you (a man), *-ti* you (a woman), *-at* she, *-nā* we."
+    },
+    {
+      "id": "ae-past-she-wrote",
+      "type": "choice",
+      "prompt": "Which form means **she wrote**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"She\" ends in *-at*: the vowel comes before the *t*.",
+        "The *t* carries a sukun."
+      ],
+      "options": [
+        { "id": "a", "label": "كَتَبْتِ (*katabti*)", "correct": false, "feedback": "Not yet: *katabti* is \"you wrote\", to a woman." },
+        { "id": "b", "label": "كَتَبَتْ (*katabat*)", "correct": true, "feedback": "Yes: *katab-* + *-at*, she wrote." },
+        { "id": "c", "label": "كَتَبْتُ (*katabtu*)", "correct": false, "feedback": "Not yet: *katabtu* is \"I wrote\"." },
+        { "id": "d", "label": "تَكْتُبُ (*taktubu*)", "correct": false, "feedback": "Not yet: that is the present, \"she writes\"." }
+      ],
+      "solution": "**كَتَبَتْ** (*katabat*), she wrote: a fatha on the ب, then ت with sukun. In *katabti* (you, a woman) and *katabtu* (I), the ب has a sukun and the vowel comes after the ت."
+    },
+    {
+      "id": "ae-past-they-wrote",
+      "type": "choice",
+      "prompt": "How is **they wrote** (a group of men, or a mixed group) written?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The ending is a long *-ū*.",
+        "After this ending, Arabic writes an alif that is not pronounced."
+      ],
+      "options": [
+        { "id": "a", "label": "كَتَبُو", "correct": false, "feedback": "Not yet: the sound is right, but the spelling adds a silent alif after the و." },
+        { "id": "b", "label": "كَتَبُوا", "correct": true, "feedback": "Yes: *katabū*, with a silent alif at the end." },
+        { "id": "c", "label": "كَتَبُونَ", "correct": false, "feedback": "Not yet: *-ūna* is the ending of the present, يَكْتُبُونَ (*yaktubūna*)." },
+        { "id": "d", "label": "كَتَبْنَ", "correct": false, "feedback": "Not yet: *katabna* is \"they wrote\" for a group of women." }
+      ],
+      "solution": "**كَتَبُوا** (*katabū*). The final alif is silent; it simply marks this plural ending. The same alif appears in لَمْ يَكْتُبُوا (*lam yaktubū*), they didn't write."
+    },
+    {
+      "id": "ae-past-four-readings",
+      "type": "choice",
+      "prompt": "A newspaper prints the word كتبت with no vowel marks. What can it mean?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Several persons of the past differ only in their short vowels.",
+        "Think of *katabtu*, *katabta*, *katabti* and *katabat*."
+      ],
+      "options": [
+        { "id": "a", "label": "Only \"I wrote\"", "correct": false, "feedback": "Not yet: \"I wrote\" is one reading, but not the only one." },
+        { "id": "b", "label": "\"I wrote\", \"you wrote\" or \"she wrote\"", "correct": true, "feedback": "Yes: *katabtu*, *katabta*, *katabti* and *katabat* all look the same without marks." },
+        { "id": "c", "label": "Only \"she wrote\"", "correct": false, "feedback": "Not yet: \"she wrote\" is one reading, but not the only one." },
+        { "id": "d", "label": "\"They wrote\"", "correct": false, "feedback": "Not yet: \"they wrote\" is كتبوا, with a و and an alif." }
+      ],
+      "solution": "**\"I wrote\", \"you wrote\" (to a man or a woman) or \"she wrote\".** كَتَبْتُ، كَتَبْتَ، كَتَبْتِ and كَتَبَتْ are all كتبت without vowel marks. The context, or a pronoun, decides."
+    },
+    {
+      "id": "ae-past-lam",
+      "type": "choice",
+      "prompt": "Which sentence is the usual way, in careful writing, to say **He didn't go**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "لَمْ is followed by a verb that looks present, in the jussive.",
+        "The jussive of a regular verb ends in a sukun."
+      ],
+      "options": [
+        { "id": "a", "label": "لَا يَذْهَبُ (*lā yadhhabu*)", "correct": false, "feedback": "Not yet: لَا with the present means \"he doesn't go\", not \"he didn't go\"." },
+        { "id": "b", "label": "لَمْ يَذْهَبْ (*lam yadhhab*)", "correct": true, "feedback": "Yes: لَمْ + the jussive, the standard written negative of the past." },
+        { "id": "c", "label": "لَمْ ذَهَبَ (*lam dhahaba*)", "correct": false, "feedback": "Not yet: لَمْ is never followed by the past form. It takes the jussive: لَمْ يَذْهَبْ." }
+      ],
+      "solution": "**لَمْ يَذْهَبْ** (*lam yadhhab*), he didn't go. مَا ذَهَبَ (*mā dhahaba*) means the same and is common, especially in speech; لَمْ + jussive is the usual choice in careful writing."
+    },
+    {
+      "id": "ae-past-lam-feminine",
+      "type": "choice",
+      "prompt": "You tell a woman friend: **You didn't write to me!** Which verb form follows لَمْ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Start from the present: تَكْتُبِينَ (*taktubīna*), you (a woman) write.",
+        "In the jussive, *-īna* loses its final *-na*."
+      ],
+      "options": [
+        { "id": "a", "label": "تَكْتُبِينَ (*taktubīna*)", "correct": false, "feedback": "Not yet: after لَمْ the ending *-īna* loses its *-na*." },
+        { "id": "b", "label": "تَكْتُبِي (*taktubī*)", "correct": true, "feedback": "Yes: لَمْ تَكْتُبِي (*lam taktubī*)." },
+        { "id": "c", "label": "تَكْتُبْ (*taktub*)", "correct": false, "feedback": "Not yet: لَمْ تَكْتُبْ is \"you (a man) didn't write\" or \"she didn't write\"." },
+        { "id": "d", "label": "كَتَبْتِ (*katabti*)", "correct": false, "feedback": "Not yet: that is the past form, which goes with مَا, not with لَمْ: مَا كَتَبْتِ." }
+      ],
+      "solution": "**لَمْ تَكْتُبِي لِي** (*lam taktubī lī*). In the jussive, *-īna* and *-ūna* drop their *-na*: تَكْتُبِي, يَكْتُبُوا. With مَا you would use the past: مَا كَتَبْتِ لِي."
+    },
+    {
+      "id": "ae-past-yesterday",
+      "type": "choice",
+      "prompt": "What does أَمْسِ (*amsi*) mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is a time word for the past.",
+        "أَوَّلَ أَمْسِ (*awwala amsi*) is the day before it."
+      ],
+      "options": [
+        { "id": "a", "label": "today", "correct": false, "feedback": "Not yet: \"today\" is الْيَوْمَ (*al-yawma*)." },
+        { "id": "b", "label": "yesterday", "correct": true, "feedback": "Yes: أَمْسِ is yesterday." },
+        { "id": "c", "label": "tomorrow", "correct": false, "feedback": "Not yet: \"tomorrow\" is غَدًا (*ghadan*), which you will meet with the future." },
+        { "id": "d", "label": "last week", "correct": false, "feedback": "Not yet: \"last week\" is الْأُسْبُوعَ الْمَاضِيَ (*al-usbūʿa l-māḍī*)." }
+      ],
+      "solution": "**Yesterday.** أَمْسِ (*amsi*); the day before yesterday is أَوَّلَ أَمْسِ (*awwala amsi*), \"the first of yesterday\"."
+    },
+    {
+      "id": "ae-past-kanat",
+      "type": "choice",
+      "prompt": "Emma says the Treasury (الْخَزْنَة) was very beautiful. Which verb does she need for **it was**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the end of الْخَزْنَة: is the word masculine or feminine?",
+        "\"She was\" (or \"it was\", for a feminine noun) ends in *-at*."
+      ],
+      "options": [
+        { "id": "a", "label": "كَانَ (*kāna*)", "correct": false, "feedback": "Not yet: الْخَزْنَة ends in taa marbuta, so it is feminine, and \"it was\" takes *-at*." },
+        { "id": "b", "label": "كَانَتْ (*kānat*)", "correct": true, "feedback": "Yes: كَانَتْ, because الْخَزْنَة is feminine." },
+        { "id": "c", "label": "كَانُوا (*kānū*)", "correct": false, "feedback": "Not yet: *kānū* is \"they were\"." }
+      ],
+      "solution": "**كَانَتْ** (*kānat*): كَانَتْ جَمِيلَةً جِدًّا, it was very beautiful. Arabic has no neuter \"it\": a feminine noun takes the \"she\" form of the verb, a masculine noun the \"he\" form."
+    },
+    {
+      "id": "ae-past-went-petra",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Say **We went to Petra.** (Petra is الْبَتْرَاء, *al-Batrāʾ*.) Type Arabic script (vowel marks optional) or transliteration.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"To go\" is ذَهَبَ (*dhahaba*); \"we\" in the past ends in *-nā*.",
+        "\"To\" is إِلَى (*ilā*)."
+      ],
+      "answers": [
+        "ذَهَبْنَا إِلَى الْبَتْرَاءِ",
+        "ذهبنا إلى البتراء",
+        "سَافَرْنَا إِلَى الْبَتْرَاءِ",
+        "سافرنا إلى البتراء",
+        "نَحْنُ ذَهَبْنَا إِلَى الْبَتْرَاءِ",
+        "نحن ذهبنا إلى البتراء",
+        "dhahabnā ilā l-Batrāʾ",
+        "dhahabnā ilā l Batrāʾ",
+        "dhahabnā ilā lBatrāʾ",
+        "dhahabna ila l-Batra'",
+        "dhahabna ila l Batra'",
+        "dhahabna ila lBatra'",
+        "dhahabna ila l-Batra",
+        "dhahabna ila l Batra",
+        "dhahabna ila lBatra",
+        "dhahabnaa ilaa l-Batraa'",
+        "dhahabnaa ilaa l Batraa'",
+        "dhahabnaa ilaa lBatraa'",
+        "dhahabnaa ilaa l-Batraa",
+        "dhahabnaa ilaa l Batraa",
+        "dhahabnaa ilaa lBatraa",
+        "dhahabnā ilā al-Batrāʾ",
+        "dhahabnā ilā al Batrāʾ",
+        "dhahabnā ilā alBatrāʾ",
+        "dhahabna ila al-Batra'",
+        "dhahabna ila al Batra'",
+        "dhahabna ila alBatra'",
+        "dhahabna ila al-Batra",
+        "dhahabna ila al Batra",
+        "dhahabna ila alBatra",
+        "dhahabnaa ilaa al-Batraa'",
+        "dhahabnaa ilaa al Batraa'",
+        "dhahabnaa ilaa alBatraa'",
+        "dhahabnaa ilaa al-Batraa",
+        "dhahabnaa ilaa al Batraa",
+        "dhahabnaa ilaa alBatraa",
+        "sāfarnā ilā l-Batrāʾ",
+        "sāfarnā ilā l Batrāʾ",
+        "sāfarnā ilā lBatrāʾ",
+        "safarna ila l-Batra'",
+        "safarna ila l Batra'",
+        "safarna ila lBatra'",
+        "safarna ila l-Batra",
+        "safarna ila l Batra",
+        "safarna ila lBatra",
+        "saafarnaa ilaa l-Batraa'",
+        "saafarnaa ilaa l Batraa'",
+        "saafarnaa ilaa lBatraa'",
+        "saafarnaa ilaa l-Batraa",
+        "saafarnaa ilaa l Batraa",
+        "saafarnaa ilaa lBatraa",
+        "sāfarnā ilā al-Batrāʾ",
+        "sāfarnā ilā al Batrāʾ",
+        "sāfarnā ilā alBatrāʾ",
+        "safarna ila al-Batra'",
+        "safarna ila al Batra'",
+        "safarna ila alBatra'",
+        "safarna ila al-Batra",
+        "safarna ila al Batra",
+        "safarna ila alBatra",
+        "saafarnaa ilaa al-Batraa'",
+        "saafarnaa ilaa al Batraa'",
+        "saafarnaa ilaa alBatraa'",
+        "saafarnaa ilaa al-Batraa",
+        "saafarnaa ilaa al Batraa",
+        "saafarnaa ilaa alBatraa"
+      ],
+      "feedback": [
+        { "match": "ذَهَبْتُ إِلَى الْبَتْرَاءِ", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: ذَهَبْنَا." },
+        { "match": "ذهبت إلى البتراء", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: ذَهَبْنَا." },
+        { "match": "dhahabtu ilā l-Batrāʾ", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ilā l Batrāʾ", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ilā lBatrāʾ", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ila l-Batra'", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ila l Batra'", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ila lBatra'", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ila l-Batra", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ila l Batra", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ila lBatra", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ilaa l-Batraa'", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ilaa l Batraa'", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ilaa lBatraa'", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ilaa l-Batraa", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ilaa l Batraa", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "dhahabtu ilaa lBatraa", "message": "Almost: *dhahabtu* is \"I went\". For \"we\", use the ending *-nā*: *dhahabnā*." },
+        { "match": "نَذْهَبُ إِلَى الْبَتْرَاءِ", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use ذَهَبْنَا (*dhahabnā*)." },
+        { "match": "نذهب إلى البتراء", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use ذَهَبْنَا (*dhahabnā*)." },
+        { "match": "nadhhabu ilā l-Batrāʾ", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ilā l Batrāʾ", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ilā lBatrāʾ", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ila l-Batra'", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ila l Batra'", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ila lBatra'", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ila l-Batra", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ila l Batra", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ila lBatra", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ilaa l-Batraa'", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ilaa l Batraa'", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ilaa lBatraa'", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ilaa l-Batraa", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ilaa l Batraa", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "nadhhabu ilaa lBatraa", "message": "Almost: *nadhhabu* is the present, \"we go\". For the past, use *dhahabnā*." },
+        { "match": "ذهبنا إلي البتراء", "message": "Almost: at the end of this word the letter is ى (alif maqsura, no dots), said *ā*. ي with two dots below is *yāʾ*." },
+        { "match": "سافرنا إلي البتراء", "message": "Almost: at the end of this word the letter is ى (alif maqsura, no dots), said *ā*. ي with two dots below is *yāʾ*." },
+        { "match": "نحن ذهبنا إلي البتراء", "message": "Almost: at the end of this word the letter is ى (alif maqsura, no dots), said *ā*. ي with two dots below is *yāʾ*." }
+      ],
+      "solution": "**ذَهَبْنَا إِلَى الْبَتْرَاءِ** (*dhahabnā ilā l-Batrāʾ*). سَافَرْنَا (*sāfarnā*, we travelled) is fine too."
+    },
+    {
+      "id": "ae-past-didnt-understand",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Say **I didn't understand.** Use either of the two ways in this lesson. Type Arabic script (vowel marks optional) or transliteration.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "With لَمْ, use the present with a sukun at the end: أَفْهَمْ.",
+        "With مَا, use the past: فَهِمْتُ (*fahimtu*)."
+      ],
+      "answers": [
+        "لَمْ أَفْهَمْ",
+        "لم أفهم",
+        "مَا فَهِمْتُ",
+        "ما فهمت",
+        "أَنَا لَمْ أَفْهَمْ",
+        "أنا لم أفهم",
+        "lam afham",
+        "mā fahimtu",
+        "ma fahimtu",
+        "maa fahimtu",
+        "mā fahimt",
+        "ma fahimt",
+        "maa fahimt",
+        "ana lam afham"
+      ],
+      "feedback": [
+        { "match": "لَا أَفْهَمُ", "message": "Almost: لَا أَفْهَمُ is \"I don't understand\", in the present. For the past, use لَمْ أَفْهَمْ or مَا فَهِمْتُ." },
+        { "match": "لا أفهم", "message": "Almost: لَا أَفْهَمُ is \"I don't understand\", in the present. For the past, use لَمْ أَفْهَمْ or مَا فَهِمْتُ." },
+        { "match": "lā afhamu", "message": "Almost: *lā afhamu* is \"I don't understand\", in the present. For the past, use *lam afham* or *mā fahimtu*." },
+        { "match": "la afhamu", "message": "Almost: *lā afhamu* is \"I don't understand\", in the present. For the past, use *lam afham* or *mā fahimtu*." },
+        { "match": "laa afhamu", "message": "Almost: *lā afhamu* is \"I don't understand\", in the present. For the past, use *lam afham* or *mā fahimtu*." },
+        { "match": "lā afham", "message": "Almost: *lā afham* is \"I don't understand\", in the present. For the past, use *lam afham* or *mā fahimtu*." },
+        { "match": "la afham", "message": "Almost: *lā afham* is \"I don't understand\", in the present. For the past, use *lam afham* or *mā fahimtu*." },
+        { "match": "laa afham", "message": "Almost: *lā afham* is \"I don't understand\", in the present. For the past, use *lam afham* or *mā fahimtu*." },
+        { "match": "لَمْ فَهِمْتُ", "message": "Almost: لَمْ takes the jussive, not the past: لَمْ أَفْهَمْ. (The past goes with مَا: مَا فَهِمْتُ.)" },
+        { "match": "لم فهمت", "message": "Almost: لَمْ takes the jussive, not the past: لَمْ أَفْهَمْ. (The past goes with مَا: مَا فَهِمْتُ.)" },
+        { "match": "lam fahimtu", "message": "Almost: *lam* takes the jussive, not the past: *lam afham*. (The past goes with *mā*: *mā fahimtu*.)" }
+      ],
+      "solution": "**لَمْ أَفْهَمْ** (*lam afham*) or **مَا فَهِمْتُ** (*mā fahimtu*). Both mean \"I didn't understand\"; لَمْ is the more formal of the two."
+    },
+    {
+      "id": "ae-past-she-studied",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "دَرَسَ (*darasa*) is \"he studied\". Write **she studied**. Type Arabic script (vowel marks optional) or transliteration.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"She\" in the past ends in *-at*.",
+        "*daras-* + *-at*."
+      ],
+      "answers": [
+        "دَرَسَتْ",
+        "درست",
+        "هِيَ دَرَسَتْ",
+        "هي درست",
+        "darasat",
+        "hiya darasat"
+      ],
+      "feedback": [
+        { "match": "تَدْرُسُ", "message": "Almost: *tadrusu* is the present, \"she studies\". For the past, add *-at* to the stem: دَرَسَتْ (*darasat*)." },
+        { "match": "تدرس", "message": "Almost: *tadrusu* is the present, \"she studies\". For the past, add *-at* to the stem: دَرَسَتْ (*darasat*)." },
+        { "match": "tadrusu", "message": "Almost: *tadrusu* is the present, \"she studies\". For the past: *darasat*." },
+        { "match": "دَرَسْتُ", "message": "Almost: *darastu* is \"I studied\". \"She studied\" is دَرَسَتْ (*darasat*), with the vowel before the ت." },
+        { "match": "darastu", "message": "Almost: *darastu* is \"I studied\". \"She studied\" is *darasat*, with the vowel before the *t*." },
+        { "match": "هى درست", "message": "Almost: at the end of this word the letter is ي (*yāʾ*) with its two dots. ى without dots is alif maqsura, said *ā*. (Egyptian print often leaves the dots off; this course writes them.)" }
+      ],
+      "solution": "**دَرَسَتْ** (*darasat*), she studied. Compare دَرَسْتُ (*darastu*), I studied: without vowel marks both are written درست."
+    },
+    {
+      "id": "ae-past-translate-home",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate into English: رَجَعْنَا إِلَى الْبَيْتِ (*rajaʿnā ilā l-bayt*).",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "رَجَعَ (*rajaʿa*) is \"to come back, to return\"; the ending *-nā* is \"we\".",
+        "الْبَيْت (*al-bayt*) is \"the house\", or simply \"home\"."
+      ],
+      "answers": [
+        "we returned home",
+        "we came back home",
+        "we went back home",
+        "we returned to the house",
+        "we came back to the house",
+        "we went back to the house",
+        "we got back home",
+        "we have returned home",
+        "we have come back home",
+        "we went home",
+        "we came home"
+      ],
+      "solution": "**We came back home** (or returned, went back). رَجَعْنَا is *rajaʿ-* + *-nā*, we came back; إِلَى الْبَيْتِ is \"to the house\", which English usually says as \"home\"."
+    }
+  ]
+}

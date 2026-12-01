@@ -1,0 +1,269 @@
+{
+  "lesson": "idafa-and-relative-clauses",
+  "exercises": [
+    {
+      "id": "ae-idafa-door",
+      "type": "choice",
+      "prompt": "How do you say \"the door of the house\"?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "In an idafa, the first noun never takes the article.",
+        "The second noun is genitive and carries the article that makes the whole phrase definite."
+      ],
+      "options": [
+        { "id": "a", "label": "بَابُ الْبَيْتِ", "correct": true, "feedback": "Yes: no article on the first noun, a genitive with the article on the second." },
+        { "id": "b", "label": "الْبَابُ الْبَيْتِ", "correct": false, "feedback": "Not yet: the first noun of an idafa never takes the article." },
+        { "id": "c", "label": "بَابٌ الْبَيْتِ", "correct": false, "feedback": "Not yet: the first noun of an idafa never takes tanwin either." },
+        { "id": "d", "label": "بَابُ الْبَيْتُ", "correct": false, "feedback": "Not yet: the second noun of an idafa is always genitive: الْبَيْتِ, with a kasra." }
+      ],
+      "solution": "**بَابُ الْبَيْتِ.** The first noun has no article and no tanwin; the second is genitive. The article on the last noun makes the whole idafa definite."
+    },
+    {
+      "id": "ae-idafa-chain",
+      "type": "choice",
+      "prompt": "How do you say \"the key of the car door\" (the key of the door of the car)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This is a chain of three nouns: key, door, car.",
+        "Only the last noun takes the article; all but the first are genitive."
+      ],
+      "options": [
+        { "id": "a", "label": "مِفْتَاحُ بَابِ السَّيَّارَةِ", "correct": true, "feedback": "Yes: only the last noun has the article, and the second and third are genitive." },
+        { "id": "b", "label": "مِفْتَاحُ الْبَابِ السَّيَّارَةِ", "correct": false, "feedback": "Not yet: the middle noun owns the next one, so it cannot take the article." },
+        { "id": "c", "label": "الْمِفْتَاحُ بَابُ السَّيَّارَةِ", "correct": false, "feedback": "Not yet: the first noun takes no article, and the middle noun must be genitive: بَابِ." }
+      ],
+      "solution": "**مِفْتَاحُ بَابِ السَّيَّارَةِ.** In a chain, every noun owns the next. Only the last has the article, and every noun after the first is genitive."
+    },
+    {
+      "id": "ae-idafa-new-director",
+      "type": "choice",
+      "prompt": "Which phrase means \"the company's new director\" (the director is new)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The adjective comes after the whole idafa.",
+        "It must match the director: masculine and, here, nominative."
+      ],
+      "options": [
+        { "id": "a", "label": "مُدِيرُ الشَّرِكَةِ الْجَدِيدُ", "correct": true, "feedback": "Yes: الْجَدِيدُ is masculine and nominative, like مُدِيرُ, so it describes the director." },
+        { "id": "b", "label": "مُدِيرُ الشَّرِكَةِ الْجَدِيدَةِ", "correct": false, "feedback": "Not yet: الْجَدِيدَةِ is feminine and genitive, like الشَّرِكَةِ: that is \"the director of the new company\"." },
+        { "id": "c", "label": "مُدِيرُ الْجَدِيدُ الشَّرِكَةِ", "correct": false, "feedback": "Not yet: nothing may stand between the nouns of an idafa. The adjective goes to the end." }
+      ],
+      "solution": "**مُدِيرُ الشَّرِكَةِ الْجَدِيدُ.** The adjective waits until the end of the idafa, and its gender, case and definiteness show which noun it describes. مُدِيرُ الشَّرِكَةِ الْجَدِيدَةِ is the director of the new company."
+    },
+    {
+      "id": "ae-idafa-feminine-plural",
+      "type": "choice",
+      "prompt": "Which word completes **الطَّالِبَاتُ ___ يَدْرُسْنَ مَعِي** (the students, women, who study with me)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The noun is a plural of women.",
+        "Plural relative pronouns are for people: one for men, one for women."
+      ],
+      "options": [
+        { "id": "a", "label": "الَّذِي", "correct": false, "feedback": "Not yet: الَّذِي is masculine singular." },
+        { "id": "b", "label": "الَّذِينَ", "correct": false, "feedback": "Not yet: الَّذِينَ is for men, or a mixed group. For women it is اللَّوَاتِي or اللَّاتِي." },
+        { "id": "c", "label": "اللَّوَاتِي", "correct": true, "feedback": "Yes: the feminine plural for people. اللَّاتِي is also correct." }
+      ],
+      "solution": "**الطَّالِبَاتُ اللَّوَاتِي يَدْرُسْنَ مَعِي.** For a plural of women, use اللَّوَاتِي or اللَّاتِي; for men or a mixed group, الَّذِينَ. The verb يَدْرُسْنَ is the feminine plural present."
+    },
+    {
+      "id": "ae-idafa-things",
+      "type": "choice",
+      "prompt": "Which word completes **الْكُتُبُ ___ اشْتَرَيْتُهَا** (the books that I bought)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Books are not people.",
+        "A non-human plural is treated as a feminine singular."
+      ],
+      "options": [
+        { "id": "a", "label": "الَّتِي", "correct": true, "feedback": "Yes: a non-human plural takes the feminine singular الَّتِي, and the returning pronoun is ـهَا." },
+        { "id": "b", "label": "الَّذِينَ", "correct": false, "feedback": "Not yet: الَّذِينَ is for people. Books take the feminine singular." },
+        { "id": "c", "label": "الَّذِي", "correct": false, "feedback": "Not yet: كِتَاب alone would take الَّذِي, but its plural كُتُب is treated as feminine singular." }
+      ],
+      "solution": "**الْكُتُبُ الَّتِي اشْتَرَيْتُهَا.** Non-human plurals agree as feminine singulars everywhere: in adjectives, verbs, pronouns and relative pronouns. That is why the returning pronoun is ـهَا."
+    },
+    {
+      "id": "ae-idafa-indefinite",
+      "type": "choice",
+      "prompt": "How do you say \"I have a friend who lives in Cairo\"?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"A friend\" is indefinite.",
+        "After an indefinite noun, Arabic uses no relative pronoun."
+      ],
+      "options": [
+        { "id": "a", "label": "عِنْدِي صَدِيقٌ الَّذِي يَسْكُنُ فِي الْقَاهِرَةِ", "correct": false, "feedback": "Not yet: الَّذِي follows only definite nouns. After صَدِيقٌ the clause follows directly." },
+        { "id": "b", "label": "عِنْدِي صَدِيقٌ يَسْكُنُ فِي الْقَاهِرَةِ", "correct": true, "feedback": "Yes: after an indefinite noun the clause follows with no relative pronoun." },
+        { "id": "c", "label": "عِنْدِي الصَّدِيقُ يَسْكُنُ فِي الْقَاهِرَةِ", "correct": false, "feedback": "Not yet: that would say something like \"I have the friend, he lives in Cairo\". Keep the friend indefinite." }
+      ],
+      "solution": "**عِنْدِي صَدِيقٌ يَسْكُنُ فِي الْقَاهِرَةِ.** After an indefinite noun, Arabic adds the clause directly. With a definite noun you need the relative pronoun: صَدِيقِي الَّذِي يَسْكُنُ فِي الْقَاهِرَةِ (my friend who lives in Cairo)."
+    },
+    {
+      "id": "ae-idafa-lived-in",
+      "type": "choice",
+      "prompt": "How do you say \"the flat that I lived in\"?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The flat is not the subject of \"I lived\".",
+        "The clause needs a pronoun that points back to the flat: \"in it\"."
+      ],
+      "options": [
+        { "id": "a", "label": "الشَّقَّةُ الَّتِي سَكَنْتُ", "correct": false, "feedback": "Not yet: the clause must point back to the flat: سَكَنْتُ فِيهَا, \"I lived in it\"." },
+        { "id": "b", "label": "الشَّقَّةُ الَّتِي سَكَنْتُ فِيهَا", "correct": true, "feedback": "Yes: the returning pronoun فِيهَا points back to الشَّقَّة." },
+        { "id": "c", "label": "الشَّقَّةُ الَّذِي سَكَنْتُ فِيهِ", "correct": false, "feedback": "Not yet: شَقَّة is feminine, so it takes الَّتِي and the pronoun ـهَا." }
+      ],
+      "solution": "**الشَّقَّةُ الَّتِي سَكَنْتُ فِيهَا**, literally \"the flat that I lived in it\". Unless the noun is the subject of the clause, the clause contains a pronoun pointing back to it, called الْعَائِد."
+    },
+    {
+      "id": "ae-idafa-two-bedrooms",
+      "type": "choice",
+      "prompt": "Which phrase means \"two bedrooms\" (two rooms of sleep)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"Two rooms\" is a dual, and here it is the first noun of an idafa.",
+        "A dual loses its final ن when it begins an idafa."
+      ],
+      "options": [
+        { "id": "a", "label": "غُرْفَتَانِ نَوْمٍ", "correct": false, "feedback": "Not yet: when a dual is the first noun of an idafa, its ن falls away." },
+        { "id": "b", "label": "غُرْفَتَا نَوْمٍ", "correct": true, "feedback": "Yes: the dual drops its ن in an idafa." },
+        { "id": "c", "label": "غُرْفَتَا النَّوْمُ", "correct": false, "feedback": "Not yet: the second noun of an idafa is genitive, and here \"two bedrooms\" is indefinite." }
+      ],
+      "solution": "**غُرْفَتَا نَوْمٍ.** The dual غُرْفَتَانِ loses its ن as the first noun of an idafa, as does the sound masculine plural: مُوَظَّفُو الشَّرِكَةِ (the company's employees)."
+    },
+    {
+      "id": "ae-idafa-moroccan-of",
+      "type": "choice",
+      "prompt": "Each spoken variety has a word meaning \"belonging to\", used alongside the idafa. In which variety do you hear ديال?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Egyptian has بتاع, and Levantine تبع.",
+        "This one comes from the far west of the Arab world."
+      ],
+      "options": [
+        { "id": "a", "label": "Moroccan", "correct": true, "feedback": "Yes: Moroccan Arabic uses ديال." },
+        { "id": "b", "label": "Egyptian", "correct": false, "feedback": "Not yet: Egyptian uses بتاع." },
+        { "id": "c", "label": "Iraqi", "correct": false, "feedback": "Not yet: Iraqi and Gulf Arabic use مال." }
+      ],
+      "solution": "**Moroccan.** As people write them: Egyptian بتاع, Levantine تبع, Gulf and Iraqi مال, Moroccan ديال. All the varieties also keep the idafa, and the written standard uses the idafa alone."
+    },
+    {
+      "id": "ae-idafa-students-book",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Write **the student's book** (the book of the student). Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"Book\" is كِتَاب and \"the student\" is الطَّالِب.",
+        "The first noun takes no article."
+      ],
+      "answers": [
+        "كِتَابُ الطَّالِبِ",
+        "كتاب الطالب"
+      ],
+      "feedback": [
+        { "match": "الْكِتَابُ الطَّالِبِ", "message": "Almost: in an idafa the first noun takes no article: كِتَابُ الطَّالِبِ." },
+        { "match": "الكتاب الطالب", "message": "Almost: in an idafa the first noun takes no article: كِتَابُ الطَّالِبِ." },
+        { "match": "الْكِتَابُ الطَّالِبُ", "message": "Almost: in an idafa the first noun takes no article: كِتَابُ الطَّالِبِ." },
+        { "match": "طَالِبُ الْكِتَابِ", "message": "Almost, but the other way round: the thing owned comes first, the owner second: كِتَابُ الطَّالِبِ." },
+        { "match": "طالب الكتاب", "message": "Almost, but the other way round: the thing owned comes first, the owner second: كِتَابُ الطَّالِبِ." }
+      ],
+      "solution": "**كِتَابُ الطَّالِبِ.** The thing owned comes first, with no article and no tanwin; the owner follows in the genitive, with the article."
+    },
+    {
+      "id": "ae-idafa-book-i-read",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Write **the book that I read**, using a relative pronoun. Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"The book\" is masculine and definite, so it takes الَّذِي.",
+        "\"I read\" is قَرَأْتُ; add the pronoun that points back to the book: ـهُ."
+      ],
+      "answers": [
+        "الْكِتَابُ الَّذِي قَرَأْتُهُ",
+        "الكتاب الذي قرأته",
+        "الْكِتَابُ الَّذِي قَرَأْتُ",
+        "الكتاب الذي قرأت"
+      ],
+      "feedback": [
+        { "match": "الْكِتَابُ الَّتِي قَرَأْتُهَا", "message": "Almost: كِتَاب is masculine, so it takes الَّذِي and the pronoun ـهُ." },
+        { "match": "الكتاب التي قرأتها", "message": "Almost: كِتَاب is masculine, so it takes الَّذِي and the pronoun ـهُ." },
+        { "match": "كِتَابٌ الَّذِي قَرَأْتُهُ", "message": "Almost: الَّذِي follows a definite noun: الْكِتَابُ." },
+        { "match": "كتاب الذي قرأته", "message": "Almost: الَّذِي follows a definite noun: الْكِتَابُ." },
+        { "match": "الْكِتَابُ الَّذِينَ قَرَأْتُهُ", "message": "Almost: الَّذِينَ is a plural, for people. A single book takes الَّذِي." },
+        { "match": "الكتاب الذين قرأته", "message": "Almost: الَّذِينَ is a plural, for people. A single book takes الَّذِي." },
+        { "match": "الكتاب الذى قرأته", "message": "Almost: at the end of this word the letter is ي (*yāʾ*) with its two dots. ى without dots is alif maqsura, said *ā*. (Egyptian print often leaves the dots off; this course writes them.)" },
+        { "match": "الكتاب الذى قرأت", "message": "Almost: at the end of this word the letter is ي (*yāʾ*) with its two dots. ى without dots is alif maqsura, said *ā*. (Egyptian print often leaves the dots off; this course writes them.)" }
+      ],
+      "solution": "**الْكِتَابُ الَّذِي قَرَأْتُهُ**, literally \"the book that I read it\". With a direct object, literary prose sometimes drops the returning pronoun (الْكِتَابُ الَّذِي قَرَأْتُ), and that is accepted here too, but keeping it is never wrong."
+    },
+    {
+      "id": "ae-idafa-every-day",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Write **every day**. Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"Every\" is كُلّ, a noun that takes an idafa.",
+        "With a singular indefinite noun, كُلّ means \"every\"."
+      ],
+      "answers": [
+        "كُلَّ يَوْمٍ",
+        "كل يوم",
+        "كُلُّ يَوْمٍ"
+      ],
+      "feedback": [
+        { "match": "كُلُّ الْأَيَّامِ", "message": "Almost: that is \"all the days\". With a singular indefinite noun, كُلّ means \"every\": كُلَّ يَوْمٍ." },
+        { "match": "كل الأيام", "message": "Almost: that is \"all the days\". With a singular indefinite noun, كُلّ means \"every\": كُلَّ يَوْمٍ." },
+        { "match": "كُلُّ الْيَوْمِ", "message": "Almost: that is \"all day, the whole day\". For \"every day\", use an indefinite singular: كُلَّ يَوْمٍ." },
+        { "match": "كل اليوم", "message": "Almost: that is \"all day, the whole day\". For \"every day\", use an indefinite singular: كُلَّ يَوْمٍ." }
+      ],
+      "solution": "**كُلَّ يَوْمٍ.** كُلّ + an indefinite singular means \"every\"; كُلّ + a definite plural means \"all the\" (كُلُّ الطُّلَّابِ); كُلّ + a definite singular means \"the whole\" (كُلُّ الْيَوْمِ, all day). As an adverb of time, \"every day\" is accusative, كُلَّ; other cases are accepted here too."
+    },
+    {
+      "id": "ae-idafa-translate",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate into English: **أَبْحَثُ عَنْ شَقَّةٍ فِيهَا شُرْفَةٌ**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "أَبْحَثُ عَنْ means \"I am looking for\".",
+        "After the indefinite شَقَّةٍ, the clause فِيهَا شُرْفَةٌ (in it, a balcony) needs no relative pronoun."
+      ],
+      "answers": [
+        "i'm looking for a flat with a balcony",
+        "i am looking for a flat with a balcony",
+        "i'm looking for a flat that has a balcony",
+        "i am looking for a flat that has a balcony",
+        "i'm looking for a flat which has a balcony",
+        "i am looking for a flat which has a balcony",
+        "i'm looking for an apartment with a balcony",
+        "i am looking for an apartment with a balcony",
+        "i'm looking for an apartment that has a balcony",
+        "i am looking for an apartment that has a balcony",
+        "i'm looking for an apartment which has a balcony",
+        "i am looking for an apartment which has a balcony",
+        "i look for a flat with a balcony",
+        "i look for a flat that has a balcony",
+        "i'm searching for a flat with a balcony",
+        "i am searching for a flat with a balcony",
+        "i'm searching for an apartment with a balcony",
+        "i am searching for an apartment with a balcony"
+      ],
+      "solution": "**I'm looking for a flat that has a balcony**, or \"with a balcony\". Word for word: \"I look for a flat, in it a balcony\". After an indefinite noun, Arabic adds the clause with no relative pronoun."
+    }
+  ]
+}

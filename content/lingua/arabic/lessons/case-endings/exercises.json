@@ -1,0 +1,253 @@
+{
+  "lesson": "case-endings",
+  "exercises": [
+    {
+      "id": "ae-case-subject",
+      "type": "choice",
+      "prompt": "In **ذَهَبَ الطَّالِبُ إِلَى الْجَامِعَةِ** (the student went to the university), what case is الطَّالِبُ in, and why?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Who did the going?",
+        "The subject of a verb takes the case whose vowel is a damma."
+      ],
+      "options": [
+        { "id": "a", "label": "Nominative: it is the subject of the verb", "correct": true, "feedback": "Yes: the student does the going, so الطَّالِبُ is the subject, nominative, with a damma." },
+        { "id": "b", "label": "Accusative: it is the object of the verb", "correct": false, "feedback": "Not yet: the student is not the thing gone to; he is the one who goes. The object would end in a fatha." },
+        { "id": "c", "label": "Genitive: it comes after a preposition", "correct": false, "feedback": "Not yet: the preposition إِلَى comes after it and governs الْجَامِعَةِ, which is genitive." }
+      ],
+      "solution": "**Nominative.** الطَّالِبُ is the subject of ذَهَبَ, so it takes a damma. الْجَامِعَةِ, after the preposition إِلَى, is genitive, with a kasra."
+    },
+    {
+      "id": "ae-case-object",
+      "type": "choice",
+      "prompt": "Which word completes **قَرَأْتُ ___ أَمْسِ** (I read the book yesterday)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The book is what was read: the object.",
+        "The object of a verb is accusative, with a fatha."
+      ],
+      "options": [
+        { "id": "a", "label": "الْكِتَابُ", "correct": false, "feedback": "Not yet: the damma is for the subject. The book is the thing read, the object." },
+        { "id": "b", "label": "الْكِتَابَ", "correct": true, "feedback": "Yes: the object of قَرَأْتُ is accusative, with a fatha." },
+        { "id": "c", "label": "الْكِتَابِ", "correct": false, "feedback": "Not yet: the kasra is for the genitive, after a preposition or in an idafa. There is no preposition here." }
+      ],
+      "solution": "**قَرَأْتُ الْكِتَابَ أَمْسِ.** The object of a verb is accusative: a fatha when definite, the tanwin ًا when indefinite (قَرَأْتُ كِتَابًا, I read a book)."
+    },
+    {
+      "id": "ae-case-preposition",
+      "type": "choice",
+      "prompt": "Which word completes **نَسْكُنُ فِي ___ قَدِيمٍ** (we live in an old house)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the word before the gap: a preposition.",
+        "The adjective قَدِيمٍ already shows the case the noun must have."
+      ],
+      "options": [
+        { "id": "a", "label": "بَيْتٌ", "correct": false, "feedback": "Not yet: the nominative tanwin is for a subject or predicate. After فِي the noun is genitive." },
+        { "id": "b", "label": "بَيْتًا", "correct": false, "feedback": "Not yet: that is the accusative. After a preposition the noun is genitive." },
+        { "id": "c", "label": "بَيْتٍ", "correct": true, "feedback": "Yes: after فِي the noun is genitive, and its adjective قَدِيمٍ matches it." }
+      ],
+      "solution": "**نَسْكُنُ فِي بَيْتٍ قَدِيمٍ.** A noun after a preposition is genitive, and its adjective takes the same case, gender, number and definiteness: بَيْتٍ قَدِيمٍ, both with kasra tanwin."
+    },
+    {
+      "id": "ae-case-feminine-plural",
+      "type": "choice",
+      "prompt": "How do you say \"I saw the (women) teachers\"?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The teachers are the object, so they are accusative.",
+        "The sound feminine plural has a surprise in the accusative."
+      ],
+      "options": [
+        { "id": "a", "label": "رَأَيْتُ الْمُعَلِّمَاتُ", "correct": false, "feedback": "Not yet: the damma is the nominative, for a subject. The teachers are the object here." },
+        { "id": "b", "label": "رَأَيْتُ الْمُعَلِّمَاتَ", "correct": false, "feedback": "Not yet: a reasonable guess, since most nouns take a fatha in the accusative, but the sound feminine plural never does." },
+        { "id": "c", "label": "رَأَيْتُ الْمُعَلِّمَاتِ", "correct": true, "feedback": "Yes: the sound feminine plural takes a kasra in the accusative, the same as in the genitive." }
+      ],
+      "solution": "**رَأَيْتُ الْمُعَلِّمَاتِ.** The sound feminine plural has two forms: ـَاتُ (ـَاتٌ) in the nominative, and ـَاتِ (ـَاتٍ) in both the accusative and the genitive."
+    },
+    {
+      "id": "ae-case-diptote",
+      "type": "choice",
+      "prompt": "In **جَاءَ طُلَّابٌ مِنْ مَدَارِسَ كَثِيرَةٍ** (students came from many schools), why does مَدَارِسَ end in a fatha after the preposition مِنْ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Notice that مَدَارِسَ has no tanwin either.",
+        "Some plural patterns are \"barred from full declension\"."
+      ],
+      "options": [
+        { "id": "a", "label": "It is the object of the verb", "correct": false, "feedback": "Not yet: the subject of جَاءَ is طُلَّابٌ, and مَدَارِسَ comes after a preposition, so it is genitive." },
+        { "id": "b", "label": "It is a diptote: its indefinite genitive takes a fatha and no tanwin", "correct": true, "feedback": "Yes: مَدَارِس, on the pattern مَفَاعِل, is a diptote. It is genitive here, but shows it with a fatha." },
+        { "id": "c", "label": "Plurals always take a fatha", "correct": false, "feedback": "Not yet: most plurals take the normal endings, such as مِنْ كُتُبٍ كَثِيرَةٍ. مَدَارِس belongs to a special group." }
+      ],
+      "solution": "**It is a diptote.** Broken plurals on patterns such as مَفَاعِل (مَدَارِس, مَكَاتِب) take no tanwin, and their indefinite genitive ends in a fatha. With the article it is normal again: فِي الْمَدَارِسِ. The adjective كَثِيرَةٍ is not a diptote, so it takes an ordinary kasra tanwin."
+    },
+    {
+      "id": "ae-case-dual",
+      "type": "choice",
+      "prompt": "Which word completes **تَكَلَّمْتُ مَعَ ___** (I spoke with the two engineers)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Two engineers\" is a dual.",
+        "After a preposition, the dual has the same form as in the accusative."
+      ],
+      "options": [
+        { "id": "a", "label": "الْمُهَنْدِسَانِ", "correct": false, "feedback": "Not yet: ـَانِ is the nominative dual, for a subject. After مَعَ the noun is genitive." },
+        { "id": "b", "label": "الْمُهَنْدِسَيْنِ", "correct": true, "feedback": "Yes: the dual takes ـَيْنِ in the accusative and the genitive." },
+        { "id": "c", "label": "الْمُهَنْدِسِينَ", "correct": false, "feedback": "Not yet: ـِينَ is the sound masculine plural, \"the engineers\", more than two. The dual is ـَيْنِ, with a fatha before the ي." }
+      ],
+      "solution": "**تَكَلَّمْتُ مَعَ الْمُهَنْدِسَيْنِ.** The dual has two forms: ـَانِ (nominative) and ـَيْنِ (accusative and genitive). Compare the sound masculine plural, ـُونَ and ـِينَ: the vowel before the ي tells them apart in vocalised text."
+    },
+    {
+      "id": "ae-case-five-nouns",
+      "type": "choice",
+      "prompt": "Which word completes **سَلَّمْتُ عَلَى ___ يُوسُفَ** (I greeted Abu Yusuf)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Abu Yusuf\" is an idafa whose first noun is one of the five nouns.",
+        "After the preposition عَلَى, it must be genitive, with a long vowel."
+      ],
+      "options": [
+        { "id": "a", "label": "أَبُو", "correct": false, "feedback": "Not yet: أَبُو is the nominative, as in the name on its own. After عَلَى it changes." },
+        { "id": "b", "label": "أَبَا", "correct": false, "feedback": "Not yet: أَبَا is the accusative, for an object. After a preposition you need the genitive." },
+        { "id": "c", "label": "أَبِي", "correct": true, "feedback": "Yes: after a preposition, أَبُو becomes أَبِي." }
+      ],
+      "solution": "**سَلَّمْتُ عَلَى أَبِي يُوسُفَ.** The five nouns lengthen their case vowel in an idafa: أَبُو (nominative), أَبَا (accusative), أَبِي (genitive). The change is written, so it is said even in everyday reading."
+    },
+    {
+      "id": "ae-case-pause-an",
+      "type": "choice",
+      "prompt": "How does a careful reader end the sentence **رَأَيْتُ بَيْتًا** (I saw a house) in pause?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In pause, short vowels and the tanwin -un and -in fall silent.",
+        "The accusative tanwin -an behaves differently."
+      ],
+      "options": [
+        { "id": "a", "label": "With -an, exactly as written", "correct": false, "feedback": "Not yet: inside a phrase it is -an, but at a pause the n is dropped." },
+        { "id": "b", "label": "With a long ā", "correct": true, "feedback": "Yes: in pause the accusative tanwin -an becomes a long ā." },
+        { "id": "c", "label": "With no vowel at all, as if it had a sukun", "correct": false, "feedback": "Not yet: that is what happens to -un and -in. The -an, written with an alif, becomes a long ā." }
+      ],
+      "solution": "**With a long ā**, as if it were written بَيْتَا. In pause, a short vowel, -un and -in fall silent; -an becomes ā; and a taa marbuta is read as a final h or just a."
+    },
+    {
+      "id": "ae-case-who",
+      "type": "choice",
+      "prompt": "Where do you hear every case ending, even at the end of a line?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Even news readers drop the ending at a pause.",
+        "Think of the most formal and musical kind of Arabic."
+      ],
+      "options": [
+        { "id": "a", "label": "In everyday conversation", "correct": false, "feedback": "Not yet: the spoken varieties have no case endings at all, apart from a few frozen words such as شُكْرًا." },
+        { "id": "b", "label": "In a news bulletin", "correct": false, "feedback": "Not yet: news readers say most endings inside a phrase, but drop them in pause." },
+        { "id": "c", "label": "In classical poetry", "correct": true, "feedback": "Yes: poetry keeps every ending, and often lengthens the last vowel of a line." }
+      ],
+      "solution": "**In classical poetry.** Poetry keeps every ending, even at the end of the line. News and formal speeches pronounce most endings but drop them in pause; everyday reading drops nearly all short ones; the spoken varieties have none."
+    },
+    {
+      "id": "ae-case-new-book",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Complete **قَرَأْتُ ___** with \"a new book\". Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The book is the object, and it is indefinite.",
+        "The indefinite accusative is written with an alif, on the noun and on its adjective."
+      ],
+      "answers": [
+        "كِتَابًا جَدِيدًا",
+        "كتابا جديدا",
+        "قَرَأْتُ كِتَابًا جَدِيدًا",
+        "قرأت كتابا جديدا"
+      ],
+      "feedback": [
+        { "match": "كِتَابٌ جَدِيدٌ", "message": "Almost: the book is the object, so it is accusative: كِتَابًا جَدِيدًا, with an alif on both words." },
+        { "match": "كتاب جديد", "message": "Almost: the book is the object, so it is accusative: كِتَابًا جَدِيدًا, with an alif on both words." },
+        { "match": "قَرَأْتُ كِتَابٌ جَدِيدٌ", "message": "Almost: the book is the object, so it is accusative: كِتَابًا جَدِيدًا, with an alif on both words." },
+        { "match": "قرأت كتاب جديد", "message": "Almost: the book is the object, so it is accusative: كِتَابًا جَدِيدًا, with an alif on both words." },
+        { "match": "كِتَابًا جَدِيدٌ", "message": "Almost: the adjective takes the same case as its noun: كِتَابًا جَدِيدًا." },
+        { "match": "كتابا جديد", "message": "Almost: the adjective takes the same case as its noun: كِتَابًا جَدِيدًا." }
+      ],
+      "solution": "**قَرَأْتُ كِتَابًا جَدِيدًا.** (I read a new book.) The object is accusative and indefinite, so it takes the tanwin ًا, written with an alif, and the adjective matches it."
+    },
+    {
+      "id": "ae-case-engineers",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Put الْمُهَنْدِسُونَ (the engineers) into the sentence **قَابَلْتُ ___** (I met …) as its object, and type the whole sentence. Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The engineers are the object: accusative.",
+        "The sound masculine plural has one form for the accusative and genitive."
+      ],
+      "answers": [
+        "قَابَلْتُ الْمُهَنْدِسِينَ",
+        "قابلت المهندسين",
+        "الْمُهَنْدِسِينَ",
+        "المهندسين"
+      ],
+      "feedback": [
+        { "match": "قَابَلْتُ الْمُهَنْدِسُونَ", "message": "Almost: ـُونَ is the nominative. As the object, the engineers take ـِينَ: الْمُهَنْدِسِينَ." },
+        { "match": "قابلت المهندسون", "message": "Almost: ـُونَ is the nominative. As the object, the engineers take ـِينَ: الْمُهَنْدِسِينَ." },
+        { "match": "الْمُهَنْدِسُونَ", "message": "Almost: ـُونَ is the nominative. As the object, the engineers take ـِينَ: الْمُهَنْدِسِينَ." },
+        { "match": "المهندسون", "message": "Almost: ـُونَ is the nominative. As the object, the engineers take ـِينَ: الْمُهَنْدِسِينَ." }
+      ],
+      "solution": "**قَابَلْتُ الْمُهَنْدِسِينَ.** The sound masculine plural ends in ـُونَ in the nominative and ـِينَ in the accusative and genitive. The change is a whole syllable, so it is said in every kind of reading."
+    },
+    {
+      "id": "ae-case-with-abu",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Put **أَبُو أَحْمَدَ** after the preposition مَعَ (with). Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "After a preposition, the noun is genitive.",
+        "أَبُو is one of the five nouns: its genitive has a long ī."
+      ],
+      "answers": [
+        "مَعَ أَبِي أَحْمَدَ",
+        "مع أبي أحمد"
+      ],
+      "feedback": [
+        { "match": "مَعَ أَبُو أَحْمَدَ", "message": "Almost: after مَعَ, أَبُو becomes genitive: أَبِي. So مَعَ أَبِي أَحْمَدَ." },
+        { "match": "مع أبو أحمد", "message": "Almost: after مَعَ, أَبُو becomes genitive: أَبِي. So مَعَ أَبِي أَحْمَدَ." },
+        { "match": "مَعَ أَبَا أَحْمَدَ", "message": "Almost: أَبَا is the accusative. After مَعَ you need the genitive: أَبِي." },
+        { "match": "مع أبا أحمد", "message": "Almost: أَبَا is the accusative. After مَعَ you need the genitive: أَبِي." },
+        { "match": "مع أبى أحمد", "message": "Almost: at the end of this word the letter is ي (*yāʾ*) with its two dots. ى without dots is alif maqsura, said *ā*. (Egyptian print often leaves the dots off; this course writes them.)" }
+      ],
+      "solution": "**مَعَ أَبِي أَحْمَدَ** (with Abu Ahmad). أَبُو becomes أَبِي in the genitive. And أَحْمَدَ, a diptote, keeps its fatha: as the second noun of the idafa it is genitive too."
+    },
+    {
+      "id": "ae-case-translate",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate into English: **كِتَابُ الطَّالِبِ جَدِيدٌ**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "كِتَابُ الطَّالِبِ is an idafa: \"the book of the student\".",
+        "The predicate جَدِيدٌ is indefinite, so the sentence says the book IS new."
+      ],
+      "answers": [
+        "the student's book is new",
+        "the book of the student is new",
+        "the student's book is brand new",
+        "the students book is new"
+      ],
+      "solution": "**The student's book is new.** كِتَابُ الطَّالِبِ is an idafa (its second noun, الطَّالِبِ, is genitive), and it is the subject of a nominal sentence; the indefinite adjective جَدِيدٌ is its predicate, so both parts are nominative."
+    }
+  ]
+}

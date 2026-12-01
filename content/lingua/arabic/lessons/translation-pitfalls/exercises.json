@@ -1,0 +1,253 @@
+{
+  "lesson": "translation-pitfalls",
+  "exercises": [
+    {
+      "id": "ae-translation-daily",
+      "type": "choice",
+      "prompt": "Which is the most natural Arabic for \"on a daily basis\"?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Arabic has a single adverb for it.",
+        "It ends in -an, written with tanwin on the yaa."
+      ],
+      "options": [
+        { "id": "a", "label": "على أساس يومي", "correct": false, "feedback": "Not yet: this is a word-for-word calque. It is understood, but it sounds translated." },
+        { "id": "b", "label": "يوميًّا", "correct": true, "feedback": "Yes: one adverb, \"daily\". كل يوم is just as good." },
+        { "id": "c", "label": "في نهاية اليوم", "correct": false, "feedback": "Not yet: that means \"at the end of the day\", taken literally." }
+      ],
+      "solution": "**يوميًّا** (or كل يوم). على أساس يومي copies the English \"on a … basis\"; Arabic says the same in one word."
+    },
+    {
+      "id": "ae-translation-took-place",
+      "type": "choice",
+      "prompt": "Translate \"The conference took place in Tunis.\"",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Take place\" is not about taking or places in Arabic.",
+        "Conferences are \"held\": the passive of عقد."
+      ],
+      "options": [
+        { "id": "a", "label": "أخذ المؤتمر مكانًا في تونس", "correct": false, "feedback": "Not yet: this is a calque, and it means \"the conference occupied a place in Tunis\"." },
+        { "id": "b", "label": "عُقد المؤتمر في تونس", "correct": true, "feedback": "Yes: \"the conference was held in Tunis\", the usual way to say it." },
+        { "id": "c", "label": "كان المؤتمر مكانًا في تونس", "correct": false, "feedback": "Not yet: this says \"the conference was a place in Tunis\"." }
+      ],
+      "solution": "**عُقد المؤتمر في تونس.** Events are \"held\" (عُقد، أقيم), and things \"happen\" (جرى، وقع). أخذ مكانًا is a classic false calque of \"take place\"."
+    },
+    {
+      "id": "ae-translation-by-minister",
+      "type": "choice",
+      "prompt": "Which is the best Arabic for \"The letter was written by the minister\"?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "English names the doer, so Arabic prefers an active verb.",
+        "Verb, subject, object."
+      ],
+      "options": [
+        { "id": "a", "label": "كُتبت الرسالة من قبل الوزير", "correct": false, "feedback": "Not yet: common in the press, but من قبل is a calque of \"by\". With a named doer, Arabic prefers the active." },
+        { "id": "b", "label": "تمت كتابة الرسالة من قبل الوزير", "correct": false, "feedback": "Not yet: two layers of padding, تمّ and من قبل, for a simple fact." },
+        { "id": "c", "label": "كتب الوزير الرسالة", "correct": true, "feedback": "Yes: active, short and clear." }
+      ],
+      "solution": "**كتب الوزيرُ الرسالةَ.** When English names the doer with \"by\", Arabic usually makes that doer the subject of an active verb. Keep the passive for when the doer is unknown or unimportant: كُتبت الرسالة على عجل (the letter was written in haste)."
+    },
+    {
+      "id": "ae-translation-benzine",
+      "type": "choice",
+      "prompt": "A friend in Amman says she must stop to buy بنزين. What does she need?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "She is driving.",
+        "It is a false friend of an English chemical name."
+      ],
+      "options": [
+        { "id": "a", "label": "Petrol (gasoline) for the car", "correct": true, "feedback": "Yes: in everyday Arabic بنزين is petrol." },
+        { "id": "b", "label": "A chemical solvent", "correct": false, "feedback": "Not yet: outside a chemistry text, بنزين is fuel for the car." },
+        { "id": "c", "label": "Medicine from a pharmacy", "correct": false, "feedback": "Not yet: she is going to a petrol station, not a pharmacy." }
+      ],
+      "solution": "**Petrol.** بنزين is the everyday word for petrol (gasoline); a petrol station is محطة بنزين or محطة وقود. It is a false friend of English \"benzene\"."
+    },
+    {
+      "id": "ae-translation-routine",
+      "type": "choice",
+      "prompt": "A newspaper complains about الروتين في الدوائر الحكومية. What is it complaining about?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "الدوائر الحكومية are government departments.",
+        "In this context the borrowed word has a negative meaning."
+      ],
+      "options": [
+        { "id": "a", "label": "Red tape: slow, rigid bureaucratic procedures", "correct": true, "feedback": "Yes: روتين very often means bureaucracy and red tape." },
+        { "id": "b", "label": "The staff's daily exercise routine", "correct": false, "feedback": "Not yet: in government departments, روتين is the paperwork, not the gym." },
+        { "id": "c", "label": "A television programme", "correct": false, "feedback": "Not yet: think of what people complain about in government offices." }
+      ],
+      "solution": "**Red tape.** Arabic borrowed \"routine\" and gave it a sharper meaning: الروتين الحكومي is the slow, rigid procedure of offices. It can still mean a daily routine, but in the press it is usually a complaint."
+    },
+    {
+      "id": "ae-translation-it-important",
+      "type": "choice",
+      "prompt": "Translate \"It is important to read every day.\"",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The English \"it\" points at nothing. Do not translate it.",
+        "Start with \"from the important\"."
+      ],
+      "options": [
+        { "id": "a", "label": "هو مهم أن نقرأ كل يوم", "correct": false, "feedback": "Not yet: هو translates the empty English \"it\", which Arabic does not need." },
+        { "id": "b", "label": "من المهم أن نقرأ كل يوم", "correct": true, "feedback": "Yes: من المهم أن … is the usual frame." },
+        { "id": "c", "label": "إنه القراءة مهم كل يوم", "correct": false, "feedback": "Not yet: this mixes two structures and the agreement is wrong." }
+      ],
+      "solution": "**من المهم أن نقرأ كل يوم** (or من المهم القراءة يوميًّا). The English dummy \"it\" has no Arabic equivalent; the predicate من المهم comes first and the أن-clause is the subject."
+    },
+    {
+      "id": "ae-translation-two-companies",
+      "type": "choice",
+      "prompt": "Translate \"The two companies signed the agreement.\"",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Arabic shows \"two\" with the dual, not a number word.",
+        "A verb before its subject agrees in gender only: الشركة is feminine."
+      ],
+      "options": [
+        { "id": "a", "label": "وقّعت الشركتان الاتفاقية", "correct": true, "feedback": "Yes: feminine singular verb first, then the dual subject الشركتان." },
+        { "id": "b", "label": "وقّعتا الشركتان الاتفاقية", "correct": false, "feedback": "Not yet: a verb that comes before its subject stays singular." },
+        { "id": "c", "label": "وقّع اثنان شركة الاتفاقية", "correct": false, "feedback": "Not yet: Arabic uses the dual of the noun, الشركتان, not the word for two." }
+      ],
+      "solution": "**وقّعت الشركتان الاتفاقية.** The dual (الشركتان) replaces \"the two\". A verb placed before its subject agrees in gender only, so it is the feminine singular وقّعت. With the subject first, the verb is dual: الشركتان وقّعتا الاتفاقية."
+    },
+    {
+      "id": "ae-translation-qad",
+      "type": "choice",
+      "prompt": "How do you translate قد وصل الضيوف?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "قد before a PAST verb is not \"may\".",
+        "It marks a completed fact, often \"already\"."
+      ],
+      "options": [
+        { "id": "a", "label": "The guests may have arrived", "correct": false, "feedback": "Not yet: that would need a present or a different structure. قد + past confirms the fact." },
+        { "id": "b", "label": "The guests have arrived", "correct": true, "feedback": "Yes: قد + past marks a completed fact, \"have (already) arrived\"." },
+        { "id": "c", "label": "The guests will arrive", "correct": false, "feedback": "Not yet: the verb is past, and قد does not make it future." }
+      ],
+      "solution": "**The guests have arrived.** قد + past = completed, often \"already\"; قد + present = \"may, sometimes\" (قد يتأخر القطار, the train may be late). Mixing the two is one of the commonest errors when translating out of Arabic."
+    },
+    {
+      "id": "ae-translation-daily-typed",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Translate \"every day\" (or \"on a daily basis\") without a calque. Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "One adverb, or two plain words.",
+        "The adverb is يوم + -iyyan."
+      ],
+      "answers": [
+        "يَوْمِيًّا",
+        "يوميا",
+        "كُلَّ يَوْمٍ",
+        "كل يوم"
+      ],
+      "feedback": [
+        { "match": "على أساس يومي", "message": "Almost: that is the calque. Say it the Arabic way: يوميًّا or كل يوم." }
+      ],
+      "solution": "**يوميًّا** or **كل يوم.** Both are natural; على أساس يومي is understood but sounds translated from English."
+    },
+    {
+      "id": "ae-translation-active",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Rewrite تمّ افتتاح المعرض من قبل الوزير as an active sentence: \"The minister opened the exhibition.\" Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The masdar افتتاح comes from the Form VIII verb افتتح.",
+        "Verb, subject, object: افتتح + الوزير + المعرض."
+      ],
+      "answers": [
+        "اِفْتَتَحَ الْوَزِيرُ الْمَعْرِضَ",
+        "افتتح الوزير المعرض",
+        "الْوَزِيرُ افْتَتَحَ الْمَعْرِضَ",
+        "الوزير افتتح المعرض"
+      ],
+      "feedback": [
+        { "match": "افتتح المعرض الوزير", "message": "Almost: with no case endings written, put the subject straight after the verb: افتتح الوزير المعرض." }
+      ],
+      "solution": "**افتتح الوزيرُ المعرضَ.** The padding تمّ + masdar and the calque من قبل both disappear. The result is shorter, clearer and still formal."
+    },
+    {
+      "id": "ae-translation-there-is",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Translate \"There is a café on the ground floor.\" (ground floor: الطابق الأرضي; café: مقهى). Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The most natural way puts the place first, with no verb.",
+        "في الطابق الأرضي + مقهى."
+      ],
+      "answers": [
+        "فِي الطَّابِقِ الْأَرْضِيِّ مَقْهًى",
+        "في الطابق الأرضي مقهى",
+        "يُوجَدُ مَقْهًى فِي الطَّابِقِ الْأَرْضِيِّ",
+        "يوجد مقهى في الطابق الأرضي",
+        "يُوجَدُ فِي الطَّابِقِ الْأَرْضِيِّ مَقْهًى",
+        "يوجد في الطابق الأرضي مقهى",
+        "هُنَاكَ مَقْهًى فِي الطَّابِقِ الْأَرْضِيِّ",
+        "هناك مقهى في الطابق الأرضي",
+        "ثَمَّةَ مَقْهًى فِي الطَّابِقِ الْأَرْضِيِّ",
+        "ثمة مقهى في الطابق الأرضي",
+        "فِي الطَّابِقِ الْأَرْضِيِّ يُوجَدُ مَقْهًى",
+        "في الطابق الأرضي يوجد مقهى"
+      ],
+      "feedback": [
+        { "match": "هناك يوجد مقهى في الطابق الأرضي", "message": "Almost: هناك and يوجد both mean \"there is\". Keep one, or best of all: في الطابق الأرضي مقهى." },
+        { "match": "مقهى في الطابق الأرضي", "message": "Almost: an indefinite subject does not usually open the sentence. Put the place first: في الطابق الأرضي مقهى." },
+        { "match": "في الطابق الأرضي مقهي", "message": "Almost: at the end of this word the letter is ى (alif maqsura, no dots), said *ā*. ي with two dots below is *yāʾ*." },
+        { "match": "فى الطابق الأرضى مقهى", "message": "Almost: at the end of this word the letter is ي (*yāʾ*) with its two dots. ى without dots is alif maqsura, said *ā*. (Egyptian print often leaves the dots off; this course writes them.)" },
+        { "match": "يوجد مقهي في الطابق الأرضي", "message": "Almost: at the end of this word the letter is ى (alif maqsura, no dots), said *ā*. ي with two dots below is *yāʾ*." },
+        { "match": "يوجد مقهى فى الطابق الأرضى", "message": "Almost: at the end of this word the letter is ي (*yāʾ*) with its two dots. ى without dots is alif maqsura, said *ā*. (Egyptian print often leaves the dots off; this course writes them.)" },
+        { "match": "يوجد في الطابق الأرضي مقهي", "message": "Almost: at the end of this word the letter is ى (alif maqsura, no dots), said *ā*. ي with two dots below is *yāʾ*." },
+        { "match": "يوجد فى الطابق الأرضى مقهى", "message": "Almost: at the end of this word the letter is ي (*yāʾ*) with its two dots. ى without dots is alif maqsura, said *ā*. (Egyptian print often leaves the dots off; this course writes them.)" },
+        { "match": "هناك مقهي في الطابق الأرضي", "message": "Almost: at the end of this word the letter is ى (alif maqsura, no dots), said *ā*. ي with two dots below is *yāʾ*." },
+        { "match": "هناك مقهى فى الطابق الأرضى", "message": "Almost: at the end of this word the letter is ي (*yāʾ*) with its two dots. ى without dots is alif maqsura, said *ā*. (Egyptian print often leaves the dots off; this course writes them.)" },
+        { "match": "ثمه مقهى في الطابق الأرضي", "message": "Almost: the word ends in ة (taa marbuta, the \"tied t\"), with its two dots. ه is the letter *hāʾ*." },
+        { "match": "ثمة مقهي في الطابق الأرضي", "message": "Almost: at the end of this word the letter is ى (alif maqsura, no dots), said *ā*. ي with two dots below is *yāʾ*." },
+        { "match": "ثمة مقهى فى الطابق الأرضى", "message": "Almost: at the end of this word the letter is ي (*yāʾ*) with its two dots. ى without dots is alif maqsura, said *ā*. (Egyptian print often leaves the dots off; this course writes them.)" },
+        { "match": "في الطابق الأرضي يوجد مقهي", "message": "Almost: at the end of this word the letter is ى (alif maqsura, no dots), said *ā*. ي with two dots below is *yāʾ*." },
+        { "match": "فى الطابق الأرضى يوجد مقهى", "message": "Almost: at the end of this word the letter is ي (*yāʾ*) with its two dots. ى without dots is alif maqsura, said *ā*. (Egyptian print often leaves the dots off; this course writes them.)" }
+      ],
+      "solution": "**في الطابق الأرضي مقهى.** A nominal sentence with the place first is the most natural; يوجد, هناك or ثمّة + مقهى are also correct. Do not stack them: هناك يوجد says \"there is\" twice."
+    },
+    {
+      "id": "ae-translation-end-of-day",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Translate في نهاية المطاف into English.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "مطاف is the end of a circuit or a journey.",
+        "It is the natural Arabic for an idiom English uses about days."
+      ],
+      "answers": [
+        "in the end",
+        "ultimately",
+        "eventually",
+        "finally",
+        "at the end of the day",
+        "in the long run",
+        "when all is said and done",
+        "in the final analysis",
+        "at last"
+      ],
+      "solution": "**In the end, ultimately, at the end of the day.** مطاف is the end of a round or journey. English \"at the end of the day\" is best translated by في نهاية المطاف or في المحصلة, not by the literal في نهاية اليوم."
+    }
+  ]
+}

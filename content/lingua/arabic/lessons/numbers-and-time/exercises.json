@@ -1,0 +1,410 @@
+{
+  "lesson": "numbers-and-time",
+  "exercises": [
+    {
+      "id": "ae-numbers-five",
+      "type": "choice",
+      "prompt": "Which digit is **five**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Zero is a dot.",
+        "Five is a small circle."
+      ],
+      "options": [
+        { "id": "a", "label": "٠", "correct": false, "feedback": "Not yet: the dot ٠ is zero." },
+        { "id": "b", "label": "٥", "correct": true, "feedback": "Yes: the small circle ٥ is five." },
+        { "id": "c", "label": "٧", "correct": false, "feedback": "Not yet: ٧, opening upwards like a V, is seven." },
+        { "id": "d", "label": "٨", "correct": false, "feedback": "Not yet: ٨, opening downwards, is eight." }
+      ],
+      "solution": "**٥** is five. The classic trap: ٠ (a dot) is zero, and ٥ (a little circle) is five. ٧ is seven and ٨ is eight."
+    },
+    {
+      "id": "ae-numbers-year",
+      "type": "choice",
+      "prompt": "A sign says ٢٠٢٦. Which number is it?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Arabic words run right to left, but numbers run left to right.",
+        "٢ is 2 and ٦ is 6."
+      ],
+      "options": [
+        { "id": "a", "label": "2026", "correct": true, "feedback": "Yes: read the digits left to right, as in English." },
+        { "id": "b", "label": "6202", "correct": false, "feedback": "Not yet: numbers are read left to right, even in Arabic text." },
+        { "id": "c", "label": "7027", "correct": false, "feedback": "Not yet: ٢ is two (not seven) and ٦ is six." }
+      ],
+      "solution": "**2026.** The digits ٢٠٢٦ are 2, 0, 2, 6, read from left to right, with the largest place first, just as in English."
+    },
+    {
+      "id": "ae-numbers-zero",
+      "type": "choice",
+      "prompt": "What is صِفْر (*ṣifr*)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Its digit is a dot: ٠.",
+        "English *cipher* and *zero* both come from this word."
+      ],
+      "options": [
+        { "id": "a", "label": "zero", "correct": true, "feedback": "Yes: *ṣifr* is zero, the source of English *cipher* and, through Italian, *zero*." },
+        { "id": "b", "label": "ten", "correct": false, "feedback": "Not yet: ten is عَشَرَة (*ʿashara*)." },
+        { "id": "c", "label": "one", "correct": false, "feedback": "Not yet: one is وَاحِد (*wāḥid*)." }
+      ],
+      "solution": "**Zero.** *Ṣifr* (\"empty\") gave English both *cipher* and, through Italian, *zero*. Its digit is ٠."
+    },
+    {
+      "id": "ae-numbers-friday",
+      "type": "choice",
+      "prompt": "Which day is **Friday**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Friday is \"the gathering\", not a numbered day.",
+        "It is the day before السَّبْت (Saturday)."
+      ],
+      "options": [
+        { "id": "a", "label": "الْخَمِيس (*al-khamīs*)", "correct": false, "feedback": "Not yet: *al-khamīs*, the fifth day, is Thursday." },
+        { "id": "b", "label": "الْجُمُعَة (*al-jumuʿa*)", "correct": true, "feedback": "Yes: *al-jumuʿa*, \"the gathering\", is Friday." },
+        { "id": "c", "label": "الْأَحَد (*al-aḥad*)", "correct": false, "feedback": "Not yet: *al-aḥad*, the first day, is Sunday." },
+        { "id": "d", "label": "السَّبْت (*as-sabt*)", "correct": false, "feedback": "Not yet: *as-sabt* is Saturday." }
+      ],
+      "solution": "الْجُمُعَة (*al-jumuʿa*), \"the gathering\", is Friday. Sunday to Thursday are numbered from one to five, and Saturday keeps the name of the Sabbath."
+    },
+    {
+      "id": "ae-numbers-monday",
+      "type": "choice",
+      "prompt": "Which day of the week has the number **two** hidden in its name?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Two is اِثْنَان (*ithnān*).",
+        "The week starts on Sunday, the first day."
+      ],
+      "options": [
+        { "id": "a", "label": "Monday, الِاثْنَيْن (*al-ithnayn*)", "correct": true, "feedback": "Yes: *al-ithnayn*, the second day." },
+        { "id": "b", "label": "Tuesday, الثُّلَاثَاء (*ath-thulāthāʾ*)", "correct": false, "feedback": "Not yet: Tuesday hides *thalātha*, three." },
+        { "id": "c", "label": "Saturday, السَّبْت (*as-sabt*)", "correct": false, "feedback": "Not yet: Saturday is the Sabbath, not a number." }
+      ],
+      "solution": "Monday, الِاثْنَيْن (*al-ithnayn*), the second day: Sunday (*al-aḥad*) is the first, Tuesday (*ath-thulāthāʾ*) the third, Wednesday (*al-arbiʿāʾ*) the fourth, Thursday (*al-khamīs*) the fifth."
+    },
+    {
+      "id": "ae-numbers-two-oclock",
+      "type": "choice",
+      "prompt": "How do you say **It's two o'clock**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The hours are counted with ordinals: \"the second hour\".",
+        "The ordinal is feminine, because السَّاعَة is feminine."
+      ],
+      "options": [
+        { "id": "a", "label": "السَّاعَةُ اثْنَانِ", "correct": false, "feedback": "Not yet: in Modern Standard Arabic the hours use ordinals: \"the second\", not \"two\"." },
+        { "id": "b", "label": "السَّاعَةُ الثَّانِيَةُ", "correct": true, "feedback": "Yes: *as-sāʿatu th-thāniya*, \"the hour, the second\"." },
+        { "id": "c", "label": "السَّاعَةُ الثَّانِي", "correct": false, "feedback": "Not yet: السَّاعَة is feminine, so the ordinal takes ة: الثَّانِيَة." }
+      ],
+      "solution": "السَّاعَةُ الثَّانِيَةُ, *as-sāʿatu th-thāniya*. The hours are feminine ordinals: الثَّالِثَةُ (third), الرَّابِعَةُ (fourth) … Only one o'clock is different: السَّاعَةُ الْوَاحِدَةُ."
+    },
+    {
+      "id": "ae-numbers-half-past",
+      "type": "choice",
+      "prompt": "Which is **half past three** (3:30)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Half is نِصْف (*niṣf*), added with *wa-* (and).",
+        "Three o'clock is السَّاعَةُ الثَّالِثَةُ."
+      ],
+      "options": [
+        { "id": "a", "label": "السَّاعَةُ الثَّالِثَةُ وَالنِّصْفُ", "correct": true, "feedback": "Yes: \"the third hour and the half\"." },
+        { "id": "b", "label": "السَّاعَةُ الثَّالِثَةُ وَالرُّبْعُ", "correct": false, "feedback": "Not yet: *ar-rubʿ* is a quarter: this is 3:15." },
+        { "id": "c", "label": "السَّاعَةُ الرَّابِعَةُ إِلَّا رُبْعًا", "correct": false, "feedback": "Not yet: \"four except a quarter\" is 3:45." },
+        { "id": "d", "label": "السَّاعَةُ الثَّالِثَةُ وَالثُّلُثُ", "correct": false, "feedback": "Not yet: *ath-thuluth*, a third of an hour, makes 3:20." }
+      ],
+      "solution": "السَّاعَةُ الثَّالِثَةُ وَالنِّصْفُ, *as-sāʿatu th-thālithatu wa-n-niṣf*. With *wa-r-rubʿ* it is 3:15, with *wa-th-thuluth* 3:20, and *ar-rābiʿatu illā rubʿan* is 3:45."
+    },
+    {
+      "id": "ae-numbers-illa-rub",
+      "type": "choice",
+      "prompt": "Someone tells you the time: **السَّاعَةُ الْخَامِسَةُ إِلَّا رُبْعًا.** What time is it?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "إِلَّا (*illā*) means \"except\", \"minus\".",
+        "\"The fifth hour, minus a quarter.\""
+      ],
+      "options": [
+        { "id": "a", "label": "5:15", "correct": false, "feedback": "Not yet: a quarter past would be *wa-r-rubʿ*. *Illā* takes away." },
+        { "id": "b", "label": "4:45", "correct": true, "feedback": "Yes: five o'clock minus a quarter of an hour." },
+        { "id": "c", "label": "5:45", "correct": false, "feedback": "Not yet: *illā* takes a quarter away from five o'clock, so it is before five." }
+      ],
+      "solution": "**4:45**, a quarter to five: \"the fifth hour except a quarter\". إِلَّا (*illā*) means \"except\", and here works like English \"to\"."
+    },
+    {
+      "id": "ae-numbers-tomorrow",
+      "type": "choice",
+      "prompt": "Which word means **tomorrow**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It ends in *-an*, written with an extra alif.",
+        "It begins with غ (*gh*)."
+      ],
+      "options": [
+        { "id": "a", "label": "أَمْسِ (*amsi*)", "correct": false, "feedback": "Not yet: *amsi* is yesterday." },
+        { "id": "b", "label": "الْيَوْم (*al-yawm*)", "correct": false, "feedback": "Not yet: *al-yawm* is today." },
+        { "id": "c", "label": "غَدًا (*ghadan*)", "correct": true, "feedback": "Yes: *ghadan*, tomorrow." },
+        { "id": "d", "label": "أُسْبُوع (*usbūʿ*)", "correct": false, "feedback": "Not yet: *usbūʿ* is a week." }
+      ],
+      "solution": "غَدًا (*ghadan*) is tomorrow; أَمْسِ (*amsi*) is yesterday and الْيَوْم (*al-yawm*) today, literally \"the day\"."
+    },
+    {
+      "id": "ae-numbers-three",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Write the number **three** as a word. Type Arabic script (vowel marks optional) or transliteration.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It begins with ث, the *th* of *think*.",
+        "*th-a-l-ā-th-a*, ending in ة."
+      ],
+      "answers": [
+        "ثَلَاثَة",
+        "ثلاثة",
+        "thalātha",
+        "thalatha",
+        "thalaatha",
+        "thalāthah",
+        "thalathah",
+        "thalaathah"
+      ],
+      "feedback": [
+        { "match": "talāta", "message": "Almost: *talāta* is how many Egyptians and Levantines say it in conversation. In Modern Standard Arabic, both *t*s are *th*: *thalātha*." },
+        { "match": "talata", "message": "Almost: *talāta* is how many Egyptians and Levantines say it in conversation. In Modern Standard Arabic, both *t*s are *th*: *thalātha*." },
+        { "match": "talaata", "message": "Almost: *talāta* is how many Egyptians and Levantines say it in conversation. In Modern Standard Arabic, both *t*s are *th*: *thalātha*." },
+        { "match": "تلاتة", "message": "Almost: that is the spoken Egyptian and Levantine spelling. In Modern Standard Arabic it is written with ث: ثَلَاثَة." },
+        { "match": "ثلاثه", "message": "Almost: the word ends in ة (taa marbuta, the \"tied t\"), with its two dots. ه is the letter *hāʾ*." }
+      ],
+      "solution": "ثَلَاثَة, *thalātha*: two ث and a taa marbuta at the end. In Cairo or Beirut you will hear *talāta* or *tlēte* in conversation."
+    },
+    {
+      "id": "ae-numbers-what-time",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Ask **What time is it?** Type Arabic script (vowel marks optional) or transliteration.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Literally \"how much (is) the hour?\".",
+        "*kam* + *as-sāʿa*: *kami s-sāʿa*."
+      ],
+      "answers": [
+        "كَمِ السَّاعَةُ",
+        "كم الساعة",
+        "كَمِ السَّاعَة",
+        "كَمِ السَّاعَةُ الْآنَ",
+        "كم الساعة الآن",
+        "kami s-sāʿa",
+        "kami s sāʿa",
+        "kami ssāʿa",
+        "kami s-sa'a",
+        "kami s sa'a",
+        "kami ssa'a",
+        "kami s-saa",
+        "kami s saa",
+        "kami ssaa",
+        "kami s-saa'a",
+        "kami s saa'a",
+        "kami ssaa'a",
+        "kami s-saaa",
+        "kami s saaa",
+        "kami ssaaa",
+        "kam as-sāʿa",
+        "kam as sāʿa",
+        "kam assāʿa",
+        "kam as-sa'a",
+        "kam as sa'a",
+        "kam assa'a",
+        "kam as-saa",
+        "kam as saa",
+        "kam assaa",
+        "kam as-saa'a",
+        "kam as saa'a",
+        "kam assaa'a",
+        "kam as-saaa",
+        "kam as saaa",
+        "kam assaaa",
+        "kam al-sāʿa",
+        "kam al sāʿa",
+        "kam alsāʿa",
+        "kam al-sa'a",
+        "kam al sa'a",
+        "kam alsa'a",
+        "kam al-saa",
+        "kam al saa",
+        "kam alsaa",
+        "kam al-saa'a",
+        "kam al saa'a",
+        "kam alsaa'a",
+        "kam al-saaa",
+        "kam al saaa",
+        "kam alsaaa",
+        "kami s-sāʿatu l-ān",
+        "kami s sāʿatu l ān",
+        "kami ssāʿatu lān",
+        "kami s-sa'atu l-an",
+        "kami s sa'atu l an",
+        "kami ssa'atu lan",
+        "kami s-saatu l-an",
+        "kami s saatu l an",
+        "kami ssaatu lan",
+        "kami s-saa'atu l-aan",
+        "kami s saa'atu l aan",
+        "kami ssaa'atu laan",
+        "kami s-saaatu l-aan",
+        "kami s saaatu l aan",
+        "kami ssaaatu laan",
+        "kam as-sāʿa al-ān",
+        "kam as sāʿa al ān",
+        "kam assāʿa alān",
+        "kam as-sa'a al-an",
+        "kam as sa'a al an",
+        "kam assa'a alan",
+        "kam as-saa al-an",
+        "kam as saa al an",
+        "kam assaa alan",
+        "kam as-saa'a al-aan",
+        "kam as saa'a al aan",
+        "kam assaa'a alaan",
+        "kam as-saaa al-aan",
+        "kam as saaa al aan",
+        "kam assaaa alaan"
+      ],
+      "solution": "**كَمِ السَّاعَةُ؟** *kami s-sāʿa?* *Kam* (how much) takes a helping *i* before the article. Add الْآنَ (*al-ān*, now) if you like.",
+      "feedback": [
+        { "match": "كم الساعه", "message": "Almost: the word ends in ة (taa marbuta, the \"tied t\"), with its two dots. ه is the letter *hāʾ*." },
+        { "match": "كم الساعه الآن", "message": "Almost: the word ends in ة (taa marbuta, the \"tied t\"), with its two dots. ه is the letter *hāʾ*." }
+      ]
+    },
+    {
+      "id": "ae-numbers-one-oclock",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Answer the question: it's **one o'clock**. Type Arabic script (vowel marks optional) or transliteration.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Start with السَّاعَةُ (*as-sāʿa*), the hour.",
+        "One o'clock uses \"the one\" (feminine), not an ordinal: الْوَاحِدَة."
+      ],
+      "answers": [
+        "السَّاعَةُ الْوَاحِدَةُ",
+        "الساعة الواحدة",
+        "السَّاعَةُ الْوَاحِدَة",
+        "السَّاعَة الْوَاحِدَة",
+        "as-sāʿatu l-wāḥida",
+        "as sāʿatu l wāḥida",
+        "assāʿatu lwāḥida",
+        "as-sa'atu l-wahida",
+        "as sa'atu l wahida",
+        "assa'atu lwahida",
+        "as-saatu l-wahida",
+        "as saatu l wahida",
+        "assaatu lwahida",
+        "as-saa'atu l-waahida",
+        "as saa'atu l waahida",
+        "assaa'atu lwaahida",
+        "as-saaatu l-waahida",
+        "as saaatu l waahida",
+        "assaaatu lwaahida",
+        "as-sāʿa al-wāḥida",
+        "as sāʿa al wāḥida",
+        "assāʿa alwāḥida",
+        "as-sa'a al-wahida",
+        "as sa'a al wahida",
+        "assa'a alwahida",
+        "as-saa al-wahida",
+        "as saa al wahida",
+        "assaa alwahida",
+        "as-saa'a al-waahida",
+        "as saa'a al waahida",
+        "assaa'a alwaahida",
+        "as-saaa al-waahida",
+        "as saaa al waahida",
+        "assaaa alwaahida",
+        "al-sāʿa al-wāḥida",
+        "al sāʿa al wāḥida",
+        "alsāʿa alwāḥida",
+        "al-sa'a al-wahida",
+        "al sa'a al wahida",
+        "alsa'a alwahida",
+        "al-saa al-wahida",
+        "al saa al wahida",
+        "alsaa alwahida",
+        "al-saa'a al-waahida",
+        "al saa'a al waahida",
+        "alsaa'a alwaahida",
+        "al-saaa al-waahida",
+        "al saaa al waahida",
+        "alsaaa alwaahida"
+      ],
+      "feedback": [
+        { "match": "السَّاعَةُ الْأُولَى", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: السَّاعَةُ الْوَاحِدَةُ." },
+        { "match": "الساعة الأولى", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: السَّاعَةُ الْوَاحِدَةُ." },
+        { "match": "as-sāʿa al-ūlā", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "as sāʿa al ūlā", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "assāʿa alūlā", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "as-sa'a al-ula", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "as sa'a al ula", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "assa'a alula", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "as-saa al-ula", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "as saa al ula", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "assaa alula", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "as-saa'a al-uulaa", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "as saa'a al uulaa", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "assaa'a aluulaa", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "as-saaa al-uulaa", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "as saaa al uulaa", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "assaaa aluulaa", "message": "Almost: for the other hours you use ordinals, but one o'clock is the exception: *as-sāʿatu l-wāḥida*." },
+        { "match": "السَّاعَةُ الْوَاحِدُ", "message": "Almost: السَّاعَة is feminine, so \"one\" takes ة: الْوَاحِدَة." },
+        { "match": "الساعة الواحد", "message": "Almost: السَّاعَة is feminine, so \"one\" takes ة: الْوَاحِدَة." },
+        { "match": "as-sāʿa al-wāḥid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "as sāʿa al wāḥid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "assāʿa alwāḥid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "as-sa'a al-wahid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "as sa'a al wahid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "assa'a alwahid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "as-saa al-wahid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "as saa al wahid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "assaa alwahid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "as-saa'a al-waahid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "as saa'a al waahid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "assaa'a alwaahid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "as-saaa al-waahid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "as saaa al waahid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "assaaa alwaahid", "message": "Almost: *as-sāʿa* is feminine, so \"one\" takes the feminine ending: *al-wāḥida*." },
+        { "match": "الساعه الواحده", "message": "Almost: the word ends in ة (taa marbuta, the \"tied t\"), with its two dots. ه is the letter *hāʾ*." }
+      ],
+      "solution": "السَّاعَةُ الْوَاحِدَةُ, *as-sāʿatu l-wāḥida*. It is the one hour said with \"the one\" rather than an ordinal; from two o'clock on, it is الثَّانِيَةُ, الثَّالِثَةُ and so on."
+    },
+    {
+      "id": "ae-numbers-meaning-thursday",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Which day is الْخَمِيس (*al-khamīs*)? Answer in English.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Its consonants are those of خَمْسَة (*khamsa*), five.",
+        "Count from Sunday, the first day."
+      ],
+      "answers": [
+        "thursday",
+        "thurs",
+        "thu"
+      ],
+      "solution": "**Thursday**, the fifth day counting from Sunday: خ م س are the consonants of خَمْسَة (*khamsa*), five."
+    }
+  ]
+}

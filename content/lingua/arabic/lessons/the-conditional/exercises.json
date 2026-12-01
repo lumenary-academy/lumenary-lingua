@@ -1,0 +1,221 @@
+{
+  "lesson": "the-conditional",
+  "exercises": [
+    {
+      "id": "ae-if-tense-after-idha",
+      "type": "choice",
+      "prompt": "Which is the usual MSA way to say \"If you study, you will pass\"?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "After إِذَا, the verb is in a tense that surprises English speakers.",
+        "Both verbs are in the past, though the meaning is future."
+      ],
+      "options": [
+        { "id": "a", "label": "إِذَا دَرَسْتَ نَجَحْتَ", "correct": true, "feedback": "Yes: the past after إِذَا, and a plain past in the answer, with a future meaning." },
+        { "id": "b", "label": "إِذَا تَدْرُسُ تَنْجَحُ", "correct": false, "feedback": "Not yet: this copies English. In MSA the verb after إِذَا is normally in the past." },
+        { "id": "c", "label": "لَوْ دَرَسْتَ لَنَجَحْتَ", "correct": false, "feedback": "Not yet: with لَوْ this means \"if you had studied, you would have passed\", something that did not happen." }
+      ],
+      "solution": "**إِذَا دَرَسْتَ نَجَحْتَ.** The past tense after إِذَا marks a condition, not past time. The answer can also be in the past, as here, or take فَـ with another kind of clause."
+    },
+    {
+      "id": "ae-if-fa-command",
+      "type": "choice",
+      "prompt": "Complete: إِذَا وَصَلْتَ ___ بِي (When you arrive, call me)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The answer is a command.",
+        "A command in the answer must start with فَـ."
+      ],
+      "options": [
+        { "id": "a", "label": "اِتَّصِلْ", "correct": false, "feedback": "Not yet: the verb is right, but a command in the answer needs فَـ in front of it." },
+        { "id": "b", "label": "فَاتَّصِلْ", "correct": true, "feedback": "Yes: a command in the answer starts with فَـ." },
+        { "id": "c", "label": "لَاتَّصَلْتَ", "correct": false, "feedback": "Not yet: لَـ starts the answer to لَوْ, not to إِذَا." },
+        { "id": "d", "label": "فَاتَّصَلْتَ", "correct": false, "feedback": "Not yet: a plain past in the answer takes no فَـ, and here we want a command." }
+      ],
+      "solution": "**إِذَا وَصَلْتَ فَاتَّصِلْ بِي.** فَـ is needed whenever the answer is not a plain past or jussive verb: a command, a prohibition, a nominal sentence, or a verb with سَـ, لَنْ or قَدْ."
+    },
+    {
+      "id": "ae-if-law-meaning",
+      "type": "choice",
+      "prompt": "What does this sentence tell you: لَوْ كَانَ عِنْدِي وَقْتٌ لَزُرْتُكَ",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "لَوْ is for conditions that are not, or were not, true.",
+        "So does the speaker have time?"
+      ],
+      "options": [
+        { "id": "a", "label": "If I had time, I would visit you (but I don't).", "correct": true, "feedback": "Yes: لَوْ marks the condition as unreal. The context could also make it \"if I had had time, I would have visited you\"." },
+        { "id": "b", "label": "When I have time, I'll visit you.", "correct": false, "feedback": "Not yet: that likely condition would use إِذَا: إِذَا كَانَ عِنْدِي وَقْتٌ زُرْتُكَ." },
+        { "id": "c", "label": "I had time, so I visited you.", "correct": false, "feedback": "Not yet: لَوْ is not a statement of fact. It says the condition is not true." }
+      ],
+      "solution": "**If I had time, I would visit you**, or, in a past context, *if I had had time, I would have visited you*. لَوْ + past, then an answer with لَـ. The speaker is telling you, politely, that there is no time."
+    },
+    {
+      "id": "ae-if-lawla",
+      "type": "choice",
+      "prompt": "Complete: لَوْلَا ___ لَخَرَجْنَا (If it weren't for the rain, we would have gone out)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "لَوْلَا is followed by a noun.",
+        "That noun is in the nominative."
+      ],
+      "options": [
+        { "id": "a", "label": "الْمَطَرُ", "correct": true, "feedback": "Yes: a noun in the nominative after لَوْلَا." },
+        { "id": "b", "label": "الْمَطَرَ", "correct": false, "feedback": "Not yet: the noun after لَوْلَا is nominative, with a damma, not accusative." },
+        { "id": "c", "label": "أَمْطَرَتْ", "correct": false, "feedback": "Not yet: لَوْلَا takes a noun, not a verb. For a verb, use لَوْ لَمْ." }
+      ],
+      "solution": "**لَوْلَا الْمَطَرُ لَخَرَجْنَا.** لَوْلَا (\"if not for\") takes a noun in the nominative, or a pronoun suffix (لَوْلَاكَ, if it weren't for you), and its answer starts with لَـ, like the answer to لَوْ."
+    },
+    {
+      "id": "ae-if-lama",
+      "type": "choice",
+      "prompt": "\"If I had known, I wouldn't have been late.\" Which answer clause completes لَوْ عَرَفْتُ …?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The answer to لَوْ starts with لَـ.",
+        "When the answer is negative, لَـ joins مَا."
+      ],
+      "options": [
+        { "id": "a", "label": "لَمَا تَأَخَّرْتُ", "correct": true, "feedback": "Yes: لَـ + مَا, the negative answer to لَوْ." },
+        { "id": "b", "label": "لَا تَأَخَّرْتُ", "correct": false, "feedback": "Not yet: the answer to لَوْ uses لَمَا for \"would not\"." },
+        { "id": "c", "label": "فَلَنْ أَتَأَخَّرَ", "correct": false, "feedback": "Not yet: that is a future, \"I won't be late\". The answer to لَوْ is in the past, with لَـ or لَمَا." }
+      ],
+      "solution": "**لَوْ عَرَفْتُ لَمَا تَأَخَّرْتُ.** The answer to لَوْ starts with لَـ, and its negative is لَمَا + past."
+    },
+    {
+      "id": "ae-if-proverb-jadda",
+      "type": "choice",
+      "prompt": "What does the proverb مَنْ جَدَّ وَجَدَ mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "مَنْ here means \"whoever\".",
+        "جَدَّ means to strive, to work hard; وَجَدَ means to find."
+      ],
+      "options": [
+        { "id": "a", "label": "Whoever strives, finds.", "correct": true, "feedback": "Yes: hard work is rewarded. The two verbs share their letters." },
+        { "id": "b", "label": "Who found his grandfather?", "correct": false, "feedback": "Not yet: جَدّ is also a grandfather, but here جَدَّ is a verb, to strive, and مَنْ means \"whoever\"." },
+        { "id": "c", "label": "Whoever looks, finds nothing.", "correct": false, "feedback": "Not yet: the proverb is encouraging. جَدَّ means to work hard." }
+      ],
+      "solution": "**Whoever strives, finds.** The full proverb continues وَمَنْ زَرَعَ حَصَدَ, \"and whoever sows, reaps\". مَنْ with the past in both clauses gives a general truth."
+    },
+    {
+      "id": "ae-if-mutanabbi",
+      "type": "choice",
+      "prompt": "In al-Mutanabbi's line إِذَا رَأَيْتَ نُيُوبَ اللَّيْثِ بَارِزَةً … فَلَا تَظُنَّنَّ أَنَّ اللَّيْثَ يَبْتَسِمُ, why does the second half start with فَـ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Look at what the answer clause does: does it state, order or forbid?",
+        "It begins with لَا and a jussive verb."
+      ],
+      "options": [
+        { "id": "a", "label": "Because the answer is a prohibition", "correct": true, "feedback": "Yes: \"do not think…\" is a prohibition, and a prohibition in the answer takes فَـ." },
+        { "id": "b", "label": "Because the poem needs one more syllable", "correct": false, "feedback": "Not yet: the فَـ is required by the grammar, not added for the metre." },
+        { "id": "c", "label": "Because the condition is unreal", "correct": false, "feedback": "Not yet: an unreal condition would use لَوْ, with لَـ in the answer. Here the answer is a prohibition." }
+      ],
+      "solution": "**Because the answer is a prohibition**, لَا + jussive, \"do not think\". The verb also carries the heavy nun of emphasis: تَظُنَّنَّ, \"do not ever think\". When you see the lion's fangs bared, do not think the lion is smiling."
+    },
+    {
+      "id": "ae-if-kullama",
+      "type": "choice",
+      "prompt": "What does كُلَّمَا قَرَأْتُ أَكْثَرَ فَهِمْتُ أَكْثَرَ mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "كُلَّمَا means \"whenever\" or \"every time that\".",
+        "With أَكْثَرَ twice, it makes a comparison that grows."
+      ],
+      "options": [
+        { "id": "a", "label": "The more I read, the more I understand.", "correct": true, "feedback": "Yes: كُلَّمَا … أَكْثَرَ … أَكْثَرَ is the usual way to say \"the more … the more\"." },
+        { "id": "b", "label": "I read more than I understand.", "correct": false, "feedback": "Not yet: كُلَّمَا links the two clauses as \"whenever … then\": the more of one, the more of the other." },
+        { "id": "c", "label": "If I had read more, I would have understood.", "correct": false, "feedback": "Not yet: that unreal condition would need لَوْ. كُلَّمَا means \"whenever\"." }
+      ],
+      "solution": "**The more I read, the more I understand.** كُلَّمَا takes the past in both clauses, like إِذَا."
+    },
+    {
+      "id": "ae-if-in-or-inna",
+      "type": "choice",
+      "prompt": "Typed without vowel marks or hamza, as much casual Arabic is, ان can be three different words. Which one is it in this sentence: ان تدرس تنجح",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A verb follows it, and then a second clause answers it.",
+        "Both verbs are in the jussive."
+      ],
+      "options": [
+        { "id": "a", "label": "إِنْ, if", "correct": true, "feedback": "Yes: a verb, then an answering clause: a condition. إِنْ تَدْرُسْ تَنْجَحْ." },
+        { "id": "b", "label": "إِنَّ, indeed", "correct": false, "feedback": "Not yet: إِنَّ is followed by a noun or a pronoun suffix in the accusative, not by a verb." },
+        { "id": "c", "label": "أَنْ, to", "correct": false, "feedback": "Not yet: أَنْ follows another verb (أُرِيدُ أَنْ …) and takes the subjunctive; here nothing comes before it, and a second clause answers it." }
+      ],
+      "solution": "**إِنْ** (if): إِنْ تَدْرُسْ تَنْجَحْ, if you study, you will pass, with both verbs in the jussive. The three look the same unvocalised; the words around them tell them apart."
+    },
+    {
+      "id": "ae-if-tafham",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Complete with the verb \"you understand\" in the right form: إِذَا لَمْ ___ فَاسْأَلْ (If you don't understand, ask). Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "لَمْ is followed by the jussive.",
+        "\"You understand\" is تَفْهَمُ; the jussive drops the final vowel."
+      ],
+      "answers": [
+        "تَفْهَمْ",
+        "تفهم"
+      ],
+      "feedback": [
+        { "match": "فهمت", "message": "Almost: after لَمْ the verb goes in the jussive, not the past: لَمْ تَفْهَمْ." }
+      ],
+      "solution": "**تَفْهَمْ**: إِذَا لَمْ تَفْهَمْ فَاسْأَلْ. لَمْ + jussive negates the condition, and the answer is a command, so it starts with فَـ."
+    },
+    {
+      "id": "ae-if-fill-law",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Which word for \"if\" completes this sentence? ___ عَرَفْتُ لَمَا تَأَخَّرْتُ (If I had known, I wouldn't have been late). Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The speaker did not know: the condition is unreal.",
+        "The answer starts with لَمَا, the negative of لَـ."
+      ],
+      "answers": [
+        "لَوْ",
+        "لو"
+      ],
+      "feedback": [
+        { "match": "إذا", "message": "Almost: إِذَا is for likely conditions. The speaker didn't know, and the answer uses لَمَا, so the word is لَوْ." },
+        { "match": "اذا", "message": "Almost: إِذَا is for likely conditions. The speaker didn't know, and the answer uses لَمَا, so the word is لَوْ." },
+        { "match": "إن", "message": "Almost: إِنْ is for open conditions. The speaker didn't know, and the answer uses لَمَا, so the word is لَوْ." }
+      ],
+      "solution": "**لَوْ**: لَوْ عَرَفْتُ لَمَا تَأَخَّرْتُ. لَوْ is for conditions that are not, or were not, true, and its answer starts with لَـ, or لَمَا when negative."
+    },
+    {
+      "id": "ae-if-silence",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Finish the proverb: إِذَا كَانَ الْكَلَامُ مِنْ فِضَّةٍ ___ (If speech is silver, silence is gold). Type it in Arabic script; vowel marks are optional.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"Silence\" is السُّكُوت, \"gold\" is ذَهَب, and \"of\" here is مِنْ, as in the first half.",
+        "The answer is a nominal sentence, so it starts with فَـ."
+      ],
+      "answers": [
+        "فَالسُّكُوتُ مِنْ ذَهَبٍ",
+        "فالسكوت من ذهب"
+      ],
+      "feedback": [
+        { "match": "السكوت من ذهب", "message": "Almost: the answer is a nominal sentence, so it needs فَـ in front: فَالسُّكُوتُ مِنْ ذَهَبٍ." }
+      ],
+      "solution": "**فَالسُّكُوتُ مِنْ ذَهَبٍ.** The answer starts with a noun, so it is a nominal sentence and needs فَـ."
+    }
+  ]
+}
