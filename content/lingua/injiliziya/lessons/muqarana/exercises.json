@@ -1,0 +1,239 @@
+{
+  "lesson": "muqarana",
+  "exercises": [
+    {
+      "id": "ij-cheaper",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ضع الصفة *cheap* في صيغة المقارنة: **The bus is ___ than the train.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*cheap* مقطع واحد.",
+        "أضف *-er*."
+      ],
+      "solution": "**cheaper**: *The bus is cheaper than the train.* الصفة القصيرة (مقطع واحد) تأخذ *-er*.",
+      "answers": ["cheaper", "The bus is cheaper than the train"],
+      "feedback": [
+        { "match": "more cheap", "message": "قريب: *more* للصفات الطويلة. *cheap* قصيرة: *cheaper*." },
+        { "match": "more cheaper", "message": "قريب: علامة واحدة تكفي. قل *cheaper* بلا *more*." },
+        { "match": "cheapest", "message": "قريب: *cheapest* صيغة التفضيل (الأرخص). مع *than* نقول *cheaper*." }
+      ]
+    },
+    {
+      "id": "ij-bigger-than",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل بكلمة واحدة: **Cairo is bigger ___ Amman.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "لا تترجم «من» حرفيًا.",
+        "الكلمة التي تأتي بعد صيغة المقارنة تبدأ بـ*th*."
+      ],
+      "solution": "**than**: *Cairo is bigger than Amman.* بعد صيغة المقارنة تأتي *than*، وهي تقابل «من» في «أكبر من».",
+      "answers": ["than", "Cairo is bigger than Amman"],
+      "feedback": [
+        { "match": "from", "message": "قريب: هذه ترجمة حرفية لـ«من». بعد صيغة المقارنة نقول *than*." },
+        { "match": "then", "message": "قريب جدًا: *then* معناها «ثم». المطلوب *than*، بحرف *a*." }
+      ]
+    },
+    {
+      "id": "ij-not-more-bigger",
+      "type": "choice",
+      "prompt": "أيّ الجمل صحيحة؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*big* صفة قصيرة.",
+        "علامة واحدة للمقارنة تكفي: إما *-er* وإما *more*."
+      ],
+      "solution": "**My new flat is bigger than my old one.** *big* قصيرة فتأخذ *-er*، مع مضاعفة الـ*g*: *bigger*. ولا نجمع بين *more* و*-er*.",
+      "options": [
+        { "id": "a", "label": "*My new flat is bigger than my old one.*", "correct": true, "feedback": "أحسنت! *bigger than*." },
+        { "id": "b", "label": "*My new flat is more bigger than my old one.*", "correct": false, "feedback": "قريب: علامتان للمقارنة. احذف *more*: *bigger than*." },
+        { "id": "c", "label": "*My new flat is more big than my old one.*", "correct": false, "feedback": "قريب: *more* للصفات الطويلة. *big* قصيرة: *bigger*." }
+      ]
+    },
+    {
+      "id": "ij-more-expensive",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ضع الصفة *expensive* في صيغة المقارنة: **This phone is ___ than that one.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*expensive* صفة طويلة: *ex-PEN-sive*.",
+        "الصفات الطويلة لا تأخذ *-er*."
+      ],
+      "solution": "**more expensive**: *This phone is more expensive than that one.* الصفات الطويلة تأخذ *more* قبلها، كما نقول بالعربية «أكثر غلاءً».",
+      "answers": ["more expensive", "This phone is more expensive than that one"],
+      "feedback": [
+        { "match": "expensiver", "message": "قريب: الصفات الطويلة لا تأخذ *-er*. قل *more expensive*." },
+        { "match": "more expensiver", "message": "قريب: علامة واحدة تكفي: *more expensive*." },
+        { "match": "most expensive", "message": "قريب: *the most expensive* للتفضيل. مع *than* نقول *more expensive*." }
+      ]
+    },
+    {
+      "id": "ij-tallest-building",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **أطول مبنى في العالم**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«أطول» هنا تفضيل لا مقارنة: *the* + الصفة + *-est*.",
+        "مع المكان نستعمل *in*."
+      ],
+      "solution": "**the tallest building in the world.** في العربية «أطول» للمقارنة وللتفضيل، أما الإنجليزية فتفرّق: *taller* للمقارنة، و*the tallest* للتفضيل. ونستعمل *tall* للمباني، ومع المكان *in the world*.",
+      "answers": ["the tallest building in the world", "the highest building in the world"],
+      "feedback": [
+        { "match": "tallest building in the world", "message": "قريب جدًا: صيغة التفضيل تحتاج إلى *the*: *the tallest building in the world*." },
+        { "match": "the taller building in the world", "message": "قريب: *taller* للمقارنة بين شيئين. للتفضيل: *the tallest*." },
+        { "match": "the tallest building of the world", "message": "قريب جدًا: مع المكان نقول *in the world*." },
+        { "match": "the longest building in the world", "message": "قريب: *long* للامتداد (طريق، نهر). للارتفاع نقول *tall*: *the tallest building*." }
+      ]
+    },
+    {
+      "id": "ij-better",
+      "type": "choice",
+      "prompt": "أكمل: *Her English is ___ than mine.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "صيغة المقارنة من *good*.",
+        "*good* صفة شاذة."
+      ],
+      "solution": "**better**: *Her English is better than mine.* *good* شاذة: *good*، *better*، *the best*.",
+      "options": [
+        { "id": "a", "label": "*gooder*", "correct": false, "feedback": "قريب من القاعدة، لكن *good* شاذة: *better*." },
+        { "id": "b", "label": "*better*", "correct": true, "feedback": "أحسنت! *good*، *better*، *the best*." },
+        { "id": "c", "label": "*more good*", "correct": false, "feedback": "ليس بعد: *good* شاذة، ومقارنتها *better*." }
+      ]
+    },
+    {
+      "id": "ij-easier",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ضع الصفة *easy* في صيغة المقارنة: **The second exercise was ___ than the first one.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*easy* من مقطعين وتنتهي بـ*y*.",
+        "*y* تصير *i* ثم *-er*."
+      ],
+      "solution": "**easier**: *The second exercise was easier than the first one.* الصفة التي تنتهي بـ*y* بعد حرف ساكن تصير *-ier*: *easy*، *easier*، *the easiest*.",
+      "answers": ["easier", "The second exercise was easier than the first one"],
+      "feedback": [
+        { "match": "easyer", "message": "قريب جدًا: *y* تصير *i*: *easier*." },
+        { "match": "more easy", "message": "قريب: الصفات المنتهية بـ*y* تأخذ *-ier*: *easier*." },
+        { "match": "more easier", "message": "قريب: علامة واحدة تكفي: *easier*." }
+      ]
+    },
+    {
+      "id": "ij-one-of-the-biggest-cities",
+      "type": "choice",
+      "prompt": "ترجم «الدار البيضاء من أكبر المدن في أفريقيا»: *Casablanca is ___ in Africa.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«من أكبر المدن» = *one of the …*",
+        "بعد *one of the* يأتي الاسم جمعًا."
+      ],
+      "solution": "**one of the biggest cities**: بعد *one of the* تأتي صيغة التفضيل ثم الاسم في الجمع، كما نقول «من أكبر المدن».",
+      "options": [
+        { "id": "a", "label": "*one of the biggest cities*", "correct": true, "feedback": "أحسنت! *one of the* + تفضيل + جمع." },
+        { "id": "b", "label": "*one of the biggest city*", "correct": false, "feedback": "قريب جدًا: الاسم بعد *one of the* جمع: *cities*." },
+        { "id": "c", "label": "*one of biggest cities*", "correct": false, "feedback": "قريب: ينقصها *the* قبل صيغة التفضيل: *one of the biggest cities*." }
+      ]
+    },
+    {
+      "id": "ij-as-tall-as",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم: **أخي طويل مثل أبي.** (طولهما واحد)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "للتساوي: *as* + الصفة + *as*.",
+        "*My brother is as …*"
+      ],
+      "solution": "**My brother is as tall as my father.** للتساوي في صفة نضعها بين *as* و*as*. ويصحّ *my dad* بدل *my father*.",
+      "answers": ["My brother is as tall as my father", "My brother's as tall as my father", "My brother is as tall as my dad", "My brother's as tall as my dad"],
+      "feedback": [
+        { "match": "My brother is tall like my father", "message": "قريب: مفهومة، لكنها تعني أن كليهما طويل. للتساوي في الطول: *as tall as my father*." },
+        { "match": "My brother is as tall like my father", "message": "قريب جدًا: الكلمة الثانية أيضًا *as*: *as tall as*." },
+        { "match": "My brother is tall as my father", "message": "قريب جدًا: ينقصها *as* الأولى: *as tall as*." }
+      ]
+    },
+    {
+      "id": "ij-too-expensive",
+      "type": "choice",
+      "prompt": "لا تستطيع شراء السترة لأن ثمنها أكبر مما معك. أكمل: *I can't buy this jacket. It's ___ expensive.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "النتيجة سلبية: لا تستطيع الشراء.",
+        "أيّ كلمة معناها «أكثر من اللازم»؟"
+      ],
+      "solution": "**too**: *It's too expensive.* *too* تعني «أكثر من اللازم» وتدل على نتيجة سلبية. أما *very expensive* فغالية جدًا، وقد تشتريها مع ذلك. و*enough* تأتي بعد الصفة: *cheap enough*.",
+      "options": [
+        { "id": "a", "label": "*very*", "correct": false, "feedback": "قريب: *very expensive* لا تقول إنك لا تستطيع الشراء. لهذا المعنى: *too expensive*." },
+        { "id": "b", "label": "*too*", "correct": true, "feedback": "أحسنت! *too expensive*: أغلى من أن تشتريها." },
+        { "id": "c", "label": "*enough*", "correct": false, "feedback": "ليس بعد: *enough* تأتي بعد الصفة، ومعناها «بما يكفي»." }
+      ]
+    },
+    {
+      "id": "ij-old-enough",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أكمل بكلمتين (بمعنى «كبير بما يكفي»): **He isn't ___ to drive.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«كبير السن» هنا *old*.",
+        "*enough* تأتي بعد الصفة، كما في «كبير بما يكفي»."
+      ],
+      "solution": "**old enough**: *He isn't old enough to drive.* *enough* تأتي بعد الصفة، بالترتيب العربي نفسه: «كبيرًا بما يكفي». أما مع الاسم فتأتي قبله: *enough money*.",
+      "answers": ["old enough", "He isn't old enough to drive", "He is not old enough to drive"],
+      "feedback": [
+        { "match": "enough old", "message": "قريب جدًا: *enough* تأتي بعد الصفة: *old enough*." },
+        { "match": "big enough", "message": "قريب: للسن نقول *old*: *old enough*. أما *big* فللحجم." }
+      ]
+    },
+    {
+      "id": "ij-worse",
+      "type": "choice",
+      "prompt": "أكمل: *The weather is bad today, but yesterday it was even ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "صيغة المقارنة من *bad*.",
+        "*bad* شاذة مثل *good*."
+      ],
+      "solution": "**worse**: *yesterday it was even worse.* *bad* شاذة: *bad*، *worse*، *the worst*. و*even* قبل المقارنة تعني «حتى» أو «أكثر من ذلك».",
+      "options": [
+        { "id": "a", "label": "*badder*", "correct": false, "feedback": "قريب من القاعدة، لكن *bad* شاذة: *worse*." },
+        { "id": "b", "label": "*worse*", "correct": true, "feedback": "أحسنت! *bad*، *worse*، *the worst*." },
+        { "id": "c", "label": "*worst*", "correct": false, "feedback": "قريب: *the worst* للتفضيل (الأسوأ). للمقارنة بين يومين: *worse*." }
+      ]
+    },
+    {
+      "id": "ij-miles",
+      "type": "choice",
+      "prompt": "على طريق في إنجلترا لافتة تقول: *Oxford 30 miles*. كم كيلومترًا تقريبًا؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "الميل أطول من الكيلومتر.",
+        "الميل الواحد نحو 1.6 كيلومتر."
+      ],
+      "solution": "**نحو 48 كيلومترًا**: 30 × 1.6 = 48. تستعمل بريطانيا والولايات المتحدة الأميال على الطرق، بينما تستعمل كندا وأستراليا وأيرلندا الكيلومترات.",
+      "options": [
+        { "id": "a", "label": "نحو 19 كيلومترًا", "correct": false, "feedback": "ليس بعد: الميل أطول من الكيلومتر، لا أقصر. اضرب في 1.6." },
+        { "id": "b", "label": "30 كيلومترًا", "correct": false, "feedback": "ليس بعد: الميل ليس كيلومترًا. هو نحو 1.6 كيلومتر." },
+        { "id": "c", "label": "نحو 48 كيلومترًا", "correct": true, "feedback": "أحسنت! 30 × 1.6 = 48 تقريبًا." }
+      ]
+    }
+  ]
+}
