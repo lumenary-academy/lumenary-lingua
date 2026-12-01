@@ -1,0 +1,409 @@
+{
+  "lesson": "tuiduan",
+  "exercises": [
+    {
+      "id": "yy-lights-off",
+      "type": "choice",
+      "prompt": "晚上八点，邻居家的灯全关着，车也不在。你会怎么说？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "线索很多，你几乎可以肯定。",
+        "几乎肯定“是”用 *must*。"
+      ],
+      "solution": "**They must be out.**（他们一定出去了。）线索都指向同一个结论，把握很大，用 *must*。*They can't be out* 意思正好相反；*They mustn't be out* 是“他们不准出去”，不是推断。",
+      "options": [
+        {
+          "id": "a",
+          "label": "They must be out.",
+          "correct": true,
+          "feedback": "对！线索充分，几乎肯定，用 *must*。"
+        },
+        {
+          "id": "b",
+          "label": "They can't be out.",
+          "correct": false,
+          "feedback": "还差一点：*can't be* 是“不可能出去了”，和线索正好相反。"
+        },
+        {
+          "id": "c",
+          "label": "They mustn't be out.",
+          "correct": false,
+          "feedback": "还差一点：*mustn't* 表示禁止（不准出去），不表示推断。"
+        }
+      ]
+    },
+    {
+      "id": "yy-must-be-exhausted",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填一个词：*He's been working for fourteen hours. He ______ be exhausted.*（他一定累坏了。）",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“一定”是几乎肯定的推断。",
+        "四个字母，以 *m* 开头。"
+      ],
+      "solution": "**must** → *He must be exhausted.* 连续工作十四个小时，结论几乎是肯定的。推断现在的情况：*must* + 动词原形。",
+      "answers": [
+        "must",
+        "He must be exhausted"
+      ],
+      "feedback": [
+        {
+          "match": "should",
+          "message": "差不多了：*should* 是“按理说”，把握小一些，而且多用于正常、期待中的结果。“一定累坏了”用 *must*。"
+        },
+        {
+          "match": "might",
+          "message": "差不多了：*might* 是“可能”。工作了十四个小时，把握更大，用 *must*。"
+        }
+      ]
+    },
+    {
+      "id": "yy-cant-be-anna",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填空（可以用缩写）：*That ______ be Anna. She's in Paris this week.*（那不可能是安娜，她这周在巴黎。）",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "几乎肯定“不是”。",
+        "不是 *mustn't*：*mustn't* 表示禁止。"
+      ],
+      "solution": "**can't**（或 *cannot*、*couldn't*）→ *That can't be Anna.* 否定的推断用 *can't*。美国英语也常说 *That must not be Anna*，这里也算对；不过 *can't* 在英美各地都通用。*mustn't* 一般表示禁止，不用来推断。",
+      "answers": [
+        "can't",
+        "cannot",
+        "couldn't",
+        "could not",
+        "That can't be Anna",
+        "That cannot be Anna",
+        "That couldn't be Anna",
+        "must not",
+        "That must not be Anna"
+      ],
+      "feedback": [
+        {
+          "match": "mustn't",
+          "message": "还差一点：*mustn't* 表示“不准”，不表示推断。说“不可能”用 *can't*。"
+        },
+        {
+          "match": "don't",
+          "message": "还差一点：*don't* 不能跟在 *that* 后面加 *be*。说“不可能是”用 *can't be*。"
+        }
+      ]
+    },
+    {
+      "id": "yy-must-have-rained",
+      "type": "text",
+      "lang": "en",
+      "prompt": "用 *rain* 推断过去：*The streets are wet. It ______ ______ ______ last night.*（街上是湿的，昨晚一定下雨了。）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "推断过去：情态动词 + *have* + 过去分词。",
+        "“一定”用 *must*。"
+      ],
+      "solution": "**must have rained**（口语 *must've rained*）→ *It must have rained last night.* 中文用“了”表示已经发生；英语把这层意思放在 *have rained* 里。",
+      "answers": [
+        "must have rained",
+        "must've rained",
+        "It must have rained last night",
+        "It must've rained last night"
+      ],
+      "feedback": [
+        {
+          "match": "must rained",
+          "message": "还差一点：情态动词后面不能直接接过去式。推断过去用 *must have rained*。"
+        },
+        {
+          "match": "must rain",
+          "message": "还差一点：*must rain* 说的不是过去。昨晚的事用 *must have rained*。"
+        },
+        {
+          "match": "must have rain",
+          "message": "差不多了：*have* 后面要用过去分词：*rained*。"
+        }
+      ]
+    },
+    {
+      "id": "yy-should-expectation",
+      "type": "choice",
+      "prompt": "*The train left at nine, so it should be in Nanjing by eleven.* 这里的 *should* 是什么意思？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "想想中文“应该”的两种意思。",
+        "这句话说的是义务，还是预期？"
+      ],
+      "solution": "**按理说（预期）。** 和中文的“应该”一样，*should* 既可以表示“应当”（*You should rest*），也可以表示“按理说”。这里是根据发车时间推算：火车十一点**应该**到南京了。",
+      "options": [
+        {
+          "id": "a",
+          "label": "按理说：根据时间推算，应该到了",
+          "correct": true,
+          "feedback": "对！这是表示预期的 *should*，和中文“应该”的第二个意思一样。"
+        },
+        {
+          "id": "b",
+          "label": "应当：火车有义务十一点到",
+          "correct": false,
+          "feedback": "还差一点：火车没有“义务”。这里是根据发车时间推断，表示预期。"
+        },
+        {
+          "id": "c",
+          "label": "本来应该到，但没到",
+          "correct": false,
+          "feedback": "还差一点：“本来应该（但没有）”要用 *should have arrived*。这里说的是预期。"
+        }
+      ]
+    },
+    {
+      "id": "yy-might-have-forgotten",
+      "type": "text",
+      "lang": "en",
+      "prompt": "把这句话译成英语：**他可能忘了。**（用 *forget*）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“可能”= *might*、*may* 或 *could*。",
+        "推断过去：情态动词 + *have* + 过去分词。*forget* 的过去分词是 *forgotten*。"
+      ],
+      "solution": "**He might have forgotten.** 也可以说 *He may have forgotten* 或 *He could have forgotten*。中文用“了”表示已经发生，英语用 *have forgotten*。",
+      "answers": [
+        "He might have forgotten",
+        "He may have forgotten",
+        "He could have forgotten",
+        "He might've forgotten",
+        "He could've forgotten",
+        "Maybe he forgot",
+        "Maybe he has forgotten",
+        "Maybe he's forgotten"
+      ],
+      "feedback": [
+        {
+          "match": "He might forgot",
+          "message": "还差一点：情态动词后面不能接过去式。用 *might have forgotten*。"
+        },
+        {
+          "match": "He might forget",
+          "message": "差不多了：*might forget* 说的是将来（他可能会忘）。已经发生的事用 *might have forgotten*。"
+        },
+        {
+          "match": "He might have forgot",
+          "message": "差不多了：美国口语里偶尔能听到 *forgot*，但标准的过去分词是 *forgotten*。"
+        }
+      ]
+    },
+    {
+      "id": "yy-can-or-could",
+      "type": "choice",
+      "prompt": "门铃响了，你在猜是谁。哪一句最自然？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "这是对具体这一次的推断。",
+        "*can* 说的是一般情况下的可能。"
+      ],
+      "solution": "**It could be the delivery.** 推断具体这一次的情况，用 *could*、*might* 或 *may*，或者用 *will* 表示很有把握：*That'll be the delivery.* *can* 只说一般规律，比如 *It can be cold here in April.*",
+      "options": [
+        {
+          "id": "a",
+          "label": "It could be the delivery.",
+          "correct": true,
+          "feedback": "对！具体这一次的可能，用 *could*。"
+        },
+        {
+          "id": "b",
+          "label": "It can be the delivery.",
+          "correct": false,
+          "feedback": "还差一点：*can* 表示一般情况下的可能（*It can be cold in April*）。猜这一次是谁，用 *could* 或 *might*。"
+        },
+        {
+          "id": "c",
+          "label": "It must have been the delivery.",
+          "correct": false,
+          "feedback": "还差一点：门铃正在响，说的是现在，不是过去。而且 *must* 太肯定了，用 *could* 更合适。"
+        }
+      ]
+    },
+    {
+      "id": "yy-cant-have-been",
+      "type": "choice",
+      "prompt": "有人说昨天下午在商场看见了你的同事小王，可小王昨天整个下午都在开会。你会说：",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "你几乎肯定那个人不是小王。",
+        "推断过去的否定：*can't have* + 过去分词。"
+      ],
+      "solution": "**It can't have been Xiao Wang.** 推断过去“不可能是”，用 *can't have been* 或 *couldn't have been*。*mustn't have been* 不是英国英语的说法；*shouldn't have been* 意思是“本来不该在那里”，是批评。",
+      "options": [
+        {
+          "id": "a",
+          "label": "It can't have been Xiao Wang.",
+          "correct": true,
+          "feedback": "对！过去的否定推断：*can't have been*。"
+        },
+        {
+          "id": "b",
+          "label": "It mustn't have been Xiao Wang.",
+          "correct": false,
+          "feedback": "还差一点：*mustn't* 表示禁止。否定的推断用 *can't have been*。"
+        },
+        {
+          "id": "c",
+          "label": "It shouldn't have been Xiao Wang.",
+          "correct": false,
+          "feedback": "还差一点：*shouldn't have been* 是“本来不该是”，带批评的意思，不是推断。"
+        },
+        {
+          "id": "d",
+          "label": "It might have been Xiao Wang.",
+          "correct": false,
+          "feedback": "还差一点：*might have been* 是“可能是”。他整个下午在开会，你几乎肯定不是他。"
+        }
+      ]
+    },
+    {
+      "id": "yy-near-certain",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "选出**所有**表示“几乎可以肯定”的句子。",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*must* 和 *can't* 都表示很有把握，一个肯定，一个否定。",
+        "*might* 和 *could* 只是“有可能”。"
+      ],
+      "solution": "表示几乎肯定的是 **She must be at work**、**That can't be right** 和 **She's bound to know**。*must* 是肯定的“一定是”，*can't* 是肯定的“不可能是”，*be bound to* 也是“肯定会”。*He might be late* 和 *It could rain* 只是“有可能”。",
+      "options": [
+        {
+          "id": "a",
+          "label": "She must be at work.",
+          "correct": true,
+          "feedback": "对：*must* = 几乎肯定是。"
+        },
+        {
+          "id": "b",
+          "label": "He might be late.",
+          "correct": false,
+          "feedback": "这句只是“可能”，大约一半一半。"
+        },
+        {
+          "id": "c",
+          "label": "That can't be right.",
+          "correct": true,
+          "feedback": "对：*can't* = 几乎肯定不是，也是很有把握的推断。"
+        },
+        {
+          "id": "d",
+          "label": "It could rain later.",
+          "correct": false,
+          "feedback": "这句只是“有可能”。"
+        },
+        {
+          "id": "e",
+          "label": "She's bound to know.",
+          "correct": true,
+          "feedback": "对：*be bound to* = 肯定会。"
+        }
+      ]
+    },
+    {
+      "id": "yy-must-have-left",
+      "type": "text",
+      "lang": "en",
+      "prompt": "改正这句话：*His coat isn't here. He must left already.*（他的外套不在，他一定已经走了。）只写第二句。",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“已经走了”是过去的事。",
+        "*must* + *have* + 过去分词。*leave* 的过去分词是 *left*。"
+      ],
+      "solution": "**He must have left already.**（或 *He must've left already.*）中文的“了”放在动词后面，英语把“已经发生”放在 *have left* 里。*already* 也可以放在 *have* 后面：*He must have already left.*",
+      "answers": [
+        "He must have left already",
+        "He must've left already",
+        "He must have already left",
+        "He must've already left",
+        "He must have left"
+      ],
+      "feedback": [
+        {
+          "match": "He must leave already",
+          "message": "还差一点：*must leave* 是“必须走”。推断已经走了，用 *must have left*。"
+        },
+        {
+          "match": "He must have leave already",
+          "message": "差不多了：*have* 后面接过去分词：*left*。"
+        }
+      ]
+    },
+    {
+      "id": "yy-i-guess",
+      "type": "choice",
+      "prompt": "一位美国同事说：*I guess we should start the meeting.* 他的意思最接近哪一个？",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*I guess* 在美国口语里很常见。",
+        "它不一定表示“没把握地猜”。"
+      ],
+      "solution": "**“我想咱们该开会了。”** 在美国口语里，*I guess* 常常只相当于 *I think* 或 *I suppose*，是很自然的口头语，不一定表示没把握。英国、澳大利亚的人在类似场合常说 *I reckon*。",
+      "options": [
+        {
+          "id": "a",
+          "label": "我想咱们该开会了。",
+          "correct": true,
+          "feedback": "对！这里的 *I guess* 相当于 *I think*，语气很自然。"
+        },
+        {
+          "id": "b",
+          "label": "我瞎猜的，可能该开会了，但我完全没把握。",
+          "correct": false,
+          "feedback": "还差一点：*I guess* 在美国口语里通常只是“我想”，没有“瞎猜”的意思。"
+        },
+        {
+          "id": "c",
+          "label": "我们必须马上开会。",
+          "correct": false,
+          "feedback": "还差一点：*I guess … should* 语气很缓和，不是命令。"
+        }
+      ]
+    },
+    {
+      "id": "yy-holmes-could-have",
+      "type": "choice",
+      "prompt": "福尔摩斯问：*Where in the tropics could an English army doctor have seen much hardship?* 这里的 *could … have seen* 是什么意思？",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "福尔摩斯在推理华生去过哪里。",
+        "*could have done* 在问句里，问的是过去的可能性。"
+      ],
+      "solution": "**“可能在哪里吃过（很多苦）”：对过去的推测。** 福尔摩斯问自己：一位英国军医**可能**在热带的哪个地方吃了这么多苦、胳膊又受了伤？唯一合理的答案是阿富汗。这里的 *could have done* 表示过去的可能性，不是“本来可以（但没有）”。",
+      "options": [
+        {
+          "id": "a",
+          "label": "过去可能在哪里经历过：是推测",
+          "correct": true,
+          "feedback": "对！这是推测过去可能性的 *could have done*。"
+        },
+        {
+          "id": "b",
+          "label": "本来可以经历，但其实没有",
+          "correct": false,
+          "feedback": "还差一点：*could have done* 有时是“本来可以（但没有）”，但福尔摩斯是在推理华生确实去过哪里。"
+        },
+        {
+          "id": "c",
+          "label": "将来能在哪里经历",
+          "correct": false,
+          "feedback": "还差一点：*have seen* 说的是过去，不是将来。"
+        }
+      ]
+    }
+  ]
+}

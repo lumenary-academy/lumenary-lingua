@@ -1,0 +1,277 @@
+{
+  "lesson": "jingque-xiezuo",
+  "exercises": [
+    {
+      "id": "yy-return-back",
+      "type": "text",
+      "lang": "en",
+      "prompt": "删掉冗余的词，写出整句：**Please return back the form by Friday.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*return* 本身就有“回”的意思。",
+        "删掉一个词就够了。"
+      ],
+      "solution": "**Please return the form by Friday.** *return* 已经是“归还、返回”，*back* 重复了一遍。中文的“退回”“返回”里也有两个表示方向的成分，所以这个错误特别常见。",
+      "answers": [
+        "Please return the form by Friday",
+        "Please return the form before Friday"
+      ],
+      "feedback": [
+        { "match": "Please return form by Friday", "message": "差不多了：*back* 删对了，但 *the* 要保留：*return the form*。" },
+        { "match": "Please give back the form by Friday", "message": "差不多了：*give back* 也不冗余，不过最简单的改法是删掉 *back*：*Please return the form by Friday*。" }
+      ]
+    },
+    {
+      "id": "yy-reason-that",
+      "type": "text",
+      "lang": "en",
+      "prompt": "按正式写作的习惯改写：**The reason is because the data were incomplete.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*reason* 和 *because* 说的是同一件事。",
+        "把 *because* 换成 *that*，或者换掉 *The reason is*。"
+      ],
+      "solution": "**The reason is that the data were incomplete.**（也可以说 *This is because the data were incomplete*。）*the reason is because* 在口语里很常见，但正式写作中常被改掉，因为 *reason* 和 *because* 重复了。*data* 作复数（*were*）或不可数（*was*）都有人用，两种都接受。",
+      "answers": [
+        "The reason is that the data were incomplete",
+        "The reason is that the data was incomplete",
+        "This is because the data were incomplete",
+        "This is because the data was incomplete",
+        "It is because the data were incomplete",
+        "It is because the data was incomplete",
+        "It's because the data were incomplete",
+        "It's because the data was incomplete"
+      ],
+      "feedback": [
+        { "match": "The reason is the data were incomplete", "message": "差不多了：正式写作里，*is* 后面最好保留 *that*：*The reason is that…*。" },
+        { "match": "The reason is because of the data were incomplete", "message": "还差一点：*because of* 后面接名词，不接句子；而且 *reason* 和 *because* 仍然重复。说 *The reason is that…*。" }
+      ]
+    },
+    {
+      "id": "yy-full-width",
+      "type": "choice",
+      "prompt": "哪一句的标点完全符合英语规范？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "仔细看逗号和句号的宽度。",
+        "英文标点之前不空格，之后空一格。"
+      ],
+      "solution": "**Hello, my name is Li Ming.** 用的是半角的逗号和句号，逗号前不空格、后空一格。其他几句要么混进了全角的“，”“。”，要么空格放错了位置。",
+      "options": [
+        { "id": "a", "label": "Hello，my name is Li Ming。", "correct": false, "feedback": "还差一点：逗号和句号都是全角的中文标点。" },
+        { "id": "b", "label": "Hello, my name is Li Ming.", "correct": true, "feedback": "对！半角标点，空格的位置也对。" },
+        { "id": "c", "label": "Hello , my name is Li Ming .", "correct": false, "feedback": "还差一点：英文标点之前不加空格。" },
+        { "id": "d", "label": "Hello,my name is Li Ming.", "correct": false, "feedback": "还差一点：逗号后面要空一格。" }
+      ]
+    },
+    {
+      "id": "yy-book-title",
+      "type": "choice",
+      "prompt": "在一篇英文文章里提到《傲慢与偏见》，书名应该怎么写？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "英语没有书名号。",
+        "书、报刊、电影的名字通常用一种字体。"
+      ],
+      "solution": "**用斜体：*Pride and Prejudice*。** 英语没有书名号《》。书、报刊、电影、专辑等完整作品用斜体；文章、章节、诗歌、歌曲等作品的一部分用引号。手写或纯文本里不能用斜体时，可以加下划线或引号。",
+      "options": [
+        { "id": "a", "label": "《Pride and Prejudice》", "correct": false, "feedback": "还差一点：书名号是中文标点，英语里没有。" },
+        { "id": "b", "label": "用斜体：Pride and Prejudice", "correct": true, "feedback": "对！书名用斜体。" },
+        { "id": "c", "label": "全部大写：PRIDE AND PREJUDICE", "correct": false, "feedback": "还差一点：全部大写读起来像在喊，一般不用来标书名。" }
+      ]
+    },
+    {
+      "id": "yy-personal-opinion",
+      "type": "text",
+      "lang": "en",
+      "prompt": "删掉冗余，写出整句：**In my personal opinion, the plan is too expensive.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*my* 已经说明是个人的看法。",
+        "可以删掉 *personal*，也可以换成 *I think*。"
+      ],
+      "solution": "**In my opinion, the plan is too expensive.**（也可以说 *In my view, …* 或 *I think the plan is too expensive*。）*my opinion* 当然是个人的，*personal* 重复了。中文的“我个人认为”很自然，英语逐字照搬就显得啰唆。",
+      "answers": [
+        "In my opinion, the plan is too expensive",
+        "In my opinion the plan is too expensive",
+        "In my view, the plan is too expensive",
+        "In my view the plan is too expensive",
+        "I think the plan is too expensive",
+        "I believe the plan is too expensive",
+        "Personally, I think the plan is too expensive",
+        "I think that the plan is too expensive"
+      ],
+      "feedback": [
+        { "match": "In my personal view, the plan is too expensive", "message": "差不多了：换了词，但 *personal* 还在。*my view* 就已经是个人的看法了。" },
+        { "match": "According to my opinion, the plan is too expensive", "message": "还差一点：*according to* 用于引述别人或资料，不用于自己的看法。说 *In my opinion*。" }
+      ]
+    },
+    {
+      "id": "yy-comma-splice-spot",
+      "type": "choice",
+      "prompt": "哪一句是**逗号粘连**（comma splice），在正式写作中需要改？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "找一个只用逗号连接两个完整句子的例子。",
+        "每个完整的句子都有自己的主语和谓语。"
+      ],
+      "solution": "**The shop was closed, we went home.** 逗号两边都是完整的句子（*The shop was closed* / *we went home*），中间只有逗号。可以改成 *…closed, so we went home*、*…closed; we went home* 或两个句子。其余几句都有连词或用了分号。",
+      "options": [
+        { "id": "a", "label": "The shop was closed, we went home.", "correct": true, "feedback": "对！两个完整的句子只用逗号连接。" },
+        { "id": "b", "label": "The shop was closed, so we went home.", "correct": false, "feedback": "还差一点：这一句有连词 *so*，是正确的。" },
+        { "id": "c", "label": "The shop was closed; we went home.", "correct": false, "feedback": "还差一点：分号可以连接两个完整的句子，这一句没问题。" },
+        { "id": "d", "label": "Because the shop was closed, we went home.", "correct": false, "feedback": "还差一点：*Because* 让前半句成了从句，逗号用得对。" }
+      ]
+    },
+    {
+      "id": "yy-comma-splice-fix",
+      "type": "text",
+      "lang": "en",
+      "prompt": "改正逗号粘连，写出整句：**The meeting ran late, we missed the train.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "可以加一个连词，比如 *so*。",
+        "也可以用分号，或者拆成两句。"
+      ],
+      "solution": "**The meeting ran late, so we missed the train.** 其他改法同样正确：*The meeting ran late; we missed the train.* / *The meeting ran late. We missed the train.* / *Because the meeting ran late, we missed the train.* / *We missed the train because the meeting ran late.*",
+      "answers": [
+        "The meeting ran late, so we missed the train",
+        "The meeting ran late so we missed the train",
+        "The meeting ran late; we missed the train",
+        "The meeting ran late. We missed the train",
+        "Because the meeting ran late, we missed the train",
+        "Because the meeting ran late we missed the train",
+        "We missed the train because the meeting ran late",
+        "As the meeting ran late, we missed the train",
+        "The meeting ran late, and we missed the train",
+        "The meeting ran late and we missed the train"
+      ],
+      "feedback": [
+        { "match": "Because the meeting ran late, so we missed the train", "message": "差不多了：*because* 和 *so* 只用一个。说 *Because the meeting ran late, we missed the train*，或 *The meeting ran late, so we missed the train*。" },
+        { "match": "The meeting ran late, therefore we missed the train", "message": "差不多了：*therefore* 是副词，不是连词，前面仍然不能只用逗号。用分号：*The meeting ran late; therefore, we missed the train*，或者改用 *so*。" }
+      ]
+    },
+    {
+      "id": "yy-serial-comma",
+      "type": "choice",
+      "prompt": "关于系列逗号（*apples, bananas, and pears* 里 *and* 前面的逗号），哪种说法最准确？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "英美的出版社各有各的体例。",
+        "想想缅因州乳品公司的那场官司。"
+      ],
+      "solution": "**用不用都可以，是体例的选择；但全文要统一，有歧义时一定要用。** 美国的《芝加哥手册》建议用，美联社的新闻体例一般不用；牛津大学出版社用，很多英国报纸不用。缅因州的官司说明，含糊的列举可能付出真金白银的代价。",
+      "options": [
+        { "id": "a", "label": "是体例的选择：全文统一，有歧义时一定要用。", "correct": true, "feedback": "对！这是编辑们的共识。" },
+        { "id": "b", "label": "美国英语必须用，英国英语禁止用。", "correct": false, "feedback": "还差一点：英美两边都有用和不用的出版社，不是按国家划分的规则。" },
+        { "id": "c", "label": "它是错误的，*and* 前面永远不能有逗号。", "correct": false, "feedback": "还差一点：很多权威的体例都要求用系列逗号，它并不是错误。" }
+      ]
+    },
+    {
+      "id": "yy-improve-design",
+      "type": "text",
+      "lang": "en",
+      "prompt": "把名词化的结构改成一个动词，写出整句：**We need to make an improvement to the design.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*improvement* 的动词形式是什么？",
+        "它直接接宾语，不用 *to*。"
+      ],
+      "solution": "**We need to improve the design.** *make an improvement to* 是“对……加以改进”式的名词化结构，换成动词 *improve*，句子短了，动作也更清楚。",
+      "answers": [
+        "We need to improve the design",
+        "We have to improve the design",
+        "We must improve the design"
+      ],
+      "feedback": [
+        { "match": "We need to improve to the design", "message": "差不多了：动词 *improve* 直接接宾语，去掉 *to*：*improve the design*。" },
+        { "match": "We need to improvement the design", "message": "差不多了：*need to* 后面要动词原形 *improve*，不是名词 *improvement*。" }
+      ]
+    },
+    {
+      "id": "yy-pinyin-name",
+      "type": "choice",
+      "prompt": "按中国大陆的汉语拼音拼写规则，“张晓明”应该怎么写？",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "姓和名分开写。",
+        "名字的两个字连在一起写。"
+      ],
+      "solution": "**Zhang Xiaoming**：姓和名之间空格，名字的两个字连写，姓和名的首字母大写。在英语环境里也可以把名放在前面（*Xiaoming Zhang*），但不要把名字拆开写成 *Xiao Ming*。香港和台湾常用别的拼写系统，并加连字符，写别人的名字时，用对方自己的拼法。",
+      "options": [
+        { "id": "a", "label": "Zhang Xiao Ming", "correct": false, "feedback": "还差一点：名字的两个字要连写：*Xiaoming*。分开写，读者会以为这人有两个名字。" },
+        { "id": "b", "label": "Zhang Xiaoming", "correct": true, "feedback": "对！姓和名分开，名字连写，首字母大写。" },
+        { "id": "c", "label": "Zhang xiaoming", "correct": false, "feedback": "还差一点：名字的首字母也要大写：*Xiaoming*。" },
+        { "id": "d", "label": "ZhangXiaoming", "correct": false, "feedback": "还差一点：姓和名之间要有空格。" }
+      ]
+    },
+    {
+      "id": "yy-needless-words",
+      "type": "text",
+      "lang": "en",
+      "prompt": "补全斯特伦克《风格的要素》第 13 条的标题：**Omit ______ words.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "意思是“不必要的”。",
+        "以 *need-* 开头。"
+      ],
+      "solution": "**needless**：*Omit needless words.*（删掉不必要的词。）斯特伦克接着解释，这不是要求句子都写短，而是要求每个词都有用。",
+      "answers": ["needless", "Omit needless words"],
+      "feedback": [
+        { "match": "unnecessary", "message": "差不多了：意思完全对，正文里也有 *unnecessary*。不过这条规则的标题用的是 *needless*。" },
+        { "match": "useless", "message": "差不多了：意思接近，但原文是 *needless*。" }
+      ]
+    },
+    {
+      "id": "yy-its-logo",
+      "type": "choice",
+      "prompt": "选出正确的词填空：**The company has changed ___ logo.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "这里需要的是“它的”。",
+        "*it's* 是哪两个词的缩写？"
+      ],
+      "solution": "**its**（它的）：*The company has changed its logo.* *it's* 是 *it is* 或 *it has* 的缩写；*its'* 这个形式在英语里不存在。代词的所有格都不加撇号：*his*、*hers*、*its*、*ours*、*theirs*。",
+      "options": [
+        { "id": "a", "label": "its", "correct": true, "feedback": "对！所有格代词不加撇号。" },
+        { "id": "b", "label": "it's", "correct": false, "feedback": "还差一点：*it's* = *it is* 或 *it has*。*The company has changed it is logo* 说不通。" },
+        { "id": "c", "label": "its'", "correct": false, "feedback": "还差一点：英语里没有 *its'* 这个形式。" }
+      ]
+    },
+    {
+      "id": "yy-mutual-cooperation",
+      "type": "text",
+      "lang": "en",
+      "prompt": "删掉冗余的词，写出整句：**Thank you for your mutual cooperation.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*cooperation* 本身就是“相互”的。",
+        "删掉一个形容词。"
+      ],
+      "solution": "**Thank you for your cooperation.** *co-operation* 的 *co-* 已经是“共同、相互”，*mutual* 重复了。中文的“相互合作”同样有重复，只是读起来不显眼。",
+      "answers": [
+        "Thank you for your cooperation",
+        "Thank you for your co-operation",
+        "Thanks for your cooperation",
+        "Thanks for your co-operation"
+      ],
+      "feedback": [
+        { "match": "Thank you for your mutual help", "message": "还差一点：问题在 *mutual*，把它删掉：*Thank you for your cooperation*。" },
+        { "match": "Thank you for cooperation", "message": "差不多了：*mutual* 删对了，但 *your* 要保留：*Thank you for your cooperation*。" }
+      ]
+    }
+  ]
+}

@@ -17,6 +17,7 @@ const START: Record<string, string> = {
   english: "Learn English",
   ingles: "Aprende inglés",
   spanish: "Learn Spanish",
+  yingyu: "学英语",
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {

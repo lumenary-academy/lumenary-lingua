@@ -1,0 +1,239 @@
+{
+  "lesson": "dongmingci-he-budingshi",
+  "exercises": [
+    {
+      "id": "yy-enjoy-cooking",
+      "type": "text",
+      "lang": "en",
+      "prompt": "用 *cook* 的正确形式填空：*I really enjoy ______ for my friends.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*enjoy* 后面只能接一种形式。",
+        "*enjoy* + *-ing*。"
+      ],
+      "solution": "**cooking** → *I really enjoy cooking for my friends.* *enjoy* 后面只接 *-ing*（或名词），不接 *to do*。同类的还有 *finish*、*mind*、*avoid*、*keep*、*suggest*。",
+      "answers": ["cooking", "I really enjoy cooking for my friends"],
+      "feedback": [
+        { "match": "to cook", "message": "还差一点：*enjoy* 后面不接 *to do*，要用 *-ing*：*enjoy cooking*。" },
+        { "match": "cook", "message": "还差一点：中文“喜欢做饭”的动词不用变，英语要变：*enjoy cooking*。" }
+      ]
+    },
+    {
+      "id": "yy-decided-to-take",
+      "type": "text",
+      "lang": "en",
+      "prompt": "用 *take* 的正确形式填空：*In the end, we decided ______ the train.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*decide* 指向接下来要做的事。",
+        "*decide* + *to* + 动词原形。"
+      ],
+      "solution": "**to take** → *we decided to take the train.* *decide* 后面接 *to do*。同类的还有 *want*、*hope*、*plan*、*promise*、*agree*、*refuse*、*manage*。",
+      "answers": ["to take", "We decided to take the train", "In the end, we decided to take the train", "In the end we decided to take the train"],
+      "feedback": [
+        { "match": "taking", "message": "还差一点：*decide* 后面接 *to do*，不接 *-ing*：*decided to take*。" },
+        { "match": "take", "message": "差不多了：别忘了 *to*：*decided to take*。" },
+        { "match": "to took", "message": "差不多了：*to* 后面总是动词原形：*to take*。" }
+      ]
+    },
+    {
+      "id": "yy-want-you-to-come",
+      "type": "text",
+      "lang": "en",
+      "prompt": "把这句话译成英语：**我想让你来参加我的生日聚会。**（*I want … to my birthday party.*）",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "英语没有“让”这个词：把人直接放在 *want* 后面。",
+        "*want* + 人 + *to do*。"
+      ],
+      "solution": "**I want you to come to my birthday party.** “想让某人做某事”= *want* + 人 + *to do*。不说 *I want that you come*，也不说 *I want you come*。更客气的说法是 *I'd like you to come to my birthday party.*",
+      "answers": ["I want you to come to my birthday party", "I'd like you to come to my birthday party", "I would like you to come to my birthday party", "I really want you to come to my birthday party"],
+      "feedback": [
+        { "match": "I want you come to my birthday party", "message": "差不多了：*want* + 人 + **to** + 动词原形：*I want you to come…*" },
+        { "match": "I want that you come to my birthday party", "message": "还差一点：*want* 后面不接 *that* 从句。说 *I want you to come…*" },
+        { "match": "I want let you come to my birthday party", "message": "还差一点：不用把“让”译成 *let*。*want* + 人 + *to do* 就包含了“让”的意思：*I want you to come…*" }
+      ]
+    },
+    {
+      "id": "yy-stopped-to-smoke",
+      "type": "choice",
+      "prompt": "*On the way home, my uncle stopped to buy some fruit.* 这句话是什么意思？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*stop to do*：停下来，**为了**去做另一件事。",
+        "*stop doing*：不再做某事。"
+      ],
+      "solution": "**回家路上，叔叔停下来买了些水果。** *stop to do* 的意思是停下手头的事（这里是赶路），目的是去做另一件事（买水果）。如果说 *He stopped buying fruit*，意思就变成了“他不再买水果了”。",
+      "options": [
+        { "id": "a", "label": "回家路上，叔叔停下来买了些水果。", "correct": true, "feedback": "对！*stop to do* = 停下来去做某事。" },
+        { "id": "b", "label": "回家路上，叔叔不再买水果了。", "correct": false, "feedback": "还差一点：那是 *stopped buying fruit*。*stopped to buy* 是停下来**去**买。" },
+        { "id": "c", "label": "叔叔因为买水果，没能回家。", "correct": false, "feedback": "还差一点：句子里没有“没能回家”的意思。*stop to do* 是停下来去做某事。" }
+      ]
+    },
+    {
+      "id": "yy-learning-takes-time",
+      "type": "text",
+      "lang": "en",
+      "prompt": "改正这句话：*Learn a new language takes time.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "中文的动词可以直接作主语，英语不行。",
+        "把主语的动词变成 *-ing* 形式。"
+      ],
+      "solution": "**Learning a new language takes time.** 英语里动词作主语要用 *-ing*。也可以用 *it* 打头：*It takes time to learn a new language.*",
+      "answers": ["Learning a new language takes time", "It takes time to learn a new language", "To learn a new language takes time"],
+      "feedback": [
+        { "match": "Learn a new language take time", "message": "还差一点：主语的动词要用 *-ing*：*Learning a new language takes time.*" },
+        { "match": "Learning a new language take time", "message": "差不多了：*-ing* 作主语时当单数看，动词加 *-s*：*takes*。" }
+      ]
+    },
+    {
+      "id": "yy-remember-to-lock",
+      "type": "choice",
+      "prompt": "你要出门旅行，妈妈提醒你锁门。她会怎么说？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "锁门是接下来要做的事。",
+        "*to do* 往前看，*-ing* 往回看。"
+      ],
+      "solution": "**Remember to lock the door.** 提醒别人做还没做的事，用 *remember to do*。*Remember locking the door* 是“记得（过去）锁过门”，用来回忆。",
+      "options": [
+        { "id": "a", "label": "Remember to lock the door.", "correct": true, "feedback": "对！还没做的事：*remember to do*。" },
+        { "id": "b", "label": "Remember locking the door.", "correct": false, "feedback": "还差一点：*remember* + *-ing* 是回忆过去做过的事。提醒你待会儿锁门，用 *remember to lock*。" },
+        { "id": "c", "label": "Remember lock the door.", "correct": false, "feedback": "还差一点：*remember* 后面要接 *to do* 或 *-ing*。这里是提醒，用 *remember to lock*。" }
+      ]
+    },
+    {
+      "id": "yy-looking-forward-meeting",
+      "type": "text",
+      "lang": "en",
+      "prompt": "用 *meet* 的正确形式填空：*We're all looking forward to ______ you next week.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*look forward to* 里的 *to* 是介词。",
+        "介词后面的动词用 *-ing*。"
+      ],
+      "solution": "**meeting** → *We're all looking forward to meeting you.* *to* 在这里是介词，所以后面用 *-ing*。检验方法：*look forward to the trip* 说得通，说明 *to* 后面可以接名词。",
+      "answers": ["meeting", "We're all looking forward to meeting you next week", "We are all looking forward to meeting you next week"],
+      "feedback": [
+        { "match": "meet", "message": "还差一点：*look forward to* 的 *to* 是介词，后面用 *-ing*：*meeting*。" },
+        { "match": "meetting", "message": "差不多了：*meet* 加 *-ing* 时 *t* 不用双写：*meeting*。" }
+      ]
+    },
+    {
+      "id": "yy-try-restarting",
+      "type": "choice",
+      "prompt": "电脑卡住了。同事给你出主意：“试试重启一下。”哪一句最合适？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "同事是建议你换个办法看看效果。",
+        "*try doing* = 试试看；*try to do* = 努力去做。"
+      ],
+      "solution": "**Try restarting it.** *try doing* 是“试试这个办法，看看有没有用”；*try to do* 是“努力去做（可能做不到）”，比如 *I tried to open the window, but it was stuck.* 重启电脑并不难，问题是它有没有用，所以用 *try restarting*。",
+      "options": [
+        { "id": "a", "label": "Try restarting it.", "correct": true, "feedback": "对！*try doing* = 换个办法试试看。" },
+        { "id": "b", "label": "Try to restart it.", "correct": false, "feedback": "还差一点：这样说别人也能懂，但 *try to restart* 强调“努力去重启”，好像重启本身很难。建议换个办法试试时，更地道的是 *try restarting*。" },
+        { "id": "c", "label": "Try restart it.", "correct": false, "feedback": "还差一点：*try* 后面要接 *-ing* 或 *to do*：*try restarting it*。" }
+      ]
+    },
+    {
+      "id": "yy-to-buy-purpose",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填空，表示目的：*She went to the market ______ ______ some vegetables.*（她去市场买菜。）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“为了买菜”：表示目的。",
+        "目的用 *to* + 动词原形，不用 *for*。"
+      ],
+      "solution": "**to buy** → *She went to the market to buy some vegetables.* 表示目的用 *to* + 动词原形（正式一点可以说 *in order to buy*）。*for buy* 和 *for buying* 都不对；*for* + *-ing* 只说东西的用途，如 *a knife for cutting bread*。",
+      "answers": ["to buy", "in order to buy", "She went to the market to buy some vegetables", "She went to the market in order to buy some vegetables"],
+      "feedback": [
+        { "match": "for buy", "message": "还差一点：表示目的不用 *for*，用 *to*：*to buy*。" },
+        { "match": "for buying", "message": "还差一点：*for* + *-ing* 说东西的用途。人做事的目的用 *to buy*。" }
+      ]
+    },
+    {
+      "id": "yy-used-to",
+      "type": "choice",
+      "prompt": "小李来伦敦一年了。她说：*I'm used to the rain now.* 这是什么意思？",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "注意前面的 *I'm*（*I am*）。",
+        "*be used to* = 习惯于。"
+      ],
+      "solution": "**她现在已经习惯下雨了。** *be used to* + 名词或 *-ing* = 习惯于。如果没有 *be*，*used to* + 动词原形是“过去常常”：*I used to live in Xi'an*（我以前住在西安）。",
+      "options": [
+        { "id": "a", "label": "她现在已经习惯下雨了。", "correct": true, "feedback": "对！*be used to* = 习惯于。" },
+        { "id": "b", "label": "她以前常常淋雨。", "correct": false, "feedback": "还差一点：“以前常常”是 *used to* + 动词原形，前面没有 *be*。这里有 *I'm*，是“习惯于”。" },
+        { "id": "c", "label": "她很喜欢下雨。", "correct": false, "feedback": "还差一点：习惯不等于喜欢。*be used to* 只说已经不觉得奇怪或难受了。" }
+      ]
+    },
+    {
+      "id": "yy-suggested-going",
+      "type": "text",
+      "lang": "en",
+      "prompt": "改正这句话：*He suggested us to go by bus.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*suggest* 不能接“人 + *to do*”。",
+        "可以接 *-ing*，也可以接 *that* 从句。"
+      ],
+      "solution": "**He suggested going by bus.** 或 *He suggested that we go by bus*、*He suggested (that) we should go by bus*。*suggest* 不接“人 + *to do*”；想用这个结构，可以换成 *advise*：*He advised us to go by bus.*",
+      "answers": ["He suggested going by bus", "He suggested that we go by bus", "He suggested we go by bus", "He suggested that we should go by bus", "He suggested we should go by bus", "He suggested taking the bus", "He suggested that we take the bus", "He suggested we take the bus", "He advised us to go by bus"],
+      "feedback": [
+        { "match": "He suggested to go by bus", "message": "还差一点：*suggest* 后面不接 *to do*。说 *He suggested going by bus* 或 *He suggested that we go by bus*。" },
+        { "match": "He suggested us going by bus", "message": "差不多了：在非常随意的口语里偶尔能听到，但规范的说法是 *He suggested going by bus* 或 *He suggested that we go by bus*。" }
+      ]
+    },
+    {
+      "id": "yy-ing-verbs",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "选出**所有**后面只能接 *-ing*、不能接 *to do* 的动词。",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*enjoy*、*mind*、*avoid* 这一类后面只接 *-ing*。",
+        "*hope*、*decide* 这一类后面接 *to do*。"
+      ],
+      "solution": "只接 *-ing* 的是 **enjoy**、**avoid** 和 **mind**。*hope* 和 *manage* 后面接 *to do*：*I hope to see you*、*We managed to find it*。",
+      "options": [
+        { "id": "a", "label": "enjoy", "correct": true, "feedback": "对：*enjoy doing*。" },
+        { "id": "b", "label": "hope", "correct": false, "feedback": "*hope* 接 *to do*：*I hope to see you soon.*" },
+        { "id": "c", "label": "avoid", "correct": true, "feedback": "对：*avoid doing*。" },
+        { "id": "d", "label": "manage", "correct": false, "feedback": "*manage* 接 *to do*：*We managed to find a hotel.*" },
+        { "id": "e", "label": "mind", "correct": true, "feedback": "对：*Would you mind waiting?*" }
+      ]
+    },
+    {
+      "id": "yy-let-him-go",
+      "type": "text",
+      "lang": "en",
+      "prompt": "改正这句话：*His parents won't let him to go to the concert.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*let* 是“让”里的例外。",
+        "*let* + 人 + 动词原形，不加 *to*。"
+      ],
+      "solution": "**His parents won't let him go to the concert.** *let* 和 *make* 后面接动词原形，不加 *to*。想用 *to*，可以换成 *allow*：*His parents won't allow him to go to the concert.*",
+      "answers": ["His parents won't let him go to the concert", "His parents will not let him go to the concert", "His parents won't allow him to go to the concert", "His parents will not allow him to go to the concert"],
+      "feedback": [
+        { "match": "His parents won't let him going to the concert", "message": "还差一点：*let* 后面接动词原形：*let him go*。" },
+        { "match": "His parents won't allow him go to the concert", "message": "差不多了：*allow* 和 *let* 不一样，要加 *to*：*allow him to go*。" }
+      ]
+    }
+  ]
+}
