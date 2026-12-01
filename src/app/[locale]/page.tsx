@@ -16,6 +16,7 @@ import { OWNER_PROJECTS, PREP_URL, SCIENTIA_URL, TUTORING_URL, academyPage } fro
 const START: Record<string, string> = {
   english: "Learn English",
   ingles: "Aprende inglés",
+  angrezi: "अंग्रेज़ी सीखें",
   injiliziya: "تعلّم الإنجليزية",
   spanish: "Learn Spanish",
   yingyu: "学英语",

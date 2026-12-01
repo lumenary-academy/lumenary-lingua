@@ -1,0 +1,254 @@
+{
+  "lesson": "anuman",
+  "exercises": [
+    {
+      "id": "ag-thak-gayi-hogi",
+      "type": "choice",
+      "prompt": "आपकी दोस्त गुवाहाटी से बेंगलुरु तक की लंबी ट्रेन यात्रा के बाद अभी पहुँची है। आप कहना चाहते हैं: “तुम थक गई होगी!” अंग्रेज़ी में क्या कहेंगे?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "आपको लगभग पक्का यक़ीन है कि वह थकी हुई है।",
+        "अनुमान वाला मोडल + क्रिया का मूल रूप, बीच में *to* नहीं।"
+      ],
+      "solution": "**You must be tired!** अनुमान वाला *must* बताता है कि आपको लगभग पक्का यक़ीन है, और उसके बाद क्रिया का मूल रूप (*be*) आता है। हिन्दी के “थक गई होगी” में “गई” बीते काल जैसा दिखता है, पर थकान अभी की है, और *tired* एक विशेषण है, इसलिए *must be tired*। यह हमदर्दी जताने का भी स्वाभाविक तरीक़ा है। *You must be exhausted!* भी ठीक है।",
+      "options": [
+        { "id": "a", "label": "You must be tired!", "correct": true, "feedback": "बिल्कुल सही! पक्का अंदाज़ा भी, और हमदर्दी भी।" },
+        { "id": "b", "label": "You can be tired!", "correct": false, "feedback": "अभी नहीं: *can* आम सच्चाई के लिए है (*Long journeys can be tiring*), किसी एक व्यक्ति के बारे में अभी के अंदाज़े के लिए नहीं।" },
+        { "id": "c", "label": "You must to be tired!", "correct": false, "feedback": "अभी नहीं: मोडल के बाद *to* नहीं आता: *must be*।" },
+        { "id": "d", "label": "You mustn't be tired!", "correct": false, "feedback": "अभी नहीं: *mustn't* का मतलब है “मना है”। आप तो उलटा कहना चाहते हैं: आपको यक़ीन है कि वह थकी **है**।" }
+      ]
+    },
+    {
+      "id": "ag-rohit-nahin-ho-sakta",
+      "type": "text",
+      "lang": "en",
+      "prompt": "एक नकारात्मक मोडल से ख़ाली जगह भरिए: *That ______ be Rohit at the door. He's in Chennai this week.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "आपको पक्का यक़ीन है कि दरवाज़े पर रोहित **नहीं** है: “रोहित हो ही नहीं सकता।”",
+        "अनुमान में *must* का उलटा *mustn't* नहीं है।"
+      ],
+      "solution": "**can't** (या **cannot**, **couldn't**) → *That can't be Rohit at the door.* जब आपको यक़ीन हो कि कोई बात सच **नहीं** है, तो *can't* या *couldn't*, ठीक हिन्दी के “हो ही नहीं सकता” की तरह। *mustn't* का मतलब “मना है” है, इसलिए वह यहाँ नहीं बैठता। अमेरिकी अंग्रेज़ी में *must not* (दो शब्द) भी अंदाज़े के लिए चलता है, पर *can't* हर जगह सबसे स्वाभाविक है।",
+      "answers": [
+        "can't", "cannot", "can not", "couldn't", "must not",
+        "That can't be Rohit at the door", "That cannot be Rohit at the door", "That couldn't be Rohit at the door", "That must not be Rohit at the door",
+        "That can't be Rohit at the door. He's in Chennai this week", "That cannot be Rohit at the door. He's in Chennai this week", "That couldn't be Rohit at the door. He's in Chennai this week"
+      ],
+      "feedback": [
+        { "match": "mustn't", "message": "अभी नहीं: *mustn't* का मतलब है “मना है”। “हो ही नहीं सकता” के लिए *can't*।" },
+        { "match": "might not", "message": "लगभग: यह व्याकरण के हिसाब से ठीक है, पर इसका मतलब सिर्फ़ “शायद नहीं” है। रोहित चेन्नई में है, तो आपको पक्का यक़ीन है: *can't*।" },
+        { "match": "may not", "message": "लगभग: *may not* सिर्फ़ “शायद नहीं” है। रोहित चेन्नई में है, इसलिए आपको यक़ीन है: *can't*।" },
+        { "match": "can", "message": "अभी नहीं: नकारात्मक रूप चाहिए, क्योंकि आपको यक़ीन है कि वह रोहित **नहीं** है: *can't*।" },
+        { "match": "won't", "message": "लगभग: *won't* से भविष्य जैसा लगता है। अभी के बारे में पक्के “नहीं” के लिए *can't*।" }
+      ]
+    },
+    {
+      "id": "ag-zaroor-ghar-par",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*must* से अंग्रेज़ी में लिखिए (वह = आपका भाई): **वह ज़रूर घर पर होगा।**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“होगा” यहाँ भविष्य नहीं, अभी का अंदाज़ा है।",
+        "*He must…* और फिर *be* + जगह।"
+      ],
+      "solution": "**He must be at home.** अमेरिकी अंग्रेज़ी में *He must be home* भी बहुत आम है। हिन्दी का “होगा” भविष्य जैसा दिखता है, पर यहाँ वह अभी का पक्का अंदाज़ा है, और “ज़रूर” उसे और पक्का करता है; अंग्रेज़ी में यह काम *must* करता है। ध्यान दें कि *must* के बाद *be* ज़रूरी है: हिन्दी के “होगा” में “होना” छिपा है, अंग्रेज़ी में उसे अलग से लिखना पड़ता है।",
+      "answers": ["He must be at home", "He must be home", "He must be at home now", "He must be home now"],
+      "feedback": [
+        { "match": "He will be at home", "message": "लगभग: अंदाज़े वाला *will* अंग्रेज़ी में है, पर अकेला *He will be at home* भविष्य जैसा भी सुनाई देता है। “ज़रूर…होगा” का सबसे साफ़ अनुवाद *He must be at home* है, और सवाल *must* माँग रहा है।" },
+        { "match": "He must at home", "message": "लगभग: *be* छूट गया। मोडल के बाद क्रिया चाहिए: *He must be at home*।" },
+        { "match": "He mustn't be at home", "message": "अभी नहीं: *mustn't* “मना है” होता है, और यहाँ तो आप सकारात्मक अंदाज़ा लगा रहे हैं: *He must be at home*।" },
+        { "match": "She must be at home", "message": "लगभग: “होगा” और “भाई” से पता चलता है कि बात लड़के की है: *He must be at home*।" },
+        { "match": "He must be in home", "message": "लगभग: घर के लिए *at home* (या अमेरिकी *home*) कहते हैं, *in home* नहीं।" }
+      ]
+    },
+    {
+      "id": "ag-sabse-kam-yakeen",
+      "type": "choice",
+      "prompt": "किस वाक्य में बोलने वाले को **सबसे कम** यक़ीन है?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "तीन वाक्यों में बोलने वाला लगभग पक्का है: या “हाँ” के बारे में, या “नहीं” के बारे में।",
+        "सिर्फ़ संभावना बताने वाला मोडल ढूँढिए: “हो सकता है”।"
+      ],
+      "solution": "**She might be at home.** *might* बस इतना कहता है कि ऐसा हो सकता है। *must* और *bound to* लगभग पक्के हैं कि वह घर पर है, और *can't* लगभग पक्का है कि वह घर पर **नहीं** है। पक्का “नहीं” भी पक्का ही है।",
+      "options": [
+        { "id": "a", "label": "She might be at home.", "correct": true, "feedback": "बिल्कुल सही! *might* = हो सकता है; बोलने वाला पक्का नहीं जानता।" },
+        { "id": "b", "label": "She must be at home.", "correct": false, "feedback": "अभी नहीं: *must* का मतलब है कि बोलने वाले को लगभग पक्का यक़ीन है।" },
+        { "id": "c", "label": "She's bound to be at home.", "correct": false, "feedback": "अभी नहीं: *bound to* = पक्का है कि…" },
+        { "id": "d", "label": "She can't be at home.", "correct": false, "feedback": "अभी नहीं: *can't* भी पक्का है, बस इस बात का कि वह घर पर **नहीं** है।" }
+      ]
+    },
+    {
+      "id": "ag-baarish-hui-hogi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "सड़कें गीली हैं, पर अभी बारिश नहीं हो रही। *must* और *rain* से ख़ाली जगह भरिए: *It ______ in the night.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "यह बीती बात का अनुमान है: “रात को बारिश हुई होगी।”",
+        "मोडल + *have* + तीसरा रूप (past participle)।"
+      ],
+      "solution": "**must have rained** → *It must have rained in the night.* बीती बात के पक्के अनुमान के लिए *must have* + तीसरा रूप। हिन्दी में “हुई होगी”, अंग्रेज़ी में *must have rained*। बोलते समय यह “मस्टव रेंड” जैसा सुनाई देता है: *must've rained*।",
+      "answers": ["must have rained", "must've rained", "It must have rained in the night", "It must've rained in the night"],
+      "feedback": [
+        { "match": "must rained", "message": "लगभग: बीती बात के लिए *have* जोड़िए: *must have rained*।" },
+        { "match": "must have rain", "message": "लगभग: *have* के बाद तीसरा रूप चाहिए: *rained*।" },
+        { "match": "must had rained", "message": "लगभग: मोडल के बाद हमेशा *have*, कभी *had* नहीं: *must have rained*।" },
+        { "match": "must has rained", "message": "लगभग: मोडल के बाद *have* कभी नहीं बदलता, *it* के साथ भी: *must have rained*।" },
+        { "match": "must of rained", "message": "लगभग: सुनने में *of* जैसा है, पर लिखा *have* जाता है: *must have rained*।" },
+        { "match": "must be rained", "message": "लगभग: *be* से कर्मवाच्य जैसा बन जाता है। बीती बात के अनुमान के लिए *must have rained*।" }
+      ]
+    },
+    {
+      "id": "ag-bhool-gayi-hogi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*must* से अंग्रेज़ी में लिखिए: **वह भूल गई होगी।**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“गई होगी” बीती बात का अनुमान है, और “गई” बताता है कि बात किसी लड़की या महिला की है।",
+        "*She must have…* और फिर *forget* का तीसरा रूप।"
+      ],
+      "solution": "**She must have forgotten.** *She must've forgotten* और *She must have forgotten about it* भी ठीक हैं। ढाँचा: मोडल + *have* + तीसरा रूप। *forget* के तीन रूप हैं: *forget, forgot, forgotten*, और *have* के बाद तीसरा, *forgotten*, आता है। हिन्दी में “गया होगा / गई होगी” लिंग से बदलते हैं, अंग्रेज़ी में सिर्फ़ *he* या *she* बदलता है।",
+      "answers": [
+        "She must have forgotten", "She must've forgotten",
+        "She must have forgotten it", "She must've forgotten it",
+        "She must have forgotten about it", "She must've forgotten about it"
+      ],
+      "feedback": [
+        { "match": "She must have forgot", "message": "लगभग: *have* के बाद तीसरा रूप चाहिए: *forgotten*। *forgot* दूसरा रूप है।" },
+        { "match": "She must had forgotten", "message": "लगभग: मोडल के बाद हमेशा *have*: *She must have forgotten*।" },
+        { "match": "She must forgot", "message": "लगभग: बीती बात के अनुमान में *have* चाहिए: *She must have forgotten*।" },
+        { "match": "She must have forget", "message": "लगभग: *have* के बाद तीसरा रूप: *forgotten*।" },
+        { "match": "She must be forgotten", "message": "अभी नहीं: *must be forgotten* का मतलब होगा कि लोग **उसे** भूल गए होंगे। वह ख़ुद भूली है: *She must have forgotten*।" },
+        { "match": "He must have forgotten", "message": "लगभग: “भूल गई” से पता चलता है कि बात किसी लड़की या महिला की है: *She must have forgotten*।" }
+      ]
+    },
+    {
+      "id": "ag-message-nahin-pahuncha",
+      "type": "choice",
+      "prompt": "आपने तेनज़िंग को मैसेज भेजा था, पर उस पर अब भी *Not delivered* लिखा है। कौन-सा अनुमान ठीक है?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "मैसेज पहुँचा ही नहीं, तो क्या वह उसे पढ़ सकता था?",
+        "बीती बात के पक्के “नहीं” के लिए: *can't have* + तीसरा रूप।"
+      ],
+      "solution": "**He can't have read my message.** सबूत (*Not delivered*) से आपको यक़ीन है कि ऐसा **नहीं** हुआ, इसलिए *can't have* + तीसरा रूप: “उसने मैसेज पढ़ा हो ही नहीं सकता।” *must have read* उलटी बात कहता है, *mustn't* अंदाज़े में नहीं आता, और *can't read … yesterday* में अभी वाला रूप बीते समय के साथ लगा है।",
+      "options": [
+        { "id": "a", "label": "He can't have read my message.", "correct": true, "feedback": "बिल्कुल सही! बीती बात का पक्का “नहीं”।" },
+        { "id": "b", "label": "He must have read my message.", "correct": false, "feedback": "अभी नहीं: मैसेज पहुँचा ही नहीं, तो उसने पढ़ा नहीं हो सकता।" },
+        { "id": "c", "label": "He mustn't have read my message.", "correct": false, "feedback": "अभी नहीं: अनुमान में *must* का उलटा *can't* है: *can't have read*।" },
+        { "id": "d", "label": "He can't read my message yesterday.", "correct": false, "feedback": "अभी नहीं: बीती बात के लिए *can't have* + तीसरा रूप चाहिए: *can't have read*।" }
+      ]
+    },
+    {
+      "id": "ag-shayad-pata-na-ho",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*might* से दोबारा लिखिए: *Perhaps he doesn't know about the change.* → *He ______ about the change.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“हो सकता है उसे बदलाव के बारे में पता न हो”: संभावना, और वह भी नकारात्मक।",
+        "*might* + *not* + क्रिया का मूल रूप।"
+      ],
+      "solution": "**might not know** → *He might not know about the change.* “शायद नहीं” के लिए *might not* (या *may not*)। *couldn't* यहाँ नहीं चलेगा: उसका मतलब है “हो ही नहीं सकता”। ब्रिटिश अंग्रेज़ी में छोटा रूप *mightn't* भी सुनाई देता है। और मोडल के साथ *doesn't* नहीं लगता: *not* सीधे मोडल के बाद आता है।",
+      "answers": ["might not know", "mightn't know", "He might not know about the change", "He mightn't know about the change"],
+      "feedback": [
+        { "match": "couldn't know", "message": "अभी नहीं: *couldn't* का मतलब है “हो ही नहीं सकता”। “शायद नहीं” के लिए *might not know*।" },
+        { "match": "might know", "message": "लगभग: नकारात्मक रूप चाहिए: *might not know*।" },
+        { "match": "might not knows", "message": "लगभग: मोडल के बाद क्रिया में -s नहीं लगता: *might not know*।" },
+        { "match": "might doesn't know", "message": "लगभग: मोडल के साथ *do/does* नहीं आता। बस *not* जोड़िए: *might not know*।" },
+        { "match": "might not to know", "message": "लगभग: मोडल के बाद *to* नहीं: *might not know*।" }
+      ]
+    },
+    {
+      "id": "ag-would-be-in-office",
+      "type": "choice",
+      "prompt": "मुंबई के एक दफ़्तर में आपकी सहकर्मी कहती है: *Call Anil now. He would be in office.* भारत में इसका मतलब क्या है?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "भारत में *would* अक्सर अभी के अंदाज़े के लिए आता है, हिन्दी के “होगा” की तरह।",
+        "हिन्दी में सोचिए: “अनिल को अभी फ़ोन करो, वह ऑफ़िस में होगा।”"
+      ],
+      "solution": "**मुझे लगता है अनिल इस वक़्त ऑफ़िस में, काम पर होगा।** भारत में *He would be in office* अंदाज़े के रूप में आम है, और यहाँ सब इसे ऐसे ही समझते हैं। दूसरे देशों के सहकर्मियों से यही बात आम तौर पर ऐसे कही जाती है: *He'll be at the office now* या *He must be at the office now*, क्योंकि वहाँ अकेला *would* किसी शर्त का हिस्सा भी लग सकता है। और वहाँ *in office* का मतलब अक्सर “किसी सरकारी पद पर” होता है; काम की जगह के लिए *at the office* या *at work*।",
+      "options": [
+        { "id": "a", "label": "मुझे लगता है अनिल इस वक़्त ऑफ़िस में, काम पर होगा।", "correct": true, "feedback": "बिल्कुल सही! यह भारत में अंदाज़े वाला *would* है, हिन्दी के “होगा” जैसा।" },
+        { "id": "b", "label": "अनिल ऑफ़िस में होना चाहता था, पर है नहीं।", "correct": false, "feedback": "अभी नहीं: वाक्य में चाहने या पछतावे की कोई बात नहीं है। सहकर्मी अंदाज़ा लगा रही है कि अनिल अभी कहाँ होगा।" },
+        { "id": "c", "label": "अनिल कल ऑफ़िस आएगा।", "correct": false, "feedback": "अभी नहीं: *Call Anil now* से साफ़ है कि बात अभी की है, कल की नहीं।" },
+        { "id": "d", "label": "अनिल किसी सरकारी पद पर है।", "correct": false, "feedback": "अभी नहीं: अंतरराष्ट्रीय अंग्रेज़ी में *in office* का यह मतलब हो सकता है, पर मुंबई के दफ़्तर में सहकर्मी बस यह कह रही है कि अनिल काम पर होगा।" }
+      ]
+    },
+    {
+      "id": "ag-ro-rahi-hogi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*Her eyes were red and her face was wet.* उस वक़्त चल रहे काम का अनुमान लगाइए, *must* और *cry* से (चार शब्द): *She ______.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "बीती बात का अनुमान, और काम कुछ देर से चल रहा था: “वह रोती रही होगी।”",
+        "*must have been* + -ing।"
+      ],
+      "solution": "**must have been crying** → *She must have been crying.* बीते समय में चल रहे काम के अनुमान के लिए *must have been* + -ing। *She must have cried* भी सही अंग्रेज़ी है, पर वह बस इतना कहता है कि वह रोई होगी; *must have been crying* कुछ देर तक चलते काम पर ज़ोर देता है, और उसके निशान (लाल आँखें) अभी भी दिख रहे थे।",
+      "answers": ["must have been crying", "must've been crying", "She must have been crying", "She must've been crying"],
+      "feedback": [
+        { "match": "must have cried", "message": "लगभग: यह भी सही अंग्रेज़ी है, पर सवाल चल रहे काम (चार शब्द) का अनुमान माँग रहा है: *must have been crying*।" },
+        { "match": "must be crying", "message": "लगभग: *must be crying* अभी के बारे में है (“अभी रो रही होगी”)। बीती बात के लिए *must have been crying*।" },
+        { "match": "must had been crying", "message": "लगभग: मोडल के बाद हमेशा *have*: *must have been crying*।" },
+        { "match": "must have been cry", "message": "लगभग: *been* के बाद -ing रूप चाहिए: *crying*।" },
+        { "match": "must have crying", "message": "लगभग: *been* छूट गया: *must have been crying*।" }
+      ]
+    },
+    {
+      "id": "ag-chicago-must-not",
+      "type": "choice",
+      "prompt": "शिकागो से आई आपकी सहकर्मी किसी के घर की घंटी दो बार बजाती है और कहती है: *Nobody's answering. They must not be home.* उसका मतलब क्या है?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "वह कोई नियम नहीं बता रही; वह चुप्पी देखकर नतीजा निकाल रही है।",
+        "अमेरिकी अंग्रेज़ी में *must not* अंदाज़े के लिए भी आता है।"
+      ],
+      "solution": "**मुझे यक़ीन है कि वे घर पर नहीं हैं।** अमेरिकी अंग्रेज़ी में *must not* अक्सर पक्के नकारात्मक अंदाज़े के लिए आता है, ख़ासकर जब बोलने वाला सबूत (यहाँ: कोई जवाब नहीं) से नतीजा निकाल रहा हो। ब्रिटिश और भारतीय अंग्रेज़ी में यही बात आम तौर पर *They can't be home* या *They can't be at home* से कही जाती है। दोनों अपनी-अपनी क़िस्म में मान्य हैं।",
+      "options": [
+        { "id": "a", "label": "मुझे यक़ीन है कि वे घर पर नहीं हैं।", "correct": true, "feedback": "बिल्कुल सही! यह अमेरिकी अंग्रेज़ी का अंदाज़े वाला *must not* है।" },
+        { "id": "b", "label": "उन्हें घर पर रहने की इजाज़त नहीं है।", "correct": false, "feedback": "अभी नहीं: *must not* “मना है” भी हो सकता है, पर यहाँ वह घंटी के बाद की चुप्पी से नतीजा निकाल रही है। यह अनुमान है।" },
+        { "id": "c", "label": "शायद वे घर पर हैं।", "correct": false, "feedback": "अभी नहीं: *must not* पक्का है, और नकारात्मक: उसे यक़ीन है कि वे घर पर **नहीं** हैं।" },
+        { "id": "d", "label": "उन्हें घर जाना चाहिए।", "correct": false, "feedback": "अभी नहीं: वह सलाह नहीं दे रही, चुप्पी से नतीजा निकाल रही है।" }
+      ]
+    },
+    {
+      "id": "ag-shayad-nahin-aayegi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*probably* और *won't* से अंग्रेज़ी में लिखिए: **वह (लड़की) शायद नहीं आएगी।**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "यहाँ “शायद” का मतलब है “ज़्यादा संभावना है कि…”, यानी *probably*।",
+        "नकारात्मक वाक्य में *probably* *won't* से पहले आता है।"
+      ],
+      "solution": "**She probably won't come.** *She probably will not come* और *She will probably not come* भी ठीक हैं। सकारात्मक वाक्य में *probably* *will* के बाद आता है (*She'll probably come*), पर *won't* से **पहले** (*She probably won't come*); *She won't probably come* अंग्रेज़ी में अटपटा लगता है। हिन्दी का “शायद” *probably* भी हो सकता है और *perhaps* भी; यहाँ वाक्य “ज़्यादा संभावना” बता रहा है।",
+      "answers": [
+        "She probably won't come", "She probably will not come", "She will probably not come",
+        "Probably she won't come", "Probably, she won't come"
+      ],
+      "feedback": [
+        { "match": "She won't probably come", "message": "लगभग: शब्द सही हैं, पर *probably* की जगह बदलिए: *won't* से पहले: *She probably won't come*।" },
+        { "match": "He probably won't come", "message": "लगभग: “आएगी” से पता चलता है कि बात लड़की की है: *She probably won't come*।" },
+        { "match": "She probably won't comes", "message": "लगभग: *won't* के बाद क्रिया का मूल रूप: *come*।" },
+        { "match": "She probably doesn't come", "message": "लगभग: “आएगी” भविष्य है, इसलिए *won't come*: *She probably won't come*।" }
+      ]
+    }
+  ]
+}
