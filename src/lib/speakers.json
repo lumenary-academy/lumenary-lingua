@@ -1,11 +1,11 @@
 {
   "source": {
-    "dataset": "Unicode CLDR, supplemental territoryInfo, likelySubtags and languageAlias",
+    "dataset": "Unicode CLDR, supplemental territoryInfo, likelySubtags and languageAlias; names from the locale display names (cldr-localenames-full)",
     "cldrVersion": "49",
     "package": "cldr-core@49.0.0",
     "url": "https://cldr.unicode.org/downloads/cldr-49"
   },
-  "method": "speakers: Σ over CLDR territories of population × the language's populationPercent (first and second language), rounded to the nearest thousand; a tag matches the CLDR languages with the same language and script after likely subtags (zh is CLDR's zh, Simplified); order: most speakers first, then tag. Written by scripts/speakers.mjs.",
+  "method": "speakers: Σ over CLDR territories of population × the language's populationPercent (first and second language), rounded to the nearest thousand; a tag matches the CLDR languages with the same language and script after likely subtags (zh is CLDR's zh, Simplified); order: most speakers first, then tag. top: the 100 registry languages (Lumenary Scientia's, scripts/registry-tags.json) with the most speakers, and any of Lingua's not among them (their names are in src/lib/language-names.json). Written by scripts/speakers.mjs.",
   "languages": [
     {
       "tag": "en",
@@ -96,6 +96,709 @@
       "speakers": 117645000,
       "cldr": [
         "ja"
+      ]
+    }
+  ],
+  "top": [
+    {
+      "tag": "en",
+      "speakers": 1733041000,
+      "cldr": [
+        "en"
+      ]
+    },
+    {
+      "tag": "zh",
+      "registry": "zh-Hans",
+      "speakers": 1285540000,
+      "cldr": [
+        "zh"
+      ]
+    },
+    {
+      "tag": "hi",
+      "speakers": 580318000,
+      "cldr": [
+        "hi"
+      ]
+    },
+    {
+      "tag": "es",
+      "speakers": 512399000,
+      "cldr": [
+        "es"
+      ]
+    },
+    {
+      "tag": "ar",
+      "speakers": 378793000,
+      "cldr": [
+        "ar"
+      ]
+    },
+    {
+      "tag": "fr",
+      "speakers": 332956000,
+      "cldr": [
+        "fr"
+      ]
+    },
+    {
+      "tag": "ur",
+      "speakers": 313093000,
+      "cldr": [
+        "ur"
+      ]
+    },
+    {
+      "tag": "bn",
+      "speakers": 279972000,
+      "cldr": [
+        "bn"
+      ]
+    },
+    {
+      "tag": "pt",
+      "speakers": 249464000,
+      "cldr": [
+        "pt"
+      ]
+    },
+    {
+      "tag": "ru",
+      "speakers": 208193000,
+      "cldr": [
+        "ru"
+      ]
+    },
+    {
+      "tag": "sw",
+      "speakers": 194102000,
+      "cldr": [
+        "sw"
+      ]
+    },
+    {
+      "tag": "id",
+      "speakers": 180640000,
+      "cldr": [
+        "id"
+      ]
+    },
+    {
+      "tag": "pa-Arab",
+      "speakers": 176655000,
+      "cldr": [
+        "pa_Arab"
+      ]
+    },
+    {
+      "tag": "de",
+      "speakers": 142986000,
+      "cldr": [
+        "de"
+      ]
+    },
+    {
+      "tag": "ja",
+      "speakers": 117645000,
+      "cldr": [
+        "ja"
+      ]
+    },
+    {
+      "tag": "te",
+      "speakers": 101457000,
+      "cldr": [
+        "te"
+      ]
+    },
+    {
+      "tag": "mr",
+      "speakers": 98639000,
+      "cldr": [
+        "mr"
+      ]
+    },
+    {
+      "tag": "jv",
+      "speakers": 96236000,
+      "cldr": [
+        "jv"
+      ]
+    },
+    {
+      "tag": "vi",
+      "speakers": 92371000,
+      "cldr": [
+        "vi"
+      ]
+    },
+    {
+      "tag": "ta",
+      "speakers": 90777000,
+      "cldr": [
+        "ta"
+      ]
+    },
+    {
+      "tag": "fa",
+      "speakers": 89208000,
+      "cldr": [
+        "fa"
+      ]
+    },
+    {
+      "tag": "wuu",
+      "speakers": 84962000,
+      "cldr": [
+        "wuu"
+      ]
+    },
+    {
+      "tag": "tr",
+      "speakers": 82420000,
+      "cldr": [
+        "tr"
+      ]
+    },
+    {
+      "tag": "yue",
+      "speakers": 81659000,
+      "cldr": [
+        "yue"
+      ]
+    },
+    {
+      "tag": "ko",
+      "speakers": 79279000,
+      "cldr": [
+        "ko"
+      ]
+    },
+    {
+      "tag": "fil",
+      "speakers": 73355000,
+      "cldr": [
+        "fil"
+      ]
+    },
+    {
+      "tag": "arz",
+      "speakers": 71198000,
+      "cldr": [
+        "arz"
+      ]
+    },
+    {
+      "tag": "it",
+      "speakers": 70475000,
+      "cldr": [
+        "it"
+      ]
+    },
+    {
+      "tag": "gu",
+      "speakers": 65626000,
+      "cldr": [
+        "gu"
+      ]
+    },
+    {
+      "tag": "ps",
+      "speakers": 58063000,
+      "cldr": [
+        "ps"
+      ]
+    },
+    {
+      "tag": "th",
+      "speakers": 55979000,
+      "cldr": [
+        "th"
+      ]
+    },
+    {
+      "tag": "kn",
+      "speakers": 52138000,
+      "cldr": [
+        "kn"
+      ]
+    },
+    {
+      "tag": "pcm",
+      "speakers": 49717000,
+      "cldr": [
+        "pcm"
+      ]
+    },
+    {
+      "tag": "ml",
+      "speakers": 45936000,
+      "cldr": [
+        "ml"
+      ]
+    },
+    {
+      "tag": "or",
+      "speakers": 45092000,
+      "cldr": [
+        "or"
+      ]
+    },
+    {
+      "tag": "apc",
+      "speakers": 43683000,
+      "cldr": [
+        "apc"
+      ]
+    },
+    {
+      "tag": "pa",
+      "speakers": 42963000,
+      "cldr": [
+        "pa"
+      ]
+    },
+    {
+      "tag": "ha",
+      "speakers": 41875000,
+      "cldr": [
+        "ha"
+      ]
+    },
+    {
+      "tag": "sd",
+      "speakers": 41518000,
+      "cldr": [
+        "sd"
+      ]
+    },
+    {
+      "tag": "pl",
+      "speakers": 41501000,
+      "cldr": [
+        "pl"
+      ]
+    },
+    {
+      "tag": "am",
+      "speakers": 39177000,
+      "cldr": [
+        "am"
+      ]
+    },
+    {
+      "tag": "zh-Hant",
+      "speakers": 39078000,
+      "cldr": [
+        "zh_Hant"
+      ]
+    },
+    {
+      "tag": "arq",
+      "speakers": 39029000,
+      "cldr": [
+        "arq"
+      ]
+    },
+    {
+      "tag": "om",
+      "speakers": 38264000,
+      "cldr": [
+        "om"
+      ]
+    },
+    {
+      "tag": "my",
+      "speakers": 37172000,
+      "cldr": [
+        "my"
+      ]
+    },
+    {
+      "tag": "ms",
+      "speakers": 37100000,
+      "cldr": [
+        "ms"
+      ]
+    },
+    {
+      "tag": "bho",
+      "speakers": 34639000,
+      "cldr": [
+        "bho"
+      ]
+    },
+    {
+      "tag": "su",
+      "speakers": 33787000,
+      "cldr": [
+        "su"
+      ]
+    },
+    {
+      "tag": "nl",
+      "speakers": 32855000,
+      "cldr": [
+        "nl"
+      ]
+    },
+    {
+      "tag": "hak",
+      "speakers": 32828000,
+      "cldr": [
+        "hak"
+      ]
+    },
+    {
+      "tag": "ary",
+      "speakers": 32527000,
+      "cldr": [
+        "ary"
+      ]
+    },
+    {
+      "tag": "uz",
+      "speakers": 31801000,
+      "cldr": [
+        "uz"
+      ]
+    },
+    {
+      "tag": "yo",
+      "speakers": 31762000,
+      "cldr": [
+        "yo"
+      ]
+    },
+    {
+      "tag": "apd",
+      "speakers": 30785000,
+      "cldr": [
+        "apd"
+      ]
+    },
+    {
+      "tag": "ig",
+      "speakers": 30777000,
+      "cldr": [
+        "ig"
+      ]
+    },
+    {
+      "tag": "skr",
+      "speakers": 30284000,
+      "cldr": [
+        "skr"
+      ]
+    },
+    {
+      "tag": "ceb",
+      "speakers": 28386000,
+      "cldr": [
+        "ceb"
+      ]
+    },
+    {
+      "tag": "awa",
+      "speakers": 27458000,
+      "cldr": [
+        "awa"
+      ]
+    },
+    {
+      "tag": "nan",
+      "speakers": 27254000,
+      "cldr": [
+        "nan"
+      ]
+    },
+    {
+      "tag": "mg",
+      "speakers": 26507000,
+      "cldr": [
+        "mg"
+      ]
+    },
+    {
+      "tag": "uk",
+      "speakers": 24728000,
+      "cldr": [
+        "uk"
+      ]
+    },
+    {
+      "tag": "ne",
+      "speakers": 21735000,
+      "cldr": [
+        "ne"
+      ]
+    },
+    {
+      "tag": "mai",
+      "speakers": 20333000,
+      "cldr": [
+        "mai"
+      ]
+    },
+    {
+      "tag": "prs",
+      "speakers": 20061000,
+      "cldr": [
+        "fa@AF"
+      ]
+    },
+    {
+      "tag": "ro",
+      "speakers": 20044000,
+      "cldr": [
+        "ro"
+      ]
+    },
+    {
+      "tag": "ny",
+      "speakers": 18856000,
+      "cldr": [
+        "ny"
+      ]
+    },
+    {
+      "tag": "so",
+      "speakers": 18631000,
+      "cldr": [
+        "so"
+      ]
+    },
+    {
+      "tag": "as",
+      "speakers": 18319000,
+      "cldr": [
+        "as"
+      ]
+    },
+    {
+      "tag": "mag",
+      "speakers": 16910000,
+      "cldr": [
+        "mag"
+      ]
+    },
+    {
+      "tag": "hne",
+      "speakers": 15500000,
+      "cldr": [
+        "hne"
+      ]
+    },
+    {
+      "tag": "km",
+      "speakers": 15187000,
+      "cldr": [
+        "km"
+      ]
+    },
+    {
+      "tag": "zu",
+      "speakers": 14969000,
+      "cldr": [
+        "zu"
+      ]
+    },
+    {
+      "tag": "si",
+      "speakers": 14948000,
+      "cldr": [
+        "si"
+      ]
+    },
+    {
+      "tag": "sn",
+      "speakers": 13892000,
+      "cldr": [
+        "sn"
+      ]
+    },
+    {
+      "tag": "ak",
+      "speakers": 13490000,
+      "cldr": [
+        "ak"
+      ]
+    },
+    {
+      "tag": "sv",
+      "speakers": 13338000,
+      "cldr": [
+        "sv"
+      ]
+    },
+    {
+      "tag": "kk",
+      "speakers": 13249000,
+      "cldr": [
+        "kk"
+      ]
+    },
+    {
+      "tag": "cs",
+      "speakers": 13236000,
+      "cldr": [
+        "cs"
+      ]
+    },
+    {
+      "tag": "wo",
+      "speakers": 13203000,
+      "cldr": [
+        "wo"
+      ]
+    },
+    {
+      "tag": "hu",
+      "speakers": 12313000,
+      "cldr": [
+        "hu"
+      ]
+    },
+    {
+      "tag": "el",
+      "speakers": 12249000,
+      "cldr": [
+        "el"
+      ]
+    },
+    {
+      "tag": "rw",
+      "speakers": 11963000,
+      "cldr": [
+        "rw"
+      ]
+    },
+    {
+      "tag": "qu",
+      "speakers": 11943000,
+      "cldr": [
+        "qu"
+      ]
+    },
+    {
+      "tag": "ilo",
+      "speakers": 11355000,
+      "cldr": [
+        "ilo"
+      ]
+    },
+    {
+      "tag": "lua",
+      "speakers": 11079000,
+      "cldr": [
+        "lua"
+      ]
+    },
+    {
+      "tag": "ti",
+      "speakers": 10930000,
+      "cldr": [
+        "ti"
+      ]
+    },
+    {
+      "tag": "xh",
+      "speakers": 10902000,
+      "cldr": [
+        "xh"
+      ]
+    },
+    {
+      "tag": "aeb",
+      "speakers": 10844000,
+      "cldr": [
+        "aeb"
+      ]
+    },
+    {
+      "tag": "tg",
+      "speakers": 10619000,
+      "cldr": [
+        "tg"
+      ]
+    },
+    {
+      "tag": "bm",
+      "speakers": 10116000,
+      "cldr": [
+        "bm"
+      ]
+    },
+    {
+      "tag": "az",
+      "speakers": 10101000,
+      "cldr": [
+        "az"
+      ]
+    },
+    {
+      "tag": "af",
+      "speakers": 9966000,
+      "cldr": [
+        "af"
+      ]
+    },
+    {
+      "tag": "hil",
+      "speakers": 9935000,
+      "cldr": [
+        "hil"
+      ]
+    },
+    {
+      "tag": "ki",
+      "speakers": 9902000,
+      "cldr": [
+        "ki"
+      ]
+    },
+    {
+      "tag": "ht",
+      "speakers": 9521000,
+      "cldr": [
+        "ht"
+      ]
+    },
+    {
+      "tag": "he",
+      "speakers": 9403000,
+      "cldr": [
+        "he"
+      ]
+    },
+    {
+      "tag": "mey",
+      "speakers": 9244000,
+      "cldr": [
+        "mey"
+      ]
+    },
+    {
+      "tag": "mos",
+      "speakers": 9217000,
+      "cldr": [
+        "mos"
+      ]
+    },
+    {
+      "tag": "ff",
+      "speakers": 8956000,
+      "cldr": [
+        "ff"
+      ]
+    },
+    {
+      "tag": "bal",
+      "speakers": 8751000,
+      "cldr": [
+        "bal"
       ]
     }
   ]
