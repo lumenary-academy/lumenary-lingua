@@ -1,4 +1,4 @@
-/** The site's routes: each course at /<teaching locale>/<id>/, the front and about pages in every locale, and the sitemap. */
+/** The site's routes: each course at /<teaching locale>/<id>/, the front, about and privacy pages in every locale, and the sitemap. */
 import { describe, expect, it } from "vitest";
 import { LOCALES } from "@lumenary/core/i18n";
 import { courses, href, routing } from "@/lib/site";
@@ -15,6 +15,7 @@ describe("routing", () => {
     }
     expect(href("ar", "ingles/quien-eres")).toBe("/es/ingles/quien-eres/");
     expect(href("hi", "about")).toBe("/hi/about/");
+    expect(href("sw", "privacy")).toBe("/sw/privacy/");
     expect(href("zh-Hans")).toBe("/zh-Hans/");
   });
   it("sends the language menu to the front page when a course is not taught in the language picked", () => {
@@ -30,7 +31,7 @@ describe("the sitemap", () => {
   it("lists every page once, on lingua.lumenary.academy", () => {
     expect(urls.every((u) => u.startsWith("https://lingua.lumenary.academy/") && u.endsWith("/"))).toBe(true);
     expect(new Set(urls).size).toBe(urls.length);
-    expect(urls.length).toBe(LOCALES.length * 2 + courses.getCourses().length + lessons);
+    expect(urls.length).toBe(LOCALES.length * 3 + courses.getCourses().length + lessons);
   });
   it("never lists a course page outside its teaching locale", () => {
     expect(urls).toContain("https://lingua.lumenary.academy/es/ingles/");

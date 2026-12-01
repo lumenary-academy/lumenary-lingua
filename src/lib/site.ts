@@ -2,6 +2,7 @@ import "server-only";
 import path from "node:path";
 import { createI18n } from "@lumenary/core/i18n/server";
 import { createCourseLoader, type CourseSite } from "@lumenary/core/course";
+import { createPageLoader } from "@lumenary/core/pages";
 import { createRouting, type RoutingConfig } from "@lumenary/core/routing";
 import en from "@/i18n/messages/en.json";
 
@@ -26,8 +27,11 @@ export const i18n = createI18n({
 /** The courses: every directory of content/lingua with a course.json. Its site path is its id: /en/spanish/. */
 export const courses = createCourseLoader({ root: path.join(process.cwd(), "content/lingua") });
 
+/** Prose pages, each content/pages/<slug>/en.mdx with optional translations: the privacy page. */
+export const pages = createPageLoader({ root: path.join(process.cwd(), "content/pages") });
+
 /** Paths that are pages of the site itself, so no course may take them as its id. */
-export const RESERVED_PATHS = ["about", "progress", "achievements.json"];
+export const RESERVED_PATHS = ["about", "privacy", "progress", "achievements.json"];
 
 /**
  * Each course's pages exist only in the locale it is taught in, so links from other locales point

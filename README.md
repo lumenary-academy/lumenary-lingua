@@ -38,6 +38,7 @@ src/app/(root)/                   / : picks a language (remembered choice, brows
 src/app/[locale]/page.tsx         /<locale>/ : the front page, in every locale: what Lingua is, its courses, language pairs, the academy, tutors and classes, the owner's other projects
 src/app/[locale]/[course]/        /<locale>/<course>/ and …/<slug>/ : a course and its lessons, only in the course's teaching locale
 src/app/[locale]/about/           /<locale>/about/
+src/app/[locale]/privacy/         /<locale>/privacy/ : the privacy page, content/pages/privacy/en.mdx in English in every locale (date and contact in src/lib/privacy.ts)
 src/app/[locale]/progress/        /<locale>/progress/ : the learner's optional, private progress and achievements
 src/app/achievements.json/        /achievements.json : the courses as achievements need them (levels, lessons, exercises)
 src/app/[locale]/not-found.tsx    the not-found message in the reader's language
