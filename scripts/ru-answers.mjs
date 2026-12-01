@@ -248,7 +248,8 @@ export function scriptProblems(text) {
 
 /**
  * Russian words of two or more syllables without a stress mark (an acute on the vowel, or ё), a stress
- * mark on a word of one syllable, not after a vowel, two in one word, or one beside ё. Abbreviations in capitals (СССР, МГУ) are
+ * mark on a word of one syllable, not after a vowel, two in one word, or one beside ё. A word right after
+ * a proclitic that takes the stress of the phrase (не́ было, не́ были, на́ пол) needs no mark of its own. Abbreviations in capitals (СССР, МГУ) are
  * exempt, and so is a line holding the MDX comment {/* unstressed *\/}, for a deliberate example of
  * unmarked native text.
  */
@@ -256,7 +257,14 @@ export function stressProblems(text) {
   const out = [];
   for (const line of text.split("\n")) {
     if (line.includes("{/* unstressed */}")) continue;
-    for (const [w] of line.matchAll(WORD)) {
+    // a word right after a proclitic that carries the stress of the phrase (не́ был, не́ было, на́ пол) has none of its own
+    let leaning = false;
+    let end = 0;
+    for (const m of line.matchAll(WORD)) {
+      const w = m[0];
+      const afterProclitic = leaning && /^\s+$/.test(line.slice(end, m.index));
+      leaning = PROCLITICS.has(dropStress(w).toLowerCase()) && w.includes(ACUTE);
+      end = m.index + w.length;
       if (!CYR.test(w) || LATIN.test(w)) continue;
       const letters = w.replace(/\p{M}/gu, "").replace(/-/g, "");
       if (letters.length > 1 && letters === letters.toUpperCase()) continue;
@@ -267,7 +275,7 @@ export function stressProblems(text) {
         if (acutes.length && /[ёЁ]/.test(part)) out.push(`a stress mark beside ё, which is always stressed: "${w}"`);
       }
       const syllables = (w.match(VOWELS_G) ?? []).length;
-      if (syllables >= 2 && !w.includes(ACUTE) && !/[ёЁ]/.test(w)) out.push(`no stress mark: "${w}"`);
+      if (syllables >= 2 && !w.includes(ACUTE) && !/[ёЁ]/.test(w) && !afterProclitic) out.push(`no stress mark: "${w}"`);
       // a proclitic may take the stress of the phrase (не́ за что, не́ был, на́ пол): only those may carry a mark alone
       if (syllables === 1 && w.includes(ACUTE) && !PROCLITICS.has(dropStress(w).toLowerCase())) out.push(`a stress mark on a word of one syllable: "${w}"`);
     }

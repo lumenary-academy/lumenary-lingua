@@ -116,7 +116,8 @@ describe("the course's checks", () => {
     expect(scriptProblems("ь-nouns, по-русски")).toEqual([]);
   });
   it("find words without their stress, and marks where none belongs", () => {
-    expect(stressProblems("молоко́, кто́-нибудь, ещё, дом, СССР, не́ был")).toEqual([]);
+    expect(stressProblems("молоко́, кто́-нибудь, ещё, дом, СССР, не́ был, не́ было, не́ были, не была́")).toEqual([]);
+    expect(stressProblems("не было")).toEqual(['no stress mark: "было"']);
     expect(stressProblems("молоко")).toEqual(['no stress mark: "молоко"']);
     expect(stressProblems("до́м")).toHaveLength(1);
     expect(stressProblems("ещё́")).toHaveLength(1);

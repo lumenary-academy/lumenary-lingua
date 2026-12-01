@@ -1,0 +1,357 @@
+{
+  "lesson": "present-tense-and-places",
+  "exercises": [
+    {
+      "id": "ru-present-i-am-reading",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **I'm reading.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Russian has one present: no word for *am*.",
+        "чита́ть, first conjugation: the я form ends in -ю."
+      ],
+      "answers": [
+        "Я чита́ю",
+        "Я читаю",
+        "Ya chitáyu",
+        "Ya chitayu"
+      ],
+      "feedback": [
+        { "match": "Я читать", "message": "Almost: чита́ть is the infinitive, *to read*. For *I read*, change -ть to -ю: Я чита́ю." },
+        { "match": "Ya chitat'", "message": "Almost: чита́ть is the infinitive, *to read*. For *I read*, change -ть to -ю: Я чита́ю." },
+        { "match": "Я есть читаю", "message": "Almost: Russian needs no *am*. Я чита́ю means *I read* and *I'm reading*." },
+        { "match": "Ya yest' chitayu", "message": "Almost: Russian needs no *am*. Я чита́ю means *I read* and *I'm reading*." },
+        { "match": "Ya est' chitayu", "message": "Almost: Russian needs no *am*. Я чита́ю means *I read* and *I'm reading*." },
+        { "match": "Я читаешь", "message": "Almost: чита́ешь goes with ты. With я, the ending is -ю: Я чита́ю." },
+        { "match": "Ya chitayesh'", "message": "Almost: чита́ешь goes with ты. With я, the ending is -ю: Я чита́ю." },
+        { "match": "Ya chitaesh'", "message": "Almost: чита́ешь goes with ты. With я, the ending is -ю: Я чита́ю." }
+      ],
+      "solution": "**Я чита́ю.** One Russian present covers *I read*, *I'm reading* and *I do read*."
+    },
+    {
+      "id": "ru-present-they-read",
+      "type": "choice",
+      "prompt": "Which is the они́ (they) form of чита́ть?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "чита́ть is first conjugation.",
+        "The first conjugation's они́ form ends in -ут or -ют."
+      ],
+      "options": [
+        { "id": "a", "label": "чита́ют", "correct": true, "feedback": "Yes: они́ чита́ют, like я чита́ю with a т." },
+        { "id": "b", "label": "чита́ет", "correct": false, "feedback": "Not yet: чита́ет goes with он or она́." },
+        { "id": "c", "label": "чита́ят", "correct": false, "feedback": "Almost: -ят belongs to the second conjugation (говоря́т). чита́ть is first: чита́ют." },
+        { "id": "d", "label": "чита́ете", "correct": false, "feedback": "Not yet: чита́ете goes with вы." }
+      ],
+      "solution": "**они́ чита́ют.** чита́ю, чита́ешь, чита́ет, чита́ем, чита́ете, чита́ют."
+    },
+    {
+      "id": "ru-present-where-do-you-live",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Ask a friend (ты): **Where do you live?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Where* is где; there is no word for *do*.",
+        "жить: живу́, живёшь …"
+      ],
+      "answers": [
+        "Где ты живёшь",
+        "Где ты живешь",
+        "Gde ty zhivyósh'",
+        "Gde ty zhivyosh'",
+        "Gde ty zhivesh'",
+        "Ты где живёшь",
+        "Ты где живешь",
+        "Ty gde zhivyósh'",
+        "Ty gde zhivyosh'",
+        "Ty gde zhivesh'"
+      ],
+      "feedback": [
+        { "match": "Где ты живёт", "message": "Almost: живёт goes with он or она́. With ты, the ending is -шь: Где ты живёшь?" },
+        { "match": "Где ты живет", "message": "Almost: живёт goes with он or она́. With ты, the ending is -шь: Где ты живёшь?" },
+        { "match": "Gde ty zhivyót", "message": "Almost: живёт goes with он or она́. With ты, the ending is -шь: Где ты живёшь?" },
+        { "match": "Gde ty zhivyot", "message": "Almost: живёт goes with он or она́. With ты, the ending is -шь: Где ты живёшь?" },
+        { "match": "Gde ty zhivet", "message": "Almost: живёт goes with он or она́. With ты, the ending is -шь: Где ты живёшь?" },
+        { "match": "Где ты жить", "message": "Almost: жить is the infinitive. With ты: Где ты живёшь?" },
+        { "match": "Gde ty zhit'", "message": "Almost: жить is the infinitive. With ты: Где ты живёшь?" },
+        { "match": "Где вы живёте", "message": "Almost: that is right for вы, for someone you don't know well or for several people. To a friend: Где ты живёшь?" },
+        { "match": "Где вы живете", "message": "Almost: that is right for вы, for someone you don't know well or for several people. To a friend: Где ты живёшь?" },
+        { "match": "Gde vy zhivyóte", "message": "Almost: that is right for вы, for someone you don't know well or for several people. To a friend: Где ты живёшь?" },
+        { "match": "Gde vy zhivyote", "message": "Almost: that is right for вы, for someone you don't know well or for several people. To a friend: Где ты живёшь?" },
+        { "match": "Gde vy zhivete", "message": "Almost: that is right for вы, for someone you don't know well or for several people. To a friend: Где ты живёшь?" },
+        { "match": "Где ты живёш", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Где ты живеш", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Ты где живёш", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Ты где живеш", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Gde ty zhivyósh", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Gde ty zhivyosh", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Gde ty zhivesh", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Ty gde zhivyósh", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Ty gde zhivyosh", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Ty gde zhivesh", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." }
+      ],
+      "solution": "**Где ты живёшь?** жить is first conjugation with a в: живу́, живёшь, живёт, живём, живёте, живу́т. To вы: Где вы живёте?"
+    },
+    {
+      "id": "ru-present-we-speak-russian",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **We speak Russian.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "говори́ть is second conjugation: the мы form ends in -им.",
+        "*Russian*, as a language you speak, is по-ру́сски."
+      ],
+      "answers": [
+        "Мы говори́м по-ру́сски",
+        "Мы говорим по-русски",
+        "My govorím po-rússki",
+        "My govorim po-russki",
+        "Мы по-ру́сски говори́м",
+        "Мы по-русски говорим",
+        "My po-rússki govorím",
+        "My po-russki govorim"
+      ],
+      "feedback": [
+        { "match": "Мы говорим русский", "message": "Almost: after говори́ть, a language is said with по- and a hyphen: Мы говори́м по-ру́сски." },
+        { "match": "My govorim russkiy", "message": "Almost: after говори́ть, a language is said with по- and a hyphen: Мы говори́м по-ру́сски." },
+        { "match": "Мы говорят по-русски", "message": "Almost: говоря́т goes with они́. With мы: говори́м." },
+        { "match": "My govoryat po-russki", "message": "Almost: говоря́т goes with они́. With мы: говори́м." },
+        { "match": "Мы говорем по-русски", "message": "Almost: говори́ть is second conjugation, with и: говори́м." },
+        { "match": "My govorem po-russki", "message": "Almost: говори́ть is second conjugation, with и: говори́м." }
+      ],
+      "solution": "**Мы говори́м по-ру́сски.** говорю́, говори́шь, говори́т, говори́м, говори́те, говоря́т."
+    },
+    {
+      "id": "ru-present-you-write",
+      "type": "choice",
+      "prompt": "Which is the ты form of писа́ть (to write)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The с of писа́ть becomes ш in every present form.",
+        "After пишу́, the stress moves back to the stem."
+      ],
+      "options": [
+        { "id": "a", "label": "пи́шешь", "correct": true, "feedback": "Yes: ш in every form, and after пишу́ the stress moves to пи-." },
+        { "id": "b", "label": "пишёшь", "correct": false, "feedback": "Almost: the ending is right, but the stress moves back after пишу́, so the ending is unstressed: пи́шешь." },
+        { "id": "c", "label": "писа́ешь", "correct": false, "feedback": "Not yet: писа́ть doesn't follow чита́ть. Its с becomes ш: пишу́, пи́шешь." },
+        { "id": "d", "label": "пи́шишь", "correct": false, "feedback": "Almost: писа́ть is first conjugation, with е: пи́шешь." }
+      ],
+      "solution": "**ты пи́шешь.** пишу́, пи́шешь, пи́шет, пи́шем, пи́шете, пи́шут. The я form has one stress, the ты form the stress of all the rest."
+    },
+    {
+      "id": "ru-present-do-you-love-coffee",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Ask a friend: **Do you love coffee?**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A question needs no *do*: the voice rises on the word you ask about.",
+        "люби́ть: люблю́, лю́бишь …"
+      ],
+      "answers": [
+        "Ты лю́бишь ко́фе",
+        "Ты любишь кофе",
+        "Ty lyúbish' kófe",
+        "Ty lyubish' kofe",
+        "Ко́фе ты лю́бишь",
+        "Кофе ты любишь",
+        "Kófe ty lyúbish'",
+        "Kofe ty lyubish'"
+      ],
+      "feedback": [
+        { "match": "Ты люблишь кофе", "message": "Almost: the extra л belongs only to the я form, люблю́. With ты: лю́бишь." },
+        { "match": "Ty lyublish' kofe", "message": "Almost: the extra л belongs only to the я form, люблю́. With ты: лю́бишь." },
+        { "match": "Ты любит кофе", "message": "Almost: лю́бит goes with он or она́. With ты, the ending is -шь: лю́бишь." },
+        { "match": "Ty lyubit kofe", "message": "Almost: лю́бит goes with он or она́. With ты, the ending is -шь: лю́бишь." },
+        { "match": "Ты люблю кофе", "message": "Almost: люблю́ is the я form. With ты: Ты лю́бишь ко́фе?" },
+        { "match": "Ty lyublyu kofe", "message": "Almost: люблю́ is the я form. With ты: Ты лю́бишь ко́фе?" },
+        { "match": "Ты любиш кофе", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Кофе ты любиш", "message": "Almost: you left out the soft sign **ь**. It has no sound of its own, but it makes the consonant before it soft, and it can change the word (брат, *brother*; брать, *to take*)." },
+        { "match": "Ty lyúbish kófe", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Ty lyubish kofe", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Kófe ty lyúbish", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." },
+        { "match": "Kofe ty lyubish", "message": "Almost: in the course's Latin letters the soft sign ь is written as an apostrophe ('), and it matters: *brat* is брат (*brother*), *brat'* is брать (*to take*)." }
+      ],
+      "solution": "**Ты лю́бишь ко́фе?** люби́ть adds an л only in люблю́, and its stress moves back after it: лю́бишь, лю́бит, лю́бим, лю́бите, лю́бят."
+    },
+    {
+      "id": "ru-present-in-moscow",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **in Moscow**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*In* is в, and the noun changes its ending.",
+        "Most nouns take -е in the prepositional."
+      ],
+      "answers": [
+        "в Москве́",
+        "в Москве",
+        "v Moskvé",
+        "v Moskve"
+      ],
+      "feedback": [
+        { "match": "в Москва", "message": "Almost: after в, the noun takes the prepositional ending -е: в Москве́." },
+        { "match": "v Moskva", "message": "Almost: after в, the noun takes the prepositional ending -е: в Москве́." },
+        { "match": "в Москвы", "message": "Almost: из Москвы́ means *from Moscow*. *In Moscow* is в Москве́." },
+        { "match": "v Moskvy", "message": "Almost: из Москвы́ means *from Moscow*. *In Moscow* is в Москве́." },
+        { "match": "на Москве", "message": "Almost: for *in* a city, use в: в Москве́." },
+        { "match": "na Moskve", "message": "Almost: for *in* a city, use в: в Москве́." }
+      ],
+      "solution": "**в Москве́.** Москва́ → в Москве́, like шко́ла → в шко́ле. Remember the sound: [вмаскве́]."
+    },
+    {
+      "id": "ru-present-at-work",
+      "type": "choice",
+      "prompt": "How do you say **at work**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "рабо́та is one of the places that take на.",
+        "And the noun takes the prepositional ending."
+      ],
+      "options": [
+        { "id": "a", "label": "на рабо́те", "correct": true, "feedback": "Yes: рабо́та takes на, and -а becomes -е." },
+        { "id": "b", "label": "в рабо́те", "correct": false, "feedback": "Almost: the ending is right, but рабо́та takes на: на рабо́те." },
+        { "id": "c", "label": "на рабо́та", "correct": false, "feedback": "Almost: after на, the noun changes: на рабо́те." },
+        { "id": "d", "label": "на рабо́ту", "correct": false, "feedback": "Almost: на рабо́ту says where someone is going, *to* work, a form you will meet at A2. Being *at* work is на рабо́те." }
+      ],
+      "solution": "**на рабо́те.** Some places take на rather than в: на рабо́те, на уро́ке, на у́лице, на вокза́ле. Learn each with its preposition."
+    },
+    {
+      "id": "ru-present-they-live-in-russia",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **They live in Russia.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "жить: они́ живу́т.",
+        "Росси́я ends in и + я, so its prepositional ends in two и's."
+      ],
+      "answers": [
+        "Они́ живу́т в Росси́и",
+        "Они живут в России",
+        "Oní zhivút v Rossíi",
+        "Oni zhivut v Rossii",
+        "В Росси́и они́ живу́т",
+        "В России они живут",
+        "V Rossíi oní zhivút",
+        "V Rossii oni zhivut"
+      ],
+      "feedback": [
+        { "match": "Они живут в Россие", "message": "Almost: nouns like Росси́я take и, not е: в Росси́и." },
+        { "match": "Oni zhivut v Rossiye", "message": "Almost: nouns like Росси́я take и, not е: в Росси́и." },
+        { "match": "Oni zhivut v Rossie", "message": "Almost: nouns like Росси́я take и, not е: в Росси́и." },
+        { "match": "Они живут в Россия", "message": "Almost: after в, the noun takes the prepositional: в Росси́и." },
+        { "match": "Oni zhivut v Rossiya", "message": "Almost: after в, the noun takes the prepositional: в Росси́и." },
+        { "match": "Они живёт в России", "message": "Almost: живёт goes with он or она́. With они́: живу́т." },
+        { "match": "Они живет в России", "message": "Almost: живёт goes with он or она́. With они́: живу́т." },
+        { "match": "Oni zhivyót v Rossii", "message": "Almost: живёт goes with он or она́. With они́: живу́т." },
+        { "match": "Oni zhivyot v Rossii", "message": "Almost: живёт goes with он or она́. With они́: живу́т." },
+        { "match": "Oni zhivet v Rossii", "message": "Almost: живёт goes with он or она́. With они́: живу́т." }
+      ],
+      "solution": "**Они́ живу́т в Росси́и.** Nouns like Росси́я, аудито́рия and зда́ние end in two и's in the prepositional: в Росси́и, в аудито́рии, в зда́нии."
+    },
+    {
+      "id": "ru-present-in-the-garden",
+      "type": "choice",
+      "prompt": "Где ко́шка? (Where's the cat?) Answer: **In the garden.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "сад is one of the few masculine nouns that take a stressed -у after в and на.",
+        "Others are лес (forest) and мост (bridge)."
+      ],
+      "options": [
+        { "id": "a", "label": "В саду́.", "correct": true, "feedback": "Yes: сад takes a stressed -у after в: в саду́." },
+        { "id": "b", "label": "В са́де.", "correct": false, "feedback": "A good guess from the rule, but сад is an exception: в саду́." },
+        { "id": "c", "label": "На саду́.", "correct": false, "feedback": "Almost: the ending is right, but *in* the garden is в: в саду́." },
+        { "id": "d", "label": "В сад.", "correct": false, "feedback": "Not yet: after в for *in*, the noun must change: в саду́." }
+      ],
+      "solution": "**В саду́.** A few masculine nouns take a stressed -у after в and на: в саду́, в лесу́, на мосту́, в аэропорту́, в шкафу́."
+    },
+    {
+      "id": "ru-present-talking-about-work",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Translate into Russian: **We're talking about work.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*About* is о, followed by the prepositional.",
+        "рабо́та takes the same ending as after на: рабо́те."
+      ],
+      "answers": [
+        "Мы говори́м о рабо́те",
+        "Мы говорим о работе",
+        "My govorím o rabóte",
+        "My govorim o rabote",
+        "Мы о рабо́те говори́м",
+        "Мы о работе говорим",
+        "My o rabóte govorím",
+        "My o rabote govorim",
+        "Мы говори́м про рабо́ту",
+        "Мы говорим про работу",
+        "My govorím pro rabótu",
+        "My govorim pro rabotu"
+      ],
+      "feedback": [
+        { "match": "Мы говорим о работа", "message": "Almost: after о, the noun takes the prepositional: о рабо́те." },
+        { "match": "My govorim o rabota", "message": "Almost: after о, the noun takes the prepositional: о рабо́те." },
+        { "match": "Мы говорим об работе", "message": "Almost: об is used only before a vowel. рабо́те starts with р: о рабо́те." },
+        { "match": "My govorim ob rabote", "message": "Almost: об is used only before a vowel. рабо́те starts with р: о рабо́те." }
+      ],
+      "solution": "**Мы говори́м о рабо́те.** о + the prepositional means *about*: о бра́те, о Москве́, о Росси́и; before a vowel, об: об уро́ке."
+    },
+    {
+      "id": "ru-present-places-with-na",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these places take **на** for *at* or *in*? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "в is for *inside*: buildings, cities, countries.",
+        "на is for surfaces, events, open spaces and some places that simply take it."
+      ],
+      "options": [
+        { "id": "a", "label": "рабо́та (work)", "correct": true, "feedback": "Yes: на рабо́те." },
+        { "id": "b", "label": "у́лица (street)", "correct": true, "feedback": "Yes: на у́лице, outside, in the street." },
+        { "id": "c", "label": "шко́ла (school)", "correct": false, "feedback": "Not yet: a school is a building: в шко́ле." },
+        { "id": "d", "label": "уро́к (lesson, class)", "correct": true, "feedback": "Yes: a lesson is an event: на уро́ке." },
+        { "id": "e", "label": "Москва́", "correct": false, "feedback": "Not yet: cities and countries take в: в Москве́." }
+      ],
+      "solution": "**рабо́та, у́лица and уро́к**: на рабо́те, на у́лице, на уро́ке. But в шко́ле and в Москве́."
+    },
+    {
+      "id": "ru-present-one-present",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "What can **Я чита́ю** mean? Choose all that apply.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Russian has one present tense.",
+        "It covers what you do regularly and what you are doing now."
+      ],
+      "options": [
+        { "id": "a", "label": "I read (every day).", "correct": true, "feedback": "Yes: a habit." },
+        { "id": "b", "label": "I'm reading (right now).", "correct": true, "feedback": "Yes: an action in progress." },
+        { "id": "c", "label": "I do read (really!).", "correct": true, "feedback": "Yes: with emphasis in the voice." },
+        { "id": "d", "label": "I read it (yesterday).", "correct": false, "feedback": "Not yet: that is the past, which comes at A2." }
+      ],
+      "solution": "**I read, I'm reading, I do read.** One Russian present covers all three. The past comes at A2, with aspect."
+    }
+  ]
+}
