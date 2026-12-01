@@ -1,0 +1,233 @@
+{
+  "lesson": "diqqa",
+  "exercises": [
+    {
+      "id": "ij-period",
+      "type": "choice",
+      "prompt": "ما اسم النقطة في آخر الجملة في الإنجليزية الأمريكية؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "في بريطانيا اسمها *full stop*.",
+        "وفي أمريكا اسمها كلمة تعني أيضًا «فترة» أو «حصة دراسية»."
+      ],
+      "solution": "**period**. وفي بريطانيا *full stop*. والاسمان يُقالان أيضًا في الكلام بمعنى «انتهى الأمر»: *I'm not going. Period.*",
+      "options": [
+        {"id": "a", "label": "*period*", "correct": true, "feedback": "صحيح! وفي بريطانيا *full stop*."},
+        {"id": "b", "label": "*point*", "correct": false, "feedback": "ليس بعد: *point* تُقال للنقطة العشرية (*3.5 = three point five*)، لا لنقطة آخر الجملة."},
+        {"id": "c", "label": "*dot*", "correct": false, "feedback": "ليس بعد: *dot* تُقال للنقطة في عناوين الإنترنت (*dot com*)، لا في آخر الجملة."}
+      ]
+    },
+    {
+      "id": "ij-comma-splice",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أصلح الجملة الموصولة بالفاصلة، بأي طريقة من الطرق الخمس، واكتبها كاملة: *I arrived late, the plane had already left.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "جملتان تامتان لا تصلهما الفاصلة وحدها.",
+        "جرّب نقطة، أو فاصلة منقوطة، أو *and*، أو اجعل الأولى تبدأ بـ*When*."
+      ],
+      "solution": "تصحّ عدة صيغ: **I arrived late. The plane had already left.** أو *I arrived late; the plane had already left.* أو *I arrived late, and the plane had already left.* أو *When I arrived, the plane had already left.* المهم ألا تصل الفاصلة وحدها جملتين تامتين.",
+      "answers": ["I arrived late. The plane had already left", "I arrived late; the plane had already left", "I arrived late, and the plane had already left", "I arrived late and the plane had already left", "When I arrived, the plane had already left", "When I arrived the plane had already left", "By the time I arrived, the plane had already left", "By the time I arrived the plane had already left", "I arrived late: the plane had already left"],
+      "feedback": [
+        {"match": "I arrived late, the plane had already left", "message": "ليس بعد: هذه هي الجملة نفسها. أضف نقطة أو فاصلة منقوطة أو *and* بعد الفاصلة."},
+        {"match": "I arrived late, however the plane had already left", "message": "قريب: *however* ظرف لا أداة ربط، فلا تكفي الفاصلة قبلها. جرّب نقطة أو فاصلة منقوطة."}
+      ]
+    },
+    {
+      "id": "ij-its",
+      "type": "choice",
+      "prompt": "اختر الكلمة الصحيحة: *The company has changed ___ logo.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هل تستطيع أن تقول *it is* في هذا الموضع؟",
+        "الملكية في *its* مثل *his* و*her*: بلا فاصلة عليا."
+      ],
+      "solution": "**its**: ملكية، مثل *his* و*her*، بلا فاصلة عليا. أما *it's* فاختصار *it is* أو *it has*: *It's a new logo.* و*its'* لا وجود لها.",
+      "options": [
+        {"id": "a", "label": "*its*", "correct": true, "feedback": "أحسنت! *its* للملكية، بلا فاصلة عليا."},
+        {"id": "b", "label": "*it's*", "correct": false, "feedback": "ليس بعد: *it's* = *it is*. وجملة *The company has changed it is logo* لا معنى لها."},
+        {"id": "c", "label": "*its'*", "correct": false, "feedback": "ليس بعد: *its'* لا وجود لها في الإنجليزية. للملكية *its*."}
+      ]
+    },
+    {
+      "id": "ij-students-books",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اكتب العبارة كاملة بالفاصلة العليا: «كتب الطلاب» (أي كتب طلاب كثيرين) ← *the ______ books*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*students* جمع ينتهي بـ*s*.",
+        "مع الجمع المنتهي بـ*s* تأتي الفاصلة العليا وحدها بعد الكلمة."
+      ],
+      "solution": "**the students' books**: الجمع *students* ينتهي بـ*s*، فتُضاف الفاصلة العليا وحدها. أما *the student's books* فكتب طالب واحد.",
+      "answers": ["the students' books", "students' books"],
+      "feedback": [
+        {"match": "the student's books", "message": "قريب: هذه كتب طالب واحد. لطلاب كثيرين: *the students' books*."},
+        {"match": "students", "message": "قريب: اكتب العبارة كاملة، وبالفاصلة العليا بعد *s*: *the students' books*."},
+        {"match": "the students books", "message": "قريب: تنقصها الفاصلة العليا: *the students' books*."}
+      ]
+    },
+    {
+      "id": "ij-oxford-comma",
+      "type": "choice",
+      "prompt": "*I'd like to thank my teachers, Omar and Leila.* ما المشكلة في هذه الجملة؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "هل عمر وليلى هما المعلّمان، أم شخصان آخران؟",
+        "فاصلة بعد *Omar* تغيّر المعنى."
+      ],
+      "solution": "**الجملة تحتمل معنيين.** قد يكون عمر وليلى هما المعلّمين، وقد يشكر الكاتب معلّميه ثم عمر ثم ليلى. فاصلة أكسفورد (*my teachers, Omar, and Leila*) تحسم المعنى الثاني، والنقطتان (*my teachers: Omar and Leila*) تحسمان الأول.",
+      "options": [
+        {"id": "a", "label": "الجملة تحتمل معنيين.", "correct": true, "feedback": "أحسنت! هنا تنفع فاصلة أكسفورد أو النقطتان."},
+        {"id": "b", "label": "لا مشكلة فيها أبدًا.", "correct": false, "feedback": "ليس بعد: هي صحيحة نحويًا، لكن لا نعرف هل عمر وليلى هما المعلّمان أم شخصان آخران."},
+        {"id": "c", "label": "يجب أن يُكتب *Leila* بحرف صغير.", "correct": false, "feedback": "ليس بعد: أسماء الأعلام تبدأ دائمًا بحرف كبير. المشكلة في المعنى المزدوج."}
+      ]
+    },
+    {
+      "id": "ij-semicolon-however",
+      "type": "choice",
+      "prompt": "أيّ جملة مُرقّمة ترقيمًا صحيحًا؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*however* ظرف، لا أداة ربط مثل *but*.",
+        "تحتاج قبلها إلى علامة تصل جملتين تامتين، وبعدها إلى فاصلة."
+      ],
+      "solution": "**The shop was closed; however, the café was open.** الفاصلة المنقوطة تصل الجملتين التامتين، والفاصلة بعد *however* تفصلها عمّا بعدها. ويصحّ أيضًا أن تبدأ بها جملة جديدة: *The shop was closed. However, the café was open.*",
+      "options": [
+        {"id": "a", "label": "*The shop was closed, however the café was open.*", "correct": false, "feedback": "ليس بعد: الفاصلة وحدها لا تصل جملتين تامتين، و*however* ليست *but*."},
+        {"id": "b", "label": "*The shop was closed; however, the café was open.*", "correct": true, "feedback": "أحسنت! فاصلة منقوطة قبل *however*، وفاصلة بعدها."},
+        {"id": "c", "label": "*The shop was closed however, the café was open.*", "correct": false, "feedback": "ليس بعد: تنقص علامة قبل *however* تفصل الجملتين: نقطة أو فاصلة منقوطة."}
+      ]
+    },
+    {
+      "id": "ij-well-known",
+      "type": "text",
+      "lang": "en",
+      "prompt": "أضف الشَّرطة القصيرة حيث تلزم، واكتب العبارة: *a well known writer*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "كلمتان تصفان الاسم معًا، وتأتيان قبله.",
+        "ضع الشَّرطة بين الكلمتين الواصفتين."
+      ],
+      "solution": "**a well-known writer**: الكلمتان *well* و*known* تصفان *writer* معًا وتأتيان قبله، فتُربطان بشَرطة. أما بعد الفعل فلا حاجة إليها غالبًا: *The writer is well known.*",
+      "answers": ["a well-known writer", "well-known writer", "well-known"],
+      "feedback": [
+        {"match": "a well known writer", "message": "ليس بعد: هذه هي العبارة نفسها. اربط *well* و*known* بشَرطة: *a well-known writer*."},
+        {"match": "a well-known-writer", "message": "قريب: الشَّرطة بين الصفتين فقط، لا قبل الاسم: *a well-known writer*."}
+      ]
+    },
+    {
+      "id": "ij-dangling",
+      "type": "choice",
+      "prompt": "*Walking to the station, the rain started.* ما أفضل إصلاح لهذه الجملة؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "من الذي كان يمشي إلى المحطة؟",
+        "العبارة التمهيدية تتعلّق بفاعل الجملة التي بعدها."
+      ],
+      "solution": "**As I was walking to the station, it started to rain.** في الجملة الأصلية يبدو المطر كأنه هو الذي يمشي، لأن *the rain* فاعل الجملة. والإصلاح أن نذكر الماشي صراحة، أو نجعله فاعل الجملة: *Walking to the station, I got caught in the rain.*",
+      "options": [
+        {"id": "a", "label": "*Walking to the station, the rain was starting.*", "correct": false, "feedback": "ليس بعد: تغيّر الزمن، وبقي المطر هو الذي «يمشي»."},
+        {"id": "b", "label": "*As I was walking to the station, it started to rain.*", "correct": true, "feedback": "أحسنت! صار الماشي مذكورًا، ولم يعد المطر يمشي."},
+        {"id": "c", "label": "*Walking to the station the rain started.*", "correct": false, "feedback": "ليس بعد: حذف الفاصلة لا يحل المشكلة؛ المطر ما زال فاعل المشي."}
+      ]
+    },
+    {
+      "id": "ij-parallel",
+      "type": "choice",
+      "prompt": "أيّ جملة متوازية البناء؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "العناصر المعطوفة تأتي بصيغة واحدة.",
+        "ابحث عن ثلاث كلمات تنتهي كلها بـ*-ing*، أو ثلاثة أفعال بـ*to*."
+      ],
+      "solution": "**She likes reading, swimming and cooking.** العناصر الثلاثة بصيغة واحدة (*-ing*). ويصحّ أيضًا *She likes to read, swim and cook.*",
+      "options": [
+        {"id": "a", "label": "*She likes reading, to swim and cooking.*", "correct": false, "feedback": "ليس بعد: *to swim* بصيغة مختلفة عن *reading* و*cooking*."},
+        {"id": "b", "label": "*She likes reading, swimming and cooking.*", "correct": true, "feedback": "أحسنت! ثلاثة عناصر بصيغة *-ing*."},
+        {"id": "c", "label": "*She likes to read, swimming and she cooks.*", "correct": false, "feedback": "ليس بعد: ثلاث صيغ مختلفة في قائمة واحدة."}
+      ]
+    },
+    {
+      "id": "ij-only-ramadan",
+      "type": "choice",
+      "prompt": "أيّ جملة تعني «لا آكل التمر إلا في رمضان»؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*only* تتعلّق بالكلمة التي تليها.",
+        "المقصور هنا هو الزمن: رمضان."
+      ],
+      "solution": "**I eat dates only in Ramadan.** وضعت *only* قبل *in Ramadan*، فصار الزمن هو المقصور. أما *Only I eat dates* فتعني «لا يأكله أحد غيري»، و*I eat only dates* تعني «لا آكل إلا التمر».",
+      "options": [
+        {"id": "a", "label": "*Only I eat dates in Ramadan.*", "correct": false, "feedback": "ليس بعد: هذه تعني أن أحدًا غيرك لا يأكل التمر في رمضان."},
+        {"id": "b", "label": "*I eat only dates in Ramadan.*", "correct": false, "feedback": "ليس بعد: هذه تعني أنك لا تأكل في رمضان إلا التمر."},
+        {"id": "c", "label": "*I eat dates only in Ramadan.*", "correct": true, "feedback": "أحسنت! *only* قبل *in Ramadan* تقصر الزمن."}
+      ]
+    },
+    {
+      "id": "ij-nineties",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اكتب «التسعينيات» (من 1990 إلى 1999) بالأرقام، كما في الأسلوب الغالب اليوم: *She grew up in the ______.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "العقد جمع، والجمع لا يحتاج إلى فاصلة عليا.",
+        "السنة الأولى من العقد، ثم *s*."
+      ],
+      "solution": "**1990s**: *She grew up in the 1990s.* والأسلوب الغالب اليوم بلا فاصلة عليا، لأن العقد جمع لا ملكية. ويصحّ أيضًا *the nineties*، و*the '90s* (الفاصلة العليا هنا مكان *19* المحذوفة).",
+      "answers": ["1990s", "the 1990s", "nineties", "the nineties", "'90s", "the '90s", "She grew up in the 1990s", "She grew up in the nineties"],
+      "feedback": [
+        {"match": "1990's", "message": "قريب: الأسلوب الغالب اليوم بلا فاصلة عليا في الجمع: *1990s*."},
+        {"match": "the 1990's", "message": "قريب: الأسلوب الغالب اليوم بلا فاصلة عليا في الجمع: *the 1990s*."},
+        {"match": "1990", "message": "قريب: هذه سنة واحدة. للعقد كله أضف *s*: *the 1990s*."}
+      ]
+    },
+    {
+      "id": "ij-oakhurst",
+      "type": "choice",
+      "prompt": "في قضية شركة الألبان في ولاية مين، أين كانت الفاصلة الغائبة التي كلّفت الشركة خمسة ملايين دولار؟ *…storing, packing for shipment or distribution of…*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "السؤال: هل *distribution* نشاط مستقل في القائمة؟",
+        "فاصلة أكسفورد تأتي قبل *or* أو *and* الأخيرة."
+      ],
+      "solution": "**بعد *shipment*، قبل *or distribution*.** لو كُتبت *packing for shipment, or distribution* لصار التوزيع نشاطًا مستقلًا مستثنى. ومن غير الفاصلة صار ممكنًا أن تُفهم العبارة «التغليف للشحن أو للتوزيع»، فحكمت المحكمة لسائقي التوزيع.",
+      "options": [
+        {"id": "a", "label": "بعد *shipment*، قبل *or distribution*", "correct": true, "feedback": "أحسنت! هذه هي فاصلة أكسفورد الغائبة."},
+        {"id": "b", "label": "بعد *storing*", "correct": false, "feedback": "ليس بعد: بعد *storing* فاصلة موجودة فعلًا. الغائبة قبل *or distribution*."},
+        {"id": "c", "label": "بعد *distribution*", "correct": false, "feedback": "ليس بعد: بعد *distribution* يأتي *of*، ولا موضع لفاصلة هناك. الغائبة قبل *or distribution*."}
+      ]
+    },
+    {
+      "id": "ij-us-date",
+      "type": "text",
+      "lang": "en",
+      "prompt": "اكتب التاريخ البريطاني *1 December 2026* بالأسلوب الأمريكي المعتاد، والشهر بالكلمات.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "في أمريكا يأتي الشهر أولًا.",
+        "وبين اليوم والسنة فاصلة."
+      ],
+      "solution": "**December 1, 2026**. الشهر أولًا، ثم اليوم، ثم فاصلة، ثم السنة. وفي الأرقام: *12/1/2026* في أمريكا، و*1/12/2026* في بريطانيا، ولهذا تكتب الشهر بالكلمات في الرسائل الدولية لتتجنّب اللبس.",
+      "answers": ["December 1, 2026", "December 1 2026", "December 1st, 2026", "Dec. 1, 2026", "Dec 1, 2026"],
+      "feedback": [
+        {"match": "1 December 2026", "message": "قريب: هذا هو الأسلوب البريطاني. في أمريكا يأتي الشهر أولًا: *December 1, 2026*."},
+        {"match": "December 1st 2026", "message": "قريب جدًا: يُكتب في أمريكا عادةً *December 1, 2026*، بفاصلة قبل السنة."}
+      ]
+    }
+  ]
+}
