@@ -1,0 +1,273 @@
+{
+  "lesson": "camoes-y-pessoa",
+  "exercises": [
+    {
+      "id": "ptes-poesia-decassilabo-equivale",
+      "type": "choice",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "El *decassílabo* de Camões, ¿a qué verso español equivale?",
+      "options": [
+        { "id": "a", "label": "Al endecasílabo, el verso de Garcilaso.", "correct": true, "feedback": "¡Muy bien! El portugués cuenta hasta la última tónica; el español suma una sílaba más en los versos llanos. Diez en portugués, once en español." },
+        { "id": "b", "label": "Al decasílabo español.", "correct": false, "feedback": "Casi: el nombre engaña. Por la forma de contar, el *decassílabo* portugués corresponde al endecasílabo español." },
+        { "id": "c", "label": "Al octosílabo del romance.", "correct": false, "feedback": "Todavía no: el octosílabo español corresponde a la *redondilha maior* (siete sílabas en la cuenta portuguesa)." },
+        { "id": "d", "label": "Al alejandrino.", "correct": false, "feedback": "Todavía no: el alejandrino es mucho más largo, con dos hemistiquios." }
+      ],
+      "hints": [
+        "¿Hasta dónde se cuentan las sílabas en portugués?",
+        "La cuenta española suele dar una sílaba más."
+      ],
+      "solution": "El *decassílabo* equivale al **endecasílabo** español. *As armas e os barões assinalados* tiene diez sílabas en la cuenta portuguesa (hasta *la*) y once en la española (contando *dos*). Del mismo modo, la *redondilha maior* (7) es el octosílabo."
+    },
+    {
+      "id": "ptes-poesia-contar-redondilha",
+      "type": "text",
+      "lang": "es",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "¿Cuántas sílabas métricas tiene este verso del poema escrito para el curso, **en la cuenta portuguesa**? Escribe el número.\n\n*e cada barco que chega*",
+      "answers": [
+        "7",
+        "siete",
+        "sete"
+      ],
+      "feedback": [
+        { "match": "8", "message": "Casi: así lo contarías en español, sumando la sílaba átona final (*ga*). En portugués se cuenta solo hasta la última tónica: *che*." },
+        { "match": "ocho", "message": "Casi: es la cuenta española. En portugués, la sílaba átona final (*ga*) no cuenta." },
+        { "match": "6", "message": "Todavía no: aquí no hay sinalefa. Cuenta *e | ca | da | bar | co | que | che*." }
+      ],
+      "hints": [
+        "Separa: *e | ca | da | bar | co | que | che | ga*.",
+        "La última sílaba tónica es *che*; lo que va detrás no cuenta."
+      ],
+      "solution": "**7**: *e | ca | da | bar | co | que | che* (*ga*). Es una *redondilha maior*, el verso de las *quadras* populares; en español la misma línea sería un octosílabo."
+    },
+    {
+      "id": "ptes-poesia-baroes",
+      "type": "choice",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "En *As armas e os barões assinalados*, ¿qué significa *barões*?",
+      "options": [
+        { "id": "a", "label": "Varones ilustres, hombres de valor.", "correct": true, "feedback": "¡Eso es! En la lengua clásica, *barão* es «varón», sobre todo el ilustre o valiente." },
+        { "id": "b", "label": "Barones, un título nobiliario.", "correct": false, "feedback": "Casi: el título existe, pero Camões no canta a una clase de nobles, sino a los hombres valerosos de Portugal." },
+        { "id": "c", "label": "Barcos de guerra.", "correct": false, "feedback": "Todavía no: los barcos de la epopeya son *naus* y *caravelas*." },
+        { "id": "d", "label": "Soldados rasos.", "correct": false, "feedback": "Todavía no: *assinalados* (señalados, insignes) dice lo contrario: son hombres que destacan." }
+      ],
+      "hints": [
+        "Piensa en el español antiguo «varón».",
+        "*Assinalados* significa «señalados, insignes»."
+      ],
+      "solution": "*Barões* son **varones ilustres**: «Las armas y los varones señalados». Es uno de esos casos en que la palabra parece fácil y engaña; por eso conviene leer a Camões con un buen diccionario, como el Priberam."
+    },
+    {
+      "id": "ptes-poesia-heroico-acentos",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Un *decassílabo heroico* lleva acentos obligatorios en las sílabas…",
+      "options": [
+        { "id": "a", "label": "6.ª y 10.ª", "correct": true, "feedback": "¡Muy bien! Como *As armas e os barões assinalados*: acentos en *rões* (6.ª) y *la* (10.ª)." },
+        { "id": "b", "label": "4.ª, 8.ª y 10.ª", "correct": false, "feedback": "Casi: ese es el *decassílabo sáfico*, el otro gran tipo." },
+        { "id": "c", "label": "5.ª y 10.ª", "correct": false, "feedback": "Todavía no: un acento en la 5.ª no define ninguno de los tipos clásicos." },
+        { "id": "d", "label": "3.ª, 6.ª y 9.ª", "correct": false, "feedback": "Todavía no: la 10.ª siempre lleva acento, porque es donde termina la cuenta." }
+      ],
+      "hints": [
+        "La 10.ª sílaba siempre está acentuada: es la última que se cuenta.",
+        "El heroico parte el verso en dos: 6 + 4."
+      ],
+      "solution": "El **heroico** lleva acento en la **6.ª y la 10.ª**; el **sáfico**, en la 4.ª, la 8.ª y la 10.ª. Es el mismo sistema que conoces del endecasílabo español, desplazado una posición por la forma de contar."
+    },
+    {
+      "id": "ptes-poesia-heteronimos",
+      "type": "choice",
+      "multiple": true,
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "¿Quiénes son heterónimos de Fernando Pessoa? Elige todos los que correspondan.",
+      "options": [
+        { "id": "a", "label": "Alberto Caeiro", "correct": true, "feedback": "Sí: el «maestro», poeta del campo y de las sensaciones, autor de *O Guardador de Rebanhos*." },
+        { "id": "b", "label": "Ricardo Reis", "correct": true, "feedback": "Sí: el clasicista de las odas a la manera de Horacio." },
+        { "id": "c", "label": "Álvaro de Campos", "correct": true, "feedback": "Sí: el ingeniero del verso libre, autor de la *Ode Marítima*." },
+        { "id": "d", "label": "Mário de Sá-Carneiro", "correct": false, "feedback": "Todavía no: fue un poeta real, amigo de Pessoa y cofundador de *Orpheu*." },
+        { "id": "e", "label": "Eça de Queirós", "correct": false, "feedback": "Todavía no: es el novelista realista del siglo XIX que viste en *Machado y Eça*." }
+      ],
+      "hints": [
+        "Un heterónimo es un poeta inventado, con vida y estilo propios.",
+        "Uno de los nombres es de un amigo real de Pessoa."
+      ],
+      "solution": "Los heterónimos son **Alberto Caeiro**, **Ricardo Reis** y **Álvaro de Campos** (y el semiheterónimo Bernardo Soares, autor del *Livro do Desassossego*). Mário de Sá-Carneiro existió de verdad y fundó *Orpheu* con Pessoa; Eça de Queirós es novelista del siglo XIX."
+    },
+    {
+      "id": "ptes-poesia-saudade-palabra",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "Escribe el sustantivo portugués que nombra la añoranza de alguien o de algo ausente, y que viene del mismo latín que el español «soledad».",
+      "answers": [
+        "saudade",
+        "saudades",
+        "a saudade",
+        "as saudades"
+      ],
+      "feedback": [
+        { "match": "soledade", "message": "Casi: la palabra evolucionó más: del latín *solitate* a *soidade* y luego a *saudade*." },
+        { "match": "saudad", "message": "Casi: en portugués termina en *-de*: *saudade*." },
+        { "match": "solidão", "message": "Casi: es la «soledad» de estar solo. La añoranza es otra palabra, del mismo origen." },
+        { "match": "morriña", "message": "Casi: es la palabra gallega (y española). En portugués: *saudade*." }
+      ],
+      "hints": [
+        "Empieza por *sau-*.",
+        "Aparece en *ter saudades de* y *estar com saudade*."
+      ],
+      "solution": "**saudade** (en plural en *ter saudades*, sobre todo en Portugal). Viene del latín *solitate(m)*, como *soledad*; el español del Siglo de Oro también usaba *soledad* con el sentido de «añoranza»."
+    },
+    {
+      "id": "ptes-poesia-verso-libre",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "*Sozinho, no cais deserto, a esta manhã de Verão, / Olho pro lado da barra, olho pro Indefinido,* (Álvaro de Campos, «Ode Marítima», 1915). ¿Qué forma tiene el poema?",
+      "options": [
+        { "id": "a", "label": "Verso libre: sin medida ni rima fijas.", "correct": true, "feedback": "¡Eso es! Campos rompe con el verso medido; las líneas se alargan y se acortan con la emoción." },
+        { "id": "b", "label": "Oitava rima de decasílabos.", "correct": false, "feedback": "Todavía no: es la forma de *Os Lusíadas*; estos versos no riman y tienen longitudes muy distintas." },
+        { "id": "c", "label": "Soneto.", "correct": false, "feedback": "Todavía no: el soneto tiene catorce decasílabos rimados; la oda tiene cientos de versos libres." },
+        { "id": "d", "label": "Redondilha maior.", "correct": false, "feedback": "Todavía no: la redondilha tiene siete sílabas; el primer verso de la oda tiene muchas más." }
+      ],
+      "hints": [
+        "Cuenta, a ojo, las sílabas de los dos versos: ¿se parecen?",
+        "¿Riman *Verão* e *Indefinido*?"
+      ],
+      "solution": "Es **verso libre**. Álvaro de Campos, a la manera de Walt Whitman, abandona la medida y la rima: el ritmo lo dan las repeticiones (*olho… olho*) y las pausas. *Cais* es «muelle»; *barra*, la entrada del puerto; *pro*, contracción coloquial de *para o*."
+    },
+    {
+      "id": "ptes-poesia-traducir-mudam-se",
+      "type": "text",
+      "lang": "es",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Traduce al español el primer verso de este soneto de Camões (*Rimas*, 1595):\n\n*Mudam-se os tempos, mudam-se as vontades*",
+      "answers": [
+        "Cambian los tiempos, cambian las voluntades",
+        "Cambian los tiempos y cambian las voluntades",
+        "Cambian los tiempos cambian las voluntades",
+        "Se mudan los tiempos, se mudan las voluntades",
+        "Mudan los tiempos, mudan las voluntades",
+        "Se cambian los tiempos, se cambian las voluntades",
+        "Cambian los tiempos, cambian los deseos",
+        "Cambian los tiempos, cambian los quereres"
+      ],
+      "feedback": [
+        { "match": "Cambian los tiempos, cambian las ventanas", "message": "Todavía no: *vontade* es «voluntad, deseo»; «ventana» es *janela*." },
+        { "match": "Se mudan los tiempos, se mudan las vontades", "message": "Casi: falta traducir *vontades*: «voluntades»." },
+        { "match": "Cambian los tiempos, cambian las ganas", "message": "Casi: *vontade* también es «ganas», pero en el soneto de Camões se trata de las voluntades, de lo que la gente quiere y desea." }
+      ],
+      "hints": [
+        "*mudar-se* = cambiar(se); *vontade* = voluntad.",
+        "Respeta la repetición del verbo: es una anáfora."
+      ],
+      "solution": "**Cambian los tiempos, cambian las voluntades** (o *Se mudan los tiempos, se mudan las voluntades*). Conserva la anáfora: el verbo repetido al principio de cada mitad del verso, que el soneto entero usa para decir que todo cambia."
+    },
+    {
+      "id": "ptes-poesia-oitava-rima",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "¿Qué esquema de rima tiene cada estrofa de *Os Lusíadas*, la *oitava rima*?",
+      "options": [
+        { "id": "a", "label": "ABABABCC", "correct": true, "feedback": "¡Muy bien! Seis versos con rima alterna y un pareado final que cierra la estrofa." },
+        { "id": "b", "label": "ABBAABBA", "correct": false, "feedback": "Casi: es el esquema de los dos cuartetos de un soneto clásico." },
+        { "id": "c", "label": "ABCB", "correct": false, "feedback": "Todavía no: es el de la *quadra* popular, como en el poema escrito para esta lección." },
+        { "id": "d", "label": "AABBCCDD", "correct": false, "feedback": "Todavía no: son pareados seguidos; la *oitava rima* solo termina en pareado." }
+      ],
+      "hints": [
+        "Es la octava real del español: la de Ercilla en *La Araucana*.",
+        "Los dos últimos versos riman entre sí."
+      ],
+      "solution": "**ABABABCC**: ocho decasílabos, rima alterna en los seis primeros y un pareado al final. Es la misma *octava real* que usaron Ercilla y otros épicos en español."
+    },
+    {
+      "id": "ptes-poesia-contar-decassilabo",
+      "type": "text",
+      "lang": "es",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "Este verso se escribió para el curso. ¿Cuántas sílabas métricas tiene en la **cuenta portuguesa**? Escribe el número.\n\n*O vento leva as velas para o sul*",
+      "answers": [
+        "10",
+        "diez",
+        "dez"
+      ],
+      "feedback": [
+        { "match": "11", "message": "Casi: así lo contarías en español, que suma una sílaba a los versos agudos. En portugués se cuenta hasta la última tónica: *sul* es la 10.ª." },
+        { "match": "12", "message": "Todavía no: te faltan las sinalefas. *leva as* y *para o* forman una sílaba cada una." },
+        { "match": "9", "message": "Todavía no: revisa la cuenta: *O | ven | to | le | va as | ve | las | pa | ra o | sul*." }
+      ],
+      "hints": [
+        "Hay sinalefa en *leva as* y en *para o*.",
+        "La última sílaba, *sul*, es tónica: la cuenta termina ahí."
+      ],
+      "solution": "**10**: *O | ven | to | le | va as | ve | las | pa | ra o | sul*. Con acentos en la 6.ª (*ve*) y la 10.ª (*sul*), es un decassílabo heroico; en español sería un endecasílabo agudo."
+    },
+    {
+      "id": "ptes-poesia-hiperbaton",
+      "type": "choice",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "El último verso del poema escrito para el curso es *guarda de quem parte o gosto*. ¿Cuál es su orden en prosa?",
+      "options": [
+        { "id": "a", "label": "guarda o gosto de quem parte", "correct": true, "feedback": "¡Eso es! El complemento *de quem parte* se ha adelantado para rimar *gosto* con *rosto*: un hipérbaton." },
+        { "id": "b", "label": "quem parte guarda o gosto", "correct": false, "feedback": "Todavía no: el sujeto de *guarda* es *o mar*, del verso anterior, no *quem parte*." },
+        { "id": "c", "label": "o gosto guarda quem parte", "correct": false, "feedback": "Todavía no: *o gosto* es lo que el mar guarda, el complemento directo, no el sujeto." },
+        { "id": "d", "label": "guarda de quem o gosto parte", "correct": false, "feedback": "Todavía no: *parte* es el verbo de *quem* («quien parte»), no de *o gosto*." }
+      ],
+      "hints": [
+        "El sujeto de *guarda* está en el verso anterior: *o mar*.",
+        "¿Qué guarda el mar? ¿De quién?"
+      ],
+      "solution": "En prosa: **(o mar) guarda o gosto de quem parte**, «el mar guarda el sabor de quien parte». El poeta adelanta *de quem parte* para que *gosto* quede al final y rime con *rosto*: el mismo hipérbaton que Camões lleva al extremo en *Os Lusíadas*."
+    },
+    {
+      "id": "ptes-poesia-sinalefa",
+      "type": "choice",
+      "multiple": true,
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "En el verso *Não sei se é saudade ou sal* (escrito para el curso), ¿dónde hay sinalefa? Elige todas las que correspondan.",
+      "options": [
+        { "id": "a", "label": "se é", "correct": true, "feedback": "Sí: la *e* de *se* y la *é* se unen en una sola sílaba." },
+        { "id": "b", "label": "de ou", "correct": true, "feedback": "Sí: la *e* final de *saudade* y *ou* forman una sola sílaba." },
+        { "id": "c", "label": "Não sei", "correct": false, "feedback": "Todavía no: entre *Não* y *sei* hay una consonante, *s*; no hay vocales en contacto." },
+        { "id": "d", "label": "sei se", "correct": false, "feedback": "Todavía no: *sei* termina en vocal, pero *se* empieza por consonante." }
+      ],
+      "hints": [
+        "La sinalefa une la vocal final de una palabra con la vocal inicial de la siguiente.",
+        "Busca palabras que empiecen por vocal: *é*, *ou*."
+      ],
+      "solution": "Hay sinalefa en **se é** y en **de ou**: *Não | sei | se é | sau | da | de ou | sal*, siete sílabas, una *redondilha maior*. Donde hay consonante entre las palabras (*Não sei*, *sei se*), no hay nada que unir."
+    },
+    {
+      "id": "ptes-poesia-cais",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "¿Cómo se dice «muelle» (del puerto) en portugués? Es la palabra del primer verso de la «Ode Marítima».",
+      "answers": [
+        "cais",
+        "o cais"
+      ],
+      "feedback": [
+        { "match": "muelle", "message": "Todavía no: es la palabra española. Mira el primer verso: *Sozinho, no ___ deserto…*" },
+        { "match": "cai", "message": "Casi: la palabra termina en *-s*, también en singular: *o cais*, *os cais*." },
+        { "match": "porto", "message": "Casi: *porto* es el puerto entero; el muelle donde atracan los barcos es *o cais*." }
+      ],
+      "hints": [
+        "Primer verso: *Sozinho, no ___ deserto, a esta manhã de Verão*.",
+        "Es invariable: igual en singular y en plural."
+      ],
+      "solution": "**cais** (*o cais*, *os cais*): el muelle donde atracan los barcos. Es la palabra con la que Álvaro de Campos sitúa al lector al principio de la «Ode Marítima»."
+    }
+  ]
+}
