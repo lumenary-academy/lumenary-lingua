@@ -1,0 +1,218 @@
+{
+  "lesson": "numbers-and-time",
+  "exercises": [
+    {
+      "id": "which-number-is-thirty",
+      "type": "choice",
+      "prompt": "Which number is **thirty**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look at the end of the word: *-teen* or *-ty*?",
+        "Numbers that end in *-ty* are 20, 30, 40…"
+      ],
+      "solution": "**30.** *Thirty* ends in *-ty*, like *twenty* and *forty*. 13 is *thirteen*, with *-teen*. When you say them, *THIR-ty* is strong at the start, and *thir-TEEN* is strong at the end.",
+      "options": [
+        { "id": "a", "label": "13", "correct": false, "feedback": "Not yet: 13 is *thirteen*, with *-teen* at the end." },
+        { "id": "b", "label": "30", "correct": true, "feedback": "Yes! *Thirty* = 30." },
+        { "id": "c", "label": "33", "correct": false, "feedback": "Not yet: 33 is *thirty-three*." }
+      ]
+    },
+    {
+      "id": "forty-in-words",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Write the number **40** in words.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It ends in *-ty*.",
+        "Careful: it is not spelled like *four*."
+      ],
+      "solution": "**forty.** *Four* and *fourteen* have a *u*, but *forty* has no *u*. It is a spelling that many people, also native speakers, get wrong.",
+      "answers": ["forty"],
+      "feedback": [
+        { "match": "fourty", "message": "Almost: *forty* has no *u*, even though *four* does." },
+        { "match": "fourteen", "message": "Not yet: *fourteen* is 14. 40 ends in *-ty*: *forty*." },
+        { "match": "four ten", "message": "Not yet: 40 is one word, ending in *-ty*: *forty*." }
+      ]
+    },
+    {
+      "id": "seven-forty-five-clock-way",
+      "type": "choice",
+      "prompt": "The time is **7:45**. How do you say it the clock way, with *past* or *to*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "After 30 minutes, we count the minutes **to** the next hour.",
+        "15 minutes is a quarter of an hour. How many minutes are there from 7:45 to 8:00?"
+      ],
+      "solution": "**It's quarter to eight.** After 30 minutes past the hour, we count the minutes that are left **to** the next hour. From 7:45 to 8:00 there are 15 minutes, a quarter of an hour. The short way is *seven forty-five*. (American English also says *quarter of eight*.)",
+      "options": [
+        { "id": "a", "label": "It's quarter to eight.", "correct": true, "feedback": "Yes! 15 minutes to eight o'clock." },
+        { "id": "b", "label": "It's quarter past seven.", "correct": false, "feedback": "Not yet: *quarter past seven* is 7:15." },
+        { "id": "c", "label": "It's quarter to seven.", "correct": false, "feedback": "Not yet: *quarter to seven* is 6:45. Count to the **next** hour: eight." }
+      ]
+    },
+    {
+      "id": "blank-past-six",
+      "type": "text",
+      "lang": "en",
+      "prompt": "The time is **6:30**. Complete with one word: *It's ______ past six.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "30 minutes is half of an hour.",
+        "The word starts with *h*."
+      ],
+      "solution": "**half** → *It's half past six.* Thirty minutes is half an hour. The short way is *six thirty*. In friendly British English, people often say just *half six*, which also means 6:30.",
+      "answers": ["half", "It's half past six", "It is half past six"],
+      "feedback": [
+        { "match": "thirty", "message": "Almost: *six thirty* is right, but with *past* we say *half*: *half past six*." },
+        { "match": "quarter", "message": "Not yet: a quarter is 15 minutes. 30 minutes is *half*." }
+      ]
+    },
+    {
+      "id": "half-eight-means",
+      "type": "choice",
+      "prompt": "Your British friend says: *\"See you at half eight.\"* What time is it?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Half eight* is a short way to say *half past eight*.",
+        "*Past eight* means after eight o'clock."
+      ],
+      "solution": "**8:30.** In friendly British English, *half eight* is short for *half past eight*: thirty minutes after eight o'clock. In some other languages, a phrase like *half eight* means 7:30, so take care. If you aren't sure, ask: *Eight thirty?*",
+      "options": [
+        { "id": "a", "label": "8:30", "correct": true, "feedback": "Yes! *Half eight* = *half past eight* = 8:30." },
+        { "id": "b", "label": "7:30", "correct": false, "feedback": "Not yet: in English, *half eight* means half past eight, after eight o'clock: 8:30." },
+        { "id": "c", "label": "8:15", "correct": false, "feedback": "Not yet: 8:15 is *quarter past eight*. Half is 30 minutes: 8:30." }
+      ]
+    },
+    {
+      "id": "last-day-of-june",
+      "type": "text",
+      "lang": "en",
+      "prompt": "June has 30 days. Complete with an order word (*first, second…*): *The last day of June is the ______ of June.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Start from *thirty*.",
+        "Numbers that end in *-ty* change the *y* to *ie*, then add *-th*."
+      ],
+      "solution": "**thirtieth** → *the thirtieth of June* (written *30th June* or *June 30*). The *-ty* numbers change *y* to *ie* and add *-th*: *twentieth*, *thirtieth*, *fortieth*.",
+      "answers": ["thirtieth", "30th", "the thirtieth", "the 30th"],
+      "feedback": [
+        { "match": "thirty", "message": "Almost: for dates, use the order word: *thirtieth*." },
+        { "match": "thirtyth", "message": "Almost: change the *y* to *ie*: *thirtieth*." },
+        { "match": "thirteenth", "message": "Not yet: *thirteenth* is the 13th. You need the 30th: *thirtieth*." }
+      ]
+    },
+    {
+      "id": "american-date-order",
+      "type": "choice",
+      "prompt": "An email from a company in Chicago, in the United States, says: *Your class starts on 04/07/2027.* When is it?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The American order is different from the British order.",
+        "In American English, the month comes first."
+      ],
+      "solution": "**April 7, 2027.** In American English, the short form of a date is month / day / year, so 04/07 is April 7. In British English and in many other places, it is day / month / year, so 04/07 would be the fourth of July. When you write to another country, write the month as a word.",
+      "options": [
+        { "id": "a", "label": "April 7, 2027", "correct": true, "feedback": "Yes! In the US, the month comes first: 04 = April." },
+        { "id": "b", "label": "the fourth of July 2027", "correct": false, "feedback": "Not yet: that is the British order (day / month). An American company puts the month first: April 7." }
+      ]
+    },
+    {
+      "id": "correct-i-have-twenty",
+      "type": "text",
+      "lang": "en",
+      "prompt": "This sentence has a mistake. Write it correctly: *I have twenty years.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In English, your age goes with *be*, not *have*.",
+        "Start with *I'm* or *I am*."
+      ],
+      "solution": "**I'm twenty.** In English, age goes with *be*: *I'm twenty* or *I'm twenty years old*. (*I am twenty* is fine too.) Don't say *I'm twenty years* without *old*.",
+      "answers": ["I'm twenty", "I am twenty", "I'm twenty years old", "I am twenty years old", "I'm 20", "I am 20", "I'm 20 years old", "I am 20 years old"],
+      "feedback": [
+        { "match": "I'm twenty years", "message": "Almost: say *I'm twenty* or *I'm twenty years old*, with *old*." },
+        { "match": "I am twenty years", "message": "Almost: say *I am twenty* or *I am twenty years old*, with *old*." },
+        { "match": "I have twenty years old", "message": "Not yet: age goes with *be*: *I'm twenty years old*." }
+      ]
+    },
+    {
+      "id": "say-four-fifty-pounds",
+      "type": "text",
+      "lang": "en",
+      "prompt": "A coffee costs **£4.50**. How do you say the price? Write it in words.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Say the pounds first, then the pence.",
+        "The money word comes after the number: *four pounds…*"
+      ],
+      "solution": "**four pounds fifty.** When you speak, the money word comes after the number. People often say just *four fifty*, and in friendly British speech you will also hear *four pound fifty*. You don't need to say *pence* after the fifty.",
+      "answers": ["four pounds fifty", "four fifty", "four pounds and fifty pence", "four pounds fifty pence", "four pounds and fifty", "four pound fifty"],
+      "feedback": [
+        { "match": "pounds four fifty", "message": "Almost: when you speak, the number comes first: *four pounds fifty*." },
+        { "match": "four point five pounds", "message": "Not yet: we don't say prices with *point*. Say *four pounds fifty*." },
+        { "match": "four point fifty", "message": "Not yet: we don't say prices with *point*. Say *four pounds fifty*." }
+      ]
+    },
+    {
+      "id": "how-much-are-these-shoes",
+      "type": "choice",
+      "prompt": "How much ______ these shoes?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Shoes* are two things.",
+        "One thing: *is*. Two or more things: …?"
+      ],
+      "solution": "**are** → *How much are these shoes?* Use *is* for one thing (*How much is this bag?*) and *are* for two or more (*How much are these shoes?*). The answer is *They're sixty pounds.*",
+      "options": [
+        { "id": "a", "label": "is", "correct": false, "feedback": "Not yet: *is* is for one thing. *Shoes* are two, so use *are*." },
+        { "id": "b", "label": "are", "correct": true, "feedback": "Yes! *These shoes* are two things, so *are*." },
+        { "id": "c", "label": "am", "correct": false, "feedback": "Not yet: *am* goes only with *I*." }
+      ]
+    },
+    {
+      "id": "say-the-year-1999",
+      "type": "text",
+      "lang": "en",
+      "prompt": "How do people usually say the year **1999**? Write it in words.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Most years are said in two parts: 19 and 99.",
+        "Don't say *one thousand*."
+      ],
+      "solution": "**nineteen ninety-nine.** Most years before 2000 are said in two parts: *nineteen* + *ninety-nine*. Other examples: 1066 *ten sixty-six*, 1905 *nineteen oh five*.",
+      "answers": ["nineteen ninety-nine", "nineteen ninety nine"],
+      "feedback": [
+        { "match": "one thousand nine hundred ninety-nine", "message": "Almost: that is the number, but years are said in two parts: *nineteen ninety-nine*." },
+        { "match": "one thousand nine hundred and ninety-nine", "message": "Almost: that is the number, but years are said in two parts: *nineteen ninety-nine*." }
+      ]
+    },
+    {
+      "id": "double-seven-phone",
+      "type": "choice",
+      "prompt": "A woman in London says her phone number. It has **77** in it. How do people in Britain often say *77* in a phone number?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "We say a phone number one number at a time.",
+        "Two of the same number side by side…"
+      ],
+      "solution": "**double seven.** In British English, two of the same number side by side in a phone number are often *double*: *double seven*, *double oh*. American English usually says *seven seven*. We don't say *seventy-seven* in a phone number, because each number is said alone.",
+      "options": [
+        { "id": "a", "label": "double seven", "correct": true, "feedback": "Yes! *double seven*: two sevens side by side." },
+        { "id": "b", "label": "two sevens", "correct": false, "feedback": "Not yet: in a phone number, people say *double seven* (or *seven seven*), not *two sevens*." },
+        { "id": "c", "label": "seven double", "correct": false, "feedback": "Not yet: *double* comes first: *double seven*." }
+      ]
+    }
+  ]
+}
