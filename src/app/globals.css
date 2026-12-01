@@ -23,3 +23,29 @@
 [dir="rtl"] input[lang]:not([lang|="ar"]) {
   unicode-bidi: plaintext;
 }
+
+/*
+ * Arabic inside English (a course that teaches Arabic in a left-to-right language). The mirror of the
+ * rules above: an Arabic phrase (<Say lang="ar">) is a right-to-left island, so "كَيْفَ حَالُكَ؟" keeps
+ * its question mark at its end, on the left, and the read-aloud button follows the phrase; emphasised
+ * text in exercises (whose Markdown cannot carry a lang) takes the direction of its first letter, so an
+ * Arabic sentence in **bold** keeps its punctuation; and the answer box of an Arabic exercise follows
+ * what the learner types, Arabic right to left and transliteration left to right. Latin text in
+ * left-to-right pages is unaffected.
+ */
+[dir="ltr"] span[lang|="ar"] {
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+/* Arabic letters look smaller than Latin ones at the same size, which hides the vowel marks: a little larger. */
+[dir="ltr"] span[lang|="ar"]:not(div[lang|="ar"] *) {
+  font-size: 1.15em;
+  line-height: 1;
+}
+[dir="ltr"] div[lang|="ar"] {
+  font-size: 1.15em;
+}
+[dir="ltr"] :is(em, strong),
+[dir="ltr"] input[lang|="ar"] {
+  unicode-bidi: plaintext;
+}
