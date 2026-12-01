@@ -1,0 +1,460 @@
+{
+  "lesson": "home-and-two-way-prepositions",
+  "exercises": [
+    {
+      "id": "den-home-liegt-auf-dem-tisch",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with the article (one word): *Das Buch liegt auf ___ Tisch.* (*der Tisch*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ask: *wo?* or *wohin?* The book is lying there; nothing moves.",
+        "*Wo?* takes the dative. *Tisch* is masculine."
+      ],
+      "answers": [
+        "dem"
+      ],
+      "feedback": [
+        {
+          "match": "den",
+          "message": "Almost: *den* is for movement (*wohin?*). The book is already there (*wo?*), so the dative: *auf dem Tisch*."
+        },
+        {
+          "match": "der",
+          "message": "Almost: *der* is the nominative, or the feminine dative. *Tisch* is masculine, and *wo?* takes the dative: *dem*."
+        },
+        {
+          "match": "das",
+          "message": "Almost: *Tisch* is masculine, *der Tisch*. In the dative: *auf dem Tisch*."
+        }
+      ],
+      "solution": "**dem**: *Das Buch liegt auf dem Tisch.* *Liegen* says where something is (*wo?*), so *auf* takes the dative, and masculine *der* becomes *dem*."
+    },
+    {
+      "id": "den-home-lege-auf-den-tisch",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with the article (one word): *Ich lege das Buch auf ___ Tisch.* (*der Tisch*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ask: *wo?* or *wohin?* The book is moving to a new place.",
+        "*Wohin?* takes the accusative. *Tisch* is masculine."
+      ],
+      "answers": [
+        "den"
+      ],
+      "feedback": [
+        {
+          "match": "dem",
+          "message": "Almost: *dem* is for where something is. Here the book goes somewhere (*wohin?*), so the accusative: *auf den Tisch*."
+        },
+        {
+          "match": "der",
+          "message": "Almost: *Tisch* is the goal of a movement (*wohin?*), so the accusative: *den Tisch*."
+        }
+      ],
+      "solution": "**den**: *Ich lege das Buch auf den Tisch.* *Legen* puts something somewhere (*wohin?*), so *auf* takes the accusative. Afterwards, *das Buch liegt auf dem Tisch*."
+    },
+    {
+      "id": "den-home-going-into-kitchen",
+      "type": "choice",
+      "prompt": "How do you say **I'm going into the kitchen**? (*die Küche*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Going into a room is a movement towards it: *wohin?*",
+        "The feminine accusative article is the same as the nominative."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ich gehe in die Küche.",
+          "correct": true,
+          "feedback": "Yes: *wohin?* takes the accusative, and feminine *die* stays *die*."
+        },
+        {
+          "id": "b",
+          "label": "Ich gehe in der Küche.",
+          "correct": false,
+          "feedback": "Not yet: *in der Küche* means \"in the kitchen\" (*wo?*). For \"into\", the accusative: *in die Küche*."
+        },
+        {
+          "id": "c",
+          "label": "Ich gehe zu Küche.",
+          "correct": false,
+          "feedback": "Not yet: into a room is *in* + accusative, with the article: *in die Küche*."
+        },
+        {
+          "id": "d",
+          "label": "Ich gehe nach der Küche.",
+          "correct": false,
+          "feedback": "Not yet: *nach* is for towns, countries and *nach Hause*. Into a room: *in die Küche*."
+        }
+      ],
+      "solution": "**Ich gehe in die Küche.** Movement into a place takes the accusative. Once you're there: *Ich bin in der Küche* (dative)."
+    },
+    {
+      "id": "den-home-ins-kino",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with a contraction (one word): *Wir gehen heute Abend ___ Kino.* (*das Kino*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Going to the cinema is a movement: *wohin?* → accusative.",
+        "*In* + *das* contract into one word."
+      ],
+      "answers": [
+        "ins"
+      ],
+      "feedback": [
+        {
+          "match": "im",
+          "message": "Almost: *im* (in dem) is for where you are: *Wir sind im Kino*. Going there takes the accusative: *ins Kino*."
+        },
+        {
+          "match": "in das",
+          "message": "Right case, but German contracts *in das* to *ins*: *ins Kino*. The prompt asks for one word."
+        },
+        {
+          "match": "zum",
+          "message": "Not yet: *zum Kino* means to the cinema building, perhaps to meet outside. Going to see a film is *ins Kino*."
+        }
+      ],
+      "solution": "**ins**: *Wir gehen heute Abend ins Kino.* Going somewhere is *wohin?*, so the accusative *das*, and *in das* becomes *ins*. At the cinema you are *im Kino* (*in dem*)."
+    },
+    {
+      "id": "den-home-stelle-die-flasche",
+      "type": "choice",
+      "prompt": "You put a bottle of water on the table, standing up. Which sentence fits?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Upright things *stehen*; to put them somewhere upright is *stellen*.",
+        "Putting is a movement: *wohin?* → accusative."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ich stelle die Flasche auf den Tisch.",
+          "correct": true,
+          "feedback": "Yes: *stellen* for upright, and *auf den Tisch* for where it goes."
+        },
+        {
+          "id": "b",
+          "label": "Ich lege die Flasche auf den Tisch.",
+          "correct": false,
+          "feedback": "Not yet: *legen* means laying it flat, on its side. A standing bottle: *stellen*."
+        },
+        {
+          "id": "c",
+          "label": "Ich stelle die Flasche auf dem Tisch.",
+          "correct": false,
+          "feedback": "Not yet: *stellen* is a movement (*wohin?*), so the accusative: *auf den Tisch*."
+        },
+        {
+          "id": "d",
+          "label": "Ich stehe die Flasche auf den Tisch.",
+          "correct": false,
+          "feedback": "Not yet: *stehen* is to be standing, with no object. To put something upright: *stellen*."
+        }
+      ],
+      "solution": "**Ich stelle die Flasche auf den Tisch.** *Stellen* (put upright) takes an object and the accusative; afterwards *die Flasche steht auf dem Tisch* (dative). *Legen / liegen* are for things lying flat."
+    },
+    {
+      "id": "den-home-hang-picture-on-wall",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **I'm hanging the picture on the wall.** (*das Bild*, *die Wand*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A wall is a vertical surface: *an* or *auf*?",
+        "Hanging the picture up is a movement: *wohin?* → accusative."
+      ],
+      "answers": [
+        "Ich hänge das Bild an die Wand"
+      ],
+      "feedback": [
+        {
+          "match": "Ich hänge das Bild an der Wand",
+          "message": "Almost: you are putting it there (*wohin?*), so the accusative: *an die Wand*. Afterwards, *das Bild hängt an der Wand*."
+        },
+        {
+          "match": "Ich hänge das Bild auf die Wand",
+          "message": "Almost: for a vertical surface German uses *an*: *an die Wand*."
+        },
+        {
+          "match": "Ich hänge das Bild an den Wand",
+          "message": "Almost: *Wand* is feminine: *die Wand*, also in the accusative."
+        },
+        {
+          "match": "Ich hänge das Bild an dem Wand",
+          "message": "Almost: *Wand* is feminine, and the movement takes the accusative: *an die Wand*."
+        }
+      ],
+      "solution": "**Ich hänge das Bild an die Wand.** *An* is for vertical surfaces, and hanging something up is a movement (*wohin?*), so the accusative *die Wand*. Then: *Das Bild hängt an der Wand.*"
+    },
+    {
+      "id": "den-home-wo-ist-die-katze",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "*Wo ist die Katze?* Which answers are correct? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Wo?* asks for a place, so the answer takes the dative.",
+        "Dative: *dem* (masc., neut.), *der* (fem.)."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Unter dem Bett.",
+          "correct": true,
+          "feedback": "Yes: *das Bett*, dative *dem Bett*."
+        },
+        {
+          "id": "b",
+          "label": "Auf dem Sofa.",
+          "correct": true,
+          "feedback": "Yes: *das Sofa*, dative *dem Sofa*."
+        },
+        {
+          "id": "c",
+          "label": "Unter das Bett.",
+          "correct": false,
+          "feedback": "Not this one: *unter das Bett* answers *wohin?* (where to). For *wo?*, the dative: *unter dem Bett*."
+        },
+        {
+          "id": "d",
+          "label": "Hinter der Tür.",
+          "correct": true,
+          "feedback": "Yes: *die Tür*, dative *der Tür*."
+        },
+        {
+          "id": "e",
+          "label": "Auf den Schrank.",
+          "correct": false,
+          "feedback": "Not this one: *auf den Schrank* is where it jumps to (*wohin?*). Where it is: *auf dem Schrank*."
+        }
+      ],
+      "solution": "**Unter dem Bett, auf dem Sofa, hinter der Tür.** *Wo?* takes the dative. *Unter das Bett* and *auf den Schrank* answer *wohin?*: *Die Katze springt auf den Schrank.*"
+    },
+    {
+      "id": "den-home-put-keys-on-table",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German, in the Perfekt: **I put the keys on the table.** (*die Schlüssel*, plural, lying flat; *der Tisch*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Keys lie flat, so the \"put\" verb is *legen*. Is it weak or strong?",
+        "Putting is *wohin?*: accusative. The participle goes last."
+      ],
+      "answers": [
+        "Ich habe die Schlüssel auf den Tisch gelegt"
+      ],
+      "feedback": [
+        {
+          "match": "Ich habe die Schlüssel auf dem Tisch gelegt",
+          "message": "Almost: *legen* is a movement to a place (*wohin?*), so the accusative: *auf den Tisch*."
+        },
+        {
+          "match": "Ich habe die Schlüssel auf den Tisch gelegen",
+          "message": "Almost: *gelegen* belongs to *liegen* (to lie). *Legen* (to lay) is weak: *gelegt*."
+        },
+        {
+          "match": "Ich habe die Schlüssel auf den Tisch gestellt",
+          "message": "Almost: *stellen* is for things that stand. Keys lie flat: *gelegt*."
+        },
+        {
+          "match": "Ich bin die Schlüssel auf den Tisch gelegt",
+          "message": "Almost: *legen* has an object, so it takes *haben*: *Ich habe … gelegt*."
+        },
+        {
+          "match": "Ich habe die Schlüssel gelegt auf den Tisch",
+          "message": "Almost: the participle closes the sentence: *… auf den Tisch gelegt*."
+        }
+      ],
+      "solution": "**Ich habe die Schlüssel auf den Tisch gelegt.** *Legen* is weak (*gelegt*), takes an object and *haben*, and sends *auf* into the accusative. Afterwards: *Die Schlüssel liegen auf dem Tisch.*"
+    },
+    {
+      "id": "den-home-erster-stock",
+      "type": "choice",
+      "prompt": "An advert says: *Wohnung im ersten Stock, kein Lift.* Where is the flat?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The ground floor has its own name: *das Erdgeschoss*.",
+        "German counts floors as British English does."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "One floor above the ground floor (the second floor in American English)",
+          "correct": true,
+          "feedback": "Yes: the ground floor is *das Erdgeschoss*, and *der erste Stock* is the floor above it. One flight of stairs, and no lift."
+        },
+        {
+          "id": "b",
+          "label": "On the ground floor",
+          "correct": false,
+          "feedback": "Not yet: the ground floor is *das Erdgeschoss* (Austria: *Erdgeschoß*). *Der erste Stock* is one floor up."
+        },
+        {
+          "id": "c",
+          "label": "In the basement",
+          "correct": false,
+          "feedback": "Not yet: the basement is *der Keller* or *das Untergeschoss*."
+        },
+        {
+          "id": "d",
+          "label": "In the attic",
+          "correct": false,
+          "feedback": "Not yet: the attic is *der Dachboden* (Switzerland: *der Estrich*), or *das Dachgeschoss* for a flat up there."
+        }
+      ],
+      "solution": "**One floor above the ground floor.** *Das Erdgeschoss* is the ground floor; *der erste Stock* (or *die erste Etage*) is the next one up, as in British English. In old Viennese buildings, a *Hochparterre* and a *Mezzanin* may come in between."
+    },
+    {
+      "id": "den-home-kaution-meaning",
+      "type": "choice",
+      "prompt": "The landlord says: *Die Kaution beträgt zwei Monatsmieten.* (*beträgt* = amounts to) What is the **Kaution**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It's a false friend.",
+        "You usually get it back when you move out, if the flat is in good order."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "The deposit",
+          "correct": true,
+          "feedback": "Yes: *die Kaution* is the deposit, here two months' rent."
+        },
+        {
+          "id": "b",
+          "label": "A warning",
+          "correct": false,
+          "feedback": "Not yet: a warning is *eine Warnung*. *Die Kaution* is the deposit."
+        },
+        {
+          "id": "c",
+          "label": "The service charges",
+          "correct": false,
+          "feedback": "Not yet: those are *die Nebenkosten* (Austria: *die Betriebskosten*)."
+        },
+        {
+          "id": "d",
+          "label": "The monthly rent",
+          "correct": false,
+          "feedback": "Not yet: the rent is *die Miete*. *Die Kaution* is paid once, as a deposit."
+        }
+      ],
+      "solution": "**The deposit.** *Die Kaution* is paid at the start and returned when you leave; in Germany it may be at most three months' basic rent. The rent is *die Miete*, the service charges *die Nebenkosten*."
+    },
+    {
+      "id": "den-home-sessel-in-graz",
+      "type": "choice",
+      "prompt": "In Graz, your flatmate says: *Setz dich, hier ist ein Sessel.* What is she offering you?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This word means different things in Austria and Germany.",
+        "In Austria it is an everyday piece of furniture for one person."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "A chair (in Germany: a Stuhl)",
+          "correct": true,
+          "feedback": "Yes. In Austria *der Sessel* is also an ordinary chair; in Germany it is an armchair."
+        },
+        {
+          "id": "b",
+          "label": "A cupboard",
+          "correct": false,
+          "feedback": "Not yet: a cupboard is *der Schrank*, in Austria *der Kasten*."
+        },
+        {
+          "id": "c",
+          "label": "A cushion",
+          "correct": false,
+          "feedback": "Not yet: a cushion is *das Kissen*. *Setz dich* tells you it's something to sit on: a chair."
+        },
+        {
+          "id": "d",
+          "label": "The stairs",
+          "correct": false,
+          "feedback": "Not yet: the stairs in Austria are *die Stiege*. *Der Sessel* is a chair."
+        }
+      ],
+      "solution": "**A chair.** In Austria *der Sessel* means a chair as well as an armchair; in Germany a chair is *der Stuhl* and *der Sessel* is an armchair. Both are standard in their countries."
+    },
+    {
+      "id": "den-home-zwischen-dem-fenster",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with the article (one word): *Das Regal steht zwischen ___ Fenster und der Tür.* (*das Fenster*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Steht*: is something moving, or is it simply there?",
+        "*Wo?* → dative. *Fenster* is neuter; *der Tür* shows you the feminine dative."
+      ],
+      "answers": [
+        "dem"
+      ],
+      "feedback": [
+        {
+          "match": "das",
+          "message": "Almost: the shelves are already standing there (*wo?*), so the dative: *zwischen dem Fenster*."
+        },
+        {
+          "match": "den",
+          "message": "Almost: *den* is the masculine accusative or the dative plural. *Fenster* is neuter singular: *dem Fenster*."
+        },
+        {
+          "match": "der",
+          "message": "Almost: *der* fits *Tür*, which is feminine. *Fenster* is neuter: *dem*."
+        }
+      ],
+      "solution": "**dem**: *Das Regal steht zwischen dem Fenster und der Tür.* *Stehen* says where something is, so *zwischen* takes the dative: *dem Fenster* (neuter), *der Tür* (feminine)."
+    },
+    {
+      "id": "den-home-kueche-kuchen-sound",
+      "type": "choice",
+      "prompt": "Your flatmate shouts: *Komm in die Küche!* Which word did you hear, and how do you know?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "One word has *ü* and a soft *ch*; the other has a long *u* and a *ch* from the back of the throat.",
+        "The article helps too: *die* or *der*?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Küche (kitchen): short ü and the soft ich-sound",
+          "correct": true,
+          "feedback": "Yes: *ü* with rounded lips, then the soft *ch*. And *in die* fits the feminine *die Küche*."
+        },
+        {
+          "id": "b",
+          "label": "Kuchen (cake): long u and the ach-sound",
+          "correct": false,
+          "feedback": "Not yet: *der Kuchen* has a long *u* and the ach-sound, and nobody goes *into* a cake. *Die Küche* is the kitchen."
+        },
+        {
+          "id": "c",
+          "label": "Kirche (church): i, r and the soft ich-sound",
+          "correct": false,
+          "feedback": "Not yet: *die Kirche* has an *i* and an *r*. The kitchen is *die Küche*, with *ü*."
+        }
+      ],
+      "solution": "**Küche.** *Die Küche* (kitchen) has a short *ü* and the soft ich-sound; *der Kuchen* (cake) a long *u* and the ach-sound. The *ch* always follows the vowel before it."
+    }
+  ]
+}

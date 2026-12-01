@@ -1,0 +1,496 @@
+{
+  "lesson": "journeys-and-the-past-with-sein",
+  "exercises": [
+    {
+      "id": "den-jr-ich-bin-nach-wien-gefahren",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with the right form of **haben** or **sein** (one word): *Ich ___ nach Wien gefahren.* (I went to Vienna.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Is there a direct object? Is someone moving from A to B?",
+        "Verbs of going somewhere take *sein*."
+      ],
+      "answers": [
+        "bin"
+      ],
+      "feedback": [
+        {
+          "match": "habe",
+          "message": "Not yet: going somewhere, with no object, takes *sein*: *Ich bin nach Wien gefahren.*"
+        },
+        {
+          "match": "war",
+          "message": "Almost: *war* is the one-word past of *sein*. The Perfekt needs the present: *ich bin … gefahren*."
+        },
+        {
+          "match": "ist",
+          "message": "Almost: *ist* goes with *er, sie, es*. For *ich*: *bin*."
+        }
+      ],
+      "solution": "**bin**: *Ich bin nach Wien gefahren.* *Fahren* with no object means moving from A to B, so the Perfekt takes *sein*."
+    },
+    {
+      "id": "den-jr-mira-angekommen",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with the participle of **ankommen** (one word): *Mira ist um halb eins in Zürich ___.* (Mira arrived in Zurich at half past twelve.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Ankommen* is separable: where does *ge-* go?",
+        "*Kommen* is strong, so the participle ends in *-en*."
+      ],
+      "answers": [
+        "angekommen"
+      ],
+      "feedback": [
+        {
+          "match": "geankommen",
+          "message": "Almost: with a separable verb, *ge-* goes between the prefix and the verb: *an-ge-kommen*."
+        },
+        {
+          "match": "angekommt",
+          "message": "Almost: *kommen* is strong, so the ending is *-en*: *angekommen*."
+        },
+        {
+          "match": "ankommen",
+          "message": "Almost: the participle needs *ge-* in the middle: *angekommen*."
+        },
+        {
+          "match": "an gekommen",
+          "message": "Almost: the participle is written as one word: *angekommen*."
+        }
+      ],
+      "solution": "**angekommen**: *Mira ist um halb eins in Zürich angekommen.* Arriving is movement to a place, so *ankommen* takes *sein*; as a separable strong verb, its participle is *an-ge-kommen*."
+    },
+    {
+      "id": "den-jr-which-verbs-take-sein",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these verbs take **sein** in the Perfekt? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look for movement from A to B, or a change of state, with no object.",
+        "*Sein*, *bleiben* and *passieren* join the list too."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "fliegen (to fly)",
+          "correct": true,
+          "feedback": "Yes: from A to B. *Lukas ist nach Kanada geflogen.*"
+        },
+        {
+          "id": "b",
+          "label": "einschlafen (to fall asleep)",
+          "correct": true,
+          "feedback": "Yes: a change of state. *Ich bin sofort eingeschlafen.*"
+        },
+        {
+          "id": "c",
+          "label": "schlafen (to sleep)",
+          "correct": false,
+          "feedback": "Not this one: sleeping is a state with no change, so *haben*: *Ich habe gut geschlafen.*"
+        },
+        {
+          "id": "d",
+          "label": "bleiben (to stay)",
+          "correct": true,
+          "feedback": "Yes: *bleiben* is one of the three that join the list. *Wir sind zu Hause geblieben.*"
+        },
+        {
+          "id": "e",
+          "label": "arbeiten (to work)",
+          "correct": false,
+          "feedback": "Not this one: no movement, no change of state: *Ich habe gearbeitet.*"
+        },
+        {
+          "id": "f",
+          "label": "werden (to become)",
+          "correct": true,
+          "feedback": "Yes: the very model of a change of state. *Sie ist Ärztin geworden.*"
+        }
+      ],
+      "solution": "**fliegen, einschlafen, bleiben, werden.** *Sein* goes with movement from A to B (*fliegen*), a change of state (*einschlafen*, *werden*) and the three extras (*sein, bleiben, passieren*). *Schlafen* and *arbeiten* take *haben*."
+    },
+    {
+      "id": "den-jr-fahren-haben-or-sein",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these sentences are correct? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Fahren* takes *sein* when you go somewhere.",
+        "When *fahren* has a direct object (a car, a person), it takes *haben*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ich bin mit dem Bus gefahren.",
+          "correct": true,
+          "feedback": "Yes: you went somewhere, by bus. No object, so *sein*."
+        },
+        {
+          "id": "b",
+          "label": "Mein Vater hat uns zum Bahnhof gefahren.",
+          "correct": true,
+          "feedback": "Yes: *uns* is a direct object, so *haben*. He drove us to the station."
+        },
+        {
+          "id": "c",
+          "label": "Ich habe mit dem Bus gefahren.",
+          "correct": false,
+          "feedback": "Not this one: *mit dem Bus* is not an object, it says how you went. So *sein*: *Ich bin mit dem Bus gefahren.*"
+        },
+        {
+          "id": "d",
+          "label": "Mein Vater ist uns zum Bahnhof gefahren.",
+          "correct": false,
+          "feedback": "Not this one: with a direct object (*uns*), *fahren* takes *haben*: *Mein Vater hat uns zum Bahnhof gefahren.*"
+        }
+      ],
+      "solution": "**a and b.** *Fahren* without an object (going somewhere) takes *sein*; *fahren* with a direct object (driving someone or something) takes *haben*."
+    },
+    {
+      "id": "den-jr-bin-gesessen-viennese",
+      "type": "choice",
+      "prompt": "Your Viennese friend writes: *Ich bin drei Stunden im Zug gesessen.* What do you think?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Sitzen, stehen, liegen* are the regional verbs.",
+        "Think of where the friend is from."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "It is standard German in Austria, Switzerland and southern Germany; the north says habe gesessen.",
+          "correct": true,
+          "feedback": "Yes. Both are standard, each in its own region, in speech and in writing."
+        },
+        {
+          "id": "b",
+          "label": "It is a mistake: sitzen always takes haben.",
+          "correct": false,
+          "feedback": "Not yet: dictionaries list *ist gesessen* as standard in Austria, Switzerland and the south of Germany."
+        },
+        {
+          "id": "c",
+          "label": "It is dialect, fine in speech but not in writing.",
+          "correct": false,
+          "feedback": "Not yet: it is standard German there, in writing too. Austrian newspapers write *ist gesessen*."
+        },
+        {
+          "id": "d",
+          "label": "It means she sat down three times.",
+          "correct": false,
+          "feedback": "Not yet: it means she sat on the train for three hours, with the southern auxiliary."
+        }
+      ],
+      "solution": "**Standard in the south, Austria and Switzerland.** With *sitzen, stehen, liegen*, the south uses *sein* (*ich bin gesessen*) and the north *haben* (*ich habe gesessen*). Neither is more correct; use what you hear around you."
+    },
+    {
+      "id": "den-jr-war-in-salzburg",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **I was in Salzburg last week.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "For *sein*, people usually say the one-word past: *ich war*.",
+        "\"Last week\" is *letzte Woche*; time usually comes before place."
+      ],
+      "answers": [
+        "Ich war letzte Woche in Salzburg",
+        "Letzte Woche war ich in Salzburg",
+        "Ich bin letzte Woche in Salzburg gewesen",
+        "Letzte Woche bin ich in Salzburg gewesen"
+      ],
+      "feedback": [
+        {
+          "match": "Ich habe letzte Woche in Salzburg gewesen",
+          "message": "Almost: *sein* takes *sein* in the Perfekt: *ich bin … gewesen*. Simpler still: *Ich war letzte Woche in Salzburg.*"
+        },
+        {
+          "match": "Letzte Woche ich war in Salzburg",
+          "message": "Almost: after *letzte Woche*, the verb comes second: *Letzte Woche war ich in Salzburg.*"
+        },
+        {
+          "match": "Ich war in Salzburg letzte Woche",
+          "message": "You'll hear that in speech, but German usually puts time before place: *Ich war letzte Woche in Salzburg.*"
+        },
+        {
+          "match": "Ich war letzten Woche in Salzburg",
+          "message": "Almost: *die Woche* is feminine: *letzte Woche*."
+        }
+      ],
+      "solution": "**Ich war letzte Woche in Salzburg.** For *sein*, the one-word past *war* is the usual choice in speech and writing; *Ich bin letzte Woche in Salzburg gewesen* is also correct, and common in the south."
+    },
+    {
+      "id": "den-jr-hatte-keine-zeit",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **I had no time.** (*die Zeit*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The one-word past of *haben* for *ich* is *hatte*.",
+        "\"No\" before a noun is a form of *kein*; *Zeit* is feminine."
+      ],
+      "answers": [
+        "Ich hatte keine Zeit",
+        "Ich habe keine Zeit gehabt"
+      ],
+      "feedback": [
+        {
+          "match": "Ich hatte nicht Zeit",
+          "message": "Almost: before a noun without an article, use *kein*: *Ich hatte keine Zeit.*"
+        },
+        {
+          "match": "Ich hatte keinen Zeit",
+          "message": "Almost: *die Zeit* is feminine, so *keine*: *Ich hatte keine Zeit.*"
+        },
+        {
+          "match": "Ich hattet keine Zeit",
+          "message": "Almost: *hattet* goes with *ihr*. For *ich*, there's no ending after *hatte*."
+        },
+        {
+          "match": "Ich hatte kein Zeit",
+          "message": "Almost: *Zeit* is feminine, so *keine*, with *-e*."
+        }
+      ],
+      "solution": "**Ich hatte keine Zeit.** *Hatte* is the usual past of *haben*; *Ich habe keine Zeit gehabt* is also correct, and more often heard in the south. *Kein* negates a noun: *keine Zeit*."
+    },
+    {
+      "id": "den-jr-mussten-umsteigen",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **We had to change trains in Munich.** (to change = *umsteigen*; Munich = *München*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Use the one-word past of *müssen* for *wir*. Does it keep its umlaut?",
+        "The modal is second; the infinitive *umsteigen* goes, in one piece, to the end."
+      ],
+      "answers": [
+        "Wir mussten in München umsteigen",
+        "In München mussten wir umsteigen",
+        "Wir haben in München umsteigen müssen"
+      ],
+      "feedback": [
+        {
+          "match": "Wir müssten in München umsteigen",
+          "message": "Almost: with the umlaut, *müssten* means \"we would have to\". The past has no umlaut: *mussten*."
+        },
+        {
+          "match": "Wir mussten umsteigen in München",
+          "message": "Almost: the infinitive closes the clause: *Wir mussten in München umsteigen.*"
+        },
+        {
+          "match": "Wir mussten in München umgestiegen",
+          "message": "Almost: after a modal, the other verb is an infinitive: *umsteigen*."
+        },
+        {
+          "match": "Wir mussten in München um steigen",
+          "message": "Almost: as an infinitive, the separable verb is one word: *umsteigen*."
+        },
+        {
+          "match": "Wir sind in München umgestiegen",
+          "message": "Correct German: \"we changed in Munich\". The prompt says *had to*, so add the modal: *Wir mussten in München umsteigen.*"
+        }
+      ],
+      "solution": "**Wir mussten in München umsteigen.** The modals use their one-word past (*musste, mussten*), without the umlaut, and the infinitive still goes last. *Wir haben in München umsteigen müssen* is also correct, a form you will meet properly later."
+    },
+    {
+      "id": "den-jr-in-die-schweiz",
+      "type": "choice",
+      "prompt": "How do you say **Next summer we're going to Switzerland**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Switzerland has an article: *die Schweiz*.",
+        "Countries with an article take *in* + the article, not *nach*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Nächsten Sommer fahren wir in die Schweiz.",
+          "correct": true,
+          "feedback": "Yes: *die Schweiz* has an article, so *in die Schweiz*."
+        },
+        {
+          "id": "b",
+          "label": "Nächsten Sommer fahren wir nach Schweiz.",
+          "correct": false,
+          "feedback": "Not yet: *nach* is for places without an article (*nach Österreich*). Switzerland is *die Schweiz*: *in die Schweiz*."
+        },
+        {
+          "id": "c",
+          "label": "Nächsten Sommer fahren wir nach der Schweiz.",
+          "correct": false,
+          "feedback": "Not yet: with the article, use *in*: *in die Schweiz*."
+        },
+        {
+          "id": "d",
+          "label": "Nächsten Sommer fahren wir in Schweiz.",
+          "correct": false,
+          "feedback": "Not yet: the article can't be dropped: *in die Schweiz*."
+        }
+      ],
+      "solution": "**Nächsten Sommer fahren wir in die Schweiz.** *Nach* goes with towns and countries without an article (*nach Bern, nach Österreich*); countries with an article take *in die* (*in die Schweiz, in die Türkei, in die USA*)."
+    },
+    {
+      "id": "den-jr-nach-hause",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with the German for **home** (where you're going): *Ich bin müde. Ich gehe jetzt ___.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "German has one phrase for going home and another for being at home.",
+        "It starts with the word you use before towns: *nach*."
+      ],
+      "answers": [
+        "nach Hause",
+        "nachhause",
+        "nach Haus"
+      ],
+      "feedback": [
+        {
+          "match": "zu Hause",
+          "message": "Almost: *zu Hause* is being at home. Going home is *nach Hause*."
+        },
+        {
+          "match": "zuhause",
+          "message": "Almost: *zuhause* is being at home. Going home is *nach Hause*."
+        },
+        {
+          "match": "nach das Haus",
+          "message": "Not yet: \"home\" is the fixed phrase *nach Hause*, with no article."
+        }
+      ],
+      "solution": "**nach Hause**: *Ich gehe jetzt nach Hause.* Going home is *nach Hause*, being at home is *zu Hause* (*Ich bin zu Hause*). Austria and Switzerland also write *nachhause* and *zuhause*. The *-e* of *Hause* is an old dative ending."
+    },
+    {
+      "id": "den-jr-got-up-at-six",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German, in the Perfekt: **I got up at six.** (to get up = *aufstehen*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Getting up is a change of state: *haben* or *sein*?",
+        "*Aufstehen* is separable, and *stehen* is strong: *gestanden*."
+      ],
+      "answers": [
+        "Ich bin um sechs aufgestanden",
+        "Ich bin um sechs Uhr aufgestanden",
+        "Um sechs bin ich aufgestanden",
+        "Um sechs Uhr bin ich aufgestanden"
+      ],
+      "feedback": [
+        {
+          "match": "Ich habe um sechs aufgestanden",
+          "message": "Almost: getting up is a change of state, so *sein*: *Ich bin um sechs aufgestanden.*"
+        },
+        {
+          "match": "Ich bin um sechs aufgestehen",
+          "message": "Almost: *stehen* has an irregular participle: *gestanden*. So *aufgestanden*."
+        },
+        {
+          "match": "Ich bin um sechs geaufstanden",
+          "message": "Almost: with a separable verb, *ge-* goes in the middle: *auf-ge-standen*."
+        },
+        {
+          "match": "Ich bin um sechs aufgestandet",
+          "message": "Almost: *stehen* is strong: *gestanden*, so *aufgestanden*."
+        },
+        {
+          "match": "Ich stand um sechs auf",
+          "message": "Correct German, in the one-word past you'll meet in *Telling a story*. Here, use the Perfekt: *Ich bin um sechs aufgestanden.*"
+        }
+      ],
+      "solution": "**Ich bin um sechs aufgestanden.** Getting up is a change of state, so *sein*; *aufstehen* is separable, and *stehen* has the irregular participle *gestanden*: *auf-ge-standen*."
+    },
+    {
+      "id": "den-jr-mit-dem-velo",
+      "type": "choice",
+      "prompt": "In Bern, your colleague says: *Ich bin heute mit dem Velo gekommen.* How did she get to work?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Velo* is a Swiss word, from French.",
+        "In Germany and Austria she would say *mit dem Rad* or *mit dem Fahrrad*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "By bike",
+          "correct": true,
+          "feedback": "Yes: *das Velo* is the Swiss word for *das Fahrrad*."
+        },
+        {
+          "id": "b",
+          "label": "By tram",
+          "correct": false,
+          "feedback": "Not yet: the tram in Switzerland is *das Tram*. *Das Velo* is a bicycle."
+        },
+        {
+          "id": "c",
+          "label": "By car",
+          "correct": false,
+          "feedback": "Not yet: a car is *das Auto* everywhere. *Das Velo* is a bicycle."
+        },
+        {
+          "id": "d",
+          "label": "On foot",
+          "correct": false,
+          "feedback": "Not yet: on foot is *zu Fuß*. *Mit dem Velo* means by bike."
+        }
+      ],
+      "solution": "**By bike.** Swiss Standard German says *das Velo* (from French *vélo*), where Germany and Austria say *das Fahrrad* or *das Rad*. All are standard, each in its country."
+    },
+    {
+      "id": "den-jr-heine-dem-koenige",
+      "type": "choice",
+      "prompt": "Heine writes that Göttingen *gehört dem Könige von Hannover*. What is the final **-e** of *Könige*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Look at the article: *dem* is singular.",
+        "The same old ending survives in *nach Hause* and *zu Hause*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "An old dative ending; today it is dem König.",
+          "correct": true,
+          "feedback": "Yes. Older German often added *-e* in the dative singular; it lives on in *nach Hause* and *zu Hause*."
+        },
+        {
+          "id": "b",
+          "label": "A plural ending: several kings.",
+          "correct": false,
+          "feedback": "Not yet: *die Könige* is indeed the plural, but *dem* is singular. The dative plural would be *den Königen*."
+        },
+        {
+          "id": "c",
+          "label": "A misprint in the first edition.",
+          "correct": false,
+          "feedback": "Not yet: it was a regular form in Heine's day."
+        },
+        {
+          "id": "d",
+          "label": "A feminine ending: the queen.",
+          "correct": false,
+          "feedback": "Not yet: a queen is *die Königin*. *Dem* shows a masculine (or neuter) noun."
+        }
+      ],
+      "solution": "**An old dative ending.** In older German, many masculine and neuter nouns took *-e* in the dative singular: *dem Könige*, today *dem König*. The ending survives in fixed phrases such as *nach Hause*, *zu Hause* and *im Jahre*."
+    }
+  ]
+}
