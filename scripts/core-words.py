@@ -52,7 +52,7 @@ C2_MAX = 20000
 GLOSS_SHIP = 0.95  # a band of a course taught in another language ships when this share of its words is glossed
 ABBREV_MAX_RANK = 2000  # abbreviations are kept only when this common
 PPB = 1_000_000_000  # frequencies are stored as parts per billion of running words
-PARSE_VERSION = 8  # bump when parse_learned or parse_edition change what they keep (the parsed cache is keyed by it)
+PARSE_VERSION = 9  # bump when parse_learned or parse_edition change what they keep (the parsed cache is keyed by it)
 
 KAIKKI = "https://kaikki.org"
 SOURCES = {
@@ -382,7 +382,7 @@ def parse_learned(lang: str, key, voc: dict[str, float], tr_codes: set[str]):
                 if x and " " not in x and key(x) in voc:
                     names.add(key(x))  # the name and its inflected forms (Киеве, Италии)
             continue
-        if pos in ("abbrev", "letter", "symbol") or (e.get("senses") and all(set(x.get("tags") or []) & {"abbreviation", "acronym", "initialism"} and not apocopic(x, word) for x in e["senses"])):
+        if pos in ("abbrev", "letter", "symbol") or (e.get("senses") and all(set(x.get("tags") or []) & {"abbreviation", "acronym", "initialism"} and not apocopic(x, word) and "contraction" not in (x.get("tags") or []) for x in e["senses"])):
             for x in (k, k.rstrip(".")):
                 if x in voc:
                     marginal.add(x)  # abbreviations and letters: Nation's supplementary lists, counted as known
@@ -670,7 +670,7 @@ def rank_language(lang: str):
     uncovered: list[tuple[float, str]] = []
     for tok, f in voc.items():
         h, o = candidates(tok)
-        if not h and not o:
+        if not h and not o and tok not in names and tok not in marginal:
             h, o = fallback(tok)
         if not h and not o and lang in ("zh", "ja") and (parts := segment(tok)):
             for part in parts:  # its frequency shared among its words
@@ -784,8 +784,8 @@ def english_gloss(L, lang, back: list[str] | None = None):
     for r in recs:
         for g, tags in r["s"]:
             t = set(tags)
-            if t & EXCLUDE_TAGS or LETTER_NAME.search(g):
-                continue
+            if t & EXCLUDE_TAGS or LETTER_NAME.search(g) or not re.search("[A-Za-z]", shorten(clean_gloss(g, lang))):
+                continue  # (a gloss with no English in it is a pointer to other spellings: 幹／干)
             if pool and r["pos"] != pool[0][2]["pos"]:
                 continue
             if lang == "zh" and t & TOPOLECTS and "Mandarin" not in t:
@@ -890,7 +890,7 @@ def build(selected: list[str]):
                 marginal -= item[0]
                 continue
             kept.append(item)
-            if len(kept) >= C2_MAX:
+            if len(kept) >= C2_MAX + 500:  # a margin for words that turn out to be shown alike (cut to C2_MAX below)
                 break
         R["credited"] += marginal
         excl_hashes = sorted({word_hash(d) for d, L in lem.items() if excluded(L, lang) and mass.get(d, 0) >= (-kept[-1][0] if kept else 0)})
@@ -959,7 +959,10 @@ def write_course(course, info, lang, R, kept, excl_hashes, zh_t2s):
         if w in seen:
             continue
         seen.add(w)
-        entry = {"rank": rank, "w": w, "m": glosses.get(d), "p": rec["pos"], "n": max(1, round(-negm * PPB))}
+        o = R["overrides"].get(d, {})
+        if "w" in o:
+            w = o["w"]
+        entry = {"rank": rank, "w": w, "m": glosses.get(d), "p": o.get("p", rec["pos"]), "n": max(1, round(-negm * PPB))}
         if lang == "ja" and rec.get("r"):
             entry["r"] = rec["r"]
         if lang == "zh" and rec.get("py"):
@@ -985,7 +988,8 @@ def write_course(course, info, lang, R, kept, excl_hashes, zh_t2s):
     for e in words:
         cum += e["n"]
         cover_at.append(cum / total_ppb)
-    c2_end = next((i + 1 for i, c in enumerate(cover_at) if i + 1 >= C2_MIN and c >= C2_TARGET), None)
+    c2_end = next((i + 1 for i, c in enumerate(cover_at) if C2_MIN <= i + 1 <= C2_MAX and c >= C2_TARGET), None)
+    ranked = len(words)  # every lemma the language's frequency list and Wiktionary give, up to the cap and its margin
     reached = c2_end is not None
     exhausted = len(words) < C2_MIN  # the frequency list runs out first (Hindi: wordfreq has only a small list)
     if c2_end is None:
@@ -1020,7 +1024,7 @@ def write_course(course, info, lang, R, kept, excl_hashes, zh_t2s):
         "total": total_ppb,
         "credited": credited_ppb,
         "names": round(R["names"] * PPB),
-        "c2": {"target": C2_TARGET, "words": c2_end, "reached": reached, "exhausted": exhausted, "coverage": round(cover_at[c2_end - 1], 4)},
+        "c2": {"target": C2_TARGET, "words": c2_end, "reached": reached, "exhausted": exhausted, "ranked": min(ranked, C2_MAX), "coverage": round(cover_at[c2_end - 1], 4)},
         "levels": out_levels,
         "excluded": excl_hashes,
     }

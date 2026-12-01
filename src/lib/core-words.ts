@@ -44,7 +44,7 @@ export interface CoreIndex {
   teach: string;
   total: number;
   credited: number;
-  c2: { target: number; words: number; reached: boolean; exhausted?: boolean; coverage: number };
+  c2: { target: number; words: number; reached: boolean; exhausted?: boolean; ranked?: number; coverage: number };
   levels: CoreLevel[];
   excluded: string[];
 }

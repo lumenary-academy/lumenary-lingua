@@ -47,7 +47,8 @@ describe("every course", () => {
           expect(c2.words).toBeGreaterThanOrEqual(10000);
           expect(c2.words).toBeLessThanOrEqual(20000);
           if (c2.reached) expect(c2.coverage).toBeGreaterThanOrEqual(0.98);
-          else expect(c2.words).toBe(20000);
+          // not reached: the list runs to the cap, or to the last lemma the sources give (Arabic)
+          else expect(c2.words).toBe(Math.min(20000, c2.ranked ?? 20000));
         }
         let from = 1;
         for (const [[lid, to], level] of BANDS.map((b, i) => [b, index.levels[i]!] as const)) {

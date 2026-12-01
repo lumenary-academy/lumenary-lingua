@@ -31,11 +31,8 @@ export default async function CoursePage({ params }: Params) {
   const core = coreSummary(c.path);
   const { num, pct } = formatters(locale);
   const short = (id: string) => c.course.levels.find((l) => l.id === id)?.short ?? id.toUpperCase();
-  const coreText = core
-    ? core.full
-      ? t("vocab.core.courseText", { n: num(core.words), pct: pct(core.coverage) })
-      : t("vocab.core.coursePartial", { n: num(core.words), levels: core.levels.length > 1 ? `${short(core.levels[0]!)}–${short(core.levels.at(-1)!)}` : short(core.levels[0]!) })
-    : null;
+  // every shipped level's words, and the share of everyday text they cover: the real figure, 98% or not
+  const coreText = core ? t("vocab.core.courseText", { n: num(core.words), pct: pct(core.coverage), levels: `${short(core.levels[0]!)}–${short(core.levels.at(-1)!)}` }) : null;
   const vocabulary = (
     <div className="container-page pt-10">
       <Link prefetch={false} href={href(locale, `${c.path}/vocabulary`)} className="card group flex max-w-3xl items-center gap-4 p-5 hover:shadow-[var(--shadow-lg)]">
