@@ -1,0 +1,304 @@
+{
+  "lesson": "the-passive",
+  "exercises": [
+    {
+      "id": "hn-pass-hindi-boli-jati",
+      "type": "choice",
+      "prompt": "How do you say **Hindi is spoken in many countries**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A general fact takes the habitual present: participle + जाता/जाती है.",
+        "हिंदी is feminine, and in the passive both the participle and जाना agree with it."
+      ],
+      "options": [
+        { "id": "a", "label": "हिंदी कई देशों में बोली जाती है।", "correct": true, "feedback": "Yes: बोली (participle) + जाती है (habitual of जाना), both feminine to agree with हिंदी." },
+        { "id": "b", "label": "हिंदी कई देशों में बोला जाता है।", "correct": false, "feedback": "Not yet: the passive agrees with its subject, and हिंदी is feminine: बोली जाती है." },
+        { "id": "c", "label": "हिंदी कई देशों में बोलती है।", "correct": false, "feedback": "Not yet: that says Hindi itself does the speaking. The passive needs the participle and जाना: बोली जाती है." },
+        { "id": "d", "label": "हिंदी कई देशों में बोली गई है।", "correct": false, "feedback": "Almost: that is the present perfect, 'has been spoken'. A general fact takes the habitual: बोली जाती है." }
+      ],
+      "solution": "**हिंदी कई देशों में बोली जाती है।** The Hindi passive is the perfective participle (बोला) followed by जाना in the tense you need, here the habitual present. Both parts agree with the subject, the thing affected: हिंदी is feminine, so बोली जाती है."
+    },
+    {
+      "id": "hn-pass-chitthi-bheji-gai",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Put **भेजना** (to send) into the passive, past: *चिट्ठी कल ___।* (The letter was sent yesterday.) Type the missing verb in Devanagari.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "चिट्ठी is feminine, and the passive agrees with it.",
+        "Participle + the perfective of जाना, both feminine: the feminine of गया is गई."
+      ],
+      "answers": [
+        "भेजी गई",
+        "भेजी गयी",
+        "भेज दी गई",
+        "भेज दी गयी"
+      ],
+      "feedback": [
+        { "match": "भेजा गया", "message": "Almost: the passive agrees with चिट्ठी, which is feminine: भेजी गई." },
+        { "match": "भेजी", "message": "Almost: चिट्ठी कल भेजी on its own is an active sentence with the doer left out, '(I) sent the letter yesterday'. The passive adds जाना: भेजी गई." },
+        { "match": "भेजी जाती है", "message": "Not yet: that is the habitual present, 'is sent'. For yesterday, use the perfective: भेजी गई." }
+      ],
+      "solution": "**भेजी गई**: *चिट्ठी कल भेजी गई।* The participle भेजा and the perfective of जाना (गया) both turn feminine to agree with चिट्ठी. With the vector देना, भेज दी गई is also right."
+    },
+    {
+      "id": "hn-pass-natije-kiye-jayenge",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Put **घोषित करना** (to announce) into the passive, future: *नतीजे कल घोषित ___।* (The results will be announced tomorrow.) Type the missing words in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "घोषित stays as it is; करना becomes the participle, and जाना takes the future.",
+        "नतीजे is masculine plural, so both किया and जाएगा go into the plural."
+      ],
+      "answers": [
+        "किए जाएँगे",
+        "किए जाएंगे",
+        "किये जायेंगे",
+        "किये जाएँगे",
+        "किये जाएंगे",
+        "कर दिए जाएँगे",
+        "कर दिए जाएंगे",
+        "कर दिये जायेंगे",
+        "कर दिये जाएँगे",
+        "कर दिये जाएंगे"
+      ],
+      "feedback": [
+        { "match": "किया जाएगा", "message": "Almost: नतीजे is masculine plural, so both parts are plural: किए जाएँगे." },
+        { "match": "किया जायेगा", "message": "Almost: नतीजे is masculine plural, so both parts are plural: किए जाएँगे." },
+        { "match": "की जाएँगी", "message": "Not yet: नतीजा is masculine, so the masculine plural: किए जाएँगे." },
+        { "match": "की जाएंगी", "message": "Not yet: नतीजा is masculine, so the masculine plural: किए जाएँगे." },
+        { "match": "की जायेंगी", "message": "Not yet: नतीजा is masculine, so the masculine plural: किए जाएँगे." },
+        { "match": "होंगे", "message": "That is good Hindi too: घोषित होंगे, with the intransitive होना. This exercise asks for the passive of करना: किए जाएँगे." },
+        { "match": "करेंगे", "message": "Not yet: करेंगे is active, 'will announce', and needs someone to do it. The passive is किए जाएँगे." }
+      ],
+      "solution": "**किए जाएँगे**: *नतीजे कल घोषित किए जाएँगे।* In a passive of a करना verb, the first word (घोषित) stays as it is, करना becomes the participle किया, and जाना takes the future. Both agree with नतीजे, masculine plural: किए जाएँगे."
+    },
+    {
+      "id": "hn-pass-active-is-better",
+      "type": "choice",
+      "prompt": "You wrote this letter yourself and want to say so. Which sentence is the most natural Hindi?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Hindi uses the passive when the doer is unknown, unimportant or official.",
+        "When you know the doer and care about them, use the active."
+      ],
+      "options": [
+        { "id": "a", "label": "मेरे द्वारा यह पत्र लिखा गया।", "correct": false, "feedback": "Not yet: it is grammatical, but it sounds like an official report about yourself. When you are the doer, use the active." },
+        { "id": "b", "label": "मैंने यह पत्र लिखा।", "correct": true, "feedback": "Yes: the active with ने says plainly who did it, which is what Hindi prefers here." },
+        { "id": "c", "label": "मैंने यह पत्र लिखा गया।", "correct": false, "feedback": "Not yet: this mixes two constructions. A passive (लिखा गया) never takes ने." },
+        { "id": "d", "label": "मुझसे यह पत्र लिखा गया।", "correct": false, "feedback": "Not yet: a doer with से brings in ability, 'I managed to write this letter', not a plain statement." }
+      ],
+      "solution": "**मैंने यह पत्र लिखा।** The Hindi passive is for notices, news and descriptions, where the doer is unknown or official. मेरे द्वारा यह पत्र लिखा गया is grammatical but stiff; when you know and care who did something, Hindi uses the active."
+    },
+    {
+      "id": "hn-pass-mujhse-khaya-nahin",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Complete with the passive of inability of **खाना**: *मुझसे इतना ___।* (I can't eat this much.) Type the missing words in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The person who cannot is already in the से form (मुझसे); the verb must be passive: participle + जाना.",
+        "The most common place for नहीं is between the participle and जाना."
+      ],
+      "answers": [
+        "खाया नहीं जाता",
+        "नहीं खाया जाता",
+        "खाया नहीं जाएगा",
+        "खाया नहीं जायेगा",
+        "नहीं खाया जाएगा",
+        "नहीं खाया जायेगा",
+        "खाना खाया नहीं जाता",
+        "खाना नहीं खाया जाता",
+        "खाना खाया नहीं जाएगा",
+        "खाना खाया नहीं जायेगा",
+        "खाना नहीं खाया जाएगा",
+        "खाना नहीं खाया जायेगा",
+        "खाया नहीं जा रहा",
+        "नहीं खाया जा रहा",
+        "खाना खाया नहीं जा रहा",
+        "खाना नहीं खाया जा रहा"
+      ],
+      "feedback": [
+        { "match": "नहीं खा सकता", "message": "That is correct Hindi with मैं as the subject (मैं इतना नहीं खा सकता). After मुझसे, the verb must be passive: खाया नहीं जाता." },
+        { "match": "नहीं खा सकती", "message": "That is correct Hindi with मैं as the subject (मैं इतना नहीं खा सकती). After मुझसे, the verb must be passive: खाया नहीं जाता." },
+        { "match": "नहीं खाता", "message": "Not yet: after मुझसे the verb is passive: खाया नहीं जाता. (मैं इतना नहीं खाता means 'I don't eat this much', a habit.)" },
+        { "match": "नहीं खाती", "message": "Not yet: after मुझसे the verb is passive: खाया नहीं जाता. (मैं इतना नहीं खाती means 'I don't eat this much', a habit.)" }
+      ],
+      "solution": "**खाया नहीं जाता** (or, about this meal, खाया नहीं जाएगा or खाया नहीं जा रहा). The passive of inability puts the person in the से form and the verb in the negative passive. The verb does not change for the speaker's gender: a man and a woman both say मुझसे इतना खाया नहीं जाता."
+    },
+    {
+      "id": "hn-pass-khidki-khul-gai",
+      "type": "choice",
+      "prompt": "A gust of wind opened the window; nobody touched it. Which sentence reports what happened?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Hindi has a pair of verbs: खुलना (to open, by itself) and खोलना (to open something).",
+        "The passive of खोलना suggests that somebody did it on purpose."
+      ],
+      "options": [
+        { "id": "a", "label": "हवा से खिड़की खुल गई।", "correct": true, "feedback": "Yes: the intransitive खुलना reports an event with no one doing it." },
+        { "id": "b", "label": "हवा से खिड़की खोली गई।", "correct": false, "feedback": "Not yet: the passive of खोलना implies a person who opened it deliberately." },
+        { "id": "c", "label": "हवा से खिड़की खोल गई।", "correct": false, "feedback": "Not yet: खोल is the stem of the transitive खोलना, which needs an object. The intransitive is खुल गई." },
+        { "id": "d", "label": "हवा से खिड़की खुली गई।", "correct": false, "feedback": "Not yet: the intransitive takes its stem with the vector जाना: खुल गई." }
+      ],
+      "solution": "**हवा से खिड़की खुल गई।** For something that just happens, Hindi uses the intransitive verb of a pair (खुलना, टूटना, बनना). The passive of the transitive verb (खोली गई, तोड़ा गया, बनाया गया) points to someone who did it."
+    },
+    {
+      "id": "hn-pass-thik-kiya-ja-sakta",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Ask in Hindi, with the passive and **सकना**: **Can this be repaired?** (ठीक करना = to repair) Type it in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Make ठीक करना passive (ठीक किया जाना), then add सकना to जाना.",
+        "A yes-or-no question can begin with क्या."
+      ],
+      "answers": [
+        "क्या यह ठीक किया जा सकता है",
+        "क्या ये ठीक किया जा सकता है",
+        "क्या इसे ठीक किया जा सकता है",
+        "क्या इसको ठीक किया जा सकता है",
+        "यह ठीक किया जा सकता है",
+        "ये ठीक किया जा सकता है",
+        "इसे ठीक किया जा सकता है",
+        "इसको ठीक किया जा सकता है"
+      ],
+      "feedback": [
+        { "match": "क्या यह ठीक कर सकता है", "message": "Not yet: that is active, 'Can this (one) repair?'. The passive needs the participle and जाना: ठीक किया जा सकता है." },
+        { "match": "क्या यह ठीक हो सकता है", "message": "That is natural Hindi too, with the intransitive ठीक होना ('Can this be fixed?'). Here, practise the passive: क्या यह ठीक किया जा सकता है?" },
+        { "match": "क्या यह ठीक करा जा सकता है", "message": "Almost: करा is a colloquial participle. Standard Hindi uses किया: ठीक किया जा सकता है." }
+      ],
+      "solution": "**क्या यह ठीक किया जा सकता है?** Passive + सकना: participle (किया) + the stem of जाना (जा) + सकता है. With इसे (this + को) the verb stays masculine singular too, so क्या इसे ठीक किया जा सकता है? is equally right."
+    },
+    {
+      "id": "hn-pass-chala-jaye",
+      "type": "choice",
+      "prompt": "At the end of a long evening, a friend says: **अब चला जाए?** What does she mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "चला जाए has no subject: it is an impersonal passive, in the subjunctive.",
+        "The subjunctive makes suggestions, like English *shall we …?*"
+      ],
+      "options": [
+        { "id": "a", "label": "Shall we go now?", "correct": true, "feedback": "Yes: the impersonal passive in the subjunctive is a polite, slightly formal 'shall we …?'." },
+        { "id": "b", "label": "Has he gone now?", "correct": false, "feedback": "Not yet: that would be क्या वह चला गया? चला जाए is a subjunctive, a suggestion." },
+        { "id": "c", "label": "Let him go now.", "correct": false, "feedback": "Not yet: that would be उसे जाने दो. चला जाए has no subject at all; it suggests that 'going be done', by us." }
+      ],
+      "solution": "**Shall we go now?** An intransitive verb in the passive subjunctive, masculine singular and with no subject, makes a polite suggestion: अब चला जाए? Among friends you also hear चलो, चलते हैं; the passive sounds more measured."
+    },
+    {
+      "id": "hn-pass-ladkiyon-ko-bulaya",
+      "type": "choice",
+      "prompt": "Why is the verb masculine singular in **लड़कियों को मंच पर बुलाया गया।** (The girls were called onto the stage.)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Remember the ने construction: an object with को blocks agreement.",
+        "The passive follows the same rule for its subject."
+      ],
+      "options": [
+        { "id": "a", "label": "Because लड़कियों has को, the verb agrees with nothing and takes the default, masculine singular.", "correct": true, "feedback": "Yes: a noun with को never controls agreement, so the verb falls back to masculine singular." },
+        { "id": "b", "label": "Because the unnamed person who called them is masculine.", "correct": false, "feedback": "Not yet: the doer never controls agreement in a passive, named or not." },
+        { "id": "c", "label": "Because बुलाना is always masculine in the passive.", "correct": false, "feedback": "Not yet: without को the verb agrees: लड़कियाँ मंच पर बुलाई गईं." },
+        { "id": "d", "label": "It is a mistake for बुलाई गईं.", "correct": false, "feedback": "Not yet: both are correct. With को the verb stays masculine singular; without को it agrees: लड़कियाँ बुलाई गईं." }
+      ],
+      "solution": "With को, **the verb agrees with nothing** and stays masculine singular, exactly as in the ने construction (मैंने लड़कियों को बुलाया). Without को, the plural noun is the subject and the verb agrees: लड़कियाँ बुलाई गईं. With people, the को version is the more common."
+    },
+    {
+      "id": "hn-pass-sarkar-dwara",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Rewrite in the style of the news, with the passive and **द्वारा**: *सरकार ने नई योजना शुरू की।* (The government launched a new scheme.) Type the new sentence in Devanagari.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The doer, सरकार, takes द्वारा (or के द्वारा) instead of ने.",
+        "The verb now agrees with योजना, which is feminine."
+      ],
+      "answers": [
+        "सरकार द्वारा नई योजना शुरू की गई",
+        "सरकार द्वारा नयी योजना शुरू की गयी",
+        "नई योजना सरकार द्वारा शुरू की गई",
+        "नयी योजना सरकार द्वारा शुरू की गयी",
+        "सरकार के द्वारा नई योजना शुरू की गई",
+        "सरकार के द्वारा नयी योजना शुरू की गयी",
+        "नई योजना सरकार के द्वारा शुरू की गई",
+        "नयी योजना सरकार के द्वारा शुरू की गयी"
+      ],
+      "feedback": [
+        { "match": "सरकार द्वारा नई योजना शुरू किया गया", "message": "Almost: the passive agrees with योजना, which is feminine: शुरू की गई." },
+        { "match": "सरकार द्वारा नयी योजना शुरू किया गया", "message": "Almost: the passive agrees with योजना, which is feminine: शुरू की गई." },
+        { "match": "नई योजना सरकार द्वारा शुरू किया गया", "message": "Almost: the passive agrees with योजना, which is feminine: शुरू की गई." },
+        { "match": "नयी योजना सरकार द्वारा शुरू किया गया", "message": "Almost: the passive agrees with योजना, which is feminine: शुरू की गई." },
+        { "match": "सरकार ने नई योजना शुरू की गई", "message": "Not yet: a passive never takes ने. Replace सरकार ने with सरकार द्वारा." },
+        { "match": "सरकार ने नयी योजना शुरू की गयी", "message": "Not yet: a passive never takes ने. Replace सरकार ने with सरकार द्वारा." },
+        { "match": "सरकार द्वारा नई योजना शुरू की गयी", "message": "Almost: गयी is an older spelling. Today's standard is गई: शुरू की गई." }
+      ],
+      "solution": "**सरकार द्वारा नई योजना शुरू की गई।** (or नई योजना सरकार द्वारा शुरू की गई।) The doer moves into द्वारा, and the verb, now passive, agrees with योजना (f): की गई. In conversation the active सरकार ने नई योजना शुरू की is more natural; the passive belongs to the news and official writing."
+    },
+    {
+      "id": "hn-pass-kaha-jata-hai",
+      "type": "choice",
+      "prompt": "A sentence in an essay begins **कहा जाता है कि …** What does that mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "कहा जाता है is the habitual passive of कहना.",
+        "It has no doer: it reports what people in general say."
+      ],
+      "options": [
+        { "id": "a", "label": "It is said that …", "correct": true, "feedback": "Yes: the written way of saying कहते हैं कि …, 'people say that …'." },
+        { "id": "b", "label": "I said that …", "correct": false, "feedback": "Not yet: that would be मैंने कहा कि …, active with ने." },
+        { "id": "c", "label": "Let it be said that …", "correct": false, "feedback": "Not yet: that would be the subjunctive, कहा जाए कि …. जाता है is the habitual present." }
+      ],
+      "solution": "**It is said that …** कहा जाता है कि and माना जाता है कि ('it is believed that') are common in essays and the news. In conversation the active is more usual: कहते हैं कि …, लोग मानते हैं कि …."
+    },
+    {
+      "id": "hn-pass-raha-nahin-gaya",
+      "type": "choice",
+      "prompt": "Meera tells a friend: **उसकी बात सुनकर मुझसे रहा नहीं गया और मैं हँस पड़ी।** What happened?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "मुझसे … नहीं गया is the passive of inability.",
+        "रहना here means staying as you are, keeping control of yourself."
+      ],
+      "options": [
+        { "id": "a", "label": "Hearing what he said, she couldn't help herself and burst out laughing.", "correct": true, "feedback": "Yes: मुझसे रहा नहीं गया is a set phrase for 'I couldn't contain myself'." },
+        { "id": "b", "label": "After hearing him, she didn't stay; she left laughing.", "correct": false, "feedback": "Not yet: रहा नहीं गया is not about leaving a place. With मुझसे it says she could not hold herself back." },
+        { "id": "c", "label": "Hearing him, she wasn't allowed to stay, and laughed.", "correct": false, "feedback": "Not yet: permission would be मुझे रहने नहीं दिया गया. मुझसे … नहीं गया is about her own inability." }
+      ],
+      "solution": "**She couldn't help herself and burst out laughing.** मुझसे रहा नहीं गया, the passive of inability of the intransitive रहना, is a set phrase for losing self-control. The verb is masculine singular even though Meera is a woman: the inability passive ignores the speaker's gender. Her own gender shows only in हँस पड़ी."
+    },
+    {
+      "id": "hn-pass-dava-li-jani",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "Put **लेना** into the passive with चाहिए: *यह दवा भोजन के बाद ___ चाहिए।* (This medicine should be taken after meals.) Type the missing words in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Passive + चाहिए: participle + the infinitive जाना + चाहिए.",
+        "दवा is feminine, and with चाहिए both the participle and the infinitive agree with it."
+      ],
+      "answers": [
+        "ली जानी"
+      ],
+      "feedback": [
+        { "match": "लिया जाना", "message": "Almost: दवा is feminine, so both parts are feminine: ली जानी चाहिए." },
+        { "match": "लेनी", "message": "That is natural Hindi too: यह दवा भोजन के बाद लेनी चाहिए, 'one should take'. Here, practise the passive: ली जानी चाहिए." },
+        { "match": "ली जाती", "message": "Not yet: before चाहिए use the infinitive of जाना, not the habitual: ली जानी चाहिए." }
+      ],
+      "solution": "**ली जानी**: *यह दवा भोजन के बाद ली जानी चाहिए।* The participle of लेना is लिया, feminine ली; the infinitive जाना also agrees with दवा and becomes जानी before चाहिए. A masculine subject keeps the masculine forms: फ़ॉर्म आज भरा जाना चाहिए."
+    }
+  ]
+}
