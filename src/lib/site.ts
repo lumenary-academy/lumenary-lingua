@@ -4,10 +4,12 @@ import { createI18n } from "@lumenary/core/i18n/server";
 import { createCourseLoader, type CourseSite } from "@lumenary/core/course";
 import { createPageLoader } from "@lumenary/core/pages";
 import { createRouting, type RoutingConfig } from "@lumenary/core/routing";
-import { LOCALE_META, languageName, type Locale } from "@lumenary/core/i18n";
+import { LOCALE_META, languageName, type Locale, type TFunction } from "@lumenary/core/i18n";
 import en from "@/i18n/messages/en.json";
 import { LINGUA_LOCALES } from "@/lib/locales";
-import { learnGroups, pickerMenus } from "@/lib/picker";
+import { learnGroups, pairsMatrix, pickerMenus } from "@/lib/picker";
+import type { MatrixLabels } from "@/components/PairsMatrix";
+import { LANGUAGE_ORDER_ID } from "@/components/OrderNote";
 
 /**
  * Lumenary Lingua, put together from @lumenary/core: its message catalogue (the shared strings plus
@@ -77,7 +79,28 @@ export async function pickerFor(locale: Locale, start?: Record<string, string>) 
     t: await i18n.getT(locale),
     href: (path) => href(locale, path),
     dir: (l) => LOCALE_META[l as Locale]?.dir ?? "ltr",
-    collation: LOCALE_META[locale].intl,
     start,
   });
 }
+
+/** Every language pair in a locale, as the pairs matrix shows it (src/lib/picker.ts, src/components/PairsMatrix.tsx). */
+export function matrixFor(locale: Locale) {
+  return pairsMatrix(learnGroups(courses.getCourses()), {
+    name: (tag) => languageName(tag, locale),
+    href: (path) => href(locale, path),
+    dir: (l) => LOCALE_META[l as Locale]?.dir ?? "ltr",
+  });
+}
+
+/** The pairs matrix's strings in the reader's language. */
+export const matrixLabels = (t: TFunction): MatrixLabels => ({
+  title: t("lingua.matrix.title"),
+  learn: t("lingua.pairLearn"),
+  via: t("lingua.pairVia"),
+  available: t("lingua.matrix.available"),
+  coming: t("lingua.matrix.coming"),
+  none: t("lingua.matrix.none"),
+});
+
+/** The line under every list of languages, "Languages are listed by number of speakers (Unicode CLDR). Why?", with its link to the about page's reasons. */
+export const orderNote = (locale: string, t: TFunction) => ({ note: t("lingua.order.note"), why: t("lingua.order.why"), href: href(locale, `about#${LANGUAGE_ORDER_ID}`) });
