@@ -1,0 +1,431 @@
+{
+  "lesson": "msisitizo",
+  "exercises": [
+    {
+      "id": "ki-msisitizo-never-have-i",
+      "type": "choice",
+      "prompt": "Ni sentensi ipi imeandikwa kwa usahihi?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Neno hasi *Never* liko mwanzoni mwa sentensi.",
+        "Baada yake, kitenzi kisaidizi hutangulia kiima, kama katika swali."
+      ],
+      "solution": "**Never have I seen such heavy rain.** Neno hasi likiwa mwanzoni, kitenzi kisaidizi (*have*) hutangulia kiima (*I*). Ukitaka mpangilio wa kawaida, *Never* hurudi katikati: *I have never seen such heavy rain.*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Never I have seen such heavy rain.*",
+          "correct": false,
+          "feedback": "Umekaribia: maneno yote yapo, lakini baada ya *Never* mwanzoni lazima *have* ije kabla ya *I*."
+        },
+        {
+          "id": "b",
+          "label": "*Never have I seen such heavy rain.*",
+          "correct": true,
+          "feedback": "Sahihi! *Never* + kitenzi kisaidizi + kiima: *Never have I…*"
+        },
+        {
+          "id": "c",
+          "label": "*Never did I have seen such heavy rain.*",
+          "correct": false,
+          "feedback": "Bado: sentensi tayari ina kitenzi kisaidizi *have*, kwa hiyo hatuhitaji *did*."
+        }
+      ]
+    },
+    {
+      "id": "ki-msisitizo-rarely",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Andika upya sentensi hii, ukianza kwa **Rarely**: *I have rarely seen such a beautiful sunset.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Rarely* ni neno la kuwekea mipaka, kama *never*.",
+        "*Rarely* + *have* + *I* + *seen*…"
+      ],
+      "solution": "**Rarely have I seen such a beautiful sunset.** Neno *Rarely* likihamia mwanzoni, kitenzi kisaidizi *have* hutangulia kiima *I*. Mpangilio huu ni wa maandishi rasmi au ya kifasihi.",
+      "answers": [
+        "Rarely have I seen such a beautiful sunset",
+        "Rarely have I ever seen such a beautiful sunset",
+        "Rarely have I seen so beautiful a sunset"
+      ],
+      "feedback": [
+        {
+          "match": "Rarely I have seen such a beautiful sunset",
+          "message": "Umekaribia: baada ya *Rarely* mwanzoni, geuza kiima na kitenzi kisaidizi: *Rarely have I seen…*"
+        },
+        {
+          "match": "Rarely did I see such a beautiful sunset",
+          "message": "Umekaribia: sentensi hii ni sahihi kisarufi, lakini imebadilisha njeo. Sentensi ya asili ina *have seen*: *Rarely have I seen…*"
+        },
+        {
+          "match": "Rarely have I seen such beautiful sunset",
+          "message": "Umekaribia sana: *sunset* ni nomino inayohesabika, kwa hiyo inahitaji *a*: *such a beautiful sunset*."
+        }
+      ]
+    },
+    {
+      "id": "ki-msisitizo-ni-neema",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri kwa Kiingereza, ukitumia sentensi iliyogawanywa inayoanza na *It*: **Ni Neema aliyepika pilau hii.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Muundo ni *It was … who …*",
+        "*Aliyepika* tayari ina kiima; katika Kiingereza *who* peke yake ndiyo kiima cha *cooked*."
+      ],
+      "solution": "**It was Neema who cooked this pilau.** *It was* kwa sababu upishi ulikwisha; *who* kwa sababu Neema ni mtu (*that* pia inakubalika). Usiongeze *she* baada ya *who*.",
+      "answers": [
+        "It was Neema who cooked this pilau",
+        "It was Neema that cooked this pilau",
+        "It was Neema who made this pilau",
+        "It was Neema that made this pilau",
+        "It is Neema who cooked this pilau",
+        "It's Neema who cooked this pilau",
+        "It was Neema who cooked this pilaf",
+        "It was Neema who cooked this pilau rice"
+      ],
+      "feedback": [
+        {
+          "match": "It was Neema who she cooked this pilau",
+          "message": "Umekaribia: ondoa *she*. Katika Kiingereza *who* yenyewe ndiye kiima: *It was Neema who cooked this pilau.*"
+        },
+        {
+          "match": "It was Neema which cooked this pilau",
+          "message": "Umekaribia: kwa watu tunatumia *who* au *that*, si *which*."
+        },
+        {
+          "match": "Neema cooked this pilau",
+          "message": "Umekaribia: hii ni sahihi lakini haina msisitizo. Anza na *It was*: *It was Neema who cooked this pilau.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-msisitizo-ninachohitaji",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri kwa sentensi inayoanza na *What*: **Ninachohitaji ni usingizi.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Ninachohitaji* = *What I need*.",
+        "Usiongeze kiwakilishi kabla ya *is*."
+      ],
+      "solution": "**What I need is sleep.** Muundo unalingana kabisa na Kiswahili: *-cho-* ni *What*, na “ni” ni *is*. Inakubalika pia *What I need is some sleep*, au *All I need is sleep* (ninachohitaji tu).",
+      "answers": [
+        "What I need is sleep",
+        "What I need is some sleep",
+        "What I need is a sleep",
+        "What I need is rest",
+        "What I need is some rest",
+        "All I need is sleep",
+        "All I need is some sleep"
+      ],
+      "feedback": [
+        {
+          "match": "What I need it is sleep",
+          "message": "Umekaribia: ondoa *it*. *What I need* tayari ndicho kiima: *What I need is sleep.*"
+        },
+        {
+          "match": "What I need is a sleeping",
+          "message": "Umekaribia: “usingizi” ni *sleep*: *What I need is sleep.*"
+        },
+        {
+          "match": "What do I need is sleep",
+          "message": "Umekaribia: hii si swali, kwa hiyo hakuna *do*: *What I need is sleep.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-msisitizo-not-only",
+      "type": "choice",
+      "prompt": "Chagua sentensi sahihi:",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Not only* mwanzoni husababisha ugeuzaji.",
+        "Ugeuzaji ni katika sehemu ya kwanza tu, kabla ya *but*."
+      ],
+      "solution": "**Not only is the hotel cheap, but it is also clean.** Baada ya *Not only*, kitenzi *is* hutangulia kiima *the hotel*. Katika sehemu ya pili (*but it is also clean*) mpangilio ni wa kawaida.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Not only the hotel is cheap, but it is also clean.*",
+          "correct": false,
+          "feedback": "Umekaribia: baada ya *Not only* mwanzoni, *is* inakuja kabla ya kiima: *Not only is the hotel cheap…*"
+        },
+        {
+          "id": "b",
+          "label": "*Not only is the hotel cheap, but is it also clean.*",
+          "correct": false,
+          "feedback": "Umekaribia: ugeuzaji ni katika sehemu ya kwanza tu. Baada ya *but*, rudi kwenye mpangilio wa kawaida: *but it is also clean*."
+        },
+        {
+          "id": "c",
+          "label": "*Not only is the hotel cheap, but it is also clean.*",
+          "correct": true,
+          "feedback": "Sahihi! Ugeuzaji katika sehemu ya kwanza, mpangilio wa kawaida katika ya pili."
+        }
+      ]
+    },
+    {
+      "id": "ki-msisitizo-did-lock",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Mwenzako anasema uliacha mlango wazi. Unajibu kwa msisitizo, ukitumia *did*: **Nilifunga mlango, kweli!**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Weka *did* kati ya *I* na kitenzi.",
+        "Baada ya *did*, kitenzi hakina *-ed*."
+      ],
+      "solution": "**I did lock the door!** *Did* ya msisitizo huonyesha kwamba jambo lilitokea kweli, na hutamkwa kwa nguvu. Baada yake kitenzi hubaki katika umbo la msingi: *lock*, si *locked*. Unaweza pia kusema *close* au *shut*.",
+      "answers": [
+        "I did lock the door",
+        "I did close the door",
+        "I did shut the door",
+        "I really did lock the door",
+        "I really did close the door",
+        "I did lock the door, really",
+        "I did lock it",
+        "I did close it"
+      ],
+      "feedback": [
+        {
+          "match": "I did locked the door",
+          "message": "Umekaribia: baada ya *did*, kitenzi hakina *-ed*: *I did lock the door.*"
+        },
+        {
+          "match": "I locked the door",
+          "message": "Umekaribia: hii ni sahihi lakini haina msisitizo. Ongeza *did*: *I did lock the door!*"
+        },
+        {
+          "match": "I did close the door really",
+          "message": "Umekaribia: *really* hukaa kabla ya *did*: *I really did close the door!*"
+        }
+      ]
+    },
+    {
+      "id": "ki-msisitizo-mkazo-juma",
+      "type": "choice",
+      "prompt": "Mtu anasema kwa mkazo mkubwa kwenye *Juma*: *I didn't say **Juma** ate the mangoes.* Anamaanisha nini?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Neno lenye mkazo ndilo linalokanushwa.",
+        "Je, anakanusha kwamba maembe yaliliwa, au anakanusha ni nani aliyeyala?"
+      ],
+      "solution": "**Alisema mtu fulani alikula maembe, lakini si Juma hasa.** Katika Kiingereza cha mazungumzo, neno lenye mkazo ndilo linalolengwa na ukanushi. Mkazo ukiwa kwenye *ate*, maana ingekuwa “aliyachukua lakini hakuyala”; ukiwa kwenye *I*, “si mimi niliyesema”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Alisema mtu fulani alikula maembe, lakini si Juma.",
+          "correct": true,
+          "feedback": "Sahihi! Mkazo kwenye *Juma* unamaanisha “si Juma, ni mtu mwingine”."
+        },
+        {
+          "id": "b",
+          "label": "Si yeye aliyesema; ni mtu mwingine.",
+          "correct": false,
+          "feedback": "Bado: maana hiyo ingehitaji mkazo kwenye *I*."
+        },
+        {
+          "id": "c",
+          "label": "Juma aliyachukua maembe lakini hakuyala.",
+          "correct": false,
+          "feedback": "Bado: maana hiyo ingehitaji mkazo kwenye *ate*."
+        }
+      ]
+    },
+    {
+      "id": "ki-msisitizo-hardly-had",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Jaza neno moja: **Hardly ______ we sat down when the lights went out.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Tukio la kwanza (kuketi) lilitokea kabla ya la pili (taa kuzimika).",
+        "Ni kitenzi kisaidizi cha wakati uliopita timilifu."
+      ],
+      "solution": "**had**: *Hardly had we sat down when the lights went out.* (Mara tu tulipoketi, taa zikazimika.) *Hardly* mwanzoni husababisha ugeuzaji, na kwa kuwa tukio la kwanza lilitangulia, tunatumia *had* + *sat*.",
+      "answers": [
+        "had",
+        "Hardly had we sat down when the lights went out"
+      ],
+      "feedback": [
+        {
+          "match": "did",
+          "message": "Umekaribia: *did* ingehitaji *sit*, si *sat*. Kwa *sat* (umbo la tatu) tunahitaji *had*."
+        },
+        {
+          "match": "have",
+          "message": "Umekaribia: hadithi iko katika wakati uliopita, kwa hiyo *had*, si *have*."
+        }
+      ]
+    },
+    {
+      "id": "ki-msisitizo-no-sooner",
+      "type": "choice",
+      "prompt": "Kamilisha: *No sooner had she left ______ the phone rang.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Sooner* ni linganishi la *soon*.",
+        "Linganishi huenda na neno gani?"
+      ],
+      "solution": "**than**: *No sooner had she left than the phone rang.* *No sooner* huenda na *than*, kwa sababu *sooner* ni linganishi. Ndugu yake *Hardly* ndiyo huenda na *when*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*when*",
+          "correct": false,
+          "feedback": "Umekaribia: *when* ni mwenzake wa *Hardly*. *No sooner* huenda na *than*."
+        },
+        {
+          "id": "b",
+          "label": "*than*",
+          "correct": true,
+          "feedback": "Sahihi! *Sooner … than*, kama *bigger than*."
+        },
+        {
+          "id": "c",
+          "label": "*then*",
+          "correct": false,
+          "feedback": "Bado: *then* (kisha) inafanana kwa sauti na *than*, lakini hapa tunahitaji *than*."
+        }
+      ]
+    },
+    {
+      "id": "ki-msisitizo-filamu-ile",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri, ukihamisha yambwa mbele kama ilivyo katika Kiswahili: **Filamu ile sitaisahau kamwe.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Anza kwa *That film…*",
+        "Kiswahili kinarudia yambwa kwa *-i-* katika *sitaisahau*; Kiingereza hakirudii."
+      ],
+      "solution": "**That film I'll never forget.** Kwa kuhamisha *That film* mbele, unaiangazia filamu hiyo. Usiongeze *it* mwishoni: Kiingereza hakina kiambishi cha kurudia yambwa kama *-i-* ya *sitaisahau*. Mpangilio wa kawaida, *I'll never forget that film*, pia ni sahihi.",
+      "answers": [
+        "That film I'll never forget",
+        "That film I will never forget",
+        "That movie I'll never forget",
+        "That movie I will never forget",
+        "I'll never forget that film",
+        "I will never forget that film",
+        "I'll never forget that movie",
+        "I will never forget that movie"
+      ],
+      "feedback": [
+        {
+          "match": "That film I'll never forget it",
+          "message": "Umekaribia: ondoa *it*. Yambwa tayari iko mbele: *That film I'll never forget.*"
+        },
+        {
+          "match": "That film I will never forget it",
+          "message": "Umekaribia: ondoa *it*. Yambwa tayari iko mbele: *That film I will never forget.*"
+        },
+        {
+          "match": "That film never I will forget",
+          "message": "Umekaribia: *never* hukaa baada ya *will*: *That film I will never forget.*"
+        }
+      ]
+    },
+    {
+      "id": "ki-msisitizo-should-you",
+      "type": "choice",
+      "prompt": "Barua pepe rasmi inamalizika hivi: *Should you need any further information, please contact us.* Sehemu ya kwanza ina maana gani?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Hili si swali, ingawa linaanza na *Should*.",
+        "Ni sharti lisilo na *if*."
+      ],
+      "solution": "**If you need any further information.** Katika maandishi rasmi *if* inaweza kuondolewa na *should* ikaja mbele: *Should you need…* = *If you need…* Vivyo hivyo *Had I known* = *If I had known*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*If you need any further information*",
+          "correct": true,
+          "feedback": "Sahihi! *Should you need* ni sharti rasmi: “ukihitaji”."
+        },
+        {
+          "id": "b",
+          "label": "*You must ask for more information*",
+          "correct": false,
+          "feedback": "Bado: hapa *should* haimaanishi wajibu. Ni sharti lisilo na *if*."
+        },
+        {
+          "id": "c",
+          "label": "*Do you need more information?*",
+          "correct": false,
+          "feedback": "Bado: ingawa inaanza kama swali, sentensi inaendelea na *please contact us*. Ni sharti, si swali."
+        }
+      ]
+    },
+    {
+      "id": "ki-msisitizo-little-did",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Jaza neno moja (“Sikujua hata kidogo kwamba yeye ndiye alikuwa bosi wangu mpya.”): **______ did I know that she was my new boss.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Ni neno linalomaanisha “kidogo” na linalotumika kama neno hasi.",
+        "Ni kinyume cha *much*."
+      ],
+      "solution": "**Little**: *Little did I know that she was my new boss.* *Little* hapa ni neno hasi (“hata kidogo”), kwa hiyo husababisha ugeuzaji kwa *did*. Muundo huu hupendwa sana katika kusimulia hadithi.",
+      "answers": [
+        "Little",
+        "Little did I know that she was my new boss",
+        "Little did I know she was my new boss"
+      ],
+      "feedback": [
+        {
+          "match": "Never",
+          "message": "Umekaribia: *Never did I know* haitumiki. Kiingereza kina muundo maalum hapa: *Little did I know*."
+        },
+        {
+          "match": "Few",
+          "message": "Umekaribia: *few* ni kwa vitu vinavyohesabika. Muundo maalum ni *Little did I know*."
+        }
+      ]
+    },
+    {
+      "id": "ki-msisitizo-mahali-pa-ugeuzaji",
+      "type": "choice",
+      "prompt": "Ugeuzaji kama *Never before has our town seen such progress* unafaa zaidi wapi?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Muundo huu una ladha ya kihotuba.",
+        "Fikiri kuhusu rejista: rasmi au ya kawaida?"
+      ],
+      "solution": "**Katika hotuba rasmi au maandishi rasmi.** Ugeuzaji baada ya maneno hasi husikika rasmi na wa kihotuba. Katika gumzo la kawaida watu husema *Our town has never seen such progress* au *I've never seen anything like it!*",
+      "options": [
+        {
+          "id": "a",
+          "label": "Katika hotuba ya meya wakati wa kufungua soko jipya",
+          "correct": true,
+          "feedback": "Sahihi! Hotuba rasmi ndiyo mahali pake pa kawaida."
+        },
+        {
+          "id": "b",
+          "label": "Katika ujumbe wa haraka kwa rafiki kuhusu foleni ya magari",
+          "correct": false,
+          "feedback": "Bado: katika ujumbe wa haraka ugeuzaji husikika kama mtangazaji wa redio, isipokuwa kwa mzaha. Mpangilio wa kawaida unatosha."
+        },
+        {
+          "id": "c",
+          "label": "Unapoagiza chakula mgahawani",
+          "correct": false,
+          "feedback": "Bado: hapa sentensi fupi na za kawaida ndizo zinazofaa."
+        }
+      ]
+    }
+  ]
+}
