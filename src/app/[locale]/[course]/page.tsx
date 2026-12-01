@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ArrowRight, BookOpen } from "lucide-react";
 import { CourseOverview } from "@lumenary/core/course";
-import { courseSite, courses, i18n } from "@/lib/site";
+import { courseSite, courses, href, i18n } from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -22,10 +24,24 @@ export default async function CoursePage({ params }: Params) {
   const locale = await i18n.resolveLocale(params);
   const c = courses.getCourse(course, "lingua");
   if (!c || c.course.locale !== locale) notFound();
+  const t = await i18n.getT(locale);
+  // The course's vocabulary practice, under the course's header (src/app/[locale]/[course]/vocabulary/).
+  const vocabulary = (
+    <div className="container-page pt-10">
+      <Link prefetch={false} href={href(locale, `${c.path}/vocabulary`)} className="card group flex max-w-3xl items-center gap-4 p-5 hover:shadow-[var(--shadow-lg)]">
+        <BookOpen size={22} className="shrink-0 text-sky-ink" aria-hidden="true" />
+        <span className="min-w-0 flex-1">
+          <span className="block font-display text-lg font-semibold text-ink">{t("vocab.courseLink")}</span>
+          <span className="mt-0.5 block text-sm text-ink-2">{t("vocab.courseText")}</span>
+        </span>
+        <ArrowRight size={18} className="shrink-0 text-muted transition-transform group-hover:translate-x-0.5 rtl:rotate-180" aria-hidden="true" />
+      </Link>
+    </div>
+  );
   // data-learn names the language taught, for the styles some scripts need (globals.css).
   return (
     <div data-learn={c.course.learn}>
-      <CourseOverview c={c} locale={locale} site={courseSite} />
+      <CourseOverview c={c} locale={locale} site={courseSite} extra={vocabulary} />
     </div>
   );
 }
