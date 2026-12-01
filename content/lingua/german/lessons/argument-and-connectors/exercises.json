@@ -1,0 +1,442 @@
+{
+  "lesson": "argument-and-connectors",
+  "exercises": [
+    {
+      "id": "den-weil-answers-warum",
+      "type": "choice",
+      "prompt": "Choose the connector that answers the question:\n\n*Warum kommst du nicht mit? — ___ ich noch arbeiten muss.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Only one of these can answer *Warum?* on its own.",
+        "Look at the verb: it is at the end, so you need a subordinating conjunction."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Weil",
+          "correct": true,
+          "feedback": "Yes. *Weil* gives new information, answers *Warum?* and sends the verb to the end: *Weil ich noch arbeiten muss.*"
+        },
+        {
+          "id": "b",
+          "label": "Denn",
+          "correct": false,
+          "feedback": "Not yet: *denn* only adds a reason after a claim, at position 0, with normal order (*denn ich muss noch arbeiten*). It cannot answer a question."
+        },
+        {
+          "id": "c",
+          "label": "Da",
+          "correct": false,
+          "feedback": "Not yet: *da* presents a cause as already known, usually at the start of a longer sentence. It does not answer *Warum?*"
+        },
+        {
+          "id": "d",
+          "label": "Deshalb",
+          "correct": false,
+          "feedback": "Not yet: *deshalb* introduces a consequence, not a reason, and would be followed by the verb (*deshalb muss ich*)."
+        }
+      ],
+      "solution": "***Weil** ich noch arbeiten muss.* Of the causal connectors, only *weil* answers *Warum?*. *Da* presents a known cause, *denn* adds a reason after the claim, and *deshalb* looks the other way, to the consequence."
+    },
+    {
+      "id": "den-naemlich-never-first",
+      "type": "choice",
+      "prompt": "Which sentence uses **nämlich** correctly?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Nämlich* gives a reason, like English \"you see\".",
+        "It is an adverb that never takes the first position."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ich komme heute nicht. Ich bin nämlich krank.",
+          "correct": true,
+          "feedback": "Yes. *Nämlich* sits inside the clause, after the verb, and supplies the reason for what came before."
+        },
+        {
+          "id": "b",
+          "label": "Ich komme heute nicht. Nämlich bin ich krank.",
+          "correct": false,
+          "feedback": "Not yet: *nämlich* never stands first. Put it inside the clause: *Ich bin nämlich krank.*"
+        },
+        {
+          "id": "c",
+          "label": "Ich komme heute nicht, nämlich ich bin krank.",
+          "correct": false,
+          "feedback": "Not yet: *nämlich* is not a conjunction like *denn*. Either *…, denn ich bin krank* or *Ich bin nämlich krank.*"
+        }
+      ],
+      "solution": "***Ich bin nämlich krank.*** *Nämlich* gives the reason after the event, from inside its clause. If you want a connector at the front, use *denn* at position 0 (*…, denn ich bin krank*) or *weil* with the verb at the end."
+    },
+    {
+      "id": "den-obwohl-train-full",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Join the two sentences into one, starting with **Obwohl**:\n\n*Der Zug war voll. Wir fanden noch einen Platz.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Obwohl* sends the verb of its own clause to the end.",
+        "The whole *obwohl*-clause is the first position of the sentence, so the main clause starts with its verb. Don't forget the comma."
+      ],
+      "answers": [
+        "Obwohl der Zug voll war, fanden wir noch einen Platz",
+        "Obwohl der Zug voll war, haben wir noch einen Platz gefunden"
+      ],
+      "feedback": [
+        {
+          "match": "Obwohl der Zug voll war fanden wir noch einen Platz",
+          "message": "Almost: a comma always separates the *obwohl*-clause from the main clause: *…, fanden wir …*"
+        },
+        {
+          "match": "Obwohl der Zug voll war, wir fanden noch einen Platz",
+          "message": "Not yet: the *obwohl*-clause fills the first position, so the verb comes next: *fanden wir noch einen Platz*."
+        },
+        {
+          "match": "Obwohl der Zug war voll, fanden wir noch einen Platz",
+          "message": "Not yet: *obwohl* sends the verb to the end of its clause: *obwohl der Zug voll war*."
+        }
+      ],
+      "solution": "***Obwohl der Zug voll war, fanden wir noch einen Platz.*** Two rules work together: the verb goes to the end of the *obwohl*-clause (*voll war*), and because that clause occupies the first position, the main clause continues with its verb before the subject (*fanden wir*)."
+    },
+    {
+      "id": "den-deshalb-ferry",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Rewrite the second sentence so that it begins with **Deshalb**. Write only the new second sentence.\n\n*Die Brücke ist gesperrt. Wir nehmen die Fähre.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Deshalb* is an adverb: it takes the first position itself.",
+        "In a German main clause the verb is always second."
+      ],
+      "answers": [
+        "Deshalb nehmen wir die Fähre"
+      ],
+      "feedback": [
+        {
+          "match": "Deshalb wir nehmen die Fähre",
+          "message": "Not yet: that is English order. *Deshalb* fills the first position, so the verb comes next: *Deshalb nehmen wir die Fähre.*"
+        },
+        {
+          "match": "Deshalb wir die Fähre nehmen",
+          "message": "Not yet: *deshalb* is not a subordinating conjunction, so the verb does not go to the end: *Deshalb nehmen wir die Fähre.*"
+        }
+      ],
+      "solution": "***Deshalb nehmen wir die Fähre.*** Connecting adverbs such as *deshalb, trotzdem, folglich* and *stattdessen* take the first position, and the verb follows at once. You could also leave the subject first and put the adverb inside: *Wir nehmen deshalb die Fähre.*"
+    },
+    {
+      "id": "den-je-desto-booking",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with **desto** (or **umso**) and the right form of **günstig**:\n\n*Je früher man bucht, ___ ist das Ticket.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Both halves of *je … desto* need a comparative.",
+        "The comparative of an adjective adds *-er*; the verb *ist* is already in place after the gap."
+      ],
+      "answers": [
+        "desto günstiger",
+        "umso günstiger"
+      ],
+      "feedback": [
+        {
+          "match": "desto günstig",
+          "message": "Almost: *desto* needs a comparative, as *früher* is in the first half: *desto günstiger*."
+        },
+        {
+          "match": "günstiger",
+          "message": "Almost: the second half must begin with *desto* or *umso*: *desto günstiger ist das Ticket*."
+        },
+        {
+          "match": "desto mehr günstig",
+          "message": "Not yet: German forms the comparative with *-er*, even for longer adjectives: *günstiger*."
+        }
+      ],
+      "solution": "*Je früher man bucht, **desto günstiger** ist das Ticket.* The *je*-clause has its verb at the end (*bucht*); the second half starts with *desto* (or *umso*) plus the comparative, and the verb comes straight after: *desto günstiger ist*."
+    },
+    {
+      "id": "den-waehrend-whereas",
+      "type": "choice",
+      "prompt": "What does **während** mean here?\n\n*Während Jonas Fleisch isst, lebt seine Schwester vegan.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Is this about two things at the same time, or two things set against each other?",
+        "*Während* with a verb at the end is a conjunction, not the preposition."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "whereas (a contrast)",
+          "correct": true,
+          "feedback": "Yes. The sentence sets two habits against each other: Jonas eats meat, whereas his sister is vegan."
+        },
+        {
+          "id": "b",
+          "label": "during",
+          "correct": false,
+          "feedback": "Not yet: \"during\" is the preposition *während* + genitive (*während des Essens*). Here a whole clause follows, with its verb at the end."
+        },
+        {
+          "id": "c",
+          "label": "as long as",
+          "correct": false,
+          "feedback": "Not yet: \"as long as\" is *solange*. Nothing here depends on how long Jonas eats meat."
+        },
+        {
+          "id": "d",
+          "label": "because",
+          "correct": false,
+          "feedback": "Not yet: the sister's diet is not caused by Jonas's. A cause would need *weil* or *da*."
+        }
+      ],
+      "solution": "*Während* is both \"while\" (time) and \"whereas\" (contrast). Here two lasting habits are compared, so it means **whereas**. Compare *Während ich koche, deckst du den Tisch*, which is about time. *Wohingegen* would make the contrast unmistakable."
+    },
+    {
+      "id": "den-indem-heating",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with the connector that says **how**, by doing what:\n\n*Man spart Energie, ___ man die Heizung um ein Grad senkt.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The clause answers the question *Wie spart man Energie?*",
+        "English uses \"by\" + *-ing*; German needs a subordinating conjunction."
+      ],
+      "answers": [
+        "indem",
+        "dadurch dass",
+        "dadurch, dass"
+      ],
+      "feedback": [
+        {
+          "match": "damit",
+          "message": "Not yet: *damit* gives a purpose (so that). Here the clause says how the energy is saved: *indem*."
+        },
+        {
+          "match": "weil",
+          "message": "Close: *weil* gives a reason and is grammatical here, but the prompt asks for the means, the \"by\": *indem*."
+        },
+        {
+          "match": "durch",
+          "message": "Not yet: *durch* is a preposition and needs a noun (*durch Sparen*). Before a clause, use *indem*."
+        }
+      ],
+      "solution": "*Man spart Energie, **indem** man die Heizung um ein Grad senkt.* *Indem* answers *Wie?* and sends the verb to the end. *Dadurch, dass* does the same job with more weight."
+    },
+    {
+      "id": "den-um-zu-first-train",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with one word:\n\n*Wir fahren früher los, ___ den ersten Zug zu erreichen.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look at the end of the sentence: *zu erreichen*.",
+        "The subject of both halves is the same (*wir*), and the clause gives a purpose."
+      ],
+      "answers": [
+        "um"
+      ],
+      "feedback": [
+        {
+          "match": "damit",
+          "message": "Not yet: *damit* opens a clause with its own subject and verb (*damit wir den ersten Zug erreichen*). With *zu* + infinitive, use *um*."
+        },
+        {
+          "match": "für",
+          "message": "Not yet: English \"to\" or \"in order to\" before a verb is *um … zu* in German, not *für*."
+        }
+      ],
+      "solution": "*Wir fahren früher los, **um** den ersten Zug **zu** erreichen.* *Um … zu* gives a purpose when the subject stays the same. With a different subject you need *damit* and a full clause: *…, damit die Kinder den Zug erreichen.*"
+    },
+    {
+      "id": "den-damit-address",
+      "type": "choice",
+      "prompt": "Choose the connector:\n\n*Ich schreibe dir die Adresse auf, ___ du dich nicht verläufst.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The second clause gives a purpose.",
+        "The two clauses have different subjects, *ich* and *du*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "damit",
+          "correct": true,
+          "feedback": "Yes. *Damit* gives a purpose and can take its own subject: *damit du dich nicht verläufst*."
+        },
+        {
+          "id": "b",
+          "label": "um",
+          "correct": false,
+          "feedback": "Not yet: *um* needs *zu* + infinitive and the same subject in both halves. Here the subjects differ."
+        },
+        {
+          "id": "c",
+          "label": "indem",
+          "correct": false,
+          "feedback": "Not yet: *indem* says how something is done. Not getting lost is the aim, not the method."
+        },
+        {
+          "id": "d",
+          "label": "obwohl",
+          "correct": false,
+          "feedback": "Not yet: *obwohl* concedes (although). That would make no sense here."
+        }
+      ],
+      "solution": "***damit** du dich nicht verläufst* (so that you don't get lost). When the subjects differ, purpose needs *damit* and a full clause with the verb at the end; *um … zu* works only when the subject stays the same."
+    },
+    {
+      "id": "den-weder-noch-time-money",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Write in German: **I have neither time nor money.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"Neither … nor\" is a two-part connector.",
+        "No *kein* is needed: the connector already makes the sentence negative."
+      ],
+      "answers": [
+        "Ich habe weder Zeit noch Geld"
+      ],
+      "feedback": [
+        {
+          "match": "Ich habe weder Zeit oder Geld",
+          "message": "Almost: *weder* pairs with *noch*, not with *oder*: *weder Zeit noch Geld*."
+        },
+        {
+          "match": "Ich habe keine Zeit noch Geld",
+          "message": "Almost: \"neither … nor\" is *weder … noch*: *Ich habe weder Zeit noch Geld.*"
+        },
+        {
+          "match": "Ich habe nicht Zeit noch Geld",
+          "message": "Almost: the first half of the pair is *weder*: *weder Zeit noch Geld*."
+        }
+      ],
+      "solution": "***Ich habe weder Zeit noch Geld.*** *Weder … noch* negates both items at once, so no *kein* or *nicht* is added. Compare *sowohl Zeit als auch Geld* (both time and money)."
+    },
+    {
+      "id": "den-nicht-nur-sondern-auch",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Complete with one word:\n\n*Der Nachtzug spart nicht nur Zeit, ___ auch eine Hotelnacht.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "After *nicht nur*, German does not use the everyday word for \"but\".",
+        "It is the \"but\" that follows a negation and replaces one thing with another."
+      ],
+      "answers": [
+        "sondern"
+      ],
+      "feedback": [
+        {
+          "match": "aber",
+          "message": "Not yet: after *nicht nur*, the partner is *sondern auch*, never *aber auch*."
+        },
+        {
+          "match": "und",
+          "message": "Not yet: the pair is fixed: *nicht nur … sondern auch*."
+        }
+      ],
+      "solution": "*Der Nachtzug spart nicht nur Zeit, **sondern** auch eine Hotelnacht.* *Sondern* follows a negation (*nicht nur*), and a comma comes before it, as before every *sondern*."
+    },
+    {
+      "id": "den-which-send-verb-to-end",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these connectors send the finite verb to the **end** of their clause? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Try each one in a sentence: *___ es regnet* or *___ regnet es*?",
+        "Three of them are subordinating conjunctions; the others are adverbs or stand at position 0."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "obwohl",
+          "correct": true,
+          "feedback": "Yes: *obwohl es regnet*."
+        },
+        {
+          "id": "b",
+          "label": "indem",
+          "correct": true,
+          "feedback": "Yes: *indem man die Heizung senkt*."
+        },
+        {
+          "id": "c",
+          "label": "sobald",
+          "correct": true,
+          "feedback": "Yes: *sobald die Ergebnisse vorliegen*."
+        },
+        {
+          "id": "d",
+          "label": "trotzdem",
+          "correct": false,
+          "feedback": "Not this one: *trotzdem* is an adverb, followed by the verb: *Trotzdem gehen wir.*"
+        },
+        {
+          "id": "e",
+          "label": "denn",
+          "correct": false,
+          "feedback": "Not this one: *denn* stands at position 0 and nothing moves: *denn es regnet*."
+        },
+        {
+          "id": "f",
+          "label": "folglich",
+          "correct": false,
+          "feedback": "Not this one: *folglich* is an adverb with inversion: *Folglich bleiben wir zu Hause.*"
+        }
+      ],
+      "solution": "**Obwohl, indem** and **sobald** are subordinating conjunctions: their clauses end with the finite verb. *Trotzdem* and *folglich* are adverbs, followed by the verb when they come first; *denn* stands outside the clause at position 0."
+    },
+    {
+      "id": "den-sanduhr-strongest-last",
+      "type": "choice",
+      "prompt": "You are writing a dialectical Erörterung arranged as a *Sanduhr* (hourglass) and you support the proposal. Which argument comes **last**, just before the Schluss?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The essay should end on the point that best supports your position.",
+        "The hourglass narrows through the other side and widens again through yours."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Your own side's strongest argument",
+          "correct": true,
+          "feedback": "Yes. The opposing side comes first, from its strongest point to its weakest; then your side, from weakest to strongest, so the reader reaches the Fazit with your best point in mind."
+        },
+        {
+          "id": "b",
+          "label": "The other side's strongest argument",
+          "correct": false,
+          "feedback": "Not yet: that opens the main part. Ending on it would hand the last word to the side you disagree with."
+        },
+        {
+          "id": "c",
+          "label": "Your own side's weakest argument",
+          "correct": false,
+          "feedback": "Not yet: the weakest point of your side comes first in your half, where it matters least."
+        },
+        {
+          "id": "d",
+          "label": "A new argument that you save for the Schluss",
+          "correct": false,
+          "feedback": "Not yet: the Schluss weighs and concludes; new arguments belong in the main part."
+        }
+      ],
+      "solution": "In the *Sanduhr* order, the other side's arguments run from strongest to weakest and yours from weakest to **strongest**, so your best argument comes just before the *Fazit*. The alternative, *Pingpong*, answers each argument in turn."
+    }
+  ]
+}
