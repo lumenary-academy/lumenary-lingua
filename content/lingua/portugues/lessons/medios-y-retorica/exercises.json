@@ -1,0 +1,256 @@
+{
+  "lesson": "medios-y-retorica",
+  "exercises": [
+    {
+      "id": "ptes-medios-titular-presente",
+      "type": "choice",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "Lees este titular en un periódico portugués: *Ministra da Saúde apresenta demissão.* ¿Qué ha pasado?",
+      "options": [
+        { "id": "a", "label": "La ministra ya ha dimitido.", "correct": true, "feedback": "¡Eso es! En los titulares, el presente cuenta un hecho reciente que ya ocurrió." },
+        { "id": "b", "label": "La ministra está pensando en dimitir.", "correct": false, "feedback": "Todavía no: para una intención, el titular diría *pondera demitir-se* o *admite sair*. El presente del titular cuenta un hecho." },
+        { "id": "c", "label": "La ministra dimitirá dentro de unos meses.", "correct": false, "feedback": "Todavía no: para el futuro, el titular usaría *vai apresentar* o una fecha (*apresenta amanhã*)." },
+        { "id": "d", "label": "La ministra dimite todos los años.", "correct": false, "feedback": "Todavía no: no es un presente habitual. Es el presente periodístico, que cuenta lo que acaba de pasar." }
+      ],
+      "hints": [
+        "Pasa lo mismo en los titulares en español.",
+        "No hay ninguna fecha ni ningún *vai*: es un hecho ya ocurrido."
+      ],
+      "solution": "En los titulares, el **presente** cuenta un hecho reciente ya ocurrido: la ministra **ha dimitido** o **dimitió**. En el cuerpo de la noticia se dirá en pretérito perfeito: *A ministra apresentou ontem a demissão.*"
+    },
+    {
+      "id": "ptes-medios-jornal-materia",
+      "type": "choice",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "prompt": "Una amiga brasileña te escribe: *Li uma matéria ótima no jornal sobre a sua cidade.* ¿Qué ha leído?",
+      "options": [
+        { "id": "a", "label": "Un artículo muy bueno en el periódico.", "correct": true, "feedback": "¡Muy bien! En Brasil, *matéria* es un artículo periodístico, y *jornal* es el periódico." },
+        { "id": "b", "label": "Una asignatura muy buena en el diario de clase.", "correct": false, "feedback": "Todavía no: en una redacción brasileña, *matéria* no es una asignatura sino un artículo." },
+        { "id": "c", "label": "Un tema interesante en un libro sobre el salario.", "correct": false, "feedback": "Todavía no: *jornal* no es el «jornal» español (la paga de un día), sino el periódico." },
+        { "id": "d", "label": "Un anuncio en una revista.", "correct": false, "feedback": "Casi: es algo publicado, pero no un anuncio (*anúncio*) ni una revista (*revista*): es un artículo en el periódico." }
+      ],
+      "hints": [
+        "Las dos palabras son falsos amigos.",
+        "Piensa en lo que se lee en un periódico."
+      ],
+      "solution": "Ha leído **un artículo muy bueno en el periódico**. *A matéria* (en Brasil) es un artículo o un reportaje, y *o jornal* es el periódico en los dos países."
+    },
+    {
+      "id": "ptes-medios-teria-recebido",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "*Segundo fontes ligadas ao ministério, o ministro teria recebido o relatório em maio.* ¿Qué afirma el periódico?",
+      "options": [
+        { "id": "a", "label": "Que, según unas fuentes, el ministro habría recibido el informe en mayo, sin confirmarlo.", "correct": true, "feedback": "¡Exacto! El condicional (*teria recebido*) marca una información no confirmada por el periódico." },
+        { "id": "b", "label": "Que el ministro recibió el informe en mayo, y es seguro.", "correct": false, "feedback": "Todavía no: si fuera seguro, diría *recebeu*. El condicional toma distancia." },
+        { "id": "c", "label": "Que el ministro tendría que haber recibido el informe en mayo.", "correct": false, "feedback": "Casi: es un calco tentador, pero *teria recebido* no expresa obligación; para eso se diría *deveria ter recebido*." },
+        { "id": "d", "label": "Que el ministro recibirá el informe en mayo.", "correct": false, "feedback": "Todavía no: no es un futuro. *Teria recebido* habla de un hecho pasado no confirmado." }
+      ],
+      "hints": [
+        "Fíjate en la fuente: *fontes ligadas ao ministério*, sin nombre.",
+        "*Teria recebido* equivale a «habría recibido»."
+      ],
+      "solution": "El periódico dice que, **según fuentes anónimas, el ministro habría recibido el informe en mayo**, y no lo da por confirmado. Es el condicional del rumor, muy frecuente en la prensa brasileña; la portuguesa prefiere *terá recebido*."
+    },
+    {
+      "id": "ptes-medios-reescribir-rumor",
+      "type": "text",
+      "lang": "pt",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "El periódico no ha podido confirmar este dato. Reescribe la frase marcándolo en el verbo, como en la prensa brasileña o en la portuguesa:\n\n*O empresário recebeu o dinheiro.*",
+      "answers": [
+        "O empresário teria recebido o dinheiro",
+        "O empresário terá recebido o dinheiro"
+      ],
+      "feedback": [
+        { "match": "O empresário tinha recebido o dinheiro", "message": "Casi: *tinha recebido* es «había recibido», un pluscuamperfecto que afirma el hecho. Para la información no confirmada: *teria* o *terá recebido*." },
+        { "match": "O empresário receberia o dinheiro", "message": "Casi: *receberia* es «recibiría», un condicional simple que suena a futuro. Para un hecho pasado no confirmado, usa el compuesto: *teria recebido*." },
+        { "match": "O empresário teria recibido o dinheiro", "message": "Casi: la forma es la buena, pero el participio portugués es *recebido*, con e." },
+        { "match": "O empresário habria recebido o dinheiro", "message": "Todavía no: *habría* es español. En portugués, el auxiliar es *ter*: *teria recebido*." }
+      ],
+      "hints": [
+        "Necesitas un tiempo compuesto con *ter* y el participio *recebido*.",
+        "Brasil prefiere el condicional (*teria*); Portugal, el futuro (*terá*)."
+      ],
+      "solution": "**O empresário teria recebido o dinheiro** (condicional, frecuente en Brasil) o **O empresário terá recebido o dinheiro** (futuro compuesto, preferido por la prensa portuguesa). Las dos equivalen a «el empresario habría recibido el dinero»."
+    },
+    {
+      "id": "ptes-medios-atribucion",
+      "type": "choice",
+      "multiple": true,
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Marca **todas** las expresiones que **atribuyen** una información a una fuente.",
+      "options": [
+        { "id": "a", "label": "segundo a polícia", "correct": true, "feedback": "Sí: *segundo* es la forma más neutra de atribuir." },
+        { "id": "b", "label": "de acordo com o relatório", "correct": true, "feedback": "Sí: atribuye el dato a un documento." },
+        { "id": "c", "label": "fonte próxima do Governo", "correct": true, "feedback": "Sí: atribuye el dato a una fuente anónima, cercana al Gobierno." },
+        { "id": "d", "label": "ora", "correct": false, "feedback": "Todavía no: *ora* es un conector argumentativo («pues bien»), típico de las columnas de opinión, no de la atribución." },
+        { "id": "e", "label": "pelos vistos", "correct": false, "feedback": "Todavía no: *pelos vistos* («por lo visto») no nombra ninguna fuente, y a menudo se usa con ironía." }
+      ],
+      "hints": [
+        "Busca las expresiones que dicen **de dónde** viene un dato.",
+        "Tres de las cinco lo hacen; las otras dos son retórica."
+      ],
+      "solution": "Atribuyen **segundo a polícia**, **de acordo com o relatório** y **fonte próxima do Governo**. *Ora* y *pelos vistos* pertenecen a la retórica de la opinión, no a la atribución."
+    },
+    {
+      "id": "ptes-medios-e-preso",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Titular de un periódico brasileño: *Homem é preso após assalto a farmácia.* ¿Qué ha pasado?",
+      "options": [
+        { "id": "a", "label": "Un hombre fue detenido después de asaltar una farmacia.", "correct": true, "feedback": "¡Muy bien! *É preso* es una pasiva en presente que, en el titular, cuenta un hecho ya ocurrido." },
+        { "id": "b", "label": "Un hombre que es preso asaltó una farmacia.", "correct": false, "feedback": "Todavía no: *é preso* no describe a un preso; es la pasiva de *prender* (detener)." },
+        { "id": "c", "label": "Un hombre está preso desde hace años por asaltar una farmacia.", "correct": false, "feedback": "Casi: el hombre está detenido, pero el titular cuenta una detención reciente, no una situación antigua." },
+        { "id": "d", "label": "Un hombre se siente atrapado en una farmacia.", "correct": false, "feedback": "Todavía no: *preso* puede significar «atrapado», pero en un titular con *assalto* es claramente una detención." }
+      ],
+      "hints": [
+        "*Prender* en portugués es «detener», «arrestar».",
+        "Los titulares brasileños suelen conservar *é* en la pasiva: *é preso*, *é eleito*, *é condenado*."
+      ],
+      "solution": "**Un hombre fue detenido después de asaltar una farmacia.** Los titulares brasileños cuentan el pasado con la pasiva en presente (*é preso*). Un titular portugués diría más bien *Homem detido após assalto a farmácia*."
+    },
+    {
+      "id": "ptes-medios-ora",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "En una columna: *A câmara diz que não há dinheiro. Ora, no ano passado gastou dois milhões em fogos de artifício.* ¿Qué hace aquí *ora*?",
+      "options": [
+        { "id": "a", "label": "Introduce el dato que desmonta lo que dice la cámara, como «pues bien» o «ahora bien».", "correct": true, "feedback": "¡Exacto! *Ora* es el giro del razonamiento: presenta el dato que contradice la tesis contraria." },
+        { "id": "b", "label": "Significa «ahora»: el gasto se está haciendo en este momento.", "correct": false, "feedback": "Todavía no: «ahora» es *agora*. Además, el gasto fue *no ano passado*." },
+        { "id": "c", "label": "Es una errata por *hora*.", "correct": false, "feedback": "Todavía no: *hora* (con h) es la hora del reloj. *Ora*, sin h, es un conector." },
+        { "id": "d", "label": "Indica una alternancia, como «unas veces… otras».", "correct": false, "feedback": "Casi: *ora… ora…* tiene ese valor, pero solo cuando se repite (*ora promete, ora recua*). Aquí aparece una vez, para argumentar." }
+      ],
+      "hints": [
+        "Lee la primera frase: es lo que afirma la cámara.",
+        "¿La segunda frase la apoya o la contradice?"
+      ],
+      "solution": "*Ora* introduce **el dato que desmonta el argumento contrario**, como «pues bien» o «ahora bien»: la cámara dice que no hay dinero, pero gastó dos millones en fuegos artificiales. No es *agora* (ahora) ni *hora* (la hora)."
+    },
+    {
+      "id": "ptes-medios-pivo",
+      "type": "text",
+      "lang": "pt-PT",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "En Portugal, ¿cómo se llama al periodista que presenta el telediario? Escribe **una palabra**.",
+      "answers": ["pivô", "o pivô", "a pivô", "pivot", "o pivot", "a pivot"],
+      "feedback": [
+        { "match": "âncora", "message": "Casi: *âncora* es la palabra brasileña. En Portugal se dice *pivô*." },
+        { "match": "o âncora", "message": "Casi: *âncora* es la palabra brasileña. En Portugal se dice *pivô*." },
+        { "match": "pivo", "message": "Casi: lleva acento circunflejo en la última sílaba: *pivô*." },
+        { "match": "presentador", "message": "Todavía no: eso es español. En portugués existe *apresentador*, pero en los informativos de Portugal se dice *pivô*." }
+      ],
+      "hints": [
+        "En Brasil se dice *âncora*.",
+        "La palabra portuguesa viene del francés *pivot*, el eje sobre el que gira algo."
+      ],
+      "solution": "**Pivô** (también escrito *pivot*): el periodista que presenta el informativo en Portugal. En Brasil, *o âncora* o *a âncora*."
+    },
+    {
+      "id": "ptes-medios-alegadamente",
+      "type": "text",
+      "lang": "pt-PT",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "Traduce **una palabra** como lo haría la prensa portuguesa:\n\n*Los comerciantes, **presuntamente**, solo se enteraron por la prensa.*",
+      "answers": ["alegadamente", "supostamente"],
+      "feedback": [
+        { "match": "presuntamente", "message": "Todavía no: es la palabra española. En la prensa portuguesa se dice *alegadamente*." },
+        { "match": "presumivelmente", "message": "Casi: *presumivelmente* existe, pero significa «probablemente». Para marcar la distancia del periódico, se usa *alegadamente*." },
+        { "match": "presumidamente", "message": "Casi: la prensa portuguesa usa *alegadamente* para la información no confirmada." }
+      ],
+      "hints": [
+        "Viene del verbo *alegar*.",
+        "En Brasil se diría más bien *supostamente*."
+      ],
+      "solution": "**Alegadamente**, muy frecuente en la prensa portuguesa: *Os comerciantes alegadamente só souberam da proposta pela imprensa.* *Supostamente* también es correcto, y es la forma preferida en Brasil."
+    },
+    {
+      "id": "ptes-medios-ironia",
+      "type": "choice",
+      "difficulty": "core",
+      "mode": "H",
+      "prompt": "¿Cuál de estas frases de la columna de la lección es **irónica**?",
+      "options": [
+        { "id": "a", "label": "Pelo visto, é essa a política de mobilidade da cidade.", "correct": true, "feedback": "¡Muy bien! La columnista finge creer que la «solución» de comprarse un coche es la política oficial: es un reproche disfrazado." },
+        { "id": "b", "label": "Doze mil passagens por semana.", "correct": false, "feedback": "Todavía no: es un dato, presentado en una frase corta para que pese. No dice lo contrario de lo que piensa." },
+        { "id": "c", "label": "A prefeitura diz que as linhas dão prejuízo.", "correct": false, "feedback": "Todavía no: aquí la columnista resume, sin ironía, el argumento de la alcaldía, antes de rebatirlo con *Ora…*" },
+        { "id": "d", "label": "Para eles, o ônibus noturno não é um luxo.", "correct": false, "feedback": "Todavía no: es una afirmación directa, que la columnista cree al pie de la letra." }
+      ],
+      "hints": [
+        "La ironía dice lo contrario de lo que quiere decir.",
+        "*Pelo visto* («por lo visto») suele llevar retintín en las columnas."
+      ],
+      "solution": "**Pelo visto, é essa a política de mobilidade da cidade** es irónica: la columnista no cree que comprarse un coche sea una política de transporte, y lo dice fingiendo que sí. *Pelo visto* (en Portugal, *pelos vistos*) es un marcador frecuente de ironía."
+    },
+    {
+      "id": "ptes-medios-pregunta-retorica",
+      "type": "choice",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "*Ora, desde quando transporte público existe para dar lucro?* ¿Qué hace realmente la columnista con esta pregunta?",
+      "options": [
+        { "id": "a", "label": "Afirma que el transporte público no tiene por qué dar beneficios.", "correct": true, "feedback": "¡Eso es! Es una pregunta retórica: la respuesta («desde nunca») se da por sabida." },
+        { "id": "b", "label": "Pide a la alcaldía la fecha exacta en que empezó a dar pérdidas.", "correct": false, "feedback": "Todavía no: es una lectura literal. Nadie espera una fecha como respuesta." },
+        { "id": "c", "label": "Reconoce que el transporte da pérdidas y por eso hay que cerrarlo.", "correct": false, "feedback": "Todavía no: es justo lo contrario. Con *Ora* rebate el argumento de las pérdidas." },
+        { "id": "d", "label": "Duda sinceramente y pide la opinión de los lectores.", "correct": false, "feedback": "Casi: implica al lector, pero no hay duda sincera: la columnista tiene clara su respuesta." }
+      ],
+      "hints": [
+        "¿Espera la columnista una respuesta?",
+        "Fíjate en *Ora*, que da la vuelta al argumento anterior."
+      ],
+      "solution": "Es una **pregunta retórica**: equivale a afirmar que **el transporte público no existe para dar beneficios**, igual que el alumbrado o el centro de salud. Con *Ora* delante, desmonta el argumento de la alcaldía (*as linhas dão prejuízo*)."
+    },
+    {
+      "id": "ptes-medios-fechamento",
+      "type": "text",
+      "lang": "pt-BR",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "Completa la fórmula de la prensa brasileña con **una palabra**:\n\n*Procurada, a prefeitura não se manifestou até o ___ desta edição.*",
+      "answers": ["fechamento"],
+      "feedback": [
+        { "match": "fecho", "message": "Casi: *fecho* es la forma portuguesa (*até ao fecho desta edição*). La brasileña es *até o fechamento*." },
+        { "match": "cierre", "message": "Todavía no: eso es español. Piensa en el verbo *fechar* (cerrar)." },
+        { "match": "fechamiento", "message": "Casi: el sufijo portugués es *-mento*, no *-miento*: *fechamento*." }
+      ],
+      "hints": [
+        "Viene del verbo *fechar*, «cerrar».",
+        "El sufijo es *-mento*, como en *pagamento*."
+      ],
+      "solution": "**Fechamento**: *Procurada, a prefeitura não se manifestou até o fechamento desta edição.* En Portugal: *Contactada pelo nosso jornal, a câmara não respondeu até ao fecho desta edição.*"
+    },
+    {
+      "id": "ptes-medios-titular-completo",
+      "type": "text",
+      "lang": "pt-PT",
+      "difficulty": "stretch",
+      "mode": "H",
+      "prompt": "Convierte este titular portugués en una frase completa en pasado (pasiva con *ser*):\n\n*Suspeito detido em Braga*",
+      "answers": [
+        "Um suspeito foi detido em Braga",
+        "O suspeito foi detido em Braga",
+        "Foi detido um suspeito em Braga",
+        "Foi detido em Braga um suspeito"
+      ],
+      "feedback": [
+        { "match": "Suspeito é detido em Braga", "message": "Casi: así sería un titular brasileño, en presente. La frase completa en pasado pide *foi detido* y un artículo: *Um suspeito foi detido em Braga*." },
+        { "match": "Suspeito foi detido em Braga", "message": "Casi: el verbo está bien, pero en una frase completa el sustantivo necesita un artículo: *Um suspeito* o *O suspeito*." },
+        { "match": "Um suspeito foi detenido em Braga", "message": "Casi: el participio portugués es *detido*, no *detenido*." }
+      ],
+      "hints": [
+        "Al titular le faltan el artículo y el verbo *ser*.",
+        "En pasado: *foi* + participio."
+      ],
+      "solution": "**Um suspeito foi detido em Braga** (o *O suspeito*, si ya se ha hablado de él). El titular portugués suprime el artículo y el auxiliar; uno brasileño diría *Suspeito é preso em…*, con el auxiliar en presente."
+    }
+  ]
+}

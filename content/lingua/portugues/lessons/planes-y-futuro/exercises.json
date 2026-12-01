@@ -1,0 +1,334 @@
+{
+  "lesson": "planes-y-futuro",
+  "exercises": [
+    {
+      "id": "ptes-futuro-vou-viajar",
+      "type": "choice",
+      "prompt": "¿Cómo se dice en portugués **Voy a viajar en julio**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Entre *ir* y el infinitivo, el portugués no pone nada.",
+        "La «a» del español desaparece: *vou* + infinitivo."
+      ],
+      "solution": "**Vou viajar em julho.** En portugués, *ir* + infinitivo va sin preposición: *vou viajar*, *vamos jantar*, *vai chover*. La «a» solo aparece delante de un lugar (*vou a Sintra*, *vou ao mercado*).",
+      "options": [
+        { "id": "a", "label": "Vou viajar em julho.", "correct": true, "feedback": "¡Muy bien! *Vou* + infinitivo, sin «a»." },
+        { "id": "b", "label": "Vou a viajar em julho.", "correct": false, "feedback": "Todavía no: es el error más típico del hispanohablante. Delante de un infinitivo no va «a»: *vou viajar*." },
+        { "id": "c", "label": "Vou de viajar em julho.", "correct": false, "feedback": "Todavía no: tampoco va *de*. Solo *vou* + infinitivo: *vou viajar*." },
+        { "id": "d", "label": "Irei a viajar em julho.", "correct": false, "feedback": "Todavía no: *irei* ya es futuro, y además sobra la «a». Lo natural es *vou viajar*; en un texto formal, *viajarei*." }
+      ]
+    },
+    {
+      "id": "ptes-futuro-estudar-portugues",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Traduce: **Voy a estudiar portugués esta noche.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Ir* + infinitivo, sin «a».",
+        "«Esta noche» puede ser *hoje à noite*, *esta noite* o, en Portugal, *logo à noite*."
+      ],
+      "solution": "**Vou estudar português hoje à noite** (o *esta noite*; en Portugal también *logo à noite*). *Vou* + infinitivo, sin «a», y *português* con tilde en la *ê*.",
+      "answers": [
+        "Vou estudar português hoje à noite",
+        "Eu vou estudar português hoje à noite",
+        "Vou estudar português esta noite",
+        "Eu vou estudar português esta noite",
+        "Vou estudar português logo à noite",
+        "Eu vou estudar português logo à noite",
+        "Hoje à noite vou estudar português",
+        "Hoje à noite eu vou estudar português",
+        "Hoje à noite, vou estudar português",
+        "Hoje à noite, eu vou estudar português",
+        "Esta noite vou estudar português",
+        "Esta noite eu vou estudar português",
+        "Esta noite, vou estudar português",
+        "Logo à noite vou estudar português",
+        "Logo à noite, vou estudar português"
+      ],
+      "feedback": [
+        { "match": "Vou a estudar português hoje à noite", "message": "Casi: sobra la «a». Se dice *vou estudar*, sin preposición." },
+        { "match": "Vou a estudar português esta noite", "message": "Casi: sobra la «a». Se dice *vou estudar*, sin preposición." },
+        { "match": "Eu vou a estudar português esta noite", "message": "Casi: sobra la «a». Se dice *vou estudar*, sin preposición." },
+        { "match": "Vou estudar portugués esta noite", "message": "Casi: en portugués la tilde es circunfleja: *português*." },
+        { "match": "Vou estudar português esta noche", "message": "Casi: «noche» es *noite*: *esta noite* o *hoje à noite*." }
+      ]
+    },
+    {
+      "id": "ptes-futuro-daqui-a",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Traduce: **Vuelvo dentro de dos días.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Dentro de» + tiempo, contando desde ahora, es *daqui a*.",
+        "«Dos» es *dois* (con un sustantivo masculino como *dias*)."
+      ],
+      "solution": "**Volto daqui a dois dias.** *Daqui a* cuenta desde ahora hacia el futuro (*daqui a uma hora*, *daqui a um mês*); *há* cuenta hacia el pasado (*há dois dias*, hace dos días). *Dentro de dois dias* también es correcto, pero *daqui a* es lo más corriente.",
+      "answers": [
+        "Volto daqui a dois dias",
+        "Eu volto daqui a dois dias",
+        "Daqui a dois dias volto",
+        "Daqui a dois dias eu volto",
+        "Daqui a dois dias, volto",
+        "Daqui a dois dias, eu volto",
+        "Vou voltar daqui a dois dias",
+        "Eu vou voltar daqui a dois dias",
+        "Volto dentro de dois dias",
+        "Eu volto dentro de dois dias",
+        "Dentro de dois dias volto",
+        "Estou de volta daqui a dois dias"
+      ],
+      "feedback": [
+        { "match": "Volto em dois dias", "message": "Casi: *em dois dias* indica sobre todo cuánto se tarda (*Li o livro em dois dias*). Para «dentro de dos días», *daqui a dois dias*." },
+        { "match": "Volto há dois dias", "message": "Todavía no: *há dois dias* es «hace dos días», hacia el pasado. Hacia el futuro, *daqui a dois dias*." },
+        { "match": "Volto daqui a dos dias", "message": "Casi: «dos» es *dois*: *daqui a dois dias*." },
+        { "match": "Volto dentro de dos dias", "message": "Casi: «dos» es *dois*. Y lo más corriente es *daqui a dois dias*." }
+      ]
+    },
+    {
+      "id": "ptes-futuro-fazer-futuro",
+      "type": "choice",
+      "prompt": "¿Cuál es el futuro simple de *fazer* para *eu*? (yo haré)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Es uno de los tres futuros irregulares, junto con *dizer* y *trazer*.",
+        "Pierde una sílaba, como el español «haré»."
+      ],
+      "solution": "**farei.** *Fazer*, *dizer* y *trazer* pierden una sílaba en el futuro: *farei*, *direi*, *trarei*, igual que «haré», «diré», «traeré». Todos los demás verbos forman el futuro con el infinitivo entero: *falarei*, *comerei*, *partirei*.",
+      "options": [
+        { "id": "a", "label": "farei", "correct": true, "feedback": "¡Exacto! *Farei*, como «haré»." },
+        { "id": "b", "label": "fazerei", "correct": false, "feedback": "Todavía no: *fazer* es irregular y pierde una sílaba, como «haré»: *farei*." },
+        { "id": "c", "label": "fizerei", "correct": false, "feedback": "Todavía no: *fiz-* es la raíz del pasado (*fiz*, *fizemos*). El futuro es *farei*." },
+        { "id": "d", "label": "faré", "correct": false, "feedback": "Casi: así sería en catalán. En portugués, la terminación de *eu* es *-ei*: *farei*." }
+      ]
+    },
+    {
+      "id": "ptes-futuro-amanha-eles",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Completa: *Amanhã eles ___ com a diretora.* (Mañana hablan / van a hablar con la directora.) Marca **todas** las formas correctas.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Para el futuro sirven tres cosas: el presente, *ir* + infinitivo y el futuro simple.",
+        "Una de las formas es pasado, y otra lleva una preposición que sobra."
+      ],
+      "solution": "**falam, vão falar, falarão.** El presente sirve para planes cercanos (*Amanhã eles falam…*), *ir* + infinitivo es lo más corriente (*vão falar*) y el futuro simple suena formal (*falarão*). *Falaram* es pasado (hablaron), aunque suene casi igual que *falarão*: el acento está en otra sílaba. *Vão a falar* lleva una «a» que sobra.",
+      "options": [
+        { "id": "a", "label": "falam", "correct": true, "feedback": "Sí: con *amanhã*, el presente vale para un plan decidido, igual que en español." },
+        { "id": "b", "label": "vão falar", "correct": true, "feedback": "Sí: *ir* + infinitivo, la forma más corriente." },
+        { "id": "c", "label": "falarão", "correct": true, "feedback": "Sí: el futuro simple, correcto aunque algo formal." },
+        { "id": "d", "label": "falaram", "correct": false, "feedback": "Todavía no: *falaram* (fa-LA-ram) es pasado, «hablaron». El futuro es *falarão* (fa-la-RÃO)." },
+        { "id": "e", "label": "vão a falar", "correct": false, "feedback": "Todavía no: entre *ir* y el infinitivo no va «a»: *vão falar*." }
+      ]
+    },
+    {
+      "id": "ptes-futuro-hei-de",
+      "type": "choice",
+      "prompt": "Una amiga portuguesa te dice: *Hei de voltar a Lisboa.* ¿Qué quiere decir?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Haver de* + infinitivo mira al futuro.",
+        "No es una obligación, como el español «he de»: es una decisión o una certeza."
+      ],
+      "solution": "**Algún día volverá a Lisboa: lo tiene decidido.** *Haver de* + infinitivo expresa una intención firme o una convicción sobre el futuro. El español «he de volver» suena a obligación; para eso el portugués usa *tenho de voltar* o *tenho que voltar*.",
+      "options": [
+        { "id": "a", "label": "Algún día volverá a Lisboa: lo tiene decidido.", "correct": true, "feedback": "¡Eso es! *Haver de* = intención firme, «volveré, ya verás»." },
+        { "id": "b", "label": "Tiene la obligación de volver a Lisboa.", "correct": false, "feedback": "Todavía no: así funciona el español «he de». En portugués, la obligación es *tenho de voltar*; *hei de voltar* es una decisión." },
+        { "id": "c", "label": "Ha vuelto a Lisboa.", "correct": false, "feedback": "Todavía no: *hei* viene de *haver*, pero aquí no forma un pasado. *Hei de* + infinitivo mira al futuro." },
+        { "id": "d", "label": "Quizá vuelva a Lisboa, no lo sabe.", "correct": false, "feedback": "Todavía no: es lo contrario de una duda. *Hei de* expresa seguridad." }
+      ]
+    },
+    {
+      "id": "ptes-futuro-esta-chovendo",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Miras por la ventana. Di en portugués: **Está lloviendo.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "El verbo es *chover*.",
+        "Progresivo de Brasil: *estar* + gerundio; de Portugal: *estar a* + infinitivo."
+      ],
+      "solution": "**Está chovendo** (Brasil) o **Está a chover** (Portugal). El verbo es *chover*, con *o*, y la lluvia es *a chuva*. También puedes decir simplemente *Chove*.",
+      "answers": [
+        "Está chovendo",
+        "Está a chover",
+        "Tá chovendo",
+        "Chove",
+        "Está chovendo agora",
+        "Está a chover agora",
+        "Agora está chovendo",
+        "Agora está a chover"
+      ],
+      "feedback": [
+        { "match": "Está llovendo", "message": "Casi: en portugués, «llover» es *chover*: *Está chovendo* o *Está a chover*." },
+        { "match": "Está chuvendo", "message": "Casi: el verbo es *chover*, con *o*: *Está chovendo*. *Chuva* es el sustantivo." },
+        { "match": "Está chuvando", "message": "Casi: el verbo es *chover*: *Está chovendo* (Brasil) o *Está a chover* (Portugal)." },
+        { "match": "Está a chovendo", "message": "Casi: o *está chovendo* (Brasil) o *está a chover* (Portugal), sin mezclar las dos." }
+      ]
+    },
+    {
+      "id": "ptes-futuro-hace-frio",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Traduce: **Hoy hace mucho frío.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Para el tiempo sirven *estar* y *fazer*: *está frio*, *faz frio*.",
+        "«Mucho» delante de *frio* es *muito*."
+      ],
+      "solution": "**Hoje está muito frio** o **Hoje faz muito frio**: las dos se usan en Brasil y en Portugal. Para lo que siente una persona se dice *estar com*: *Estou com frio* (tengo frío).",
+      "answers": [
+        "Hoje está muito frio",
+        "Hoje faz muito frio",
+        "Está muito frio hoje",
+        "Faz muito frio hoje",
+        "Hoje, está muito frio",
+        "Hoje, faz muito frio",
+        "Hoje tá muito frio",
+        "Tá muito frio hoje"
+      ],
+      "feedback": [
+        { "match": "Hoje hace muito frio", "message": "Casi: «hacer» es *fazer*: *faz muito frio* (o *está muito frio*)." },
+        { "match": "Hoje tem muito frio", "message": "Todavía no: para el tiempo se dice *está* o *faz*: *Hoje está muito frio*." },
+        { "match": "Hoje estou com muito frio", "message": "Casi: eso es «hoy tengo mucho frío», lo que sientes tú. Para el tiempo: *Hoje está muito frio*." },
+        { "match": "Hoje faz mucho frio", "message": "Casi: «mucho» es *muito*: *Hoje faz muito frio*." }
+      ]
+    },
+    {
+      "id": "ptes-futuro-palabras-lisboa",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Estás en Lisboa, organizando un viaje. ¿Qué palabras vas a oír allí? Marca **todas** las que se usan en Portugal.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En Portugal, el tren y el autobús tienen nombres propios.",
+        "*Ônibus* y *trem* son las palabras de Brasil."
+      ],
+      "solution": "**comboio, autocarro, bilhete.** En Portugal se viaja de *comboio* (tren) o de *autocarro* (autobús) con un *bilhete*. En Brasil, las mismas cosas son *trem*, *ônibus* y, para un viaje, *passagem*. Ninguna forma es mejor que la otra: en cada país te entenderán las dos, pero oirás la suya.",
+      "options": [
+        { "id": "a", "label": "comboio", "correct": true, "feedback": "Sí: el tren, en Portugal." },
+        { "id": "b", "label": "autocarro", "correct": true, "feedback": "Sí: el autobús, en Portugal." },
+        { "id": "c", "label": "bilhete", "correct": true, "feedback": "Sí: el billete o boleto, en Portugal." },
+        { "id": "d", "label": "ônibus", "correct": false, "feedback": "Todavía no: es la palabra de Brasil. En Lisboa te entenderán, pero allí se dice *autocarro*." },
+        { "id": "e", "label": "trem", "correct": false, "feedback": "Todavía no: es la palabra de Brasil. En Portugal, *comboio*." }
+      ]
+    },
+    {
+      "id": "ptes-futuro-cinema-sabado",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Invita a una amiga. Traduce: **¿Vamos al cine el sábado?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*A* + *o* se contrae en *ao*.",
+        "«El sábado» es *no sábado*, y «cine» es *cinema*."
+      ],
+      "solution": "**Vamos ao cinema no sábado?** *A + o = ao*; los días llevan *no* (*no sábado*, *na sexta*), y el cine es *o cinema*. En Brasil también se oye *Vamos ao cinema sábado?*, sin *no*.",
+      "answers": [
+        "Vamos ao cinema no sábado",
+        "Vamos ao cinema sábado",
+        "No sábado vamos ao cinema",
+        "No sábado, vamos ao cinema",
+        "Vamos no sábado ao cinema",
+        "Vamos ao cinema este sábado",
+        "Vamos ao cinema neste sábado",
+        "Bora ao cinema no sábado"
+      ],
+      "feedback": [
+        { "match": "Vamos al cinema no sábado", "message": "Casi: *a + o* se contrae en *ao*: *Vamos ao cinema*." },
+        { "match": "Vamos a o cinema no sábado", "message": "Casi: *a + o* se escribe junto: *ao cinema*." },
+        { "match": "Vamos ao cine no sábado", "message": "Casi: el cine es *o cinema*." },
+        { "match": "Vamos ao cinema o sábado", "message": "Casi: con los días se usa *no*: *no sábado*." },
+        { "match": "Vamos a ir ao cinema no sábado", "message": "Casi: sobra la «a». Además, basta con *Vamos ao cinema no sábado?*" }
+      ]
+    },
+    {
+      "id": "ptes-futuro-decir-que-no",
+      "type": "choice",
+      "prompt": "Un amigo te invita a una cena, pero ese día no puedes. ¿Qué respuesta es natural?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Busca una disculpa y una puerta abierta para otro día.",
+        "Cuidado con los calcos de «quedar»."
+      ],
+      "solution": "**Que pena, não posso. Fica para a próxima!** Es una negativa amable que deja el plan para otra ocasión. Para «quedar con alguien» se dice *combinar* o *encontrar-se*, y *ficar com alguém* significa, en Brasil, tener un rollo con esa persona.",
+      "options": [
+        { "id": "a", "label": "Que pena, não posso. Fica para a próxima!", "correct": true, "feedback": "¡Perfecto! Amable y natural en Brasil y en Portugal." },
+        { "id": "b", "label": "Não posso, quedamos outro dia.", "correct": false, "feedback": "Todavía no: en portugués *quedar* es un verbo raro y literario («quedarse quieto»), y nunca sirve para citas. Para quedar con alguien: *A gente combina outro dia* o *Encontramo-nos outro dia*." },
+        { "id": "c", "label": "Não posso, mas fico com você outro dia.", "correct": false, "feedback": "¡Cuidado! En Brasil, *ficar com alguém* es tener un rollo pasajero con esa persona. Di *a gente se encontra outro dia*." },
+        { "id": "d", "label": "Não vou a poder.", "correct": false, "feedback": "Todavía no: sobra la «a» (*não vou poder*), y además lo natural es *não posso*." }
+      ]
+    },
+    {
+      "id": "ptes-futuro-comboio-partira",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Escribe la frase de un aviso de la estación, **en futuro simple**: «El tren saldrá a las nueve.» (Sirven *partir* o *sair*.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Futuro simple: infinitivo + *-á* para la tercera persona: *partirá*, *sairá*.",
+        "«A las nueve» es *às nove* (*a + as*). El tren: *o comboio* (Portugal) u *o trem* (Brasil)."
+      ],
+      "solution": "**O comboio partirá às nove** (Portugal) o **O trem partirá às nove** (Brasil); también con *sairá*. El futuro simple es el infinitivo entero + *-á*, y la hora lleva *às* (*a + as*). En la conversación dirías *O comboio parte às nove* o *O trem vai sair às nove*.",
+      "answers": [
+        "O comboio partirá às nove",
+        "O comboio partirá às 9",
+        "O comboio partirá às nove horas",
+        "O comboio partirá às 9 horas",
+        "O comboio partirá às 9h",
+        "O comboio sairá às nove",
+        "O comboio sairá às 9",
+        "O comboio sairá às nove horas",
+        "O trem partirá às nove",
+        "O trem partirá às 9",
+        "O trem partirá às nove horas",
+        "O trem partirá às 9 horas",
+        "O trem partirá às 9h",
+        "O trem sairá às nove",
+        "O trem sairá às 9",
+        "O trem sairá às nove horas"
+      ],
+      "feedback": [
+        { "match": "O trem salirá às nove", "message": "Casi: «salir» es *sair*, y su futuro, *sairá*." },
+        { "match": "O comboio partirá a las nove", "message": "Casi: «a las» se dice *às* (*a + as*): *às nove*." },
+        { "match": "O comboio vai partir às nove", "message": "Casi: es correcto en la conversación, pero el aviso pide el futuro simple: *partirá*." },
+        { "match": "O trem vai sair às nove", "message": "Casi: es correcto en la conversación, pero el aviso pide el futuro simple: *sairá*." },
+        { "match": "O comboio parte às nove", "message": "Casi: es correcto, pero es presente. El aviso pide el futuro simple: *partirá*." },
+        { "match": "O trem partirá as nove", "message": "Casi: delante de la hora va *às*, con acento grave (*a + as*)." }
+      ]
+    },
+    {
+      "id": "ptes-futuro-semana-que-vem",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "¿Qué expresiones significan **la semana que viene**? Marca **todas** las correctas.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Hay una general, una muy brasileña y una muy portuguesa.",
+        "*Há* mira al pasado, y *passada* también."
+      ],
+      "solution": "**na próxima semana, na semana que vem, para a semana.** La primera se usa en todas partes, la segunda es muy frecuente en Brasil y la tercera es típica de Portugal (como *para o ano*, el año que viene). *Há uma semana* es «hace una semana» y *na semana passada*, «la semana pasada».",
+      "options": [
+        { "id": "a", "label": "na próxima semana", "correct": true, "feedback": "Sí: se usa en Brasil y en Portugal." },
+        { "id": "b", "label": "na semana que vem", "correct": true, "feedback": "Sí: muy frecuente, sobre todo en Brasil." },
+        { "id": "c", "label": "para a semana", "correct": true, "feedback": "Sí: típica de Portugal, como *para o ano*." },
+        { "id": "d", "label": "há uma semana", "correct": false, "feedback": "Todavía no: *há uma semana* es «hace una semana», hacia el pasado." },
+        { "id": "e", "label": "na semana passada", "correct": false, "feedback": "Todavía no: *passada* es «pasada»: la semana que ya terminó." }
+      ]
+    }
+  ]
+}
