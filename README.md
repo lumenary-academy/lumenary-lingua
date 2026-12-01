@@ -39,6 +39,7 @@ src/app/(root)/                   / : picks a language (remembered choice, brows
 src/app/[locale]/page.tsx         /<locale>/ : the front page, in every locale: what Lingua is, its courses, language pairs, the academy, tutors and classes, the owner's other projects
 src/app/[locale]/[course]/        /<locale>/<course>/ and …/<slug>/ : a course and its lessons, only in the course's teaching locale
 src/app/[locale]/about/           /<locale>/about/
+src/app/[locale]/privacy/         /<locale>/privacy/ : the privacy page, content/pages/privacy/en.mdx in English in every locale (date and contact in src/lib/privacy.ts)
 src/app/[locale]/progress/        /<locale>/progress/ : the learner's optional, private progress and achievements
 src/app/achievements.json/        /achievements.json : the courses as achievements need them (levels, lessons, exercises)
 src/app/[locale]/not-found.tsx    the not-found message in the reader's language
@@ -111,6 +112,7 @@ Every non-English interface string is an unreviewed machine draft. Most come fro
 - `lingua.tutors.title`, `lingua.tutors.text`, `lingua.tutors.owner`, `lingua.tutors.link` ("Gideon Tasks", "Gideon Solutions, LLC" and "Lumenary Academy" stay untranslated)
 - `lingua.sameOwner.title`, `lingua.sameOwner.disclosure`, `lingua.sameOwner.prep`, `lingua.sameOwner.games`, `lingua.sameOwner.tax`, `lingua.sameOwner.footer` ("Lumenary Academy" stays untranslated, and so do the project names, which are not in the catalogues: "Lumenary Prep", "Peace Cat Games", "Gideon Tax"; keep Prep's price, "$50", as it is)
 - `nav.progress`, `nav.short.progress`, `achievements.titles.*`, `achievements.descriptions.*` (added on 1 December 2026, with the achievements)
+- `lingua.privacy`, the footer's link to the privacy page (added on 1 December 2026; the page itself is in English only)
 - in @lumenary/core: `footer.openSource`, `footer.sourceCode`, `footer.codeLicence`, `footer.contentLicence`; `achievements.*` (added in 0.2.0); `progress.*` (copied in 0.2.0 from Lumenary Scientia's own unreviewed drafts)
 
 **French, Portuguese, Bengali, Russian and Indonesian** (added on 1 December 2026, with @lumenary/core 0.3.0): every string in `src/i18n/messages/{fr,pt,bn,ru,id}.json`, and every shared string in @lumenary/core's catalogues for the same five, is a new machine draft that no one has reviewed. So is @lumenary/core's `language.draftNote` (the language menu's note) in every locale. The catalogues have no plural syntax, so each string with a number is built to read correctly for any number. Please check these first:
