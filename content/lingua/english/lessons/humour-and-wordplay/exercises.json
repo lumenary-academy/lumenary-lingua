@@ -1,0 +1,219 @@
+{
+  "lesson": "humour-and-wordplay",
+  "exercises": [
+    {
+      "id": "tale-tail-pun",
+      "type": "choice",
+      "prompt": "The Mouse says *\"Mine is a long and a sad tale!\"* and Alice answers *\"It is a long tail, certainly… but why do you call it sad?\"* What kind of wordplay is this?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Say *tale* and *tail* aloud.",
+        "Same sound, different spelling, different meaning."
+      ],
+      "solution": "**A pun on homophones.** *Tale* (a story) and *tail* (the end of an animal) sound the same. Alice hears one where the Mouse meant the other. English has many such pairs (*flour/flower*, *knight/night*), which is one reason it is so rich in puns.",
+      "options": [
+        { "id": "a", "label": "A pun on two words that sound the same", "correct": true, "feedback": "Yes! *Tale* and *tail* are homophones." },
+        { "id": "b", "label": "A spoonerism", "correct": false, "feedback": "Not yet: a spoonerism swaps the first sounds of two words. Here one word is heard as another." },
+        { "id": "c", "label": "A malapropism", "correct": false, "feedback": "Not yet: a malapropism is a wrong word used by mistake to sound learned. Here two correct words sound alike." },
+        { "id": "d", "label": "Sarcasm", "correct": false, "feedback": "Not yet: Alice is puzzled, not mocking. The joke is the sound of *tale* and *tail*." }
+      ]
+    },
+    {
+      "id": "lessons-lessen",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete the Gryphon's joke with one word: **\"That's the reason they're called lessons, because they ______ from day to day.\"**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The lessons last ten hours, then nine, then eight…",
+        "A verb meaning *become less*, which sounds exactly like *lesson*."
+      ],
+      "solution": "**lessen** (become less). The lessons get shorter each day, so the Gryphon pretends that *lessons* comes from *lessen*: a joke on homophones and a false etymology.",
+      "answers": ["lessen", "That's the reason they're called lessons, because they lessen from day to day"],
+      "feedback": [
+        { "match": "lesson", "message": "Almost: it sounds right, but the verb meaning *become less* is spelled *lessen*." },
+        { "match": "decrease", "message": "Almost: that's the meaning, but the joke needs the word that sounds like *lesson*: *lessen*." }
+      ]
+    },
+    {
+      "id": "jerome-deadpan",
+      "type": "choice",
+      "prompt": "*I like work: it fascinates me. I can sit and look at it for hours.* (Jerome K. Jerome, 1889) Where does the humour come from?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "What does a person who *likes work* usually do with it?",
+        "Nothing in the tone announces a joke."
+      ],
+      "solution": "**A deadpan reversal.** *I like work* sounds like a sincere claim; the final sentence reveals he likes *watching* it, not doing it. The joke is delivered with a straight face and no signal, which is what *deadpan* means, and the target is the speaker himself (self-deprecation).",
+      "options": [
+        { "id": "a", "label": "A deadpan reversal: he likes watching work, not doing it.", "correct": true, "feedback": "Yes! The last sentence turns the meaning round, with a straight face." },
+        { "id": "b", "label": "A pun on two meanings of *work*.", "correct": false, "feedback": "Not yet: *work* keeps one meaning throughout. The surprise is in what he does with it." },
+        { "id": "c", "label": "A malapropism: he means *play* instead of *work*.", "correct": false, "feedback": "Not yet: no word is misused. The humour is in the situation the words describe." }
+      ]
+    },
+    {
+      "id": "brunch-portmanteau",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Write the **portmanteau word** for a late-morning meal that blends *breakfast* and *lunch*.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Take the start of one word and the end of the other.",
+        "*br-* + *-unch*."
+      ],
+      "solution": "**brunch** = *br(eakfast)* + *(l)unch*. Lewis Carroll's Humpty Dumpty gave such blends their name: *like a portmanteau, there are two meanings packed up into one word*. Others: *smog* (*smoke* + *fog*), *motel* (*motor* + *hotel*).",
+      "answers": ["brunch"],
+      "feedback": [
+        { "match": "lunchfast", "message": "Almost: a fine invention, but the established word is *brunch*." },
+        { "match": "breaklunch", "message": "Almost: the established blend is shorter: *brunch*." }
+      ]
+    },
+    {
+      "id": "chortle-blend",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lewis Carroll coined **chortle** by blending *chuckle* with another word for a noisy laugh-like sound made through the nose. Write that word.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Ch-* from *chuckle*; *-ortle* from the other word.",
+        "A pig makes this sound; so does a person laughing in scorn."
+      ],
+      "solution": "**snort.** *Chortle* = *chuckle* + *snort*, from \"Jabberwocky\" in *Through the Looking-Glass* (1871): *He chortled in his joy.* It is now an ordinary word for a gleeful laugh. Carroll's *galumph* (*gallop* + *triumph*) also survives.",
+      "answers": ["snort"],
+      "feedback": [
+        { "match": "snore", "message": "Almost: a *snore* is a sleeping sound. The laughing sound through the nose is a *snort*." },
+        { "match": "giggle", "message": "Not yet: *giggle* doesn't fit *-ortle*. The other word is *snort*." }
+      ]
+    },
+    {
+      "id": "malaprop-allegory",
+      "type": "choice",
+      "prompt": "Mrs Malaprop says her niece is *as headstrong as an allegory on the banks of Nile*. Which word does she mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "What lives on the banks of the Nile and is famously stubborn and dangerous?",
+        "The intended word sounds like *allegory*."
+      ],
+      "solution": "**alligator.** Mrs Malaprop chooses an impressive word (*allegory*, a story with a hidden meaning) that sounds like the one she needs. Such errors are called **malapropisms** after her. (Strictly, the Nile has crocodiles, not alligators, but Mrs Malaprop's zoology is no better than her vocabulary.)",
+      "options": [
+        { "id": "a", "label": "alligator", "correct": true, "feedback": "Yes! *Allegory* for *alligator*: a malapropism." },
+        { "id": "b", "label": "allergy", "correct": false, "feedback": "Not yet: an allergy cannot be headstrong or live by a river. She means *alligator*." },
+        { "id": "c", "label": "algebra", "correct": false, "feedback": "Not yet: think of an animal on the riverbank." }
+      ]
+    },
+    {
+      "id": "name-malapropism",
+      "type": "text",
+      "lang": "en",
+      "prompt": "What is the name for the mistake of using a wrong word that sounds like the right one, as in *the very pine-apple of politeness* (for *pinnacle*)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is named after a character in Sheridan's *The Rivals* (1775).",
+        "Her name comes from French *mal à propos*."
+      ],
+      "solution": "**A malapropism**, from Mrs Malaprop. Her name comes from French *mal à propos* (inappropriately). Comic characters have made such mistakes since at least Shakespeare's Dogberry.",
+      "answers": ["malapropism", "a malapropism"],
+      "feedback": [
+        { "match": "spoonerism", "message": "Not yet: a spoonerism swaps the first sounds of two words. A wrong word that sounds like the right one is a *malapropism*." },
+        { "match": "malaprop", "message": "Almost: that's her name. The word for the mistake is *malapropism*." },
+        { "match": "pun", "message": "Not yet: a pun is deliberate. This is an unintended wrong word: a *malapropism*." }
+      ]
+    },
+    {
+      "id": "limerick-scheme",
+      "type": "choice",
+      "prompt": "What is the rhyme scheme of a limerick?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Five lines: the first two rhyme, and so does the last.",
+        "The two short lines in the middle rhyme with each other."
+      ],
+      "solution": "**AABBA.** Lines 1, 2 and 5 rhyme (*rise*, *surprise*, *surmise*); the two short lines 3 and 4 rhyme with each other (*weep*, *cheap*). The rhythm is a bouncing *da da DUM*.",
+      "options": [
+        { "id": "a", "label": "AABBA", "correct": true, "feedback": "Yes! Lines 1, 2 and 5 rhyme; lines 3 and 4 rhyme." },
+        { "id": "b", "label": "ABABA", "correct": false, "feedback": "Not yet: in a limerick the first two lines rhyme with each other." },
+        { "id": "c", "label": "ABBAA", "correct": false, "feedback": "Not yet: lines 1 and 2 rhyme; the different rhyme comes in the short lines 3 and 4." },
+        { "id": "d", "label": "AAAAA", "correct": false, "feedback": "Not yet: the two short middle lines have their own rhyme." }
+      ]
+    },
+    {
+      "id": "spot-sarcasm",
+      "type": "choice",
+      "prompt": "A colleague looks at the jammed printer and says: *\"Oh, wonderful. Just what I needed today.\"* What is this?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Does she think the jam is wonderful?",
+        "Irony aimed at a target, with an edge."
+      ],
+      "solution": "**Sarcasm.** She says the opposite of what she means, with an edge of frustration aimed at the situation. Sarcasm is a kind of verbal irony; in speech, tone carries it, but in writing it is easily misread.",
+      "options": [
+        { "id": "a", "label": "Sarcasm", "correct": true, "feedback": "Yes! Irony with an edge: she means the opposite." },
+        { "id": "b", "label": "Litotes", "correct": false, "feedback": "Not yet: litotes denies the opposite (*not great*). She says *wonderful* and means *terrible*." },
+        { "id": "c", "label": "A pun", "correct": false, "feedback": "Not yet: no word has a double meaning here. She reverses the meaning of the whole remark." },
+        { "id": "d", "label": "Sincere praise", "correct": false, "feedback": "Not yet: nobody welcomes a paper jam. The words mean the opposite." }
+      ]
+    },
+    {
+      "id": "unspoonerise",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Undo the spoonerism attributed to William Spooner: **a well-boiled icicle**. (Swap the first sounds back.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Move the *b* from *boiled* to the front of *icicle*.",
+        "Something you ride, kept in good condition with oil."
+      ],
+      "solution": "**a well-oiled bicycle.** The *b* of *bicycle* has jumped to *oiled*. Most spoonerisms credited to Spooner were probably made up by his Oxford students, but the name stuck.",
+      "answers": ["a well-oiled bicycle", "well-oiled bicycle", "a well oiled bicycle", "well oiled bicycle"],
+      "feedback": [
+        { "match": "a well-boiled bicycle", "message": "Almost: take the *b* away from *boiled* too: *a well-oiled bicycle*." }
+      ]
+    },
+    {
+      "id": "wilde-register-joke",
+      "type": "choice",
+      "prompt": "*To lose one parent, Mr. Worthing, may be regarded as a misfortune; to lose both looks like carelessness.* (Wilde, 1895) What makes this line comic?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "What kind of thing do we usually call *careless* to lose?",
+        "Think of register: a tragedy described in the words for a minor social failing."
+      ],
+      "solution": "**It judges a tragedy in the vocabulary of small social blame.** *Lose* is taken in the sense used for umbrellas and gloves, and *carelessness* treats the death of both parents as Jack's fault. The balanced, law-like syntax (*one… a misfortune; both… carelessness*) makes the absurdity sound like common sense: a classic Wildean epigram.",
+      "options": [
+        { "id": "a", "label": "It judges a tragedy in the vocabulary of minor social blame.", "correct": true, "feedback": "Yes! *Lose* and *carelessness* belong to umbrellas, not parents." },
+        { "id": "b", "label": "It is a spoonerism of a well-known proverb.", "correct": false, "feedback": "Not yet: no sounds are swapped. The comedy is in register and logic." },
+        { "id": "c", "label": "Lady Bracknell has misunderstood the word *parent*.", "correct": false, "feedback": "Not yet: she understands perfectly; she simply applies the wrong moral standard, deliberately absurd." }
+      ]
+    },
+    {
+      "id": "kneading-needing",
+      "type": "text",
+      "lang": "en",
+      "prompt": "In the baker's limerick, *And I'm **kneading** some help, I surmise*, which word does *kneading* sound exactly like? Write it.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The *k* in *knead* is silent.",
+        "The baker is asking for help because he lacks something."
+      ],
+      "solution": "**needing.** *Knead* (to work dough with your hands) and *need* are homophones, because the *k* is silent, as in *knee* and *knife*. The baker is both kneading dough and needing help, and *dough* is also slang for money: two puns in one line.",
+      "answers": ["needing"],
+      "feedback": [
+        { "match": "need", "message": "Almost: *need* sounds like *knead*. With the *-ing*, *kneading* sounds like *needing*." },
+        { "match": "kneeling", "message": "Not yet: listen again: *knead* has no *l*. It sounds like *needing*." },
+        { "match": "reading", "message": "Not yet: the silent *k* leaves the sound *n*: *needing*." }
+      ]
+    }
+  ]
+}
