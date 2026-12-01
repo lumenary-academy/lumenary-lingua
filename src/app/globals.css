@@ -49,3 +49,25 @@
 [dir="ltr"] input[lang|="ar"] {
   unicode-bidi: plaintext;
 }
+
+/*
+ * Russian with stress marks. The Russian course marks the stressed vowel with a combining acute accent
+ * (молоко́) from A1 to B1. Inter, the sans-serif face, has no place for that accent over a Cyrillic
+ * letter and draws it beside the vowel, sometimes over the next letter, which would teach the wrong
+ * stress; Source Serif 4, the reading face, sets it right above the vowel. So on the Russian course's
+ * pages (data-learn, set by the course pages) the Russian in sans-serif places takes the serif face:
+ * phrases marked with their language (<Say lang="ru">, often in a table, and the answer box of a
+ * Russian exercise), and the text that holds Russian without a lang: an exercise's options, the
+ * feedback on an answer and its hints, the lesson's objectives, and the lesson subtitles in the
+ * course's list of lessons.
+ */
+[data-learn|="ru"] :is(
+    [lang|="ru"],
+    fieldset label > span,
+    [aria-live] p + div,
+    ol > li > div > p + div,
+    aside li > span,
+    li > a > span > span:nth-child(2)
+  ) {
+  font-family: var(--font-serif);
+}
