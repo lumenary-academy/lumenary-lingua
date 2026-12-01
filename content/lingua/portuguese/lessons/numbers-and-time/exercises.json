@@ -1,0 +1,485 @@
+{
+  "lesson": "numbers-and-time",
+  "exercises": [
+    {
+      "id": "pten-sixteen-in-words",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write the number **16** in words.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is \"ten and six\" run together into one word.",
+        "Brazil and Portugal spell the middle differently: *deze-* or *deza-*, followed by *-sseis* with a double *s*."
+      ],
+      "answers": [
+        "dezesseis",
+        "dezasseis"
+      ],
+      "feedback": [
+        {
+          "match": "dezeseis",
+          "message": "Almost: write a double *s*, so that it stays an *s* sound between vowels: *dezesseis* (Brazil) or *dezasseis* (Portugal)."
+        },
+        {
+          "match": "dezaseis",
+          "message": "Almost: write a double *s*, so that it stays an *s* sound between vowels: *dezasseis* (Portugal) or *dezesseis* (Brazil)."
+        },
+        {
+          "match": "dez e seis",
+          "message": "Almost: it is one word: *dezesseis* (Brazil) or *dezasseis* (Portugal)."
+        }
+      ],
+      "solution": "**dezesseis** (Brazil) or **dezasseis** (Portugal). The same split gives *dezessete / dezassete* (17) and *dezenove / dezanove* (19); *dezoito* (18) is the same in both. The double *s* keeps the *s* sound: a single *s* between vowels would sound like *z*."
+    },
+    {
+      "id": "pten-sao-duas-horas",
+      "type": "choice",
+      "prompt": "Complete: *São ___ horas.* (It's two o'clock.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Hora* (hour) is a feminine noun.",
+        "\"One\" and \"two\" have feminine forms."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "duas",
+          "correct": true,
+          "feedback": "Yes: *hora* is feminine, so *duas horas*."
+        },
+        {
+          "id": "b",
+          "label": "dois",
+          "correct": false,
+          "feedback": "Almost: *dois* is the masculine. *Hora* is feminine: *duas horas*."
+        },
+        {
+          "id": "c",
+          "label": "doze",
+          "correct": false,
+          "feedback": "Not yet: *doze* is twelve. Two is *duas* before a feminine noun."
+        }
+      ],
+      "solution": "**São duas horas.** *Um/uma* and *dois/duas* agree with the noun, and *hora* is feminine: *uma hora, duas horas*. The same goes for the hundreds from 200: *duzentas pessoas*."
+    },
+    {
+      "id": "pten-im-thirty-years-old",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write in Portuguese: **I'm thirty years old.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Portuguese doesn't use *ser* for age. It says \"I have thirty years\".",
+        "*Ter*: the *eu* form is *tenho*; \"years\" is *anos*."
+      ],
+      "answers": [
+        "Tenho trinta anos",
+        "Eu tenho trinta anos",
+        "Tenho 30 anos",
+        "Eu tenho 30 anos",
+        "Tenho trinta"
+      ],
+      "feedback": [
+        {
+          "match": "Sou trinta anos",
+          "message": "Not yet: age is something you *have* in Portuguese: *Tenho trinta anos*."
+        },
+        {
+          "match": "Eu sou trinta anos",
+          "message": "Not yet: age is something you *have* in Portuguese: *Eu tenho trinta anos*."
+        },
+        {
+          "match": "Sou trinta",
+          "message": "Not yet: Portuguese uses *ter* for age: *Tenho trinta anos*."
+        },
+        {
+          "match": "Tem trinta anos",
+          "message": "Almost: *tem* is \"he/she has\". For yourself: *Tenho trinta anos*."
+        }
+      ],
+      "solution": "**Tenho trinta anos.** Age goes with *ter* (to have): *Quantos anos você tem?* / *Quantos anos tens?* — *Tenho trinta.* For a birthday, *fazer*: *Amanhã faço trinta anos* (tomorrow I turn thirty)."
+    },
+    {
+      "id": "pten-e-uma-hora",
+      "type": "choice",
+      "prompt": "How do you say **It's one o'clock**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "From two o'clock on, the verb is plural, *são*. What about one o'clock?",
+        "*Hora* is feminine, so \"one\" is *uma*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "É uma hora.",
+          "correct": true,
+          "feedback": "Yes: one o'clock is singular, *é*, and *uma* agrees with *hora*."
+        },
+        {
+          "id": "b",
+          "label": "São uma hora.",
+          "correct": false,
+          "feedback": "Almost: *são* is for two o'clock and later. One o'clock is singular: *É uma hora*."
+        },
+        {
+          "id": "c",
+          "label": "É um hora.",
+          "correct": false,
+          "feedback": "Almost: *hora* is feminine, so *uma*: *É uma hora*."
+        },
+        {
+          "id": "d",
+          "label": "São umas horas.",
+          "correct": false,
+          "feedback": "Not yet: *umas horas* means \"a few hours\". One o'clock is *É uma hora*."
+        }
+      ],
+      "solution": "**É uma hora.** One o'clock, noon and midnight take the singular: *É uma hora, é meio-dia, é meia-noite*. Everything else is plural: *São duas horas, são três e meia*. And at one o'clock is *à uma*."
+    },
+    {
+      "id": "pten-half-past-three",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write in words: **It's half past three.** (3.30)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Start with the plural verb, *são*, then the hour.",
+        "\"Half\" is \"half an hour\", *meia hora*: the word agrees with *hora*."
+      ],
+      "answers": [
+        "São três e meia",
+        "São três e trinta",
+        "São três e meia da tarde",
+        "São três e meia da manhã",
+        "São três horas e trinta minutos",
+        "São três horas e meia"
+      ],
+      "feedback": [
+        {
+          "match": "São três e meio",
+          "message": "Almost: it means half an *hora*, a feminine noun, so *meia*: *São três e meia*."
+        },
+        {
+          "match": "É três e meia",
+          "message": "Almost: from two o'clock on, the verb is plural: *São três e meia*."
+        },
+        {
+          "match": "São três y meia",
+          "message": "Almost: \"and\" is *e* in Portuguese: *São três e meia*."
+        }
+      ],
+      "solution": "**São três e meia** (or *São três e trinta*). *Meia* stands for *meia hora* (half an hour), so it is feminine, as in *meio-dia e meia* (12.30). Add *da tarde* or *da manhã* to say which three."
+    },
+    {
+      "id": "pten-ways-to-say-two-forty-five",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these say **2.45**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Brazil often counts \"fifteen to three\"; Portugal often \"three minus a quarter\".",
+        "You can also read the minutes straight: \"two and forty-five\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "São quinze para as três.",
+          "correct": true,
+          "feedback": "Yes: \"fifteen to three\", the usual Brazilian way."
+        },
+        {
+          "id": "b",
+          "label": "São três menos um quarto.",
+          "correct": true,
+          "feedback": "Yes: \"three minus a quarter\", common in Portugal."
+        },
+        {
+          "id": "c",
+          "label": "São duas e quarenta e cinco.",
+          "correct": true,
+          "feedback": "Yes: \"two forty-five\", understood everywhere."
+        },
+        {
+          "id": "d",
+          "label": "São duas menos um quarto.",
+          "correct": false,
+          "feedback": "Not this one: that is a quarter to two, 1.45."
+        },
+        {
+          "id": "e",
+          "label": "São três e um quarto.",
+          "correct": false,
+          "feedback": "Not this one: *e um quarto* adds a quarter: 3.15."
+        }
+      ],
+      "solution": "**Quinze para as três**, **três menos um quarto** and **duas e quarenta e cinco** all mean 2.45. Counting back from the next hour, Brazil tends to say *para as* (to) and Portugal *menos* (minus), and each understands the other."
+    },
+    {
+      "id": "pten-a-uma-e-as-duas",
+      "type": "choice",
+      "prompt": "Complete: *A aula é ___ uma e o almoço é ___ duas.* (The class is at one and lunch is at two.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "\"At\" is *a*, and before an hour it joins with \"the\": *a* + *a*, *a* + *as*.",
+        "The fused forms carry a grave accent."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "à … às",
+          "correct": true,
+          "feedback": "Yes: *a* + *a* = *à* before *uma*, and *a* + *as* = *às* before *duas*."
+        },
+        {
+          "id": "b",
+          "label": "a … as",
+          "correct": false,
+          "feedback": "Almost: the preposition *a* fuses with the article, and the fusion is marked with a grave accent: *à uma*, *às duas*."
+        },
+        {
+          "id": "c",
+          "label": "às … à",
+          "correct": false,
+          "feedback": "Not yet: one o'clock is singular (*à uma*), two o'clock plural (*às duas*)."
+        },
+        {
+          "id": "d",
+          "label": "ao … aos",
+          "correct": false,
+          "feedback": "Not yet: *ao* is for masculine words (*ao meio-dia*). The hours are feminine: *à uma*, *às duas*."
+        }
+      ],
+      "solution": "**à uma … às duas.** The hours are feminine (*a uma hora*, *as duas horas*), and \"at\" (*a*) fuses with the article: *à uma, às duas, às três*. *Meio-dia* is masculine: *ao meio-dia*; *meia-noite* is feminine: *à meia-noite*."
+    },
+    {
+      "id": "pten-quinta-feira-is-thursday",
+      "type": "choice",
+      "prompt": "What day is *quinta-feira*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Quinta* means \"fifth\". Which day does the Portuguese count start from?",
+        "Sunday, *domingo*, is the first day; Monday, *segunda-feira*, the second."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Thursday",
+          "correct": true,
+          "feedback": "Yes: counting from Sunday, the fifth day is Thursday."
+        },
+        {
+          "id": "b",
+          "label": "Friday",
+          "correct": false,
+          "feedback": "Not yet: the count starts on Sunday, so Friday is the sixth, *sexta-feira*."
+        },
+        {
+          "id": "c",
+          "label": "Tuesday",
+          "correct": false,
+          "feedback": "Not yet: Tuesday is *terça-feira*, the third day."
+        },
+        {
+          "id": "d",
+          "label": "The fifth of the month",
+          "correct": false,
+          "feedback": "Not yet: *quinta-feira* is a day of the week. The fifth of the month is *dia cinco*."
+        }
+      ],
+      "solution": "**Thursday.** Portuguese counts the weekdays from Sunday (*domingo*, the Lord's day): *segunda-feira* (Monday) is the second day, *terça* the third, *quarta* the fourth, *quinta* the fifth (Thursday), *sexta* the sixth (Friday); then *sábado*."
+    },
+    {
+      "id": "pten-the-year-2026",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write the year **2026** in words.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Mil* (thousand) never changes; two thousand is *dois mil*.",
+        "After *mil*, put *e* before a number under 100. Then *e* again between the tens and the units."
+      ],
+      "answers": [
+        "dois mil e vinte e seis"
+      ],
+      "feedback": [
+        {
+          "match": "dois mil vinte e seis",
+          "message": "Almost: after *mil*, *e* comes before a number under 100: *dois mil e vinte e seis*."
+        },
+        {
+          "match": "dois mil e vinte seis",
+          "message": "Almost: *e* also joins the tens and the units: *vinte e seis*."
+        },
+        {
+          "match": "duas mil e vinte e seis",
+          "message": "Almost: *mil* is masculine, so *dois mil*."
+        },
+        {
+          "match": "dois mils e vinte e seis",
+          "message": "Almost: *mil* has no plural: *dois mil*."
+        },
+        {
+          "match": "vinte vinte e seis",
+          "message": "Not yet: Portuguese reads the whole number: *dois mil e vinte e seis*."
+        }
+      ],
+      "solution": "**dois mil e vinte e seis.** *E* joins the parts: *vinte e seis*; after *mil* it appears only before a number under 100 or a round hundred (*mil e quinhentos*), so *mil novecentos e noventa* (1990) has none after *mil*."
+    },
+    {
+      "id": "pten-two-hundred-women",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write in words: **two hundred women** (*mulheres*).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The hundreds from 200 agree with the noun.",
+        "*Mulher* is feminine, so *duzentos* changes its ending."
+      ],
+      "answers": [
+        "duzentas mulheres"
+      ],
+      "feedback": [
+        {
+          "match": "duzentos mulheres",
+          "message": "Almost: *mulheres* is feminine, so the hundreds agree: *duzentas mulheres*."
+        },
+        {
+          "match": "dois cem mulheres",
+          "message": "Not yet: two hundred is one word: *duzentos*, and for women *duzentas mulheres*."
+        },
+        {
+          "match": "duzentas mulher",
+          "message": "Almost: two hundred women takes the plural *mulheres*."
+        },
+        {
+          "match": "duas centas mulheres",
+          "message": "Not yet: two hundred is one word: *duzentas mulheres*."
+        }
+      ],
+      "solution": "**duzentas mulheres.** From 200 to 900 the hundreds have a feminine form: *duzentas, trezentas, quinhentas…* *Cem* (100) and *mil* (1000) never change: *cem mulheres, mil mulheres*."
+    },
+    {
+      "id": "pten-days-and-months-spelling",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these are spelled as both Brazil and Portugal write them today? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the capital letters on days and months.",
+        "The 1990 Agreement removed some hyphens and kept others."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "na segunda-feira, 5 de janeiro",
+          "correct": true,
+          "feedback": "Yes: days and months take small letters, and *segunda-feira* keeps its hyphen."
+        },
+        {
+          "id": "b",
+          "label": "o fim de semana",
+          "correct": true,
+          "feedback": "Yes: since the 1990 Agreement, *fim de semana* has no hyphens."
+        },
+        {
+          "id": "c",
+          "label": "no Sábado, 3 de Maio",
+          "correct": false,
+          "feedback": "Not this one: days and months take small letters: *no sábado, 3 de maio*. Older Portuguese texts capitalised the months."
+        },
+        {
+          "id": "d",
+          "label": "o fim-de-semana",
+          "correct": false,
+          "feedback": "Not this one: that is how Portugal wrote it before the 1990 Agreement. Today: *fim de semana*."
+        }
+      ],
+      "solution": "**na segunda-feira, 5 de janeiro** and **o fim de semana.** Since the 1990 Agreement, both countries write days and months with small letters, and *fim de semana* without hyphens; *segunda-feira*, *meio-dia* and *meia-noite* keep theirs."
+    },
+    {
+      "id": "pten-meia-in-a-phone-number",
+      "type": "choice",
+      "prompt": "In Salvador, a friend reads out her number: *nove, oito, meia, meia, dois…* What is *meia*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Meia* means \"half\", short for *meia dúzia*.",
+        "How many is half a dozen?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "6",
+          "correct": true,
+          "feedback": "Yes: *meia dúzia* is half a dozen, six. Brazilians often say it in phone numbers so that *seis* isn't mistaken for *três*."
+        },
+        {
+          "id": "b",
+          "label": "0.5",
+          "correct": false,
+          "feedback": "Not here: in a phone number, *meia* stands for *meia dúzia*, half a dozen: 6."
+        },
+        {
+          "id": "c",
+          "label": "3",
+          "correct": false,
+          "feedback": "Not yet: three is *três*. *Meia* is said for six, so that the two are not confused."
+        },
+        {
+          "id": "d",
+          "label": "7",
+          "correct": false,
+          "feedback": "Not yet: seven is *sete*. *Meia* (half a dozen) is six."
+        }
+      ],
+      "solution": "**6.** In Brazil, *meia* (from *meia dúzia*, half a dozen) often replaces *seis* when people read out numbers, because *seis* and *três* can sound alike on the phone. The number above starts 9-8-6-6-2."
+    },
+    {
+      "id": "pten-they-have-two-children",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Write in Portuguese: **They have two children.** (*children*: *filhos*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Ter* with *eles*: the form looks like *tem*, with one mark added.",
+        "*Filhos* is masculine plural (it covers sons, or sons and daughters), so \"two\" is *dois*."
+      ],
+      "answers": [
+        "Eles têm dois filhos",
+        "Têm dois filhos",
+        "Elas têm dois filhos"
+      ],
+      "feedback": [
+        {
+          "match": "Eles têm duas filhos",
+          "message": "Almost: *filhos* is masculine, so *dois*: *Eles têm dois filhos*."
+        },
+        {
+          "match": "Eles temos dois filhos",
+          "message": "Almost: *temos* goes with *nós*. With *eles*: *têm*."
+        },
+        {
+          "match": "Eles são dois filhos",
+          "message": "Not yet: that says \"they are two sons\". For \"have\", use *ter*: *Eles têm dois filhos*."
+        },
+        {
+          "match": "Eles têm dois crianças",
+          "message": "*Crianças* is \"children\" in general, and is feminine. Their own children are *filhos*: *Eles têm dois filhos*."
+        }
+      ],
+      "solution": "**Eles têm dois filhos.** *Ter*: *tenho, tens, tem, temos, têm*. The circumflex marks the plural *têm* (they have) against *tem* (he/she has). *Filhos* means sons, or children of both sexes; for two daughters, *duas filhas*."
+    }
+  ]
+}

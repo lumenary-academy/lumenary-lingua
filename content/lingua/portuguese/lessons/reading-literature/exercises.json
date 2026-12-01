@@ -1,0 +1,242 @@
+{
+  "lesson": "reading-literature",
+  "exercises": [
+    {
+      "id": "pten-lit-pessoa-heteronyms",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these are **heteronyms** of Fernando Pessoa? Choose all that apply.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A heteronym is an invented poet with his own life and style.",
+        "Three are poets Pessoa invented; the others are a character of Machado's, a character of Eça's, and a real friend of Pessoa's."
+      ],
+      "options": [
+        { "id": "a", "label": "Alberto Caeiro", "correct": true, "feedback": "Yes: the countryside poet, the \"master\" of the others." },
+        { "id": "b", "label": "Ricardo Reis", "correct": true, "feedback": "Yes: the doctor who wrote classical odes in the manner of Horace." },
+        { "id": "c", "label": "Álvaro de Campos", "correct": true, "feedback": "Yes: the naval engineer of \"Ode Marítima\"." },
+        { "id": "d", "label": "Brás Cubas", "correct": false, "feedback": "Not this one: Brás Cubas is Machado de Assis's dead narrator." },
+        { "id": "e", "label": "Carlos da Maia", "correct": false, "feedback": "Not this one: Carlos is the hero of Eça's *Os Maias*." },
+        { "id": "f", "label": "Mário de Sá-Carneiro", "correct": false, "feedback": "Not this one: Sá-Carneiro was a real poet, Pessoa's friend and co-founder of *Orpheu*." }
+      ],
+      "solution": "The three great heteronyms are **Alberto Caeiro, Ricardo Reis** and **Álvaro de Campos**. Poems Pessoa signed with his own name are called the *ortónimo* (Brazil: *ortônimo*)."
+    },
+    {
+      "id": "pten-lit-marcela-zeugma",
+      "type": "choice",
+      "prompt": "*Marcela amou-me durante quinze meses e onze contos de réis; nada menos.* (Machado de Assis, 1881)\n\nWhat makes the sentence ironic?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at what the verb *amou* governs: two things joined by *e*.",
+        "One is a length of time; the other is a sum of money."
+      ],
+      "options": [
+        { "id": "a", "label": "One verb yokes a length of time and a sum of money, as if love were measured in both: the affair was paid for.", "correct": true, "feedback": "Yes. That figure is a zeugma: the grammar tells the story." },
+        { "id": "b", "label": "The verb is in the wrong tense.", "correct": false, "feedback": "Not yet: *amou* is a normal pretérito perfeito for a love that is over. The irony is in what follows." },
+        { "id": "c", "label": "*Contos* means short stories, so Marcela loved his writing.", "correct": false, "feedback": "Not yet: *um conto de réis* was a million réis, the money of the time. That is the point of the joke." },
+        { "id": "d", "label": "*Nada menos* shows that Brás is grateful.", "correct": false, "feedback": "Not yet: *nada menos* (no less) adds deadpan precision, the tone of an accountant, not gratitude." }
+      ],
+      "solution": "**A zeugma.** *Amou* governs *quinze meses* and *onze contos de réis* at once, putting time and money on the same footing: Marcela's love lasted exactly as long as the money. *Nada menos* adds the dry precision of a balance sheet."
+    },
+    {
+      "id": "pten-lit-defunto-autor-chiasmus",
+      "type": "choice",
+      "prompt": "Brás Cubas says he is *não propriamente um autor defunto, mas um defunto autor*. What is the difference?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In each phrase, one word is the noun and the other describes it.",
+        "Usually the word that comes second describes the first."
+      ],
+      "options": [
+        { "id": "a", "label": "*Um autor defunto* is a writer who has died; *um defunto autor* is a dead man who writes.", "correct": true, "feedback": "Yes. Crossing the same two words (a chiasmus) swaps the noun and the adjective." },
+        { "id": "b", "label": "There is none: they are the same in any order.", "correct": false, "feedback": "Not yet: in Portuguese, position can change which word is the noun. That change is the joke." },
+        { "id": "c", "label": "*Um defunto autor* is an author of books about death.", "correct": false, "feedback": "Not yet: Brás is not writing about death; he is writing after it." },
+        { "id": "d", "label": "*Um autor defunto* is a forgotten author.", "correct": false, "feedback": "Not yet: *defunto* means dead, not forgotten." }
+      ],
+      "solution": "**Um autor defunto** = an author who is dead (a writer who later died). **Um defunto autor** = a dead man who is an author (he began to write after death). The crossed order is a chiasmus, and it announces the novel's premise."
+    },
+    {
+      "id": "pten-lit-tinham-dado-tense",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "*Tinham dado onze horas no cuco da sala de jantar.* (Eça de Queirós, *O Primo Basílio*, 1878)\n\nWhat is the tense of *tinham dado*? Type its Portuguese name.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is formed with the imperfeito of *ter* + a participle.",
+        "In English it is the past perfect: \"had struck\"."
+      ],
+      "answers": ["mais-que-perfeito composto", "pretérito mais-que-perfeito composto", "mais-que-perfeito", "pretérito mais-que-perfeito", "mais-que-perfeito composto do indicativo", "pretérito mais-que-perfeito composto do indicativo"],
+      "feedback": [
+        { "match": "pretérito perfeito composto", "message": "Almost: the perfeito composto uses the present of *ter* (*têm dado*). With the imperfeito *tinham*, it is the **mais-que-perfeito composto**." },
+        { "match": "imperfeito", "message": "Not yet: *tinham* alone is imperfeito, but *tinham dado* (*ter* in the imperfeito + participle) is the **mais-que-perfeito composto**." },
+        { "match": "mais que perfeito composto", "message": "Almost: the name is written with hyphens: *mais-que-perfeito composto*." }
+      ],
+      "solution": "**Mais-que-perfeito composto** (*tinham dado*: had struck). It places the striking of the clock just before the scene: when the story begins, eleven o'clock has already sounded. Its literary simple form, *deram*, looks exactly like the pretérito perfeito, one reason why prose so often prefers *tinham dado*."
+    },
+    {
+      "id": "pten-lit-reliquia-antithesis",
+      "type": "choice",
+      "prompt": "*Sobre a nudez forte da Verdade — o manto diáfano da Fantasia* (Eça de Queirós, *A Relíquia*, 1887)\n\nWhich figure organises the motto?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Pair the words of the first half with those of the second.",
+        "*Nudez* and *manto*, *Verdade* and *Fantasia*: what is their relationship?"
+      ],
+      "options": [
+        { "id": "a", "label": "Antithesis: nakedness against a cloak, truth against imagination, strong against sheer", "correct": true, "feedback": "Yes. Two halves, each word set against its opposite." },
+        { "id": "b", "label": "Zeugma: one verb governing unlike things", "correct": false, "feedback": "Not yet: the motto has no verb at all. Its force is in opposed pairs." },
+        { "id": "c", "label": "Hyperbole: deliberate exaggeration", "correct": false, "feedback": "Not yet: nothing is exaggerated. The words are set against one another." },
+        { "id": "d", "label": "Understatement: saying less to mean more", "correct": false, "feedback": "Not yet: that is Vilaça's *um pedaço de pão*. Here opposites face each other." }
+      ],
+      "solution": "**Antithesis**: *nudez* / *manto*, *Verdade* / *Fantasia*, *forte* / *diáfano*. The truth stays strong and visible under a veil of imagination you can see through, which is often read as Eça's idea of his own art."
+    },
+    {
+      "id": "pten-lit-pedaco-de-pao-understatement",
+      "type": "choice",
+      "prompt": "Asked whether the Maias have fallen on hard times, their steward answers: *Ainda têm um pedaço de pão, disse Vilaça sorrindo, e a manteiga para lhe barrar por cima.* (Eça de Queirós, *Os Maias*, 1888)\n\nWhat does he mean?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Notice *sorrindo*: he is not worried.",
+        "Saying less than you mean can be a way of saying a great deal."
+      ],
+      "options": [
+        { "id": "a", "label": "The family is very rich: he says it by understatement.", "correct": true, "feedback": "Yes. Bread and butter to spread on it is a smiling way of saying they lack nothing." },
+        { "id": "b", "label": "The family has only bread and butter left.", "correct": false, "feedback": "Not yet: that is the literal sense. *Sorrindo* and *ainda* tell you he is joking: they are wealthy." },
+        { "id": "c", "label": "The family has opened a bakery.", "correct": false, "feedback": "Not yet: no one is selling bread. It is a figure of speech about their wealth." },
+        { "id": "d", "label": "He refuses to answer.", "correct": false, "feedback": "Not yet: he answers, but indirectly, with irony." }
+      ],
+      "solution": "**They are very rich.** Vilaça uses understatement (litotes in the broad sense): a crust of bread, and even the butter to spread on it, means plenty. Eça's narrator shares the smile."
+    },
+    {
+      "id": "pten-lit-se-a-alma-nao-e-pequena",
+      "type": "choice",
+      "prompt": "*Valeu a pena? Tudo vale a pena / Se a alma não é pequena.* (Fernando Pessoa, \"Mar Português\", 1922)\n\nWhy does Pessoa write *se a alma não **é*** and not *se a alma não **for***?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Se* + future subjunctive (*for*) looks ahead to a possibility.",
+        "*Se* + present indicative states a condition that holds in general."
+      ],
+      "options": [
+        { "id": "a", "label": "The indicative states a general truth: whenever the soul is not small, everything is worth it.", "correct": true, "feedback": "Yes. *Se* + indicative presents the condition as a timeless rule, matching the present *vale*." },
+        { "id": "b", "label": "Because *for* would not rhyme with *pequena*.", "correct": false, "feedback": "Not yet: the rhyme is *pena / pequena*, at the ends of the lines; *é* or *for* would not change it. The choice is about meaning." },
+        { "id": "c", "label": "Because *se* never takes the subjunctive.", "correct": false, "feedback": "Not yet: *se* often takes the future or imperfect subjunctive (*se puder, se pudesse*). Here the indicative is a choice." },
+        { "id": "d", "label": "It is old spelling for *for*.", "correct": false, "feedback": "Not yet: *é* is simply the present of *ser*; no spelling has changed here." }
+      ],
+      "solution": "**A general truth.** *Se* + present indicative states a rule that always holds (\"if the soul is not small, everything is worth it\"), in keeping with the present *vale*. *Se a alma não for pequena* would look ahead to one possible case."
+    },
+    {
+      "id": "pten-lit-free-indirect-speech",
+      "type": "choice",
+      "prompt": "Which of these sentences, written for this exercise, is in **free indirect speech**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Free indirect speech has no verb of saying and no quotation marks.",
+        "It keeps the narrator's past tense and third person, but the character's exclamations and feelings."
+      ],
+      "options": [
+        { "id": "a", "label": "Teresa sentou-se. Estava tão cansada! E ainda faltava fazer o jantar…", "correct": true, "feedback": "Yes. Past tense and third person from the narrator, exclamation and weariness from Teresa, and no *disse* or *pensou*." },
+        { "id": "b", "label": "Teresa disse: \"Estou cansada.\"", "correct": false, "feedback": "Not yet: that is direct speech, with a verb of saying and quotation marks." },
+        { "id": "c", "label": "Teresa disse que estava cansada.", "correct": false, "feedback": "Not yet: that is ordinary indirect speech, introduced by *disse que*." },
+        { "id": "d", "label": "\"Estou tão cansada\", pensou Teresa.", "correct": false, "feedback": "Not yet: quotation marks and *pensou* make it direct (thought) speech." }
+      ],
+      "solution": "**Option a.** Free indirect speech blends the narrator's frame (third person, *estava*, *faltava*) with the character's voice (*tão cansada!*, the trailing *…*), without *disse que* or quotation marks. Eça was a master of it."
+    },
+    {
+      "id": "pten-lit-omnisciente-in-portugal",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "Complete as it is spelled in **Portugal**: *o narrador ___* (the omniscient narrator)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The word comes from Latin *omnis*, \"all\".",
+        "Portugal keeps the *m*; Brazil does not."
+      ],
+      "answers": ["omnisciente"],
+      "feedback": [
+        { "match": "onisciente", "message": "That is the Brazilian spelling, correct in Brazil. In Portugal: *omnisciente*." }
+      ],
+      "solution": "***Omnisciente*** in Portugal, ***onisciente*** in Brazil: one of the spellings in which the two countries differ, both correct in their own norm."
+    },
+    {
+      "id": "pten-lit-a-personagem-in-portugal",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "Complete with the article, as is usual in **Portugal**:\n\n*___ personagem principal de Os Maias é Carlos da Maia.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The character is a man, but the article agrees with the noun *personagem*, not with the person.",
+        "In Portugal *personagem* is usually feminine."
+      ],
+      "answers": ["A"],
+      "feedback": [
+        { "match": "O", "message": "That is common in Brazil, where *personagem* is used with both genders. In Portugal it is usually feminine, whatever the character: *A personagem principal*." }
+      ],
+      "solution": "***A** personagem principal de Os Maias é Carlos da Maia.* In Portugal *personagem* is usually feminine; in Brazil both *o personagem* and *a personagem* are used."
+    },
+    {
+      "id": "pten-lit-modernise-braz-cubas",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "The first edition (1881) is titled *Memorias Posthumas de Braz Cubas*. Write the title in **modern spelling**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Modern spelling drops *th* and writes *s* where the old one wrote *z* in *Braz*.",
+        "Three words need a written accent today: check where each is stressed."
+      ],
+      "answers": ["Memórias Póstumas de Brás Cubas"],
+      "feedback": [
+        { "match": "Memórias Póstumas de Braz Cubas", "message": "Almost: the name is spelled *Brás* today." },
+        { "match": "Memórias Posthumas de Brás Cubas", "message": "Almost: *th* became *t*: *Póstumas*." },
+        { "match": "Memorias Postumas de Bras Cubas", "message": "Almost: today *Memórias*, *Póstumas* and *Brás* all take an accent." }
+      ],
+      "solution": "***Memórias Póstumas de Brás Cubas.*** *Posthumas* → *Póstumas* (*th* became *t*, and a proparoxytone takes an accent), *Braz* → *Brás*, *Memorias* → *Memórias*. Same words, modern spelling."
+    },
+    {
+      "id": "pten-lit-dedico-word-order",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Machado's dedication begins with the indirect object: *Ao verme… dedico… estas memórias.* Put the core of it in everyday order, starting with the verb:\n\n*Dedico ______.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Everyday order: verb, direct object, then the indirect object with *a*.",
+        "What is dedicated? To whom?"
+      ],
+      "answers": ["estas memórias ao verme", "Dedico estas memórias ao verme"],
+      "feedback": [
+        { "match": "ao verme estas memórias", "message": "Almost: that is still the marked order. Everyday order puts the direct object first: *estas memórias ao verme*." },
+        { "match": "estas memórias a o verme", "message": "Almost: *a* + *o* contract: *ao verme*." }
+      ],
+      "solution": "***Dedico estas memórias ao verme.*** Machado inverts this order so that the worm comes first and the book last, which delays the surprise and gives the dedication its ceremonial tone."
+    },
+    {
+      "id": "pten-lit-dom-casmurro-narrator",
+      "type": "choice",
+      "prompt": "Who tells the story of *Dom Casmurro* (1899), and why does it matter for the question of Capitu?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Is the narrator inside or outside the story?",
+        "Can we check anything he says about Capitu?"
+      ],
+      "options": [
+        { "id": "a", "label": "Bento Santiago, her jealous husband, in the first person: we see Capitu only through him.", "correct": true, "feedback": "Yes. A narrador-personagem may be wrong or dishonest, so the betrayal is never proved." },
+        { "id": "b", "label": "An omniscient narrator who knows Capitu's thoughts.", "correct": false, "feedback": "Not yet: if the narrator knew her thoughts, there would be no mystery. We never enter her mind." },
+        { "id": "c", "label": "Capitu herself, defending her honour.", "correct": false, "feedback": "Not yet: Capitu never narrates. That silence is part of the novel's design." },
+        { "id": "d", "label": "José Dias, the family's dependant.", "correct": false, "feedback": "Not yet: José Dias speaks in the novel (the eyes *de cigana oblíqua e dissimulada*), but Bento tells the story." }
+      ],
+      "solution": "**Bento Santiago**, a *narrador-personagem* in the first person. Everything about Capitu reaches us through his jealousy, so readers still debate whether she was unfaithful: the unreliable narrator is the heart of the book."
+    }
+  ]
+}
