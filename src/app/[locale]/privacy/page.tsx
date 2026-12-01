@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import { DIVISIONS } from "@lumenary/core/brand";
-import { resolveLocale } from "@lumenary/core/i18n/server";
 import { ProsePage } from "@lumenary/core/pages";
 import { i18n, pages } from "@/lib/site";
 import { PRIVACY_CONTACT, PRIVACY_EFFECTIVE } from "@/lib/privacy";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
-  const page = pages.getPage("privacy", await resolveLocale(params));
+  const page = pages.getPage("privacy", await i18n.resolveLocale(params));
   return { title: page.frontmatter.title, description: page.frontmatter.lead };
 }
 
@@ -22,7 +21,7 @@ const components = {
 
 /** What Lumenary Lingua keeps, and what it never does: in English in every locale, with the core's translation notice. */
 export default async function PrivacyPage({ params }: { params: Promise<{ locale: string }> }) {
-  const locale = await resolveLocale(params);
+  const locale = await i18n.resolveLocale(params);
   const t = await i18n.getT(locale);
   return <ProsePage slug="privacy" locale={locale} t={t} eyebrow={DIVISIONS.lingua} pages={pages} components={components} />;
 }

@@ -1,4 +1,5 @@
 /** Links from Lumenary Lingua to the rest of Lumenary Academy and to its own source. */
+import { LOCALES } from "@lumenary/core/i18n";
 import { PREP_URL } from "@lumenary/core/site";
 export { ACADEMY_URL, PREP_URL, SCIENTIA_URL } from "@lumenary/core/site";
 
@@ -28,5 +29,8 @@ export const SOURCE_URL = "https://github.com/lumenary-academy/lumenary-lingua";
 export const CODE_LICENCE_URL = `${SOURCE_URL}/blob/main/LICENSE`;
 export const CONTENT_LICENCE_URL = `${SOURCE_URL}/blob/main/LICENSE-CONTENT`;
 
-/** A page of lumenary.academy in a locale (its pages exist in all six). */
-export const academyPage = (locale: string, path = "") => `https://lumenary.academy/${locale}/${path}`;
+/**
+ * A page of lumenary.academy in a locale. Its pages exist in @lumenary/core's six default locales
+ * (`LOCALES`); a reader of one of Lingua's other locales (French, Bengali, …) gets the English page.
+ */
+export const academyPage = (locale: string, path = "") => `https://lumenary.academy/${(LOCALES as readonly string[]).includes(locale) ? locale : "en"}/${path}`;

@@ -1,0 +1,226 @@
+{
+  "lesson": "can-must-should",
+  "exercises": [
+    {
+      "id": "she-can-swim-well",
+      "type": "choice",
+      "prompt": "Choose the right words: **My sister ______ very well.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Modal verbs are the same for everyone: no *-s*.",
+        "After a modal verb, there is no *to*."
+      ],
+      "solution": "**can swim** → *My sister can swim very well.* Modal verbs follow three rules: no *-s* (not *cans*), no *to* after them (not *can to swim*), and no *do* in questions and \"no\" sentences.",
+      "options": [
+        { "id": "a", "label": "cans swim", "correct": false, "feedback": "Not yet: modal verbs have no *-s*, even with *she*: *can swim*." },
+        { "id": "b", "label": "can to swim", "correct": false, "feedback": "Not yet: after *can*, use the verb with no *to*: *can swim*." },
+        { "id": "c", "label": "can swim", "correct": true, "feedback": "Yes! *She can swim*: no *-s*, no *to*." },
+        { "id": "d", "label": "is can swim", "correct": false, "feedback": "Not yet: *can* doesn't need *is*: *She can swim*." }
+      ]
+    },
+    {
+      "id": "question-can-you-help",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Make a question with these words: **you / can / help me**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Modal verbs make questions without *do*.",
+        "Put *can* first."
+      ],
+      "solution": "**Can you help me?** To make a question with a modal verb, put it before the person: *Can you…?*, *Could I…?*, *Should we…?* No *do*.",
+      "answers": ["Can you help me", "Can you help me please", "Can you help me, please", "Can you please help me"],
+      "feedback": [
+        { "match": "Do you can help me", "message": "Almost: modal verbs don't use *do*. Just say *Can you help me?*" },
+        { "match": "You can help me", "message": "Almost: for a question, put *can* first: *Can you help me?*" }
+      ]
+    },
+    {
+      "id": "when-six-could-read",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with one word, for ability in the past: **When I was six, I ______ read.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*When I was six* is in the past.",
+        "What is the past of *can*?"
+      ],
+      "solution": "**could** → *When I was six, I could read.* *Could* is the past of *can* for ability: what you were able to do. The \"no\" form is *couldn't*.",
+      "answers": ["could", "When I was six, I could read", "When I was six I could read"],
+      "feedback": [
+        { "match": "can", "message": "Almost: *can* is for now. For the past, use *could*." },
+        { "match": "canned", "message": "Not yet: *can* has no *-ed*. Its past is *could*." },
+        { "match": "cold", "message": "Almost: check the spelling: *could*, with *ou* and a silent *l*." }
+      ]
+    },
+    {
+      "id": "sunday-dont-have-to-get-up",
+      "type": "choice",
+      "prompt": "Tomorrow is Sunday, and you have no work. Choose: **I ______ get up early.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Is it *not allowed* to get up early, or just *not necessary*?",
+        "You can get up early if you want, but you don't need to."
+      ],
+      "solution": "**don't have to** → *I don't have to get up early.* *Don't have to* means \"it's not necessary\". *Mustn't* means \"it's not allowed\", which is very different!",
+      "options": [
+        { "id": "a", "label": "mustn't", "correct": false, "feedback": "Not yet: *mustn't* means it's not allowed. Getting up early on Sunday is allowed; it's just not necessary." },
+        { "id": "b", "label": "don't have to", "correct": true, "feedback": "Yes! It's not necessary, so you can stay in bed." },
+        { "id": "c", "label": "have to", "correct": false, "feedback": "Not yet: *have to* means it's necessary. On Sunday it isn't." },
+        { "id": "d", "label": "must", "correct": false, "feedback": "Not yet: *must* means it's necessary. You have no work tomorrow." }
+      ]
+    },
+    {
+      "id": "no-smoking-sign",
+      "type": "choice",
+      "prompt": "You see a sign that says **NO SMOKING**. What does it mean? **You ______ smoke here.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The sign gives a rule: smoking is not allowed.",
+        "Which form means \"it's not allowed\"?"
+      ],
+      "solution": "**mustn't** → *You mustn't smoke here.* *Mustn't* means \"it's not allowed\" (you can also say *You can't smoke here*). *Don't have to* would mean \"it's not necessary\".",
+      "options": [
+        { "id": "a", "label": "mustn't", "correct": true, "feedback": "Yes! It's not allowed." },
+        { "id": "b", "label": "don't have to", "correct": false, "feedback": "Not yet: *don't have to* means it's not necessary. The sign says it's not allowed." },
+        { "id": "c", "label": "have to", "correct": false, "feedback": "Not yet: *have to* would mean smoking is necessary! The sign says the opposite." },
+        { "id": "d", "label": "can", "correct": false, "feedback": "Not yet: *can* means it's allowed. The sign says it's not." }
+      ]
+    },
+    {
+      "id": "uniform-she-has-to",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with the right form of **have to**: **She ______ wear a uniform at work.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Have to* is not a modal verb: it changes with *he*, *she* and *it*.",
+        "*She* + *have* → *she has*."
+      ],
+      "solution": "**has to** → *She has to wear a uniform at work.* *Have to* follows the normal rules: *I have to*, but *she has to*. (Compare *must*, which never changes: *she must*.)",
+      "answers": ["has to", "She has to wear a uniform at work"],
+      "feedback": [
+        { "match": "have to", "message": "Almost: with *she*, *have* becomes *has*: *has to*." },
+        { "match": "haves to", "message": "Almost: the *he/she* form of *have* is *has*: *has to*." },
+        { "match": "must to", "message": "Not yet: *must* has no *to* after it. Here, use *has to*." }
+      ]
+    },
+    {
+      "id": "does-he-have-to-work",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete the question with one word: **______ he have to work on Saturdays?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Have to* makes questions like a normal verb, with *do*.",
+        "With *he*, *do* becomes …"
+      ],
+      "solution": "**Does** → *Does he have to work on Saturdays?* *Have to* is not a modal verb, so its questions use *do* or *does*: *Do you have to…?*, *Does he have to…?* After *does*, the verb is *have* (not *has*).",
+      "answers": ["Does", "Does he have to work on Saturdays"],
+      "feedback": [
+        { "match": "Do", "message": "Almost: with *he*, use *Does*." },
+        { "match": "Has", "message": "Not yet: *have to* makes questions with *does*: *Does he have to…?*" },
+        { "match": "Must", "message": "Not yet: *Must he have to* is not English. Use *Does*." }
+      ]
+    },
+    {
+      "id": "bad-cold-should-stay-in-bed",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Your friend has a bad cold. Give **friendly advice** with one word: **You ______ stay in bed today.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You want to say \"it's a good idea\".",
+        "The word rhymes with *good*."
+      ],
+      "solution": "**should** → *You should stay in bed today.* *Should* gives advice: it says what is a good idea. *Must* is much stronger, like a rule or an order.",
+      "answers": ["should", "You should stay in bed today"],
+      "feedback": [
+        { "match": "must", "message": "Almost: *must* is very strong, like an order. For friendly advice, use *should*." },
+        { "match": "have to", "message": "Almost: *have to* says it's necessary. For friendly advice, use *should*." },
+        { "match": "should to", "message": "Almost: no *to* after *should*: just *should*." },
+        { "match": "shoud", "message": "Almost: check the spelling: *should*, with a silent *l*." }
+      ]
+    },
+    {
+      "id": "politest-request-for-the-time",
+      "type": "choice",
+      "prompt": "You want to know the time. You ask a stranger in the street. Which question is the **most polite**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A modal verb in a question makes a request polite.",
+        "*Could* is softer than *can*, and *please* helps."
+      ],
+      "solution": "**Excuse me, could you tell me the time, please?** *Excuse me* gets the person's attention; *Could you…?* makes the request soft and polite; *please* finishes it kindly.",
+      "options": [
+        { "id": "a", "label": "Tell me the time.", "correct": false, "feedback": "Not yet: this is an order. To a stranger, it sounds rude." },
+        { "id": "b", "label": "Excuse me, could you tell me the time, please?", "correct": true, "feedback": "Yes! *Excuse me*, *could you* and *please*: very polite." },
+        { "id": "c", "label": "You must tell me the time.", "correct": false, "feedback": "Not yet: *must* is a rule or order. It sounds very rude here." },
+        { "id": "d", "label": "Can you to tell me the time?", "correct": false, "feedback": "Not yet: no *to* after *can*. And *could* would be more polite." }
+      ]
+    },
+    {
+      "id": "could-you-open-window",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Make this order a polite question. Start with **Could you**: **Open the window.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Could you* + the verb + the rest.",
+        "You can add *please* at the end."
+      ],
+      "solution": "**Could you open the window, please?** *Could you…?* turns an order into a polite request. *Please* makes it even kinder. You can also say *Could you please open the window?*",
+      "answers": ["Could you open the window, please", "Could you open the window please", "Could you open the window", "Could you please open the window"],
+      "feedback": [
+        { "match": "Could you to open the window", "message": "Almost: no *to* after *could*: *Could you open the window?*" },
+        { "match": "Could you opened the window", "message": "Almost: after *could*, use the basic verb: *open*." }
+      ]
+    },
+    {
+      "id": "weak-can-in-a-sentence",
+      "type": "choice",
+      "prompt": "In the sentence *I can swim*, how do most speakers say **can**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Which word is the important one: *can* or *swim*?",
+        "In \"yes\" sentences, *can* is small and quick."
+      ],
+      "solution": "**Weak and quick: /kən/.** In a \"yes\" sentence, *can* is weak, with the schwa, and the main verb is strong: *I can SWIM*. *Can't* is usually strong: *I CAN'T swim*. Listening for this stress helps you hear the difference.",
+      "options": [
+        { "id": "a", "label": "Weak and quick: /kən/", "correct": true, "feedback": "Yes! *I can SWIM*: weak *can*, strong *swim*." },
+        { "id": "b", "label": "Strong, with the vowel of *cat*: /kæn/", "correct": false, "feedback": "Not yet: *can* is strong like that in short answers (*Yes, I can*) and when you stress it, but in *I can swim* it is weak, and the strong word is *swim*." },
+        { "id": "c", "label": "It is silent.", "correct": false, "feedback": "Not yet: you hear it, but it is short and quiet: /kən/." }
+      ]
+    },
+    {
+      "id": "library-mustnt-talk-loudly",
+      "type": "text",
+      "lang": "en",
+      "prompt": "In the library, talking loudly is **not allowed**. Complete: **You ______ talk loudly.** (Use *must*.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You need the \"no\" form of *must*.",
+        "It has an apostrophe, and the first *t* is silent when you say it."
+      ],
+      "solution": "**mustn't** → *You mustn't talk loudly.* (or *must not*) *Mustn't* means \"it's not allowed\". Don't confuse it with *don't have to*, which means \"it's not necessary\".",
+      "answers": ["mustn't", "must not", "You mustn't talk loudly", "You must not talk loudly"],
+      "feedback": [
+        { "match": "don't have to", "message": "Not yet: *don't have to* means it's not necessary. Talking loudly is not allowed: *mustn't*." },
+        { "match": "mustnt", "message": "Almost: don't forget the apostrophe: *mustn't*." },
+        { "match": "don't must", "message": "Not yet: modal verbs don't use *do*. Say *mustn't*." }
+      ]
+    }
+  ]
+}

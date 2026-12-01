@@ -4,7 +4,7 @@ Thank you. The most valuable contribution right now is a **teacher's review**. E
 
 ## Reviewing a lesson
 
-1. Pick a lesson on the site: [Spanish, taught in English](https://lingua.lumenary.academy/en/spanish/) or [Inglés, enseñado en español](https://lingua.lumenary.academy/es/ingles/).
+1. Pick a lesson on the site: [Spanish, taught in English](https://lingua.lumenary.academy/en/spanish/), [Inglés, enseñado en español](https://lingua.lumenary.academy/es/ingles/) or [English, taught in English](https://lingua.lumenary.academy/en/english/).
 2. Read it as you would a textbook chapter for your students. Look for:
    - mistakes in the target language: grammar, spelling, accents, register, unnatural phrasing;
    - explanations that are wrong, misleading or too hard for the level (A1 to C2);
@@ -27,6 +27,7 @@ The syllabus, with each level's lessons in order, is `content/lingua/<course>/co
 
 - **Original text only.** Dialogues, texts, examples and exercises are written for Lumenary Lingua. Literary quotations come only from works in the public domain (Cervantes, Bécquer, Austen, Dickens, Shakespeare …), short and credited. No song lyrics, film scripts or modern literature.
 - **Each language through one the learner knows**: explanations in the course's teaching language; at A1 and A2 target-language passages are short and fully glossed; at C1 and C2 most of a lesson may be in the target language.
+- **English, taught in English** is all in English, explanations included: at A1 and A2 in very plain English (short sentences, the most common words, many examples, each new word shown in use rather than defined with harder words), richer level by level, and at C1 and C2 a native-level discussion of style, register, idiom, rhetoric and literature. It never assumes the learner's first language: a common mistake is named generally ("Many learners say …; English says …").
 - **Point out regional differences without ranking them.**
 - **Kind feedback**: "Not yet: …" rather than "Wrong".
 - Exercises: at least six per lesson, mixing `choice` and `text`, and every hint and solution explains rather than just giving the answer.
@@ -38,9 +39,9 @@ The syllabus, with each level's lessons in order, is `content/lingua/<course>/co
 
 ```bash
 npm test          # every syllabus, lesson and exercise file, links, <Say> languages, safety, interface strings
-npm run dev       # then open the lesson at http://localhost:3000/en/spanish/<slug>/ or /es/ingles/<slug>/
+npm run dev       # then open the lesson at http://localhost:3000/en/spanish/<slug>/, /en/english/<slug>/ or /es/ingles/<slug>/
 ```
 
-See the README for setting up the two repositories. Interface strings (buttons, menus) are in `src/i18n/messages/<locale>.json`; corrections to the Arabic, Hindi, Swahili and Chinese ones are very welcome too.
+See the README for setting up the two repositories. Interface strings (buttons, menus) are in `src/i18n/messages/<locale>.json`; corrections to the Arabic, Hindi, Swahili, Chinese, French, Portuguese, Bengali, Russian and Indonesian ones are very welcome too.
 
 Code is licensed under Apache-2.0 and lesson content under CC BY-SA 4.0; by contributing you agree to publish your contribution under those licences. Be kind and precise: everyone is welcome, whatever their country, culture or belief.

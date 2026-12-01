@@ -1,0 +1,223 @@
+{
+  "lesson": "who-you-are",
+  "exercises": [
+    {
+      "id": "pronoun-for-ana",
+      "type": "choice",
+      "prompt": "Ana is my sister. ______ is a doctor.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ana is a woman.",
+        "Which word is for a woman or a girl?"
+      ],
+      "solution": "**She.** We use *she* for a woman or a girl: *Ana is my sister. She is a doctor.* *He* is for a man or a boy, *it* is for a thing or an animal, and *they* is for two or more people (or for one person when we don't know if they are a man or a woman).",
+      "options": [
+        { "id": "a", "label": "She", "correct": true, "feedback": "Yes! *She* is for a woman or a girl." },
+        { "id": "b", "label": "He", "correct": false, "feedback": "Not yet: *he* is for a man or a boy. Ana is a woman." },
+        { "id": "c", "label": "It", "correct": false, "feedback": "Not yet: *it* is for a thing or an animal, not for a person." },
+        { "id": "d", "label": "We", "correct": false, "feedback": "Not yet: *we* means *me and other people*. Here we talk about Ana." }
+      ]
+    },
+    {
+      "id": "we-blank-from-kenya",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with **am**, **is** or **are**: *We ______ from Kenya.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look at the word before the gap: *we*.",
+        "*I* goes with *am*; *he*, *she* and *it* go with *is*. What goes with *we*?"
+      ],
+      "solution": "**are** → *We are from Kenya.* (Short form: *We're from Kenya.*) *Are* goes with *you*, *we* and *they*. *Am* goes only with *I*, and *is* goes with *he*, *she* and *it*.",
+      "answers": ["are", "We are from Kenya", "We're from Kenya"],
+      "feedback": [
+        { "match": "is", "message": "Not yet: *is* goes with *he*, *she* and *it*. With *we*, use *are*." },
+        { "match": "am", "message": "Not yet: *am* goes only with *I*. With *we*, use *are*." }
+      ]
+    },
+    {
+      "id": "short-form-they-are",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Write the sentence again with the **short form**: *They are students.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Join *they* and *are* with an apostrophe (').",
+        "The apostrophe takes the place of the *a* in *are*."
+      ],
+      "solution": "**They're students.** In *they're*, the apostrophe (') takes the place of the *a* in *are*. Take care: *they're* sounds like *their* and *there*, but those are different words.",
+      "answers": ["They're students"],
+      "feedback": [
+        { "match": "Theyre students", "message": "Almost: don't forget the apostrophe: *They're students*." },
+        { "match": "Their students", "message": "Almost: it sounds right, but *their* is a different word (*their house*). The short form of *they are* is *they're*." },
+        { "match": "There students", "message": "Almost: it sounds right, but *there* is a place word. The short form of *they are* is *they're*." },
+        { "match": "They are students", "message": "Not yet: that is the long form. Join the two words: *They're students*." }
+      ]
+    },
+    {
+      "id": "short-answer-yes-i-am",
+      "type": "choice",
+      "prompt": "— *Are you a student?*\n\n— ______ (Yes, you are a student.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A short answer is *yes*, the person, and the verb.",
+        "A short *yes* answer never ends with a short form like *I'm*."
+      ],
+      "solution": "**Yes, I am.** A short answer repeats the person and the verb from the question: *Are you…? Yes, I am.* In a *yes* answer, use the long form at the end. *Yes, I'm* is not possible, because a sentence can't end with *I'm*.",
+      "options": [
+        { "id": "a", "label": "Yes, I am.", "correct": true, "feedback": "Yes! *Are you…? Yes, I am.*" },
+        { "id": "b", "label": "Yes, I'm.", "correct": false, "feedback": "Not yet: a short answer can't end with *I'm*. Say *Yes, I am*." },
+        { "id": "c", "label": "Yes, I are.", "correct": false, "feedback": "Not yet: *I* goes with *am*, never with *are*." },
+        { "id": "d", "label": "Yes, you are.", "correct": false, "feedback": "Not yet: the question is about you, so you answer about yourself: *Yes, I am*." }
+      ]
+    },
+    {
+      "id": "make-he-is-a-teacher-negative",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Write the sentence with **not**, so it means *no*: *He is a teacher.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Put *not* after *is*.",
+        "You can use a long form (*is not*) or a short form (*isn't* or *'s not*)."
+      ],
+      "solution": "**He isn't a teacher.** You can also say *He's not a teacher* or, in a longer, stronger way, *He is not a teacher*. *Not* comes after *am*, *is* or *are*.",
+      "answers": ["He isn't a teacher", "He's not a teacher", "He is not a teacher"],
+      "feedback": [
+        { "match": "He not a teacher", "message": "Almost: you need *is* too: *He isn't a teacher* or *He's not a teacher*." },
+        { "match": "He isnt a teacher", "message": "Almost: don't forget the apostrophe: *isn't*." },
+        { "match": "He isn't teacher", "message": "Almost: for one person and a job, keep *a*: *He isn't a teacher*." },
+        { "match": "He no is a teacher", "message": "Not yet: in English, *not* comes after *is*: *He isn't a teacher*." }
+      ]
+    },
+    {
+      "id": "question-from-canada",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Make a question: *You are from Canada.* → ______?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "To make a question with *be*, the verb moves.",
+        "Put *are* first, then *you*."
+      ],
+      "solution": "**Are you from Canada?** To make a question with *be*, put *am*, *is* or *are* first. The other words stay in the same order. Answers: *Yes, I am* or *No, I'm not*.",
+      "answers": ["Are you from Canada"],
+      "feedback": [
+        { "match": "You are from Canada", "message": "Not yet: that is a sentence, not a question. Put *are* first: *Are you from Canada?*" },
+        { "match": "Are you Canada", "message": "Almost: keep *from*: *Are you from Canada?*" },
+        { "match": "Do you are from Canada", "message": "Not yet: with *be*, don't add *do*. Just put *are* first: *Are you from Canada?*" }
+      ]
+    },
+    {
+      "id": "a-or-an-engineer",
+      "type": "choice",
+      "prompt": "Chidi is ______ engineer.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Listen to the first sound of *engineer*.",
+        "Before a vowel sound, we say *an*."
+      ],
+      "solution": "**an** → *Chidi is an engineer.* *Engineer* starts with a vowel sound, so we say *an*. Before other sounds we say *a*: *a doctor*, *a teacher*.",
+      "options": [
+        { "id": "a", "label": "a", "correct": false, "feedback": "Not yet: *engineer* starts with a vowel sound, so it is *an engineer*." },
+        { "id": "b", "label": "an", "correct": true, "feedback": "Yes! *an engineer*: a vowel sound comes next." },
+        { "id": "c", "label": "(no word)", "correct": false, "feedback": "Not yet: for one person and a job, English needs *a* or *an*." }
+      ]
+    },
+    {
+      "id": "a-or-an-university",
+      "type": "choice",
+      "prompt": "Which is right?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Don't look at the first letter. Listen to the first sound.",
+        "*University* starts with the same sound as the word *you*."
+      ],
+      "solution": "**a university.** *University* starts with the letter *u*, but its first sound is /juː/, like *you*. That is not a vowel sound, so we say *a*. In the same way: *a uniform*, *a European city*. And the other way: *an hour*, because the *h* is silent.",
+      "options": [
+        { "id": "a", "label": "a university", "correct": true, "feedback": "Yes! *University* starts with the sound of *you*, so it is *a*." },
+        { "id": "b", "label": "an university", "correct": false, "feedback": "Not yet: the letter is *u*, but the first sound is /juː/, like *you*. So it is *a university*." }
+      ]
+    },
+    {
+      "id": "nationality-japan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Hiro is from Japan. He is ______. (Write the nationality.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The nationality word for Japan ends in *-ese*.",
+        "It is like *Chinese* and *Vietnamese*."
+      ],
+      "solution": "**Japanese** → *He is Japanese.* Many nationality words end in *-ese*: *Chinese*, *Japanese*, *Vietnamese*. The strong part moves to the end: ja-pa-NESE. Nationality words start with a capital letter (capital letters don't count in this answer).",
+      "answers": ["Japanese", "He is Japanese", "He's Japanese"],
+      "feedback": [
+        { "match": "Japan", "message": "Not yet: *Japan* is the country. The nationality word is *Japanese*." },
+        { "match": "Japanes", "message": "Almost: *Japanese* ends with an *e*." },
+        { "match": "Japanesse", "message": "Almost: *Japanese* has only one *s*." }
+      ]
+    },
+    {
+      "id": "from-brazil-or-brazilian",
+      "type": "choice",
+      "prompt": "Which sentence is right?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "After *from*, we use the name of a place.",
+        "*Brazil* is the country; *Brazilian* is the nationality."
+      ],
+      "solution": "**I'm from Brazil.** After *from*, use the country. Without *from*, use the nationality: *I'm Brazilian.* Both sentences mean the same. *I'm from Brazilian* mixes the two.",
+      "options": [
+        { "id": "a", "label": "I'm from Brazilian.", "correct": false, "feedback": "Not yet: after *from*, use the country: *I'm from Brazil*." },
+        { "id": "b", "label": "I'm from Brazil.", "correct": true, "feedback": "Yes! *from* + the country." },
+        { "id": "c", "label": "I'm Brazil.", "correct": false, "feedback": "Not yet: you are not the country! Say *I'm from Brazil* or *I'm Brazilian*." }
+      ]
+    },
+    {
+      "id": "scottish-and-british",
+      "type": "choice",
+      "prompt": "Ewan is from Glasgow, a big city in Scotland. Which sentence is true?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Scotland is one of the four parts of the United Kingdom.",
+        "England is a different part of the UK."
+      ],
+      "solution": "**He's Scottish and British.** Scotland is part of the United Kingdom, so Ewan is Scottish, and British too. He is not English: England is a different part of the UK. Many people from Scotland, Wales and Northern Ireland don't like it when people call them English.",
+      "options": [
+        { "id": "a", "label": "He's Scottish and British.", "correct": true, "feedback": "Yes! Scottish, and British too." },
+        { "id": "b", "label": "He's English.", "correct": false, "feedback": "Not yet: England is a different part of the UK. Ewan is Scottish (and British)." },
+        { "id": "c", "label": "He's Irish.", "correct": false, "feedback": "Not yet: Ireland is a different place. Glasgow is in Scotland, so Ewan is Scottish." }
+      ]
+    },
+    {
+      "id": "question-word-where",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Write the question word.\n\n— *______ are you from?*\n\n— *I'm from Peru.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The answer is a place.",
+        "Which question word asks about a place?"
+      ],
+      "solution": "**Where** → *Where are you from?* *Where* asks about a place. *What* asks about a thing (*What's your name?*), *who* about a person (*Who is she?*), and *how old* about age.",
+      "answers": ["Where", "Where are you from"],
+      "feedback": [
+        { "match": "What", "message": "Not yet: *what* asks about a thing. For a place, use *where*." },
+        { "match": "Were", "message": "Almost: the question word has an *h*: *where*." },
+        { "match": "Who", "message": "Not yet: *who* asks about a person. For a place, use *where*." }
+      ]
+    }
+  ]
+}

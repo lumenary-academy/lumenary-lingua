@@ -1,0 +1,232 @@
+{
+  "lesson": "deduction",
+  "exercises": [
+    {
+      "id": "dd-long-flight-tired",
+      "type": "choice",
+      "prompt": "Your friend has just arrived after a fourteen-hour flight from Johannesburg. What do you say?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You are almost certain about how she feels.",
+        "Modal of deduction + bare infinitive (no *to*)."
+      ],
+      "solution": "**You must be tired.** Deductive *must* means \"I'm almost certain this is true\", and it is followed by the bare infinitive. It is also a friendly way to show sympathy. *Can* is for general possibility, *must to* is never correct, and *mustn't* means it is not allowed.",
+      "options": [
+        { "id": "a", "label": "You must be tired.", "correct": true, "feedback": "Yes! A confident, kind deduction." },
+        { "id": "b", "label": "You can be tired.", "correct": false, "feedback": "Not yet: *can* is for general possibility (*Long flights can be tiring*), not for a deduction about one person now." },
+        { "id": "c", "label": "You must to be tired.", "correct": false, "feedback": "Not yet: modal verbs are followed by the bare infinitive, with no *to*: *must be*." },
+        { "id": "d", "label": "You mustn't be tired.", "correct": false, "feedback": "Not yet: *mustn't* means \"it's not allowed\". You want the opposite: you're sure she *is* tired." }
+      ]
+    },
+    {
+      "id": "dd-cant-be-ravi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with **one** negative modal: *That ______ be Ravi at the door. He's in Delhi this week.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You are sure it is **not** Ravi.",
+        "The opposite of deductive *must* is not *mustn't*."
+      ],
+      "solution": "**can't** (or **cannot**, **couldn't**) → *That can't be Ravi.* When you are sure something is not true, use *can't* or *couldn't*. In British English, *mustn't* means \"not allowed\", so it doesn't work here. (American English can also say *That must not be Ravi*, with two words.)",
+      "answers": ["can't", "cannot", "couldn't", "That can't be Ravi at the door", "That cannot be Ravi at the door", "That couldn't be Ravi at the door"],
+      "feedback": [
+        { "match": "mustn't", "message": "Not yet: *mustn't* means \"it's not allowed\". For \"I'm sure it isn't\", use *can't*." },
+        { "match": "might not", "message": "Almost: that's grammatical, but he's in Delhi, so you are sure, not just guessing. Use *can't*." },
+        { "match": "may not", "message": "Almost: that's only \"perhaps not\". He's in Delhi, so you're sure: *can't*." },
+        { "match": "can", "message": "Not yet: you need the negative, because you're sure it's not him: *can't*." }
+      ]
+    },
+    {
+      "id": "dd-must-have-rained",
+      "type": "text",
+      "lang": "en",
+      "prompt": "The streets are wet, but it isn't raining now. Complete with *must* and the verb *rain*: *It ______ in the night.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This is a deduction about the past.",
+        "modal + *have* + past participle."
+      ],
+      "solution": "**must have rained** → *It must have rained in the night.* For a confident deduction about the past, use *must have* + past participle. In speech: \"must've rained\".",
+      "answers": ["must have rained", "must've rained", "It must have rained in the night", "It must've rained in the night"],
+      "feedback": [
+        { "match": "must rained", "message": "Almost: for the past, add *have*: *must have rained*." },
+        { "match": "must have rain", "message": "Almost: after *have*, use the past participle: *rained*." },
+        { "match": "must had rained", "message": "Almost: after a modal, always *have*, never *had*: *must have rained*." },
+        { "match": "must of rained", "message": "Almost: it sounds like *of*, but it's *have*: *must have rained*." }
+      ]
+    },
+    {
+      "id": "dd-least-sure",
+      "type": "choice",
+      "prompt": "Which sentence shows that the speaker is **least sure**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Three of these sentences are almost certain, either yes or no.",
+        "Look for the modal of possibility."
+      ],
+      "solution": "**She might be at home.** *Might* only says it's possible. *Must* and *bound to* are almost certain that she is at home; *can't* is almost certain that she isn't. A sure *no* is still sure.",
+      "options": [
+        { "id": "a", "label": "She might be at home.", "correct": true, "feedback": "Yes! *Might* is only a possibility: the speaker doesn't know." },
+        { "id": "b", "label": "She must be at home.", "correct": false, "feedback": "Not yet: *must* means the speaker is almost certain." },
+        { "id": "c", "label": "She's bound to be at home.", "correct": false, "feedback": "Not yet: *bound to* means certain." },
+        { "id": "d", "label": "She can't be at home.", "correct": false, "feedback": "Not yet: *can't* is certain too, certain that she is **not** at home." }
+      ]
+    },
+    {
+      "id": "dd-might-not-know",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Rewrite with *might*: *Perhaps he doesn't know about the change.* → *He ______ about the change.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You need a negative possibility.",
+        "*might* + *not* + bare infinitive."
+      ],
+      "solution": "**might not know** → *He might not know about the change.* \"Perhaps not\" is *might not* (or *may not*). Don't use *couldn't*: it means \"it's impossible\". In British English the contraction *mightn't* is also used.",
+      "answers": ["might not know", "mightn't know", "He might not know about the change", "He mightn't know about the change"],
+      "feedback": [
+        { "match": "couldn't know", "message": "Not yet: *couldn't* means it's impossible. For \"perhaps not\", use *might not know*." },
+        { "match": "might know", "message": "Almost: you need the negative: *might not know*." },
+        { "match": "might not knows", "message": "Almost: after a modal, the verb has no *-s*: *might not know*." },
+        { "match": "might doesn't know", "message": "Almost: modals don't use *do*. Just add *not*: *might not know*." }
+      ]
+    },
+    {
+      "id": "dd-message-not-delivered",
+      "type": "choice",
+      "prompt": "Your message to Ade still says *Not delivered*. Which deduction makes sense?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "If the message never arrived, could he have read it?",
+        "For a confident negative deduction about the past: *can't have* + past participle."
+      ],
+      "solution": "**He can't have read my message.** The evidence (*not delivered*) makes you sure it didn't happen, so use *can't have* + past participle. *Must have read* says the opposite; *must read* is an obligation; and *can't read … yesterday* mixes a present form with a past time.",
+      "options": [
+        { "id": "a", "label": "He can't have read my message.", "correct": true, "feedback": "Yes! A confident negative deduction about the past." },
+        { "id": "b", "label": "He must have read my message.", "correct": false, "feedback": "Not yet: the message wasn't delivered, so he can't have read it." },
+        { "id": "c", "label": "He must read my message.", "correct": false, "feedback": "Not yet: this sounds like an obligation (*he has to read it*), not a deduction about the past." },
+        { "id": "d", "label": "He can't read my message yesterday.", "correct": false, "feedback": "Not yet: for the past, use *can't have* + past participle: *can't have read*." }
+      ]
+    },
+    {
+      "id": "dd-must-have-been-dreaming",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with three words.\n\n— *I heard music in the kitchen at three in the morning!*\n\n— *Nobody was there. You ______ ______ ______ dreaming.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "You are sure about something that was in progress in the past.",
+        "*must* + *have* + *been* + *-ing*."
+      ],
+      "solution": "**must have been** → *You must have been dreaming.* For a deduction about something in progress in the past, use *must have been* + *-ing*.",
+      "answers": ["must have been", "must've been", "You must have been dreaming", "You must've been dreaming"],
+      "feedback": [
+        { "match": "must be", "message": "Almost: the music was at three in the morning, so the deduction is about the past: *must have been*." },
+        { "match": "must had been", "message": "Almost: after a modal, use *have*, not *had*: *must have been*." },
+        { "match": "might have been", "message": "Almost: that's possible, but *Nobody was there* makes you sure: *must have been*." }
+      ]
+    },
+    {
+      "id": "dd-bound-to-rain",
+      "type": "choice",
+      "prompt": "Which sentence means *I'm certain it will happen*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "One of these expressions means \"certain\".",
+        "The others express probability, doubt or possibility."
+      ],
+      "solution": "**It's bound to rain this afternoon.** *Be bound to* + verb means something is certain to happen. *Unlikely* and *I doubt* mean probably not; *might* is only a possibility.",
+      "options": [
+        { "id": "a", "label": "It's bound to rain this afternoon.", "correct": true, "feedback": "Yes! *Bound to* = certain." },
+        { "id": "b", "label": "It's unlikely to rain this afternoon.", "correct": false, "feedback": "Not yet: *unlikely* means probably not." },
+        { "id": "c", "label": "I doubt it'll rain this afternoon.", "correct": false, "feedback": "Not yet: *I doubt* means I think it probably won't." },
+        { "id": "d", "label": "It might rain this afternoon.", "correct": false, "feedback": "Not yet: *might* is only a possibility." }
+      ]
+    },
+    {
+      "id": "dd-apparently-heard",
+      "type": "choice",
+      "prompt": "*______, the concert has been moved to Friday.* Which word shows that the speaker **heard** this from someone else?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "One adverb means \"I've been told this, but I didn't see it myself\".",
+        "Think of news you hear from a friend."
+      ],
+      "solution": "**Apparently.** *Apparently* reports information you heard or read, without taking responsibility for it. *Obviously* says it is clear to everyone, *surely* expects the listener to agree (often with surprise), and *definitely* says you are certain.",
+      "options": [
+        { "id": "a", "label": "Apparently", "correct": true, "feedback": "Yes! *Apparently* = so I've heard." },
+        { "id": "b", "label": "Obviously", "correct": false, "feedback": "Not yet: *obviously* means it is clear, so clear that everyone can see it." },
+        { "id": "c", "label": "Surely", "correct": false, "feedback": "Not yet: *surely* shows surprise and expects agreement (*Surely not!*), and it doesn't fit at the start of this news." },
+        { "id": "d", "label": "Definitely", "correct": false, "feedback": "Not yet: *definitely* means the speaker is certain, not that they heard it from someone." }
+      ]
+    },
+    {
+      "id": "dd-us-must-not-home",
+      "type": "choice",
+      "prompt": "A colleague from Ohio rings a doorbell twice and says: *Nobody's answering. They must not be home.* What does she mean?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "In American English, *must not* can be a deduction.",
+        "What does *Nobody's answering* make her think?"
+      ],
+      "solution": "**I'm sure they aren't home.** In American English, *must not* is a common negative deduction, like British *can't*: *They can't be home.* It doesn't mean \"they aren't allowed\" here: the context is reasoning from evidence.",
+      "options": [
+        { "id": "a", "label": "I'm sure they aren't home.", "correct": true, "feedback": "Yes! American English often uses *must not* for a negative deduction." },
+        { "id": "b", "label": "They aren't allowed to be home.", "correct": false, "feedback": "Not yet: *must not* can mean prohibition, but here she is reasoning from the silence. It's a deduction." },
+        { "id": "c", "label": "Perhaps they're home.", "correct": false, "feedback": "Not yet: *must not* is confident: she's sure they aren't." },
+        { "id": "d", "label": "They should go home.", "correct": false, "feedback": "Not yet: she's not giving advice. She's drawing a conclusion from the silence." }
+      ]
+    },
+    {
+      "id": "dd-seems-to-have-forgotten",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Rewrite with *seem*: *It looks as if she has forgotten the meeting.* → *She ______ the meeting.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*seem* + *to* + infinitive. But the forgetting happened before now.",
+        "For an earlier action: *seem to have* + past participle."
+      ],
+      "solution": "**seems to have forgotten** → *She seems to have forgotten the meeting.* *Seem to* + infinitive is about now (*She seems to be busy*); *seem to have* + past participle is about something that happened before now.",
+      "answers": ["seems to have forgotten", "She seems to have forgotten the meeting"],
+      "feedback": [
+        { "match": "seems to forget", "message": "Almost: the forgetting is already done, so use *to have* + past participle: *seems to have forgotten*." },
+        { "match": "seem to have forgotten", "message": "Almost: the subject is *she*, so *seems*, with *-s*." },
+        { "match": "seems to have forgot", "message": "Almost: the past participle of *forget* is *forgotten*." },
+        { "match": "seems that she has forgotten", "message": "Almost: that's the pattern with *it* (*It seems that she has forgotten*). With *She* as subject, use *seems to have forgotten*." }
+      ]
+    },
+    {
+      "id": "dd-might-have-left-wallet",
+      "type": "text",
+      "lang": "en",
+      "prompt": "You can't find your wallet. Say it's possible, using *might* and *leave*: *I ______ it on the bus.* (three words)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Possibility about the past: modal + *have* + past participle.",
+        "The past participle of *leave* is irregular."
+      ],
+      "solution": "**might have left** → *I might have left it on the bus.* A possible past event: *might have* (or *may have*, *could have*) + past participle. *Leave* is irregular: *leave, left, left*.",
+      "answers": ["might have left", "might've left", "I might have left it on the bus", "I might've left it on the bus"],
+      "feedback": [
+        { "match": "might left", "message": "Almost: for the past, add *have*: *might have left*." },
+        { "match": "might have leaved", "message": "Almost: *leave* is irregular: *left*." },
+        { "match": "might had left", "message": "Almost: after a modal, use *have*, not *had*: *might have left*." },
+        { "match": "may have left", "message": "Almost: that means the same, but the task asks for *might*: *might have left*." }
+      ]
+    }
+  ]
+}

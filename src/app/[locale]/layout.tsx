@@ -1,9 +1,8 @@
 import "@lumenary/core/katex";
 import "../globals.css";
 import type { Metadata } from "next";
-import { CORE_NAMESPACES, LOCALES, LOCALE_META, makeT, pickMessages } from "@lumenary/core/i18n";
+import { CORE_NAMESPACES, LOCALE_META, makeT, pickMessages } from "@lumenary/core/i18n";
 import { I18nProvider } from "@lumenary/core/i18n/client";
-import { resolveLocale } from "@lumenary/core/i18n/server";
 import { DIVISIONS } from "@lumenary/core/brand";
 import { fontVariables } from "@lumenary/core/fonts";
 import { SiteFooter, SiteHeader, initScript, type NavItem } from "@lumenary/core/site";
@@ -13,24 +12,25 @@ import { LinguaAchievementNotice } from "@/components/Achievements";
 
 export const dynamicParams = false;
 
+/** Every page under /[locale]/ is generated in the eleven locales the site is served in (src/lib/locales.ts). */
 export function generateStaticParams() {
-  return LOCALES.map((locale) => ({ locale }));
+  return i18n.locales.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
-  const locale = await resolveLocale(params);
+  const locale = await i18n.resolveLocale(params);
   const t = await i18n.getT(locale);
   return {
     metadataBase: new URL(SITE_URL),
     title: { default: DIVISIONS.lingua, template: `%s · ${DIVISIONS.lingua}` },
     description: t("lingua.lead"),
-    alternates: { languages: Object.fromEntries(LOCALES.map((l) => [l, `/${l}/`])) },
+    alternates: { languages: Object.fromEntries(i18n.locales.map((l) => [l, `/${l}/`])) },
     icons: { icon: "/favicon.svg" },
   };
 }
 
 export default async function LocaleLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
-  const locale = await resolveLocale(params);
+  const locale = await i18n.resolveLocale(params);
   const messages = await i18n.getMessages(locale);
   const t = makeT(messages);
   const all = courses.getCourses();
@@ -50,7 +50,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
           <a href="#main" className="sr-only z-50 rounded-full bg-ink px-4 py-2 text-paper focus:not-sr-only focus:fixed focus:start-4 focus:top-3">
             {t("nav.skip")}
           </a>
-          <SiteHeader division="Lingua" siteName={DIVISIONS.lingua} nav={nav} routing={routingConfig} />
+          <SiteHeader division="Lingua" siteName={DIVISIONS.lingua} nav={nav} routing={routingConfig} languageNote={t("language.draftNote")} />
           <main id="main" tabIndex={-1} className="outline-none">
             {children}
           </main>

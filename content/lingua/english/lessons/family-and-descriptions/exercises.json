@@ -1,0 +1,223 @@
+{
+  "lesson": "family-and-descriptions",
+  "exercises": [
+    {
+      "id": "mothers-sister-is-my",
+      "type": "choice",
+      "prompt": "My mother's sister is my ______.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "She is a woman, and she is in the same family line as your parents.",
+        "Esther is Amara's mother's sister. What is Esther to Amara?"
+      ],
+      "solution": "**aunt.** The sister of your mother or father is your *aunt* (friendly: *auntie*). The brother of your mother or father is your *uncle*. Their children are your *cousins*.",
+      "options": [
+        { "id": "a", "label": "aunt", "correct": true, "feedback": "Yes! Your mother's sister is your aunt." },
+        { "id": "b", "label": "uncle", "correct": false, "feedback": "Not yet: an uncle is a man: your mother's or father's brother." },
+        { "id": "c", "label": "cousin", "correct": false, "feedback": "Not yet: your cousin is the **child** of your aunt or uncle." },
+        { "id": "d", "label": "niece", "correct": false, "feedback": "Not yet: your niece is the daughter of your brother or sister." }
+      ]
+    },
+    {
+      "id": "fathers-father-is-my",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with one family word: *My father's father is my ______.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "He is one of your grandparents.",
+        "It starts with *grand-*."
+      ],
+      "solution": "**grandfather** → *My father's father is my grandfather.* Friendly words are *grandpa* and *granddad* (also spelled *grandad*). Your mother's father is your grandfather too.",
+      "answers": ["grandfather", "grandpa", "granddad", "grandad", "grand-dad", "My father's father is my grandfather"],
+      "feedback": [
+        { "match": "grandmother", "message": "Not yet: a grandmother is a woman. Your father's father is your *grandfather*." },
+        { "match": "grand father", "message": "Almost: it is one word: *grandfather*." },
+        { "match": "uncle", "message": "Not yet: your uncle is your father's **brother**. Your father's father is your *grandfather*." }
+      ]
+    },
+    {
+      "id": "ana-and-blank-brother",
+      "type": "choice",
+      "prompt": "This is Ana and ______ brother, Luis.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Who has the brother: Ana or Luis?",
+        "Ana is a woman."
+      ],
+      "solution": "**her** → *Ana and her brother.* *His* and *her* follow the person who **has** the brother. Ana has the brother, and Ana is a woman, so it is *her*. (*Tom and his sister*: Tom is a man.)",
+      "options": [
+        { "id": "a", "label": "her", "correct": true, "feedback": "Yes! It's Ana's brother, so *her*." },
+        { "id": "b", "label": "his", "correct": false, "feedback": "Not yet: the brother is a man, but it is **Ana's** brother. Ana is a woman, so *her*." },
+        { "id": "c", "label": "she", "correct": false, "feedback": "Not yet: *she* goes before a verb (*She is…*). For belonging, use *her*." },
+        { "id": "d", "label": "their", "correct": false, "feedback": "Not yet: *their* is for two or more people. Here it is only Ana's brother." }
+      ]
+    },
+    {
+      "id": "has-or-have-two-children",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with **has** or **have**: *My sister ______ two children.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*My sister* = *she*.",
+        "With *he*, *she* and *it*, *have* changes."
+      ],
+      "solution": "**has** → *My sister has two children.* With *he*, *she* and *it* (and a name or a person like *my sister*), use *has*. With *I*, *you*, *we* and *they*, use *have*.",
+      "answers": ["has", "My sister has two children"],
+      "feedback": [
+        { "match": "have", "message": "Not yet: *my sister* is *she*, and with *she* we say *has*." },
+        { "match": "haves", "message": "Not yet: the form for *she* is *has*." }
+      ]
+    },
+    {
+      "id": "write-with-have-got",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Write the sentence again with **have got** (use the short form): *I have a new phone.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*I have* + *got*.",
+        "The short form of *I have* is *I've*."
+      ],
+      "solution": "**I've got a new phone.** *Have got* means the same as *have* here. The short form is *I've got*. (The long form *I have got a new phone* is correct too, but people usually say *I've got*.)",
+      "answers": ["I've got a new phone", "I have got a new phone"],
+      "feedback": [
+        { "match": "I got a new phone", "message": "Almost: you need *have* or *'ve* too: *I've got a new phone*." },
+        { "match": "I'm got a new phone", "message": "Not yet: *I'm* means *I am*. Use *I've* (*I have*): *I've got a new phone*." },
+        { "match": "Ive got a new phone", "message": "Almost: don't forget the apostrophe: *I've got*." },
+        { "match": "I've a new phone", "message": "Almost: add *got*: *I've got a new phone*." }
+      ]
+    },
+    {
+      "id": "car-of-my-brother",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Write it the usual English way, with **'s**: *the car of my brother*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The person comes first, then 's, then the thing.",
+        "*Ana's brother*, *my father's car*…"
+      ],
+      "solution": "**my brother's car.** To say that something belongs to a person, English usually puts the person first and adds *'s*: *my brother's car*, *Ana's phone*.",
+      "answers": ["my brother's car"],
+      "feedback": [
+        { "match": "my brothers car", "message": "Almost: don't forget the apostrophe: *my brother's car*." },
+        { "match": "my brothers' car", "message": "Almost: *brothers'* is for two or more brothers. You have one brother here: *my brother's car*." },
+        { "match": "the car's my brother", "message": "Not yet: the person comes first: *my brother's car*." },
+        { "match": "my car's brother", "message": "Not yet: the person comes first, then the thing: *my brother's car*." }
+      ]
+    },
+    {
+      "id": "plural-of-child",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Write the plural (two or more): one **child**, two ______",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This word is irregular: it doesn't just add *-s*.",
+        "It ends in *-ren*."
+      ],
+      "solution": "**children.** *Child* is irregular: *one child, two children*. Other irregular plurals: *man → men*, *woman → women*, *person → people*, *foot → feet*.",
+      "answers": ["children", "two children"],
+      "feedback": [
+        { "match": "childs", "message": "Almost: *child* is irregular. The plural is *children*." },
+        { "match": "childrens", "message": "Almost: *children* is already plural, so it has no *-s*." },
+        { "match": "childen", "message": "Almost: there is an *r*: *children*." }
+      ]
+    },
+    {
+      "id": "plural-of-city",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Write the plural: one **city**, two ______",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Look at the letter before the *y*: is it a vowel or a consonant?",
+        "Consonant + *y*: change the *y* to *ie*, then add *s*."
+      ],
+      "solution": "**cities.** *City* ends in a consonant (*t*) + *y*, so the *y* changes to *ie* and we add *s*: *cities*. In the same way: *baby → babies*, *party → parties*. But after a vowel, just add *s*: *day → days*, *boy → boys*.",
+      "answers": ["cities", "two cities"],
+      "feedback": [
+        { "match": "citys", "message": "Almost: after a consonant, *y* changes to *ie*: *cities*." },
+        { "match": "cityes", "message": "Almost: change the *y* to *i*: *cities*." }
+      ]
+    },
+    {
+      "id": "she-has-blue-eyes",
+      "type": "choice",
+      "prompt": "Which sentence is right?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Where does an adjective go: before or after the noun?",
+        "Does an adjective change for two or more things?"
+      ],
+      "solution": "**She has blue eyes.** An adjective goes **before** the noun (*blue eyes*), and it never takes *-s*, even when the noun is plural.",
+      "options": [
+        { "id": "a", "label": "She has blue eyes.", "correct": true, "feedback": "Yes! Adjective before the noun, with no *-s*." },
+        { "id": "b", "label": "She has eyes blue.", "correct": false, "feedback": "Not yet: the adjective goes before the noun: *blue eyes*." },
+        { "id": "c", "label": "She has blues eyes.", "correct": false, "feedback": "Not yet: adjectives never take *-s*: *blue eyes*." }
+      ]
+    },
+    {
+      "id": "those-shoes-over-there",
+      "type": "choice",
+      "prompt": "You see some nice shoes in a shop window across the street. You say to your friend: *Look at ______ shoes over there!*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Are the shoes one thing or two?",
+        "Are they near you or far from you?"
+      ],
+      "solution": "**those.** The shoes are two things (plural), and they are far from you (*over there*). Near + one: *this*; far + one: *that*; near + many: *these*; far + many: *those*.",
+      "options": [
+        { "id": "a", "label": "this", "correct": false, "feedback": "Not yet: *this* is for one thing near you. The shoes are two, and far away." },
+        { "id": "b", "label": "these", "correct": false, "feedback": "Not yet: *these* is for things near you. These shoes are across the street." },
+        { "id": "c", "label": "that", "correct": false, "feedback": "Not yet: *that* is for one thing. Shoes are two." },
+        { "id": "d", "label": "those", "correct": true, "feedback": "Yes! Many things, far away: *those*." }
+      ]
+    },
+    {
+      "id": "what-does-he-look-like",
+      "type": "choice",
+      "prompt": "Your friend asks: *What does your brother look like?* Which answer fits the question?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Look like* is about what your eyes can see.",
+        "*What's he like?* is a different question, about the person."
+      ],
+      "solution": "**He's tall, with short dark hair.** *What does he look like?* asks about the outside: how tall, hair, eyes, glasses. *What's he like?* asks about the person: kind, funny, quiet. *He likes football* answers yet another question: *What does he like?*",
+      "options": [
+        { "id": "a", "label": "He's tall, with short dark hair.", "correct": true, "feedback": "Yes! *Look like* = what you can see." },
+        { "id": "b", "label": "He's very kind and a bit quiet.", "correct": false, "feedback": "Not yet: that answers *What's he like?*, about the person, not how he looks." },
+        { "id": "c", "label": "He likes football.", "correct": false, "feedback": "Not yet: that answers *What does he like?* The question asks how he looks." }
+      ]
+    },
+    {
+      "id": "shes-got-means",
+      "type": "choice",
+      "prompt": "*She's got two sons.* What does **'s** mean here?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*'s* can be the short form of two different words.",
+        "Look at the next word: *got*."
+      ],
+      "solution": "**has**: *She has got two sons.* After *'s*, the word *got* tells you that *'s* means *has*. In *She's a doctor*, *'s* means *is*.",
+      "options": [
+        { "id": "a", "label": "is", "correct": false, "feedback": "Not yet: *she is got* is not English. With *got*, *'s* means *has*." },
+        { "id": "b", "label": "has", "correct": true, "feedback": "Yes! *She's got* = *she has got*." }
+      ]
+    }
+  ]
+}

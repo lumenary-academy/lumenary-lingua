@@ -6,7 +6,8 @@
 import { describe, expect, it, vi } from "vitest";
 import type { ReactElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { LOCALES, LOCALE_META, makeT } from "@lumenary/core/i18n";
+import { LOCALE_META, makeT } from "@lumenary/core/i18n";
+import { LINGUA_LOCALES as LOCALES } from "@/lib/locales";
 import { i18n } from "@/lib/site";
 import { PRIVACY_CONTACT, PRIVACY_EFFECTIVE } from "@/lib/privacy";
 import PrivacyPage from "@/app/[locale]/privacy/page";
