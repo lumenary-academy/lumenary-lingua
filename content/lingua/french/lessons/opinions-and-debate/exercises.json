@@ -1,0 +1,497 @@
+{
+  "lesson": "opinions-and-debate",
+  "exercises": [
+    {
+      "id": "fen-in-my-opinion-phrase",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **in my opinion** (to start a sentence)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "French does not use the word *opinion* in this phrase.",
+        "The usual phrase uses *avis*; two others use *selon* or *d'après*."
+      ],
+      "answers": [
+        "à mon avis",
+        "selon moi",
+        "d'après moi",
+        "pour moi",
+        "à mon sens"
+      ],
+      "feedback": [
+        {
+          "match": "dans mon opinion",
+          "message": "Not yet: that is a calque of English. Say *à mon avis* (or *selon moi*, *d'après moi*)."
+        },
+        {
+          "match": "en mon opinion",
+          "message": "Not yet: French says *à mon avis* (or *selon moi*, *d'après moi*)."
+        },
+        {
+          "match": "dans mon avis",
+          "message": "Almost: the preposition is *à*: *à mon avis*."
+        }
+      ],
+      "solution": "The everyday phrase is ***à mon avis***; ***selon moi*** and ***d'après moi*** are equally correct, and ***pour moi*** is very common in speech. *Dans mon opinion* is a calque of English."
+    },
+    {
+      "id": "fen-you-are-right-avoir-raison",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French, speaking to a friend (*tu*): **You're right.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "French does not use *être* for being right.",
+        "Being right is something you *have*, like hunger or fear."
+      ],
+      "answers": [
+        "Tu as raison",
+        "Tu as tout à fait raison",
+        "Tu as entièrement raison",
+        "Tu as bien raison"
+      ],
+      "feedback": [
+        {
+          "match": "Tu es correct",
+          "message": "Not yet: being right is *avoir raison*: *Tu as raison.*"
+        },
+        {
+          "match": "Tu es correcte",
+          "message": "Not yet: being right is *avoir raison*: *Tu as raison.*"
+        },
+        {
+          "match": "Tu es raison",
+          "message": "Almost: *raison* goes with *avoir*: *Tu as raison.*"
+        },
+        {
+          "match": "Tu es droit",
+          "message": "Not yet: *droit* means straight or upright. Being right is *avoir raison*: *Tu as raison.*"
+        },
+        {
+          "match": "T'as raison",
+          "message": "Almost: that is exactly how it is said in conversation. In writing, keep *tu as*: *Tu as raison.*"
+        }
+      ],
+      "solution": "\"To be right\" is ***avoir raison***, and \"to be wrong\" is *avoir tort*: ***Tu as raison***, *Vous avez raison*, *Il a tort*. *Correct* describes an answer or behaviour, not a person who is right."
+    },
+    {
+      "id": "fen-si-you-dont-agree",
+      "type": "choice",
+      "prompt": "— *Tu n'es pas d'accord avec moi ?* — *___, je suis d'accord !*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The question is negative, and the answer contradicts it.",
+        "French has a special \"yes\" for this."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Si",
+          "correct": true,
+          "feedback": "Yes. *Si* contradicts a negative question or statement."
+        },
+        {
+          "id": "b",
+          "label": "Oui",
+          "correct": false,
+          "feedback": "Not yet: after a negative question, *oui* is confusing. To contradict it, French says *si*."
+        },
+        {
+          "id": "c",
+          "label": "Non",
+          "correct": false,
+          "feedback": "Not yet: *non* would confirm that you don't agree, but the speaker goes on to say *je suis d'accord*."
+        },
+        {
+          "id": "d",
+          "label": "Mais",
+          "correct": false,
+          "feedback": "Not yet: *mais si !* is possible, but *mais* alone is not an answer. The word you need is *si*."
+        }
+      ],
+      "solution": "To contradict a **negative** question or statement, French answers ***si*** (often *mais si !* for emphasis): *Tu n'es pas d'accord ? — **Si**, je suis d'accord !* After a positive question, the answer would be *oui*."
+    },
+    {
+      "id": "fen-me-neither-meetings",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Answer in French. — *Je n'aime pas les réunions du lundi.* — **Me neither.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The first sentence is negative, and you agree with it.",
+        "*Moi aussi* answers a positive sentence. What answers a negative one?"
+      ],
+      "answers": [
+        "Moi non plus"
+      ],
+      "feedback": [
+        {
+          "match": "Moi aussi",
+          "message": "Not yet: *moi aussi* agrees with a positive sentence. With a negative one, say *moi non plus*."
+        },
+        {
+          "match": "Moi non",
+          "message": "Almost: to agree with a negative sentence, say *moi non plus*."
+        },
+        {
+          "match": "Moi si",
+          "message": "Not yet: *moi si* means \"I do\", disagreeing with the negative. \"Me neither\" is *moi non plus*."
+        },
+        {
+          "match": "Moi ni",
+          "message": "Not yet: \"me neither\" is *moi non plus*."
+        }
+      ],
+      "solution": "To agree with a **negative** sentence, say ***moi non plus*** (me neither). To disagree with it, *moi si*. With a positive sentence, the pair is *moi aussi* / *pas moi*."
+    },
+    {
+      "id": "fen-teleworking-par-contre",
+      "type": "choice",
+      "prompt": "Complete: *Le télétravail fait gagner du temps. ___, on voit moins ses collègues.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The second sentence adds a drawback that contrasts with the first.",
+        "Which word adds a contrasting point, and which one says the opposite of what was just said is true?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Par contre",
+          "correct": true,
+          "feedback": "Yes. *Par contre* adds a contrasting point: an advantage, then a drawback."
+        },
+        {
+          "id": "b",
+          "label": "Au contraire",
+          "correct": false,
+          "feedback": "Not yet: *au contraire* says the opposite of what was just said is true. Here both sentences are true: use *par contre*."
+        },
+        {
+          "id": "c",
+          "label": "Donc",
+          "correct": false,
+          "feedback": "Not yet: *donc* introduces a consequence, but seeing colleagues less is not a result of saving time."
+        },
+        {
+          "id": "d",
+          "label": "C'est pourquoi",
+          "correct": false,
+          "feedback": "Not yet: *c'est pourquoi* (that's why) introduces a consequence, not a contrast."
+        }
+      ],
+      "solution": "Both sentences are true; the second adds a contrasting drawback. That is ***par contre*** (or, more formally, *en revanche*). *Au contraire* would reject the first sentence: *C'est trop cher ? — Au contraire, c'est une bonne affaire !*"
+    },
+    {
+      "id": "fen-and-yet-we-went-out",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "*Il pleuvait. ___, nous sommes sortis.* Which words can fill the gap, meaning **\"and yet\"** or **\"however\"**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The gap begins a new sentence, followed by a comma.",
+        "A conjunction like *alors que* needs to join two clauses in the same sentence."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Pourtant",
+          "correct": true,
+          "feedback": "Yes: *pourtant* marks something surprising given what came before."
+        },
+        {
+          "id": "b",
+          "label": "Cependant",
+          "correct": true,
+          "feedback": "Yes: *cependant* (however) works too, in a more formal register."
+        },
+        {
+          "id": "c",
+          "label": "Alors que",
+          "correct": false,
+          "feedback": "Not this one: *alors que* joins two clauses in one sentence (*Nous sommes sortis alors qu'il pleuvait*). It cannot start a sentence followed by a comma like this."
+        },
+        {
+          "id": "d",
+          "label": "Par conséquent",
+          "correct": false,
+          "feedback": "Not this one: *par conséquent* means \"therefore\", which would make going out a result of the rain."
+        },
+        {
+          "id": "e",
+          "label": "Au contraire",
+          "correct": false,
+          "feedback": "Not this one: *au contraire* would deny that it was raining."
+        }
+      ],
+      "solution": "***Pourtant*** (and yet) and ***cependant*** (however) both introduce something unexpected after what came before; *cependant* is more formal. *Alors que* (whereas, while) needs two clauses in one sentence, *par conséquent* means \"therefore\", and *au contraire* contradicts."
+    },
+    {
+      "id": "fen-inversion-a-t-elle-raison",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Rewrite as a formal question with inversion: *Est-ce qu'elle a raison ?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Put the verb before the pronoun, joined by hyphens.",
+        "When the verb ends in a vowel and the pronoun starts with one, French adds a letter between them."
+      ],
+      "answers": [
+        "A-t-elle raison"
+      ],
+      "feedback": [
+        {
+          "match": "A-elle raison",
+          "message": "Almost: between two vowels, add *-t-*: *A-t-elle raison ?*"
+        },
+        {
+          "match": "A elle raison",
+          "message": "Almost: join the verb and the pronoun with hyphens, and add *-t-* between the vowels: *A-t-elle raison ?*"
+        },
+        {
+          "match": "A t elle raison",
+          "message": "Almost: the *t* goes between two hyphens: *A-t-elle raison ?*"
+        },
+        {
+          "match": "Elle a-t-elle raison",
+          "message": "Not yet: with a pronoun subject, the pronoun moves after the verb; it is not repeated. *A-t-elle raison ?*"
+        }
+      ],
+      "solution": "In inversion, the subject pronoun follows the verb, joined by a hyphen. When the verb ends in a vowel (*a*) and the pronoun begins with one (*elle*), French adds ***-t-***: ***A-t-elle raison ?*** The same happens in *Pense-t-il… ? Va-t-on… ?*"
+    },
+    {
+      "id": "fen-inversion-noun-subject-company",
+      "type": "choice",
+      "prompt": "Which is the correct formal version of *Est-ce que votre entreprise propose le télétravail ?*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "With a noun subject, the noun stays where it is.",
+        "A pronoun that refers back to the noun goes after the verb, with *-t-* if needed."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Votre entreprise propose-t-elle le télétravail ?",
+          "correct": true,
+          "feedback": "Yes. The noun stays first, and *elle* follows the verb, with *-t-* between the two vowels."
+        },
+        {
+          "id": "b",
+          "label": "Propose votre entreprise le télétravail ?",
+          "correct": false,
+          "feedback": "Not yet: a noun subject cannot simply move after the verb in a yes-or-no question. Keep the noun and add a pronoun: *Votre entreprise propose-t-elle… ?*"
+        },
+        {
+          "id": "c",
+          "label": "Votre entreprise propose-elle le télétravail ?",
+          "correct": false,
+          "feedback": "Almost: *propose* ends in a vowel and *elle* begins with one, so add *-t-*: *propose-t-elle*."
+        },
+        {
+          "id": "d",
+          "label": "Propose-t-elle votre entreprise le télétravail ?",
+          "correct": false,
+          "feedback": "Not yet: the noun subject comes first, before the verb: *Votre entreprise propose-t-elle… ?*"
+        }
+      ],
+      "solution": "With a **noun** subject, formal inversion keeps the noun first and adds a pronoun after the verb that refers back to it: *votre entreprise* → *elle*. Between *propose* and *elle* comes *-t-*: ***Votre entreprise propose-t-elle le télétravail ?***"
+    },
+    {
+      "id": "fen-what-do-you-think-of-it-formal",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "A radio host asks a guest (*vous*), with inversion: **What do you think of it?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Of it\" with *penser de* can be one small pronoun before the verb.",
+        "*Que* at the front of the question needs inversion, and it elides before a vowel."
+      ],
+      "answers": [
+        "Qu'en pensez-vous",
+        "Que pensez-vous de cela",
+        "Que pensez-vous de ça"
+      ],
+      "feedback": [
+        {
+          "match": "Qu'est-ce que vous en pensez",
+          "message": "Almost: that is correct and very common, but the prompt asks for inversion: *Qu'en pensez-vous ?*"
+        },
+        {
+          "match": "Vous en pensez quoi",
+          "message": "Almost: that is the everyday form. On air, with inversion: *Qu'en pensez-vous ?*"
+        },
+        {
+          "match": "Que en pensez-vous",
+          "message": "Almost: *que* elides before *en*: *Qu'en pensez-vous ?*"
+        },
+        {
+          "match": "Qu'en pensez vous",
+          "message": "Almost: join the verb and the pronoun with a hyphen: *pensez-vous*."
+        },
+        {
+          "match": "Que pensez-vous",
+          "message": "Almost: that asks \"What do you think?\". To say \"of it\", add *en*: *Qu'en pensez-vous ?*"
+        }
+      ],
+      "solution": "\"To think of\" (an opinion) is *penser **de***, and \"of it\" becomes ***en*** before the verb. *Que* at the front needs inversion and elides before *en*: ***Qu'en pensez-vous ?*** You can also say *Que pensez-vous de cela ?* In conversation: *Qu'est-ce que vous en pensez ?* or *Vous en pensez quoi ?*"
+    },
+    {
+      "id": "fen-il-me-semble-que-indicative",
+      "type": "choice",
+      "prompt": "Complete: *Il me semble que tu ___ raison.* (avoir)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Does *il me semble que*, with *me*, give a personal opinion or cast doubt?",
+        "Personal opinions presented as true take the same mood as *je pense que*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "as",
+          "correct": true,
+          "feedback": "Yes. *Il me semble que* gives a personal opinion, like *je pense que*, so it takes the indicative."
+        },
+        {
+          "id": "b",
+          "label": "aies",
+          "correct": false,
+          "feedback": "Not yet: *aies* is the subjunctive. *Il me semble que*, with *me*, takes the indicative; it is *il semble que*, without *me*, that usually takes the subjunctive."
+        },
+        {
+          "id": "c",
+          "label": "avoir",
+          "correct": false,
+          "feedback": "Not yet: after *que* you need a conjugated verb with the subject *tu*."
+        }
+      ],
+      "solution": "***Il me semble que*** presents a personal opinion as true, like *je pense que*, so it takes the **indicative**: *Il me semble que tu **as** raison.* Without *me*, *il semble que* is more cautious and usually takes the subjunctive: *Il semble que la situation soit en train de changer.*"
+    },
+    {
+      "id": "fen-which-questions-are-correct",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these questions are correctly formed? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Que* at the start of a question needs inversion or *est-ce que*.",
+        "At the end of a question, *que* takes another form."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Qu'est-ce que tu en penses ?",
+          "correct": true,
+          "feedback": "Yes: *est-ce que* after *que*, the neutral form."
+        },
+        {
+          "id": "b",
+          "label": "Tu en penses quoi ?",
+          "correct": true,
+          "feedback": "Yes: the everyday form, with *quoi* at the end."
+        },
+        {
+          "id": "c",
+          "label": "Qu'en penses-tu ?",
+          "correct": true,
+          "feedback": "Yes: the formal form, with inversion."
+        },
+        {
+          "id": "d",
+          "label": "Que tu en penses ?",
+          "correct": false,
+          "feedback": "Not this one: *que* at the front needs inversion (*Qu'en penses-tu ?*) or *est-ce que* (*Qu'est-ce que tu en penses ?*)."
+        },
+        {
+          "id": "e",
+          "label": "Tu en penses que ?",
+          "correct": false,
+          "feedback": "Not this one: at the end of a question, *que* becomes *quoi*: *Tu en penses quoi ?*"
+        }
+      ],
+      "solution": "The same question in three registers: ***Tu en penses quoi ?*** (everyday), ***Qu'est-ce que tu en penses ?*** (neutral) and ***Qu'en penses-tu ?*** (formal). *Que* at the front needs inversion or *est-ce que*, and at the end it becomes *quoi*."
+    },
+    {
+      "id": "fen-only-ten-minutes-ne-que",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate using *ne… que*: **I only have ten minutes.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Ne… que* goes around the verb like *ne… pas*, but means \"only\".",
+        "*Que* goes directly before the thing that is limited."
+      ],
+      "answers": [
+        "Je n'ai que dix minutes",
+        "Je n'ai que 10 minutes"
+      ],
+      "feedback": [
+        {
+          "match": "Je n'ai pas que dix minutes",
+          "message": "Not yet: *ne… pas que* means \"not only\". For \"only\", drop the *pas*: *Je n'ai que dix minutes.*"
+        },
+        {
+          "match": "J'ai que dix minutes",
+          "message": "Almost: that is how it is said in conversation. In writing, keep the *ne*: *Je n'ai que dix minutes.*"
+        },
+        {
+          "match": "Je ne ai que dix minutes",
+          "message": "Almost: *ne* elides before a vowel: *Je n'ai que dix minutes.*"
+        },
+        {
+          "match": "Je n'ai pas dix minutes",
+          "message": "Not yet: that means \"I haven't got ten minutes\". For \"only\", use *ne… que*: *Je n'ai que dix minutes.*"
+        }
+      ],
+      "solution": "***Ne… que*** means \"only\": *ne* before the verb, *que* before the thing limited. It is not a negation, so the *de* of negative sentences does not appear: ***Je n'ai que dix minutes.*** In speech the *ne* drops and *que* carries the meaning: *J'ai que dix minutes.*"
+    },
+    {
+      "id": "fen-i-dont-agree-written",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Write in French, as in a formal meeting: **I don't agree.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Agreeing uses *être* and the phrase *d'accord*.",
+        "In a formal setting, keep both parts of the negation."
+      ],
+      "answers": [
+        "Je ne suis pas d'accord",
+        "Moi, je ne suis pas d'accord",
+        "Je ne suis pas d'accord avec vous",
+        "Je ne suis pas tout à fait d'accord",
+        "Je ne suis pas du tout d'accord"
+      ],
+      "feedback": [
+        {
+          "match": "Je suis pas d'accord",
+          "message": "Almost: that is everyday speech. In a formal meeting, keep the *ne*: *Je ne suis pas d'accord.*"
+        },
+        {
+          "match": "Je ne suis pas accord",
+          "message": "Almost: the phrase is *d'accord*: *Je ne suis pas d'accord.*"
+        },
+        {
+          "match": "Je n'ai pas d'accord",
+          "message": "Not yet: agreeing uses *être*: *Je ne suis pas d'accord.*"
+        },
+        {
+          "match": "Je n'accorde pas",
+          "message": "Not yet: *accorder* means to grant. \"To agree\" is *être d'accord*: *Je ne suis pas d'accord.*"
+        }
+      ],
+      "solution": "\"To agree\" is ***être d'accord***, so \"I don't agree\" is ***Je ne suis pas d'accord***, with the full negation in a formal setting. To soften it: *Je ne suis pas tout à fait d'accord.* To add who with: *avec vous*."
+    }
+  ]
+}

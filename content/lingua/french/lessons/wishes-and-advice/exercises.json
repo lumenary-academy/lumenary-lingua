@@ -1,0 +1,485 @@
+{
+  "lesson": "wishes-and-advice",
+  "exercises": [
+    {
+      "id": "fen-ordering-je-voudrais-un-cafe",
+      "type": "choice",
+      "prompt": "You walk up to the counter of a café in Genève. Which is the most natural way to order?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Which form softens a request?",
+        "Look closely at the ending: future and conditional differ by one letter with *je*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Je voudrais un café, s'il vous plaît.",
+          "correct": true,
+          "feedback": "Yes. The conditional *je voudrais* is the normal, polite way to ask for something."
+        },
+        {
+          "id": "b",
+          "label": "Je veux un café.",
+          "correct": false,
+          "feedback": "Not yet: it is correct French, but from an adult *je veux* sounds abrupt. The conditional *je voudrais* softens it."
+        },
+        {
+          "id": "c",
+          "label": "Je voudrai un café, s'il vous plaît.",
+          "correct": false,
+          "feedback": "Not yet: without the final *s*, *je voudrai* is the future (I will want). The polite form is the conditional *je voudrais*."
+        }
+      ],
+      "solution": "To ask politely, use the **conditionnel** of *vouloir*: ***Je voudrais** un café, s'il vous plaît.* It is the future stem *voudr-* with the imparfait ending *-ais*. *Je voudrai* (no *s*) is the future, and *je veux* sounds blunt in a shop or café."
+    },
+    {
+      "id": "fen-pourriez-vous-maider",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Make the request more polite by putting the verb in the conditional: *Pouvez-vous m'aider ?*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The future stem of *pouvoir* is irregular: *pourr-*.",
+        "Add the imparfait ending for *vous*."
+      ],
+      "answers": [
+        "Pourriez-vous m'aider",
+        "Pourriez-vous m'aider, s'il vous plaît",
+        "Pourriez-vous m'aider s'il vous plaît",
+        "Vous pourriez m'aider",
+        "Est-ce que vous pourriez m'aider"
+      ],
+      "feedback": [
+        {
+          "match": "Pouvriez-vous m'aider",
+          "message": "Almost: the stem of *pouvoir* in the future and the conditional is *pourr-*, with two *r*: *Pourriez-vous m'aider ?*"
+        },
+        {
+          "match": "Pourrez-vous m'aider",
+          "message": "Not yet: *pourrez* is the future. The conditional takes the imparfait ending *-iez*: *Pourriez-vous m'aider ?*"
+        },
+        {
+          "match": "Pourriez vous m'aider",
+          "message": "Almost: in an inverted question the verb and the pronoun are joined by a hyphen: *Pourriez-vous m'aider ?*"
+        },
+        {
+          "match": "Pouviez-vous m'aider",
+          "message": "Not yet: *pouviez* is the imparfait. The conditional uses the future stem *pourr-*: *Pourriez-vous m'aider ?*"
+        }
+      ],
+      "solution": "Conditional = future stem + imparfait ending. *Pouvoir* has the irregular stem **pourr-**, and the *vous* ending is **-iez**: ***Pourriez**-vous m'aider ?* It is the standard polite way to ask a stranger for help."
+    },
+    {
+      "id": "fen-tu-devrais-te-reposer",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Give a friend advice, using *devoir*: **You should rest.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*You should* = the conditional of *devoir*.",
+        "*Se reposer* is reflexive: with *tu*, the pronoun is *te*."
+      ],
+      "answers": [
+        "Tu devrais te reposer"
+      ],
+      "feedback": [
+        {
+          "match": "Tu dois te reposer",
+          "message": "Close, but *tu dois* means \"you must\", which is stronger. For \"you should\", use the conditional: *Tu devrais te reposer*."
+        },
+        {
+          "match": "Tu devrais reposer",
+          "message": "Almost: *se reposer* is reflexive, so keep the pronoun: *Tu devrais te reposer*."
+        },
+        {
+          "match": "Tu devais te reposer",
+          "message": "Not yet: *tu devais* is the imparfait (you were supposed to). The conditional has an *r*: *Tu devrais te reposer*."
+        },
+        {
+          "match": "Tu devrais se reposer",
+          "message": "Almost: the reflexive pronoun matches the subject: with *tu*, it is *te*: *Tu devrais te reposer*."
+        }
+      ],
+      "solution": "\"Should\" is the **conditional of *devoir***: *tu devrais*. The reflexive pronoun goes before the infinitive and matches the subject: ***Tu devrais te reposer.*** *Tu dois* would be firmer: \"you must\"."
+    },
+    {
+      "id": "fen-a-ta-place-jaccepterais",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete the advice with the conditional of *accepter*: *À ta place, j'___ ce travail.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Start from the future stem: for a regular *-er* verb, it is the whole infinitive.",
+        "Add the imparfait ending for *je*."
+      ],
+      "answers": [
+        "accepterais"
+      ],
+      "feedback": [
+        {
+          "match": "accepterai",
+          "message": "Almost: *accepterai* is the future (I will accept). The conditional ends in *-ais*: *accepterais*."
+        },
+        {
+          "match": "acceptrais",
+          "message": "Almost: the stem keeps the whole infinitive, *accepter-*, even if the *e* is often swallowed in speech: *accepterais*."
+        },
+        {
+          "match": "acceptais",
+          "message": "Not yet: that is the imparfait. The conditional adds the ending to the future stem *accepter-*: *accepterais*."
+        }
+      ],
+      "solution": "The conditional is the future stem + the imparfait ending: *accepter-* + *-ais* = ***accepterais***. *À ta place, j'accepterais ce travail*: if I were you, I'd take this job."
+    },
+    {
+      "id": "fen-conditional-stems-spelling",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which conditional forms are spelled correctly? Select all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The conditional uses exactly the same stem as the futur simple.",
+        "Recall the irregular future stems: *ser-, ir-, fer-, pourr-, voudr-, faudr-*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "je serais",
+          "correct": true,
+          "feedback": "Yes: *être* → stem *ser-* + *-ais*."
+        },
+        {
+          "id": "b",
+          "label": "j'allerais",
+          "correct": false,
+          "feedback": "Not yet: *aller* has the stem *ir-*: *j'irais*."
+        },
+        {
+          "id": "c",
+          "label": "nous ferions",
+          "correct": true,
+          "feedback": "Yes: *faire* → stem *fer-* + *-ions*."
+        },
+        {
+          "id": "d",
+          "label": "ils pourraient",
+          "correct": true,
+          "feedback": "Yes: *pouvoir* → stem *pourr-* + *-aient*."
+        },
+        {
+          "id": "e",
+          "label": "tu voulerais",
+          "correct": false,
+          "feedback": "Not yet: *vouloir* has the stem *voudr-*: *tu voudrais*."
+        },
+        {
+          "id": "f",
+          "label": "il faudrait",
+          "correct": true,
+          "feedback": "Yes: *falloir* → stem *faudr-* + *-ait*."
+        }
+      ],
+      "solution": "Correct: **je serais**, **nous ferions**, **ils pourraient**, **il faudrait**. The conditional borrows the future stem, irregular ones included: *aller → j'irais* (not *allerais*), *vouloir → tu voudrais* (not *voulerais*)."
+    },
+    {
+      "id": "fen-il-faut-que-tu-partes",
+      "type": "choice",
+      "prompt": "Complete the sentence: *Il est tard : il faut que tu ___.* (partir)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Il faut que* is always followed by the subjunctive.",
+        "Start from *ils partent*, drop *-ent*, add the ending for *tu*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "partes",
+          "correct": true,
+          "feedback": "Yes. *Il faut que* + subjunctive: *ils partent → part- → que tu partes*."
+        },
+        {
+          "id": "b",
+          "label": "pars",
+          "correct": false,
+          "feedback": "Not yet: *tu pars* is the present indicative. After *il faut que*, French needs the subjunctive."
+        },
+        {
+          "id": "c",
+          "label": "partir",
+          "correct": false,
+          "feedback": "Not yet: the infinitive goes straight after *il faut* (*il faut partir*), not after *il faut que*, which needs a conjugated verb."
+        },
+        {
+          "id": "d",
+          "label": "partais",
+          "correct": false,
+          "feedback": "Not yet: *partais* is the imparfait. After *il faut que*, use the subjunctive."
+        }
+      ],
+      "solution": "*Il faut que* always takes the **subjunctive**. From *ils partent*, drop *-ent* and add *-es* for *tu*: *Il est tard : il faut que tu **partes**.* Without a specific person, you could say *il faut partir*."
+    },
+    {
+      "id": "fen-i-want-you-to-come",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Say to a friend: **I want you to come.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "English uses *you* + an infinitive. French needs *que* and a full verb.",
+        "*Vouloir que* takes the subjunctive; *venir* has two stems: *ils viennent*, *nous venons*."
+      ],
+      "answers": [
+        "Je veux que tu viennes",
+        "Moi, je veux que tu viennes",
+        "Moi je veux que tu viennes",
+        "Je voudrais que tu viennes"
+      ],
+      "feedback": [
+        {
+          "match": "Je te veux venir",
+          "message": "Not yet: French can't copy the English pattern. Use *que* + subjunctive: *Je veux que tu viennes*."
+        },
+        {
+          "match": "Je veux tu venir",
+          "message": "Not yet: French needs *que* and a conjugated verb: *Je veux que tu viennes*."
+        },
+        {
+          "match": "Je veux que tu viens",
+          "message": "Almost: *vouloir que* takes the subjunctive, not the indicative: *que tu viennes*."
+        },
+        {
+          "match": "Je veux que tu vienne",
+          "message": "Almost: with *tu*, the subjunctive ends in *-es*: *que tu viennes*."
+        },
+        {
+          "match": "Je veux que tu venir",
+          "message": "Not yet: after *que*, use a conjugated verb in the subjunctive: *que tu viennes*."
+        }
+      ],
+      "solution": "When one person wants something of another, French uses ***vouloir que* + subjunctive**. *Venir* forms its subjunctive from *ils viennent*: *que je vienne, que tu viennes*. So: ***Je veux que tu viennes.*** (*Je voudrais que tu viennes* is a softer \"I'd like you to come\".)"
+    },
+    {
+      "id": "fen-il-vaut-mieux-que-nous-fassions",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Write the subjunctive of *faire*: *Il vaut mieux que nous ___ les courses ce soir.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Faire* is one of the seven irregular subjunctives; its stem is *fass-*.",
+        "The *nous* ending of the subjunctive is *-ions*."
+      ],
+      "answers": [
+        "fassions"
+      ],
+      "feedback": [
+        {
+          "match": "faisions",
+          "message": "Not yet: *faisions* is the imparfait. The subjunctive of *faire* has the stem *fass-*: *fassions*."
+        },
+        {
+          "match": "faisons",
+          "message": "Not yet: that is the present indicative. After *il vaut mieux que*, use the subjunctive: *fassions*."
+        },
+        {
+          "match": "fassons",
+          "message": "Almost: the *nous* subjunctive ends in *-ions*: *fassions*."
+        },
+        {
+          "match": "ferions",
+          "message": "Not yet: that is the conditional. After *il vaut mieux que*, use the subjunctive: *fassions*."
+        }
+      ],
+      "solution": "*Il vaut mieux que* takes the subjunctive. *Faire* is irregular: *que je fasse, que tu fasses, qu'il fasse, que nous **fassions**, que vous fassiez, qu'ils fassent.* So: *Il vaut mieux que nous **fassions** les courses ce soir.*"
+    },
+    {
+      "id": "fen-souhaite-que-vous-soyez",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Write the subjunctive of *être*: *Je souhaite que vous ___ très heureux.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Souhaiter que* takes the subjunctive, and *être* is irregular.",
+        "Watch the spelling of the *vous* form: does it have an *i*?"
+      ],
+      "answers": [
+        "soyez"
+      ],
+      "feedback": [
+        {
+          "match": "soyiez",
+          "message": "Almost: the subjunctive of *être* has no *i* after the *y*: *soyez*."
+        },
+        {
+          "match": "êtes",
+          "message": "Not yet: *êtes* is the indicative. After *souhaiter que*, use the subjunctive: *soyez*."
+        },
+        {
+          "match": "seriez",
+          "message": "Not yet: *seriez* is the conditional. After *souhaiter que*, use the subjunctive: *soyez*."
+        },
+        {
+          "match": "soient",
+          "message": "Not yet: *soient* goes with *ils* or *elles*. With *vous*, it is *soyez*."
+        }
+      ],
+      "solution": "*Souhaiter que* takes the **subjunctive**, and *être* is irregular: *que je sois, que tu sois, qu'il soit, que nous soyons, que vous **soyez**, qu'ils soient*. No *i* after the *y*: *Je souhaite que vous **soyez** très heureux.*"
+    },
+    {
+      "id": "fen-i-want-to-leave-same-subject",
+      "type": "choice",
+      "prompt": "Which sentence correctly says **I want to leave**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Who wants, and who leaves? Is it the same person?",
+        "When the subject is the same, the subjunctive isn't needed."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Je veux partir.",
+          "correct": true,
+          "feedback": "Yes. The same person wants and leaves, so French uses the infinitive."
+        },
+        {
+          "id": "b",
+          "label": "Je veux que je parte.",
+          "correct": false,
+          "feedback": "Not yet: *que* + subjunctive is for a different subject. When it is the same person, use the infinitive: *Je veux partir*."
+        },
+        {
+          "id": "c",
+          "label": "Je veux que partir.",
+          "correct": false,
+          "feedback": "Not yet: *que* is never followed by an infinitive here. Drop it: *Je veux partir*."
+        },
+        {
+          "id": "d",
+          "label": "Je veux de partir.",
+          "correct": false,
+          "feedback": "Not yet: *vouloir* takes the infinitive directly, with no *de*: *Je veux partir*."
+        }
+      ],
+      "solution": "With the **same subject**, *vouloir* is followed directly by the **infinitive**: ***Je veux partir.*** The subjunctive appears only when someone else is to act: *Je veux que tu partes.*"
+    },
+    {
+      "id": "fen-subjunctive-or-indicative-check",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which sentences are correct French? Select all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Needing, wanting and advising take the subjunctive.",
+        "Knowing and hoping (*savoir que, espérer que*) present information: indicative."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Il faut que j'aille à la banque.",
+          "correct": true,
+          "feedback": "Yes: *il faut que* + the irregular subjunctive of *aller*, *que j'aille*."
+        },
+        {
+          "id": "b",
+          "label": "J'espère que tu viennes.",
+          "correct": false,
+          "feedback": "Not yet: *espérer que* takes the indicative: *J'espère que tu viendras* (or *que tu viens*)."
+        },
+        {
+          "id": "c",
+          "label": "Mes parents veulent que je sois médecin.",
+          "correct": true,
+          "feedback": "Yes: *vouloir que* + subjunctive, with a different subject."
+        },
+        {
+          "id": "d",
+          "label": "Il vaut mieux que vous preniez un taxi.",
+          "correct": true,
+          "feedback": "Yes: *il vaut mieux que* + subjunctive; *prendre* gives *que vous preniez*."
+        },
+        {
+          "id": "e",
+          "label": "Je sais que tu sois malade.",
+          "correct": false,
+          "feedback": "Not yet: *savoir que* presents a fact, so it takes the indicative: *Je sais que tu es malade*."
+        }
+      ],
+      "solution": "Correct: ***Il faut que j'aille…***, ***Mes parents veulent que je sois…*** and ***Il vaut mieux que vous preniez…***, where the main clause needs, wants or advises. *Savoir que* and *espérer que* present information, so they take the indicative: *Je sais que tu es malade*, *J'espère que tu viendras*."
+    },
+    {
+      "id": "fen-quelle-prenne-le-train",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Form the subjunctive of *prendre*, starting from *ils prennent*: *Il faut qu'elle ___ le train de huit heures.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Drop *-ent* from *ils prennent*.",
+        "Add the ending for *elle*: the same as for *je*."
+      ],
+      "answers": [
+        "prenne",
+        "prenne le train"
+      ],
+      "feedback": [
+        {
+          "match": "prend",
+          "message": "Not yet: *prend* is the indicative. After *il faut que*, use the subjunctive: *prenne*."
+        },
+        {
+          "match": "prene",
+          "message": "Almost: keep the double *n* of *ils prennent*: *prenne*."
+        },
+        {
+          "match": "prendre",
+          "message": "Not yet: after *il faut que*, use a conjugated verb in the subjunctive: *prenne*."
+        }
+      ],
+      "solution": "*Ils prennent* → stem *prenn-* → + *-e*: *qu'elle **prenne***. (In the *nous* and *vous* forms the stem comes from *nous prenons*: *que nous prenions*.)"
+    },
+    {
+      "id": "fen-pourvu-quil-fasse-beau",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "You are planning a picnic. Express the wish with *pourvu que*: **Let's hope the weather is nice!**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The weather expression is *il fait beau*.",
+        "*Pourvu que* takes the subjunctive, and *que* elides before *il*."
+      ],
+      "answers": [
+        "Pourvu qu'il fasse beau"
+      ],
+      "feedback": [
+        {
+          "match": "Pourvu qu'il fait beau",
+          "message": "Almost: *pourvu que* takes the subjunctive: *qu'il fasse beau*."
+        },
+        {
+          "match": "Pourvu que il fasse beau",
+          "message": "Almost: *que* becomes *qu'* before *il*: *Pourvu qu'il fasse beau*."
+        },
+        {
+          "match": "Pourvu qu'il fera beau",
+          "message": "Not yet: *pourvu que* takes the subjunctive, never the future: *qu'il fasse beau*."
+        },
+        {
+          "match": "Pourvu qu'il ferait beau",
+          "message": "Not yet: *pourvu que* takes the subjunctive, not the conditional: *qu'il fasse beau*."
+        }
+      ],
+      "solution": "*Pourvu que* (\"let's hope that\") is followed by the **subjunctive**. *Il fait beau* becomes *qu'il fasse beau*, with the irregular subjunctive of *faire*: ***Pourvu qu'il fasse beau !***"
+    }
+  ]
+}

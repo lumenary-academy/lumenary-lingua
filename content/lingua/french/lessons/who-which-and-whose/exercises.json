@@ -1,0 +1,463 @@
+{
+  "lesson": "who-which-and-whose",
+  "exercises": [
+    {
+      "id": "fen-relative-nurse-upstairs-qui",
+      "type": "choice",
+      "prompt": "Complete: *La voisine ___ habite au troisième étage est infirmière.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Look at the relative clause *___ habite au troisième étage*. Does it already have a subject?",
+        "If the clause has no subject of its own, the relative pronoun is the subject."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "qui",
+          "correct": true,
+          "feedback": "Yes. *Habite* has no other subject, so the relative pronoun is its subject: *qui*."
+        },
+        {
+          "id": "b",
+          "label": "que",
+          "correct": false,
+          "feedback": "Not yet: *que* is an object, used when the clause already has a subject (*la voisine que tu connais*). Here nothing else is the subject of *habite*."
+        },
+        {
+          "id": "c",
+          "label": "dont",
+          "correct": false,
+          "feedback": "Not yet: *dont* replaces *de* + something, and *habiter* is not built with *de*."
+        },
+        {
+          "id": "d",
+          "label": "où",
+          "correct": false,
+          "feedback": "Not yet: *où* is for a place or a time. Here the pronoun stands for a person, the subject of *habite*."
+        }
+      ],
+      "solution": "In *___ habite au troisième étage*, the verb *habite* has no subject of its own, so the relative pronoun is the subject: ***qui***. *La voisine qui habite au troisième étage est infirmière.* French chooses *qui* or *que* by role, not by person or thing."
+    },
+    {
+      "id": "fen-book-you-lent-me-que",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French, speaking to a friend (*tu*): **the book you lent me**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "English drops \"that\" here. Can French?",
+        "*Prêter* takes *avoir* in the passé composé, and \"me\" goes before the auxiliary."
+      ],
+      "answers": [
+        "le livre que tu m'as prêté"
+      ],
+      "feedback": [
+        {
+          "match": "le livre tu m'as prêté",
+          "message": "Almost: French never drops the relative pronoun. *Le livre **que** tu m'as prêté.*"
+        },
+        {
+          "match": "le livre qui tu m'as prêté",
+          "message": "Not yet: the clause already has a subject (*tu*), so the pronoun is an object: *que*."
+        },
+        {
+          "match": "le livre que tu m'a prêté",
+          "message": "Almost: with *tu*, the auxiliary is *as*: *que tu m'as prêté*."
+        },
+        {
+          "match": "le livre que tu as prêté moi",
+          "message": "Not yet: the object pronoun goes before the auxiliary: *que tu m'as prêté*."
+        }
+      ],
+      "solution": "English can say \"the book you lent me\" without \"that\"; French always needs the relative. The clause has a subject (*tu*), so the book is the object: ***que***. *Me* becomes *m'* before *as*: ***le livre que tu m'as prêté***. (*Prêté* does not agree: *le livre* is masculine singular.)"
+    },
+    {
+      "id": "fen-the-day-we-met-ou",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Fill the gap: *Je me souviens très bien du jour ___ nous nous sommes rencontrés.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "English says \"the day when\". Which French relative goes after a noun of time?",
+        "It is the same word as for places."
+      ],
+      "answers": [
+        "où"
+      ],
+      "feedback": [
+        {
+          "match": "quand",
+          "message": "Not yet: after a noun of time (*le jour, l'année, le moment*), French uses *où*, not *quand*."
+        },
+        {
+          "match": "que",
+          "message": "Not yet: the clause already has its subject and needs no object. After *le jour*, use *où*."
+        },
+        {
+          "match": "ou",
+          "message": "Almost: *ou* without an accent means \"or\". The relative is *où*."
+        }
+      ],
+      "solution": "After a noun of **time** (*le jour, l'année, le moment, l'époque*), the relative is ***où***, as for places: *le jour **où** nous nous sommes rencontrés*. English \"when\" tempts learners into *quand*, which is impossible here."
+    },
+    {
+      "id": "fen-film-everyone-talks-about-dont",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Fill the gap: *C'est le film ___ tout le monde parle.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "What preposition does *parler* take when you talk about something?",
+        "One relative pronoun replaces that preposition + its noun."
+      ],
+      "answers": [
+        "dont"
+      ],
+      "feedback": [
+        {
+          "match": "que",
+          "message": "Not yet: you hear *que* here in relaxed speech, but *parler* is built with *de* (*parler de ce film*), so careful French uses *dont*."
+        },
+        {
+          "match": "duquel",
+          "message": "Not yet: *duquel* is for compound prepositions like *près de* or *à côté de*. After a simple *de*, use *dont*."
+        },
+        {
+          "match": "qui",
+          "message": "Not yet: the clause already has a subject (*tout le monde*). *Parler* is built with *de*, so use *dont*."
+        }
+      ],
+      "solution": "*On parle **de** ce film*: the verb is built with *de*, so the relative is ***dont***, which replaces *de* + noun. *C'est le film dont tout le monde parle.*"
+    },
+    {
+      "id": "fen-writer-whose-books-order",
+      "type": "choice",
+      "prompt": "Which is the correct translation of **\"the writer (a woman) whose books I love\"**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "After *dont*, which order do subject, verb and object take?",
+        "Does the noun after *dont* keep its article?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "l'écrivaine dont j'adore les livres",
+          "correct": true,
+          "feedback": "Yes. After *dont*, normal order (subject + verb + object), and *les livres* keeps its article."
+        },
+        {
+          "id": "b",
+          "label": "l'écrivaine dont les livres j'adore",
+          "correct": false,
+          "feedback": "Not yet: this copies English order. After *dont*, keep subject + verb + object: *dont j'adore les livres*."
+        },
+        {
+          "id": "c",
+          "label": "l'écrivaine que j'adore ses livres",
+          "correct": false,
+          "feedback": "Not yet: you hear structures like this in speech, but written French uses *dont* for \"whose\": *dont j'adore les livres*."
+        },
+        {
+          "id": "d",
+          "label": "l'écrivaine dont j'adore livres",
+          "correct": false,
+          "feedback": "Not yet: the noun after *dont* keeps its article: *dont j'adore **les** livres*."
+        }
+      ],
+      "solution": "\"Whose\" is ***dont***, because it stands for *de* (*les livres de l'écrivaine*). After *dont*, the clause keeps the normal French order, subject + verb + object, and the noun keeps its article: ***l'écrivaine dont j'adore les livres***, literally \"the writer of whom I love the books\"."
+    },
+    {
+      "id": "fen-table-keys-laquelle",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Fill the gap with one word: *Voici la table sur ___ j'ai posé mes clés.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "After a preposition, a thing takes a form of *lequel*.",
+        "*Lequel* agrees with its noun. What is the gender of *table*?"
+      ],
+      "answers": [
+        "laquelle"
+      ],
+      "feedback": [
+        {
+          "match": "lequel",
+          "message": "Almost: *lequel* agrees with its noun, and *table* is feminine: *laquelle*."
+        },
+        {
+          "match": "qui",
+          "message": "Not yet: after a preposition, *qui* is for people. For a thing like *la table*, use *laquelle*."
+        },
+        {
+          "match": "quoi",
+          "message": "Not yet: *quoi* is used without a noun (*ce sur quoi*). After *la table*, use *laquelle*."
+        }
+      ],
+      "solution": "After a preposition (*sur*), a thing takes a form of ***lequel***, agreeing with its noun. *La table* is feminine singular: ***laquelle***. *Voici la table sur laquelle j'ai posé mes clés.*"
+    },
+    {
+      "id": "fen-competition-in-lome-auquel",
+      "type": "choice",
+      "prompt": "Complete: *Le concours ___ je participe a lieu à Lomé.* (*participer à*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Participer* is built with *à*. What happens to *à* + *lequel*?",
+        "It contracts like *à* + *le* = *au*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "auquel",
+          "correct": true,
+          "feedback": "Yes. *Participer à* + *lequel* contracts to *auquel*."
+        },
+        {
+          "id": "b",
+          "label": "dont",
+          "correct": false,
+          "feedback": "Not yet: *dont* stands for *de*, but *participer* is built with *à*."
+        },
+        {
+          "id": "c",
+          "label": "à lequel",
+          "correct": false,
+          "feedback": "Almost: *à* + *lequel* always contracts, like *à* + *le* = *au*: *auquel*."
+        },
+        {
+          "id": "d",
+          "label": "que",
+          "correct": false,
+          "feedback": "Not yet: *que* is a direct object, but *participer* needs *à*."
+        }
+      ],
+      "solution": "*Je participe **à** ce concours*: the verb is built with *à*. After a preposition, a thing takes *lequel*, and *à* + *lequel* contracts to ***auquel*** (feminine *à laquelle*, plural *auxquels, auxquelles*). *Le concours auquel je participe a lieu à Lomé.*"
+    },
+    {
+      "id": "fen-park-i-live-near-duquel",
+      "type": "choice",
+      "prompt": "How do you say **\"the park I live near\"**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The preposition is *près de*, a compound preposition. Can *dont* replace it?",
+        "In French, the preposition always comes before the relative."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "le parc près duquel j'habite",
+          "correct": true,
+          "feedback": "Yes. After a compound preposition ending in *de*, use *duquel*, and put the preposition first."
+        },
+        {
+          "id": "b",
+          "label": "le parc dont j'habite près",
+          "correct": false,
+          "feedback": "Not yet: *dont* cannot stand for the *de* of a compound preposition like *près de*, and the preposition cannot go at the end."
+        },
+        {
+          "id": "c",
+          "label": "le parc près de lequel j'habite",
+          "correct": false,
+          "feedback": "Almost: *de* + *lequel* contracts to *duquel*: *près duquel*."
+        },
+        {
+          "id": "d",
+          "label": "le parc que j'habite près",
+          "correct": false,
+          "feedback": "Not yet: this follows English order. French puts the preposition first: *près duquel j'habite*."
+        }
+      ],
+      "solution": "With a compound preposition ending in *de* (*près de, à côté de, en face de, au bout de*), *dont* is impossible. Use *de* + *lequel*, contracted to ***duquel*** (feminine *de laquelle*), with the whole preposition before it: ***le parc près duquel j'habite***."
+    },
+    {
+      "id": "fen-what-you-are-saying-ce-que",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French, speaking to a friend (*tu*): **I don't understand what you're saying.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"What\" here means \"the thing that\". There is no noun, so French adds a small word before the relative.",
+        "The relative clause has a subject (*tu*), so the relative is an object."
+      ],
+      "answers": [
+        "Je ne comprends pas ce que tu dis",
+        "Je ne comprends pas ce que tu me dis"
+      ],
+      "feedback": [
+        {
+          "match": "Je ne comprends pas quoi tu dis",
+          "message": "Not yet: \"what\" meaning \"the thing that\" is *ce que*: *Je ne comprends pas ce que tu dis.*"
+        },
+        {
+          "match": "Je ne comprends pas que tu dis",
+          "message": "Almost: with no noun before it, the relative needs *ce*: *ce que tu dis*."
+        },
+        {
+          "match": "Je ne comprends pas ce qui tu dis",
+          "message": "Not yet: *tu* is the subject of *dis*, so the relative is an object: *ce que*."
+        },
+        {
+          "match": "Je ne comprends pas ce que tu dit",
+          "message": "Almost: with *tu*, *dire* is *dis*: *ce que tu dis*."
+        },
+        {
+          "match": "Je comprends pas ce que tu dis",
+          "message": "Almost: that is how many people say it, but in writing keep the *ne*: *Je ne comprends pas ce que tu dis.*"
+        }
+      ],
+      "solution": "English \"what\" meaning \"the thing that\" is ***ce que*** when it is the object (here *tu* is the subject of *dis*), and *ce qui* when it is the subject. ***Je ne comprends pas ce que tu dis.*** In speech the *ne* often drops (*Je comprends pas ce que tu dis*); keep it in writing."
+    },
+    {
+      "id": "fen-ce-qui-ce-que-ce-dont-check",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which sentences are correct? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "For each, find the verb after *ce…* and ask what it needs: a subject, an object or *de*.",
+        "*Plaire* and *intéresser* need a subject; *avoir besoin* is built with *de*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ce qui m'intéresse, c'est l'histoire.",
+          "correct": true,
+          "feedback": "Yes: *intéresse* has no other subject, so *ce qui*."
+        },
+        {
+          "id": "b",
+          "label": "Ce que me plaît, c'est la musique.",
+          "correct": false,
+          "feedback": "Not yet: *plaît* needs a subject, so *ce qui me plaît*."
+        },
+        {
+          "id": "c",
+          "label": "Ce dont j'ai besoin, c'est d'un café.",
+          "correct": true,
+          "feedback": "Yes: *avoir besoin de*, so *ce dont*; and the *de* comes back after *c'est*."
+        },
+        {
+          "id": "d",
+          "label": "Ce que j'ai besoin, c'est d'un café.",
+          "correct": false,
+          "feedback": "Not yet: you hear it in relaxed speech, but *avoir besoin* is built with *de*, so careful French writes *ce dont j'ai besoin*."
+        },
+        {
+          "id": "e",
+          "label": "Tout ce que je veux, c'est dormir.",
+          "correct": true,
+          "feedback": "Yes: *je* is the subject of *veux*, so the relative is an object: *ce que*, with *tout* before it."
+        }
+      ],
+      "solution": "Correct: ***Ce qui m'intéresse…*** (*ce qui* is the subject of *intéresse*), ***Ce dont j'ai besoin…*** (*ce dont*, because of *avoir besoin de*) and ***Tout ce que je veux…*** (*ce que*, object of *veux*). In *Ce que me plaît*, *plaît* needs a subject: *ce **qui** me plaît*. In *Ce que j'ai besoin*, *avoir besoin de* needs *dont*: *ce **dont** j'ai besoin*."
+    },
+    {
+      "id": "fen-the-one-i-prefer-celle-que",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "You are choosing between two dresses (*une robe*). Translate: **the one I prefer**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"The one\" is a demonstrative pronoun that agrees with *robe*.",
+        "*Je* is the subject of *préfère*: which relative follows?"
+      ],
+      "answers": [
+        "celle que je préfère"
+      ],
+      "feedback": [
+        {
+          "match": "celui que je préfère",
+          "message": "Almost: *celui* is masculine. *Une robe* is feminine: *celle que je préfère*."
+        },
+        {
+          "match": "celle qui je préfère",
+          "message": "Not yet: *je* is the subject of *préfère*, so the relative is an object: *celle que*."
+        },
+        {
+          "match": "celle je préfère",
+          "message": "Almost: French never drops the relative: *celle que je préfère*."
+        },
+        {
+          "match": "la une que je préfère",
+          "message": "Not yet: \"the one\" is a single word in French, the demonstrative *celle*: *celle que je préfère*."
+        }
+      ],
+      "solution": "\"The one\" is ***celle*** for a feminine noun (*la robe*), *celui* for a masculine one, *ceux, celles* in the plural. *Je* is the subject of *préfère*, so the relative is the object ***que***: ***celle que je préfère***."
+    },
+    {
+      "id": "fen-cest-moi-qui-ai-raison",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Fill the gap with *avoir* in the present: *Finalement, c'est moi qui ___ raison !*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "After *c'est… qui*, the verb agrees with the word in the spotlight.",
+        "Who is in the spotlight here? Which person of *avoir* goes with it?"
+      ],
+      "answers": [
+        "ai"
+      ],
+      "feedback": [
+        {
+          "match": "a",
+          "message": "Almost: you hear it in speech, but in careful French the verb agrees with *moi*, so it is first person: *c'est moi qui ai raison*."
+        },
+        {
+          "match": "as",
+          "message": "Not yet: *as* goes with *toi*. With *moi*, use *ai*."
+        }
+      ],
+      "solution": "In *c'est… qui*, the verb agrees with the word in the spotlight, not with *c'est*. *Moi* is first person singular, so ***c'est moi qui ai raison***, like *c'est toi qui as*, *c'est nous qui avons*."
+    },
+    {
+      "id": "fen-it-was-in-dakar-that",
+      "type": "choice",
+      "prompt": "How do you say **\"It was in Dakar that I met her\"**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "This is the spotlight frame *c'est… que*.",
+        "Does the frame change when the spotlight is on a place?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "C'est à Dakar que je l'ai rencontrée.",
+          "correct": true,
+          "feedback": "Yes. The frame is *c'est… que* for everything except a subject, places included."
+        },
+        {
+          "id": "b",
+          "label": "C'est à Dakar où je l'ai rencontrée.",
+          "correct": false,
+          "feedback": "Not yet: in the spotlight frame, a place still takes *que*, not *où*."
+        },
+        {
+          "id": "c",
+          "label": "C'est Dakar où je l'ai rencontrée.",
+          "correct": false,
+          "feedback": "Not yet: this means \"It's Dakar, where I met her\". The spotlight frame keeps *à* and uses *que*: *C'est à Dakar que…*"
+        },
+        {
+          "id": "d",
+          "label": "C'est à Dakar qui je l'ai rencontrée.",
+          "correct": false,
+          "feedback": "Not yet: *qui* is only for a subject in the spotlight. A place takes *que*."
+        }
+      ],
+      "solution": "To highlight anything that is not the subject (an object, a place, a time, a reason), French uses ***c'est… que***, and the preposition stays with the highlighted word: *c'est **à Dakar** que*, *c'est **en 2019** que*, *c'est **pour ça** que*. Never *où* or *quand* in this frame. ***C'est à Dakar que je l'ai rencontrée.***"
+    }
+  ]
+}
