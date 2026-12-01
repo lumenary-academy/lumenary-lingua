@@ -1,17 +1,25 @@
 /** The site's routes: each course at /<teaching locale>/<id>/, the front and about pages in every locale, and the sitemap. */
 import { describe, expect, it } from "vitest";
-import { LOCALES } from "@lumenary/core/i18n";
-import { courses, href, routing } from "@/lib/site";
+import { LOCALES, negotiateLocale } from "@lumenary/core/i18n";
+import { courses, href, i18n, routing, routingConfig } from "@/lib/site";
+import { LINGUA_LOCALES } from "@/lib/locales";
+import { PAIRS, courseFor } from "@/lib/pairs";
+import { academyPage } from "@/lib/links";
 import sitemap from "@/app/sitemap";
+
+const NEW = ["fr", "pt", "bn", "ru", "id"] as const;
+const params = (locale: string) => Promise.resolve({ locale });
 
 describe("routing", () => {
   it("puts each course in its teaching locale only", () => {
     expect(href("es", "spanish")).toBe("/en/spanish/");
     expect(href("en", "ingles")).toBe("/es/ingles/");
+    expect(href("es", "english")).toBe("/en/english/");
     // Every localised landing page links each course to its one published home.
-    for (const locale of ["en", "es", "ar", "hi", "sw", "zh-Hans"] as const) {
+    for (const locale of LINGUA_LOCALES) {
       expect(href(locale, "ingles")).toBe("/es/ingles/");
       expect(href(locale, "spanish")).toBe("/en/spanish/");
+      expect(href(locale, "english")).toBe("/en/english/");
     }
     expect(href("ar", "ingles/quien-eres")).toBe("/es/ingles/quien-eres/");
     expect(href("hi", "about")).toBe("/hi/about/");
@@ -21,6 +29,60 @@ describe("routing", () => {
     expect(routing.switchHref("es", "ingles/quien-eres/")).toBe("/es/ingles/quien-eres/");
     expect(routing.switchHref("sw", "ingles/quien-eres/")).toBe("/sw/");
     expect(routing.switchHref("ar", "about/")).toBe("/ar/about/");
+    for (const locale of NEW) {
+      expect(routing.switchHref(locale, "ingles/quien-eres/")).toBe(`/${locale}/`);
+      expect(routing.switchHref(locale, "spanish/")).toBe(`/${locale}/`);
+      expect(routing.switchHref(locale, "english/sounds-and-greetings/")).toBe(`/${locale}/`);
+      expect(routing.switchHref(locale, "about/")).toBe(`/${locale}/about/`);
+      expect(routing.switchHref(locale, "progress/")).toBe(`/${locale}/progress/`);
+      expect(routing.switchHref(locale, "")).toBe(`/${locale}/`);
+    }
+    expect(routing.switchHref("en", "spanish/sounds-and-greetings/")).toBe("/en/spanish/sounds-and-greetings/");
+    expect(routing.switchHref("en", "english/sounds-and-greetings/")).toBe("/en/english/sounds-and-greetings/");
+    expect(routing.switchHref("es", "english/sounds-and-greetings/")).toBe("/es/");
+  });
+});
+
+describe("the locales", () => {
+  it("are @lumenary/core's six and French, Portuguese, Bengali, Russian and Indonesian, everywhere", () => {
+    expect(LINGUA_LOCALES).toEqual([...LOCALES, ...NEW]);
+    expect(i18n.locales).toEqual(LINGUA_LOCALES);
+    // The language menu lists what the routing says.
+    expect(routingConfig.locales).toEqual(LINGUA_LOCALES);
+    expect(routing.locales).toEqual(LINGUA_LOCALES);
+  });
+  it("each has its pages, and no other locale does", async () => {
+    for (const l of LINGUA_LOCALES) await expect(i18n.resolveLocale(params(l))).resolves.toBe(l);
+    for (const l of ["de", "ja", "pt-BR"]) await expect(i18n.resolveLocale(params(l))).rejects.toThrow();
+    expect(href("bn", "about")).toBe("/bn/about/");
+    expect(href("id")).toBe("/id/");
+  });
+  it("sends a browser's regional preference to the right front page", () => {
+    expect(negotiateLocale(["pt-BR"], LINGUA_LOCALES)).toBe("pt");
+    expect(negotiateLocale(["pt-PT"], LINGUA_LOCALES)).toBe("pt");
+    expect(negotiateLocale(["fr-CA"], LINGUA_LOCALES)).toBe("fr");
+    expect(negotiateLocale(["bn-IN"], LINGUA_LOCALES)).toBe("bn");
+    expect(negotiateLocale(["ru-RU"], LINGUA_LOCALES)).toBe("ru");
+    expect(negotiateLocale(["id-ID"], LINGUA_LOCALES)).toBe("id");
+  });
+  it("publishes every course in a locale the site is served in", () => {
+    for (const c of courses.getCourses()) expect(LINGUA_LOCALES, c.path).toContain(c.course.locale);
+  });
+  it("lists the planned pairs taught in the new locales as coming", () => {
+    const all = courses.getCourses();
+    for (const via of NEW) {
+      const planned = PAIRS.filter((p) => p.via.includes(via));
+      expect(planned.length, via).toBeGreaterThan(0);
+      // No course is taught in these yet, so every pair through them shows as pending on every front page.
+      for (const p of planned) expect(courseFor(all, p.learn, via), `${p.learn} via ${via}`).toBeUndefined();
+    }
+    expect(PAIRS.filter((p) => p.via.includes("fr")).map((p) => p.learn)).toEqual(["en", "ar"]);
+    expect(PAIRS.filter((p) => p.via.includes("pt")).map((p) => p.learn)).toEqual(["en", "es"]);
+  });
+  it("links lumenary.academy in the reader's locale where it has one, else in English", () => {
+    expect(academyPage("es", "about/")).toBe("https://lumenary.academy/es/about/");
+    expect(academyPage("zh-Hans")).toBe("https://lumenary.academy/zh-Hans/");
+    for (const l of NEW) expect(academyPage(l, "divisions/")).toBe("https://lumenary.academy/en/divisions/");
   });
 });
 
@@ -30,11 +92,16 @@ describe("the sitemap", () => {
   it("lists every page once, on lingua.lumenary.academy", () => {
     expect(urls.every((u) => u.startsWith("https://lingua.lumenary.academy/") && u.endsWith("/"))).toBe(true);
     expect(new Set(urls).size).toBe(urls.length);
-    expect(urls.length).toBe(LOCALES.length * 2 + courses.getCourses().length + lessons);
+    expect(urls.length).toBe(LINGUA_LOCALES.length * 2 + courses.getCourses().length + lessons);
+    for (const l of NEW) {
+      expect(urls).toContain(`https://lingua.lumenary.academy/${l}/`);
+      expect(urls).toContain(`https://lingua.lumenary.academy/${l}/about/`);
+    }
   });
   it("never lists a course page outside its teaching locale", () => {
     expect(urls).toContain("https://lingua.lumenary.academy/es/ingles/");
     expect(urls).toContain("https://lingua.lumenary.academy/en/spanish/sounds-and-greetings/");
+    expect(urls).toContain("https://lingua.lumenary.academy/en/english/sounds-and-greetings/");
     expect(urls.some((u) => /\/(?!es\/)[a-zA-Z-]+\/ingles\//.test(u.replace("https://lingua.lumenary.academy", "")))).toBe(false);
   });
 });

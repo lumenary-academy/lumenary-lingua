@@ -1,0 +1,223 @@
+{
+  "lesson": "food-and-places",
+  "exercises": [
+    {
+      "id": "blank-two-banks-street",
+      "type": "choice",
+      "prompt": "______ two banks in my street.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "We want to say that the banks are in a place.",
+        "*Two banks* is more than one."
+      ],
+      "solution": "**There are** two banks in my street. To say that things are in a place, use *there is* (one) or *there are* (two or more). *It has* is not used this way.",
+      "options": [
+        { "id": "a", "label": "There is", "correct": false, "feedback": "Not yet: *there is* is for one thing. Two banks: *there are*." },
+        { "id": "b", "label": "There are", "correct": true, "feedback": "Yes! Two or more things: *there are*." },
+        { "id": "c", "label": "It has", "correct": false, "feedback": "Not yet: to say what is in a place, English uses *there are*: *There are two banks*." }
+      ]
+    },
+    {
+      "id": "is-there-a-bank-short-no",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete the short answer.\n\n— *Is there a bank near here?*\n\n— *No, there ______.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The question is *Is there…?*",
+        "The answer is *no*, so you need *not*."
+      ],
+      "solution": "**isn't** → *No, there isn't.* A short answer uses the verb of the question: *Is there…? Yes, there is. / No, there isn't.* For two or more: *Are there…? Yes, there are. / No, there aren't.*",
+      "answers": ["isn't", "is not", "No, there isn't", "No there isn't", "No, there is not", "No there is not"],
+      "feedback": [
+        { "match": "aren't", "message": "Almost: the question has *is* (one bank), so the answer has *isn't*." },
+        { "match": "isnt", "message": "Almost: don't forget the apostrophe: *isn't*." },
+        { "match": "not", "message": "Almost: you need *is* too: *No, there isn't*." },
+        { "match": "no", "message": "Not yet: *no* is already at the start. Write *isn't*: *No, there isn't.*" }
+      ]
+    },
+    {
+      "id": "which-word-can-you-count",
+      "type": "choice",
+      "prompt": "Which of these words can you **count** (one, two, three…)?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Can you say *two …s*?",
+        "Think of the shop: you buy six of them in a box."
+      ],
+      "solution": "**egg**: *one egg, two eggs, six eggs*. *Rice*, *milk* and *money* can't be counted like this: we don't say *two rices* or *three milks*. To count them, we use words like *a bowl of rice*, *a bottle of milk*, or numbers of coins and notes.",
+      "options": [
+        { "id": "a", "label": "egg", "correct": true, "feedback": "Yes! *an egg, two eggs*." },
+        { "id": "b", "label": "rice", "correct": false, "feedback": "Not yet: we don't say *two rices*. We say *a bowl of rice*." },
+        { "id": "c", "label": "milk", "correct": false, "feedback": "Not yet: we don't say *three milks* for the drink in general. We say *a glass of milk*." },
+        { "id": "d", "label": "money", "correct": false, "feedback": "Not yet: *money* has no plural. We count the coins or the dollars, not the money." }
+      ]
+    },
+    {
+      "id": "is-there-blank-milk-fridge",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with **some** or **any**: *Is there ______ milk in the fridge?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Is this a question, a *yes* sentence or a *no* sentence?",
+        "In most questions, we use *any*."
+      ],
+      "solution": "**any** → *Is there any milk in the fridge?* We use *any* in most questions and in sentences with *not*. We use *some* in *yes* sentences (*There's some milk*) and when we offer or ask for something (*Would you like some milk?*).",
+      "answers": ["any", "Is there any milk in the fridge"],
+      "feedback": [
+        { "match": "some", "message": "Almost: *some* is for *yes* sentences and offers. In this question, use *any*." },
+        { "match": "a", "message": "Not yet: we can't count *milk*, so it has no *a*. Use *any*." }
+      ]
+    },
+    {
+      "id": "how-blank-water-every-day",
+      "type": "choice",
+      "prompt": "How ______ water do you drink every day?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Can you count *water*?",
+        "*How many* goes with things you can count; *how much* with things you can't."
+      ],
+      "solution": "**much** → *How much water do you drink?* *Water* can't be counted, so we use *how much*. For things we can count, we use *how many*: *How many glasses of water do you drink?*",
+      "options": [
+        { "id": "a", "label": "much", "correct": true, "feedback": "Yes! *Water* can't be counted: *how much*." },
+        { "id": "b", "label": "many", "correct": false, "feedback": "Not yet: *many* is for things you can count. *Water* can't be counted, so *how much*." },
+        { "id": "c", "label": "lot", "correct": false, "feedback": "Not yet: we say *a lot of water*, but not *how lot*. Here: *how much*." }
+      ]
+    },
+    {
+      "id": "i-love-blank-swim",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with the **-ing** form of **swim**: *I love ______.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Swim* ends in one vowel + one consonant.",
+        "Write the last letter twice before *-ing*."
+      ],
+      "solution": "**swimming** → *I love swimming.* After *love*, *like*, *hate* and *don't mind*, an action has *-ing*. *Swim* ends in one vowel + one consonant, so we write the *m* twice: *swimming*. In the same way: *run → running*, *shop → shopping*.",
+      "answers": ["swimming", "I love swimming"],
+      "feedback": [
+        { "match": "swiming", "message": "Almost: write the *m* twice: *swimming*." },
+        { "match": "swim", "message": "Almost: after *love*, use the *-ing* form: *swimming*. (*I love to swim* is also possible, but here write the -ing form.)" },
+        { "match": "to swim", "message": "Almost: *I love to swim* is good English too, but this exercise asks for the *-ing* form: *swimming*." }
+      ]
+    },
+    {
+      "id": "offer-blank-cup-of-tea",
+      "type": "choice",
+      "prompt": "A friend is at your home. You want to **offer** a drink. What do you say?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "An offer means: *Do you want it now?*",
+        "One of these questions is about what you like in general."
+      ],
+      "solution": "**Would you like a cup of tea?** *Would you like…?* is a polite offer: it means *Do you want…?* *Do you like tea?* asks if your friend likes tea in general, always. *You like tea?* can be a quick, friendly question in speech, but it is not an offer.",
+      "options": [
+        { "id": "a", "label": "Would you like a cup of tea?", "correct": true, "feedback": "Yes! *Would you like…?* is an offer." },
+        { "id": "b", "label": "Do you like a cup of tea?", "correct": false, "feedback": "Not yet: *Do you like…?* asks about what your friend likes in general. To offer, say *Would you like…?*" },
+        { "id": "c", "label": "You like a cup of tea.", "correct": false, "feedback": "Not yet: that is not a question, and not an offer. Say *Would you like a cup of tea?*" }
+      ]
+    },
+    {
+      "id": "polite-can-i-coffee",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*Give me a coffee* sounds rude. Make it a polite question that starts with **Can I**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Can I…* + a verb that means *get* or *take*.",
+        "Don't forget a little word at the end that makes everything polite."
+      ],
+      "solution": "**Can I have a coffee, please?** English speakers usually ask for things with a question and *please*. In American English, *Can I get a coffee, please?* is also normal. Other polite ways: *Could I have a coffee, please?* and *I'd like a coffee, please.*",
+      "answers": ["Can I have a coffee, please", "Can I have a coffee please", "Can I have a coffee", "Can I get a coffee, please", "Can I get a coffee please", "Can I get a coffee", "Can I please have a coffee", "Can I have one coffee, please", "Can I have one coffee please"],
+      "feedback": [
+        { "match": "Can I give a coffee", "message": "Not yet: *give* is what the server does. You *have* (or *get*) it: *Can I have a coffee, please?*" },
+        { "match": "Can I a coffee please", "message": "Almost: add a verb: *Can I have a coffee, please?*" },
+        { "match": "Can you give me a coffee", "message": "Almost: that is a polite question too, but this one starts with *Can I*: *Can I have a coffee, please?*" },
+        { "match": "Can you give me a coffee, please", "message": "Almost: that is a polite question too, but this one starts with *Can I*: *Can I have a coffee, please?*" }
+      ]
+    },
+    {
+      "id": "bank-blank-cafe-and-post-office",
+      "type": "choice",
+      "prompt": "The café is on the left. The post office is on the right. The bank is in the middle. *The bank is ______ the café and the post office.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The bank has a place on each side of it.",
+        "Which word goes with *… and …*?"
+      ],
+      "solution": "**between** → *The bank is between the café and the post office.* *Between* is for something in the middle of two other things, and it goes with *and*. *Opposite* means on the other side of the street; *under* means lower than something, with it on top.",
+      "options": [
+        { "id": "a", "label": "between", "correct": true, "feedback": "Yes! In the middle of two things: *between … and …*." },
+        { "id": "b", "label": "opposite", "correct": false, "feedback": "Not yet: *opposite* means on the other side of the street." },
+        { "id": "c", "label": "under", "correct": false, "feedback": "Not yet: *under* is for something lower, like *the cat is under the table*." }
+      ]
+    },
+    {
+      "id": "go-blank-on-directions",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Someone asks you the way. Don't tell them to turn. Complete with one word: *Go ______ on, and the station is on your right.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The word means *not turning left or right*.",
+        "It starts with *str-*."
+      ],
+      "solution": "**straight** → *Go straight on.* It means: don't turn, keep going. American English also says *Go straight ahead*. To give directions, use the plain verb with no *you*: *Go…*, *Turn…*, *Take…*",
+      "answers": ["straight", "Go straight on"],
+      "feedback": [
+        { "match": "strait", "message": "Almost: it sounds right, but the spelling is *straight*." },
+        { "match": "straigth", "message": "Almost: check the end of the word: *straight*." },
+        { "match": "ahead", "message": "Almost: *Go straight ahead* is right, but here the sentence already has *on*: *Go straight on*." }
+      ]
+    },
+    {
+      "id": "us-chips-uk-word",
+      "type": "choice",
+      "prompt": "In American English, **chips** are thin, cold pieces of potato in a bag. What are they called in British English?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "In British English, *chips* are something else: hot and long.",
+        "The British word starts with *cr-*."
+      ],
+      "solution": "**crisps.** Thin, cold potato in a bag: *crisps* in British English, *chips* or *potato chips* in American English. And long, hot pieces of potato: *chips* in British English, *fries* or *French fries* in American English. Both sets of words are good English.",
+      "options": [
+        { "id": "a", "label": "crisps", "correct": true, "feedback": "Yes! British *crisps* = American *chips*." },
+        { "id": "b", "label": "fries", "correct": false, "feedback": "Not yet: *fries* is the American word for long, hot pieces of potato." },
+        { "id": "c", "label": "biscuits", "correct": false, "feedback": "Not yet: a *biscuit* is a small, sweet, dry cake (American *cookie*)." }
+      ]
+    },
+    {
+      "id": "a-blank-of-cake",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete with one word: *Can I have a ______ of cake, please?* (You want one part of a big cake.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Cake* here is a mass: we use a word for a part of it.",
+        "Think of *a … of bread* or *a … of paper*."
+      ],
+      "solution": "**piece** (or **slice**) → *Can I have a piece of cake, please?* To count things like *cake*, *bread* and *paper*, we use a word for a part: *a piece of cake*, *a slice of bread*, *a piece of paper*.",
+      "answers": ["piece", "slice", "Can I have a piece of cake, please", "Can I have a piece of cake please", "Can I have a slice of cake, please", "Can I have a slice of cake please"],
+      "feedback": [
+        { "match": "peace", "message": "Almost: it sounds the same, but *peace* is the opposite of war. A part of a cake is a *piece*." },
+        { "match": "peice", "message": "Almost: the spelling is *piece*: *i* before *e*." },
+        { "match": "part", "message": "Almost: people will understand, but English usually says *a piece of cake* or *a slice of cake*." }
+      ]
+    }
+  ]
+}
