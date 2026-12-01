@@ -1,0 +1,403 @@
+{
+  "lesson": "camoes-to-pessoa",
+  "exercises": [
+    {
+      "id": "pten-poetry-verso-is-a-line",
+      "type": "choice",
+      "prompt": "A teacher in Recife says: *O soneto tem catorze versos.* What is *um verso*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A sonnet has fourteen of them.",
+        "A sonnet has only four stanzas."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "One line of a poem",
+          "correct": true,
+          "feedback": "Yes. *Um verso* is a single line; a sonnet has fourteen."
+        },
+        {
+          "id": "b",
+          "label": "A stanza",
+          "correct": false,
+          "feedback": "Not yet: a stanza is *uma estrofe*. A sonnet has four of them (two quatrains, two tercets) and fourteen *versos*."
+        },
+        {
+          "id": "c",
+          "label": "A whole poem",
+          "correct": false,
+          "feedback": "Not yet: a whole poem is *um poema*. *Verso* is one line of it."
+        }
+      ],
+      "solution": "***Um verso*** **is one line.** It is a false friend: English \"verse\" often means a stanza, which is *uma estrofe* in Portuguese (*quadra*, *terceto*, *oitava*). *Um soneto* = 14 *versos* in 4 *estrofes*."
+    },
+    {
+      "id": "pten-poetry-count-onde-canta",
+      "type": "choice",
+      "prompt": "How many **poetic syllables** are there in *Onde canta o Sabiá* (Gonçalves Dias)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Count up to the last stressed syllable, *-á*.",
+        "*canta o*: two vowels meet across a word boundary."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "7",
+          "correct": true,
+          "feedback": "Yes: On · de · can · ta‿o · Sa · bi · á. *Ta* and *o* merge, and the line ends on its stress. A redondilha maior."
+        },
+        {
+          "id": "b",
+          "label": "8",
+          "correct": false,
+          "feedback": "Not yet: eight is the count of the words' syllables. In verse, *canta o* merges into *can · ta‿o* (sinalefa)."
+        },
+        {
+          "id": "c",
+          "label": "9",
+          "correct": false,
+          "feedback": "Not yet: count only up to the last stress, and merge the vowels of *canta o*."
+        }
+      ],
+      "solution": "**Seven**: On · de · can · ta‿o · Sa · bi · **á**. The vowels of *canta o* merge (sinalefa), and the count ends on the stressed *-á*. Seven syllables make a **redondilha maior**, the metre of popular verse in both countries."
+    },
+    {
+      "id": "pten-poetry-decassilabo-heroico",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Complete the name: a line of ten syllables stressed on the 6th and the 10th, like *Por mares nunca de antes navegados*, is a *decassílabo ___*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is the metre of the epic: of heroes.",
+        "The other kind, stressed on the 4th, 8th and 10th, is named after Sappho."
+      ],
+      "answers": [
+        "heroico"
+      ],
+      "feedback": [
+        {
+          "match": "heróico",
+          "message": "Almost: since the 1990 Agreement, *heroico* has no written accent in either country (Brazil wrote *heróico* before)."
+        },
+        {
+          "match": "sáfico",
+          "message": "Not yet: the *sáfico* stresses the 4th, 8th and 10th syllables. Stresses on the 6th and 10th make the *heroico*."
+        },
+        {
+          "match": "alexandrino",
+          "message": "Not yet: the *alexandrino* has twelve syllables. Ten syllables stressed on the 6th and 10th: *decassílabo heroico*."
+        }
+      ],
+      "solution": "***Decassílabo heroico***: Por · ma · res · nun · ca · de‿**an** · tes · na · ve · **ga** · (dos). It is the line of *Os Lusíadas* and of most sonnets in Portuguese. With stresses on the 4th, 8th and 10th, it would be *sáfico*."
+    },
+    {
+      "id": "pten-poetry-modernise-alevanta",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Modernise Camões's verb: *Que outro valor mais alto se alevanta* → *Que outro valor mais alto se ___*.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Alevantar* is an old form of a verb you use every day.",
+        "Drop the first letter."
+      ],
+      "answers": [
+        "levanta",
+        "ergue",
+        "eleva"
+      ],
+      "feedback": [
+        {
+          "match": "alevanta",
+          "message": "That is Camões's form. The question asks for today's verb: *levanta*."
+        },
+        {
+          "match": "levante",
+          "message": "Almost: *levante* is the subjunctive. Camões states a fact, so keep the indicative: *se levanta*."
+        }
+      ],
+      "solution": "***Se levanta*** (also *se ergue*, *se eleva*): \"another, higher valour rises\". *Alevantar* is a sixteenth-century form of *levantar*, chosen here also for the rhyme with *canta*. Notice the pronoun before the verb, pulled there by *que*."
+    },
+    {
+      "id": "pten-poetry-nunca-de-antes-modern",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Rewrite Camões's line in modern prose by removing the one old word: *Por mares nunca de antes navegados.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Nunca de antes* means \"never before\".",
+        "Today, \"never before\" is two words."
+      ],
+      "answers": [
+        "Por mares nunca antes navegados",
+        "Por mares nunca navegados antes"
+      ],
+      "feedback": [
+        {
+          "match": "Por mares nunca de antes navegados",
+          "message": "That is Camões's line unchanged. Drop the old *de*: *Por mares nunca antes navegados.*"
+        },
+        {
+          "match": "Por mares nunca navegados",
+          "message": "Almost: correct Portuguese, but you dropped *antes* too. Keep \"before\": *Por mares nunca antes navegados.*"
+        }
+      ],
+      "solution": "***Por mares nunca antes navegados***: \"over seas never sailed before\". *Nunca de antes* was normal in the sixteenth century. Notice that the line, like much of the stanza, is part of a sentence whose verb comes stanzas later: the epic holds its breath."
+    },
+    {
+      "id": "pten-poetry-sao-lagrimas-agreement",
+      "type": "choice",
+      "prompt": "In Pessoa's *quanto do teu sal / São lágrimas de Portugal*, the subject (*quanto do teu sal*) is singular. Why is the verb plural?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The verb is *ser*. What comes after it?",
+        "Compare *Tudo são flores* in everyday prose."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "With *ser*, the verb often agrees with a plural predicative (*lágrimas*) rather than a singular pronoun subject.",
+          "correct": true,
+          "feedback": "Yes. It is ordinary grammar, in prose too: *Tudo são flores*, *O que vi foram problemas*."
+        },
+        {
+          "id": "b",
+          "label": "Because *quanto* is a plural word.",
+          "correct": false,
+          "feedback": "Not yet: *quanto* here is singular (*quanto do teu sal*, how much of your salt). The plural comes from *lágrimas*."
+        },
+        {
+          "id": "c",
+          "label": "It is a poet's licence that would be wrong in prose.",
+          "correct": false,
+          "feedback": "Not yet: the same agreement is normal in prose in both countries: *Tudo são flores*."
+        }
+      ],
+      "solution": "With ***ser***, when the subject is a pronoun such as *tudo*, *quanto* or *o que* and the predicative is plural, the verb usually agrees with the **plural predicative**: *quanto do teu sal **são** lágrimas*, *tudo **são** flores*, *o que vi **foram** problemas*. Pessoa follows ordinary grammar here; the poetry is in the image."
+    },
+    {
+      "id": "pten-poetry-heteronym-means",
+      "type": "choice",
+      "prompt": "Which best describes a **heteronym** in Pessoa's sense?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Alberto Caeiro, Ricardo Reis and Álvaro de Campos each have a date of birth.",
+        "They also write in very different forms."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "An invented poet with his own biography, style and ideas",
+          "correct": true,
+          "feedback": "Yes. Each heteronym writes as a different poet, in different forms: free verse, classical odes, measured rhyme."
+        },
+        {
+          "id": "b",
+          "label": "A pen name that hides the author",
+          "correct": false,
+          "feedback": "Not yet: that is a pseudonym, one author under another name. A heteronym is a different author altogether, invented by Pessoa."
+        },
+        {
+          "id": "c",
+          "label": "A character in one of Pessoa's novels",
+          "correct": false,
+          "feedback": "Not yet: the heteronyms are not characters in a story; they sign their own poems."
+        }
+      ],
+      "solution": "**An invented poet.** A pseudonym is another name for the same writer; a heteronym (*heterónimo* in Portugal, *heterônimo* in Brazil) is another writer, with a life, a style and a view of the world. Pessoa signing his own name is the *ortónimo* (*ortônimo*)."
+    },
+    {
+      "id": "pten-poetry-pessoa-true-statements",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which statements about Pessoa are **true**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Who is the engineer, and who writes classical odes?",
+        "Remember his childhood in Durban."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ricardo Reis writes unrhymed odes in the classical manner.",
+          "correct": true,
+          "feedback": "Yes, in the manner of Horace."
+        },
+        {
+          "id": "b",
+          "label": "\"Ode Marítima\" is signed by Álvaro de Campos.",
+          "correct": true,
+          "feedback": "Yes. It appeared in the second issue of *Orpheu*, in 1915."
+        },
+        {
+          "id": "c",
+          "label": "Alberto Caeiro is a naval engineer.",
+          "correct": false,
+          "feedback": "Not yet: the naval engineer is Álvaro de Campos. Caeiro is the man of the countryside, the \"master\" of the others."
+        },
+        {
+          "id": "d",
+          "label": "\"Mar Português\" first appeared in a magazine in 1922 and later in *Mensagem* (1934).",
+          "correct": true,
+          "feedback": "Yes: in *Contemporânea*, then in *Mensagem*, his only book of Portuguese poems published in his lifetime."
+        },
+        {
+          "id": "e",
+          "label": "Pessoa wrote only in Portuguese.",
+          "correct": false,
+          "feedback": "Not yet: he went to school in Durban, in South Africa, and published poems in English too."
+        }
+      ],
+      "solution": "True: **a**, **b** and **d**. Reis writes classical odes; Campos, the naval engineer, wrote \"Opiário\" and \"Ode Marítima\" (both 1915); \"Mar Português\" appeared in *Contemporânea* in 1922 before becoming part of *Mensagem*. Pessoa also wrote and published in English."
+    },
+    {
+      "id": "pten-poetry-eu-lirico-brazil",
+      "type": "text",
+      "lang": "pt-BR",
+      "prompt": "What do **Brazilian** schools call the speaking voice of a poem? (two words)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "The first word is a pronoun.",
+        "The second is the adjective of *lira*, the lyre."
+      ],
+      "answers": [
+        "eu lírico",
+        "o eu lírico"
+      ],
+      "feedback": [
+        {
+          "match": "sujeito poético",
+          "message": "That is the usual term in Portugal. Brazilian schools say *eu lírico*."
+        },
+        {
+          "match": "o sujeito poético",
+          "message": "That is the usual term in Portugal. Brazilian schools say *o eu lírico*."
+        },
+        {
+          "match": "eu poético",
+          "message": "Almost: *eu poético* is understood, but Brazilian schools say *eu lírico*."
+        }
+      ],
+      "solution": "***O eu lírico*** in Brazil; ***o sujeito poético*** in Portugal. Both name the voice that speaks in the poem, which is not the same as the poet: Pessoa's heteronyms make that distinction impossible to forget."
+    },
+    {
+      "id": "pten-poetry-cantigas-true",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which statements about the medieval **Galician-Portuguese lyric** are true? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Three kinds: *de amigo*, *de amor*, *de escárnio e maldizer*.",
+        "Even a Castilian king composed in this language."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "In a *cantiga de amigo*, a young woman speaks, although the poets were men.",
+          "correct": true,
+          "feedback": "Yes. Male poets wrote in a woman's voice, about her absent *amigo*."
+        },
+        {
+          "id": "b",
+          "label": "*Cantigas de escárnio e maldizer* are satirical.",
+          "correct": true,
+          "feedback": "Yes: *escárnio* mocks by double meanings, *maldizer* insults openly."
+        },
+        {
+          "id": "c",
+          "label": "The cantigas were written in Castilian.",
+          "correct": false,
+          "feedback": "Not yet: they were written in Galician-Portuguese, even at the court of Castile, where Alfonso X used it for his *Cantigas de Santa Maria*."
+        },
+        {
+          "id": "d",
+          "label": "King Dinis of Portugal was himself one of the poets.",
+          "correct": true,
+          "feedback": "Yes, one of the most prolific, and the founder of Portugal's first university (1290)."
+        },
+        {
+          "id": "e",
+          "label": "*Os Lusíadas* is a late *cantiga de amor*.",
+          "correct": false,
+          "feedback": "Not yet: *Os Lusíadas* is a sixteenth-century epic in *oitava rima*, two centuries after the cantigas."
+        }
+      ],
+      "solution": "True: **a**, **b** and **d**. The cantigas (c. 1200–1350) were composed in Galician-Portuguese, the lyric language of the whole Iberian west, in three kinds: *de amigo* (a woman's voice), *de amor* (a man to his lady) and *de escárnio e maldizer* (satire). *Os Lusíadas* (1572) belongs to another age and another genre."
+    },
+    {
+      "id": "pten-poetry-velho-do-restelo",
+      "type": "choice",
+      "prompt": "In *Os Lusíadas*, who condemns the greed and vanity of the voyages as the fleet leaves Lisbon?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "He is an old man on the beach, in canto IV.",
+        "Restelo is the beach at Belém from which the ships sailed."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "O Velho do Restelo",
+          "correct": true,
+          "feedback": "Yes. The Old Man of Restelo's speech in canto IV is the epic's own voice of doubt."
+        },
+        {
+          "id": "b",
+          "label": "O gigante Adamastor",
+          "correct": false,
+          "feedback": "Not yet: Adamastor, in canto V, is the giant of the Cape of Storms who foretells shipwrecks and disasters, not a critic of greed."
+        },
+        {
+          "id": "c",
+          "label": "Inês de Castro",
+          "correct": false,
+          "feedback": "Not yet: Inês de Castro's story, in canto III, is a tragedy of love at court, told long before Gama sails."
+        }
+      ],
+      "solution": "**O Velho do Restelo.** As the ships leave, an old man on the shore curses *a glória de mandar* (\"the glory of command\", as Camões calls it) and the vain greed behind the voyage. An epic that praises the voyages thus also gives a voice to the case against them, which is one reason readers still argue about its message."
+    },
+    {
+      "id": "pten-poetry-count-amor-e-fogo",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "How many **poetic syllables** are there in Camões's line *Amor é fogo que arde sem se ver*? Write the number in digits or in words.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The line ends on a stressed syllable, *ver*, so count all the way to it.",
+        "*que arde*: two vowels meet across a word boundary."
+      ],
+      "answers": [
+        "10",
+        "dez",
+        "ten"
+      ],
+      "feedback": [
+        {
+          "match": "11",
+          "message": "Almost: *que* and *arde* merge into one syllable (sinalefa): A · mor · é · fo · go · que‿ar · de · sem · se · ver."
+        },
+        {
+          "match": "onze",
+          "message": "Almost: *que* and *arde* merge into one syllable (sinalefa): A · mor · é · fo · go · que‿ar · de · sem · se · ver."
+        },
+        {
+          "match": "9",
+          "message": "Not yet: the last syllable, *ver*, is stressed, so it counts. A · mor · é · fo · go · que‿ar · de · sem · se · ver: ten."
+        }
+      ],
+      "solution": "**Ten**: A · mor · é · fo · go · que‿**ar** · de · sem · se · **ver**. *Que arde* merges into one syllable, and the stresses fall on the 6th and 10th: a heroic decasyllable, the line of the sonnet and of the epic alike."
+    }
+  ]
+}

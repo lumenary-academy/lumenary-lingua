@@ -1,0 +1,458 @@
+{
+  "lesson": "writing-with-precision",
+  "exercises": [
+    {
+      "id": "pten-precision-no-comma-subject-verb",
+      "type": "choice",
+      "prompt": "Which sentence is **punctuated correctly**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Find the subject and its verb.",
+        "However long the subject is, Portuguese puts no comma between it and the verb."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Os alunos que chegaram depois das nove não puderam entrar.",
+          "correct": true,
+          "feedback": "Yes. The subject (*os alunos que chegaram depois das nove*) runs straight into its verb (*não puderam*)."
+        },
+        {
+          "id": "b",
+          "label": "Os alunos que chegaram depois das nove, não puderam entrar.",
+          "correct": false,
+          "feedback": "Not yet: this comma separates the subject from its verb. You may pause there aloud, but you don't write a comma."
+        },
+        {
+          "id": "c",
+          "label": "Os alunos, que chegaram depois das nove não puderam entrar.",
+          "correct": false,
+          "feedback": "Not yet: an inserted clause takes a comma on each side or none. With one comma, the sentence limps."
+        }
+      ],
+      "solution": "**a**. No comma between subject and verb, however long the subject. With commas on both sides (*Os alunos, que chegaram depois das nove, não puderam entrar*) the sentence would mean something else: all the students arrived after nine, and none could enter."
+    },
+    {
+      "id": "pten-precision-crase-farmacia",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Complete with *a*, *à* or *ao*: *Preciso de ir ___ farmácia antes do jantar.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Swap *farmácia* for a masculine noun: *ir ___ mercado*.",
+        "If *a* becomes *ao* with a masculine noun, it is *à* with a feminine one."
+      ],
+      "answers": [
+        "à"
+      ],
+      "feedback": [
+        {
+          "match": "a",
+          "message": "Almost: *ir* takes the preposition *a*, and *farmácia* takes the article *a*. Together: ***à** farmácia* (compare *ao mercado*)."
+        },
+        {
+          "match": "ao",
+          "message": "Almost: *farmácia* is feminine, so *a + a* = *à*. *Ao* is for masculine nouns: *ao mercado*."
+        }
+      ],
+      "solution": "*Preciso de ir* ***à*** *farmácia.* The test: *ir ao mercado* → with a feminine noun, *à*. (Brazilian speech often says *ir na farmácia*; formal writing in both countries: *ir à farmácia*. And Brazil often drops the *de* after *precisar* before an infinitive: *Preciso ir*.)"
+    },
+    {
+      "id": "pten-precision-crase-which-correct",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which sentences are **correct**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "For places, ask how you come back: *de* or *da*?",
+        "No crase before a verb, and none before a masculine noun."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Vou a Lisboa.",
+          "correct": true,
+          "feedback": "Yes: *venho de Lisboa*, no article, so no crase."
+        },
+        {
+          "id": "b",
+          "label": "Vou à Bahia.",
+          "correct": true,
+          "feedback": "Yes: *venho da Bahia*, with the article, so *a + a* = *à*."
+        },
+        {
+          "id": "c",
+          "label": "Vou à Portugal.",
+          "correct": false,
+          "feedback": "Not yet: *Portugal* takes no article (*venho de Portugal*), so there is nothing to fuse: *Vou a Portugal*."
+        },
+        {
+          "id": "d",
+          "label": "Começou à chover.",
+          "correct": false,
+          "feedback": "Not yet: verbs take no article, so no crase: *Começou a chover*."
+        },
+        {
+          "id": "e",
+          "label": "Saímos às oito.",
+          "correct": true,
+          "feedback": "Yes: clock times take the crase: *às oito* (*as oito horas*)."
+        }
+      ],
+      "solution": "Correct: **a**, **b** and **e**. The crase appears only where the preposition *a* meets the article *a(s)*: *à Bahia* (*da Bahia*), *às oito*. *Lisboa* and *Portugal* take no article, and *chover* is a verb."
+    },
+    {
+      "id": "pten-precision-por-que-brazil",
+      "type": "text",
+      "lang": "pt-BR",
+      "prompt": "Write the question word **as in Brazil**: *___ você não veio à reunião?* (Why didn't you come to the meeting?)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In Brazil, a question begins with two separate words.",
+        "The accented form is for the end of a question or a word standing alone."
+      ],
+      "answers": [
+        "Por que"
+      ],
+      "feedback": [
+        {
+          "match": "Porque",
+          "message": "That is how Portugal writes the question (*Porque não vieste?*). In Brazil, a question begins with two words: *Por que você não veio?*"
+        },
+        {
+          "match": "Por quê",
+          "message": "Almost: *por quê*, with the accent, comes at the end of a question or alone. Before the verb: *Por que*."
+        },
+        {
+          "match": "Porquê",
+          "message": "Not yet: *porquê* is the Portuguese form at the end of a question, or the noun *o porquê*. In Brazil, at the start: *Por que*."
+        }
+      ],
+      "solution": "***Por que*** *você não veio à reunião?* Brazil writes *por que* in questions, *por quê* at the end (*Você não veio por quê?*), *porque* for \"because\" and *o porquê* for \"the reason\". Portugal writes the same question *Porque não vieste à reunião?*"
+    },
+    {
+      "id": "pten-precision-porque-portugal-end",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "Complete **as in Portugal**, with \"why\" at the end of the question: *Não vieste ___?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "At the end of a question, the word is stressed, and so takes an accent.",
+        "Portugal writes it as one word."
+      ],
+      "answers": [
+        "porquê"
+      ],
+      "feedback": [
+        {
+          "match": "por quê",
+          "message": "That is the Brazilian spelling. Portugal writes the stressed form as one word: *Não vieste porquê?*"
+        },
+        {
+          "match": "porque",
+          "message": "Almost: at the end of a question the word is stressed and takes a circumflex: *porquê*."
+        },
+        {
+          "match": "por que",
+          "message": "Not yet: at the end of a question Portugal writes one stressed word: *porquê*."
+        }
+      ],
+      "solution": "***Não vieste porquê?*** At the end of a question, or alone (*Porquê?*), the word is stressed: Portugal writes *porquê*, Brazil *por quê*. Both are correct, each in its own norm."
+    },
+    {
+      "id": "pten-precision-ha-tres-semanas",
+      "type": "choice",
+      "prompt": "*Cheguei a Luanda ___ três semanas.* (I arrived in Luanda three weeks ago.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Is this time that has passed, or time still to come?",
+        "Time that has passed comes from the verb *haver*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "há",
+          "correct": true,
+          "feedback": "Yes: *há* (from *haver*) counts time that has passed: *há três semanas*."
+        },
+        {
+          "id": "b",
+          "label": "a",
+          "correct": false,
+          "feedback": "Not yet: *a* is for the future (*daqui a três semanas*) or for distance (*a três quilómetros*)."
+        },
+        {
+          "id": "c",
+          "label": "à",
+          "correct": false,
+          "feedback": "Not yet: *semanas* is plural and there is no article here; and time past takes *há*."
+        }
+      ],
+      "solution": "*Cheguei a Luanda* ***há*** *três semanas.* *Há* = \"ago\" (time passed); *daqui a* = \"in\" (time to come): *Volto daqui a três semanas*. Don't add *atrás* to *há*: *há três semanas atrás* says it twice."
+    },
+    {
+      "id": "pten-precision-mal-mau",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which sentences use *mal* and *mau* correctly? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Mal* is the opposite of *bem*; *mau* is the opposite of *bom*.",
+        "*Mal* can also mean \"as soon as\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Ele não é mau rapaz.",
+          "correct": true,
+          "feedback": "Yes: *mau* describes a noun, the opposite of *bom rapaz*."
+        },
+        {
+          "id": "b",
+          "label": "Dormi mau esta noite.",
+          "correct": false,
+          "feedback": "Not yet: *dormir* is a verb, so it takes the adverb: *Dormi mal* (the opposite of *dormi bem*)."
+        },
+        {
+          "id": "c",
+          "label": "Mal chegámos, começou a chover.",
+          "correct": true,
+          "feedback": "Yes: *mal* at the head of a clause means \"as soon as\"."
+        },
+        {
+          "id": "d",
+          "label": "Foi um mal dia.",
+          "correct": false,
+          "feedback": "Not yet: before a noun, the adjective: *um mau dia* (the opposite of *um bom dia*)."
+        }
+      ],
+      "solution": "Correct: **a** and **c**. Test with the opposite: if *bom* fits, write *mau*; if *bem* fits, write *mal*. *Mal* + verb at the start of a clause = \"as soon as\": *Mal chegámos* (Portugal) / *Mal chegamos* (Brazil)."
+    },
+    {
+      "id": "pten-precision-houve-problemas",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Put *haver* in the pretérito perfeito, in the written standard: *Ontem ___ muitos problemas na reunião.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Haver* meaning \"there is / there are\" has no subject.",
+        "So it stays in the third person singular, whatever follows."
+      ],
+      "answers": [
+        "houve"
+      ],
+      "feedback": [
+        {
+          "match": "houveram",
+          "message": "Not yet: in the sense of \"there were\", *haver* is impersonal in the written standard and stays singular: *houve muitos problemas*. *Houveram* is frequent in speech."
+        },
+        {
+          "match": "teve",
+          "message": "That is common in Brazilian speech. The written standard uses *haver*: *houve muitos problemas*."
+        },
+        {
+          "match": "tiveram",
+          "message": "Not yet: the written standard uses impersonal *haver*: *houve muitos problemas*."
+        },
+        {
+          "match": "havia",
+          "message": "Almost: *havia* is the imperfeito (there were, as a background). For a past event, the pretérito perfeito: *houve*."
+        }
+      ],
+      "solution": "*Ontem* ***houve*** *muitos problemas na reunião.* Existential *haver* has no subject, so it never agrees with what follows: *houve problemas*, *deve haver soluções*, *havia muitas pessoas*. As an auxiliary it agrees normally: *eles haviam saído*."
+    },
+    {
+      "id": "pten-precision-prefiro-cha-a-cafe",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Complete in the **formal standard**: *Prefiro chá ___ café.* (I prefer tea to coffee.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Preferir* already contains the idea of \"more\".",
+        "The formal pattern is *preferir X a Y*."
+      ],
+      "answers": [
+        "a"
+      ],
+      "feedback": [
+        {
+          "match": "do que",
+          "message": "Very common in speech in both countries, but the formal standard is *preferir X a Y*: *Prefiro chá a café.*"
+        },
+        {
+          "match": "que",
+          "message": "Not yet: in the formal standard, *preferir* takes *a*: *Prefiro chá a café.*"
+        },
+        {
+          "match": "ao",
+          "message": "Almost: *chá* has no article here, so keep *café* parallel: *chá a café* (or, with both articles, *o chá ao café*)."
+        },
+        {
+          "match": "mais do que",
+          "message": "Not yet: *preferir* already means \"like more\", so *mais* repeats it; and the formal standard uses *a*: *Prefiro chá a café.*"
+        }
+      ],
+      "solution": "*Prefiro chá* ***a*** *café.* *Preferir* means \"to like more\", so it needs no *mais*, and it takes *a*, not *do que*: *Prefiro ler a ver televisão*, *Prefiro o comboio ao avião* (Portugal), *Prefiro o trem ao avião* (Brazil)."
+    },
+    {
+      "id": "pten-precision-a-fim-de",
+      "type": "choice",
+      "prompt": "*___ de reduzir custos, a empresa mudou de fornecedor.* (In order to cut costs, …)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"In order to\" is a phrase of three words: preposition, noun, preposition.",
+        "*Fim* is \"end\", \"purpose\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "A fim",
+          "correct": true,
+          "feedback": "Yes: *a fim de* = in order to, \"with the purpose of\"."
+        },
+        {
+          "id": "b",
+          "label": "Afim",
+          "correct": false,
+          "feedback": "Not yet: *afim* is an adjective meaning \"related, akin\": *línguas afins*."
+        },
+        {
+          "id": "c",
+          "label": "Há fim",
+          "correct": false,
+          "feedback": "Not yet: *há* is the verb *haver*. The phrase is *a fim de*."
+        }
+      ],
+      "solution": "***A fim de*** *reduzir custos…* (also *Para reduzir custos*, *Com o objetivo de reduzir custos*). *Afim* is an adjective: *Portuguese and Galician are línguas afins*. Brazilian speech also has *estar a fim de*, \"to feel like\"."
+    },
+    {
+      "id": "pten-precision-hyphens-after-1990",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which spellings are correct under the 1990 Agreement, in **both** countries? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Same vowel on both sides of the join: hyphen. Vowel + *r* or *s*: join and double.",
+        "Compounds with a linking word lost their hyphens, except a few traditional ones."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "micro-ondas",
+          "correct": true,
+          "feedback": "Yes: *micro* ends in *o* and *ondas* begins with *o*, so the hyphen stays."
+        },
+        {
+          "id": "b",
+          "label": "autoestrada",
+          "correct": true,
+          "feedback": "Yes: different vowels (*o* + *e*), so the words join."
+        },
+        {
+          "id": "c",
+          "label": "anti-rugas",
+          "correct": false,
+          "feedback": "Not yet: a prefix ending in a vowel joins a word beginning with *r*, which is doubled: *antirrugas*."
+        },
+        {
+          "id": "d",
+          "label": "fim-de-semana",
+          "correct": false,
+          "feedback": "Not yet: that was Portugal's spelling before the Agreement. Now: *fim de semana*, in both countries."
+        },
+        {
+          "id": "e",
+          "label": "cor-de-rosa",
+          "correct": true,
+          "feedback": "Yes: one of the few compounds with a linking word that keep their hyphens by tradition."
+        },
+        {
+          "id": "f",
+          "label": "ultrassom",
+          "correct": true,
+          "feedback": "Yes: *ultra* + *som*, joined with the *s* doubled."
+        }
+      ],
+      "solution": "Correct: **micro-ondas**, **autoestrada**, **cor-de-rosa**, **ultrassom**. Write *antirrugas* and *fim de semana*. The rules: same vowel or *h* after the prefix → hyphen; different vowel → join; *r* or *s* → join and double; compounds with a linking word → no hyphen, except a listed few such as *cor-de-rosa* and *mais-que-perfeito*."
+    },
+    {
+      "id": "pten-precision-ha-anos-atras",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Remove the **redundancy**: *Mudei-me para o Porto há cinco anos atrás.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Há* and *atrás* both say \"ago\".",
+        "Keep one of them."
+      ],
+      "answers": [
+        "Mudei-me para o Porto há cinco anos",
+        "Mudei-me para o Porto cinco anos atrás",
+        "Eu mudei-me para o Porto há cinco anos",
+        "Me mudei para o Porto há cinco anos",
+        "Eu me mudei para o Porto há cinco anos",
+        "Me mudei para o Porto cinco anos atrás",
+        "Eu me mudei para o Porto cinco anos atrás",
+        "Há cinco anos, mudei-me para o Porto",
+        "Há cinco anos mudei-me para o Porto",
+        "Há cinco anos, me mudei para o Porto",
+        "Há cinco anos me mudei para o Porto"
+      ],
+      "feedback": [
+        {
+          "match": "Mudei-me para o Porto há cinco anos atrás",
+          "message": "That is the original sentence. *Há* already means \"ago\", so drop *atrás* (or drop *há*)."
+        },
+        {
+          "match": "Mudei-me para o Porto a cinco anos",
+          "message": "Almost: time that has passed takes *há*, from *haver*: *há cinco anos*."
+        }
+      ],
+      "solution": "***Mudei-me para o Porto há cinco anos*** (or *cinco anos atrás*). *Há* (from *haver*) already measures time back from now, so *atrás* repeats it. In Brazil the sentence is often *Me mudei* or *Eu me mudei*; in Portugal, *Mudei-me*."
+    },
+    {
+      "id": "pten-precision-aonde-formal",
+      "type": "choice",
+      "prompt": "In **formal writing**, which question is correct?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Is the verb about being somewhere or going somewhere?",
+        "*Ir a* + *onde* = *aonde*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Aonde foram eles depois da aula?",
+          "correct": true,
+          "feedback": "Yes: *ir* is a verb of movement and takes *a*, so *a* + *onde* = *aonde*."
+        },
+        {
+          "id": "b",
+          "label": "Onde foram eles depois da aula?",
+          "correct": false,
+          "feedback": "Not yet for formal writing: speech in both countries often says *onde* here, but formal writing keeps *aonde* with verbs of movement."
+        },
+        {
+          "id": "c",
+          "label": "Donde foram eles depois da aula?",
+          "correct": false,
+          "feedback": "Not yet: *donde* (*de onde*) asks where from: *De onde vieram eles?*"
+        }
+      ],
+      "solution": "***Aonde*** *foram eles depois da aula?* *Onde* is where something is (*Onde estão?*); *aonde* is where to, with verbs such as *ir*, *chegar*, *levar* (*Aonde vais? Aonde você vai?*); *de onde* or *donde* is where from. Speech is freer; formal writing keeps the three apart."
+    }
+  ]
+}

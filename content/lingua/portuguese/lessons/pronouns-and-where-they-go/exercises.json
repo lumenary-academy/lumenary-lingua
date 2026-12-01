@@ -1,0 +1,520 @@
+{
+  "lesson": "pronouns-and-where-they-go",
+  "exercises": [
+    {
+      "id": "pten-vi-o-ontem-meaning",
+      "type": "choice",
+      "prompt": "A friend in Lisbon says: *Vi-o ontem.* What does it mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Vi* is \"I saw\" (from *ver*).",
+        "*O* after the verb is a masculine direct object: him, or it."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "I saw him (or it) yesterday.",
+          "correct": true,
+          "feedback": "Yes. *Vi* = I saw; *-o* = him, it. Portugal puts the pronoun after the verb in a plain sentence."
+        },
+        {
+          "id": "b",
+          "label": "I saw her yesterday.",
+          "correct": false,
+          "feedback": "Not yet: \"her\" is *a*: *Vi-a ontem.* *O* is masculine."
+        },
+        {
+          "id": "c",
+          "label": "He saw me yesterday.",
+          "correct": false,
+          "feedback": "Not yet: \"he saw me\" is *Viu-me*. *Vi* is \"I saw\"."
+        },
+        {
+          "id": "d",
+          "label": "I'll see him tomorrow.",
+          "correct": false,
+          "feedback": "Not yet: *vi* is the past of *ver*, and *ontem* is yesterday."
+        }
+      ],
+      "solution": "**I saw him (or it) yesterday.** In Brazilian writing: *Eu o vi ontem*; in Brazilian conversation: *Eu vi ele ontem*."
+    },
+    {
+      "id": "pten-nao-o-vi-portugal",
+      "type": "choice",
+      "prompt": "In **Portugal**, how do you say **I didn't see him**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Não* is an attractor.",
+        "An attractor pulls the pronoun in front of the verb."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Não o vi.",
+          "correct": true,
+          "feedback": "Yes. *Não* pulls the pronoun before the verb: *Não o vi.*"
+        },
+        {
+          "id": "b",
+          "label": "Não vi-o.",
+          "correct": false,
+          "feedback": "Not yet: after *não*, the pronoun can't follow the verb. *Não o vi.*"
+        },
+        {
+          "id": "c",
+          "label": "Não vi ele.",
+          "correct": false,
+          "feedback": "That is how many Brazilians say it in conversation. In Portugal: *Não o vi.*"
+        },
+        {
+          "id": "d",
+          "label": "Não lhe vi.",
+          "correct": false,
+          "feedback": "Not yet: *ver* takes a direct object, so *o*, not *lhe*: *Não o vi.*"
+        }
+      ],
+      "solution": "**Não o vi.** In Portugal the pronoun follows the verb in a plain affirmative sentence (*Vi-o*), but negatives such as *não* and *nunca* pull it in front."
+    },
+    {
+      "id": "pten-vi-a-ontem-portugal",
+      "type": "text",
+      "lang": "pt-PT",
+      "prompt": "In **Portugal**, write: **I saw her yesterday.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Her\" as a direct object is *a*.",
+        "Nothing here attracts the pronoun, so in Portugal it goes after the verb, with a hyphen."
+      ],
+      "answers": [
+        "Vi-a ontem",
+        "Ontem vi-a",
+        "Ontem, vi-a",
+        "Eu vi-a ontem",
+        "Ontem eu vi-a",
+        "Ontem, eu vi-a"
+      ],
+      "feedback": [
+        {
+          "match": "Eu a vi ontem",
+          "message": "That is how Brazilian writing puts it! In Portugal, with nothing to attract it, the pronoun follows the verb: *Vi-a ontem*."
+        },
+        {
+          "match": "Eu vi ela ontem",
+          "message": "That is everyday Brazilian speech! In Portugal: *Vi-a ontem*."
+        },
+        {
+          "match": "Vi ela ontem",
+          "message": "That is everyday Brazilian speech! In Portugal: *Vi-a ontem*."
+        },
+        {
+          "match": "A vi ontem",
+          "message": "Almost: in Portugal a sentence never starts with the pronoun. Put it after the verb: *Vi-a ontem*."
+        },
+        {
+          "match": "Vi-la ontem",
+          "message": "Almost: *-la* is only for verb forms ending in *-r, -s, -z*. *Vi* ends in a vowel, so just *-a*: *Vi-a ontem*."
+        },
+        {
+          "match": "Vi-o ontem",
+          "message": "Almost: *o* is \"him\". For \"her\": *Vi-a ontem*."
+        }
+      ],
+      "solution": "**Vi-a ontem.** In Portugal, the pronoun follows the verb in a plain affirmative sentence, even after a subject or *ontem*: *Eu vi-a ontem*, *Ontem vi-a*."
+    },
+    {
+      "id": "pten-ela-me-ligou-brazil",
+      "type": "text",
+      "lang": "pt-BR",
+      "prompt": "In **Brazil**, write: **She called me.** (*ligar*, to call on the phone)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In Brazil the pronoun usually goes before the verb.",
+        "Brazilians also say *ligar para alguém*, with a stressed pronoun after the preposition."
+      ],
+      "answers": [
+        "Ela me ligou",
+        "Ela ligou para mim",
+        "Ela ligou pra mim",
+        "Ela me telefonou",
+        "Ela telefonou para mim",
+        "Ela telefonou pra mim"
+      ],
+      "feedback": [
+        {
+          "match": "Ela ligou-me",
+          "message": "That is exactly how it is said in Portugal! In Brazil the pronoun goes before the verb: *Ela me ligou*."
+        },
+        {
+          "match": "Ela ligou para me",
+          "message": "Almost: after a preposition, use *mim*: *Ela ligou para mim*, or *Ela me ligou*."
+        },
+        {
+          "match": "Ela ligou me",
+          "message": "Almost: in Brazil, put the pronoun before the verb: *Ela me ligou*."
+        },
+        {
+          "match": "Ela me ligava",
+          "message": "Almost: *ligava* is the imperfeito (\"used to call\"). For one call: *Ela me ligou*."
+        }
+      ],
+      "solution": "**Ela me ligou** (or *Ela ligou para mim*). Brazil places the pronoun before the verb, in speech and in writing, after a subject such as *ela*. In Portugal: *Ela ligou-me*."
+    },
+    {
+      "id": "pten-vou-compra-lo",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Join the pronoun *o* (it) to the infinitive, as Portugal does and as formal writing does everywhere: *Vou comprar* + *o* *amanhã.* (I'm going to buy it tomorrow.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "After *-r*, the *r* drops and *o* becomes *lo*.",
+        "An accent keeps the stress on the last syllable of *comprar*."
+      ],
+      "answers": [
+        "Vou comprá-lo amanhã"
+      ],
+      "feedback": [
+        {
+          "match": "Vou comprar-o amanhã",
+          "message": "Almost: after *-r*, the *r* drops and *o* becomes *lo*: *Vou comprá-lo amanhã*."
+        },
+        {
+          "match": "Vou comprar-lo amanhã",
+          "message": "Almost: the *r* drops when *lo* is added: *comprá-lo*."
+        },
+        {
+          "match": "Vou comprar ele amanhã",
+          "message": "That is how many Brazilians say it in conversation! The written form joins the pronoun: *Vou comprá-lo amanhã*."
+        },
+        {
+          "match": "Vou-o comprar amanhã",
+          "message": "That is also correct in Portugal, with the pronoun on *vou*. Here, join it to the infinitive: *Vou comprá-lo amanhã*."
+        },
+        {
+          "match": "Vou o comprar amanhã",
+          "message": "Almost: here the exercise asks you to join *o* to the infinitive: *Vou comprá-lo amanhã*."
+        }
+      ],
+      "solution": "**Vou comprá-lo amanhã.** *Comprar* + *o*: the *r* drops, *o* becomes *lo*, and *á* keeps the stress: *comprá-lo*. Likewise *vendê-lo*, *abri-lo*, *pô-lo*."
+    },
+    {
+      "id": "pten-fiz-o-fi-lo",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Join *fiz* (I did) + *o* (it) into one written form: **I did it.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Fiz* ends in *-z*, one of the three letters that make *o* change.",
+        "The *z* drops and *o* becomes *lo*; *fi* ends in *i*, so no accent is needed."
+      ],
+      "answers": [
+        "Fi-lo"
+      ],
+      "feedback": [
+        {
+          "match": "Fiz-o",
+          "message": "Almost: after *-z*, the *z* drops and *o* becomes *lo*: *Fi-lo*."
+        },
+        {
+          "match": "Fiz-lo",
+          "message": "Almost: the *z* drops: *Fi-lo*."
+        },
+        {
+          "match": "Fi-o",
+          "message": "Almost: when the *z* drops, *o* becomes *lo*: *Fi-lo*."
+        },
+        {
+          "match": "Fiz",
+          "message": "In conversation, *Fiz* alone is natural, with the object understood. The written form joins the pronoun: *Fi-lo*."
+        }
+      ],
+      "solution": "**Fi-lo.** After *-r, -s, -z* the consonant drops and the pronoun becomes *lo, la, los, las*: *fiz* + *o* = *fi-lo*; *faz* + *a* = *fá-la*. You will meet *fi-lo* mostly in Portugal and in writing."
+    },
+    {
+      "id": "pten-dao-o-dao-no",
+      "type": "choice",
+      "prompt": "Join *dão* (they give) + *o* (it):",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Dão* ends in a nasal sound.",
+        "After a nasal sound, *o, a, os, as* become *no, na, nos, nas*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "dão-no",
+          "correct": true,
+          "feedback": "Yes. After a nasal sound, *o* becomes *no*: *dão-no*, *viram-na*, *põe-nos*."
+        },
+        {
+          "id": "b",
+          "label": "dão-o",
+          "correct": false,
+          "feedback": "Not yet: after a nasal sound, *o* takes an *n*: *dão-no*."
+        },
+        {
+          "id": "c",
+          "label": "dão-lo",
+          "correct": false,
+          "feedback": "Not yet: *lo* is for forms ending in *-r, -s, -z*. After a nasal: *dão-no*."
+        },
+        {
+          "id": "d",
+          "label": "dã-lo",
+          "correct": false,
+          "feedback": "Not yet: nothing drops after a nasal; an *n* is added instead: *dão-no*."
+        }
+      ],
+      "solution": "**dão-no.** Two shape changes: after *-r, -s, -z* the pronoun becomes *lo* (*comprá-lo*); after a nasal sound it becomes *no* (*dão-no*, *tem-no*)."
+    },
+    {
+      "id": "pten-european-placement-all",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which sentences follow **European** placement? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Default: after the verb. After an attractor (*não, já, quem, que…*): before it.",
+        "A subject such as *eu* is not an attractor, and in Portugal no sentence starts with a pronoun."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Não te conheço. (I don't know you.)",
+          "correct": true,
+          "feedback": "Yes: *não* pulls the pronoun before the verb."
+        },
+        {
+          "id": "b",
+          "label": "Chamo-me Rui. (My name is Rui.)",
+          "correct": true,
+          "feedback": "Yes: nothing attracts the pronoun, so it follows the verb."
+        },
+        {
+          "id": "c",
+          "label": "Me dá o sal? (Will you pass me the salt?)",
+          "correct": false,
+          "feedback": "Not this one: starting with the pronoun is Brazilian speech. In Portugal: *Dás-me o sal?*"
+        },
+        {
+          "id": "d",
+          "label": "Já o vi. (I've already seen it.)",
+          "correct": true,
+          "feedback": "Yes: *já* is an attractor."
+        },
+        {
+          "id": "e",
+          "label": "Eu conheço-te. (I know you.)",
+          "correct": true,
+          "feedback": "Yes: in Portugal a subject like *eu* does not pull the pronoun forward, so it follows the verb. (Brazil: *Eu te conheço*.)"
+        },
+        {
+          "id": "f",
+          "label": "Não conheço-te.",
+          "correct": false,
+          "feedback": "Not this one: after *não*, the pronoun goes before the verb: *Não te conheço.*"
+        }
+      ],
+      "solution": "**Não te conheço; Chamo-me Rui; Já o vi; Eu conheço-te.** Portugal's rule: after the verb by default, before it after an attractor. *Eu* is not an attractor; *não* and *já* are."
+    },
+    {
+      "id": "pten-te-ligo-amanha-brazil",
+      "type": "text",
+      "lang": "pt-BR",
+      "prompt": "In **Brazil**, in everyday speech, to a friend (*você*): **I'll call you tomorrow.** (*ligar*, to call; the present or *vou* + infinitive)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Everyday Brazilian speech pairs *você* with the pronoun *te*, placed before the verb.",
+        "*Ligar para você* also works."
+      ],
+      "answers": [
+        "Eu te ligo amanhã",
+        "Te ligo amanhã",
+        "Amanhã eu te ligo",
+        "Amanhã te ligo",
+        "Eu ligo para você amanhã",
+        "Eu ligo pra você amanhã",
+        "Ligo para você amanhã",
+        "Ligo pra você amanhã",
+        "Amanhã eu ligo para você",
+        "Amanhã eu ligo pra você",
+        "Eu vou te ligar amanhã",
+        "Vou te ligar amanhã",
+        "Amanhã eu vou te ligar",
+        "Amanhã vou te ligar",
+        "Eu vou ligar para você amanhã",
+        "Vou ligar para você amanhã",
+        "Eu vou ligar pra você amanhã",
+        "Vou ligar pra você amanhã"
+      ],
+      "feedback": [
+        {
+          "match": "Ligo-te amanhã",
+          "message": "That is exactly how it is said in Portugal! In Brazil, the pronoun goes before the verb: *Eu te ligo amanhã*."
+        },
+        {
+          "match": "Vou ligar-te amanhã",
+          "message": "That is the European placement. In Brazil: *Vou te ligar amanhã*."
+        },
+        {
+          "match": "Eu ligo-te amanhã",
+          "message": "That is the European placement. In Brazil: *Eu te ligo amanhã*."
+        },
+        {
+          "match": "Eu lhe ligo amanhã",
+          "message": "*Lhe* is the polite \"to you\" (*o senhor, a senhora*). To a friend, Brazilians say *Eu te ligo amanhã* or *Eu ligo pra você amanhã*."
+        }
+      ],
+      "solution": "**Eu te ligo amanhã** (or *Vou te ligar amanhã*, *Ligo pra você amanhã*). Brazilian speech places the pronoun before the main verb, and pairs *você* with *te*. In Portugal: *Ligo-te amanhã*."
+    },
+    {
+      "id": "pten-conosco-connosco",
+      "type": "text",
+      "lang": "pt",
+      "prompt": "Complete with *com* + *nós* as one word: *Ontem a Ana jantou ___.* (Yesterday Ana had dinner with us.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Com* fuses with personal pronouns: *comigo, contigo…*",
+        "Brazil and Portugal spell this one differently: one *n* or two."
+      ],
+      "answers": [
+        "conosco",
+        "connosco"
+      ],
+      "feedback": [
+        {
+          "match": "com nós",
+          "message": "Almost: *com* + *nós* fuse into one word: *conosco* (Brazil) or *connosco* (Portugal)."
+        },
+        {
+          "match": "com a gente",
+          "message": "That is very common in Brazilian speech! The exercise asks for the one-word form: *conosco* (Brazil) or *connosco* (Portugal)."
+        }
+      ],
+      "solution": "**conosco** (Brazil) or **connosco** (Portugal). *Com* fuses with the pronouns: *comigo, contigo, conosco / connosco*; in Portugal also *consigo* (with you, polite)."
+    },
+    {
+      "id": "pten-posso-ajuda-lo-who",
+      "type": "choice",
+      "prompt": "A shop assistant in Lisbon walks up to a man and says: *Bom dia. Posso ajudá-lo?* Who is *-lo*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Ajudar* (to help) takes a direct object.",
+        "*O, a* are also the polite \"you\", for *o senhor, a senhora*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "you: the man she is speaking to",
+          "correct": true,
+          "feedback": "Yes. *Posso ajudá-lo?* is the polite \"Can I help you?\" to a man; to a woman, *Posso ajudá-la?*"
+        },
+        {
+          "id": "b",
+          "label": "me: the shop assistant herself",
+          "correct": false,
+          "feedback": "Not yet: \"me\" would be *me*: *Pode ajudar-me?* (Can you help me?)"
+        },
+        {
+          "id": "c",
+          "label": "us: the people in the shop",
+          "correct": false,
+          "feedback": "Not yet: \"us\" is *nos*. *-lo* is masculine singular."
+        },
+        {
+          "id": "d",
+          "label": "her: another customer",
+          "correct": false,
+          "feedback": "Not yet: \"her\" would be *-la*. *-lo* is masculine."
+        }
+      ],
+      "solution": "**You, the man she is speaking to.** *O* and *a* are the direct-object \"you\" for *o senhor, a senhora* and *você*. After *ajudar*, the *r* drops and *o* becomes *lo*: *ajudá-lo*. In Brazil, informally: *Posso te ajudar?*"
+    },
+    {
+      "id": "pten-camoes-se-alevanta",
+      "type": "choice",
+      "prompt": "Camões writes: *Que outro valor mais alto se alevanta* (for another, higher valour rises). Why does the pronoun *se* come before the verb?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Look at the first word of the line.",
+        "It is one of the words that pull the pronoun forward in European Portuguese."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Because *que* is an attractor, as in European Portuguese today.",
+          "correct": true,
+          "feedback": "Yes. *Que* pulls the pronoun before the verb, in Camões's century and in Lisbon now: *Acho que o conheço.*"
+        },
+        {
+          "id": "b",
+          "label": "Because in the sixteenth century pronouns always went before the verb.",
+          "correct": false,
+          "feedback": "Not yet: Camões puts pronouns after the verb too when nothing attracts them. Here *que* does."
+        },
+        {
+          "id": "c",
+          "label": "Because *se* always goes before the verb.",
+          "correct": false,
+          "feedback": "Not yet: *se* follows the same rules as the others: *Chama-se Rui* (Portugal), but *Como se chama?*"
+        },
+        {
+          "id": "d",
+          "label": "Because poetry may place pronouns anywhere.",
+          "correct": false,
+          "feedback": "Not yet: here Camões follows the ordinary rule. *Que* is an attractor."
+        }
+      ],
+      "solution": "**Because *que* is an attractor.** In European Portuguese, *que*, *não*, *já*, *quem* and the other attractors pull the pronoun in front of the verb, as they did in Camões's *Os Lusíadas* (1572)."
+    },
+    {
+      "id": "pten-comprei-null-object-brazil",
+      "type": "choice",
+      "prompt": "In Brazil, a friend asks: *Você comprou o pão?* (Did you buy the bread?) What is the most natural \"yes\" in everyday Brazilian speech?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Short answers repeat the verb.",
+        "When it is clear what you mean, Brazilian speech often leaves the object out."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Comprei.",
+          "correct": true,
+          "feedback": "Yes. The verb alone; the bread is understood. This dropped object is typical of Brazilian speech."
+        },
+        {
+          "id": "b",
+          "label": "Comprei-o.",
+          "correct": false,
+          "feedback": "This is how Portugal, and formal writing, would say it. In a Brazilian conversation it sounds very formal; most people just say *Comprei*."
+        },
+        {
+          "id": "c",
+          "label": "O comprei.",
+          "correct": false,
+          "feedback": "Not this one: Brazilian speech can start with *me* or *te*, but rarely with *o*; people would rather leave the object out: *Comprei*."
+        },
+        {
+          "id": "d",
+          "label": "Sim, fiz.",
+          "correct": false,
+          "feedback": "Not this one: Portuguese has no helper *do*. Repeat the verb: *Comprei*."
+        }
+      ],
+      "solution": "**Comprei.** In Brazilian conversation, an object that is clear from context is often dropped (*Comprei*, *Deixei na mesa*). Portugal and formal writing keep it: *Comprei-o*."
+    }
+  ]
+}
