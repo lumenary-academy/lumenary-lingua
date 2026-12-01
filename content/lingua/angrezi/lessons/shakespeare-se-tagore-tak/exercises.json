@@ -1,0 +1,246 @@
+{
+  "lesson": "shakespeare-se-tagore-tak",
+  "exercises": [
+    {
+      "id": "ag-wherefore-ka-arth",
+      "type": "choice",
+      "prompt": "जूलियट कहती है: *O Romeo, Romeo, wherefore art thou Romeo?* आज की अंग्रेज़ी में इसका अर्थ क्या है?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*wherefore* देखने में *where* जैसा है, पर अर्थ कुछ और है।",
+        "अगली पंक्ति है *Deny thy father and refuse thy name*: जूलियट रोमियो का नाम और ख़ानदान बदलना चाहती है।"
+      ],
+      "solution": "**Why are you Romeo?** *wherefore* का अर्थ है “क्यों”। जूलियट पूछ रही है कि उसे रोमियो, यानी दुश्मन ख़ानदान Montague का बेटा, क्यों होना पड़ा। *art thou* = *are you*। “कहाँ” के लिए पुरानी अंग्रेज़ी में भी *where* ही था; “कहाँ से” *whence* और “किधर” *whither*।",
+      "options": [
+        { "id": "a", "label": "Where are you, Romeo?", "correct": false, "feedback": "अभी नहीं: यह सबसे आम भूल है। *wherefore* = *why*। जूलियट को पता भी नहीं कि रोमियो नीचे बाग़ में है।" },
+        { "id": "b", "label": "Why are you Romeo?", "correct": true, "feedback": "बिल्कुल सही! *wherefore* = क्यों: तुम रोमियो, हमारे दुश्मनों के बेटे, क्यों हो?" },
+        { "id": "c", "label": "Who are you, Romeo?", "correct": false, "feedback": "अभी नहीं: “कौन” के लिए *who* ही था। *wherefore* कारण पूछता है।" },
+        { "id": "d", "label": "When will you come, Romeo?", "correct": false, "feedback": "अभी नहीं: वाक्य में न भविष्य है, न “कब”। *art thou* = *are you*, और *wherefore* = *why*।" }
+      ]
+    },
+    {
+      "id": "ag-thou-art",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Sonnet 18 की यह पंक्ति आज की अंग्रेज़ी में लिखिए, बाक़ी शब्द वही रखकर: **Thou art more lovely.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*thou* आज का कौन-सा सर्वनाम (pronoun) है?",
+        "*art* वह रूप है जो सिर्फ़ *thou* के साथ आता था; *you* के साथ कौन-सा रूप आएगा?"
+      ],
+      "solution": "**You are more lovely.** (*You're more lovely* भी।) *thou* = *you* (एक व्यक्ति, कर्ता) और *thou art* = *you are*। *You are lovelier* भी सही आधुनिक अंग्रेज़ी है, पर Shakespeare ने छंद के लिए *more lovely* चुना।",
+      "answers": ["You are more lovely", "You're more lovely", "You are lovelier", "You're lovelier"],
+      "feedback": [
+        { "match": "You art more lovely", "message": "लगभग: *thou* तो बदल गया, पर *art* सिर्फ़ *thou* के साथ चलता था। *you* के साथ *are*: *You are more lovely*।" },
+        { "match": "You is more lovely", "message": "अभी नहीं: *you* के साथ हमेशा *are*, चाहे एक व्यक्ति हो: *You are more lovely*।" },
+        { "match": "Thou are more lovely", "message": "लगभग: यहाँ दोनों शब्द बदलने हैं: *thou* → *you*, *art* → *are*।" }
+      ]
+    },
+    {
+      "id": "ag-char-daur",
+      "type": "choice",
+      "prompt": "भाषा के इतिहासकार Shakespeare (1564–1616) की अंग्रेज़ी को किस दौर में रखते हैं?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Beowulf* वाली अंग्रेज़ी आज के पाठक के लिए लगभग दूसरी भाषा है; Shakespeare की नहीं।",
+        "यह दौर लगभग 1500 से 1700 तक माना जाता है, और King James Bible (1611) भी इसी में है।"
+      ],
+      "solution": "**Early Modern English** (लगभग 1500–1700)। Old English (लगभग 450–1100) *Beowulf* की भाषा है, जिसे अलग से सीखना पड़ता है; Middle English (1100–1500) Chaucer की, जो टिप्पणियों के साथ पढ़ी जाती है। Shakespeare की अंग्रेज़ी का व्याकरण आधुनिक है, बस कुछ रूप (*thou*, *hath*) और शब्दों के अर्थ अलग हैं।",
+      "options": [
+        { "id": "a", "label": "Old English", "correct": false, "feedback": "अभी नहीं: यह आम नाम है, पर Old English *Beowulf* वाली भाषा है (लगभग 450–1100), जो बिना पढ़ाई के समझ नहीं आती।" },
+        { "id": "b", "label": "Middle English", "correct": false, "feedback": "अभी नहीं: Middle English Chaucer का दौर है, लगभग 1100–1500। Shakespeare उसके बाद आए।" },
+        { "id": "c", "label": "Early Modern English", "correct": true, "feedback": "बिल्कुल सही! लगभग 1500–1700: Shakespeare और King James Bible, दोनों इसी दौर के हैं।" },
+        { "id": "d", "label": "Modern English", "correct": false, "feedback": "अभी नहीं: Modern English लगभग 1700 से गिनी जाती है, Austen और Dickens का दौर। Shakespeare की *thou* और *hath* वाली अंग्रेज़ी उससे पहले की है।" }
+      ]
+    },
+    {
+      "id": "ag-hath-ka-roop",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*hath* की जगह आज का रूप लिखिए: **And summer's lease ______ all too short a date.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*-eth* और *-th* वाले रूप *he*, *she*, *it* के साथ आते थे।",
+        "कर्ता *summer's lease* है, एक चीज़: आज इसके साथ *have* का कौन-सा रूप आता है?"
+      ],
+      "solution": "**has** → *And summer's lease has all too short a date.* *hath* = *has*, जैसे *doth* = *does* और *knoweth* = *knows*। अर्थ: गरमी का “पट्टा” बहुत जल्दी ख़त्म हो जाता है। *thou hast* = *you have*; *hast* और *hath* को आपस में मत मिलाइए।",
+      "answers": ["has", "And summer's lease has all too short a date", "summer's lease has all too short a date"],
+      "feedback": [
+        { "match": "have", "message": "लगभग: कर्ता *summer's lease* एक चीज़ है, यानी *it*। उसके साथ *has*।" },
+        { "match": "hast", "message": "अभी नहीं: *hast* सिर्फ़ *thou* के साथ आता था, और वह भी पुराना रूप है। आज का रूप चाहिए: *has*।" },
+        { "match": "had", "message": "अभी नहीं: *hath* वर्तमान काल है। आज का रूप *has* है।" }
+      ]
+    },
+    {
+      "id": "ag-what-say-you",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Shakespeare के समय सवाल *do* के बिना भी बनते थे। आज की अंग्रेज़ी में लिखिए: **What say you?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "आज की अंग्रेज़ी में सवाल के लिए सहायक क्रिया (helping verb) चाहिए।",
+        "ढाँचा: सवाल वाला शब्द + *do* + कर्ता + क्रिया।"
+      ],
+      "solution": "**What do you say?** आज की अंग्रेज़ी में ऐसे सवाल *do* से बनते हैं: *What do you say?*, *Do you know the man?* पुरानी अंग्रेज़ी में क्रिया ख़ुद कर्ता से पहले आ जाती थी: *What say you?*, *Know you the man?* हिन्दी को भी *do* नहीं चाहिए (“आप क्या कहते हैं?”), इसलिए यह क़दम ध्यान से उठाना पड़ता है। Shakespeare में *What say you?* अक्सर राय पूछता है, इसलिए *What do you think?* भी माना जाता है।",
+      "answers": ["What do you say", "What do you think"],
+      "feedback": [
+        { "match": "What you say", "message": "लगभग: क्रम सही है, पर आज की अंग्रेज़ी में इस सवाल के लिए *do* चाहिए: *What do you say?*" },
+        { "match": "What says you", "message": "अभी नहीं: *you* के साथ क्रिया में -s नहीं लगता, और सवाल को *do* चाहिए: *What do you say?*" },
+        { "match": "What are you saying", "message": "लगभग: यह भी सवाल है, पर Present Continuous में, और अक्सर हैरानी जताता है। सीधा आधुनिक रूप है *What do you say?*" }
+      ]
+    },
+    {
+      "id": "ag-thee-ya-thou",
+      "type": "choice",
+      "prompt": "ख़ाली जगह में सही पुराना रूप चुनिए: *Shall I compare ______ to a summer's day?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "यहाँ यह शब्द कर्ता है या कर्म? कर्ता तो *I* है।",
+        "हिन्दी में सोचिए: “क्या मैं **तेरी** तुलना करूँ” या “**तुझे** मिलाऊँ”: कर्म वाला रूप।"
+      ],
+      "solution": "**thee** → *Shall I compare thee to a summer's day?* *thou* कर्ता है (*Thou art more lovely*), *thee* कर्म (*compare thee*, *I love thee*), *thy* और *thine* संबंध बताते हैं (*thy name*, *thine eyes*)। आज की अंग्रेज़ी में ये चारों बस *you* और *your* हैं।",
+      "options": [
+        { "id": "a", "label": "thou", "correct": false, "feedback": "अभी नहीं: *thou* कर्ता है, जैसे *Thou art more lovely*। यहाँ कर्ता *I* है, और ख़ाली जगह कर्म की है।" },
+        { "id": "b", "label": "thee", "correct": true, "feedback": "बिल्कुल सही! *thee* कर्म वाला रूप है, जैसे हिन्दी का “तुझे”।" },
+        { "id": "c", "label": "thy", "correct": false, "feedback": "अभी नहीं: *thy* = *your*, और उसके बाद कोई संज्ञा चाहिए (*thy name*)।" },
+        { "id": "d", "label": "thine", "correct": false, "feedback": "अभी नहीं: *thine* = *your* (स्वर से पहले) या *yours*। यहाँ कर्म वाला रूप चाहिए।" }
+      ]
+    },
+    {
+      "id": "ag-hamlet-ka-you",
+      "type": "choice",
+      "prompt": "रानी कहती है *Hamlet, thou hast thy father much offended.* और हैमलेट जवाब देता है *Mother, you have my father much offended.* हैमलेट *thou* की जगह *you* क्यों बोलता है?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Shakespeare के समय *thou* अपनेपन का रूप था, और *you* औपचारिक।",
+        "हिन्दी में सोचिए: माँ “तूने” कहे और बेटा जवाब में “आपने” कहे, तो कैसा लगेगा?"
+      ],
+      "solution": "**वह माँ के अपनेपन वाले *thou* का जवाब ठंडे, औपचारिक *you* से देता है, और *father* का इशारा भी बदल देता है।** रानी का *thy father* हैमलेट का सौतेला पिता है; हैमलेट का *my father* वह राजा है जिसकी हत्या हुई। हिन्दी में “तूने” के जवाब में “आपने” ठीक यही दूरी दिखाता है।",
+      "options": [
+        { "id": "a", "label": "रानी के अपनेपन वाले *thou* के जवाब में दूरी और ठंडक दिखाने के लिए", "correct": true, "feedback": "बिल्कुल सही! सर्वनाम बदलकर हैमलेट रिश्ते की गरमी हटा देता है, और *my father* से असली पिता की याद दिलाता है।" },
+        { "id": "b", "label": "क्योंकि उस समय *thou* का इस्तेमाल बंद हो चुका था", "correct": false, "feedback": "अभी नहीं: रानी ख़ुद इसी पंक्ति में *thou* बोल रही है। Shakespeare के समय दोनों रूप चलते थे, और चुनाव का अर्थ होता था।" },
+        { "id": "c", "label": "क्योंकि *you* बहुवचन है और वह कई लोगों से बात कर रहा है", "correct": false, "feedback": "अभी नहीं: वह सिर्फ़ अपनी माँ से बात कर रहा है (*Mother*)। यहाँ *you* आदर या दूरी का एकवचन है।" },
+        { "id": "d", "label": "क्योंकि राजपरिवार में *thou* बोलना मना था", "correct": false, "feedback": "अभी नहीं: रानी ख़ुद *thou* बोलती है। फ़र्क़ नियम का नहीं, भावना का है।" }
+      ]
+    },
+    {
+      "id": "ag-charity-ka-arth",
+      "type": "text",
+      "lang": "en",
+      "prompt": "King James Bible (1 Corinthians 13:4) में: *Charity suffereth long, and is kind.* यहाँ *charity* का अर्थ आज की अंग्रेज़ी के **एक** शब्द में लिखिए।",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "यहाँ *charity* का मतलब दान या धर्मार्थ संस्था नहीं है।",
+        "नए अनुवादों में इस जगह जो शब्द मिलता है, वह चार अक्षरों का है, और अध्याय 13 उसी के बारे में है।"
+      ],
+      "solution": "**love** (प्रेम)। 1611 में *charity* का एक अर्थ था निःस्वार्थ प्रेम; नए अनुवाद यहाँ *love* लिखते हैं। *suffereth long* का मतलब है “देर तक सहता है, धीरज रखता है”: *suffer* यहाँ “सहना” है, “दुख भोगना” नहीं। जाने-पहचाने दिखने वाले ऐसे शब्द पुरानी किताबों में सबसे ज़्यादा धोखा देते हैं।",
+      "answers": ["love"],
+      "feedback": [
+        { "match": "donation", "message": "अभी नहीं: आज *charity* का अर्थ दान या धर्मार्थ संस्था है, पर 1611 में यहाँ इसका अर्थ था प्रेम: *love*।" },
+        { "match": "kindness", "message": "लगभग: *kind* इसी वाक्य में अलग से आया है (*and is kind*)। *charity* ख़ुद प्रेम है: *love*।" },
+        { "match": "patience", "message": "लगभग: धीरज *suffereth long* में है। *charity* का अर्थ है *love*।" }
+      ]
+    },
+    {
+      "id": "ag-austen-ka-vyangya",
+      "type": "choice",
+      "prompt": "*It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.* (Jane Austen, 1813) कथावाचक असल में क्या कह रहा है?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*universally acknowledged* जैसे भारी, दार्शनिक शब्द किस बारे में इस्तेमाल हुए हैं?",
+        "अगला अनुच्छेद बताता है कि यह “सच” किसके मन में बैठा है: आसपास के उन परिवारों के, जिनकी बेटियाँ हैं।"
+      ],
+      "solution": "**पड़ोस के परिवार मान बैठे हैं कि हर अमीर कुँवारा उनकी किसी बेटी का ही है; कथावाचक इस सोच पर हँस रहा है।** यह व्यंग्य (irony) है: “सर्वमान्य सत्य” की भारी भाषा गाँव की गपशप पर लगाई गई है। पत्नी की “ज़रूरत” आदमी को नहीं, उसकी दौलत पर नज़र रखने वाली माँओं को है। *in want of* = की कमी में।",
+      "options": [
+        { "id": "a", "label": "Austen मानती हैं कि हर अमीर आदमी को शादी करनी ही चाहिए।", "correct": false, "feedback": "अभी नहीं: यही सबसे आम ग़लतफ़हमी है। वाक्य लेखिका की राय नहीं, पड़ोस की सोच बताता है, और उस पर हँसता है।" },
+        { "id": "b", "label": "पड़ोस के परिवार हर अमीर कुँवारे को अपनी बेटी के लिए तय मान लेते हैं, और कथावाचक इस पर व्यंग्य कर रहा है।", "correct": true, "feedback": "बिल्कुल सही! भारी, दार्शनिक भाषा और मामूली गपशप का यही मेल व्यंग्य बनाता है।" },
+        { "id": "c", "label": "उस ज़माने में अमीर आदमी अख़बार में पत्नी के लिए विज्ञापन देते थे।", "correct": false, "feedback": "अभी नहीं: वाक्य में कोई विज्ञापन नहीं है। *in want of* = की कमी में; बात पड़ोस की सोच की है।" },
+        { "id": "d", "label": "यह एक वैज्ञानिक सत्य है जिसे सबने साबित किया है।", "correct": false, "feedback": "अभी नहीं: *universally acknowledged* जान-बूझकर बड़ा-बड़ा बोला गया है। यही बड़प्पन व्यंग्य का हिस्सा है।" }
+      ]
+    },
+    {
+      "id": "ag-dickens-ki-yukti",
+      "type": "choice",
+      "prompt": "*It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness…* (Charles Dickens, 1859) इस वाक्य की दो मुख्य युक्तियाँ कौन-सी हैं?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "हर उपवाक्य (clause) की शुरुआत देखिए: क्या कुछ दोहराया जा रहा है?",
+        "*best* और *worst*, *wisdom* और *foolishness*: ये जोड़े आपस में कैसे हैं?"
+      ],
+      "solution": "**anaphora और antithesis।** हर उपवाक्य *it was the* से शुरू होता है (anaphora: शुरुआत का दोहराव), और उपवाक्य उलटे जोड़ों में आते हैं (antithesis: विरोध, जैसे *best* और *worst*)। Tagore की कविता 35 में भी anaphora है: हर पंक्ति *Where* से शुरू होती है।",
+      "options": [
+        { "id": "a", "label": "तुक (rhyme) और अनुप्रास (alliteration)", "correct": false, "feedback": "अभी नहीं: यह गद्य है, इसमें तुक नहीं है। दोहराव पंक्ति के अंत में नहीं, शुरुआत में है।" },
+        { "id": "b", "label": "anaphora (शुरुआत का दोहराव) और antithesis (उलटे जोड़े)", "correct": true, "feedback": "बिल्कुल सही! *it was the…* बार-बार, और हर बार एक उलटा जोड़ा: *best/worst*, *wisdom/foolishness*।" },
+        { "id": "c", "label": "उपमा (simile) और रूपक (metaphor)", "correct": false, "feedback": "अभी नहीं: यहाँ कोई *like* या *as* वाली तुलना नहीं है। ताक़त दोहराव और विरोध से आती है।" },
+        { "id": "d", "label": "understatement (बात को घटाकर कहना)", "correct": false, "feedback": "अभी नहीं: यह वाक्य घटाकर नहीं, बढ़ा-चढ़ाकर बोलता है; *best*, *worst* जैसे superlatives से भरा है।" }
+      ]
+    },
+    {
+      "id": "ag-casuarina-ka-kram",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Toru Dutt (1882) की इस पंक्ति को गद्य के सामान्य क्रम (कर्ता, क्रिया, बाक़ी) में लिखिए, शब्द वही रखकर: **Dear is the Casuarina to my soul.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "क्रिया *is* है। उसका कर्ता कौन है: *dear* या *the Casuarina*?",
+        "कर्ता को सबसे आगे लाइए, फिर *is*, फिर *dear to my soul*।"
+      ],
+      "solution": "**The Casuarina is dear to my soul.** कविता में *dear* को आगे लाकर उस पर ज़ोर दिया गया है, और पंक्ति छंद में भी बैठ जाती है। ऐसी पंक्तियाँ सुलझाने का तरीक़ा: क्रिया ढूँढिए, उसका कर्ता ढूँढिए, और उन्हें SVO क्रम में लगाइए।",
+      "answers": ["The Casuarina is dear to my soul"],
+      "feedback": [
+        { "match": "The Casuarina dear is to my soul", "message": "लगभग: कर्ता आगे आ गया, पर अंग्रेज़ी में *is* कर्ता के ठीक बाद आता है, अंत की ओर नहीं: *The Casuarina is dear to my soul*।" },
+        { "match": "Casuarina is dear to my soul", "message": "लगभग: *the* मत छोड़िए; पंक्ति में *the Casuarina* है: *The Casuarina is dear to my soul*।" },
+        { "match": "To my soul the Casuarina is dear", "message": "लगभग: यह भी कविता जैसा क्रम है। गद्य में कर्ता पहले: *The Casuarina is dear to my soul*।" }
+      ]
+    },
+    {
+      "id": "ag-tagore-ka-kram",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tagore की *Gitanjali* (1912) की पहली कविता में है: *This frail vessel thou emptiest again and again.* इसे आज की अंग्रेज़ी में, सामान्य क्रम (कर्ता, क्रिया, कर्म) में लिखिए। *thou* और *emptiest* के आज के रूप लीजिए; बाक़ी शब्द वही रखिए।",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "कर्ता *thou* है, क्रिया *emptiest*, कर्म *this frail vessel*।",
+        "*thou* → *you*, और *-est* सिर्फ़ *thou* के साथ लगता था: *emptiest* → *empty*।"
+      ],
+      "solution": "**You empty this frail vessel again and again.** Tagore के वाक्य में पहले कर्म है, फिर कर्ता, फिर क्रिया: लगभग हिन्दी का क्रम (“इस नाज़ुक पात्र को तू बार-बार ख़ाली करता है”)। आज की अंग्रेज़ी में कर्ता, क्रिया, कर्म: *You empty this frail vessel*, और *again and again* अंत में।",
+      "answers": ["You empty this frail vessel again and again", "Again and again you empty this frail vessel", "Again and again, you empty this frail vessel"],
+      "feedback": [
+        { "match": "This frail vessel you empty again and again", "message": "लगभग: रूप सही हैं, पर क्रम अब भी कविता वाला है। कर्ता पहले: *You empty this frail vessel again and again*।" },
+        { "match": "You emptiest this frail vessel again and again", "message": "लगभग: *-est* सिर्फ़ *thou* के साथ लगता था। *you* के साथ *empty*।" },
+        { "match": "You empties this frail vessel again and again", "message": "अभी नहीं: *you* के साथ -s नहीं लगता: *You empty…*" },
+        { "match": "Thou emptiest this frail vessel again and again", "message": "लगभग: क्रम ठीक है, पर रूप पुराने रह गए। *thou emptiest* → *you empty*।" }
+      ]
+    },
+    {
+      "id": "ag-gitanjali-ka-itihas",
+      "type": "choice",
+      "prompt": "अंग्रेज़ी *Gitanjali* (1912) के बारे में कौन-सी बात सही है?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Project Gutenberg के संस्करण का शीर्षक-पन्ना कहता है: *prose translations made by the author from the original Bengali*।",
+        "W. B. Yeats ने इस किताब में अनुवाद नहीं, कुछ और लिखा।"
+      ],
+      "solution": "**Tagore ने ख़ुद अपनी बांग्ला कविताओं के गद्य-अनुवाद किए, कई संग्रहों से चुनकर।** W. B. Yeats ने भूमिका लिखी। 1913 में Tagore साहित्य का नोबेल पाने वाले पहले ग़ैर-यूरोपीय बने। Tagore ने ईश्वर से बात करने के लिए King James Bible वाले रूप चुने: *Thou hast made me endless*।",
+      "options": [
+        { "id": "a", "label": "इसका अंग्रेज़ी अनुवाद W. B. Yeats ने किया था।", "correct": false, "feedback": "अभी नहीं: Yeats ने भूमिका लिखी थी। अनुवाद Tagore ने ख़ुद किए।" },
+        { "id": "b", "label": "Tagore ने ख़ुद अपनी बांग्ला कविताओं के अंग्रेज़ी गद्य-अनुवाद किए, कई संग्रहों से चुनकर।", "correct": true, "feedback": "बिल्कुल सही! इसीलिए यह किताब भारतीय अंग्रेज़ी साहित्य का हिस्सा भी है, सिर्फ़ अनुवाद नहीं।" },
+        { "id": "c", "label": "यह बांग्ला *Gitanjali* की हर कविता का पंक्ति-दर-पंक्ति, छंद वाला अनुवाद है।", "correct": false, "feedback": "अभी नहीं: अंग्रेज़ी *Gitanjali* गद्य में है, और उसकी कविताएँ कई बांग्ला संग्रहों से चुनी गई हैं।" },
+        { "id": "d", "label": "Tagore को नोबेल पुरस्कार मिलने के बाद यह अंग्रेज़ी में छपी।", "correct": false, "feedback": "अभी नहीं: अंग्रेज़ी *Gitanjali* 1912 में छपी, और नोबेल पुरस्कार 1913 में मिला।" }
+      ]
+    }
+  ]
+}
