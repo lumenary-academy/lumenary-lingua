@@ -8,6 +8,7 @@ Lumenary Lingua is the language division of [Lumenary Academy](https://lumenary.
 | --- | --- | --- | --- |
 | Spanish, taught in English (`content/lingua/spanish/`) | English | A1 to C2, 36 lessons | `/en/spanish/` |
 | Inglés, enseñado en español (`content/lingua/ingles/`) | Spanish | A1 to C2, 36 lessons | `/es/ingles/` |
+| 英语（中文讲授） (`content/lingua/yingyu/`) | Chinese (Simplified) | A1 to C2, 36 lessons | `/zh-Hans/yingyu/` |
 
 Each course follows the six levels of the Common European Framework of Reference for Languages, six lessons per level. Every lesson was drafted with AI assistance and is awaiting review by a human teacher of the language, as the site says on every course page. More language pairs are planned; the front page lists them.
 
