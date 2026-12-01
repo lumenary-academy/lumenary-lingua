@@ -1,9 +1,10 @@
 import "./globals.css";
 import type { Metadata } from "next";
-import { LOCALES, LOCALE_META } from "@lumenary/core/i18n";
+import { LOCALE_META } from "@lumenary/core/i18n";
 import { LogoMark, Wordmark } from "@lumenary/core/brand";
 import { initScript } from "@lumenary/core/site";
 import { fontVariables } from "@lumenary/core/fonts";
+import { LINGUA_LOCALES } from "@/lib/locales";
 
 export const metadata: Metadata = { title: "Page not found · Lumenary Lingua", robots: { index: false } };
 
@@ -29,7 +30,7 @@ export default function GlobalNotFound() {
           <h1 className="mt-4 text-3xl font-semibold text-ink">This page doesn&apos;t exist.</h1>
           <p className="mt-3 text-ink-2">The link may be out of date, or the address may have a typo. The courses are on the front page:</p>
           <ul className="mt-8 flex flex-wrap justify-center gap-2">
-            {LOCALES.map((l) => (
+            {LINGUA_LOCALES.map((l) => (
               <li key={l}>
                 <a href={`/${l}/`} lang={l} hrefLang={l} className="btn btn-ghost">
                   {LOCALE_META[l].nativeName}

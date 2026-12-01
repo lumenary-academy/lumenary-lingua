@@ -41,6 +41,6 @@ npm test          # every syllabus, lesson and exercise file, links, <Say> langu
 npm run dev       # then open the lesson at http://localhost:3000/en/spanish/<slug>/ or /es/ingles/<slug>/
 ```
 
-See the README for setting up the two repositories. Interface strings (buttons, menus) are in `src/i18n/messages/<locale>.json`; corrections to the Arabic, Hindi, Swahili and Chinese ones are very welcome too.
+See the README for setting up the two repositories. Interface strings (buttons, menus) are in `src/i18n/messages/<locale>.json`; corrections to the Arabic, Hindi, Swahili, Chinese, French, Portuguese, Bengali, Russian and Indonesian ones are very welcome too.
 
 Code is licensed under Apache-2.0 and lesson content under CC BY-SA 4.0; by contributing you agree to publish your contribution under those licences. Be kind and precise: everyone is welcome, whatever their country, culture or belief.

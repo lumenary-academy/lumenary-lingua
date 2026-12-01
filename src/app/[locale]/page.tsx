@@ -3,7 +3,6 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Atom, BookOpen, GraduationCap, Languages, Layers, Unlock, Volume2 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { LOCALE_META, languageName } from "@lumenary/core/i18n";
-import { resolveLocale } from "@lumenary/core/i18n/server";
 import { DIVISIONS } from "@lumenary/core/brand";
 import { mdInline } from "@lumenary/core/markdown";
 import { courses, href, i18n } from "@/lib/site";
@@ -20,7 +19,7 @@ const START: Record<string, string> = {
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
-  const t = await i18n.getT(await resolveLocale(params));
+  const t = await i18n.getT(await i18n.resolveLocale(params));
   return { description: t("lingua.lead") };
 }
 
@@ -48,7 +47,7 @@ function Division({ Icon, accent, name, what, badge, text, action }: { Icon: Luc
 
 /** Lumenary Lingua's front page, in every locale: what Lingua is, its courses, its language pairs, the rest of Lumenary Academy, where to find a tutor or class, and the owner's other projects. */
 export default async function LinguaHome({ params }: { params: Promise<{ locale: string }> }) {
-  const locale = await resolveLocale(params);
+  const locale = await i18n.resolveLocale(params);
   const t = await i18n.getT(locale);
   const all = courses.getCourses();
   const name = (tag: string) => languageName(tag, locale);

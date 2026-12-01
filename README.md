@@ -43,16 +43,19 @@ src/app/achievements.json/        /achievements.json : the courses as achievemen
 src/app/[locale]/not-found.tsx    the not-found message in the reader's language
 src/app/global-not-found.tsx      404.html, for any address that matches no page
 src/app/sitemap.ts                /sitemap.xml, on https://lingua.lumenary.academy
+src/lib/locales.ts                the eleven interface languages the site is served in
 src/lib/site.ts                   the site put together from @lumenary/core: strings, course loader, routing, course pages
 src/lib/links.ts                  links to the rest of Lumenary Academy and to this repository
 src/lib/pairs.ts                  the planned language pairs
 src/lib/achievements.ts           the achievements (docs/achievements.md)
 src/components/Achievements.tsx   the progress page's contents and the unlock notice
-src/i18n/messages/<locale>.json   Lingua's own interface strings, in en, es, ar, hi, sw, zh-Hans
+src/i18n/messages/<locale>.json   Lingua's own interface strings, in en, es, ar, hi, sw, zh-Hans, fr, pt, bn, ru, id
 tests/                            vitest suites
 ```
 
 A course's pages exist only in the locale it is taught in: Spanish (taught in English) at `/en/spanish/`, English (taught in Spanish) at `/es/ingles/`. Links from every other locale point there, and the language menu sends a reader whose course is not taught in the language they pick to that language's front page.
+
+**Interface languages.** The site is served in eleven locales (`LINGUA_LOCALES` in `src/lib/locales.ts`): @lumenary/core's six (English, Spanish, Arabic, Hindi, Simplified Chinese, Swahili) and five more, French, Portuguese, Bengali, Russian and Indonesian, because planned courses are taught in them (`src/lib/pairs.ts`: English through each of the five, Arabic through French, Spanish through Portuguese) and a course's pages can only exist in a locale the site has. Every locale has the front, about and progress pages; until a course is taught in one of the five, its front page lists the courses taught in other languages, linked to their own locale, and the pairs table shows its pairs as pending. The same list goes to `createI18n`, the routing (and so the language menu) and the root page, which picks among the eleven (`pt-BR` and `pt-PT` read Portuguese, `fr-CA` French, `bn-IN` and `bn-BD` Bengali). Links to lumenary.academy, which has only the six, use English for the five. To add a locale: add it to @lumenary/core first (its metadata and shared strings), then to `LINGUA_LOCALES`, with `src/i18n/messages/<locale>.json` and its loader in `src/lib/site.ts`.
 
 The front page ends with one plain section, "Tutors & classes" (`lingua.tutors.*`): the lessons are free and complete on their own, and anyone who wants a person to teach them can find independent tutors and organisations' lessons and classes on Gideon Tasks, a separate marketplace run by Gideon Solutions, LLC, under the same ownership as Lumenary Academy. It is the site's only pointer to tutors and classes: one link (`TUTORING_URL` in `src/lib/links.ts`), with no prices, on the front page only, never in a lesson. `tests/tutors.test.ts` checks this.
 
@@ -67,7 +70,7 @@ Progress tracking is optional and off by default. A learner who switches it on a
 Nearly all the code is shared with the other Lumenary sites through [@lumenary/core](https://github.com/lumenary-academy/lumenary-core):
 
 - **Design and chrome**: `@lumenary/core/styles.css`, `/katex` and `/fonts` in the layout; `SiteHeader` (wordmark "Lumenary Lingua", Courses, About, language menu, theme switch) and `SiteFooter` from `/site`.
-- **Languages**: the six locales and the shared interface strings from `/i18n`; `src/lib/site.ts` lays Lingua's own strings over them with `createI18n`.
+- **Languages**: the locales, their metadata and the shared interface strings from `/i18n`; Lingua is served in eleven of them (`src/lib/locales.ts`, passed to `createI18n({ served })` and to the routing), and `src/lib/site.ts` lays Lingua's own strings over the shared ones with `createI18n`.
 - **Courses**: `createCourseLoader` reads `content/lingua`; `CourseOverview` and `CourseLessonPage` render a course and its lessons with the shared lesson components, `<Say>` and the exercise engine (`cats: false`: Lingua has no cat guides).
 - **Routing**: `createRouting` maps each course to its teaching locale; the layout passes the same description to the header's language menu.
 - **Progress and achievements**: `ProgressSettings`, `AchievementList` and `AchievementNotice` from `/achievements`, with Lingua's own list (`src/lib/achievements.ts`) and catalogue (`achievementCatalogue` from `/achievements/catalogue`). The course pages record lessons opened and exercises solved.
@@ -108,6 +111,32 @@ Every non-English interface string is an unreviewed machine draft. Most come fro
 - `lingua.sameOwner.title`, `lingua.sameOwner.disclosure`, `lingua.sameOwner.prep`, `lingua.sameOwner.games`, `lingua.sameOwner.tax`, `lingua.sameOwner.footer` ("Lumenary Academy" stays untranslated, and so do the project names, which are not in the catalogues: "Lumenary Prep", "Peace Cat Games", "Gideon Tax"; keep Prep's price, "$50", as it is)
 - `nav.progress`, `nav.short.progress`, `achievements.titles.*`, `achievements.descriptions.*` (added on 1 December 2026, with the achievements)
 - in @lumenary/core: `footer.openSource`, `footer.sourceCode`, `footer.codeLicence`, `footer.contentLicence`; `achievements.*` (added in 0.2.0); `progress.*` (copied in 0.2.0 from Lumenary Scientia's own unreviewed drafts)
+
+**French, Portuguese, Bengali, Russian and Indonesian** (added on 1 December 2026, with @lumenary/core 0.3.0): every string in `src/i18n/messages/{fr,pt,bn,ru,id}.json`, and every shared string in @lumenary/core's catalogues for the same five, is a new machine draft that no one has reviewed. So is @lumenary/core's `language.draftNote` (the language menu's note) in every locale. The catalogues have no plural syntax, so each string with a number is built to read correctly for any number. Please check these first:
+
+- **French** (`fr`):
+  - `lingua.learn` "Langue apprise : {language}" and `lingua.taughtIn` "Enseigné en {language}": built to need no article before the CLDR language names (anglais, chinois…).
+  - `language.fallbackNotice` with the capitalised native names ("en Français").
+  - Achievements as "Succès"; Wonder Trails as "Sentiers d’émerveillement".
+  - `modes.C` "Calculatoire" and `modes.lens` "Loupe"; "division" as "branche".
+  - "$50" kept as written, where French would write "50 $".
+- **Portuguese** (`pt`): written to read in Brazil and in Portugal.
+  - Where a choice could not be avoided it follows Brazil: "Carregando…", "Baixar", "compartilhar", "dica", "Tutores". Portugal would say "A carregar…", "Transferir", "partilhar", "pista", "explicadores".
+  - Possessives take an article ("O meu progresso"), which suits Portugal.
+  - Wonder Trails as "Caminhos da Maravilha"; the narrators' roles ("A matemática" can also mean mathematics).
+- **Bengali** (`bn`):
+  - The reasoning modes: `modes.F` "আকারগত" (Formal), and `modes.H` "মানবিক" (Human), which in Bangladesh also names the humanities stream.
+  - The mathematical terms (ক্যাটাগরি তত্ত্ব, সমাবেশবিদ্যা); "Paid" as "সশুল্ক"; "অনুশীলনী" for a single exercise; "খ্রিস্টীয় ভাবনা" for the reflection.
+  - Bangladesh and West Bengal spellings (একশ/একশো, লিংক/লিঙ্ক); hyphenated suffixes on Latin-script names ("Lumenary Academy-র").
+- **Russian** (`ru`):
+  - The counting forms, correct for 1, 2, 5 and 21: "Уроков: {n}", "Получено достижений: {n}", "Получено: {unlocked} из {total}".
+  - `language.fallbackNotice`, which quotes the native names so they stay undeclined.
+  - `lingua.learn` "Изучайте {language}" and `lingua.taughtIn` "Язык обучения: {language}" (CLDR names are nominative).
+  - `modes.H` "Человеческий" and `modes.lens` "Фокус"; Wonder Trails as "Тропы удивления"; the official CEFR title; "отделения" for the divisions.
+- **Indonesian** (`id`):
+  - `modes.H` "Manusiawi"; Wonder Trails as "Jalur Keajaiban"; `divisions.pending` "Belum tersedia"; `language.status.canonical` "Sumber kanonis".
+  - "lokapasar" for marketplace; the level achievements "Tingkat A1 sudah dilatih"; "laporan pajak" for a tax return.
+  - "(CEFR)" added after the framework's name, which the English does not have (the Bengali adds it too).
 
 Language names (Spanish, inglés, 西班牙语…) are not translated by hand: they come from the Unicode CLDR data built into Node.js (`Intl.DisplayNames`) when the site is built. The 404 page and the language-picking root page are in English, because they cannot know the reader's language; they link every locale's front page by its own name.
 
