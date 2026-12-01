@@ -1,0 +1,492 @@
+{
+  "lesson": "food-and-places",
+  "exercises": [
+    {
+      "id": "fen-du-pain-le-matin",
+      "type": "choice",
+      "prompt": "*Le matin, je mange ___ pain.* (In the morning I eat bread.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You eat some bread, an amount you don't count.",
+        "*Pain* is masculine."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "du",
+          "correct": true,
+          "feedback": "Yes: some bread, masculine: *du pain*."
+        },
+        {
+          "id": "b",
+          "label": "le",
+          "correct": false,
+          "feedback": "Not yet: *le pain* is bread in general (*J'aime le pain*) or one particular bread. Here you eat some: *du*."
+        },
+        {
+          "id": "c",
+          "label": "de la",
+          "correct": false,
+          "feedback": "Not yet: *de la* is for feminine nouns (*de la confiture*). *Pain* is masculine: *du*."
+        },
+        {
+          "id": "d",
+          "label": "des",
+          "correct": false,
+          "feedback": "Not yet: *des* is plural. *Pain* here is singular: *du pain*."
+        }
+      ],
+      "solution": "**du**: *Le matin, je mange du pain.* After verbs of eating and drinking, an uncounted amount takes the partitive: *du* (masculine), *de la* (feminine), *de l'* (before a vowel), *des* (plural). English often uses no article at all."
+    },
+    {
+      "id": "fen-j-aime-le-fromage",
+      "type": "choice",
+      "prompt": "*J'aime beaucoup ___ fromage.* (I really like cheese.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Are you talking about some cheese, or cheese in general?",
+        "After *aimer, adorer, détester, préférer*…"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "le",
+          "correct": true,
+          "feedback": "Yes: likes and dislikes are about things in general, so *le*."
+        },
+        {
+          "id": "b",
+          "label": "du",
+          "correct": false,
+          "feedback": "Not yet: *du* means some. You like cheese in general: *le fromage*."
+        },
+        {
+          "id": "c",
+          "label": "un",
+          "correct": false,
+          "feedback": "Not yet: *un fromage* is one particular cheese. In general: *le fromage*."
+        },
+        {
+          "id": "d",
+          "label": "de",
+          "correct": false,
+          "feedback": "Not yet: *de* alone comes after a negative or a quantity. Here: *le fromage*."
+        }
+      ],
+      "solution": "**le**: *J'aime beaucoup le fromage.* After *aimer, adorer, détester* and *préférer*, French uses *le, la, les*, because you're talking about the thing in general. Compare *Je mange du fromage* (some cheese)."
+    },
+    {
+      "id": "fen-some-water",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **some water** (*eau* is feminine)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Water is something you don't count, so use the partitive.",
+        "*Eau* begins with a vowel."
+      ],
+      "answers": [
+        "de l'eau"
+      ],
+      "feedback": [
+        {
+          "match": "de la eau",
+          "message": "Almost: before a vowel, *la* becomes *l'*: *de l'eau*."
+        },
+        {
+          "match": "du eau",
+          "message": "Almost: *du* is for masculine nouns, and before a vowel the partitive is *de l'*: *de l'eau*."
+        },
+        {
+          "match": "des eaux",
+          "message": "Not yet: that's the plural. Some water: *de l'eau*."
+        },
+        {
+          "match": "l'eau",
+          "message": "Almost: *l'eau* is \"the water\" or water in general. \"Some water\" is *de l'eau*."
+        }
+      ],
+      "solution": "**de l'eau.** The partitive has four forms: *du* (masculine), *de la* (feminine), *de l'* (before a vowel or silent *h*, either gender) and *des* (plural)."
+    },
+    {
+      "id": "fen-i-dont-eat-meat",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French, in written style: **I don't eat meat.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Ne… pas* goes around *mange*.",
+        "After a negative, *de la* becomes simply *de*."
+      ],
+      "answers": [
+        "Je ne mange pas de viande",
+        "Moi, je ne mange pas de viande",
+        "Moi je ne mange pas de viande"
+      ],
+      "feedback": [
+        {
+          "match": "Je ne mange pas de la viande",
+          "message": "Almost: after a negative, the partitive becomes *de*: *pas de viande*."
+        },
+        {
+          "match": "Je ne mange pas du viande",
+          "message": "Almost: after a negative, use *de* alone: *pas de viande*."
+        },
+        {
+          "match": "Je ne mange pas la viande",
+          "message": "Not quite: *la viande* would mean one particular meat. To say you never eat any: *Je ne mange pas de viande*."
+        },
+        {
+          "match": "Je ne mange pas viande",
+          "message": "Almost: French needs *de* here: *pas de viande*."
+        },
+        {
+          "match": "Je mange pas de viande",
+          "message": "That's how many people say it aloud. In writing, keep *ne*: *Je ne mange pas de viande*."
+        }
+      ],
+      "solution": "**Je ne mange pas de viande.** After a negative, *un, une, des, du, de la, de l'* all become *de* (*d'* before a vowel). But *le, la, les* stay: *Je n'aime pas la viande* (I don't like meat)."
+    },
+    {
+      "id": "fen-il-n-y-a-pas-de-lait",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Make this sentence negative with **ne… pas**: *Il y a du lait.* Type the whole sentence.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "In *il y a*, the verb is *a*: *ne* goes before *y*, *pas* after *a*.",
+        "After a negative, what happens to *du*?"
+      ],
+      "answers": [
+        "Il n'y a pas de lait"
+      ],
+      "feedback": [
+        {
+          "match": "Il n'y a pas du lait",
+          "message": "Almost: after a negative, *du* becomes *de*: *Il n'y a pas de lait*."
+        },
+        {
+          "match": "Il ne y a pas de lait",
+          "message": "Almost: *ne* shortens to *n'* before *y*: *Il n'y a pas de lait*."
+        },
+        {
+          "match": "Il y a pas de lait",
+          "message": "That's what you'll hear in speech (often just *Y a pas de lait*). In writing: *Il n'y a pas de lait*."
+        },
+        {
+          "match": "Il n'y pas a de lait",
+          "message": "Almost: *pas* comes after the verb *a*: *Il n'y a pas de lait*."
+        },
+        {
+          "match": "Il n'y a pas lait",
+          "message": "Almost: French needs *de* here: *pas de lait*."
+        }
+      ],
+      "solution": "**Il n'y a pas de lait.** *Ne* (shortened to *n'*) goes before *y*, and *pas* after *a*. Then the partitive *du* becomes *de*, as after every negative."
+    },
+    {
+      "id": "fen-a-kilo-of-apples",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **a kilo of apples**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "After a measure, use *de* alone, with no article.",
+        "Several apples: the noun is plural."
+      ],
+      "answers": [
+        "un kilo de pommes",
+        "1 kilo de pommes"
+      ],
+      "feedback": [
+        {
+          "match": "un kilo des pommes",
+          "message": "Almost: after a quantity, use *de* alone: *un kilo de pommes*."
+        },
+        {
+          "match": "un kilo de pomme",
+          "message": "Almost: a kilo holds several apples, so *pommes* is plural."
+        },
+        {
+          "match": "un kilo pommes",
+          "message": "Almost: French needs *de* after a measure: *un kilo de pommes*."
+        },
+        {
+          "match": "une kilo de pommes",
+          "message": "Almost: *kilo* is masculine: *un kilo*."
+        }
+      ],
+      "solution": "**un kilo de pommes.** Quantities and containers take *de* with no article: *un kilo de pommes, une bouteille d'eau, beaucoup de lait, un peu de sucre*."
+    },
+    {
+      "id": "fen-beaucoup-de-sucre",
+      "type": "choice",
+      "prompt": "*Tu prends beaucoup ___ sucre ?* (Do you take a lot of sugar?)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Beaucoup* is a quantity.",
+        "After a quantity, is there an article?"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "de",
+          "correct": true,
+          "feedback": "Yes: after a quantity, *de* alone: *beaucoup de sucre*."
+        },
+        {
+          "id": "b",
+          "label": "du",
+          "correct": false,
+          "feedback": "Not yet: after a quantity like *beaucoup*, there's no article: *beaucoup de sucre*."
+        },
+        {
+          "id": "c",
+          "label": "de la",
+          "correct": false,
+          "feedback": "Not yet: after *beaucoup*, just *de*. (And *sucre* is masculine anyway.)"
+        },
+        {
+          "id": "d",
+          "label": "le",
+          "correct": false,
+          "feedback": "Not yet: after *beaucoup*, just *de*: *beaucoup de sucre*."
+        }
+      ],
+      "solution": "**de**: *Tu prends beaucoup de sucre ?* *Beaucoup de, un peu de, trop de, assez de* and every measure (*un kilo de, une tasse de*) are followed by *de* alone, whatever the gender or number of the noun."
+    },
+    {
+      "id": "fen-id-like-a-coffee",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "You're at a café counter. Translate, politely: **I'd like a coffee, please.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "\"I would like\" is a fixed polite form: *je voud…*",
+        "One cup of coffee is something you can count."
+      ],
+      "answers": [
+        "Je voudrais un café, s'il vous plaît",
+        "Je voudrais un café s'il vous plaît",
+        "Je voudrais un café, s'il te plaît",
+        "Je voudrais un café s'il te plaît",
+        "J'aimerais un café, s'il vous plaît",
+        "J'aimerais un café s'il vous plaît",
+        "J'aimerais un café, s'il te plaît",
+        "J'aimerais un café s'il te plaît"
+      ],
+      "feedback": [
+        {
+          "match": "Je veux un café, s'il vous plaît",
+          "message": "Understandable, but *je veux* (I want) can sound blunt. \"I'd like\" is *je voudrais*: *Je voudrais un café, s'il vous plaît*."
+        },
+        {
+          "match": "Je veux un café s'il vous plaît",
+          "message": "Understandable, but *je veux* (I want) can sound blunt. \"I'd like\" is *je voudrais*: *Je voudrais un café, s'il vous plaît*."
+        },
+        {
+          "match": "Je voudrais du café, s'il vous plaît",
+          "message": "Almost: one cup is *un café*. *Du café* is some coffee, an uncounted amount."
+        },
+        {
+          "match": "Je voudrais un café",
+          "message": "Almost: add the \"please\": *Je voudrais un café, s'il vous plaît*."
+        }
+      ],
+      "solution": "**Je voudrais un café, s'il vous plaît.** *Je voudrais* (I would like) is the polite way to ask in a shop or café; *s'il vous plaît* is right with a stranger (*s'il te plaît* with a friend). One cup is *un café*."
+    },
+    {
+      "id": "fen-nous-prenons-le-menu",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Conjugate **prendre** for *nous*: *Nous ___ le menu à vingt euros.* (We'll have the twenty-euro set meal.) Type only the verb.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In *nous* and *vous*, *prendre* loses its *d*.",
+        "The *nous* ending is *-ons*."
+      ],
+      "answers": [
+        "prenons"
+      ],
+      "feedback": [
+        {
+          "match": "prendons",
+          "message": "Almost: in the *nous* form, *prendre* loses its *d*: *prenons*."
+        },
+        {
+          "match": "prennons",
+          "message": "Almost: one *n* with *nous*: *prenons*. The double *n* is for *ils prennent*."
+        },
+        {
+          "match": "prenez",
+          "message": "Almost: *prenez* goes with *vous*. With *nous*: *prenons*."
+        }
+      ],
+      "solution": "**prenons**: *Nous prenons le menu à vingt euros.* *Prendre*: *je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent*. *Comprendre* and *apprendre* follow the same pattern."
+    },
+    {
+      "id": "fen-vous-buvez-quoi",
+      "type": "choice",
+      "prompt": "Conjugate **boire**: *Qu'est-ce que vous ___ ?* (What are you drinking?)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Boire* changes its stem in *nous* and *vous*.",
+        "The *vous* ending is *-ez*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "buvez",
+          "correct": true,
+          "feedback": "Yes: *nous buvons, vous buvez*: the stem becomes *buv-*."
+        },
+        {
+          "id": "b",
+          "label": "boivez",
+          "correct": false,
+          "feedback": "Not yet: *boiv-* is the stem for *ils boivent*. With *vous*: *buvez*."
+        },
+        {
+          "id": "c",
+          "label": "boyez",
+          "correct": false,
+          "feedback": "Not yet: *boire* doesn't take a *y*. With *vous*: *buvez*."
+        },
+        {
+          "id": "d",
+          "label": "buvons",
+          "correct": false,
+          "feedback": "Not yet: *buvons* goes with *nous*. With *vous*: *buvez*."
+        }
+      ],
+      "solution": "**buvez**: *Qu'est-ce que vous buvez ?* *Boire*: *je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent*. Three stems to learn: *boi-, buv-, boiv-*."
+    },
+    {
+      "id": "fen-au-marche-le-samedi",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete with one word: *Le samedi, je vais ___ marché.* (On Saturdays I go to the market.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"To\" a place is *à*, and *marché* is masculine.",
+        "*À* + *le* never stay side by side."
+      ],
+      "answers": [
+        "au"
+      ],
+      "feedback": [
+        {
+          "match": "à le",
+          "message": "Almost: *à* + *le* always fuse into *au*: *je vais au marché*."
+        },
+        {
+          "match": "a le",
+          "message": "Almost: *à* + *le* always fuse into *au*: *je vais au marché*."
+        },
+        {
+          "match": "à la",
+          "message": "Almost: *marché* is masculine, so *à* + *le* = *au*."
+        },
+        {
+          "match": "à",
+          "message": "Almost: you need the article too, and *à* + *le* = *au*."
+        },
+        {
+          "match": "du",
+          "message": "Not yet: *du* means \"of the\" or \"some\". \"To the\" is *au*."
+        }
+      ],
+      "solution": "**au**: *Le samedi, je vais au marché.* *À* + *le* = *au*, *à* + *les* = *aux*; *à la* and *à l'* don't change: *à la boulangerie, à l'hôpital*."
+    },
+    {
+      "id": "fen-a-cote-du-cinema",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Complete with one word: *La pharmacie est à côté ___ cinéma.* (The pharmacy is next to the cinema.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*À côté de* ends in *de*, and *cinéma* is masculine.",
+        "*De* + *le* never stay side by side."
+      ],
+      "answers": [
+        "du"
+      ],
+      "feedback": [
+        {
+          "match": "de le",
+          "message": "Almost: *de* + *le* always fuse into *du*: *à côté du cinéma*."
+        },
+        {
+          "match": "de",
+          "message": "Almost: you need the article too, and *de* + *le* = *du*."
+        },
+        {
+          "match": "de la",
+          "message": "Almost: *cinéma* is masculine (*le cinéma*), so *de* + *le* = *du*."
+        },
+        {
+          "match": "au",
+          "message": "Not yet: the phrase is *à côté de*, so you need *de* + *le* = *du*."
+        }
+      ],
+      "solution": "**du**: *La pharmacie est à côté du cinéma.* *De* + *le* = *du*, *de* + *les* = *des*; *de la* and *de l'* don't change: *en face de la poste, près de l'église*."
+    },
+    {
+      "id": "fen-directions-to-the-station",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "You ask the way, and a passer-by says: *Vous allez tout droit, puis vous prenez la deuxième rue à droite. La gare est en face de la poste.* Which statements are true? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Tout droit* and *à droite* are not the same direction.",
+        "*En face de* and *à côté de* are not the same place."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "First you go straight on.",
+          "correct": true,
+          "feedback": "Yes: *tout droit* = straight on."
+        },
+        {
+          "id": "b",
+          "label": "Then you take the second street on the right.",
+          "correct": true,
+          "feedback": "Yes: *la deuxième rue à droite*."
+        },
+        {
+          "id": "c",
+          "label": "The station is opposite the post office.",
+          "correct": true,
+          "feedback": "Yes: *en face de* = opposite."
+        },
+        {
+          "id": "d",
+          "label": "The station is next to the post office.",
+          "correct": false,
+          "feedback": "Not yet: next to would be *à côté de*. *En face de* is opposite."
+        },
+        {
+          "id": "e",
+          "label": "You turn right straight away.",
+          "correct": false,
+          "feedback": "Not yet: *tout droit* means straight on, not right. You turn right later, at the second street."
+        }
+      ],
+      "solution": "**The first three statements are true.** *Tout droit* = straight on; *à droite* = on the right; *la deuxième rue* = the second street; *en face de* = opposite (*à côté de* = next to)."
+    }
+  ]
+}

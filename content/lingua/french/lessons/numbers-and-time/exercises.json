@@ -1,0 +1,519 @@
+{
+  "lesson": "numbers-and-time",
+  "exercises": [
+    {
+      "id": "fen-seventy-five-in-france",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Write **75** in words, the way it is said in France and Canada.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "In France and Canada, 70 to 79 are built on *soixante* (60).",
+        "75 = 60 + 15. What is 15?"
+      ],
+      "answers": [
+        "soixante-quinze"
+      ],
+      "feedback": [
+        {
+          "match": "soixante quinze",
+          "message": "Almost: join the two words with a hyphen: *soixante-quinze*."
+        },
+        {
+          "match": "septante-cinq",
+          "message": "That is 75 in Belgium and Switzerland, and correct there! This exercise asks for the word used in France and Canada: 60 + 15."
+        },
+        {
+          "match": "soixante-dix-cinq",
+          "message": "Not yet: 75 is 60 + 15, and 15 has its own word, *quinze*: *soixante-quinze*."
+        },
+        {
+          "match": "soixante et quinze",
+          "message": "Almost: *et* is only used with 1 and 11 (*soixante et un, soixante et onze*). Here it's *soixante-quinze*."
+        }
+      ],
+      "solution": "**Soixante-quinze** = 60 + 15. From 70 to 79, France and Canada keep counting after *soixante*: *soixante-dix* (70), *soixante et onze* (71), *soixante-douze* (72) … *soixante-dix-neuf* (79). In Belgium and Switzerland, 75 is *septante-cinq*."
+    },
+    {
+      "id": "fen-septante-deux-in-liege",
+      "type": "choice",
+      "prompt": "In a shop in Liège, the cashier says the price is *septante-deux* euros. How much is it?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Septante* comes from the same root as *sept* (seven).",
+        "Belgium uses *septante* for 70."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "72 euros",
+          "correct": true,
+          "feedback": "Yes: *septante* is 70, so *septante-deux* is 72."
+        },
+        {
+          "id": "b",
+          "label": "62 euros",
+          "correct": false,
+          "feedback": "Not yet: 60 is *soixante*. *Septante* is 70."
+        },
+        {
+          "id": "c",
+          "label": "27 euros",
+          "correct": false,
+          "feedback": "Not yet: 27 is *vingt-sept*. The tens come first: *septante* (70) + *deux*."
+        },
+        {
+          "id": "d",
+          "label": "92 euros",
+          "correct": false,
+          "feedback": "Not yet: 90 in Belgium is *nonante*. *Septante* is 70."
+        }
+      ],
+      "solution": "**72 euros.** In Belgium and Switzerland (and in DR Congo, Rwanda and Burundi), 70 is **septante** and 90 is **nonante**: *septante-deux* = 72. In France and Canada, 72 is *soixante-douze* (60 + 12)."
+    },
+    {
+      "id": "fen-huitante-in-fribourg",
+      "type": "choice",
+      "prompt": "In Fribourg, a friend tells you: *Ma grand-mère a huitante ans.* (My grandmother is … years old.) How old is she?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Huitante* is built on *huit* (eight).",
+        "It is used in the Swiss cantons of Vaud, Valais and Fribourg."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "80",
+          "correct": true,
+          "feedback": "Yes: *huitante* is 80, where France and Belgium say *quatre-vingts*."
+        },
+        {
+          "id": "b",
+          "label": "18",
+          "correct": false,
+          "feedback": "Not yet: 18 is *dix-huit*. *Huitante* is a ten: 8 × 10."
+        },
+        {
+          "id": "c",
+          "label": "88",
+          "correct": false,
+          "feedback": "Not yet: that would be *huitante-huit*."
+        },
+        {
+          "id": "d",
+          "label": "70",
+          "correct": false,
+          "feedback": "Not yet: 70 in Switzerland is *septante*."
+        }
+      ],
+      "solution": "**80.** In Vaud, Valais and Fribourg, 80 is **huitante**. Elsewhere in Switzerland and in Belgium, 80 is *quatre-vingts*, as in France and Canada. Notice also *a … ans*: age is given with *avoir*."
+    },
+    {
+      "id": "fen-cents-and-vingts-spelling",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these numbers are spelled correctly? Choose all that apply.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Cent* and *vingt* take an *-s* only when they are multiplied and nothing follows them.",
+        "*Mille* never takes an *-s*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "quatre-vingts (80)",
+          "correct": true,
+          "feedback": "Yes: four twenties, with nothing after: *-s*."
+        },
+        {
+          "id": "b",
+          "label": "quatre-vingt-trois (83)",
+          "correct": true,
+          "feedback": "Yes: a number follows, so no *-s* on *vingt*."
+        },
+        {
+          "id": "c",
+          "label": "deux cent dix (210)",
+          "correct": true,
+          "feedback": "Yes: a number follows *cent*, so no *-s*."
+        },
+        {
+          "id": "d",
+          "label": "quatre-vingts-trois (83)",
+          "correct": false,
+          "feedback": "Not this one: with *trois* after it, *vingt* loses its *-s*: *quatre-vingt-trois*."
+        },
+        {
+          "id": "e",
+          "label": "deux cents dix (210)",
+          "correct": false,
+          "feedback": "Not this one: with *dix* after it, *cent* loses its *-s*: *deux cent dix*."
+        },
+        {
+          "id": "f",
+          "label": "trois milles (3 000)",
+          "correct": false,
+          "feedback": "Not this one: *mille* never takes an *-s*: *trois mille*."
+        }
+      ],
+      "solution": "**quatre-vingts, quatre-vingt-trois, deux cent dix.** *Vingt* (in 80) and *cent* take an *-s* when multiplied and last: *quatre-vingts, deux cents*. If another number follows, the *-s* goes: *quatre-vingt-trois, deux cent dix*. *Mille* is always invariable: *trois mille*. These rules are the same in the 1990 spelling, which only adds hyphens (*deux-cent-dix*)."
+    },
+    {
+      "id": "fen-twenty-one-in-words",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Write **21** in words.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "20 is *vingt*.",
+        "For 21, 31, 41, 51 and 61, French adds a little word meaning \"and\"."
+      ],
+      "answers": [
+        "vingt et un",
+        "vingt-et-un"
+      ],
+      "feedback": [
+        {
+          "match": "vingt-un",
+          "message": "Almost: for 21, French adds *et* (and): *vingt et un* (or, in the 1990 spelling, *vingt-et-un*)."
+        },
+        {
+          "match": "vingt un",
+          "message": "Almost: for 21, French adds *et* (and): *vingt et un*."
+        },
+        {
+          "match": "vingt et une",
+          "message": "That is the form before a feminine noun (*vingt et une heures*). When counting, it's *vingt et un*."
+        },
+        {
+          "match": "vingt-et-une",
+          "message": "That is the form before a feminine noun. When counting, it's *vingt-et-un*."
+        }
+      ],
+      "solution": "**Vingt et un** (traditional spelling) or **vingt-et-un** (1990 spelling): both are correct. The same *et* appears in *trente et un, quarante et un, cinquante et un, soixante et un* and *soixante et onze*, but not in *quatre-vingt-un*."
+    },
+    {
+      "id": "fen-i-am-twenty",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Translate into French: **I am twenty years old.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "French doesn't use *être* for age. Which verb does it use?",
+        "Literally: \"I have twenty years\". Don't forget the word for years."
+      ],
+      "answers": [
+        "J'ai vingt ans",
+        "Moi, j'ai vingt ans",
+        "Moi j'ai vingt ans",
+        "J'ai 20 ans",
+        "Moi, j'ai 20 ans",
+        "Moi j'ai 20 ans"
+      ],
+      "feedback": [
+        {
+          "match": "Je suis vingt ans",
+          "message": "Not yet: French gives age with *avoir* (to have): *J'ai vingt ans.*"
+        },
+        {
+          "match": "Je suis vingt",
+          "message": "Not yet: English says \"I am twenty\", but French says \"I have twenty years\": *J'ai vingt ans.*"
+        },
+        {
+          "match": "J'ai vingt",
+          "message": "Almost: French doesn't drop *ans* (years): *J'ai vingt ans.*"
+        },
+        {
+          "match": "Je ai vingt ans",
+          "message": "Almost: *je* becomes *j'* before a vowel: *J'ai vingt ans.*"
+        },
+        {
+          "match": "J'ai vingts ans",
+          "message": "Almost: *vingt* on its own has no *-s*. Only *quatre-vingts* (4 × 20) takes one."
+        }
+      ],
+      "solution": "**J'ai vingt ans.** Age is given with *avoir* and *ans* is never dropped: *Elle a trente ans*, *Le bébé a six mois*. Listen to the liaison: *vingt ans* sounds \"vin-tan\"."
+    },
+    {
+      "id": "fen-how-old-are-you-friend",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Ask a friend **How old are you?** (use *tu*).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Age uses *avoir*; with *tu*, the form is *as*.",
+        "*Quel âge* means \"what age\"."
+      ],
+      "answers": [
+        "Tu as quel âge",
+        "Quel âge as-tu",
+        "Quel âge tu as",
+        "Quel âge est-ce que tu as",
+        "Quel est ton âge"
+      ],
+      "feedback": [
+        {
+          "match": "T'as quel âge",
+          "message": "That's how many people say it aloud, and it's normal speech! In writing, though, keep *tu as*: *Tu as quel âge ?*"
+        },
+        {
+          "match": "Quel âge es-tu",
+          "message": "Not yet: age uses *avoir*, not *être*: *Quel âge as-tu ?*"
+        },
+        {
+          "match": "Tu es quel âge",
+          "message": "Not yet: age uses *avoir*, not *être*: *Tu as quel âge ?*"
+        },
+        {
+          "match": "Quel âge avez-vous",
+          "message": "That's the *vous* form, correct with someone you don't know well. To a friend: *Quel âge as-tu ?* or *Tu as quel âge ?*"
+        },
+        {
+          "match": "Quel âge as tu",
+          "message": "Almost: in inversion, join the verb and pronoun with a hyphen: *as-tu*."
+        }
+      ],
+      "solution": "**Tu as quel âge ?** (everyday) or **Quel âge as-tu ?** (more careful). Both use *avoir*, because French \"has\" an age. To someone you call *vous*: *Quel âge avez-vous ?*"
+    },
+    {
+      "id": "fen-quarter-past-three",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Write in French: **It's a quarter past three.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Time starts with *Il est*, and *heures* is never left out.",
+        "\"Quarter past\" is *et quart*."
+      ],
+      "answers": [
+        "Il est trois heures et quart",
+        "Il est trois heures quinze",
+        "Il est quinze heures quinze"
+      ],
+      "feedback": [
+        {
+          "match": "Il est trois et quart",
+          "message": "Almost: French always says *heures*: *Il est trois heures et quart.*"
+        },
+        {
+          "match": "C'est trois heures et quart",
+          "message": "Almost: for the time, French uses *Il est*: *Il est trois heures et quart.*"
+        },
+        {
+          "match": "Il est trois heures et un quart",
+          "message": "Almost: no *un*: *et quart*."
+        },
+        {
+          "match": "Il est trois heure et quart",
+          "message": "Almost: three hours, so *heures* takes an *-s*."
+        },
+        {
+          "match": "Il est quinze heures et quart",
+          "message": "People do say this, but with the 24-hour clock the minutes are usually numbers: *quinze heures quinze*. On the 12-hour clock: *trois heures et quart*."
+        }
+      ],
+      "solution": "**Il est trois heures et quart.** Time is *il est* + number + *heure(s)*; *et quart* is \"quarter past\", *et demie* \"half past\", *moins le quart* \"quarter to\". You can also say *trois heures quinze*, and in the afternoon on the 24-hour clock, *quinze heures quinze*."
+    },
+    {
+      "id": "fen-half-past-two",
+      "type": "choice",
+      "prompt": "It's 2:30. Which sentence is correct?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"Half past\" is *et demi(e)*. Which noun does it agree with?",
+        "*Heure* is feminine."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Il est deux heures et demie.",
+          "correct": true,
+          "feedback": "Yes: *demie* agrees with the feminine *heure*."
+        },
+        {
+          "id": "b",
+          "label": "Il est deux heures et demi.",
+          "correct": false,
+          "feedback": "Not yet: after *heures* (feminine), it's *demie*. *Demi* without *-e* goes after *midi* and *minuit*."
+        },
+        {
+          "id": "c",
+          "label": "Il est deux heures et la moitié.",
+          "correct": false,
+          "feedback": "Not yet: *la moitié* means \"the half\" of something, but the time uses *et demie*."
+        },
+        {
+          "id": "d",
+          "label": "Il est trois heures moins demie.",
+          "correct": false,
+          "feedback": "Not yet: French counts back with *moins* only after half past: *trois heures moins le quart* is 2:45."
+        }
+      ],
+      "solution": "**Il est deux heures et demie.** *Demie* agrees with *heure*, which is feminine. After *midi* and *minuit*, which are masculine, it's *demi*: *Il est midi et demi.*"
+    },
+    {
+      "id": "fen-quarter-to-nine-two-ways",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "Which of these mean **8:45**? Choose all that apply.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "After half past, French often counts back from the next hour.",
+        "*Moins le quart* means \"minus a quarter\"."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Il est neuf heures moins le quart.",
+          "correct": true,
+          "feedback": "Yes: nine minus a quarter = 8:45."
+        },
+        {
+          "id": "b",
+          "label": "Il est huit heures quarante-cinq.",
+          "correct": true,
+          "feedback": "Yes: eight hours forty-five, the plain numbers way."
+        },
+        {
+          "id": "c",
+          "label": "Il est huit heures moins le quart.",
+          "correct": false,
+          "feedback": "Not this one: eight minus a quarter is 7:45."
+        },
+        {
+          "id": "d",
+          "label": "Il est neuf heures et quart.",
+          "correct": false,
+          "feedback": "Not this one: *et quart* is \"quarter past\": 9:15."
+        }
+      ],
+      "solution": "**Neuf heures moins le quart** and **huit heures quarante-cinq** both mean 8:45. After half past, French usually names the coming hour and subtracts: *neuf heures moins vingt* (8:40), *neuf heures moins le quart* (8:45). The plain numbers are always correct too."
+    },
+    {
+      "id": "fen-timetable-seventeen-forty-five",
+      "type": "choice",
+      "prompt": "The timetable at Lausanne station says **17 h 45**. How does the station announcement read it?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Timetables and announcements use the 24-hour clock.",
+        "With the 24-hour clock, the minutes are given as numbers."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "dix-sept heures quarante-cinq",
+          "correct": true,
+          "feedback": "Yes: the 24-hour clock with the minutes as a number."
+        },
+        {
+          "id": "b",
+          "label": "dix-huit heures moins le quart",
+          "correct": false,
+          "feedback": "Not yet: *moins le quart* belongs with the 12-hour clock. An announcement reads the 24-hour time as numbers."
+        },
+        {
+          "id": "c",
+          "label": "sept heures quarante-cinq",
+          "correct": false,
+          "feedback": "Not yet: that's 7:45. On the 24-hour clock, 17 h is *dix-sept heures*."
+        },
+        {
+          "id": "d",
+          "label": "dix-sept heures et trois quarts",
+          "correct": false,
+          "feedback": "Not yet: with the 24-hour clock, the minutes are a plain number: *quarante-cinq*."
+        }
+      ],
+      "solution": "**Dix-sept heures quarante-cinq.** Timetables, announcements and appointments use the 24-hour clock, with the minutes as plain numbers: *dix-sept heures quinze, dix-sept heures trente*. In conversation, the same time on the 12-hour clock is *six heures moins le quart (du soir)*."
+    },
+    {
+      "id": "fen-friday-first-of-october",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "Write this date in French, with the number in words: **Friday, the 1st of October**.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "The day of the week and the month take no capital, and French needs no word for \"of\".",
+        "Only one day of the month is said as an ordinal (\"first\"), not as a plain number."
+      ],
+      "answers": [
+        "vendredi premier octobre",
+        "le vendredi premier octobre",
+        "vendredi 1er octobre",
+        "le vendredi 1er octobre"
+      ],
+      "feedback": [
+        {
+          "match": "vendredi un octobre",
+          "message": "Almost: the 1st is the one date said as an ordinal: *premier* (or *1er*): *vendredi premier octobre*."
+        },
+        {
+          "match": "le vendredi un octobre",
+          "message": "Almost: the 1st is said *premier*: *le vendredi premier octobre*."
+        },
+        {
+          "match": "vendredi 1 octobre",
+          "message": "Almost: the 1st is written *1er* and said *premier*: *vendredi 1er octobre*."
+        },
+        {
+          "match": "vendredi le premier octobre",
+          "message": "Almost: in French, *le* goes before the day of the week, or is left out: *le vendredi premier octobre* or *vendredi premier octobre*."
+        },
+        {
+          "match": "vendredi premier d'octobre",
+          "message": "Almost: French needs no *de* in a date: *vendredi premier octobre*."
+        }
+      ],
+      "solution": "**Vendredi premier octobre** (or *le vendredi premier octobre*; in figures *1er*). Dates use plain numbers (*le deux octobre, le quatorze juillet*), except the 1st, which is *premier*. Days and months take no capital letter, and there is no word for \"of\"."
+    },
+    {
+      "id": "fen-two-euros-fifty",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "At a bakery in Brussels, the price on the label is **2,50 €**. Write in words what the baker says.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The comma is a decimal point: two euros and fifty cents.",
+        "For prices, French says the euros first, then the cents, without repeating *centimes*."
+      ],
+      "answers": [
+        "deux euros cinquante",
+        "deux euros cinquante centimes",
+        "deux euros et cinquante centimes",
+        "deux cinquante"
+      ],
+      "feedback": [
+        {
+          "match": "deux virgule cinquante euros",
+          "message": "That reads it like a maths number. For prices, French says the euros, then the cents: *deux euros cinquante*."
+        },
+        {
+          "match": "deux virgule cinq euros",
+          "message": "That reads it like a maths number. For prices, say the euros, then the cents: *deux euros cinquante*."
+        },
+        {
+          "match": "deux euro cinquante",
+          "message": "Almost: two euros, so *euros* takes a (silent) *-s*: *deux euros cinquante*."
+        },
+        {
+          "match": "deux cinquante euros",
+          "message": "Almost: say *euros* after the whole euros: *deux euros cinquante*, or simply *deux cinquante*."
+        }
+      ],
+      "solution": "**Deux euros cinquante.** French writes a decimal comma (2,50) and puts the currency sign after the amount, but says the price as euros + cents: *douze euros quatre-vingt-dix*. In a shop you'll often hear just *deux cinquante*. Listen for the liaison: *deux euros* sounds \"deu-zeuro\"."
+    }
+  ]
+}
