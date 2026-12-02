@@ -1,0 +1,258 @@
+{
+  "lesson": "ofiser-ingreji",
+  "exercises": [
+    {
+      "id": "ib-ofis-pathaben",
+      "type": "choice",
+      "prompt": "নতুন এক ক্লায়েন্টকে লিখছেন: **“কাল তালিকাটা একটু পাঠাবেন।”** কোনটি ভদ্র ও স্বাভাবিক?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "বাংলার “পাঠাবেন” ভবিষ্যৎ কাল, কিন্তু আসলে অনুরোধ।",
+        "ইংরেজিতে ভদ্রতা আসে প্রশ্ন করে।"
+      ],
+      "solution": "**Could you please send me the list tomorrow?** *You will send…* হুকুমের মতো শোনায়। প্রশ্ন + *could* + *please* নিরাপদ।",
+      "options": [
+        { "id": "a", "label": "You will send me the list tomorrow.", "correct": false, "feedback": "এখনো না: “পাঠাবেন” শব্দ ধরে অনুবাদ করলে ইংরেজিতে হুকুম হয়ে যায়।" },
+        { "id": "b", "label": "Send me the list tomorrow.", "correct": false, "feedback": "প্রায়: বন্ধুকে চলে, নতুন ক্লায়েন্টের জন্য কড়া।" },
+        { "id": "c", "label": "Could you please send me the list tomorrow?", "correct": true, "feedback": "একদম ঠিক! প্রশ্ন, *could* আর *please*।" },
+        { "id": "d", "label": "You must send me the list tomorrow.", "correct": false, "feedback": "এখনো না: *must* বাধ্যবাধকতা, অনুরোধ নয়।" }
+      ]
+    },
+    {
+      "id": "ib-ofis-attached-chalan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "অন্য দেশের পাঠকের জন্য *PFA the invoice* পুরো কথায় লিখুন। ফাঁকা জায়গায় একটি শব্দ: *I've ______ the invoice.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*PFA*-র *A* অক্ষরটি কোন শব্দের?",
+        "*I've*-এর পরে V3 চাই।"
+      ],
+      "solution": "**attached**: *I've attached the invoice.* *PFA* (*Please find attached*) বাংলাদেশ ও ভারতে সবাই বোঝেন, অন্য দেশে সবাই নয়।",
+      "answers": ["attached", "I've attached the invoice", "I have attached the invoice", "enclosed"],
+      "feedback": [
+        { "match": "attach", "message": "প্রায়: *I've*-এর পরে V3: শেষে *-ed*।" },
+        { "match": "attaching", "message": "প্রায়: *I'm attaching* হতে পারত। *I've*-এর পরে V3।" },
+        { "match": "attachment", "message": "প্রায়: এটি বিশেষ্য। এখানে ক্রিয়া চাই।" },
+        { "match": "attatched", "message": "প্রায়: বানান *att-ach-ed*, *t* দুটি শুধু শুরুতে।" },
+        { "match": "sent", "message": "প্রায়: অর্থ কাছাকাছি, তবে ফাইল জুড়ে দেওয়ার নির্দিষ্ট শব্দটি চাই।" }
+      ]
+    },
+    {
+      "id": "ib-ofis-out-of-station",
+      "type": "choice",
+      "prompt": "আপনি আগামী সপ্তাহে শহরের বাইরে থাকবেন। ব্রিটেনের এক সহকর্মীকে কোনটি লিখলে সবচেয়ে সহজে বুঝবেন?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*out of station* বাংলাদেশ ও ভারতে চেনা কথা।",
+        "সব জায়গায় চলে এমন ছোট শব্দটি *a* দিয়ে শুরু।"
+      ],
+      "solution": "**I'll be away next week.** *out of station* দক্ষিণ এশিয়ায় পুরোপুরি স্বাভাবিক, কিন্তু অন্য দেশে অনেকে রেলস্টেশনের কথা ভাবতে পারেন।",
+      "options": [
+        { "id": "a", "label": "I'll be out of station next week.", "correct": false, "feedback": "প্রায়: দক্ষিণ এশিয়ায় স্বাভাবিক; ব্রিটেনে পাঠক থমকে যেতে পারেন।" },
+        { "id": "b", "label": "I'll be away next week.", "correct": true, "feedback": "ঠিক! ছোট, পরিষ্কার, সব দেশে চলে।" },
+        { "id": "c", "label": "I'll be outside next week.", "correct": false, "feedback": "এখনো না: *outside* মানে ঘরের বাইরে।" },
+        { "id": "d", "label": "I'll be out of order next week.", "correct": false, "feedback": "এখনো না: *out of order* মানে যন্ত্র বিকল!" }
+      ]
+    },
+    {
+      "id": "ib-ofis-possible-to-move",
+      "type": "text",
+      "lang": "en",
+      "prompt": "নরম করে বলুন (*move* দিয়ে দুটি শব্দ): *Move the meeting to Tuesday.* → *Would it be possible ______ ______ the meeting to Tuesday?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*possible*-এর পরে ক্রিয়ার কোন রূপ?",
+        "*to* + মূল রূপ।"
+      ],
+      "solution": "**to move**: *Would it be possible to move the meeting to Tuesday?* বিশেষণের পরে *to* + মূল রূপ।",
+      "answers": ["to move", "Would it be possible to move the meeting to Tuesday"],
+      "feedback": [
+        { "match": "for moving", "message": "প্রায়: *possible*-এর পরে *to* + মূল রূপ।" },
+        { "match": "to moving", "message": "প্রায়: *to*-র পরে মূল রূপ: *move*।" },
+        { "match": "of moving", "message": "প্রায়: *of* নয়, *to*।" },
+        { "match": "you move", "message": "প্রায়: *if you could move* হতে পারত, কিন্তু এখানে *to* + মূল রূপ।" },
+        { "match": "that move", "message": "এখনো না: *to* + মূল রূপ চাই।" }
+      ]
+    },
+    {
+      "id": "ib-ofis-where-meeting-is",
+      "type": "text",
+      "lang": "en",
+      "prompt": "পরোক্ষ প্রশ্ন করুন (তিনটি শব্দ): *Where is the training?* → *Could you tell me where ______ ______ ______?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Could you tell me*-এর পরে প্রশ্নের ক্রম থাকে না।",
+        "আগে কর্তা, তারপর *is*।"
+      ],
+      "solution": "**the training is**: *Could you tell me where the training is?* পরোক্ষ প্রশ্নে সাধারণ বাক্যের ক্রম: কর্তা + ক্রিয়া।",
+      "answers": ["the training is", "Could you tell me where the training is"],
+      "feedback": [
+        { "match": "is the training", "message": "প্রায়: এটি সরাসরি প্রশ্নের ক্রম। *is*-কে শেষে নিন।" },
+        { "match": "the training be", "message": "প্রায়: ক্রিয়াটি *is*।" },
+        { "match": "the training will", "message": "প্রায়: মূল প্রশ্নে *is* আছে, সেটিই রাখুন।" },
+        { "match": "training is", "message": "প্রায়: *the* বাদ পড়েছে।" }
+      ]
+    },
+    {
+      "id": "ib-ofis-with-due-respect",
+      "type": "choice",
+      "prompt": "মিটিংয়ে কানাডার এক সহকর্মী বললেন: *With due respect, …* এরপর সাধারণত কী আসে?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "স্কুলের আবেদনপত্রের *With due respect I beg to state* মনে আসতে পারে, কিন্তু বক্তা কানাডার।",
+        "ভদ্রভাবে কী বলার আগে এমন ভূমিকা লাগে?"
+      ],
+      "solution": "**দ্বিমত।** দক্ষিণ এশিয়ার আবেদনপত্রে কথাটি শুধু সম্মান জানায়; অন্য বেশির ভাগ জায়গায় *with (all) due respect*-এর পরে দ্বিমত আসে।",
+      "options": [
+        { "id": "a", "label": "ছুটির আবেদন", "correct": false, "feedback": "এখনো না: আবেদনপত্রের শুরুতে এভাবে লেখা হয় মূলত দক্ষিণ এশিয়ায়।" },
+        { "id": "b", "label": "ধন্যবাদ", "correct": false, "feedback": "এখনো না: ধন্যবাদ দিতে এত সাবধানী ভূমিকা লাগে না।" },
+        { "id": "c", "label": "নিজের পরিচয়", "correct": false, "feedback": "এখনো না: পরিচয় দিতে *I'm…* বা *My name is…*।" },
+        { "id": "d", "label": "একটি দ্বিমত", "correct": true, "feedback": "বাহ! সম্মান জানিয়ে ভিন্ন মত।" }
+      ]
+    },
+    {
+      "id": "ib-ofis-hold-on-phone",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ফোনে: **“এক মুহূর্ত ধরবেন, দেখে নিচ্ছি?”** একটি শব্দ লিখুন: *Could you ______ on a moment while I check?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "লাইনে থাকার phrasal verb: ______ *on*।",
+        "হাত দিয়ে “ধরা”-র সাধারণ ক্রিয়াটি।"
+      ],
+      "solution": "**hold**: *hold on* = একটু অপেক্ষা করা। *hang on*-ও চলে, একটু ঘরোয়া। সাবধান: *hang **up*** মানে ফোন রেখে দেওয়া!",
+      "answers": ["hold", "hang", "hold on", "hang on"],
+      "feedback": [
+        { "match": "catch", "message": "এখনো না: *catch* মানে উড়ে আসা কিছু ধরা, বা কথা শুনতে পাওয়া। লাইনে থাকতে অন্য ক্রিয়া।" },
+        { "match": "wait", "message": "প্রায়: *wait a moment* ঠিক, কিন্তু *wait on* নয়। এখানে পরে *on* আছে।" },
+        { "match": "keep", "message": "এখনো না: *keep on* মানে চালিয়ে যাওয়া।" },
+        { "match": "take", "message": "এখনো না: *take on* মানে দায়িত্ব নেওয়া।" },
+        { "match": "stay", "message": "প্রায়: *stay on the line* বলা যায়, তবে এখানে অন্য ক্রিয়া চাই।" }
+      ]
+    },
+    {
+      "id": "ib-ofis-dwimot-meeting",
+      "type": "choice",
+      "prompt": "মিটিংয়ে সহকর্মীর প্রস্তাবে আপনার আপত্তি আছে। কোনটি ভদ্র, আবার স্পষ্টও?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "আগে অন্যের কথাটি মেনে নিন, পরে আপত্তি।",
+        "আপত্তির কারণটিও যেন থাকে।"
+      ],
+      "solution": "**I see your point, but I'm worried about the cost.** আগে মেনে নেওয়া, তারপর নির্দিষ্ট আপত্তি। শুধু *Okay, I'll try* বললে কেউ বুঝবেন না যে আপত্তি আছে।",
+      "options": [
+        { "id": "a", "label": "I see your point, but I'm worried about the cost.", "correct": true, "feedback": "চমৎকার! সম্মানও আছে, কারণও আছে।" },
+        { "id": "b", "label": "That is wrong. It costs too much.", "correct": false, "feedback": "প্রায়: স্পষ্ট, কিন্তু বেশ কড়া। আগে অন্যের কথাটি মেনে নিন।" },
+        { "id": "c", "label": "Okay, I'll try.", "correct": false, "feedback": "প্রায়: ভদ্র, কিন্তু অন্যরা ধরে নেবেন আপনি রাজি।" },
+        { "id": "d", "label": "You don't understand the cost.", "correct": false, "feedback": "এখনো না: এতে মানুষটিকে দোষ দেওয়া হয়, কথাটিকে নয়।" }
+      ]
+    },
+    {
+      "id": "ib-ofis-have-experience",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ইন্টারভিউয়ে: **“আমার তিন বছরের অভিজ্ঞতা আছে।”** একটি শব্দ লিখুন: *I ______ three years' experience.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“আমার … আছে” ইংরেজিতে কর্তা *I* দিয়ে।",
+        "থাকা অর্থে এই ক্রিয়ায় *-ing* হয় না।"
+      ],
+      "solution": "**have**: *I have three years' experience.* “আমার আছে” = *I have*। *I'm having* বলা হয় খাওয়া বা অনুষ্ঠানের বেলায়, যেমন *I'm having lunch*।",
+      "answers": ["have", "I have three years' experience", "I've got three years' experience", "have got", "I have three years of experience"],
+      "feedback": [
+        { "match": "am having", "message": "প্রায়: থাকা অর্থে *have* stative, *-ing* নেয় না।" },
+        { "match": "am", "message": "এখনো না: *I am three years' experience* হয় না। “আছে” এখানে মালিকানা।" },
+        { "match": "has", "message": "প্রায়: *I*-এর সঙ্গে *has* নয়।" },
+        { "match": "having", "message": "প্রায়: মূল ক্রিয়াটি *-ing* ছাড়া।" },
+        { "match": "had", "message": "প্রায়: *had* মানে আগে ছিল। এখন আছে।" }
+      ]
+    },
+    {
+      "id": "ib-ofis-cv-ki-nei",
+      "type": "choice",
+      "prompt": "ব্রিটেন বা আমেরিকার CV / résumé-তে সাধারণত কোন তথ্যটি দেওয়া **হয় না**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "চাকরির কাজটুকু করতে কোন তথ্যটির দরকার নেই?",
+        "দক্ষিণ এশিয়ার biodata-তে থাকে, ওখানে থাকে না।"
+      ],
+      "solution": "**বৈবাহিক অবস্থা।** দক্ষিণ এশিয়ায় প্রায়ই লেখা হয়, সেখানে স্বাভাবিক। ব্রিটেন ও আমেরিকায় CV-তে অভিজ্ঞতা, পড়াশোনা, দক্ষতা আর যোগাযোগ থাকে।",
+      "options": [
+        { "id": "a", "label": "কাজের অভিজ্ঞতা", "correct": false, "feedback": "এখনো না: এটিই CV-র মূল অংশ।" },
+        { "id": "b", "label": "ইমেইল ঠিকানা", "correct": false, "feedback": "এখনো না: যোগাযোগের উপায় সব দেশেই লাগে।" },
+        { "id": "c", "label": "বৈবাহিক অবস্থা", "correct": true, "feedback": "ঠিক! সেখানে এটি ব্যক্তিগত তথ্য ধরা হয়।" },
+        { "id": "d", "label": "পড়াশোনা", "correct": false, "feedback": "এখনো না: *Education* অংশ সব CV-তেই থাকে।" }
+      ]
+    },
+    {
+      "id": "ib-ofis-revert-reply",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*Please revert by Friday.* অন্য দেশের পাঠকের জন্য *re* দিয়ে শুরু একটি শব্দ বসান: *Could you please ______ by Friday?*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "অন্য দেশে *revert* মানে আগের অবস্থায় ফেরা। এখানে চাই “উত্তর দেওয়া”।",
+        "*re_ly* বা *re_pond*।"
+      ],
+      "solution": "**reply** (বা *respond*): *Could you please reply by Friday?* *revert* দক্ষিণ এশিয়া ও আশপাশের দেশে “উত্তর দেওয়া” অর্থে চলে; অন্য জায়গায় মানে আগের অবস্থায় ফেরা।",
+      "answers": ["reply", "respond", "Could you please reply by Friday", "Could you please respond by Friday"],
+      "feedback": [
+        { "match": "revert", "message": "প্রায়: দক্ষিণ এশিয়ায় ঠিক, তবে অন্য দেশের পাঠকের জন্য আরেকটি শব্দ চাই।" },
+        { "match": "reply back", "message": "প্রায়: *back* বাড়তি, *reply*-ই যথেষ্ট।" },
+        { "match": "replay", "message": "প্রায়: বানান দেখুন: *replay* মানে আবার চালানো।" },
+        { "match": "return", "message": "এখনো না: *return* মানে ফেরা বা ফেরত দেওয়া।" },
+        { "match": "response", "message": "প্রায়: এটি বিশেষ্য। *you*-র পরে ক্রিয়া চাই।" }
+      ]
+    },
+    {
+      "id": "ib-ofis-grateful-if",
+      "type": "text",
+      "lang": "en",
+      "prompt": "খুব আনুষ্ঠানিক অনুরোধ। *send* দিয়ে দুটি শব্দ লিখুন: *I would be grateful if you ______ ______ me the details.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*would be grateful* আছে, তাই *if* অংশেও ক্রিয়া এক ধাপ পেছনে।",
+        "*can*-এর অতীত রূপ + মূল রূপ।"
+      ],
+      "solution": "**could send** (বা *would send*): *I would be grateful if you could send me the details.* বাংলায় “পাঠালে বাধিত হব”।",
+      "answers": ["could send", "would send", "I would be grateful if you could send me the details", "I'd be grateful if you could send me the details", "I would be grateful if you would send me the details"],
+      "feedback": [
+        { "match": "can send", "message": "প্রায়: *would be*-র সঙ্গে মিলিয়ে *can* এক ধাপ পেছনে: *could*।" },
+        { "match": "will send", "message": "প্রায়: *would be*-র সঙ্গে মিলিয়ে *would* বা *could*।" },
+        { "match": "could sent", "message": "প্রায়: *could*-এর পরে মূল রূপ: *send*।" },
+        { "match": "have sent", "message": "এখনো না: এখনো তো পাঠাননি, এটি অনুরোধ।" },
+        { "match": "must send", "message": "এখনো না: *must* হুকুম। নরম modal চাই।" }
+      ]
+    },
+    {
+      "id": "ib-ofis-present-jhonk",
+      "type": "choice",
+      "prompt": "*I'll **present** our results on Monday.* (উপস্থাপন করব।) এখানে *present* ক্রিয়া। ঝোঁক কোথায়?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*a REcord*, কিন্তু *to reCORD*।",
+        "উপহার অর্থে *a PREsent*। ক্রিয়া হলে?"
+      ],
+      "solution": "**pre-SENT**: ক্রিয়ায় ঝোঁক দ্বিতীয় সিলেবলে। বিশেষ্য (উপহার) হলে *PRE-sent*।",
+      "options": [
+        { "id": "a", "label": "PRE-sent", "correct": false, "feedback": "এখনো না: সেটি বিশেষ্য, মানে উপহার।" },
+        { "id": "b", "label": "দুটিতে সমান", "correct": false, "feedback": "এখনো না: বাংলায় লয় সমান থাকে, ইংরেজিতে একটি সিলেবল উঁচু হয়।" },
+        { "id": "c", "label": "pre-SENT", "correct": true, "feedback": "একদম ঠিক! ক্রিয়ায় ঝোঁক পেছনে যায়।" }
+      ]
+    }
+  ]
+}

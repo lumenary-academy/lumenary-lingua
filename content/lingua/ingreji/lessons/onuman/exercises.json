@@ -1,0 +1,260 @@
+{
+  "lesson": "onuman",
+  "exercises": [
+    {
+      "id": "ib-onuman-khide-must",
+      "type": "choice",
+      "prompt": "বন্ধু সকাল থেকে কিছু খায়নি। **“তোমার নিশ্চয়ই খুব খিদে পেয়েছে!”** ইংরেজিতে কোনটি ঠিক?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ইংরেজিতে খিদে “পায়” না; মানুষ নিজেই *hungry*।",
+        "“নিশ্চয়ই” = *must*, আর *hungry* বিশেষণ, তাই আগে *be*।"
+      ],
+      "solution": "**You must be very hungry!** কর্তা *you*, নিশ্চিত আন্দাজ *must*, আর বিশেষণের আগে *be*।",
+      "options": [
+        { "id": "a", "label": "Your hunger must be found!", "correct": false, "feedback": "এখনো না: বাংলা শব্দ ধরে অনুবাদ। ইংরেজিতে কর্তা *you*।" },
+        { "id": "b", "label": "You must very hungry!", "correct": false, "feedback": "প্রায়: *hungry* বিশেষণ, তাই *must*-এর পরে *be* লাগে।" },
+        { "id": "c", "label": "You must be very hungry!", "correct": true, "feedback": "একদম ঠিক! আর কথাটিতে আন্তরিকতাও আছে।" },
+        { "id": "d", "label": "Sure you are very hungry!", "correct": false, "feedback": "প্রায়: অর্থ আন্দাজ করা যায়, তবে “নিশ্চয়ই”-এর স্বাভাবিক রূপ *must*।" }
+      ]
+    },
+    {
+      "id": "ib-onuman-cant-house",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ঠিকানায় লেখা ১২, কিন্তু বাড়ির গায়ে ২১। **“এটা সেই বাড়ি হতেই পারে না।”** একটি শব্দ লিখুন: *This ______ be the right house.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*must*-এর উল্টো, কিন্তু *mustn't* নয়।",
+        "“পারে না” কথাটিই ইংরেজিতে বলুন।"
+      ],
+      "solution": "**can't**: *This can't be the right house.* “হতেই পারে না” আর *can't* এখানে একসঙ্গে চলে। *mustn't* মানে বারণ।",
+      "answers": ["can't", "cannot", "can not", "couldn't", "could not", "This can't be the right house", "This cannot be the right house"],
+      "feedback": [
+        { "match": "mustn't", "message": "এখনো না: *mustn't* মানে বারণ। আন্দাজে *must*-এর উল্টো অন্য শব্দ।" },
+        { "match": "must not", "message": "প্রায়: আমেরিকায় আন্দাজে শোনা যায়, তবে “হতেই পারে না” বোঝাতে সব দেশে চলে *can't*।" },
+        { "match": "might not", "message": "প্রায়: এর মানে “হয়তো নয়”। আপনি তো প্রায় নিশ্চিত।" },
+        { "match": "isn't", "message": "প্রায়: পরে *be* আছে, তাই একটি modal চাই।" },
+        { "match": "can", "message": "এখনো না: না-বাচক রূপটি চাই।" }
+      ]
+    },
+    {
+      "id": "ib-onuman-library-might",
+      "type": "choice",
+      "prompt": "**“ও এখন লাইব্রেরিতে থাকতে পারে, ঠিক জানি না।”** ফাঁকা জায়গায় কী বসবে? *She ______ in the library now. I'm not sure.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "একটি বিশেষ মুহূর্তের আন্দাজ, আর নিশ্চিত নন।",
+        "“পারে” মানেই *can* নয়।"
+      ],
+      "solution": "**might be**: একটি বিশেষ মুহূর্তের অনিশ্চিত আন্দাজে *might*, *may* বা *could*। *can* লাগে মাঝে মাঝে যা হয়, এমন সাধারণ কথায়।",
+      "options": [
+        { "id": "a", "label": "might be", "correct": true, "feedback": "ঠিক! হতেও পারে, না-ও হতে পারে।" },
+        { "id": "b", "label": "can be", "correct": false, "feedback": "প্রায়: “পারে” থেকে *can* মনে আসে, কিন্তু এই মুহূর্তের আন্দাজে *might*, *may* বা *could*।" },
+        { "id": "c", "label": "must be", "correct": false, "feedback": "এখনো না: *must* প্রায় নিশ্চিত, অথচ পরে আছে *I'm not sure*।" },
+        { "id": "d", "label": "maybe", "correct": false, "feedback": "প্রায়: *maybe* এক শব্দ, তাতে ক্রিয়া নেই। *She ______ in the library*-তে ক্রিয়া চাই।" }
+      ]
+    },
+    {
+      "id": "ib-onuman-ghumachchhe",
+      "type": "text",
+      "lang": "en",
+      "prompt": "টরন্টোয় এখন রাত তিনটা। **“ও নিশ্চয়ই ঘুমাচ্ছে।”** *must* আর *sleep* দিয়ে তিনটি শব্দ লিখুন: *He ______ ______ ______.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "কাজটি এই মুহূর্তে চলছে।",
+        "*must* + *be* + কোন রূপ?"
+      ],
+      "solution": "**must be sleeping**: চলতে থাকা কাজের আন্দাজে modal + *be* + *-ing*। *He must sleep* মানে তার ঘুমানো দরকার।",
+      "answers": ["must be sleeping", "He must be sleeping"],
+      "feedback": [
+        { "match": "must sleep", "message": "প্রায়: এর মানে “ওর ঘুমানো দরকার”। কাজটি এখন চলছে, তাই *be* + *-ing*।" },
+        { "match": "must be sleep", "message": "প্রায়: *be*-র পরে *-ing* রূপ: *sleeping*।" },
+        { "match": "must sleeping", "message": "প্রায়: মাঝে *be* বাদ পড়েছে।" },
+        { "match": "must is sleeping", "message": "প্রায়: modal-এর পরে মূল রূপ: *be*, *is* নয়।" },
+        { "match": "must have slept", "message": "এখনো না: এটি শেষ হয়ে যাওয়া ঘুম। এখন তো ঘুমাচ্ছে।" }
+      ]
+    },
+    {
+      "id": "ib-onuman-gone-out",
+      "type": "text",
+      "lang": "en",
+      "prompt": "আলো নেভানো, দরজায় তালা। **“ওরা নিশ্চয়ই বেরিয়ে গেছে।”** *must* আর *go* দিয়ে তিনটি শব্দ লিখুন: *They ______ ______ ______ out.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "আন্দাজটি শেষ হয়ে যাওয়া কাজ নিয়ে।",
+        "*must* + *have* + *go*-র V3।"
+      ],
+      "solution": "**must have gone**: *They must have gone out.* modal + *have* + V3। *go*-র V3 *gone*।",
+      "answers": ["must have gone", "They must have gone out", "They must've gone out"],
+      "feedback": [
+        { "match": "must have went", "message": "প্রায়: *have*-এর পরে V3: *gone*।" },
+        { "match": "must had gone", "message": "প্রায়: modal-এর পরে সব সময় *have*।" },
+        { "match": "must be gone", "message": "প্রায়: কাছাকাছি ভাব, কিন্তু *out*-এর সঙ্গে কাজটি বোঝাতে *have* + V3।" },
+        { "match": "must of gone", "message": "প্রায়: শুনতে এক, কিন্তু বানান *have*।" },
+        { "match": "must be going", "message": "এখনো না: এটি এখন চলতে থাকা কাজ। ওরা ইতিমধ্যে বেরিয়ে গেছে।" }
+      ]
+    },
+    {
+      "id": "ib-onuman-cant-have-known",
+      "type": "choice",
+      "prompt": "ইমেইলটি গ্রেসের কাছে পৌঁছায়ইনি, তবু তিনি ঠিক সময়ে এলেন। *Grace never got the email, so she ______ about the new time. She was just lucky!*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "অতীত নিয়ে প্রায় নিশ্চিত “না”।",
+        "“জানতেই পারেন না” = *can't* + *have* + V3।"
+      ],
+      "solution": "**can't have known**: অতীত নিয়ে নিশ্চিত না-বাচক আন্দাজ। *mustn't* আন্দাজে চলে না, আর *shouldn't have known* মানে “জানা উচিত হয়নি”।",
+      "options": [
+        { "id": "a", "label": "mustn't have known", "correct": false, "feedback": "প্রায়: আন্দাজে *must*-এর উল্টো *can't*।" },
+        { "id": "b", "label": "can't have known", "correct": true, "feedback": "চমৎকার! প্রমাণ থেকে পাকা “না”।" },
+        { "id": "c", "label": "shouldn't have known", "correct": false, "feedback": "এখনো না: এর মানে জানাটা উচিত হয়নি। এটি আন্দাজ নয়, বিচার।" },
+        { "id": "d", "label": "must have known", "correct": false, "feedback": "এখনো না: ইমেইল তো পৌঁছায়ইনি, তাই উল্টো সিদ্ধান্ত।" }
+      ]
+    },
+    {
+      "id": "ib-onuman-missed-bus",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*might* দিয়ে একই কথা লিখুন (তিনটি শব্দ): *Perhaps they've missed the bus.* → *They ______ ______ ______ the bus.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Perhaps* উঠে যাবে, তার কাজ করবে *might*।",
+        "*might* + *have* + V3।"
+      ],
+      "solution": "**might have missed**: *They might have missed the bus.* *perhaps* আর *might* একই কাজ করে, তাই একটি রাখলেই হয়।",
+      "answers": ["might have missed", "They might have missed the bus", "They might've missed the bus"],
+      "feedback": [
+        { "match": "might missed", "message": "প্রায়: মাঝে *have* লাগে।" },
+        { "match": "might have miss", "message": "প্রায়: *have*-এর পরে V3: *missed*।" },
+        { "match": "might had missed", "message": "প্রায়: modal-এর পরে *have*, *had* নয়।" },
+        { "match": "may have missed", "message": "প্রায়: অর্থ ঠিক, তবে এখানে *might* দিয়ে লিখুন।" },
+        { "match": "might be missed", "message": "এখনো না: এটি কর্মবাচ্য। ওরা নিজেরাই বাস পায়নি।" }
+      ]
+    },
+    {
+      "id": "ib-onuman-naki",
+      "type": "choice",
+      "prompt": "**“মৌসুমী নাকি লন্ডনে চলে গেছে।”** (আপনি শুধু শুনেছেন।) কোনটি ঠিক?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "নিজে দেখেননি, শোনা কথা।",
+        "শোনা কথার শব্দটি *app…* দিয়ে শুরু।"
+      ],
+      "solution": "**Apparently, Moushumi has moved to London.** “নাকি” মানে শোনা কথা, ইংরেজিতে *apparently*। *definitely* আর *obviously* নিজের নিশ্চয়তা জানায়।",
+      "options": [
+        { "id": "a", "label": "Obviously, Moushumi has moved to London.", "correct": false, "feedback": "এখনো না: *obviously* মানে সবাই দেখতেই পাচ্ছে।" },
+        { "id": "b", "label": "Surely Moushumi has moved to London?", "correct": false, "feedback": "এখনো না: *surely* দিয়ে অবাক হয়ে সমর্থন চাওয়া হয়।" },
+        { "id": "c", "label": "Moushumi has definitely moved to London.", "correct": false, "feedback": "এখনো না: *definitely* মানে একদম নিশ্চিত। আপনি শুধু শুনেছেন।" },
+        { "id": "d", "label": "Apparently, Moushumi has moved to London.", "correct": true, "feedback": "বাহ! “নাকি” ঠিক *apparently*।" }
+      ]
+    },
+    {
+      "id": "ib-onuman-dont-think",
+      "type": "text",
+      "lang": "en",
+      "prompt": "**“আমার মনে হয় না ও আজ আসবে।”** ইংরেজিতে যেভাবে বেশি শোনা যায়, সেভাবে দুটি শব্দ লিখুন: *I ______ ______ he'll come today.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "বাক্যের শেষে *he'll come*, হ্যাঁ-বাচক। তাহলে “না” কোথায় যাবে?",
+        "“না” যাবে *think*-এর সঙ্গে।"
+      ],
+      "solution": "**don't think**: *I don't think he'll come today.* ইংরেজিতে “না” সাধারণত *think*-এর সঙ্গে বসে, পরের অংশে নয়।",
+      "answers": ["don't think", "do not think", "I don't think he'll come today", "I do not think he'll come today", "I don't think he will come today", "I do not think he will come today", "don't believe", "do not believe"],
+      "feedback": [
+        { "match": "think not", "message": "প্রায়: না-বাচক present simple চাই: *don't*…" },
+        { "match": "not think", "message": "প্রায়: সহায়ক ক্রিয়া *do* বাদ পড়েছে।" },
+        { "match": "am not thinking", "message": "প্রায়: মত জানাতে *think* stative, তাই *-ing* নয়।" },
+        { "match": "didn't think", "message": "প্রায়: এটি অতীত। এখনকার মত চাই।" },
+        { "match": "think that", "message": "এখনো না: তাহলে মানে দাঁড়ায় সে আসবে। “না” কোথায়?" }
+      ]
+    },
+    {
+      "id": "ib-onuman-may-be",
+      "type": "choice",
+      "prompt": "**“রাকিব হয়তো অসুস্থ।”** কোন বাক্যটি ঠিক?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "প্রতিটি ইংরেজি বাক্যে একটি ক্রিয়া চাই।",
+        "*maybe* এক শব্দ, ক্রিয়া নয়; *may be* দুই শব্দ, ক্রিয়া।"
+      ],
+      "solution": "**Rakib may be ill.** *may* (modal) + *be* (ক্রিয়া)। *maybe* দিয়ে বললে আলাদা ক্রিয়া লাগে: *Maybe Rakib is ill.*",
+      "options": [
+        { "id": "a", "label": "Rakib maybe ill.", "correct": false, "feedback": "প্রায়: *maybe* এক শব্দ, ক্রিয়া নয়। এখানে ক্রিয়া নেই।" },
+        { "id": "b", "label": "Rakib may be ill.", "correct": true, "feedback": "ঠিক! *may* + *be*, দুই শব্দ।" },
+        { "id": "c", "label": "Rakib may ill.", "correct": false, "feedback": "প্রায়: *ill* বিশেষণ, আগে *be* লাগে।" },
+        { "id": "d", "label": "Maybe Rakib ill.", "correct": false, "feedback": "প্রায়: *Maybe* ঠিক জায়গায়, কিন্তু *is* বাদ পড়েছে।" }
+      ]
+    },
+    {
+      "id": "ib-onuman-baking",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*Her hands and clothes were covered in flour.* **“উনি নিশ্চয়ই কেক বানাচ্ছিলেন।”** *must* আর *bake* দিয়ে চারটি শব্দ: *She ______ ______ ______ ______.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "অতীতে চলতে থাকা কাজের আন্দাজ।",
+        "*must have been* + *-ing*।"
+      ],
+      "solution": "**must have been baking**: অতীতে চলতে থাকা কাজের আন্দাজ: modal + *have been* + *-ing*।",
+      "answers": ["must have been baking", "She must have been baking", "She must've been baking"],
+      "feedback": [
+        { "match": "must have baked", "message": "প্রায়: এটিও শুদ্ধ, তবে কাজটি চলছিল, আর শব্দ চারটি: *have been* + *-ing*।" },
+        { "match": "must be baking", "message": "প্রায়: এটি এখনকার কাজ। কথাটি অতীতের।" },
+        { "match": "must had been baking", "message": "প্রায়: modal-এর পরে *have*।" },
+        { "match": "must have been bake", "message": "প্রায়: *been*-এর পরে *-ing* রূপ।" },
+        { "match": "must have being baking", "message": "প্রায়: *have*-এর পরে V3: *been*।" }
+      ]
+    },
+    {
+      "id": "ib-onuman-bound-to",
+      "type": "choice",
+      "prompt": "সহকর্মী বললেন: *Don't rush. The meeting is bound to start late.* তিনি কী বোঝালেন?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "তিনি কতটা নিশ্চিত?",
+        "*bound to* মানে এমনই হবে, এড়ানোর উপায় নেই।"
+      ],
+      "solution": "**মিটিং দেরিতে শুরু হবেই।** *be bound to* খুব জোরালো অনুমান: হবেই, প্রায় নিশ্চিত।",
+      "options": [
+        { "id": "a", "label": "মিটিং দেরিতে শুরু করার নিয়ম।", "correct": false, "feedback": "এখনো না: এখানে নিয়মের কথা নয়, অনুমান।" },
+        { "id": "b", "label": "মিটিং দেরিতে শুরু হতেও পারে।", "correct": false, "feedback": "প্রায়: সেটি হতো *might start late*। *bound to* অনেক বেশি নিশ্চিত।" },
+        { "id": "c", "label": "মিটিং দেরিতে শুরু হওয়া উচিত।", "correct": false, "feedback": "এখনো না: উচিত বোঝাতে *should* বা *ought to*।" },
+        { "id": "d", "label": "মিটিং দেরিতে শুরু হবেই।", "correct": true, "feedback": "একদম ঠিক! “হবেই”-এর “ই”-টুকু *bound to*।" }
+      ]
+    },
+    {
+      "id": "ib-onuman-likely-rise",
+      "type": "text",
+      "lang": "en",
+      "prompt": "একই কথা অন্যভাবে লিখুন (দুটি শব্দ): *It's likely that prices will rise.* → *Prices are likely ______ ______.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*be likely*-র পরে ক্রিয়ার কোন রূপ?",
+        "*to* + মূল রূপ।"
+      ],
+      "solution": "**to rise**: *Prices are likely to rise.* *be likely*, *be unlikely*, *be bound*, তিনটির পরেই *to* + মূল রূপ।",
+      "answers": ["to rise", "Prices are likely to rise"],
+      "feedback": [
+        { "match": "will rise", "message": "প্রায়: *will* ছিল *that* অংশে। *are likely*-র পরে *to*।" },
+        { "match": "rising", "message": "প্রায়: *likely*-র পরে *-ing* নয়, *to* + মূল রূপ।" },
+        { "match": "to rising", "message": "প্রায়: *to*-র পরে মূল রূপ: *rise*।" },
+        { "match": "to raise", "message": "প্রায়: *raise* মানে কেউ বাড়ানো। দাম নিজে বাড়লে *rise*।" },
+        { "match": "that rise", "message": "এখনো না: *are likely*-র পরে *to*।" }
+      ]
+    }
+  ]
+}

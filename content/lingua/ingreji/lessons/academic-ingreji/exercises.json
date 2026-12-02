@@ -1,0 +1,255 @@
+{
+  "lesson": "academic-ingreji",
+  "exercises": [
+    {
+      "id": "ib-acad-thesis-konti",
+      "type": "choice",
+      "prompt": "প্রবন্ধের বিষয় সাইকেলের রাস্তা। কোনটি আসল **থিসিস**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "জিজ্ঞেস করুন: কেউ কি এর সঙ্গে দ্বিমত হতে পারেন?",
+        "থিসিসে থাকে একটি দাবি, আর সাধারণত একটি কারণ।"
+      ],
+      "solution": "**Separate cycle lanes would help small shops, because cyclists stop more often than drivers.** এতে দাবি আছে, কারণ আছে, আর দ্বিমতের জায়গা আছে। বাকিগুলো বিষয়, প্রশ্ন আর সর্বজনমান্য কথা।",
+      "options": [
+        { "id": "a", "label": "This essay is about cycle lanes in small towns.", "correct": false, "feedback": "প্রায়: এটি বিষয়ের ঘোষণা। লেখক কী মনে করেন, তা জানা গেল না।" },
+        { "id": "b", "label": "Have you ever ridden a bicycle to the market?", "correct": false, "feedback": "এখনো না: এটি পাঠককে প্রশ্ন; দাবি নয়।" },
+        { "id": "c", "label": "Separate cycle lanes would help small shops, because cyclists stop more often than drivers.", "correct": true, "feedback": "একদম ঠিক! দাবি, কারণ, আর তর্কের জায়গা, তিনটিই আছে।" },
+        { "id": "d", "label": "Cycling is a well-known way to travel.", "correct": false, "feedback": "এখনো না: এতে কেউ দ্বিমত হবেন না, তাই প্রমাণ করারও কিছু নেই।" }
+      ]
+    },
+    {
+      "id": "ib-acad-find-out-jora",
+      "type": "choice",
+      "prompt": "*The aim was to ______ why the wells ran dry.* অ্যাকাডেমিক লেখায় *find out*-এর সবচেয়ে মানানসই বদলি কোনটি?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "অর্থ চাই “কারণটি নির্ণয় করা”।",
+        "*obtain* মানে সংগ্রহ করা, *argue* মানে যুক্তি দেওয়া। বাকি দুটির মধ্যে কোনটি “নির্ণয়”?"
+      ],
+      "solution": "**determine**। *determine why…* মানে কারণ নির্ণয় করা। *obtain* = পাওয়া, *argue* = যুক্তি দেওয়া, *utilise* = ব্যবহার করা।",
+      "options": [
+        { "id": "a", "label": "determine", "correct": true, "feedback": "ঠিক! কারণ নির্ণয় করা *determine*।" },
+        { "id": "b", "label": "obtain", "correct": false, "feedback": "প্রায়: *obtain* হলো *get*-এর জুড়ি: *obtain data*।" },
+        { "id": "c", "label": "argue", "correct": false, "feedback": "এখনো না: *argue* মানে যুক্তি দিয়ে বলা, আর পরে চাই *that*।" },
+        { "id": "d", "label": "utilise", "correct": false, "feedback": "এখনো না: *utilise* মানে ব্যবহার করা।" }
+      ]
+    },
+    {
+      "id": "ib-acad-amar-mote",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“**আমার মতে**, সময়টা খুব কম।” ফাঁকায় তিনটি শব্দ (*In* দিয়ে শুরু): *______, the time is too short.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*according to* বসে অন্যের কথায়; নিজের মতের জন্য আলাদা জোড়।",
+        "*In my …*: শেষ শব্দটি *v* বা *o* দিয়ে শুরু হতে পারে।"
+      ],
+      "solution": "**In my view** (বা *In my opinion*)। *According to me* দক্ষিণ এশিয়ায় শোনা যায়, তবে অন্যত্র *according to* শুধু অন্যের কথার সঙ্গে বসে।",
+      "answers": ["In my view", "In my opinion", "In my view, the time is too short", "In my opinion, the time is too short"],
+      "feedback": [
+        { "match": "According to me", "message": "প্রায়: “আমার মতে”-র সোজা অনুবাদ, কিন্তু *according to* বসে অন্যের কথার সঙ্গে।" },
+        { "match": "In my thinking", "message": "প্রায়: গড়ন ঠিক, শেষ শব্দটি বদলান: “মত” অর্থের বিশেষ্য চাই।" },
+        { "match": "In my mind", "message": "প্রায়: *to my mind* হয়, *in my mind* মানে মনের ভেতরে।" },
+        { "match": "On my opinion", "message": "প্রায়: প্রিপোজিশনটি *In*।" },
+        { "match": "In my point of view", "message": "প্রায়: *from my point of view* হয়। এখানে তিন শব্দের রূপটি চাই।" }
+      ]
+    },
+    {
+      "id": "ib-acad-decide-bisheshyo",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*decide*-কে বিশেষ্য করে লিখুন (একটি শব্দ): *The ______ to close the bridge surprised the shopkeepers.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ক্রিয়া *decide*, বিশেষ্য শেষ হয় *-sion* দিয়ে।",
+        "*de* মিলিয়ে গিয়ে আসে *s*: deci…"
+      ],
+      "solution": "**decision**। *decide → decision*, যেমন *divide → division*, *conclude → conclusion*।",
+      "answers": ["decision", "The decision to close the bridge surprised the shopkeepers"],
+      "feedback": [
+        { "match": "deciding", "message": "প্রায়: *-ing* রূপও বিশেষ্যের কাজ করে, কিন্তু *The … to*-র সঙ্গে আলাদা বিশেষ্যটি চাই।" },
+        { "match": "decide", "message": "এখনো না: এটি ক্রিয়া। *The*-এর পরে বিশেষ্য লাগে।" },
+        { "match": "dicision", "message": "প্রায়: বানান *de-* দিয়ে শুরু।" },
+        { "match": "decission", "message": "প্রায়: একটিই *s* পরপর: *-sion*।" },
+        { "match": "decisions", "message": "প্রায়: একটি সেতু বন্ধের একটি সিদ্ধান্ত, তাই একবচন।" }
+      ]
+    },
+    {
+      "id": "ib-acad-mepe-dabi",
+      "type": "choice",
+      "prompt": "একটি স্কুলে ৪০ জনের সমীক্ষায় দেখা গেল, যারা সকালে নাস্তা / জলখাবার খায়, তাদের মনোযোগ বেশি। কোন বাক্যটি ঠিক মাপে?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "এক স্কুল, ৪০ জন: এ থেকে কত বড় দাবি করা যায়?",
+        "একটি-দুটি বেড়া চাই, না কম, না পাঁচটি।"
+      ],
+      "solution": "**The results suggest that breakfast may be linked to better concentration among these pupils.** *suggest* আর *may* দাবিকে মাপে রাখে, *linked to* কারণ দাবি করে না, *among these pupils* সীমা জানায়।",
+      "options": [
+        { "id": "a", "label": "Breakfast makes all children cleverer.", "correct": false, "feedback": "এখনো না: *all* আর *makes* দুটোই প্রমাণের বাইরে। মনোযোগ আর বুদ্ধিও এক নয়।" },
+        { "id": "b", "label": "The results suggest that breakfast may be linked to better concentration among these pupils.", "correct": true, "feedback": "চমৎকার! প্রমাণ যতটুকু, দাবি ততটুকু।" },
+        { "id": "c", "label": "It could perhaps be possible that breakfast might have some kind of effect on some pupils.", "correct": false, "feedback": "প্রায়: সাবধানী, কিন্তু এত বেড়া যে কিছুই বলা হলো না।" },
+        { "id": "d", "label": "This study proves that breakfast causes concentration.", "correct": false, "feedback": "এখনো না: ৪০ জনের সমীক্ষা *prove* করে না, আর একসঙ্গে ঘটা মানে *cause* নয়।" }
+      ]
+    },
+    {
+      "id": "ib-acad-research-ogononajoggo",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“এই নদী নিয়ে অনেক **গবেষণা** হয়েছে।” ফাঁকায় একটি শব্দ: *Much ______ has been done on this river.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Much* আর *has* দেখুন: শব্দটি গণনাযোগ্য, না অগণনাযোগ্য?",
+        "*r* দিয়ে শুরু, শেষে *-es* নেই।"
+      ],
+      "solution": "**research**। অগণনাযোগ্য, তাই *much research has*। গুনতে চাইলে *many studies have been done*।",
+      "answers": ["research", "Much research has been done on this river"],
+      "feedback": [
+        { "match": "researches", "message": "প্রায়: ইংরেজিতে শব্দটি অগণনাযোগ্য, *-es* লাগে না।" },
+        { "match": "researching", "message": "প্রায়: এখানে বিশেষ্য চাই, আর বিশেষ্যটি ক্রিয়ার মতোই দেখতে।" },
+        { "match": "studies", "message": "প্রায়: *studies* বহুবচন, সঙ্গে *many… have* লাগত।" },
+        { "match": "reserch", "message": "প্রায়: বানানে মাঝে *ea*।" },
+        { "match": "study", "message": "প্রায়: *much study has been done* বিরল। “গবেষণা”-র সবচেয়ে চেনা শব্দটি *r* দিয়ে শুরু।" }
+      ]
+    },
+    {
+      "id": "ib-acad-asol-paraphrase",
+      "type": "choice",
+      "prompt": "মূল (কাল্পনিক, Sen, 2020): *Regular adda gives older people a reason to leave the house.* কোনটি সৎ **paraphrase**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "দুটি জিনিস চাই: নতুন গড়ন, আর উৎসের নাম।",
+        "শুধু প্রতিশব্দ বসানোটি বাদ দিন, নাম ছাড়াটিও।"
+      ],
+      "solution": "**Sen (2020) suggests that meeting friends to talk encourages the elderly to go out.** গড়ন নতুন, মানে এক, উৎসও আছে।",
+      "options": [
+        { "id": "a", "label": "Frequent adda provides elderly people a cause to leave the home (Sen, 2020).", "correct": false, "feedback": "প্রায়: উৎস আছে, কিন্তু গড়ন হুবহু এক; শব্দ বদলানো হয়েছে মাত্র (patchwriting)।" },
+        { "id": "b", "label": "Meeting friends to talk encourages the elderly to go out.", "correct": false, "feedback": "প্রায়: গড়ন চমৎকার, কিন্তু উৎসের নাম নেই।" },
+        { "id": "c", "label": "Sen (2020) proves that older people never stay at home.", "correct": false, "feedback": "এখনো না: মূলে এত বড় কথা নেই। মানেই বদলে গেছে।" },
+        { "id": "d", "label": "Sen (2020) suggests that meeting friends to talk encourages the elderly to go out.", "correct": true, "feedback": "বাহ! নতুন গড়ন, একই মানে, উৎসও জানানো হলো।" }
+      ]
+    },
+    {
+      "id": "ib-acad-it-is-argued",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“প্রায়ই **যুক্তি দেওয়া হয়** যে বড় শহরে সময় কম।” ফাঁকায় একটি শব্দ, *argue* থেকে: *It is often ______ that time is short in big cities.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*is* + V3: কর্মবাচ্য।",
+        "*argue* নিয়মিত ক্রিয়া, শেষে আগে থেকেই *e* আছে।"
+      ],
+      "solution": "**argued**: *It is often argued that…* কে যুক্তি দেন, তা না বলেও কথাটি তোলা যায়।",
+      "answers": ["argued", "It is often argued that time is short in big cities", "It's often argued that time is short in big cities"],
+      "feedback": [
+        { "match": "argue", "message": "প্রায়: *is*-এর পরে V3 চাই, কারণ এটি কর্মবাচ্য।" },
+        { "match": "arguing", "message": "এখনো না: *It is arguing* মানে “এটি যুক্তি দিচ্ছে”।" },
+        { "match": "argues", "message": "এখনো না: *is* আগেই আছে; এখন V3 চাই।" },
+        { "match": "arguded", "message": "প্রায়: *argue*-র শেষে শুধু *d* বসে।" },
+        { "match": "argument", "message": "এখনো না: এটি বিশেষ্য; এখানে ক্রিয়ার V3 চাই।" }
+      ]
+    },
+    {
+      "id": "ib-acad-jhonk-analysis",
+      "type": "choice",
+      "prompt": "*analysis* (বিশ্লেষণ) শব্দে ঝোঁক কোথায়?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ক্রিয়া *analyse*-এ ঝোঁক প্রথমে। বিশেষ্যে তা সরে।",
+        "প্রথম *a* এখানে schwa, তাই জোর তার পরেরটিতে।"
+      ],
+      "solution": "**aNALysis** /əˈnæləsɪs/। *ANalyse* → *aNALysis* → *anaLYTical*: প্রতিবার ঝোঁক এক ধাপ এগোয়।",
+      "options": [
+        { "id": "a", "label": "ANalysis", "correct": false, "feedback": "প্রায়: ক্রিয়া *ANalyse*-এ এমন। বিশেষ্যে ঝোঁক সরে যায়।" },
+        { "id": "b", "label": "aNALysis", "correct": true, "feedback": "ঠিক! দ্বিতীয় সিলেবলে।" },
+        { "id": "c", "label": "anaLYsis", "correct": false, "feedback": "প্রায়: তৃতীয় সিলেবলে ঝোঁক পড়ে *anaLYTical*-এ।" },
+        { "id": "d", "label": "analySIS", "correct": false, "feedback": "এখনো না: শেষ সিলেবলটি হালকা।" }
+      ]
+    },
+    {
+      "id": "ib-acad-rapid-rise",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*rose rapidly*-কে বিশেষণ + বিশেষ্য করুন (দুটি শব্দ): *Prices rose rapidly.* → *The ______ in prices worried families.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "ক্রিয়াবিশেষণ *rapidly* হয়ে যাবে বিশেষণ।",
+        "ক্রিয়া *rise*-এর বিশেষ্যও দেখতে একই।"
+      ],
+      "solution": "**rapid rise**: *The rapid rise in prices…* ক্রিয়া বিশেষ্য হলে ক্রিয়াবিশেষণ বিশেষণ হয়ে যায়।",
+      "answers": ["rapid rise", "The rapid rise in prices worried families"],
+      "feedback": [
+        { "match": "rapidly rise", "message": "প্রায়: বিশেষ্যের আগে বিশেষণ চাই: *-ly* ছাড়া।" },
+        { "match": "rapid rose", "message": "প্রায়: *rose* ক্রিয়ার অতীত রূপ (আর একটি ফুল!)। বিশেষ্যটি আলাদা।" },
+        { "match": "rapid rising", "message": "প্রায়: বোঝা যায়, কিন্তু চেনা বিশেষ্যটি *rise*।" },
+        { "match": "rapid raise", "message": "প্রায়: *raise* মানে তোলা (আমেরিকায় বেতন বাড়া)। নিজে বাড়ার বিশেষ্য *rise*।" }
+      ]
+    },
+    {
+      "id": "ib-acad-claim-durottwo",
+      "type": "choice",
+      "prompt": "কোন বাক্যে লেখক Das-এর কথা থেকে একটু **দূরত্ব** রাখছেন?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "ক্রিয়াটি দেখুন: কোনটি “প্রমাণসহ দেখান”, কোনটি “দাবি করেন”?",
+        "*c* দিয়ে শুরু ক্রিয়াটি বলে, কথাটি Das-এর, আমার নয়।"
+      ],
+      "solution": "***Das (2017) claims that…*** *claim* জানায়, কথাটি Das-এর দাবি; লেখক এখনো মানেননি। *demonstrates* আর *establishes* মানে লেখক মেনে নিয়েছেন, *notes* নিরপেক্ষ।",
+      "options": [
+        { "id": "a", "label": "Das (2017) claims that the market is older than the town.", "correct": true, "feedback": "একদম ঠিক! *claims* একটু দূরত্ব রাখে।" },
+        { "id": "b", "label": "Das (2017) demonstrates that the market is older than the town.", "correct": false, "feedback": "এখনো না: *demonstrates* মানে লেখক প্রমাণটি মেনে নিয়েছেন।" },
+        { "id": "c", "label": "Das (2017) notes that the market is older than the town.", "correct": false, "feedback": "প্রায়: *notes* নিরপেক্ষ, বরং কথাটি সত্যি ধরে নেয়।" },
+        { "id": "d", "label": "Das (2017) establishes that the market is older than the town.", "correct": false, "feedback": "এখনো না: *establishes* খুব জোরালো সমর্থন।" }
+      ]
+    },
+    {
+      "id": "ib-acad-puro-rup",
+      "type": "text",
+      "lang": "en",
+      "prompt": "অ্যাকাডেমিক করে লিখুন, ছোট রূপ খুলে (ফাঁকায় দুটি শব্দ): *The map doesn't show the canal.* → *The map ______ show the canal.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "অ্যাকাডেমিক লেখায় *don't*, *isn't*-এর মতো ছোট রূপ এড়ানো হয়।",
+        "*doesn't* কোন দুটি শব্দ মিলে তৈরি?"
+      ],
+      "solution": "**does not**: *The map does not show the canal.* প্রবন্ধে *it's → it is*, *can't → cannot* (এক শব্দে)।",
+      "answers": ["does not", "The map does not show the canal"],
+      "feedback": [
+        { "match": "doesn't", "message": "প্রায়: মানে ঠিক, কিন্তু এখানে ছোট রূপটি খুলে লিখতে হবে।" },
+        { "match": "do not", "message": "প্রায়: কর্তা *The map*, একবচন, তাই *does*।" },
+        { "match": "did not", "message": "প্রায়: মূল বাক্যটি present simple।" },
+        { "match": "does no", "message": "প্রায়: দ্বিতীয় শব্দটি *not*।" }
+      ]
+    },
+    {
+      "id": "ib-acad-barabari-bisheshyo",
+      "type": "choice",
+      "prompt": "*An examination of the causes of the delay was carried out by the team.* সবচেয়ে পরিষ্কার সংশোধন কোনটি?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "জিজ্ঞেস করুন: কে, কী করল?",
+        "লুকোনো ক্রিয়াটি ফিরিয়ে আনুন: *examination* ← ?"
+      ],
+      "solution": "**The team examined the causes of the delay.** *examination*-এর ভেতরে লুকোনো ক্রিয়াটি ফিরে এল, আর কে করল তা সামনে এল। শব্দ কমল, মানে বাড়ল।",
+      "options": [
+        { "id": "a", "label": "The carrying out of an examination of the causes was done.", "correct": false, "feedback": "এখনো না: আরও একটি বিশেষ্য যোগ হলো, আর কে করল তা-ও হারাল।" },
+        { "id": "b", "label": "The team's examination was about the causation of the delay.", "correct": false, "feedback": "প্রায়: বিশেষ্য কমেনি, কাজের ক্রিয়াও ফেরেনি।" },
+        { "id": "c", "label": "The team looked into stuff about the delay.", "correct": false, "feedback": "প্রায়: ক্রিয়া ফিরেছে, কিন্তু *stuff* অ্যাকাডেমিক লেখায় আলগা।" },
+        { "id": "d", "label": "The team examined the causes of the delay.", "correct": true, "feedback": "ঠিক! কর্তা, ক্রিয়া, কর্ম, পরিষ্কার।" }
+      ]
+    }
+  ]
+}

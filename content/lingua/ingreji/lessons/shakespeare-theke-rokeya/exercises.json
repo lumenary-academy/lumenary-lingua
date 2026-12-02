@@ -1,0 +1,507 @@
+{
+  "lesson": "shakespeare-theke-rokeya",
+  "exercises": [
+    {
+      "id": "ib-sahityo-thou-hast",
+      "type": "text",
+      "lang": "en",
+      "prompt": "আজকের ইংরেজিতে একটি শব্দ: *Thou hast a kind heart.* → *You ______ a kind heart.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*hast* শুধু *thou*-র সঙ্গে বসে। *you*-র সঙ্গে কোন রূপ?",
+        "*has* নয়; *I, you, we, they*-র সঙ্গে যেটি।"
+      ],
+      "solution": "**have**: *You have a kind heart.* *thou hast* → *you have*, *he hath* → *he has*।",
+      "answers": [
+        "have",
+        "You have a kind heart",
+        "have got",
+        "You have got a kind heart",
+        "You've got a kind heart"
+      ],
+      "feedback": [
+        {
+          "match": "has",
+          "message": "প্রায়: *has* বসে *he/she/it*-এর সঙ্গে (পুরোনো *hath*)।"
+        },
+        {
+          "match": "hast",
+          "message": "এখনো না: *hast*-ই তো পুরোনো রূপ; *you*-র সঙ্গে আজকের রূপটি লিখুন।"
+        },
+        {
+          "match": "had",
+          "message": "প্রায়: *hast* বর্তমান কাল, তাই *had* নয়।"
+        },
+        {
+          "match": "are",
+          "message": "এখনো না: *are*-এর পুরোনো রূপ *art*। এখানে “আছে” অর্থে *have*।"
+        }
+      ]
+    },
+    {
+      "id": "ib-sahityo-wherefore-weep",
+      "type": "choice",
+      "prompt": "*Wherefore weepest thou, little one?* এর অর্থ কী?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*wherefore*-এর উত্তর কি জায়গার নাম, না কারণ?",
+        "*therefore* মানে “সেই কারণে”। তাহলে *wherefore*?"
+      ],
+      "solution": "**Why are you crying?** *wherefore* = why, *weepest thou* = *do you weep / are you weeping*।",
+      "options": [
+        {
+          "id": "a",
+          "label": "Where are you crying?",
+          "correct": false,
+          "feedback": "এখনো না: *where* দেখতে মিলে যায়, কিন্তু *wherefore* মানে “কেন”।"
+        },
+        {
+          "id": "b",
+          "label": "Why are you crying?",
+          "correct": true,
+          "feedback": "একদম ঠিক! *wherefore* = why।"
+        },
+        {
+          "id": "c",
+          "label": "For whom are you crying?",
+          "correct": false,
+          "feedback": "প্রায়: *for* ধরে ভেবেছেন; কিন্তু পুরো শব্দটির অর্থ “কেন”।"
+        },
+        {
+          "id": "d",
+          "label": "Why do they cry?",
+          "correct": false,
+          "feedback": "প্রায়: “কেন” ঠিক, কিন্তু *thou* মানে তুমি, *they* নয়।"
+        }
+      ]
+    },
+    {
+      "id": "ib-sahityo-give-thee",
+      "type": "choice",
+      "prompt": "ঠিক রূপটি বাছুন: *I give ______ this lamp, for the road is dark.* (আমি **তোমাকে** এই প্রদীপ দিচ্ছি…)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“তোমাকে” বাক্যে কর্তা, না কর্ম?",
+        "*I/me*-র মতো জোড়া: কর্তা *thou*, কর্ম কোনটি?"
+      ],
+      "solution": "**thee**: কর্মের রূপ, যেমন *me, him*। *thou* কর্তা, *thy* ও *thine* মালিকানা।",
+      "options": [
+        {
+          "id": "a",
+          "label": "thee",
+          "correct": true,
+          "feedback": "ঠিক! “তোমাকে” কর্ম, তাই *thee*।"
+        },
+        {
+          "id": "b",
+          "label": "thou",
+          "correct": false,
+          "feedback": "এখনো না: *thou* কর্তা: *Thou givest…*"
+        },
+        {
+          "id": "c",
+          "label": "thy",
+          "correct": false,
+          "feedback": "এখনো না: *thy* মানে “তোমার”, আর পরে বিশেষ্য লাগে।"
+        },
+        {
+          "id": "d",
+          "label": "thine",
+          "correct": false,
+          "feedback": "এখনো না: *thine* মানে “তোমার” বা “তোমারটি”।"
+        }
+      ]
+    },
+    {
+      "id": "ib-sahityo-knoweth-not",
+      "type": "text",
+      "lang": "en",
+      "prompt": "আজকের ইংরেজিতে পুরো বাক্যটি লিখুন: *She knoweth not the way.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*-eth* আজকের কোন লেজ?",
+        "আজ “না”-র জন্য *do/does* লাগে, আর তখন মূল ক্রিয়ায় লেজ থাকে না।"
+      ],
+      "solution": "**She doesn't know the way.** *knoweth not* → *does not know*। *does* এলে *-s* আর মূল ক্রিয়ায় থাকে না।",
+      "answers": [
+        "She doesn't know the way",
+        "She does not know the way"
+      ],
+      "feedback": [
+        {
+          "match": "She knows not the way",
+          "message": "প্রায়: *-eth* → *-s* ঠিক। তবে আজ “না”-র জন্য *does not* লাগে।"
+        },
+        {
+          "match": "She doesn't knows the way",
+          "message": "প্রায়: *does* এসে গেছে, তাই *know*-তে আর *-s* নয়।"
+        },
+        {
+          "match": "She don't know the way",
+          "message": "প্রায়: *she*-র সঙ্গে *doesn't*।"
+        },
+        {
+          "match": "She didn't know the way",
+          "message": "প্রায়: *knoweth* বর্তমান কাল, তাই *doesn't*।"
+        },
+        {
+          "match": "She not know the way",
+          "message": "প্রায়: *not*-এর আগে সহায়ক ক্রিয়া চাই।"
+        }
+      ]
+    },
+    {
+      "id": "ib-sahityo-whence-comest",
+      "type": "text",
+      "lang": "en",
+      "prompt": "আজকের ইংরেজিতে লিখুন (*Where* দিয়ে শুরু, *from* দিয়ে শেষ, পাঁচ শব্দ): *Whence comest thou?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*whence* মানে “কোথা থেকে”; আজ *from* চলে যায় বাক্যের শেষে।",
+        "প্রশ্নে *do* লাগবে: *Where … you … from?*"
+      ],
+      "solution": "**Where do you come from?** *whence* একাই “কোথা থেকে”; আজ *where…from* দুই টুকরোয়। *Where are you coming from?*-ও ঠিক, যদি এই মুহূর্তের আসা বোঝায়।",
+      "answers": [
+        "Where do you come from",
+        "Where are you coming from"
+      ],
+      "feedback": [
+        {
+          "match": "Where you come from",
+          "message": "প্রায়: প্রশ্নে *do* লাগবে, *you*-র আগে।"
+        },
+        {
+          "match": "From where you come",
+          "message": "প্রায়: *from* শেষে নিন, আর *do* যোগ করুন।"
+        },
+        {
+          "match": "Where do you come",
+          "message": "প্রায়: *from* বাদ পড়েছে; তাতে “কোথা থেকে”-র “থেকে” হারায়।"
+        },
+        {
+          "match": "Where are you going",
+          "message": "এখনো না: সেটি *Whither goest thou?* *whence* মানে কোথা **থেকে**।"
+        },
+        {
+          "match": "Where does you come from",
+          "message": "প্রায়: *you*-র সঙ্গে *do*।"
+        }
+      ]
+    },
+    {
+      "id": "ib-sahityo-want-bread",
+      "type": "choice",
+      "prompt": "পুরোনো ধাঁচের বাক্য: *The widow wanted bread and fire, yet she complained of neither.* এখানে *wanted* মানে কী?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“তবু তিনি অভিযোগ করেননি”: কিসের অভিযোগ?",
+        "Psalm 23-এর লাইনের *want* মনে করুন।"
+      ],
+      "solution": "**lacked**: রুটি ও আগুনের অভাব ছিল, তবু অভিযোগ করেননি। পুরোনো ইংরেজিতে *want* প্রায়ই “অভাব হওয়া”। আজও *for want of* (কিছুর অভাবে) কথায় অর্থটি বেঁচে আছে।",
+      "options": [
+        {
+          "id": "a",
+          "label": "stole",
+          "correct": false,
+          "feedback": "এখনো না: চুরির কোনো কথা নেই।"
+        },
+        {
+          "id": "b",
+          "label": "asked for",
+          "correct": false,
+          "feedback": "এখনো না: চাইলে তো অভিযোগই হতো; *yet* বলছে, তিনি মুখ ফুটে কিছু বলেননি।"
+        },
+        {
+          "id": "c",
+          "label": "lacked",
+          "correct": true,
+          "feedback": "চমৎকার! পুরোনো *want* = অভাব।"
+        },
+        {
+          "id": "d",
+          "label": "enjoyed",
+          "correct": false,
+          "feedback": "এখনো না: আনন্দ থাকলে *yet* (তবু) কথাটির মানে থাকত না।"
+        }
+      ]
+    },
+    {
+      "id": "ib-sahityo-seemed-emma",
+      "type": "choice",
+      "prompt": "অস্টেনের *Emma*-র প্রথম বাক্যে *seemed* না লিখে *united* লিখলে কী হারাত?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*seem* মানে “মনে হওয়া”। কার মনে হওয়া, আর তা কি সত্যি?",
+        "বাক্যের বাকি সব শব্দ প্রশংসা। সন্দেহটা কোথায় ঢুকল?"
+      ],
+      "solution": "**ব্যঙ্গের ইঙ্গিতটি হারাত।** *seemed* আগেই জানিয়ে দেয়: দেখতে সব ঠিক, ভেতরে কিছু গোলমাল আছে। পুরো উপন্যাস সেই ফাঁকটুকুর গল্প।",
+      "options": [
+        {
+          "id": "a",
+          "label": "বাক্যের কর্তা",
+          "correct": false,
+          "feedback": "এখনো না: কর্তা *Emma Woodhouse* রয়েই যেত।"
+        },
+        {
+          "id": "b",
+          "label": "অতীত কাল",
+          "correct": false,
+          "feedback": "এখনো না: *united*-ও অতীত কাল।"
+        },
+        {
+          "id": "c",
+          "label": "এমার রূপের প্রশংসা",
+          "correct": false,
+          "feedback": "এখনো না: *handsome* তো থাকতই।"
+        },
+        {
+          "id": "d",
+          "label": "সূক্ষ্ম ব্যঙ্গ ও সন্দেহ",
+          "correct": true,
+          "feedback": "বাহ! ছোট্ট ক্রিয়াটিতেই গোটা উপন্যাসের ইঙ্গিত।"
+        }
+      ]
+    },
+    {
+      "id": "ib-sahityo-him-saw-not",
+      "type": "text",
+      "lang": "en",
+      "prompt": "আজকের ইংরেজিতে, সোজা ক্রমে লিখুন (*I* দিয়ে শুরু): *Him saw I not.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ক্রিয়া *saw*; কে দেখল? কাকে?",
+        "অতীতের “না”-তে *didn't* + মূল রূপ।"
+      ],
+      "solution": "**I didn't see him.** *him* জোরের জন্য আগে এসেছে। সোজা ক্রমে কর্তা *I*, তারপর *didn't see*, শেষে *him*।",
+      "answers": [
+        "I didn't see him",
+        "I did not see him"
+      ],
+      "feedback": [
+        {
+          "match": "I saw him not",
+          "message": "প্রায়: ক্রম সোজা হলো, তবে *do* ছাড়া “না” পুরোনোই রয়ে গেল।"
+        },
+        {
+          "match": "He didn't see me",
+          "message": "এখনো না: *him* কর্ম, *I* কর্তা; দেখেছি **আমি**।"
+        },
+        {
+          "match": "I didn't saw him",
+          "message": "প্রায়: *didn't*-এর পরে মূল রূপ: *see*।"
+        },
+        {
+          "match": "I don't see him",
+          "message": "প্রায়: *saw* অতীত, তাই *didn't*।"
+        },
+        {
+          "match": "I haven't seen him",
+          "message": "প্রায়: সুন্দর বাক্য, তবে *saw* past simple; সেই কালই রাখুন।"
+        }
+      ]
+    },
+    {
+      "id": "ib-sahityo-canst-sing",
+      "type": "text",
+      "lang": "en",
+      "prompt": "পুরোনো ধাঁচে লিখুন, *can*-এর ঠিক রূপ (একটি শব্দ): *Thou ______ sing more sweetly than the doyel.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*thou*-র সঙ্গে ক্রিয়ার শেষে সাধারণত *-st* বা *-t* বসে।",
+        "*can* + *st*।"
+      ],
+      "solution": "**canst**: *Thou canst sing…* তেমনি *thou wilt, thou shalt, thou dost, thou hast, thou art*।",
+      "answers": [
+        "canst",
+        "Thou canst sing more sweetly than the doyel"
+      ],
+      "feedback": [
+        {
+          "match": "can",
+          "message": "প্রায়: আজকের রূপ। *thou*-র সঙ্গে শেষে *-st* লাগত।"
+        },
+        {
+          "match": "caneth",
+          "message": "প্রায়: *-eth* বসে *he/she/it*-এর সঙ্গে; তাও *can*-এ বসে না।"
+        },
+        {
+          "match": "canest",
+          "message": "প্রায়: খুব কাছে! মাঝের *e* ছাড়া লিখুন।"
+        },
+        {
+          "match": "couldst",
+          "message": "প্রায়: এটি *could*-এর রূপ। চাই *can*-এর।"
+        },
+        {
+          "match": "cant",
+          "message": "এখনো না: এতে “না” মনে হয়। শেষে *-st*।"
+        }
+      ]
+    },
+    {
+      "id": "ib-sahityo-python-upoma",
+      "type": "choice",
+      "prompt": "তরু দত্তের লাইনে লতা গাছকে জড়িয়ে আছে *Like a huge Python*। এই অলংকারের নাম কী?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "তুলনাটি কি খোলাখুলি (*like, as*), না চুপিচুপি?",
+        "বাংলায় যাকে উপমা বলি।"
+      ],
+      "solution": "**simile** (উপমা): *like* বা *as* দিয়ে খোলা তুলনা। *like* বাদ দিয়ে “লতাটি একটি অজগর” বললে হতো *metaphor* (রূপক)।",
+      "options": [
+        {
+          "id": "a",
+          "label": "metaphor",
+          "correct": false,
+          "feedback": "প্রায়: রূপকে *like* থাকে না; সোজা বলা হয়, এটাই ওটা।"
+        },
+        {
+          "id": "b",
+          "label": "simile",
+          "correct": true,
+          "feedback": "ঠিক! *like* দিয়ে খোলা তুলনা: উপমা।"
+        },
+        {
+          "id": "c",
+          "label": "pun",
+          "correct": false,
+          "feedback": "এখনো না: *pun* হলো এক শব্দের দুই অর্থের খেলা।"
+        },
+        {
+          "id": "d",
+          "label": "understatement",
+          "correct": false,
+          "feedback": "এখনো না: *understatement* কমিয়ে বলা। অজগর তো বাড়িয়ে বলা ছবি!"
+        }
+      ]
+    },
+    {
+      "id": "ib-sahityo-khati-purono",
+      "type": "choice",
+      "prompt": "কোন বাক্যটির ব্যাকরণ সত্যিই সতেরো শতকের নিয়মে ঠিক?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*-est* কার, আর *-eth* কার?",
+        "প্রতিটি বাক্যে কর্তা আর ক্রিয়ার লেজ মিলিয়ে দেখুন।"
+      ],
+      "solution": "**Thou sowest, and another reapeth.** *thou* → *-est*, *another* (he/she) → *-eth*। *I goeth*, *They hath*, *Thou hath*: কর্তার সঙ্গে লেজ মেলে না।",
+      "options": [
+        {
+          "id": "a",
+          "label": "I goeth to market at dawn.",
+          "correct": false,
+          "feedback": "এখনো না: *-eth* কখনো *I*-এর সঙ্গে বসত না: *I go*।"
+        },
+        {
+          "id": "b",
+          "label": "They hath many boats.",
+          "correct": false,
+          "feedback": "এখনো না: *hath* একবচন; *they*-র সঙ্গে *have*।"
+        },
+        {
+          "id": "c",
+          "label": "Thou sowest, and another reapeth.",
+          "correct": true,
+          "feedback": "চমৎকার! দুটি লেজই ঠিক কর্তার সঙ্গে।"
+        },
+        {
+          "id": "d",
+          "label": "Thou hath a fine garden.",
+          "correct": false,
+          "feedback": "প্রায়: *thou*-র সঙ্গে *hast*; *hath* হলো *he/she/it*-এর।"
+        }
+      ]
+    },
+    {
+      "id": "ib-sahityo-would-that",
+      "type": "text",
+      "lang": "en",
+      "prompt": "আজকের ইংরেজিতে একটি শব্দ: *Would that my brother were here!* → *I ______ my brother were here.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Would that…* একটি আক্ষেপ-মেশানো ইচ্ছে: “আহা, যদি…”।",
+        "“ইশ, যদি” বলার ক্রিয়াটি *w* দিয়ে শুরু, চার অক্ষর।"
+      ],
+      "solution": "**wish**: *I wish my brother were here.* *Would that* মানে *I wish that*। পরের *were* আজও থাকে (কথায় *was*-ও চলে)।",
+      "answers": [
+        "wish",
+        "I wish my brother were here",
+        "I wish that my brother were here"
+      ],
+      "feedback": [
+        {
+          "match": "hope",
+          "message": "প্রায়: *hope* সম্ভব ব্যাপারের জন্য (*I hope he is here*)। *were* অসম্ভব ইচ্ছে দেখায়।"
+        },
+        {
+          "match": "want",
+          "message": "প্রায়: *want*-এর পরে এই গড়ন বসে না (*want him to be*)।"
+        },
+        {
+          "match": "would",
+          "message": "এখনো না: *I would my brother were here* পুরোনোই শোনায়। আজকের ক্রিয়াটি লিখুন।"
+        },
+        {
+          "match": "wished",
+          "message": "প্রায়: ইচ্ছেটা এখনকার, তাই বর্তমান রূপ।"
+        },
+        {
+          "match": "think",
+          "message": "এখনো না: *think* মত জানায়; এখানে আক্ষেপের ইচ্ছে।"
+        }
+      ]
+    },
+    {
+      "id": "ib-sahityo-majhi-fear",
+      "type": "text",
+      "lang": "en",
+      "prompt": "মাঝির গল্প থেকে: *“Fearest thou not the dark water?”* আজকের ইংরেজিতে, শুরুর একটি শব্দ, ছোট রূপে: *______ you fear the dark water?*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“না”-যুক্ত প্রশ্ন, আর মূল ক্রিয়ার (*fear*) লেজ খুলে গেছে। লেজ গেল কার কাছে?",
+        "*you*-র সঙ্গে *do*, তার সঙ্গে *not*, ছোট করে।"
+      ],
+      "solution": "**Don't** you fear the dark water? পুরোনো ইংরেজিতে ক্রিয়া নিজেই *thou*-র আগে চলে যেত; আজ তার জায়গায় *do* যায়। কথায় আরও স্বাভাবিক *Aren't you afraid of the dark water?*",
+      "answers": [
+        "Don't",
+        "Don't you fear the dark water",
+        "Do you not fear the dark water"
+      ],
+      "feedback": [
+        {
+          "match": "Do",
+          "message": "প্রায়: *not* হারিয়ে গেছে। “ভয় পাও **না**?”"
+        },
+        {
+          "match": "Doesn't",
+          "message": "প্রায়: *you*-র সঙ্গে *do*, *does* নয়।"
+        },
+        {
+          "match": "Didn't",
+          "message": "প্রায়: *fearest* বর্তমান কাল।"
+        },
+        {
+          "match": "Aren't",
+          "message": "প্রায়: *fear* এখানে ক্রিয়া, তাই *do* লাগে। *Aren't you afraid of…* হতে পারত।"
+        },
+        {
+          "match": "Do not",
+          "message": "প্রায়: প্রশ্নের শুরুতে পুরো রূপ আজ আর বসে না; ছোট রূপ লিখুন।"
+        }
+      ]
+    }
+  ]
+}
