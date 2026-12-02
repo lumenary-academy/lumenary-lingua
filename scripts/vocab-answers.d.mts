@@ -10,6 +10,6 @@ export interface VocabEntry {
 export function answerKey(s: string): string;
 export function looseForms(text: string): string[];
 export function bracketed(word: string, reading: string | undefined): string | null;
-export function acceptedForms(word: VocabEntry, learn: string, level: string): string[];
+export function acceptedForms(word: VocabEntry, learn: string, level: string, locale?: string): string[];
 export function meaningKey(meaning: string): string;
 export function acceptedByMeaning(words: readonly (VocabEntry & { level: string })[], learn: string): Map<string, string[]>;

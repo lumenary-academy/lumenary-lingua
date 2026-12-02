@@ -1,0 +1,261 @@
+{
+  "lesson": "l-art-de-l-eloquence",
+  "exercises": [
+    {
+      "id": "af-eloquence-branche",
+      "type": "choice",
+      "prompt": "Pourquoi mettre le complément en tête de phrase dans telle situation ? Quelle branche étudie cette question ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "C’est la branche la plus proche de la grammaire.",
+        "Elle porte le nom des « sens »."
+      ],
+      "options": [
+        { "id": "a", "label": "علم المعاني", "correct": true, "feedback": "Oui : la science des sens, qui relie la forme de la phrase à la situation." },
+        { "id": "b", "label": "علم البيان", "correct": false, "feedback": "Pas encore : celle-ci étudie les images et les sens figurés." },
+        { "id": "c", "label": "علم البديع", "correct": false, "feedback": "Pas encore : celle-ci étudie les sons et les contrastes." }
+      ],
+      "solution": "**علم المعاني.** Elle étudie l’ordre des mots, l’insistance, la brièveté, la question. علم البيان étudie les images, علم البديع l’ornement."
+    },
+    {
+      "id": "af-eloquence-fenetre",
+      "type": "choice",
+      "prompt": "الكتاب نافذة (« Le livre est une fenêtre »). Comment la rhétorique arabe appelle-t-elle cette figure ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Les deux termes, le livre et la fenêtre, sont présents.",
+        "Il manque seulement l’outil et le point commun."
+      ],
+      "options": [
+        { "id": "a", "label": "استعارة تصريحية", "correct": false, "feedback": "Pas encore : dans cette figure, l’image est seule ; le livre ne serait pas nommé." },
+        { "id": "b", "label": "كناية", "correct": false, "feedback": "Pas encore : rien n’est dit ici à la place d’autre chose." },
+        { "id": "c", "label": "تشبيه بليغ", "correct": true, "feedback": "Oui : une comparaison éloquente. Le français parlerait de métaphore." },
+        { "id": "d", "label": "مجاز مرسل", "correct": false, "feedback": "Pas encore : c’est la métonymie, qui repose sur un lien et non sur une ressemblance." }
+      ],
+      "solution": "**تشبيه بليغ.** Tant que les deux termes sont là, l’arabe y voit une comparaison, même sans « comme »."
+    },
+    {
+      "id": "af-eloquence-vent",
+      "type": "choice",
+      "prompt": "همست الريح في أذن الشجر. (« Le vent chuchota à l’oreille des arbres. ») Quelle est la figure ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le vent reste nommé, avec un geste humain.",
+        "Le français dirait « personnification »."
+      ],
+      "options": [
+        { "id": "a", "label": "تشبيه بليغ", "correct": false, "feedback": "Pas encore : on ne dit pas « le vent est une personne »." },
+        { "id": "b", "label": "استعارة مكنيّة", "correct": true, "feedback": "Oui : la personne n’est pas nommée, mais le vent a pris sa voix." },
+        { "id": "c", "label": "جناس ناقص", "correct": false, "feedback": "Pas encore : les sons des mots ne se répondent pas ici." }
+      ],
+      "solution": "**استعارة مكنيّة.** La chose reste, l’image est tue, et il n’en paraît qu’un trait : chuchoter, une oreille."
+    },
+    {
+      "id": "af-eloquence-tibaq",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Donnez le terme arabe pour l’antithèse simple, celle qui oppose deux mots : يعلو الصوت ويخفت.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "La racine est ط ب ق.",
+        "Le schème est فِعال."
+      ],
+      "answers": [
+        "طِبَاق",
+        "طباق",
+        "الطِّبَاق",
+        "الطباق"
+      ],
+      "feedback": [
+        { "match": "مقابلة", "message": "Presque : مقابلة oppose deux groupes, terme à terme. Pour deux mots seuls : طباق." },
+        { "match": "المقابلة", "message": "Presque : مقابلة oppose deux groupes, terme à terme. Pour deux mots seuls : طباق." },
+        { "match": "جناس", "message": "Presque : جناس est le jeu de sons. L’antithèse est طباق." }
+      ],
+      "solution": "**طباق.** Deux contraires : يعلو et يخفت. À partir de deux paires, on parle de مقابلة."
+    },
+    {
+      "id": "af-eloquence-saj",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Donnez le terme arabe pour la prose rimée.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "C’est la prose des *maqāmāt*.",
+        "La racine est س ج ع."
+      ],
+      "answers": [
+        "سَجْع",
+        "سجع",
+        "السَّجْع",
+        "السجع"
+      ],
+      "feedback": [
+        { "match": "قافية", "message": "Presque : قافية est la rime du poème. La prose rimée est سجع." },
+        { "match": "نثر", "message": "Presque : نثر est la prose en général. Rimée, elle devient سجع." }
+      ],
+      "solution": "**سجع.** Des groupes de même longueur finissent par le même son. Elle se dose : trop, elle fatigue."
+    },
+    {
+      "id": "af-eloquence-verres",
+      "type": "choice",
+      "prompt": "شربتُ كأسين. (« J’ai bu deux verres. ») On a bu le contenu, pas le verre. Quelle figure est-ce ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Il y a un lien entre le verre et le thé, mais pas de ressemblance.",
+        "Le français dit « métonymie »."
+      ],
+      "options": [
+        { "id": "a", "label": "كناية", "correct": false, "feedback": "Pas encore : dans l’allusion, le sens littéral reste possible ; on ne boit pas un verre." },
+        { "id": "b", "label": "استعارة", "correct": false, "feedback": "Pas encore : l’emprunt repose sur une ressemblance." },
+        { "id": "c", "label": "تشبيه", "correct": false, "feedback": "Pas encore : rien n’est comparé." },
+        { "id": "d", "label": "مجاز مرسل", "correct": true, "feedback": "Oui : un mot en remplace un autre par un lien, ici le contenant pour le contenu." }
+      ],
+      "solution": "**مجاز مرسل**, la métonymie : le contenant pour le contenu, comme l’auteur pour l’œuvre dans قرأتُ الجاحظ."
+    },
+    {
+      "id": "af-eloquence-manches",
+      "type": "choice",
+      "prompt": "شمّر عن ساعديه veut dire « il s’est mis au travail ». Mot à mot : « il a retroussé ses manches ». Quelle figure est-ce ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Il a peut-être vraiment retroussé ses manches.",
+        "On dit un fait pour en faire comprendre un autre."
+      ],
+      "options": [
+        { "id": "a", "label": "جناس", "correct": false, "feedback": "Pas encore : c’est le jeu de sons." },
+        { "id": "b", "label": "كناية", "correct": true, "feedback": "Oui : le sens littéral reste possible, et il en fait comprendre un autre." },
+        { "id": "c", "label": "استعارة مكنيّة", "correct": false, "feedback": "Pas encore : personne n’est changé en autre chose ici." }
+      ],
+      "solution": "**كناية**, l’allusion. Le français a la même image. Autre exemple : كثير الرماد, pour un homme généreux."
+    },
+    {
+      "id": "af-eloquence-baligh",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Changez cette comparaison en تشبيه بليغ : الكتاب كالنافذة. (« Le livre est comme une fenêtre. »)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Retirez l’outil de comparaison.",
+        "L’attribut d’une phrase nominale est indéfini."
+      ],
+      "answers": [
+        "الْكِتَابُ نَافِذَةٌ",
+        "الكتاب نافذة"
+      ],
+      "feedback": [
+        { "match": "الكتاب النافذة", "message": "Presque : avec l’article, on lit « le livre-fenêtre ». L’attribut est indéfini : نافذة." },
+        { "match": "الكتاب مثل النافذة", "message": "Presque : مثل est encore un outil de comparaison. Il faut le retirer." },
+        { "match": "الكتاب كنافذة", "message": "Presque : كـ est l’outil de comparaison. Il faut le retirer." },
+        { "match": "الكتاب نافذه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**الكتابُ نافذةٌ.** Sans outil ni point commun, la comparaison ressemble à une simple affirmation : c’est sa force."
+    },
+    {
+      "id": "af-eloquence-muqabala",
+      "type": "choice",
+      "prompt": "Quelle phrase contient une مقابلة ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Il faut au moins deux paires de contraires, dans le même ordre.",
+        "Cherchez « peu / beaucoup » et « beaucoup / peu »."
+      ],
+      "options": [
+        { "id": "a", "label": "من جدّ وجد.", "correct": false, "feedback": "Pas encore : c’est un jeu de sons, جناس ناقص." },
+        { "id": "b", "label": "يعلو الصوت ويخفت.", "correct": false, "feedback": "Presque : une seule paire de contraires : c’est un طباق." },
+        { "id": "c", "label": "الكتاب كالنافذة.", "correct": false, "feedback": "Pas encore : c’est une comparaison." },
+        { "id": "d", "label": "يزرع الصابر قليلًا ويحصد كثيرًا، ويزرع العجول كثيرًا ويحصد قليلًا.", "correct": true, "feedback": "Oui : le patient et l’impatient, peu et beaucoup, beaucoup et peu." }
+      ],
+      "solution": "**La dernière** : « Le patient sème peu et récolte beaucoup ; l’impatient sème beaucoup et récolte peu. » Plusieurs paires se font face."
+    },
+    {
+      "id": "af-eloquence-restriction",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez avec ما … إلّا : « Seul Karim m’a rendu visite. » (rendre visite à : زار ; Karim : كريم)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Mot à mot : « ne m’a rendu visite que Karim ».",
+        "« M’a rendu visite » : زارني."
+      ],
+      "answers": [
+        "مَا زَارَنِي إِلَّا كَرِيمٌ",
+        "ما زارني إلا كريم"
+      ],
+      "feedback": [
+        { "match": "ما زارني إلا كريما", "message": "Presque : كريم est le sujet, donc au nominatif : إلّا كريمٌ." },
+        { "match": "لم يزرني إلا كريم", "message": "C’est juste, avec لم. On demande ici ما et l’accompli : ما زارني إلّا كريم." },
+        { "match": "كريم زارني", "message": "Presque : cela parle de Karim, mais n’exclut pas les autres. Ajoutez ما … إلّا." },
+        { "match": "ما زارنى إلا كريم", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**ما زارني إلّا كريمٌ.** Les mêmes mots que زارني كريم, dans une autre construction : lui, et personne d’autre."
+    },
+    {
+      "id": "af-eloquence-question",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "La visite est sûre ; on veut savoir si c’est Karim. Posez la question à un homme, avec أ et le verbe زار.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Le mot sur lequel on interroge suit tout de suite أ.",
+        "أ s’écrit collé au mot suivant."
+      ],
+      "answers": [
+        "أَكَرِيمٌ زَارَكَ",
+        "أكريم زارك"
+      ],
+      "feedback": [
+        { "match": "أزارك كريم", "message": "Presque : ici, on doute de la visite elle-même. Pour douter de la personne, placez كريم juste après أ." },
+        { "match": "هل كريم زارك", "message": "Presque : هل interroge sur toute la phrase. Pour viser la personne, il faut أ, collé à كريم." },
+        { "match": "أ كريم زارك", "message": "Presque : أ s’écrit collé au mot suivant : أكريم." }
+      ],
+      "solution": "**أكريمٌ زارك؟** « Est-ce Karim qui est venu te voir ? » أزارك كريم؟ demanderait seulement si la visite a eu lieu. C’est la leçon d’al-Jurjani : l’ordre parle."
+    },
+    {
+      "id": "af-eloquence-abu-tammam",
+      "type": "choice",
+      "prompt": "Dans le vers d’Abu Tammam, حَدِّهِ est le tranchant de l’épée et الْحَدُّ la limite. Quelle est la figure ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Les deux mots ont les mêmes lettres.",
+        "Les deux sens sont différents."
+      ],
+      "options": [
+        { "id": "a", "label": "طباق", "correct": false, "feedback": "Pas encore : le طباق oppose des contraires, ici الجدّ et اللعب." },
+        { "id": "b", "label": "كناية", "correct": false, "feedback": "Pas encore : ce n’est pas une allusion." },
+        { "id": "c", "label": "جناس تام", "correct": true, "feedback": "Oui : même forme, deux sens." },
+        { "id": "d", "label": "جناس ناقص", "correct": false, "feedback": "Presque : le jeu serait incomplet si une lettre ou une voyelle changeait." }
+      ],
+      "solution": "**جناس تام**, le jeu de sons complet. Dans le même vers, الجدّ et اللعب forment un طباق."
+    },
+    {
+      "id": "af-eloquence-jurjani",
+      "type": "choice",
+      "prompt": "Pour al-Jurjani, d’où vient la beauté d’une phrase ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Ni des mots seuls, ni des idées seules.",
+        "Son mot est نظم."
+      ],
+      "options": [
+        { "id": "a", "label": "de la construction, c’est-à-dire de la façon dont la grammaire lie les mots", "correct": true, "feedback": "Oui : c’est le نظم." },
+        { "id": "b", "label": "de la rareté des mots", "correct": false, "feedback": "Pas encore : les mêmes mots, autrement liés, disent autre chose." },
+        { "id": "c", "label": "de la noblesse des idées", "correct": false, "feedback": "Pas encore : une même idée peut être bien ou mal dite." },
+        { "id": "d", "label": "du nombre des figures", "correct": false, "feedback": "Pas encore : une phrase sans ornement peut être parfaite." }
+      ],
+      "solution": "**De la construction**, نظم. C’est pourquoi زارني كريم, كريم زارني et ما زارني إلّا كريم ne disent pas la même chose."
+    }
+  ]
+}

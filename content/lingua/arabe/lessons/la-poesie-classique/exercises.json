@@ -1,0 +1,265 @@
+{
+  "lesson": "la-poesie-classique",
+  "exercises": [
+    {
+      "id": "af-poesie-hemistiches",
+      "type": "choice",
+      "prompt": "Comment s’appellent, dans l’ordre, les deux hémistiches d’un vers arabe ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Leurs noms viennent du corps d’un animal.",
+        "La « poitrine » vient d’abord."
+      ],
+      "options": [
+        { "id": "a", "label": "قافية puis رويّ", "correct": false, "feedback": "Pas encore : ce sont la rime et la consonne de la rime." },
+        { "id": "b", "label": "عجز puis صدر", "correct": false, "feedback": "Pas encore : l’ordre est inversé. La « poitrine » vient en premier." },
+        { "id": "c", "label": "صدر puis عجز", "correct": true, "feedback": "Oui : la « poitrine » d’abord, l’« arrière-train » ensuite." },
+        { "id": "d", "label": "بيت puis ديوان", "correct": false, "feedback": "Pas encore : un بيت est un vers entier, un ديوان est un recueil." }
+      ],
+      "solution": "**صدر** puis **عجز**. Chaque moitié est un شطر ; le vers entier est un بيت."
+    },
+    {
+      "id": "af-poesie-rime",
+      "type": "choice",
+      "prompt": "Qu’est-ce que la rime unique de l’ode classique ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Pensez au رويّ.",
+        "Il ne change jamais dans tout le poème."
+      ],
+      "options": [
+        { "id": "a", "label": "Tous les vers finissent sur la même consonne de rime, du premier au dernier.", "correct": true, "feedback": "Oui : une seule rime pour tout le poème, si long soit-il." },
+        { "id": "b", "label": "Les vers riment deux par deux.", "correct": false, "feedback": "Pas encore : ce sont les rimes plates du français." },
+        { "id": "c", "label": "Les deux moitiés de chaque vers riment entre elles.", "correct": false, "feedback": "Pas encore : cela n’arrive d’habitude que dans le premier vers du poème." }
+      ],
+      "solution": "**Tous les vers finissent sur la même consonne**, le رويّ. Le poème en tire souvent son nom : une لامية rime en ل."
+    },
+    {
+      "id": "af-poesie-metre",
+      "type": "choice",
+      "prompt": "Quelle est la différence entre l’alexandrin et un mètre arabe comme الطويل ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’un compte, l’autre pèse.",
+        "Regardez le tableau de قِفَا نَبْكِ : on y lit « brève » et « longue »."
+      ],
+      "options": [
+        { "id": "a", "label": "L’alexandrin a une pause au milieu ; le vers arabe n’en a pas.", "correct": false, "feedback": "Pas encore : les deux ont une pause entre deux moitiés." },
+        { "id": "b", "label": "L’alexandrin compte douze syllabes ; le mètre arabe suit une suite fixe de longues et de brèves.", "correct": true, "feedback": "Oui : le vers arabe « pèse » ses syllabes." },
+        { "id": "c", "label": "L’alexandrin a une rime ; le vers arabe n’en a pas.", "correct": false, "feedback": "Pas encore : le vers classique arabe rime toujours." },
+        { "id": "d", "label": "Le mètre arabe repose sur l’accent tonique.", "correct": false, "feedback": "Pas encore : il repose sur la longueur des syllabes." }
+      ],
+      "solution": "**L’alexandrin compte, le mètre arabe pèse.** Une syllabe est brève (قِـ) ou longue (فَا, نَبْـ), et chaque mètre est une suite fixe des deux."
+    },
+    {
+      "id": "af-poesie-qifa",
+      "type": "choice",
+      "prompt": "Dans قِفَا نَبْكِ, quelle est la forme de قِفَا ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le verbe est وقف ; à un homme, l’ordre est قِفْ.",
+        "La terminaison ـَا s’adresse à deux personnes."
+      ],
+      "options": [
+        { "id": "a", "label": "Un accompli : « ils se sont arrêtés »", "correct": false, "feedback": "Pas encore : ce serait وَقَفُوا, avec le و de la racine." },
+        { "id": "b", "label": "Un nom : « une halte »", "correct": false, "feedback": "Pas encore : une halte se dit وُقُوف ou وَقْفَة." },
+        { "id": "c", "label": "Un impératif féminin : « arrête-toi »", "correct": false, "feedback": "Pas encore : à une femme, on dit قِفِي." },
+        { "id": "d", "label": "Un impératif duel : « arrêtez-vous tous deux »", "correct": true, "feedback": "Oui : قِفْ au singulier, قِفَا au duel." }
+      ],
+      "solution": "**Un impératif duel.** وقف perd son و à l’impératif : قِفْ, قِفِي, قِفَا, قِفُوا."
+    },
+    {
+      "id": "af-poesie-nabki",
+      "type": "choice",
+      "prompt": "Pourquoi le poète dit-il نَبْكِ et non نَبْكِي ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Le verbe suit un ordre et en donne le résultat.",
+        "Quel mode supprime la longue finale d’un verbe faible ?"
+      ],
+      "options": [
+        { "id": "a", "label": "C’est l’apocopé, qui suit l’ordre et en donne le résultat.", "correct": true, "feedback": "Oui : « arrêtez-vous, que nous pleurions »." },
+        { "id": "b", "label": "C’est le subjonctif après un أن caché.", "correct": false, "feedback": "Pas encore : le subjonctif garde le ي, نَبْكِيَ." },
+        { "id": "c", "label": "C’est une licence poétique pour le mètre.", "correct": false, "feedback": "Pas encore : c’est la grammaire ordinaire, en prose aussi." }
+      ],
+      "solution": "**L’apocopé.** Après un ordre, il donne le résultat attendu, comme « Viens, que je t’embrasse » en français. La longue finale de نَبْكِي tombe."
+    },
+    {
+      "id": "af-poesie-wa-layl",
+      "type": "choice",
+      "prompt": "Dans وَلَيْلٍ كَمَوْجِ الْبَحْرِ, que veut dire وَ ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Regardez la terminaison de لَيْلٍ.",
+        "Ce و suivi d’un génitif indéfini remplace رُبَّ."
+      ],
+      "options": [
+        { "id": "a", "label": "« et »", "correct": false, "feedback": "Pas encore : « et » ne mettrait pas le nom au génitif." },
+        { "id": "b", "label": "« que de…, combien de… »", "correct": true, "feedback": "Oui : c’est le واو رُبَّ, suivi du génitif indéfini." },
+        { "id": "c", "label": "« par », dans un serment", "correct": false, "feedback": "Presque : ce و met aussi au génitif, mais le poète ne jure pas, il évoque ses nuits." }
+      ],
+      "solution": "**« Que de nuits… »** Le واو رُبَّ met le nom indéfini au génitif : وَلَيْلٍ."
+    },
+    {
+      "id": "af-poesie-khansa-sujet",
+      "type": "choice",
+      "prompt": "Dans يُذَكِّرُنِي طُلُوعُ الشَّمْسِ صَخْرًا, quel est le sujet du verbe ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Cherchez le nominatif.",
+        "Un mot porte une damma, un autre un tanwin d’accusatif."
+      ],
+      "options": [
+        { "id": "a", "label": "صَخْرًا", "correct": false, "feedback": "Pas encore : son tanwin -an est la marque de l’accusatif." },
+        { "id": "b", "label": "نِي", "correct": false, "feedback": "Pas encore : c’est le complément « me »." },
+        { "id": "c", "label": "طُلُوعُ الشَّمْسِ", "correct": true, "feedback": "Oui : c’est le lever du soleil qui rappelle Sakhr à la poétesse." },
+        { "id": "d", "label": "الشَّمْسِ", "correct": false, "feedback": "Presque : ce mot est au génitif, second terme de l’annexion." }
+      ],
+      "solution": "**طُلُوعُ الشَّمْسِ**, « le lever du soleil ». La forme II ذكّر a deux compléments, ici ـني et صخرًا."
+    },
+    {
+      "id": "af-poesie-fa",
+      "type": "choice",
+      "prompt": "Dans إِذَا غَامَرْتَ … فَلَا تَقْنَعْ, pourquoi faut-il فَـ ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Que trouve-t-on après فـ : une affirmation ou un ordre ?",
+        "La réponse à une condition prend فـ quand elle est un ordre."
+      ],
+      "options": [
+        { "id": "a", "label": "Parce que la réponse à la condition est un ordre (négatif).", "correct": true, "feedback": "Oui : devant un ordre ou une défense, فـ est obligatoire." },
+        { "id": "b", "label": "Parce que إذا est toujours suivi de فـ.", "correct": false, "feedback": "Pas encore : si la réponse est un simple accompli, il n’y a pas de فـ." },
+        { "id": "c", "label": "Pour remplir le mètre seulement.", "correct": false, "feedback": "Pas encore : en prose aussi, il le faudrait." }
+      ],
+      "solution": "**La réponse est une défense**, لا تقنع : فـ la relie à la condition."
+    },
+    {
+      "id": "af-poesie-vers-pluriel",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "« Un vers » se dit بيت. Donnez son pluriel dans ce sens (« des vers », sans article).",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ce n’est pas le pluriel qui veut dire « maisons ».",
+        "Schème أَفْعَال."
+      ],
+      "answers": [
+        "أَبْيَات",
+        "أبيات",
+        "أَبْيَاتٌ"
+      ],
+      "feedback": [
+        { "match": "بُيُوت", "message": "Presque : بيوت, ce sont des maisons. Les vers sont des أبيات." },
+        { "match": "بيوت", "message": "Presque : بيوت, ce sont des maisons. Les vers sont des أبيات." },
+        { "match": "الْأَبْيَات", "message": "Presque : on demande le mot sans article, أبيات." },
+        { "match": "الأبيات", "message": "Presque : on demande le mot sans article, أبيات." }
+      ],
+      "solution": "**أبيات**. Le même singulier بيت donne بيوت (maisons) et أبيات (vers)."
+    },
+    {
+      "id": "af-poesie-poetes",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "« Un poète » se dit شاعر. Donnez son pluriel interne (« des poètes », sans article).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Comme وزراء (ministres).",
+        "Schème فُعَلَاء, racine ش ع ر."
+      ],
+      "answers": [
+        "شُعَرَاء",
+        "شعراء",
+        "شُعَرَاءُ"
+      ],
+      "feedback": [
+        { "match": "شَاعِرُون", "message": "Presque : شاعر a un pluriel interne, sur le schème فعلاء : شعراء." },
+        { "match": "شاعرون", "message": "Presque : شاعر a un pluriel interne, sur le schème فعلاء : شعراء." },
+        { "match": "أَشْعَار", "message": "Presque : أشعار, ce sont des poèmes. Les poètes sont des شعراء." },
+        { "match": "أشعار", "message": "Presque : أشعار, ce sont des poèmes. Les poètes sont des شعراء." }
+      ],
+      "solution": "**شعراء**, comme وزراء et علماء. Le mot est diptote : pas de tanwin."
+    },
+    {
+      "id": "af-poesie-arrete-toi",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Le poète dit قِفَا à deux compagnons. Dites « arrête-toi » à un seul homme (un mot, verbe وقف).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le و de la racine disparaît.",
+        "Il ne reste que deux lettres."
+      ],
+      "answers": [
+        "قِفْ",
+        "قف"
+      ],
+      "feedback": [
+        { "match": "اِقِفْ", "message": "Presque : pas d’alif ici, la première lettre porte déjà une voyelle : قِفْ." },
+        { "match": "اقف", "message": "Presque : pas d’alif ici, la première lettre porte déjà une voyelle : قِفْ." },
+        { "match": "قِفِي", "message": "Presque : c’est la forme pour une femme. À un homme : قِفْ." },
+        { "match": "قفي", "message": "Presque : c’est la forme pour une femme. À un homme : قِفْ." },
+        { "match": "أَوْقِفْ", "message": "Presque : c’est la forme IV, « arrête (quelque chose) ». Ici la forme I : قِفْ." },
+        { "match": "أوقف", "message": "Presque : c’est la forme IV, « arrête (quelque chose) ». Ici la forme I : قِفْ." }
+      ],
+      "solution": "**قِفْ**. Verbe assimilé : le و tombe à l’inaccompli (يقف) et à l’impératif."
+    },
+    {
+      "id": "af-poesie-ishba",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Le mot الْمَكَارِمُ finit un vers. Écrivez-le comme on le prononce, avec la dernière voyelle allongée.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "On appelle cela الإشباع.",
+        "La damma allongée s’écrit avec une lettre de plus."
+      ],
+      "answers": [
+        "الْمَكَارِمُو",
+        "المكارمو"
+      ],
+      "feedback": [
+        { "match": "الْمَكَارِمُ", "message": "Presque : écrivez l’allongement de la damma, المكارمو." },
+        { "match": "المكارم", "message": "Presque : écrivez l’allongement de la damma, المكارمو." },
+        { "match": "الْمَكَارِمْ", "message": "Presque : s’arrêter sur la consonne est l’usage de la prose." },
+        { "match": "الْمَكَارِمٌ", "message": "Presque : pas de tanwin avec l’article, ni en fin de vers." }
+      ],
+      "solution": "**المكارمو**. En fin de vers, la voyelle brève se dit longue. Les métriciens l’écrivent ainsi pour scander ; un livre imprime المكارم."
+    },
+    {
+      "id": "af-poesie-ne-te-contente",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Complétez le vers d’al-Mutanabbi : فَلَا … بِمَا دُونَ النُّجُومِ (« ne te contente pas », à un homme ; verbe قنع، يقنع). Écrivez le verbe seul.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’ordre négatif : لا et l’apocopé.",
+        "Deuxième personne : le préfixe est تـ."
+      ],
+      "answers": [
+        "تَقْنَعْ",
+        "تقنع"
+      ],
+      "feedback": [
+        { "match": "يَقْنَعْ", "message": "Presque : le poète dit « tu », donc le préfixe est تـ : تقنع." },
+        { "match": "يقنع", "message": "Presque : le poète dit « tu », donc le préfixe est تـ : تقنع." },
+        { "match": "اِقْنَعْ", "message": "Presque : après لا, on n’emploie pas l’impératif mais l’apocopé : تقنع." },
+        { "match": "اقنع", "message": "Presque : après لا, on n’emploie pas l’impératif mais l’apocopé : تقنع." },
+        { "match": "تَقْنَعُ", "message": "Presque : après لا de défense, l’apocopé finit par un soukoun : تَقْنَعْ." }
+      ],
+      "solution": "**تَقْنَعْ**, apocopé après لا : « ne te contente pas de moins que les étoiles »."
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "lesson": "les-cas",
+  "exercises": [
+    {
+      "id": "af-cas-qui-interroge",
+      "type": "choice",
+      "prompt": "Dans سَأَلَ الطَّبِيبُ الْمَرِيضَ, qui pose la question ? (médecin : طَبِيب ; malade : مَرِيض)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le sujet est au nominatif.",
+        "Cherchez le nom qui porte une damma."
+      ],
+      "options": [
+        { "id": "a", "label": "le malade", "correct": false, "feedback": "Pas encore : لْمَرِيضَ porte une fatha : c’est le complément." },
+        { "id": "b", "label": "le médecin", "correct": true, "feedback": "Oui : الطَّبِيبُ a une damma, c’est le sujet." },
+        { "id": "c", "label": "on ne peut pas le savoir", "correct": false, "feedback": "Pas encore : es terminaisons le disent : damma pour le sujet, fatha pour l’objet." }
+      ],
+      "solution": "**Le médecin.** الطَّبِيبُ est au nominatif (sujet), الْمَرِيضَ à l’accusatif (objet)."
+    },
+    {
+      "id": "af-cas-qui-interroge-2",
+      "type": "choice",
+      "prompt": "Et dans سَأَلَ الطَّبِيبَ الْمَرِيضُ, qui pose la question ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ne vous fiez pas à l’ordre des mots.",
+        "Quel nom porte maintenant la damma ?"
+      ],
+      "options": [
+        { "id": "a", "label": "le malade", "correct": true, "feedback": "Oui : الْمَرِيضُ porte la damma, même s’il vient en second." },
+        { "id": "b", "label": "le médecin", "correct": false, "feedback": "Pas encore : لطَّبِيبَ porte une fatha : on l’interroge." },
+        { "id": "c", "label": "les deux", "correct": false, "feedback": "Pas encore : n seul des deux noms est au nominatif." }
+      ],
+      "solution": "**Le malade.** En arabe, la terminaison dit le rôle du mot, pas sa place."
+    },
+    {
+      "id": "af-cas-preposition",
+      "type": "choice",
+      "prompt": "Complétez : نَسْكُنُ فِي ___ قَدِيمٍ. (Nous habitons dans une vieille maison.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Quel cas demande une préposition ?",
+        "L’adjectif قَدِيمٍ vous montre la terminaison."
+      ],
+      "options": [
+        { "id": "a", "label": "بَيْتٌ", "correct": false, "feedback": "Pas encore : 'est un nominatif ; après فِي, il faut le génitif." },
+        { "id": "b", "label": "بَيْتًا", "correct": false, "feedback": "Pas encore : 'est un accusatif ; après فِي, il faut le génitif." },
+        { "id": "c", "label": "بَيْتٍ", "correct": true, "feedback": "Oui : le génitif après فِي, comme son adjectif." }
+      ],
+      "solution": "**فِي بَيْتٍ قَدِيمٍ** : préposition, donc génitif, pour le nom et pour l’adjectif."
+    },
+    {
+      "id": "af-cas-pluriel-feminin",
+      "type": "choice",
+      "prompt": "Comment écrit-on « J’ai vu les infirmières » ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "C’est un pluriel externe féminin, complément d’objet.",
+        "Ce pluriel ne prend jamais de fatha."
+      ],
+      "options": [
+        { "id": "a", "label": "رَأَيْتُ الْمُمَرِّضَاتَ", "correct": false, "feedback": "Pas encore : e pluriel externe féminin ne prend jamais de fatha." },
+        { "id": "b", "label": "رَأَيْتُ الْمُمَرِّضَاتِ", "correct": true, "feedback": "Oui : à l’accusatif, ce pluriel prend une kasra." },
+        { "id": "c", "label": "رَأَيْتُ الْمُمَرِّضَاتُ", "correct": false, "feedback": "Pas encore : a damma est celle du sujet." }
+      ],
+      "solution": "**رَأَيْتُ الْمُمَرِّضَاتِ** : accusatif et génitif ont la même kasra."
+    },
+    {
+      "id": "af-cas-duel",
+      "type": "choice",
+      "prompt": "Complétez : تَكَلَّمْتُ مَعَ ___. (J’ai parlé avec les deux médecins.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "مَعَ est une préposition.",
+        "Le duel a deux formes : ـَانِ pour le sujet, ـَيْنِ ailleurs."
+      ],
+      "options": [
+        { "id": "a", "label": "الطَّبِيبَانِ", "correct": false, "feedback": "Pas encore : 'est la forme du sujet." },
+        { "id": "b", "label": "الطَّبِيبِينَ", "correct": false, "feedback": "Pas encore : ِينَ est la marque d’un pluriel externe, et le pluriel de طَبِيب est أَطِبَّاء." },
+        { "id": "c", "label": "الطَّبِيبَيْنِ", "correct": true, "feedback": "Oui : le duel après une préposition." }
+      ],
+      "solution": "**مَعَ الطَّبِيبَيْنِ** : ـَيْنِ sert à l’accusatif et au génitif."
+    },
+    {
+      "id": "af-cas-diptote",
+      "type": "choice",
+      "prompt": "Dans جَاءَ الْمَرْضَى مِنْ مَنَاطِقَ كَثِيرَةٍ (les malades sont venus de beaucoup de régions), pourquoi مَنَاطِقَ finit-il par une fatha ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "مِنْ demande le génitif.",
+        "Ce pluriel interne refuse le tanwin."
+      ],
+      "options": [
+        { "id": "a", "label": "C’est le complément d’objet du verbe.", "correct": false, "feedback": "Pas encore : e mot suit مِنْ, c’est donc un génitif." },
+        { "id": "b", "label": "C’est un diptote : indéfini, son génitif a une fatha.", "correct": true, "feedback": "Oui : un diptote n’a ni tanwin ni kasra quand il est indéfini." },
+        { "id": "c", "label": "C’est une faute : il faudrait une kasra.", "correct": false, "feedback": "Pas encore : a kasra ne viendrait qu’avec l’article : مِنَ الْمَنَاطِقِ." }
+      ],
+      "solution": "**مَنَاطِق est un diptote.** Son adjectif كَثِيرَةٍ, lui, prend la kasra ordinaire."
+    },
+    {
+      "id": "af-cas-pause",
+      "type": "choice",
+      "prompt": "À la fin d’une phrase, en lecture soignée, comment finit رَأَيْتُ بَيْتًا ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "C’est le seul tanwin qui laisse une trace en pause.",
+        "L’alif écrit vous aide."
+      ],
+      "options": [
+        { "id": "a", "label": "comme بَيْتَا, avec un *ā* long", "correct": true, "feedback": "Oui : le tanwin de fatha devient un *ā* long en pause." },
+        { "id": "b", "label": "comme بَيْتْ, sans voyelle", "correct": false, "feedback": "Pas encore : 'est ce qui arrive au tanwin de damma ou de kasra." },
+        { "id": "c", "label": "comme بَيْتُنْ, avec un *n*", "correct": false, "feedback": "Pas encore : e *n* du tanwin ne se dit pas en pause, et la voyelle ici est *a*." }
+      ],
+      "solution": "**Comme بَيْتَا.** Les deux autres tanwins se taisent entièrement."
+    },
+    {
+      "id": "af-cas-qui-prononce",
+      "type": "choice",
+      "prompt": "Où entend-on la plupart des terminaisons à l’intérieur de la phrase ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Pensez à la lecture soignée.",
+        "Dans la conversation, on ne les dit pas."
+      ],
+      "options": [
+        { "id": "a", "label": "au marché", "correct": false, "feedback": "Pas encore : n y parle l’arabe de la région, qui n’a pas de cas." },
+        { "id": "b", "label": "dans un message vocal entre amis", "correct": false, "feedback": "Pas encore : n y parle l’arabe de tous les jours." },
+        { "id": "c", "label": "aux informations", "correct": true, "feedback": "Oui : les présentateurs lisent avec les terminaisons, et s’arrêtent en pause." }
+      ],
+      "solution": "**Aux informations**, dans les discours, en classe et, plus encore, en poésie."
+    },
+    {
+      "id": "af-cas-livre",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Complétez avec « un nouveau livre » : قَرَأْتُ ___ (livre : كِتَاب ; nouveau : جَدِيد). Écrivez seulement les deux mots.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "C’est le complément d’objet du verbe, sans article.",
+        "Le nom et l’adjectif prennent chacun un tanwin de fatha, avec un alif."
+      ],
+      "answers": [
+        "كِتَابًا جَدِيدًا",
+        "كتابا جديدا",
+        "قَرَأْتُ كِتَابًا جَدِيدًا",
+        "قرأت كتابا جديدا"
+      ],
+      "feedback": [
+        { "match": "كِتَابٌ جَدِيدٌ", "message": "Presque : l’objet est à l’accusatif : il faut un alif à la fin de chaque mot, كِتَابًا جَدِيدًا." },
+        { "match": "كتاب جديد", "message": "Presque : l’objet est à l’accusatif : il faut un alif à la fin de chaque mot, كِتَابًا جَدِيدًا." },
+        { "match": "كِتَابًا جَدِيد", "message": "Presque : l’adjectif prend le même cas que son nom : جَدِيدًا." },
+        { "match": "كتابا جديد", "message": "Presque : l’adjectif prend le même cas que son nom : جَدِيدًا." },
+        { "match": "الْكِتَابَ الْجَدِيدَ", "message": "Presque : cela veut dire « le nouveau livre ». Sans article : كِتَابًا جَدِيدًا." },
+        { "match": "الكتاب الجديد", "message": "Presque : cela veut dire « le nouveau livre ». Sans article : كِتَابًا جَدِيدًا." }
+      ],
+      "solution": "**كِتَابًا جَدِيدًا** : deux accusatifs indéfinis, deux alifs."
+    },
+    {
+      "id": "af-cas-infirmiers",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Mettez الْمُمَرِّضُونَ (les infirmiers) comme complément après قَابَلْتُ (j’ai rencontré). Écrivez toute la phrase.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le pluriel externe masculin n’a que deux formes.",
+        "À l’accusatif : ـِينَ."
+      ],
+      "answers": [
+        "قَابَلْتُ الْمُمَرِّضِينَ",
+        "قابلت الممرضين"
+      ],
+      "feedback": [
+        { "match": "قَابَلْتُ الْمُمَرِّضُونَ", "message": "Presque : ـُونَ est la forme du sujet. L’objet prend ـِينَ." },
+        { "match": "قابلت الممرضون", "message": "Presque : ـُونَ est la forme du sujet. L’objet prend ـِينَ." },
+        { "match": "قَابَلْتُ الْمُمَرِّضَيْنِ", "message": "Presque : sans voyelles cela s’écrit pareil, mais ـَيْنِ désigne deux infirmiers." }
+      ],
+      "solution": "**قَابَلْتُ الْمُمَرِّضِينَ.** ـُونَ pour le sujet, ـِينَ pour tout le reste."
+    },
+    {
+      "id": "af-cas-abou-youssef",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Mettez أَبُو يُوسُفَ après la préposition مَعَ (avec). Écrivez les trois mots.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Après une préposition, le génitif.",
+        "أَبُو, أَبَا ou أَبِي ?"
+      ],
+      "answers": [
+        "مَعَ أَبِي يُوسُفَ",
+        "مع أبي يوسف"
+      ],
+      "feedback": [
+        { "match": "مَعَ أَبُو يُوسُفَ", "message": "Presque : أَبُو est la forme du sujet. Après مَعَ, il faut أَبِي." },
+        { "match": "مع أبو يوسف", "message": "Presque : أَبُو est la forme du sujet. Après مَعَ, il faut أَبِي." },
+        { "match": "مَعَ أَبَا يُوسُفَ", "message": "Presque : أَبَا est l’accusatif. Après مَعَ, il faut أَبِي." },
+        { "match": "مع أبا يوسف", "message": "Presque : أَبَا est l’accusatif. Après مَعَ, il faut أَبِي." },
+        { "match": "مع أبى يوسف", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**مَعَ أَبِي يُوسُفَ** : le cas s’écrit avec une lettre, il se voit et s’entend."
+    },
+    {
+      "id": "af-cas-ton-frere",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « J’ai vu ton frère. » (à un homme ; j’ai vu : رَأَيْتُ ; ton frère, sujet : أَخُوكَ)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Ton frère » est ici complément d’objet.",
+        "La voyelle longue de l’accusatif est un alif."
+      ],
+      "answers": [
+        "رَأَيْتُ أَخَاكَ",
+        "رأيت أخاك"
+      ],
+      "feedback": [
+        { "match": "رَأَيْتُ أَخُوكَ", "message": "Presque : أَخُوكَ est la forme du sujet. L’objet est أَخَاكَ." },
+        { "match": "رأيت أخوك", "message": "Presque : أَخُوكَ est la forme du sujet. L’objet est أَخَاكَ." },
+        { "match": "رَأَيْتُ أَخِيكَ", "message": "Presque : أَخِيكَ est le génitif, après une préposition. L’objet est أَخَاكَ." },
+        { "match": "رأيت أخيك", "message": "Presque : أَخِيكَ est le génitif, après une préposition. L’objet est أَخَاكَ." }
+      ],
+      "solution": "**رَأَيْتُ أَخَاكَ.** أَخُوكَ (sujet), أَخَاكَ (objet), أَخِيكَ (après une préposition)."
+    },
+    {
+      "id": "af-cas-quarante",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « Le médecin a examiné quarante malades. » (a examiné : فَحَصَ ; médecin : طَبِيب ; malade : مَرِيض ; quarante, sujet : أَرْبَعُونَ). Commencez par le verbe.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "« Quarante » est l’objet : il prend la forme en ـِينَ.",
+        "Après 11 à 99, le nom compté est au singulier et à l’accusatif."
+      ],
+      "answers": [
+        "فَحَصَ الطَّبِيبُ أَرْبَعِينَ مَرِيضًا",
+        "فحص الطبيب أربعين مريضا"
+      ],
+      "feedback": [
+        { "match": "فَحَصَ الطَّبِيبُ أَرْبَعُونَ مَرِيضًا", "message": "Presque : « quarante » est l’objet du verbe : أَرْبَعِينَ." },
+        { "match": "فحص الطبيب أربعون مريضا", "message": "Presque : « quarante » est l’objet du verbe : أَرْبَعِينَ." },
+        { "match": "فَحَصَ الطَّبِيبُ أَرْبَعِينَ مَرِيضٍ", "message": "Presque : après أَرْبَعِينَ, le nom est à l’accusatif : مَرِيضًا." },
+        { "match": "فحص الطبيب أربعين مريض", "message": "Presque : après أَرْبَعِينَ, le nom est à l’accusatif : مَرِيضًا." },
+        { "match": "فَحَصَ الطَّبِيبُ أَرْبَعِينَ مَرْضَى", "message": "Presque : après 11 à 99, le nom compté reste au singulier : مَرِيضًا." },
+        { "match": "فحص الطبيب أربعين مرضى", "message": "Presque : après 11 à 99, le nom compté reste au singulier : مَرِيضًا." }
+      ],
+      "solution": "**فَحَصَ الطَّبِيبُ أَرْبَعِينَ مَرِيضًا.** Le nombre est à l’accusatif parce qu’il est l’objet ; le nom compté l’est à cause du nombre."
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "lesson": "ecrire-avec-precision",
+  "exercises": [
+    {
+      "id": "af-precision-espace",
+      "type": "choice",
+      "prompt": "Laquelle de ces phrases est ponctuée à l’arabe ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le signe touche le mot qui précède.",
+        "Le signe d’interrogation arabe est retourné, et les guillemets n’ont pas d’espace."
+      ],
+      "options": [
+        { "id": "a", "label": "هل قرأتَ « البخلاء » ؟", "correct": false, "feedback": "Presque : les signes sont bons, mais les espaces sont françaises." },
+        { "id": "b", "label": "هل قرأتَ «البخلاء»?", "correct": false, "feedback": "Presque : le signe doit être ؟, l’arabe." },
+        { "id": "c", "label": "هل قرأتَ «البخلاء»؟", "correct": true, "feedback": "Oui : pas d’espace, et le signe arabe." }
+      ],
+      "solution": "**هل قرأتَ «البخلاء»؟** L’arabe ne met d’espace ni devant un signe, ni à l’intérieur des guillemets."
+    },
+    {
+      "id": "af-precision-point-virgule",
+      "type": "choice",
+      "prompt": "تأخّرنا؛ لأنّ الطريق مزدحم. Que fait ici le point-virgule ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Lisez le mot qui suit : لأنّ.",
+        "En arabe, il annonce souvent une cause ou une suite."
+      ],
+      "options": [
+        { "id": "a", "label": "Il annonce la cause.", "correct": true, "feedback": "Oui : « nous avons pris du retard, car la route est encombrée »." },
+        { "id": "b", "label": "Il oppose deux idées.", "correct": false, "feedback": "Pas encore : c’est un usage français du point-virgule." },
+        { "id": "c", "label": "Il sépare les éléments d’une liste.", "correct": false, "feedback": "Pas encore : dans une liste, on met ، ou و." }
+      ],
+      "solution": "**Il annonce la cause.** En français, une virgule ou deux-points conviendraient mieux."
+    },
+    {
+      "id": "af-precision-biia",
+      "type": "choice",
+      "prompt": "Comment écrire « environnement » : un *ī* long, une hamza à fatha, un ة ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Après un ي, la règle ordinaire ne s’applique pas.",
+        "La hamza prend le siège ئ."
+      ],
+      "options": [
+        { "id": "a", "label": "بيءة", "correct": false, "feedback": "Presque : la hamza seule vient après un *ā* ou un *ū* long, comme dans قراءة." },
+        { "id": "b", "label": "بيأة", "correct": false, "feedback": "Presque : la fatha appellerait أ, mais après un ي c’est ئ." },
+        { "id": "c", "label": "بيؤة", "correct": false, "feedback": "Pas encore : ؤ est le siège de la damma." },
+        { "id": "d", "label": "بيئة", "correct": true, "feedback": "Oui : après ي, la hamza prend ئ." }
+      ],
+      "solution": "**بيئة.** Comme هيئة. Après un ي à soukoun ou un *ī* long, la hamza à fatha prend ئ."
+    },
+    {
+      "id": "af-precision-amis-accusatif",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez : « J’ai vu ses amis » (à lui). (voir : رأى ; amis : أصدقاء)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Ses amis » est complément d’objet, donc à l’accusatif.",
+        "La hamza suit la voyelle du cas : fatha après un alif."
+      ],
+      "answers": [
+        "رَأَيْتُ أَصْدِقَاءَهُ",
+        "رأيت أصدقاءه"
+      ],
+      "feedback": [
+        { "match": "رأيت أصدقائه", "message": "Presque : ئ serait le génitif, comme dans بأصدقائه. Ici, l’accusatif : أصدقاءه." },
+        { "match": "رأيت أصدقاؤه", "message": "Presque : ؤ est le nominatif, comme dans جاء أصدقاؤه. Ici, l’accusatif : أصدقاءه." },
+        { "match": "رأيت أصدقاه", "message": "Presque : la hamza ne tombe pas : أصدقاءه." }
+      ],
+      "solution": "**رأيتُ أصدقاءَه.** Nominatif أصدقاؤه, accusatif أصدقاءه, génitif أصدقائه."
+    },
+    {
+      "id": "af-precision-amis-genitif",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez : « Je suis passé chez nos amis. » (passer chez : مرّ بـ ; amis : أصدقاء)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Après بـ, le nom est au génitif.",
+        "« Nos » : ـنا. La hamza porte une kasra."
+      ],
+      "answers": [
+        "مَرَرْتُ بِأَصْدِقَائِنَا",
+        "مررت بأصدقائنا"
+      ],
+      "feedback": [
+        { "match": "مررت بأصدقاءنا", "message": "Presque : après بـ, c’est le génitif : la kasra appelle ئ, بأصدقائنا." },
+        { "match": "مررت بأصدقاؤنا", "message": "Presque : ؤ est le nominatif. Après بـ : بأصدقائنا." },
+        { "match": "مررت أصدقاءنا", "message": "Presque : مرّ se construit avec بـ : مررت بأصدقائنا." }
+      ],
+      "solution": "**مررتُ بأصدقائِنا.** La kasra du génitif est la plus forte : la hamza prend ئ."
+    },
+    {
+      "id": "af-precision-trois-livres",
+      "type": "choice",
+      "prompt": "« Trois livres » se dit…",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Regardez le singulier, كتاب.",
+        "De 3 à 10, le nombre prend le genre contraire."
+      ],
+      "options": [
+        { "id": "a", "label": "ثلاث كتب", "correct": false, "feedback": "Presque : كتب s’accorde au féminin, mais c’est le singulier, كتاب, qui décide." },
+        { "id": "b", "label": "ثلاثة كتب", "correct": true, "feedback": "Oui : كتاب est masculin, le nombre prend ة." },
+        { "id": "c", "label": "ثلاثة كتابًا", "correct": false, "feedback": "Pas encore : de 3 à 10, le nom est au pluriel ; l’accusatif singulier commence à 11." }
+      ],
+      "solution": "**ثلاثة كتب.** Et pour un féminin : ثلاث رسائل, car رسالة est féminin."
+    },
+    {
+      "id": "af-precision-quinze",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez en lettres : « quinze pages ». (page : صفحة)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "صفحة est féminin : cinq est au masculin, dix au féminin.",
+        "Le nom est au singulier, à l’accusatif."
+      ],
+      "answers": [
+        "خَمْسَ عَشْرَةَ صَفْحَةً",
+        "خمس عشرة صفحة"
+      ],
+      "feedback": [
+        { "match": "خمسة عشر صفحة", "message": "Presque : c’est la forme des noms masculins, خمسة عشر كتابًا. Avec صفحة : خمس عشرة." },
+        { "match": "خمس عشرة صفحات", "message": "Presque : de 11 à 99, le nom est au singulier : صفحة." },
+        { "match": "خمس عشر صفحة", "message": "Presque : avec un nom féminin, « dix » s’accorde : عشرة." },
+        { "match": "خمس عشره صفحه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**خمسَ عشرةَ صفحةً.** Au masculin : خمسةَ عشرَ ناشرًا. Les deux parties du nombre finissent en fatha."
+    },
+    {
+      "id": "af-precision-liaison",
+      "type": "choice",
+      "prompt": "Lequel de ces mots s’écrit sans hamza au début ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Cherchez un masdar de la forme VIII.",
+        "Les formes VII à X ont la hamza de liaison."
+      ],
+      "options": [
+        { "id": "a", "label": "annonce, masdar de أعلن", "correct": false, "feedback": "Pas encore : forme IV, donc إعلان." },
+        { "id": "b", "label": "plus rapide", "correct": false, "feedback": "Pas encore : un comparatif a toujours sa hamza : أسرع." },
+        { "id": "c", "label": "réunion, masdar de اجتمع", "correct": true, "feedback": "Oui : forme VIII, donc اجتماع." },
+        { "id": "d", "label": "production, masdar de أنتج", "correct": false, "feedback": "Pas encore : forme IV, donc إنتاج." }
+      ],
+      "solution": "**اجتماع.** Les formes VII à X commencent par un alif nu ; la forme IV et les comparatifs portent la hamza."
+    },
+    {
+      "id": "af-precision-organiser",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Réécrivez avec un verbe direct : قامت البلدية بتنظيم معرض. (« La municipalité a organisé un salon. »)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "تنظيم est le masdar de نظّم.",
+        "Le complément sera à l’accusatif indéfini, avec un alif."
+      ],
+      "answers": [
+        "نَظَّمَتِ الْبَلَدِيَّةُ مَعْرِضًا",
+        "نظمت البلدية معرضا",
+        "الْبَلَدِيَّةُ نَظَّمَتْ مَعْرِضًا",
+        "البلدية نظمت معرضا"
+      ],
+      "feedback": [
+        { "match": "نظمت البلدية معرض", "message": "Presque : le complément est à l’accusatif : معرضًا." },
+        { "match": "نظم البلدية معرضا", "message": "Presque : البلدية est féminin : نظّمت." },
+        { "match": "نظمت البلدية بمعرض", "message": "Presque : نظّم prend son complément sans préposition : معرضًا." },
+        { "match": "نظمت البلديه معرضا", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "البلديه نظمت معرضا", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**نظّمت البلديةُ معرضًا.** Trois mots au lieu de quatre, et le verbe dit l’action."
+    },
+    {
+      "id": "af-precision-kullama",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez avec كلما : « Plus le nombre augmente, plus le bruit augmente. » (augmenter : زاد ; nombre : العدد ; bruit : الضجيج)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "كلما ne s’écrit qu’une fois.",
+        "Les deux verbes sont à l’accompli : زاد … زاد."
+      ],
+      "answers": [
+        "كُلَّمَا زَادَ الْعَدَدُ زَادَ الضَّجِيجُ",
+        "كلما زاد العدد زاد الضجيج",
+        "كُلَّمَا زَادَ الْعَدَدُ، زَادَ الضَّجِيجُ",
+        "كُلَّمَا زَادَ الْعَدَدُ, زَادَ الضَّجِيجُ",
+        "كُلَّمَا زَادَ الْعَدَدُ,زَادَ الضَّجِيجُ",
+        "كلما زاد العدد، زاد الضجيج",
+        "كلما زاد العدد, زاد الضجيج",
+        "كلما زاد العدد,زاد الضجيج"
+      ],
+      "feedback": [
+        { "match": "كلما زاد العدد كلما زاد الضجيج", "message": "Presque : c’est le calque de « plus…, plus… ». كلما ne s’écrit qu’une fois." },
+        { "match": "كلما يزيد العدد يزيد الضجيج", "message": "Presque : après كلما, on emploie l’accompli : زاد." }
+      ],
+      "solution": "**كلما زاد العددُ زاد الضجيجُ.** L’accompli ne dit pas ici le passé, mais la répétition."
+    },
+    {
+      "id": "af-precision-lakin",
+      "type": "choice",
+      "prompt": "Dans quelle phrase faut-il لكنّ, avec chadda ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "لكنّ se construit comme إنّ.",
+        "Un nom ou un pronom doit suivre."
+      ],
+      "options": [
+        { "id": "a", "label": "لكن لم يحضر أحد.", "correct": false, "feedback": "Pas encore : une particule, لم, suit. C’est لكنْ." },
+        { "id": "b", "label": "لكن وصل القطار.", "correct": false, "feedback": "Pas encore : un verbe suit. C’est لكنْ." },
+        { "id": "c", "label": "لكن هل وصل القطار؟", "correct": false, "feedback": "Pas encore : une particule, هل, suit. C’est لكنْ." },
+        { "id": "d", "label": "لكن الوقت ضيّق.", "correct": true, "feedback": "Oui : un nom suit, à l’accusatif : لكنّ الوقتَ ضيّق." }
+      ],
+      "solution": "**لكنّ الوقتَ ضيّق.** Devant un verbe ou une particule : لكنْ."
+    },
+    {
+      "id": "af-precision-masul",
+      "type": "choice",
+      "prompt": "Un texte écrit مسئول au premier paragraphe et مسؤول au troisième. Que faire ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Les deux orthographes existent.",
+        "Un lecteur attend la même partout."
+      ],
+      "options": [
+        { "id": "a", "label": "remplacer les deux par مسأول", "correct": false, "feedback": "Pas encore : la damma est plus forte que le soukoun, le siège est donc ؤ, ou ئ selon l’usage égyptien." },
+        { "id": "b", "label": "choisir l’une des deux et s’y tenir", "correct": true, "feedback": "Oui : les deux sont établies, mais on ne les mélange pas." },
+        { "id": "c", "label": "ne rien changer, puisque les deux sont correctes", "correct": false, "feedback": "Presque : chacune est correcte, mais un texte soigné n’en garde qu’une." }
+      ],
+      "solution": "**Choisir et s’y tenir.** مسئول est l’usage établi en Égypte, مسؤول celui de bien d’autres pays."
+    },
+    {
+      "id": "af-precision-ta-marbuta",
+      "type": "choice",
+      "prompt": "Comment vérifier que لجنة (« commission ») finit par ة et non par ه ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ajoutez quelque chose à la fin du mot.",
+        "Écoutez si un *t* apparaît."
+      ],
+      "options": [
+        { "id": "a", "label": "On ajoute un possessif : لجنتنا fait entendre un *t*.", "correct": true, "feedback": "Oui : le *t* qui reparaît prouve le ة." },
+        { "id": "b", "label": "On cherche si le mot désigne une femme.", "correct": false, "feedback": "Pas encore : beaucoup de choses sont féminines en arabe." },
+        { "id": "c", "label": "On regarde si le mot a un pluriel interne.", "correct": false, "feedback": "Pas encore : cela ne dit rien de la dernière lettre." }
+      ],
+      "solution": "**On ajoute un possessif.** لجنة donne لجنتنا ; وجه donne وجهنا, sans *t*."
+    }
+  ]
+}

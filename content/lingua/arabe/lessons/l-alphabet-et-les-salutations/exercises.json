@@ -1,0 +1,441 @@
+{
+  "lesson": "l-alphabet-et-les-salutations",
+  "exercises": [
+    {
+      "id": "af-alphabet-sens",
+      "type": "choice",
+      "prompt": "Où commence une ligne d’arabe ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Pensez à la façon dont on ouvre un livre arabe.",
+        "C’est le contraire du français."
+      ],
+      "options": [
+        { "id": "a", "label": "À gauche", "correct": false, "feedback": "Pas encore : c’est là que commence une ligne de français. L’arabe va dans l’autre sens." },
+        { "id": "b", "label": "À droite", "correct": true, "feedback": "Oui : l’arabe s’écrit et se lit de droite à gauche." },
+        { "id": "c", "label": "En haut, en colonnes", "correct": false, "feedback": "Pas encore : l’arabe s’écrit en lignes horizontales, de droite à gauche." }
+      ],
+      "solution": "**À droite.** L’arabe s’écrit de droite à gauche, et un livre arabe s’ouvre par ce que nous appellerions sa dernière page."
+    },
+    {
+      "id": "af-alphabet-non-liee",
+      "type": "choice",
+      "prompt": "Laquelle de ces lettres ne se lie jamais à la lettre suivante ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Six lettres ne se lient qu’à celle qui les précède.",
+        "Ce sont ا د ذ ر ز و."
+      ],
+      "options": [
+        { "id": "a", "label": "ت (*tāʾ*)", "correct": false, "feedback": "Pas encore : ت se lie des deux côtés : تـ ـتـ ـت." },
+        { "id": "b", "label": "ك (*kāf*)", "correct": false, "feedback": "Pas encore : ك se lie des deux côtés : كـ ـكـ ـك." },
+        { "id": "c", "label": "ر (*rāʾ*)", "correct": true, "feedback": "Oui : ر fait partie des six lettres qui ne se lient jamais à la suivante." },
+        { "id": "d", "label": "ن (*nūn*)", "correct": false, "feedback": "Pas encore : ن se lie des deux côtés : نـ ـنـ ـن." }
+      ],
+      "solution": "**ر** (*rāʾ*). Les six lettres qui ne se lient pas à la suivante sont ا د ذ ر ز و. Après elles, la lettre suivante repart comme en début de mot."
+    },
+    {
+      "id": "af-alphabet-points",
+      "type": "choice",
+      "prompt": "Combien de points distinguent ب, ت et ث, et où sont-ils ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Regardez chaque lettre de près.",
+        "Une seule des trois a son point au-dessous."
+      ],
+      "options": [
+        { "id": "a", "label": "ب un au-dessous, ت deux au-dessus, ث trois au-dessus", "correct": true, "feedback": "Oui : *b*, *t* et *th* ne diffèrent que par leurs points." },
+        { "id": "b", "label": "ب un au-dessus, ت deux au-dessous, ث trois au-dessous", "correct": false, "feedback": "Pas encore : c’est l’inverse. Le point de ب est au-dessous, ceux de ت et de ث au-dessus." },
+        { "id": "c", "label": "ب deux au-dessous, ت un au-dessus, ث trois au-dessus", "correct": false, "feedback": "Pas encore : deux points au-dessous, c’est ي au début d’un mot (يـ)." }
+      ],
+      "solution": "**ب** a un point au-dessous (*b*), **ت** deux au-dessus (*t*), **ث** trois au-dessus (*th*). Les points ne sont jamais facultatifs."
+    },
+    {
+      "id": "af-alphabet-famille-jim",
+      "type": "choice",
+      "prompt": "Quelle lettre est *khāʾ*, le son de la *jota* espagnole ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*jīm*, *ḥāʾ* et *khāʾ* partagent une forme.",
+        "*khāʾ* porte un point au-dessus."
+      ],
+      "options": [
+        { "id": "a", "label": "ج", "correct": false, "feedback": "Pas encore : ج, avec un point dans la boucle, est *jīm*." },
+        { "id": "b", "label": "ح", "correct": false, "feedback": "Pas encore : ح, sans point, est *ḥāʾ*, le *h* soufflé." },
+        { "id": "c", "label": "خ", "correct": true, "feedback": "Oui : خ, avec un point au-dessus, est *khāʾ*." },
+        { "id": "d", "label": "غ", "correct": false, "feedback": "Pas encore : غ est *ghayn*, proche du *r* de Paris. C’est une autre famille." }
+      ],
+      "solution": "**خ** est *khāʾ*. Dans sa famille : ج (point dessous, *j*), ح (sans point, *ḥ*), خ (point dessus, *kh*)."
+    },
+    {
+      "id": "af-alphabet-lire-u",
+      "type": "choice",
+      "prompt": "La translittération *shukran* se prononce à peu près…",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*sh* n’est pas un *s* suivi d’un *h*.",
+        "*u* vaut « ou », et *an* n’est pas une voyelle nasale."
+      ],
+      "options": [
+        { "id": "a", "label": "« chukran », avec le *u* de *tu* et le *an* de *enfant*", "correct": false, "feedback": "Pas encore : dans ce système, *u* vaut « ou », et le *n* final se prononce, comme dans *Anne*." },
+        { "id": "b", "label": "« choukrann »", "correct": true, "feedback": "Oui : *sh* vaut « ch », *u* vaut « ou », et le *n* s’entend." },
+        { "id": "c", "label": "« skoukrann »", "correct": false, "feedback": "Pas encore : *sh* note un seul son, le « ch » de *chat*." }
+      ],
+      "solution": "**« choukrann »**. En translittération, *sh* vaut « ch », *u* vaut « ou », et *an* se lit « ann », sans voyelle nasale."
+    },
+    {
+      "id": "af-alphabet-signe-ayn",
+      "type": "choice",
+      "prompt": "Dans *ʿalaykum*, que note le signe ʿ ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ce n’est pas une apostrophe ordinaire.",
+        "C’est une consonne, qui vient du fond de la gorge."
+      ],
+      "options": [
+        { "id": "a", "label": "La lettre ع (*ʿayn*)", "correct": true, "feedback": "Oui : ʿ note *ʿayn*, et ʾ, tourné dans l’autre sens, la *hamza*." },
+        { "id": "b", "label": "La *hamza* ء", "correct": false, "feedback": "Pas encore : la *hamza* s’écrit ʾ. Le signe ʿ, tourné dans l’autre sens, est *ʿayn*." },
+        { "id": "c", "label": "Une voyelle longue", "correct": false, "feedback": "Pas encore : les voyelles longues portent un trait, ā ī ū." },
+        { "id": "d", "label": "Une lettre qu’on ne prononce pas", "correct": false, "feedback": "Pas encore : c’est une vraie consonne, que l’on prononce." }
+      ],
+      "solution": "**La lettre ع (*ʿayn*).** ʿ note *ʿayn* et ʾ la *hamza*. Ce sont deux consonnes, qui changent le sens des mots."
+    },
+    {
+      "id": "af-alphabet-reponse-matin",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "On vous dit صَبَاحُ الْخَيْرِ (*ṣabāḥu l-khayr*). Répondez, en écriture arabe ou en translittération.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La réponse renchérit : après le bien, la lumière.",
+        "« Lumière » se dit نُور (*nūr*)."
+      ],
+      "answers": [
+        "صَبَاحُ النُّورِ",
+        "صباح النور",
+        "ṣabāḥu n-nūr",
+        "ṣabāḥu n nūr",
+        "ṣabāḥu nnūr",
+        "sabahu n-nur",
+        "sabahu n nur",
+        "sabahu nnur",
+        "sabaahu n-nuur",
+        "sabaahu n nuur",
+        "sabaahu nnuur",
+        "sabahou n-nour",
+        "sabahou n nour",
+        "sabahou nnour",
+        "sabaahou n-nour",
+        "sabaahou n nour",
+        "sabaahou nnour",
+        "ṣabāḥ an-nūr",
+        "ṣabāḥ an nūr",
+        "ṣabāḥ annūr",
+        "sabah an-nur",
+        "sabah an nur",
+        "sabah annur",
+        "sabaah an-nuur",
+        "sabaah an nuur",
+        "sabaah annuur",
+        "sabah an-nour",
+        "sabah an nour",
+        "sabah annour",
+        "sabaah an-nour",
+        "sabaah an nour",
+        "sabaah annour"
+      ],
+      "feedback": [
+        { "match": "مَسَاءُ النُّورِ", "message": "Presque : c’est la réponse du soir. Le matin, on commence par صَبَاحُ." },
+        { "match": "مساء النور", "message": "Presque : c’est la réponse du soir. Le matin, on commence par صَبَاحُ." },
+        { "match": "masāʾu n-nūr", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masāʾu n nūr", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masāʾu nnūr", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masa'u n-nur", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masa'u n nur", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masa'u nnur", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masau n-nur", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masau n nur", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masau nnur", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaa'u n-nuur", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaa'u n nuur", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaa'u nnuur", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaau n-nuur", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaau n nuur", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaau nnuur", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masa'ou n-nour", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masa'ou n nour", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masa'ou nnour", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaou n-nour", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaou n nour", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaou nnour", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaa'ou n-nour", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaa'ou n nour", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaa'ou nnour", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaaou n-nour", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaaou n nour", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "masaaou nnour", "message": "Presque : c’est la réponse du soir. Le matin, on commence par *ṣabāḥu*." },
+        { "match": "صَبَاحُ الْخَيْرِ", "message": "On peut répondre ainsi, mais l’usage est de renchérir : صَبَاحُ النُّورِ, « matin de la lumière »." },
+        { "match": "صباح الخير", "message": "On peut répondre ainsi, mais l’usage est de renchérir : صَبَاحُ النُّورِ, « matin de la lumière »." },
+        { "match": "ṣabāḥu l-khayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "ṣabāḥu l khayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "ṣabāḥu lkhayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "sabahu l-khayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "sabahu l khayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "sabahu lkhayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "sabaahu l-khayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "sabaahu l khayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "sabaahu lkhayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "sabahou l-khayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "sabahou l khayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "sabahou lkhayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "sabaahou l-khayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "sabaahou l khayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." },
+        { "match": "sabaahou lkhayr", "message": "On peut répondre ainsi, mais l’usage est de renchérir : *ṣabāḥu n-nūr*, « matin de la lumière »." }
+      ],
+      "solution": "**صَبَاحُ النُّورِ** (*ṣabāḥu n-nūr*), « matin de la lumière ». Le soir, on répond de même مَسَاءُ النُّورِ (*masāʾu n-nūr*)."
+    },
+    {
+      "id": "af-alphabet-reponse-salam",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Vous entrez dans une boutique, et la vendeuse dit السَّلَامُ عَلَيْكُمْ (*as-salāmu ʿalaykum*). Que répondez-vous ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La réponse retourne la formule.",
+        "Elle commence par وَ (*wa-*, et)."
+      ],
+      "answers": [
+        "وَعَلَيْكُمُ السَّلَامُ",
+        "وعليكم السلام",
+        "وَعَلَيْكُمْ السَّلَامُ",
+        "wa-ʿalaykumu s-salām",
+        "wa ʿalaykumu s salām",
+        "waʿalaykumu ssalām",
+        "wa-'alaykumu s-salam",
+        "wa 'alaykumu s salam",
+        "wa'alaykumu ssalam",
+        "wa-alaykumu s-salam",
+        "wa alaykumu s salam",
+        "waalaykumu ssalam",
+        "wa-'alaykumu s-salaam",
+        "wa 'alaykumu s salaam",
+        "wa'alaykumu ssalaam",
+        "wa-alaykumu s-salaam",
+        "wa alaykumu s salaam",
+        "waalaykumu ssalaam",
+        "wa-'alaykoumou s-salam",
+        "wa 'alaykoumou s salam",
+        "wa'alaykoumou ssalam",
+        "wa-alaykoumou s-salam",
+        "wa alaykoumou s salam",
+        "waalaykoumou ssalam",
+        "wa-'alaykoumou s-salaam",
+        "wa 'alaykoumou s salaam",
+        "wa'alaykoumou ssalaam",
+        "wa-alaykoumou s-salaam",
+        "wa alaykoumou s salaam",
+        "waalaykoumou ssalaam",
+        "wa-ʿalaykum as-salām",
+        "wa ʿalaykum as salām",
+        "waʿalaykum assalām",
+        "wa-'alaykum as-salam",
+        "wa 'alaykum as salam",
+        "wa'alaykum assalam",
+        "wa-alaykum as-salam",
+        "wa alaykum as salam",
+        "waalaykum assalam",
+        "wa-'alaykum as-salaam",
+        "wa 'alaykum as salaam",
+        "wa'alaykum assalaam",
+        "wa-alaykum as-salaam",
+        "wa alaykum as salaam",
+        "waalaykum assalaam",
+        "wa-'alaykoum as-salam",
+        "wa 'alaykoum as salam",
+        "wa'alaykoum assalam",
+        "wa-alaykoum as-salam",
+        "wa alaykoum as salam",
+        "waalaykoum assalam",
+        "wa-'alaykoum as-salaam",
+        "wa 'alaykoum as salaam",
+        "wa'alaykoum assalaam",
+        "wa-alaykoum as-salaam",
+        "wa alaykoum as salaam",
+        "waalaykoum assalaam"
+      ],
+      "feedback": [
+        { "match": "عَلَيْكُمُ السَّلَامُ", "message": "Presque : il manque le petit وَ (*wa-*, et) du début." },
+        { "match": "عليكم السلام", "message": "Presque : il manque le petit وَ (*wa-*, et) du début." },
+        { "match": "السَّلَامُ عَلَيْكُمْ", "message": "Presque : c’est la salutation elle-même. La réponse la retourne : « et sur vous la paix »." },
+        { "match": "السلام عليكم", "message": "Presque : c’est la salutation elle-même. La réponse la retourne : « et sur vous la paix »." }
+      ],
+      "solution": "**وَعَلَيْكُمُ السَّلَامُ** (*wa-ʿalaykumu s-salām*), « et sur vous la paix ». La réponse est toujours la même, à toute heure."
+    },
+    {
+      "id": "af-alphabet-ca-va-femme",
+      "type": "choice",
+      "prompt": "Comment demandez-vous « Comment vas-tu ? » à une femme ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Tout se joue sur la dernière voyelle.",
+        "Pour une femme, la petite voyelle est au-dessous de la lettre."
+      ],
+      "options": [
+        { "id": "a", "label": "كَيْفَ حَالُكَ؟ (*kayfa ḥāluka?*)", "correct": false, "feedback": "Pas encore : *-ka*, avec la voyelle au-dessus, s’adresse à un homme." },
+        { "id": "b", "label": "كَيْفَ حَالُكِ؟ (*kayfa ḥāluki?*)", "correct": true, "feedback": "Oui : *-ki*, avec la voyelle au-dessous, s’adresse à une femme." },
+        { "id": "c", "label": "وَأَنْتَ؟ (*wa-anta?*)", "correct": false, "feedback": "Pas encore : cela veut dire « et toi ? », à un homme." }
+      ],
+      "solution": "**كَيْفَ حَالُكِ؟** (*kayfa ḥāluki?*). À un homme : كَيْفَ حَالُكَ؟ (*kayfa ḥāluka?*). L’arabe a deux formes de « tu », selon la personne, et non selon la politesse."
+    },
+    {
+      "id": "af-alphabet-je-vais-bien",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Dites « Je vais bien » (mot à mot « moi en bien »).",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "« Moi, je » se dit أَنَا (*ana*).",
+        "« En bien » se dit بِخَيْرٍ (*bi-khayr*)."
+      ],
+      "answers": [
+        "أَنَا بِخَيْرٍ",
+        "أنا بخير",
+        "بِخَيْرٍ",
+        "بخير",
+        "أَنَا بِخَيْرٍ، الْحَمْدُ لِلّٰهِ",
+        "أَنَا بِخَيْرٍ, الْحَمْدُ لِلّٰهِ",
+        "أَنَا بِخَيْرٍ,الْحَمْدُ لِلّٰهِ",
+        "أَنَا بِخَيْرٍ الْحَمْدُ لِلّٰهِ",
+        "أنا بخير، الحمد لله",
+        "أنا بخير, الحمد لله",
+        "أنا بخير,الحمد لله",
+        "أنا بخير الحمد لله",
+        "ana bi-khayr",
+        "ana bi khayr",
+        "ana bikhayr",
+        "bi-khayr",
+        "bi khayr",
+        "bikhayr"
+      ],
+      "feedback": [
+        { "match": "الْحَمْدُ لِلّٰهِ", "message": "C’est une bonne réponse à « ça va ? ». Ici, dites « je vais bien » : أَنَا بِخَيْرٍ." },
+        { "match": "الحمد لله", "message": "C’est une bonne réponse à « ça va ? ». Ici, dites « je vais bien » : أَنَا بِخَيْرٍ." }
+      ],
+      "solution": "**أَنَا بِخَيْرٍ** (*ana bi-khayr*). Il n’y a pas de verbe : « moi en bien ». Vous retrouverez ces phrases sans verbe dans la leçon 4."
+    },
+    {
+      "id": "af-alphabet-merci",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez « merci ».",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le mot commence par ش (*sh*, « ch »).",
+        "En translittération : *sh… k… r… an*."
+      ],
+      "answers": [
+        "شُكْرًا",
+        "شكرا",
+        "shukran",
+        "choukran"
+      ],
+      "solution": "**شُكْرًا** (*shukran*). Le *n* final se prononce ; l’alif que l’on voit à la fin ne fait que porter le signe *-an*, expliqué dans la leçon 2."
+    },
+    {
+      "id": "af-alphabet-au-revoir",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Le cours est fini. Dites « au revoir » (mot à mot « avec la sécurité »).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Avec » se dit مَعَ (*maʿa*).",
+        "Le second mot est de la même famille que *salām*, la paix."
+      ],
+      "answers": [
+        "مَعَ السَّلَامَةِ",
+        "مع السلامة",
+        "مَعَ السَّلَامَة",
+        "maʿa s-salāma",
+        "maʿa s salāma",
+        "maʿa ssalāma",
+        "ma'a s-salama",
+        "ma'a s salama",
+        "ma'a ssalama",
+        "maa s-salama",
+        "maa s salama",
+        "maa ssalama",
+        "ma'a s-salaama",
+        "ma'a s salaama",
+        "ma'a ssalaama",
+        "maa s-salaama",
+        "maa s salaama",
+        "maa ssalaama",
+        "maʿa as-salāma",
+        "maʿa as salāma",
+        "maʿa assalāma",
+        "ma'a as-salama",
+        "ma'a as salama",
+        "ma'a assalama",
+        "maa as-salama",
+        "maa as salama",
+        "maa assalama",
+        "ma'a as-salaama",
+        "ma'a as salaama",
+        "ma'a assalaama",
+        "maa as-salaama",
+        "maa as salaama",
+        "maa assalaama"
+      ],
+      "feedback": [
+        { "match": "إِلَى اللِّقَاءِ", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : مَعَ السَّلَامَةِ." },
+        { "match": "إلى اللقاء", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : مَعَ السَّلَامَةِ." },
+        { "match": "ilā l-liqāʾ", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ilā l liqāʾ", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ilā lliqāʾ", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ila l-liqa'", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ila l liqa'", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ila lliqa'", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ila l-liqa", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ila l liqa", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ila lliqa", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ilaa l-liqaa'", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ilaa l liqaa'", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ilaa lliqaa'", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ilaa l-liqaa", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ilaa l liqaa", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "ilaa lliqaa", "message": "C’est « à bientôt », et cela convient aussi pour partir. Ici, cherchez « avec la sécurité » : *maʿa s-salāma*." },
+        { "match": "مع السلامه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**مَعَ السَّلَامَةِ** (*maʿa s-salāma*). On répond par les mêmes mots, ou par إِلَى اللِّقَاءِ (*ilā l-liqāʾ*), « à bientôt »."
+    },
+    {
+      "id": "af-alphabet-arabes",
+      "type": "choice",
+      "prompt": "Que peut-on dire de l’arabe standard et des arabes parlés ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "L’un sert surtout à lire et à écrire.",
+        "Les autres servent chaque jour, à la maison et dans la rue."
+      ],
+      "options": [
+        { "id": "a", "label": "L’arabe standard est le seul vrai arabe.", "correct": false, "feedback": "Pas encore : les arabes parlés sont des langues complètes, et de l’arabe véritable." },
+        { "id": "b", "label": "Les deux se complètent : l’un est la langue écrite commune, les autres les langues de tous les jours.", "correct": true, "feedback": "Oui : on passe de l’un à l’autre selon la situation." },
+        { "id": "c", "label": "On parle l’arabe standard à la maison, dans tous les pays arabes.", "correct": false, "feedback": "Pas encore : à la maison, on parle un arabe régional (marocain, égyptien, levantin…)." }
+      ],
+      "solution": "**Les deux se complètent.** L’arabe standard, *al-fuṣḥā*, se lit et s’écrit partout ; les arabes régionaux se parlent chaque jour. Aucun n’est au-dessus de l’autre."
+    }
+  ]
+}

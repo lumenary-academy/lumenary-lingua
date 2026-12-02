@@ -1,0 +1,310 @@
+{
+  "lesson": "famille-et-possession",
+  "exercises": [
+    {
+      "id": "af-famille-mon-livre",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez « mon livre » (livre : كِتَاب, *kitāb*).",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "« Mon » est une terminaison.",
+        "C’est *-ī*, sans article."
+      ],
+      "answers": [
+        "كِتَابِي",
+        "كتابي",
+        "kitābī",
+        "kitabi",
+        "kitaabii"
+      ],
+      "feedback": [
+        { "match": "الْكِتَابِي", "message": "Presque : le possessif remplace l’article : كِتَابِي." },
+        { "match": "الكتابي", "message": "Presque : le possessif remplace l’article : كِتَابِي." },
+        { "match": "al-kitābī", "message": "Presque : le possessif remplace l’article : *kitābī*." },
+        { "match": "al kitābī", "message": "Presque : le possessif remplace l’article : *kitābī*." },
+        { "match": "alkitābī", "message": "Presque : le possessif remplace l’article : *kitābī*." },
+        { "match": "al-kitabi", "message": "Presque : le possessif remplace l’article : *kitābī*." },
+        { "match": "al kitabi", "message": "Presque : le possessif remplace l’article : *kitābī*." },
+        { "match": "alkitabi", "message": "Presque : le possessif remplace l’article : *kitābī*." },
+        { "match": "al-kitaabii", "message": "Presque : le possessif remplace l’article : *kitābī*." },
+        { "match": "al kitaabii", "message": "Presque : le possessif remplace l’article : *kitābī*." },
+        { "match": "alkitaabii", "message": "Presque : le possessif remplace l’article : *kitābī*." },
+        { "match": "كتابى", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**كِتَابِي** (*kitābī*). Le possessif se colle à la fin, et il n’y a pas d’article."
+    },
+    {
+      "id": "af-famille-ma-voiture",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez « ma voiture » (voiture : سَيَّارَة, *sayyāra*).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le ة redevient une lettre ordinaire.",
+        "ة devient ت devant une terminaison."
+      ],
+      "answers": [
+        "سَيَّارَتِي",
+        "سيارتي",
+        "sayyāratī",
+        "sayyarati",
+        "sayyaaratii"
+      ],
+      "feedback": [
+        { "match": "سَيَّارَةِي", "message": "Presque : devant une terminaison, ة s’écrit ت : سَيَّارَتِي." },
+        { "match": "سيارةي", "message": "Presque : devant une terminaison, ة s’écrit ت : سَيَّارَتِي." },
+        { "match": "sayyārī", "message": "Presque : le *t* du ة revient : *sayyāratī*." },
+        { "match": "sayyari", "message": "Presque : le *t* du ة revient : *sayyāratī*." },
+        { "match": "sayyaarii", "message": "Presque : le *t* du ة revient : *sayyāratī*." },
+        { "match": "سيارتى", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**سَيَّارَتِي** (*sayyāratī*). ة redevient ت devant toute terminaison."
+    },
+    {
+      "id": "af-famille-sa-maison-elle",
+      "type": "choice",
+      "prompt": "Vous parlez d’Awa : « sa maison » se dit…",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En arabe, « son » et « sa » dépendent du propriétaire.",
+        "Awa est une femme."
+      ],
+      "options": [
+        { "id": "a", "label": "بَيْتُهُ (*baytuhu*)", "correct": false, "feedback": "Pas encore : *-hu* renvoie à un homme." },
+        { "id": "b", "label": "بَيْتُهَا (*baytuhā*)", "correct": true, "feedback": "Oui : *-hā*, à elle." },
+        { "id": "c", "label": "بَيْتُكِ (*baytuki*)", "correct": false, "feedback": "Pas encore : *-ki* veut dire « ta », à une femme." }
+      ],
+      "solution": "**بَيْتُهَا** (*baytuhā*). La maison est masculine en arabe, mais cela ne change rien : c’est le propriétaire qui compte."
+    },
+    {
+      "id": "af-famille-oncle-maternel",
+      "type": "choice",
+      "prompt": "Le frère de votre mère est votre…",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "L’arabe distingue le côté du père et celui de la mère.",
+        "Le mot commence par خ."
+      ],
+      "options": [
+        { "id": "a", "label": "عَمّ (*ʿamm*)", "correct": false, "feedback": "Pas encore : *ʿamm* est le frère du père." },
+        { "id": "b", "label": "جَدّ (*jadd*)", "correct": false, "feedback": "Pas encore : *jadd* est le grand-père." },
+        { "id": "c", "label": "خَال (*khāl*)", "correct": true, "feedback": "Oui : *khāl* et *khāla* sont du côté de la mère." }
+      ],
+      "solution": "**خَال** (*khāl*). Du côté du père : عَمّ (*ʿamm*) et عَمَّة (*ʿamma*)."
+    },
+    {
+      "id": "af-famille-jai-soeur",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Dites « J’ai une sœur », avec لِ (*li-*, à). Sœur : أُخْت (*ukht*).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Mot à mot « à moi une sœur ».",
+        "« À moi » se dit لِي (*lī*)."
+      ],
+      "answers": [
+        "لِي أُخْتٌ",
+        "لي أخت",
+        "لِي أُخْت",
+        "عِنْدِي أُخْتٌ",
+        "عندي أخت",
+        "lī ukht",
+        "li ukht",
+        "lii ukht",
+        "li oukht",
+        "lii oukht",
+        "ʿindī ukht",
+        "'indi ukht",
+        "indi ukht",
+        "'indii ukht",
+        "indii ukht",
+        "'indi oukht",
+        "indi oukht",
+        "'indii oukht",
+        "indii oukht"
+      ],
+      "feedback": [
+        { "match": "لِي الْأُخْتُ", "message": "Presque : « une sœur » n’a pas d’article : أُخْتٌ." },
+        { "match": "لي الأخت", "message": "Presque : « une sœur » n’a pas d’article : أُخْتٌ." },
+        { "match": "لى أخت", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" },
+        { "match": "عندى أخت", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**لِي أُخْتٌ.** (*Lī ukht.*) عِنْدِي أُخْتٌ se dit aussi ; لِي convient bien à la famille."
+    },
+    {
+      "id": "af-famille-pas-de-voiture",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Dites « Je n’ai pas de voiture », avec عِنْدَ (*ʿinda*).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Commencez par لَيْسَ (*laysa*).",
+        "Mot à mot « n’est pas chez moi une voiture »."
+      ],
+      "answers": [
+        "لَيْسَ عِنْدِي سَيَّارَةٌ",
+        "ليس عندي سيارة",
+        "لَيْسَتْ عِنْدِي سَيَّارَةٌ",
+        "ليست عندي سيارة",
+        "laysa ʿindī sayyāra",
+        "laysa 'indi sayyara",
+        "laysa indi sayyara",
+        "laysa 'indii sayyaara",
+        "laysa indii sayyaara",
+        "laysat ʿindī sayyāra",
+        "laysat 'indi sayyara",
+        "laysat indi sayyara",
+        "laysat 'indii sayyaara",
+        "laysat indii sayyaara"
+      ],
+      "feedback": [
+        { "match": "لَا عِنْدِي سَيَّارَةٌ", "message": "Presque : لَا veut dire « non ». On nie عِنْدِي avec لَيْسَ." },
+        { "match": "لا عندي سيارة", "message": "Presque : لَا veut dire « non ». On nie عِنْدِي avec لَيْسَ." },
+        { "match": "ليس عندي سياره", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "ليس عندى سيارة", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" },
+        { "match": "ليست عندي سياره", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "ليست عندى سيارة", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**لَيْسَ عِنْدِي سَيَّارَةٌ.** (*Laysa ʿindī sayyāra.*)"
+    },
+    {
+      "id": "af-famille-porte-maison",
+      "type": "choice",
+      "prompt": "Comment dit-on « la porte de la maison » ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Un seul article suffit.",
+        "L’article se place sur le dernier nom."
+      ],
+      "options": [
+        { "id": "a", "label": "الْبَابُ الْبَيْتِ", "correct": false, "feedback": "Pas encore : le premier nom d’une annexion ne prend jamais l’article." },
+        { "id": "b", "label": "بَابُ الْبَيْتِ", "correct": true, "feedback": "Oui : un seul article, sur le second nom." },
+        { "id": "c", "label": "الْبَابُ بَيْتٌ", "correct": false, "feedback": "Pas encore : cela voudrait dire « la porte est une maison »." },
+        { "id": "d", "label": "بَابٌ بَيْتٌ", "correct": false, "feedback": "Pas encore : il manque l’article sur « maison », et le premier nom n’a pas de *-un*." }
+      ],
+      "solution": "**بَابُ الْبَيْتِ** (*bābu l-bayt*). Les deux noms se suivent, et l’article va sur le dernier."
+    },
+    {
+      "id": "af-famille-voiture-pere",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez « la voiture de mon père » (mon père : أَبِي, *abī*).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Deux noms à la suite, sans « de ».",
+        "Le premier nom n’a pas d’article, et son ة se prononce *t*."
+      ],
+      "answers": [
+        "سَيَّارَةُ أَبِي",
+        "سيارة أبي",
+        "sayyāratu abī",
+        "sayyaratu abi",
+        "sayyaaratu abii",
+        "sayyaratou abi",
+        "sayyaaratou abii",
+        "sayyārat abī",
+        "sayyarat abi",
+        "sayyaarat abii"
+      ],
+      "feedback": [
+        { "match": "السَّيَّارَةُ أَبِي", "message": "Presque : le premier nom ne prend pas d’article : سَيَّارَةُ أَبِي." },
+        { "match": "السيارة أبي", "message": "Presque : le premier nom ne prend pas d’article : سَيَّارَةُ أَبِي." },
+        { "match": "سَيَّارَتِي أَبِي", "message": "Presque : c’est « mon père » qui porte le possessif. La voiture, elle, n’a rien : سَيَّارَةُ أَبِي." },
+        { "match": "سيارتي أبي", "message": "Presque : c’est « mon père » qui porte le possessif. La voiture, elle, n’a rien : سَيَّارَةُ أَبِي." },
+        { "match": "سياره أبي", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "سيارة أبى", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**سَيَّارَةُ أَبِي** (*sayyāratu abī*)."
+    },
+    {
+      "id": "af-famille-ton-pere",
+      "type": "choice",
+      "prompt": "« Ton père » (à une femme) se dit…",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Ab* est un peu particulier.",
+        "Avant une terminaison autre que *-ī*, un *ū* apparaît."
+      ],
+      "options": [
+        { "id": "a", "label": "أَبُكِ (*abuki*)", "correct": false, "feedback": "Pas encore : avec *ab*, la voyelle devient longue : *abū-*." },
+        { "id": "b", "label": "أَبُوكِ (*abūki*)", "correct": true, "feedback": "Oui : *abū* + *-ki*." },
+        { "id": "c", "label": "أَبِيكِ (*abīki*)", "correct": false, "feedback": "Pas encore : cette forme existe, mais après une préposition. Comme sujet : أَبُوكِ." }
+      ],
+      "solution": "**أَبُوكِ** (*abūki*). Le frère fait de même : أَخُوكِ (*akhūki*)."
+    },
+    {
+      "id": "af-famille-fatima",
+      "type": "choice",
+      "prompt": "هٰذِهِ خَالَتِي فَاطِمَةُ، وَهٰذَا زَوْجُهَا. Qui est l’homme ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "زَوْج veut dire « mari ».",
+        "*-hā* renvoie à une femme."
+      ],
+      "options": [
+        { "id": "a", "label": "Mon mari", "correct": false, "feedback": "Pas encore : « mon mari » se dit زَوْجِي." },
+        { "id": "b", "label": "Le mari de Fatima", "correct": true, "feedback": "Oui : *zawjuhā*, son mari à elle." },
+        { "id": "c", "label": "Le père de Fatima", "correct": false, "feedback": "Pas encore : « son père » se dit أَبُوهَا." }
+      ],
+      "solution": "**Le mari de Fatima** : زَوْجُهَا, « son mari à elle »."
+    },
+    {
+      "id": "af-famille-cle",
+      "type": "choice",
+      "prompt": "Vous êtes devant la porte et demandez à un ami s’il a la clé sur lui. Que dites-vous ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Ce que l’on a sur soi se dit avec « avec ».",
+        "« Avec toi » : مَعَكَ."
+      ],
+      "options": [
+        { "id": "a", "label": "هَلْ لَكَ الْمِفْتَاحُ؟", "correct": false, "feedback": "Pas encore : لَكَ demanderait plutôt si la clé lui appartient." },
+        { "id": "b", "label": "هَلْ مَعَكَ الْمِفْتَاحُ؟", "correct": true, "feedback": "Oui : مَعَ dit ce que l’on a sur soi." },
+        { "id": "c", "label": "هَلْ أَنْتَ الْمِفْتَاحُ؟", "correct": false, "feedback": "Pas encore : cela veut dire « es-tu la clé ? »." }
+      ],
+      "solution": "**هَلْ مَعَكَ الْمِفْتَاحُ؟** (*Hal maʿaka l-miftāḥ?*) عِنْدَ, plus général, conviendrait aussi."
+    },
+    {
+      "id": "af-famille-ma-mere-medecin",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez « Ma mère est médecin. » (mère : أُمّ, *umm* ; médecin, au féminin : طَبِيبَة, *ṭabība*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Ma mère » : أُمِّي.",
+        "Pas de verbe « être », et pas d’article devant le métier."
+      ],
+      "answers": [
+        "أُمِّي طَبِيبَةٌ",
+        "أمي طبيبة",
+        "ummī ṭabība",
+        "ummi tabiba",
+        "ummii tabiiba",
+        "oummi tabiba",
+        "oummii tabiiba"
+      ],
+      "feedback": [
+        { "match": "أُمِّي طَبِيبٌ", "message": "Presque : accordez le métier au féminin : طَبِيبَة." },
+        { "match": "أمي طبيب", "message": "Presque : accordez le métier au féminin : طَبِيبَة." },
+        { "match": "أُمِّي الطَّبِيبَةُ", "message": "Presque : sans article, pour dire « est médecin » : طَبِيبَةٌ." },
+        { "match": "أمي الطبيبة", "message": "Presque : sans article, pour dire « est médecin » : طَبِيبَةٌ." },
+        { "match": "أمي طبيبه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "أمى طبيبة", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**أُمِّي طَبِيبَةٌ.** (*Ummī ṭabība.*)"
+    }
+  ]
+}

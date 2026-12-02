@@ -1,0 +1,270 @@
+{
+  "lesson": "mise-en-relief",
+  "exercises": [
+    {
+      "id": "af-relief-cest-que",
+      "type": "choice",
+      "prompt": "« C’est le thé que je bois, pas le café. » Quelle phrase convient ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le mot mis en valeur passe en tête et garde son cas.",
+        "Pas de pronom sur le verbe : on oppose, on n’annonce pas un thème."
+      ],
+      "options": [
+        { "id": "a", "label": "الشايُ أشربُه، لا القهوةُ.", "correct": false, "feedback": "Pas encore : avec le pronom ـه, c’est un thème, « le thé, je le bois »." },
+        { "id": "b", "label": "الشايَ أشربُ، لا القهوةَ.", "correct": true, "feedback": "Oui : le complément passe en tête, à l’accusatif." },
+        { "id": "c", "label": "إنّه الشاي أنّ أشرب، لا القهوة.", "correct": false, "feedback": "Pas encore : c’est du français mot à mot. L’arabe n’ajoute ni « c’est » ni « que »." },
+        { "id": "d", "label": "أشرب الشايَ إلّا القهوةَ.", "correct": false, "feedback": "Pas encore : إلّا veut dire « sauf »." }
+      ],
+      "solution": "**الشايَ أشربُ، لا القهوةَ.** Le complément avance et garde son accusatif."
+    },
+    {
+      "id": "af-relief-theme",
+      "type": "choice",
+      "prompt": "Comment reconnaître, sans voyelles brèves, que الكتاب قرأته annonce un thème (« le livre, je l’ai lu ») ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Regardez la fin du verbe.",
+        "Le français parlé a le même mot : « je **l’**ai lu »."
+      ],
+      "options": [
+        { "id": "a", "label": "À l’article du nom.", "correct": false, "feedback": "Pas encore : l’article peut se trouver dans les deux phrases." },
+        { "id": "b", "label": "À la place du verbe.", "correct": false, "feedback": "Pas encore : le verbe vient après le nom dans les deux phrases." },
+        { "id": "c", "label": "Au pronom ـه, qui reprend le nom.", "correct": true, "feedback": "Oui : ce pronom est le signe du thème." }
+      ],
+      "solution": "**Au pronom.** الكتابُ قرأتُه : thème, au nominatif, repris par ـه. الكتابَ قرأتُ : complément mis en valeur, à l’accusatif."
+    },
+    {
+      "id": "af-relief-illa-cas",
+      "type": "choice",
+      "prompt": "ما حضر إلّا … واحد (« il n’est venu qu’un étudiant »). Quelle forme convient ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ôtez ما et إلّا : quel est le rôle du mot ?",
+        "Il est sujet de حضر."
+      ],
+      "options": [
+        { "id": "a", "label": "طالبٌ", "correct": true, "feedback": "Oui : sujet, donc nominatif, comme dans حضر طالبٌ." },
+        { "id": "b", "label": "طالبًا", "correct": false, "feedback": "Pas encore : l’accusatif vient après une phrase complète et affirmative." },
+        { "id": "c", "label": "طالبٍ", "correct": false, "feedback": "Pas encore : le génitif viendrait après غير ou سوى." }
+      ],
+      "solution": "**طالبٌ.** Dans « ne… que », le mot garde le cas de son rôle."
+    },
+    {
+      "id": "af-relief-exception",
+      "type": "choice",
+      "prompt": "حضر الموظفون إلّا … (« les employés sont venus, sauf un directeur »). Quelle forme convient ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La phrase est-elle complète et affirmative ?",
+        "Alors le mot excepté est à un seul cas possible."
+      ],
+      "options": [
+        { "id": "a", "label": "مديرٌ", "correct": false, "feedback": "Pas encore : le nominatif est possible dans une phrase négative, pas ici." },
+        { "id": "b", "label": "مديرٍ", "correct": false, "feedback": "Pas encore : après غير, oui ; après إلّا, non." },
+        { "id": "c", "label": "المديرُ نفسُه", "correct": false, "feedback": "Pas encore : « le directeur lui-même » au nominatif ne suit pas إلّا dans une phrase affirmative." },
+        { "id": "d", "label": "مديرًا", "correct": true, "feedback": "Oui : phrase complète et affirmative, donc accusatif." }
+      ],
+      "solution": "**مديرًا.** Phrase complète et affirmative : accusatif après إلّا."
+    },
+    {
+      "id": "af-relief-jamais",
+      "type": "choice",
+      "prompt": "« Je ne l’ai jamais vu. » Quel mot choisit un auteur soigneux : ما رأيته …",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le verbe est-il au passé ou au futur ?",
+        "Deux mots pour « jamais » : un pour le passé, un pour le reste."
+      ],
+      "options": [
+        { "id": "a", "label": "أبدًا", "correct": false, "feedback": "Presque : beaucoup le disent, mais les auteurs soigneux gardent أبدًا pour le présent et le futur." },
+        { "id": "b", "label": "قطّ", "correct": true, "feedback": "Oui : قطّ avec un passé nié." },
+        { "id": "c", "label": "دائمًا", "correct": false, "feedback": "Pas encore : دائمًا veut dire « toujours »." }
+      ],
+      "solution": "**قطّ** pour le passé ; **أبدًا** pour le présent et le futur : لن أنساه أبدًا."
+    },
+    {
+      "id": "af-relief-absolu",
+      "type": "choice",
+      "prompt": "Quelle phrase veut dire « Le projet a vite avancé » ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Pensez « avancer d’un avancement rapide ».",
+        "Le masdar de تقدّم est تقدُّم."
+      ],
+      "options": [
+        { "id": "a", "label": "تقدّم المشروع تقدّمًا سريعًا.", "correct": true, "feedback": "Oui : le masdar du verbe, à l’accusatif, avec un adjectif." },
+        { "id": "b", "label": "تقدّم المشروع تقدّمٌ سريعٌ.", "correct": false, "feedback": "Pas encore : le complément absolu est à l’accusatif." },
+        { "id": "c", "label": "المشروع السريع متقدّم.", "correct": false, "feedback": "Pas encore : c’est « le projet rapide est avancé »." },
+        { "id": "d", "label": "تقدّم سريعُ المشروع.", "correct": false, "feedback": "Pas encore : ici l’adjectif n’est relié à rien." }
+      ],
+      "solution": "**تقدّم المشروع تقدّمًا سريعًا.** Le complément absolu dit comment l’action se fait."
+    },
+    {
+      "id": "af-relief-lam",
+      "type": "choice",
+      "prompt": "Dans إنّ الطفل لَيحبّ الحكاية, que fait لَـ ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Elle porte une fatha.",
+        "Elle vient après إنّ."
+      ],
+      "options": [
+        { "id": "a", "label": "Elle veut dire « pour ».", "correct": false, "feedback": "Pas encore : « pour » est لِـ, avec une kasra." },
+        { "id": "b", "label": "Elle nie le verbe.", "correct": false, "feedback": "Pas encore : la négation serait لا." },
+        { "id": "c", "label": "Elle insiste : « vraiment ».", "correct": true, "feedback": "Oui : c’est le لام التوكيد, l’insistance après إنّ." },
+        { "id": "d", "label": "Elle annonce un ordre.", "correct": false, "feedback": "Pas encore : le لام de l’ordre a une kasra et demande l’apocopé." }
+      ],
+      "solution": "**Elle insiste.** إنّ ouvre, et لَـ renforce l’attribut ou le verbe."
+    },
+    {
+      "id": "af-relief-tamyiz",
+      "type": "choice",
+      "prompt": "Dans فازدادوا ثقةً, pourquoi ثقةً est-il à l’accusatif ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "« Augmentez… en quoi ? »",
+        "Le mot précise un verbe de croissance."
+      ],
+      "options": [
+        { "id": "a", "label": "C’est le sujet du verbe.", "correct": false, "feedback": "Pas encore : le sujet est « vous », dans le verbe." },
+        { "id": "b", "label": "C’est le complément absolu.", "correct": false, "feedback": "Pas encore : ce serait le masdar d’ازداد lui-même, ازديادًا." },
+        { "id": "c", "label": "C’est une exception.", "correct": false, "feedback": "Pas encore : il n’y a pas de mot comme إلّا." },
+        { "id": "d", "label": "C’est un tamyiz : « en confiance ».", "correct": true, "feedback": "Oui : il dit sous quel rapport l’on augmente." }
+      ],
+      "solution": "**Un tamyiz** : « croissez en confiance », c’est-à-dire ayez encore plus confiance."
+    },
+    {
+      "id": "af-relief-ne-que",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez avec لا … إلّا : « Je ne bois que le thé. » (boire : شرب، يشرب ; le thé : الشاي). Un verbe et deux petits mots.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "لا, puis « je bois ».",
+        "إلّا vient juste avant ce que l’on garde."
+      ],
+      "answers": [
+        "لَا أَشْرَبُ إِلَّا الشَّايَ",
+        "لا أشرب إلا الشاي"
+      ],
+      "feedback": [
+        { "match": "لَا أَشْرَبُ فَقَطِ الشَّايَ", "message": "Presque : avec la négation, « que » se dit إلّا." },
+        { "match": "لا أشرب فقط الشاي", "message": "Presque : avec la négation, « que » se dit إلّا." },
+        { "match": "أَشْرَبُ إِلَّا الشَّايَ", "message": "Presque : il faut la négation لا devant le verbe." },
+        { "match": "أشرب إلا الشاي", "message": "Presque : il faut la négation لا devant le verbe." },
+        { "match": "مَا أَشْرَبُ إِلَّا الشَّايَ", "message": "Presque : la phrase se comprend, mais on demande لا." },
+        { "match": "ما أشرب إلا الشاي", "message": "Presque : la phrase se comprend, mais on demande لا." },
+        { "match": "لا أشرب إلا الشاى", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**لا أشرب إلّا الشايَ.** Sans لا et إلّا, on aurait أشرب الشايَ : accusatif."
+    },
+    {
+      "id": "af-relief-lui-meme",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Complétez : جاء المدير … (« le directeur lui-même »). Un mot, avec نفس et un pronom.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le pronom renvoie au directeur : « de lui ».",
+        "نفس + ـه"
+      ],
+      "answers": [
+        "نَفْسُهُ",
+        "نفسه"
+      ],
+      "feedback": [
+        { "match": "نَفْس", "message": "Presque : ajoutez le pronom qui renvoie au directeur : نفسه." },
+        { "match": "نفس", "message": "Presque : ajoutez le pronom qui renvoie au directeur : نفسه." },
+        { "match": "عَيْنُهُ", "message": "Presque : c’est juste aussi, mais on demande نفس." },
+        { "match": "عينه", "message": "Presque : c’est juste aussi, mais on demande نفس." },
+        { "match": "أَنْفُسُهُمْ", "message": "Presque : c’est le pluriel, « eux-mêmes »." },
+        { "match": "أنفسهم", "message": "Presque : c’est le pluriel, « eux-mêmes »." }
+      ],
+      "solution": "**نفسه.** Le mot prend le cas du nom : ici le nominatif, نفسُه."
+    },
+    {
+      "id": "af-relief-hier",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « C’est hier que nous sommes arrivés. » (hier : أمس ; arriver : وصل). Deux mots.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le mot mis en valeur passe en tête.",
+        "« Nous sommes arrivés » tient en un mot."
+      ],
+      "answers": [
+        "أَمْسِ وَصَلْنَا",
+        "أمس وصلنا"
+      ],
+      "feedback": [
+        { "match": "وَصَلْنَا أَمْسِ", "message": "Presque : c’est la phrase neutre. Pour « c’est… que », mettez أمس en tête." },
+        { "match": "وصلنا أمس", "message": "Presque : c’est la phrase neutre. Pour « c’est… que », mettez أمس en tête." },
+        { "match": "هُوَ أَمْسِ أَنَّنَا وَصَلْنَا", "message": "Presque : pas de « c’est » ni de « que » en arabe : أمس وصلنا." },
+        { "match": "هو أمس أننا وصلنا", "message": "Presque : pas de « c’est » ni de « que » en arabe : أمس وصلنا." }
+      ],
+      "solution": "**أمسِ وصلنا.** Le complément de temps avance, rien ne s’ajoute."
+    },
+    {
+      "id": "af-relief-rejoui",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Complétez par le complément absolu de فرح : فرحت … شديدًا (« je me suis beaucoup réjoui »). Un mot, le masdar à l’accusatif.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Le masdar est فَرَح.",
+        "À l’accusatif indéfini, il prend un alif."
+      ],
+      "answers": [
+        "فَرَحًا",
+        "فرحا"
+      ],
+      "feedback": [
+        { "match": "فَرَح", "message": "Presque : à l’accusatif indéfini, il faut l’alif : فرحًا." },
+        { "match": "فرح", "message": "Presque : à l’accusatif indéfini, il faut l’alif : فرحًا." },
+        { "match": "الْفَرَحَ", "message": "Presque : le complément absolu est ici indéfini, comme شديدًا." },
+        { "match": "الفرح", "message": "Presque : le complément absolu est ici indéfini, comme شديدًا." }
+      ],
+      "solution": "**فَرَحًا** : فرحت فرحًا شديدًا, « je me suis réjoui d’une grande joie »."
+    },
+    {
+      "id": "af-relief-karim",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « C’est Nour qui a fermé la porte. » (commencez par نور ; fermer : أغلق ; la porte : الباب)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Nour est celle qui… » : un pronom, puis la relative.",
+        "هي التي"
+      ],
+      "answers": [
+        "نُورُ هِيَ الَّتِي أَغْلَقَتِ الْبَابَ",
+        "نور هي التي أغلقت الباب",
+        "نُورٌ هِيَ الَّتِي أَغْلَقَتِ الْبَابَ"
+      ],
+      "feedback": [
+        { "match": "نُورُ هِيَ الَّذِي أَغْلَقَ الْبَابَ", "message": "Presque : Nour est une femme : التي, et le verbe au féminin, أغلقت." },
+        { "match": "نور هي الذي أغلق الباب", "message": "Presque : Nour est une femme : التي, et le verbe au féminin, أغلقت." },
+        { "match": "نُورُ الَّتِي أَغْلَقَتِ الْبَابَ", "message": "Presque : sans هي, c’est « Nour, qui a fermé la porte… »." },
+        { "match": "نور التي أغلقت الباب", "message": "Presque : sans هي, c’est « Nour, qui a fermé la porte… »." },
+        { "match": "نُورُ أَغْلَقَتِ الْبَابَ", "message": "Presque : c’est la phrase neutre. Pour « c’est… qui » : هي التي." },
+        { "match": "نور أغلقت الباب", "message": "Presque : c’est la phrase neutre. Pour « c’est… qui » : هي التي." },
+        { "match": "نور هى التى أغلقت الباب", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**نور هي التي أغلقت الباب.** Pronom et relative mettent le sujet en valeur."
+    }
+  ]
+}

@@ -187,7 +187,7 @@ const has = (header, list) => {
   return list.some((k) => (/^[a-z ]+$/.test(k) ? new RegExp(`(^|[^a-z])${k}([^a-z]|$)`).test(h) : h.includes(k)));
 };
 /** Headers of a reading column: the word in another script (pinyin, kana, a transliteration), which practice may accept. */
-const READING_HEADERS = ["pinyin", "romaji", "rōmaji", "reading", "readings", "latin letters", "transliteration", "roman", "said", "kana", "furigana", "拼音", "读法", "يُقرأ", "تُقرأ", "transcription", "transcripción", "translittération", "se lee", "leído", "lu"];
+const READING_HEADERS = ["pinyin", "romaji", "rōmaji", "reading", "readings", "latin letters", "transliteration", "roman", "said", "kana", "furigana", "拼音", "读法", "يُقرأ", "تُقرأ", "transcription", "transcripción", "translittération", "se lee", "leído", "lu", "se lit"];
 /** Headers of a column about how a word sounds: neither its meaning nor a reading. */
 const SOUND_HEADERS = ["sounds like", "sound like", "sound", "heard", "how it is usually heard", "said as", "pronunciation", "pronounced", "ipa", "stress", "syllables", "rhymes", "发音", "音标", "读音", "重读", "重音", "音节", "النطق", "نطق", "يُنطق", "اللفظ", "prononciation", "pronunciación", "pronúncia", "se pronuncia", "उच्चारण", "উচ্চারণ", "matamshi", "sauti", "pronuncia-se", "soa como", "como soa"];
 /** Headers of a column about how words sound: a pronunciation table. */
