@@ -1,7 +1,7 @@
 /**
  * The vocabulary achievements (the "words" group of src/lib/achievements.ts): each measured from the
  * vocabulary practice's own records (`vocab`, src/lib/vocab-progress.ts) against the word totals the
- * catalogue serves, which come from the lessons' committed vocab.json; and, like every achievement,
+ * catalogue serves, which come from the committed counts (content/vocabulary); and, like every achievement,
  * nothing stored and nothing unlocked while progress is off.
  */
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -10,7 +10,7 @@ import { syncAchievements } from "@lumenary/core/achievements";
 import { emptyProgress } from "@lumenary/core/progress";
 import { ACHIEVEMENTS, type VocabTotals } from "@/lib/achievements";
 import { courses } from "@/lib/site";
-import { MIN_ROUND, courseVocab, lessonWords } from "@/lib/vocab";
+import { MIN_ROUND, courseVocab, vocabIndex } from "@/lib/vocab";
 import type { StoreWithVocab } from "@/lib/vocab-progress";
 import { readKey, vocabKey, withVocabAttempt, type VocabRecords } from "@/lib/vocab-round";
 import { GET } from "@/app/achievements.json/route";
@@ -29,20 +29,17 @@ const write = (course: string, words: string[], level?: string): [string, boolea
 const levelWords = (course: string, level: string) => [...new Set(courseVocab(course).find((l) => l.id === level)!.words.map((w) => w.w.normalize("NFC")))];
 
 describe("the word totals in the catalogue", () => {
-  it("are each level's distinct words, as the lessons' vocab.json list them", async () => {
+  it("are the committed counts of each course's words (content/vocabulary)", async () => {
     const { site } = await served;
     for (const c of courses.getCourses()) {
       const totals = site.vocab[c.path]!;
-      expect(totals, c.path).toBeDefined();
-      const all = new Set<string>();
-      for (const level of c.course.levels) {
-        const words = new Set(level.lessons.flatMap((slug) => lessonWords(c.path, slug).map((w) => w.word.normalize("NFC"))));
-        if (words.size >= MIN_ROUND) {
-          expect(totals.levels[level.id], `${c.path} ${level.id}`).toBe(words.size);
-          for (const w of words) all.add(w);
-        } else expect(totals.levels[level.id], `${c.path} ${level.id}`).toBeUndefined();
+      const index = vocabIndex(c.path);
+      for (const l of courseVocab(c.path)) {
+        expect(totals.levels[l.id], `${c.path} ${l.id}`).toBe(l.words.length);
+        expect(l.words.length, `${c.path} ${l.id}`).toBeGreaterThanOrEqual(MIN_ROUND);
       }
-      expect(totals.words, c.path).toBe(all.size);
+      expect(totals.words, c.path).toBe(new Set(courseVocab(c.path).flatMap((l) => l.words.map((w) => w.w.normalize("NFC")))).size);
+      expect(totals, c.path).toEqual({ levels: Object.fromEntries(index.levels.map((l) => [l.id, l.count])), words: index.words, moved: index.moved });
     }
   });
   it("cover every level of every course (each has a round)", async () => {
@@ -109,8 +106,8 @@ describe("measured from the word records", () => {
     expect(level(answers(...write("english", a1, "a1")))).toMatchObject({ have: a1.length, met: true });
   });
   it("complete a course only with every word of every level written right", async () => {
-    const levels = courses.getCourses().find((c) => c.path === "english")!.course.levels.map((l) => l.id);
-    const every = levels.flatMap((l) => write("english", levelWords("english", l), l));
+    const levels = courses.getCourses().find((c) => c.path === "yingyu")!.course.levels.map((l) => l.id);
+    const every = levels.flatMap((l) => write("yingyu", levelWords("yingyu", l), l));
     const whole = await results(answers(...every));
     expect(whole["vocab-course"]!.met).toBe(true);
     const missing = await results(answers(...every.slice(1).filter(([k]) => k !== every[0]![0])));

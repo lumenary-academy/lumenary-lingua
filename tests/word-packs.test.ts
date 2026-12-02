@@ -1,27 +1,27 @@
 /**
- * Word packs (src/lib/word-packs.ts): the apps carry no core-word set files, only their list; the list
- * names every shipped level of every course with its files, size and hash, exactly as the site serves
+ * Word packs (src/lib/word-packs.ts): the apps carry no set files, only their list and the lessons' words; the list
+ * names every level that has more words than its lessons teach, with its files, size and hash, exactly as the site serves
  * them; and a download is checked, stored whole or not at all, read back offline, replaced when the app
  * expects a newer version, and removed.
  */
 import { describe, expect, it } from "vitest";
 import { createHash } from "node:crypto";
 import { forApps } from "../scripts/mobile-web.mjs";
-import { packManifest, shippedLevels } from "@/lib/core-words";
 import { courses } from "@/lib/site";
+import { hasPack, packManifest, vocabIndex } from "@/lib/vocab";
 import { PackError, downloadPack, packState, readPackFile, removePack, sha256, type Pack, type PackStore } from "@/lib/word-packs";
 import { GET as manifestRoute } from "@/app/vocabulary/packs.json/route";
-import { GET as setRoute } from "@/app/vocabulary/[course]/core/[file]/route";
+import { GET as setRoute } from "@/app/vocabulary/[course]/words/[file]/route";
 import { read } from "./helpers";
 
 describe("the apps", () => {
-  it("carry no core-word set files, but the pack list, the lesson words and every page", () => {
-    expect(forApps("vocabulary/spanish/core/a1-001.json")).toBe(false);
-    expect(forApps("vocabulary/spanish/core/c2-036.html")).toBe(false);
-    expect(forApps("vocabulary/spanish/core")).toBe(false);
+  it("carry no set files, but the pack list, the lesson words and every page", () => {
+    expect(forApps("vocabulary/spanish/words/a1-001.json")).toBe(false);
+    expect(forApps("vocabulary/spanish/words/c2-036.html")).toBe(false);
+    expect(forApps("vocabulary/spanish/words")).toBe(false);
     expect(forApps("vocabulary/spanish/names-places/places-001.json")).toBe(false);
     expect(forApps("vocabulary/packs.json")).toBe(true);
-    expect(forApps("vocabulary/spanish/a1.json")).toBe(true);
+    expect(forApps("vocabulary/spanish/lessons.json")).toBe(true);
     expect(forApps("en/spanish/vocabulary/index.html")).toBe(true);
     expect(forApps("vocabulary")).toBe(true);
   });
@@ -32,12 +32,16 @@ describe("the apps", () => {
 
 describe("the pack list", () => {
   const manifest = packManifest();
-  it("lists every shipped level of every course, with its set files, size and SHA-256", () => {
-    const expected = courses.getCourses().flatMap((c) => shippedLevels(c.path).map((l) => `${c.path}/${l.id}`));
+  it("lists every level with words that no lesson teaches, with its set files, size and SHA-256", () => {
+    const expected = courses.getCourses().flatMap((c) =>
+      vocabIndex(c.path)
+        .levels.filter(hasPack)
+        .map((l) => `${c.path}/${l.id}`),
+    );
     expect(manifest.packs.map((p) => p.id).filter((id) => !/\/(places|names)$/.test(id))).toEqual(expected);
     expect(manifest.packs.length).toBeGreaterThan(0);
     for (const p of manifest.packs.filter((x) => !/\/(places|names)$/.test(x.id))) {
-      const level = shippedLevels(p.course).find((l) => l.id === p.level)!;
+      const level = vocabIndex(p.course).levels.find((l) => l.id === p.level)!;
       expect(p.files.length, p.id).toBe(level.sets.length);
       expect(p.hash, p.id).toMatch(/^[0-9a-f]{64}$/);
       expect(p.bytes, p.id).toBeGreaterThan(0);
@@ -57,7 +61,7 @@ describe("the pack list", () => {
 });
 
 describe("a download", () => {
-  const files = { "/vocabulary/x/core/a1-001.json": '{"words":["uno"]}', "/vocabulary/x/core/a1-002.json": '{"words":["dós"]}' };
+  const files = { "/vocabulary/x/words/a1-001.json": '{"words":["uno"]}', "/vocabulary/x/words/a1-002.json": '{"words":["dós"]}' };
   const pack: Pack = { id: "x/a1", course: "x", level: "a1", files: Object.keys(files), bytes: 0, hash: sha256(Object.values(files).join("")) };
   const memory = (): PackStore & { map: Map<string, string> } => {
     const map = new Map<string, string>();

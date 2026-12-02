@@ -7,14 +7,14 @@ They are part of progress tracking, which is off by default. A learner switches 
 The engine, the list, the unlock notice and the switch come from [@lumenary/core](https://github.com/lumenary-academy/lumenary-core) (`@lumenary/core/achievements`; its `docs/achievements.md` describes how they work). This site adds:
 
 - `src/lib/achievements.ts`: the list below. Ids are frozen: never rename or reuse one, because learners' browsers store them. `tests/achievements.test.ts` pins the list, checks every title and description exists in every locale, and checks the wording against a list of commercial and competitive words.
-- `src/app/achievements.json/route.ts` (`src/lib/catalogue.ts`): the catalogue (each course's levels and lessons, and how many exercises each lesson has; and, as the site's own data, how many words each course and each level teaches), written to `/achievements.json` by the static export.
+- `src/app/achievements.json/route.ts` (`src/lib/catalogue.ts`): the catalogue (each course's levels and lessons, and how many exercises each lesson has; and, as the site's own data, how many words each course and each level has), written to `/achievements.json` by the static export.
 - `src/app/[locale]/progress/page.tsx` and `src/components/Achievements.tsx`: the progress page (the switch, lessons opened and exercises solved in each course, the achievements) and the notice in the layout.
 
 ## What is recorded
 
 - **Lessons opened**: a course's lesson page records `"<course>/<slug>"` (`spanish/sounds-and-greetings`) when it opens.
 - **Exercises solved**: each exercise, by id, with the lessons it was solved in. An exercise counts towards a lesson, level or course only where it was solved there.
-- **Words practised**: in the vocabulary practice, each word answered, under `vocab` in the same store (see the README's "Vocabulary practice"): in Write keyed `vocab:<course>/<word>`, in Read `vocab-read:<course>/<word>`, with right answers, tries, and `in`, the levels it was answered right in. Names and places are kept in the same map under `place:` and `name:` (`vocab:<course>/place:Alemania`) and count for no achievement.
+- **Words practised**: in the vocabulary practice, each word answered, under `vocab` in the same store (see the README's "Vocabulary practice"): in Write keyed `vocab:<course>/<word>`, in Read `vocab-read:<course>/<word>`, with right answers, tries, and `in`, the word's level. Names and places are kept in the same map under `place:` and `name:` (`vocab:<course>/place:Alemania`) and count for no achievement.
 
 ### How the words are counted
 
@@ -23,7 +23,8 @@ The "Words" achievements read those records through @lumenary/core's `custom` me
 - **A word is a course's word**: its key is the course and the word. The same word in two courses (English taught in English and English taught in French both teach "hello") counts once in each, so twice in the totals.
 - **Written correctly** means right at least once in Write, whatever came before or after: a word missed and then written right counts; a word only ever missed does not.
 - **`words-read-100`** counts Read's records alone, words whose meaning was chosen right at least once. Read and Write never count for each other.
-- **A level** (`vocab-level`) counts the words written right in that level's practice (a level's round or one of its lessons' rounds), against the level's distinct words. **A course** (`vocab-course`) counts every word of the course written right, against the course's distinct words; a word met in two levels counts once there. Both totals come from the lessons' committed `vocab.json` (`vocabTotals` in `src/lib/vocab.ts`), served in `/achievements.json`, so they are right before a learner opens a level; a level with fewer than four words, too few for a round, is left out. Words written on 1 December 2026 before levels were recorded count towards the word totals and the whole course, but not towards a level.
+- **A level** (`vocab-level`) counts the words of that level written right, in a set or in a lesson's round, against all the level's words. **A course** (`vocab-course`) counts every word of the course written right, against all its words, from A1 to C2: 460 to 20,576, depending on the course. A word is in one level only (see the README's "One list per course"). Both totals come from the committed counts in `content/vocabulary/` (`vocabTotals` in `src/lib/vocab.ts`), served in `/achievements.json`, so they are right before a learner opens a level. Names and places are not in them.
+- **Records from before the lesson words and the core words became one list** (2 December 2026) still count, unchanged. Each key is the same. Their `in` names a lesson's level, or `core-<band>`; `core-a1` counts for A1, and a word whose level moved counts for the level it has now (`moved` in the catalogue; `levelOfRecord`). Achievements already unlocked stay unlocked. Words written on 1 December 2026 before levels were recorded count towards the word totals and the whole course, but not towards a level.
 - **`vocab-courses-2`** counts courses with any word answered, in Read or Write, right or not.
 
 "A course" below is any one course: the progress shown for "Level A1 practised" is the course nearest to it.

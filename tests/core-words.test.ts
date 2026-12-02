@@ -12,10 +12,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { checkText } from "@lumenary/core/exercises";
 import { courseIds, readCourse } from "../scripts/vocab-extract.mjs";
-import { CORE_ROOT, coreIndex, coreSetFile, coreSetWords, shippedLevels, type CoreWord } from "@/lib/core-words";
+import { lessonWords } from "../scripts/vocab-build.mjs";
+import { CORE_ROOT, coreIndex, coreSetWords, shippedLevels, type CoreWord } from "@/lib/core-words";
 import { courseVocab } from "@/lib/vocab";
 import { vocabKey, writeAnswers, type LevelWord } from "@/lib/vocab-round";
-import { GET, generateStaticParams } from "@/app/vocabulary/[course]/core/[file]/route";
 import { ROOT, exists, json, read } from "./helpers";
 
 /** The courses with core words (the others have none yet, and their pages show none). */
@@ -103,7 +103,7 @@ describe("every course", () => {
           return x;
         };
         const lesson = new Map<string, Set<string>>();
-        for (const level of courseVocab(id)) for (const w of level.words) lesson.set(loose(w.w), (lesson.get(loose(w.w)) ?? new Set()).add(w.w));
+        for (const w of lessonWords(id)) lesson.set(loose(w.word), (lesson.get(loose(w.word)) ?? new Set()).add(w.word));
         for (const w of all) {
           const same = lesson.get(loose(w.w));
           if (same?.size === 1) expect(w.w, id).toBe([...same][0]);
@@ -139,14 +139,13 @@ describe("the method", () => {
   });
 });
 
-/** A core word's practice entry, found by its text. */
+/** A word's practice entry, found by its text. */
 function find(course: string, word: string): LevelWord {
-  for (const l of shippedLevels(course))
-    for (const s of l.sets) {
-      const w = coreSetFile(course, l.id, s.n).words.find((x) => x.w === word);
-      if (w) return w;
-    }
-  throw new Error(`${course}: no core word ${word}`);
+  const w = courseVocab(course)
+    .flatMap((l) => l.words)
+    .find((x) => x.w === word);
+  if (!w) throw new Error(`${course}: no word ${word}`);
+  return w;
 }
 const accepts = (w: LevelWord, typed: string) => checkText(typed, writeAnswers(w)) === "right";
 const firstWith = (course: string, test: (w: CoreWord) => boolean) => words(course).find(test)!;
@@ -188,29 +187,6 @@ describe("Write accepts the course's widened answers", () => {
     const all = words("spanish").map((w) => w.w);
     for (const lemma of ["estar", "ser", "la casa", "tener", "ir"]) expect(all, lemma).toContain(lemma);
     for (const form of ["estoy", "está", "estaba", "casas", "tengo", "fue"]) expect(all, form).not.toContain(form);
-  });
-});
-
-describe("the files the browser loads", () => {
-  const params = generateStaticParams();
-  it("are one JSON file and one HTML table per set of every course", () => {
-    const sets = ids.flatMap((id) => shippedLevels(id).flatMap((l) => l.sets.map(() => 1))).length;
-    expect(params.length).toBe(sets * 2);
-  });
-  it("give a set's words with Write's answers, and the same words as a table", async () => {
-    const res = await GET(new Request("http://x"), { params: Promise.resolve({ course: "spanish", file: "a1-001.json" }) });
-    const file = (await res.json()) as { words: LevelWord[]; level: string };
-    expect(file.level).toBe("a1");
-    expect(file.words.length).toBe(100);
-    const html = await (await GET(new Request("http://x"), { params: Promise.resolve({ course: "spanish", file: "a1-001.html" }) })).text();
-    expect(html).toContain("<table>");
-    for (const w of file.words.slice(0, 5)) expect(html).toContain(w.w);
-    expect(html).toMatch(/wordfreq/);
-  });
-  it("are small: no set file over 40 kB", () => {
-    for (const id of ids)
-      for (const l of shippedLevels(id))
-        for (const s of l.sets) expect(JSON.stringify(coreSetFile(id, l.id, s.n)).length, `${id} ${l.id} ${s.n}`).toBeLessThan(40_000);
   });
 });
 

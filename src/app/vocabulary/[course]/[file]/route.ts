@@ -1,17 +1,17 @@
 import { courses } from "@/lib/site";
-import { levelFile } from "@/lib/vocab";
+import { lessonWordsFile } from "@/lib/vocab";
 
-// The static export writes one file per level of each course, /vocabulary/<course>/<level>.json: the
-// level's words, with the answers Write accepts. The vocabulary page loads only the level a learner
-// practises (src/components/VocabPractice.tsx).
+// The static export writes one file per course, /vocabulary/<course>/lessons.json: the words its lessons teach,
+// for the lessons' own rounds on the vocabulary page (src/components/VocabPractice.tsx). The apps carry it, so
+// those rounds work before any word pack is downloaded.
 export const dynamic = "force-static";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return courses.getCourses().flatMap((c) => c.course.levels.map((l) => ({ course: c.path, file: `${l.id}.json` })));
+  return courses.getCourses().map((c) => ({ course: c.path, file: "lessons.json" }));
 }
 
 export async function GET(_request: Request, { params }: { params: Promise<{ course: string; file: string }> }) {
-  const { course, file } = await params;
-  return Response.json(levelFile(course, file.replace(/\.json$/, "")));
+  const { course } = await params;
+  return Response.json(lessonWordsFile(course));
 }

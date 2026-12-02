@@ -32,19 +32,30 @@ import { NAME_PLACE, parseVocabKey, type Mode } from "@/lib/vocab-round";
 export const LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"] as const;
 
 /**
- * How many words each course teaches, from its lessons' vocab.json (src/lib/vocab.ts, `vocabTotals`):
- * per level, its distinct words; and the course's distinct words, a word met in two levels once.
+ * How many words each course has, from its committed list (content/vocabulary/<course>.json; src/lib/vocab.ts,
+ * `vocabTotals`): per level and in all. A word is in one level only. `moved` gives the level of each word that older
+ * records may name under another level.
  */
 export interface VocabTotals {
-  vocab: Record<string, { levels: Record<string, number>; words: number }>;
+  vocab: Record<string, { levels: Record<string, number>; words: number; moved?: Record<string, string> }>;
 }
 
-/** The distinct words answered right (Write's or Read's), each with its course and the levels it was answered right in. */
+/**
+ * The level a word written right counts for, or null. Records name the level practised (`in`). Older ones name the
+ * lesson's level, or `core-<band>` for a core word; since the two lists became one, a word that both had, or that
+ * two levels taught, counts for its one level (`moved`). A record with no level counts for none.
+ */
+export function levelOfRecord(word: string, levels: readonly string[], moved: Record<string, string> = {}): string | null {
+  if (levels.length === 0) return null;
+  return Object.hasOwn(moved, word) ? moved[word]! : levels.at(-1)!.replace(/^core-/, "");
+}
+
+/** The distinct words answered right (Write's or Read's), each with its course and the levels its record names. */
 function answeredRight(p: StoreWithVocab, mode: Mode) {
-  const out: { course: string; levels: string[] }[] = [];
+  const out: { course: string; word: string; levels: string[] }[] = [];
   for (const [key, rec] of Object.entries(p.vocab ?? {})) {
     const parsed = parseVocabKey(key);
-    if (parsed?.mode === mode && rec && rec.right > 0 && !NAME_PLACE.test(parsed.word)) out.push({ course: parsed.course, levels: rec.in ?? [] });
+    if (parsed?.mode === mode && rec && rec.right > 0 && !NAME_PLACE.test(parsed.word)) out.push({ course: parsed.course, word: parsed.word, levels: rec.in ?? [] });
   }
   return out;
 }
@@ -59,13 +70,16 @@ export const wordsWritten = (n: number) => custom<StoreWithVocab>((p) => tally(a
 /** Distinct words whose meaning was chosen correctly in Read, across courses, at least `n`. */
 export const wordsRead = (n: number) => custom<StoreWithVocab>((p) => tally(answeredRight(p, "read").length, n));
 /**
- * Every word of one level of one course written correctly in that level's practice (a word's record
- * says which levels, `in`). The level nearest to done is shown; totals come from the catalogue.
+ * Every word of one level of one course written correctly (`levelOfRecord` says which level a word counts for). The
+ * level nearest to done is shown; totals come from the catalogue.
  */
 export const vocabLevel = () =>
   custom<StoreWithVocab, VocabTotals>((p, site) => {
     const done = new Map<string, number>();
-    for (const w of answeredRight(p, "write")) for (const l of new Set(w.levels)) done.set(`${w.course}/${l}`, (done.get(`${w.course}/${l}`) ?? 0) + 1);
+    for (const w of answeredRight(p, "write")) {
+      const level = levelOfRecord(w.word, w.levels, site?.vocab[w.course]?.moved);
+      if (level) done.set(`${w.course}/${level}`, (done.get(`${w.course}/${level}`) ?? 0) + 1);
+    }
     return closest(Object.entries(site?.vocab ?? {}).flatMap(([course, c]): Tally[] => Object.entries(c.levels).map(([l, need]) => tally(done.get(`${course}/${l}`) ?? 0, need))));
   });
 /** Every word of one course, all its levels, written correctly. The course nearest to done is shown. */

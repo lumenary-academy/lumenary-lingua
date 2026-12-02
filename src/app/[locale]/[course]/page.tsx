@@ -3,8 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, BookOpen } from "lucide-react";
 import { CourseOverview } from "@lumenary/core/course";
-import { coreSummary, formatters } from "@/lib/core-words";
 import { courseSite, courses, href, i18n } from "@/lib/site";
+import { formatters, vocabSummary } from "@/lib/vocab";
 
 export const dynamicParams = false;
 
@@ -27,11 +27,11 @@ export default async function CoursePage({ params }: Params) {
   if (!c || c.course.locale !== locale) notFound();
   const t = await i18n.getT(locale);
   // The course's vocabulary practice, under the course's header (src/app/[locale]/[course]/vocabulary/),
-  // with what its core words amount to: what C2 means, plainly.
-  const core = coreSummary(c.path);
+  // with what its words amount to: the share of everyday text they cover, plainly.
+  const core = vocabSummary(c.path);
   const { num, pct } = formatters(locale);
   const short = (id: string) => c.course.levels.find((l) => l.id === id)?.short ?? id.toUpperCase();
-  // every shipped level's words, and the share of everyday text they cover: the real figure, 98% or not
+  // every level that has core words, and the share of everyday text they cover: the real figure, 98% or not
   const coreText = core ? t("vocab.core.courseText", { n: num(core.words), pct: pct(core.coverage), levels: `${short(core.levels[0]!)}–${short(core.levels.at(-1)!)}` }) : null;
   const vocabulary = (
     <div className="container-page pt-10">
