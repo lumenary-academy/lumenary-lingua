@@ -1,0 +1,262 @@
+{
+  "lesson": "khabar-o-rasta",
+  "exercises": [
+    {
+      "id": "ib-khabar-there-are-am",
+      "type": "choice",
+      "prompt": "*______ three mangoes on the table.* (টেবিলে তিনটে আম আছে।)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "এটি মালিকের “আছে” নয়, জায়গার “আছে”।",
+        "আম একটা, না একাধিক?"
+      ],
+      "solution": "**There are**: কোথাও কিছু আছে বলতে *There is / are*; তিনটে আম, তাই *are*।",
+      "options": [
+        { "id": "a", "label": "There is", "correct": false, "feedback": "প্রায়: *There* ঠিক, কিন্তু তিনটে আম, তাই *are*।" },
+        { "id": "b", "label": "There have", "correct": false, "feedback": "এখনো না: “আছে” দেখে *have* মনে আসে, কিন্তু এখানে কোনো মালিক নেই।" },
+        { "id": "c", "label": "They are", "correct": false, "feedback": "এখনো না: *They are* মানে “ওগুলো হলো”।" },
+        { "id": "d", "label": "There are", "correct": true, "feedback": "ঠিক! একাধিক, তাই *are*।" }
+      ]
+    },
+    {
+      "id": "ib-khabar-ogononajoggo",
+      "type": "choice",
+      "prompt": "কোন শব্দটি ইংরেজিতে **গোনা যায় না**, তাই আগে *a* আর শেষে *-s* বসে না?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "কোনটির বেলায় “কয়টা” নয়, “কতটা” বলবেন?",
+        "কোনটি চামচ দিয়ে মাপেন?"
+      ],
+      "solution": "**sugar**: চিনি মাপা যায়, গোনা যায় না। তাই *some sugar*, *two spoons of sugar*।",
+      "options": [
+        { "id": "a", "label": "potato", "correct": false, "feedback": "এখনো না: আলু গোনা যায়: *two potatoes*।" },
+        { "id": "b", "label": "sugar", "correct": true, "feedback": "একদম ঠিক! চিনি মাপি, গুনি না।" },
+        { "id": "c", "label": "egg", "correct": false, "feedback": "এখনো না: ডিম গোনা যায়: *six eggs*।" },
+        { "id": "d", "label": "onion", "correct": false, "feedback": "এখনো না: পেঁয়াজ গোনা যায়: *an onion*, *three onions*।" }
+      ]
+    },
+    {
+      "id": "ib-khabar-ek-glass-dudh",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ইংরেজিতে লিখুন (চারটি শব্দ): **এক গ্লাস দুধ**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "বাংলায় “গ্লাস” আর “দুধ” পাশাপাশি; ইংরেজিতে মাঝে একটি ছোট শব্দ।",
+        "*a glass* + সেই শব্দ + *milk*।"
+      ],
+      "solution": "**a glass of milk**। পাত্র আর জিনিসের মাঝে *of* লাগে।",
+      "answers": ["a glass of milk", "one glass of milk", "1 glass of milk"],
+      "feedback": [
+        { "match": "a glass milk", "message": "প্রায়: মাঝে *of* চাই।" },
+        { "match": "one glass milk", "message": "প্রায়: মাঝে *of* চাই।" },
+        { "match": "glass of milk", "message": "প্রায়: শুরুতে *a* দিন।" },
+        { "match": "a milk glass", "message": "এখনো না: এটি দুধ খাওয়ার গ্লাস, খালিও হতে পারে! *a glass of milk*।" },
+        { "match": "a glass of milks", "message": "প্রায়: *milk* গোনা যায় না, তাই *-s* নেই।" }
+      ]
+    },
+    {
+      "id": "ib-khabar-kachhe-pharmacy",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ইংরেজিতে লিখুন (*Is* দিয়ে শুরু; শেষে *near here*): **কাছে কি কোনো ওষুধের দোকান আছে?** (শব্দ: *pharmacy*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*There is…* বাক্যকে প্রশ্ন করুন: *is* আগে।",
+        "একটি দোকান, তাই *pharmacy*-র আগে একটি ছোট শব্দ।"
+      ],
+      "solution": "**Is there a pharmacy near here?** “কি … আছে” = *Is there*; “কোনো” = *a*।",
+      "answers": ["Is there a pharmacy near here", "Is there any pharmacy near here"],
+      "feedback": [
+        { "match": "Is there pharmacy near here", "message": "প্রায়: *pharmacy*-র আগে *a* চাই।" },
+        { "match": "Is a pharmacy near here", "message": "প্রায়: *there* বাদ পড়েছে: *Is there a…*" },
+        { "match": "There is a pharmacy near here", "message": "প্রায়: প্রশ্নে *is* আগে আসে: *Is there…?*" },
+        { "match": "Is there the pharmacy near here", "message": "প্রায়: কোনো একটা দোকান, এখনো চেনা নয়, তাই *a*।" },
+        { "match": "Is there a pharmacy here near", "message": "প্রায়: প্রিপোজিশন আগে: *near here*।" },
+        { "match": "Is have a pharmacy near here", "message": "এখনো না: মালিক নেই, তাই *have* নয়: *Is there…*" }
+      ]
+    },
+    {
+      "id": "ib-khabar-any-lobon",
+      "type": "choice",
+      "prompt": "*There isn't ______ salt in the kitchen.* (রান্নাঘরে লবণ / নুন নেই।)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "বাক্যে *isn't* আছে, অর্থাৎ “নেই”।",
+        "“আছে” বাক্যে *some*। “নেই” বাক্যে?"
+      ],
+      "solution": "**any**: “নেই” বাক্যে *any*। লবণ / নুন গোনা যায় না, তাই *a* বা *many* নয়।",
+      "options": [
+        { "id": "a", "label": "any", "correct": true, "feedback": "ঠিক! “নেই” বাক্যে *any*।" },
+        { "id": "b", "label": "some", "correct": false, "feedback": "প্রায়: *some* বসে “আছে” বাক্যে: *There's some salt*।" },
+        { "id": "c", "label": "a", "correct": false, "feedback": "এখনো না: *salt* গোনা যায় না, তাই *a* বসে না।" },
+        { "id": "d", "label": "many", "correct": false, "feedback": "এখনো না: *many* গোনা যায় এমন জিনিসের সঙ্গে।" }
+      ]
+    },
+    {
+      "id": "ib-khabar-how-many-kola",
+      "type": "choice",
+      "prompt": "ফলওয়ালা জানতে চাইছেন, আপনি কয়টা কলা নেবেন। কোন প্রশ্নটি ঠিক?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“কয়টা”, না “কতটা”?",
+        "গোনা যায় এমন জিনিস, আর বহুবচন।"
+      ],
+      "solution": "**How many bananas would you like?** “কয়টা” = *how many*, আর তার পরে বহুবচন।",
+      "options": [
+        { "id": "a", "label": "How much bananas would you like?", "correct": false, "feedback": "প্রায়: *how much* “কতটা”। কলা গোনা যায়।" },
+        { "id": "b", "label": "How many banana would you like?", "correct": false, "feedback": "প্রায়: *how many* ঠিক, কিন্তু পরে বহুবচন: *bananas*।" },
+        { "id": "c", "label": "How many bananas would you like?", "correct": true, "feedback": "চমৎকার!" },
+        { "id": "d", "label": "How much is a banana?", "correct": false, "feedback": "এখনো না: বাক্যটি ঠিক, কিন্তু এটি দামের প্রশ্ন।" }
+      ]
+    },
+    {
+      "id": "ib-khabar-chini-chawa",
+      "type": "text",
+      "lang": "en",
+      "prompt": "রেস্তোরাঁয় ভদ্রভাবে চান (*Can I* বা *Could I* দিয়ে শুরু): **আমাকে একটু চিনি দেবেন?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ছাঁচ: *Can I* + “পাওয়া”-র ক্রিয়া + কী চাই।",
+        "“একটু” = *some*; প্রশ্ন হলেও চাওয়ার সময় *some*।"
+      ],
+      "solution": "**Can I have some sugar, please?** (বা *Could I have…*) *can* আর *could*-এর পরে মূল রূপ *have*।",
+      "answers": ["Can I have some sugar", "Could I have some sugar", "Can I have some sugar please", "Can I have some sugar, please", "Could I have some sugar please", "Could I have some sugar, please", "Can I please have some sugar", "Could I please have some sugar", "Can I have a little sugar", "Could I have a little sugar", "Can I have a little sugar please", "Can I have a little sugar, please", "Could I have a little sugar please", "Could I have a little sugar, please", "Can I get some sugar", "Could I get some sugar", "Can I get some sugar please", "Can I get some sugar, please", "Could I get some sugar please", "Could I get some sugar, please"],
+      "feedback": [
+        { "match": "Can I have sugar", "message": "প্রায়: “একটু” বোঝাতে *some* জুড়ুন।" },
+        { "match": "Can I have a sugar", "message": "প্রায়: *sugar* গোনা যায় না: *some sugar*।" },
+        { "match": "Can I have any sugar", "message": "প্রায়: কিছু চাইতে প্রশ্নেও *some*।" },
+        { "match": "Can I to have some sugar", "message": "প্রায়: *can*-এর পরে *to* বসে না।" },
+        { "match": "Give me some sugar", "message": "প্রায়: হুকুমের মতো শোনায়। *Can I have…?* দিয়ে চান।" },
+        { "match": "Can you have some sugar", "message": "এখনো না: এতে মনে হবে, অন্যজন চিনি নিতে পারেন কি না। চাইছেন আপনি: *Can I…*" }
+      ]
+    },
+    {
+      "id": "ib-khabar-like-na-id-like",
+      "type": "choice",
+      "prompt": "চায়ের দোকানে অর্ডার দিচ্ছেন। কোনটি ভদ্র, আর অর্থও ঠিক?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*I like…* মানে “আমার ভালো লাগে”। সেটা কি অর্ডার?",
+        "*would*-এর ছোট রূপ যেখানে আছে, সেটি দেখুন।"
+      ],
+      "solution": "**I'd like a cup of tea, please.** *I'd like* = *I would like*, “আমি নিতে চাই”। *I like* শুধু পছন্দের কথা।",
+      "options": [
+        { "id": "a", "label": "I like a cup of tea.", "correct": false, "feedback": "প্রায়: এটি পছন্দের কথা। অর্ডার দিতে *I'd like*।" },
+        { "id": "b", "label": "I'd like a cup of tea, please.", "correct": true, "feedback": "বাহ! ভদ্র আর পরিষ্কার।" },
+        { "id": "c", "label": "Give me a tea.", "correct": false, "feedback": "এখনো না: বোঝা যায়, তবে হুকুমের মতো শোনায়।" },
+        { "id": "d", "label": "You give tea.", "correct": false, "feedback": "এখনো না: বাংলার “চা দেবেন” থেকে এসেছে; ইংরেজিতে *I'd like…* বা *Can I have…*" }
+      ]
+    },
+    {
+      "id": "ib-khabar-dakghorer-pashe",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ইংরেজিতে লিখুন (*The* দিয়ে শুরু): **বেকারিটা ডাকঘরের পাশে।** (শব্দ: *bakery*, *post office*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "বাংলায় ক্রিয়া নেই; ইংরেজিতে *is* লাগবে।",
+        "“পাশে” = দুটি শব্দ, *next…*, আর তা বসে *the post office*-এর আগে।"
+      ],
+      "solution": "**The bakery is next to the post office.** “পাশে” বাংলায় পরে, *next to* ইংরেজিতে আগে। দুটোর আগেই *the*।",
+      "answers": ["The bakery is next to the post office", "The bakery's next to the post office", "The bakery is beside the post office", "The bakery's beside the post office", "The bakery is by the post office", "The bakery's by the post office"],
+      "feedback": [
+        { "match": "The bakery is next the post office", "message": "প্রায়: *next*-এর পরে *to* চাই।" },
+        { "match": "The bakery is next to post office", "message": "প্রায়: *post office*-এর আগেও *the* চাই।" },
+        { "match": "The bakery next to the post office", "message": "প্রায়: *is* বাদ পড়েছে।" },
+        { "match": "The bakery is the post office next to", "message": "প্রায়: প্রিপোজিশন আগে: *next to the post office*।" },
+        { "match": "The bakery is near the post office", "message": "প্রায়: *near* মানে “কাছে”। “ঠিক পাশে” = *next to*।" },
+        { "match": "The bakery is besides the post office", "message": "প্রায়: *besides* মানে “তা ছাড়া”। “পাশে” = *beside* বা *next to*।" }
+      ]
+    },
+    {
+      "id": "ib-khabar-a-tarpor-the",
+      "type": "choice",
+      "prompt": "*There's ______ garden behind our school. ______ garden is beautiful.* (আমাদের স্কুলের পেছনে একটা বাগান আছে। বাগানটা সুন্দর।)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“একটা বাগান”, তারপর “বাগানটা”।",
+        "প্রথমবার অচেনা, পরেরবার চেনা।"
+      ],
+      "solution": "**a … The**: প্রথমবার অচেনা (একটা বাগান) → *a*; পরেরবার চেনা (বাগানটা) → *The*।",
+      "options": [
+        { "id": "a", "label": "the … A", "correct": false, "feedback": "এখনো না: উল্টে গেছে। প্রথমে *a*, চেনা হলে *the*।" },
+        { "id": "b", "label": "a … A", "correct": false, "feedback": "প্রায়: দ্বিতীয়বার আমরা জানি কোন বাগান, তাই *The*।" },
+        { "id": "c", "label": "the … The", "correct": false, "feedback": "প্রায়: প্রথমবার শ্রোতা বাগানটা চেনেন না, তাই *a*।" },
+        { "id": "d", "label": "a … The", "correct": true, "feedback": "একদম ঠিক! একটা বাগান, তারপর বাগানটা।" }
+      ]
+    },
+    {
+      "id": "ib-khabar-dane-ghurun",
+      "type": "text",
+      "lang": "en",
+      "prompt": "একজনকে পথ বলুন (*Turn* দিয়ে শুরু): **ব্যাংকের কাছে ডানে ঘুরুন।** (শেষে *at the bank*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“ডানে”-র জন্য একটাই শব্দ; *to the* লাগে না।",
+        "*Turn* + ডান + *at the bank*।"
+      ],
+      "solution": "**Turn right at the bank.** *turn left / right*-এ *to* বা *the* নেই। কোথায় ঘুরবেন, তা *at* দিয়ে।",
+      "answers": ["Turn right at the bank", "Turn right at the bank please", "Turn right at the bank, please"],
+      "feedback": [
+        { "match": "Turn left at the bank", "message": "এখনো না: *left* মানে বাঁ। ডান = *right*।" },
+        { "match": "Turn to right at the bank", "message": "প্রায়: *to* ছাড়া: *Turn right*।" },
+        { "match": "Turn to the right at the bank", "message": "প্রায়: ভুল নয়, তবে পথ বলতে ছোট করে *Turn right*।" },
+        { "match": "Turn the right at the bank", "message": "প্রায়: *the* ছাড়া: *Turn right*।" },
+        { "match": "Turn right at bank", "message": "প্রায়: *bank*-এর আগে *the*।" },
+        { "match": "Turn write at the bank", "message": "প্রায়: বানান *right*। *write* মানে লেখা।" }
+      ]
+    },
+    {
+      "id": "ib-khabar-ulto-dike",
+      "type": "choice",
+      "prompt": "জাদুঘরটা স্টেশনের **উল্টো দিকে**, রাস্তার ওপারে। কোনটি ঠিক?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "মাঝে একটি রাস্তা আছে, দুটি বাড়ি মুখোমুখি।",
+        "“সামনে” আর “উল্টো দিকে” এক নয়।"
+      ],
+      "solution": "**The museum is opposite the station.** মাঝে রাস্তা, মুখোমুখি: *opposite*। *in front of* হলে জাদুঘরটা স্টেশনের ঠিক সামনে, একই দিকে।",
+      "options": [
+        { "id": "a", "label": "The museum is opposite the station.", "correct": true, "feedback": "ঠিক! মুখোমুখি = *opposite*।" },
+        { "id": "b", "label": "The museum is behind the station.", "correct": false, "feedback": "এখনো না: *behind* মানে “পেছনে”।" },
+        { "id": "c", "label": "The museum is between the station.", "correct": false, "feedback": "এখনো না: *between*-এর জন্য দুটি জিনিস লাগে: *between A and B*।" },
+        { "id": "d", "label": "The museum is the station opposite.", "correct": false, "feedback": "প্রায়: শব্দ ঠিক, কিন্তু প্রিপোজিশন আগে: *opposite the station*।" }
+      ]
+    },
+    {
+      "id": "ib-khabar-apel-nei",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ইংরেজিতে লিখুন (*There* দিয়ে শুরু): **বাক্সে কোনো আপেল নেই।** (শব্দ: *apples*, *in the box*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*apples* বহুবচন। *isn't*, না *aren't*?",
+        "“কোনো … নেই” = *aren't* + *any*, বা *are* + *no*।"
+      ],
+      "solution": "**There aren't any apples in the box.** (বা *There are no apples in the box.*) বহুবচন, তাই *aren't*; “নেই” বাক্যে *any*।",
+      "answers": ["There aren't any apples in the box", "There are not any apples in the box", "There are no apples in the box", "There're no apples in the box", "There aren't apples in the box"],
+      "feedback": [
+        { "match": "There isn't any apples in the box", "message": "প্রায়: *apples* বহুবচন, তাই *aren't*।" },
+        { "match": "There aren't some apples in the box", "message": "প্রায়: “নেই” বাক্যে *any*।" },
+        { "match": "There aren't no apples in the box", "message": "প্রায়: “না” একবারই: *aren't any* বা *are no*।" },
+        { "match": "There is no apples in the box", "message": "প্রায়: *apples* বহুবচন, তাই *are no*।" },
+        { "match": "There don't have any apples in the box", "message": "এখনো না: মালিক নেই, তাই *have* নয়: *There aren't…*" },
+        { "match": "There aren't any apple in the box", "message": "প্রায়: *any*-র পরে এখানে বহুবচন: *apples*।" }
+      ]
+    }
+  ]
+}

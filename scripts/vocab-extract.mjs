@@ -120,7 +120,7 @@ export function plainText(s) {
 }
 
 /** Words joining alternatives in a cell, in the courses' teaching languages. */
-const JOINERS = new Set(["or", "o", "ou", "u", "или", "أو", "او", "或", "或者", "या", "au", "atau", "oder", "ama"]);
+const JOINERS = new Set(["or", "o", "ou", "u", "или", "أو", "او", "或", "或者", "या", "বা", "অথবা", "কিংবা", "au", "atau", "oder", "ama"]);
 
 /**
  * One cell, read against the language learned: its phrases in that language (`says`, each with its tag
@@ -189,19 +189,19 @@ const has = (header, list) => {
 /** Headers of a reading column: the word in another script (pinyin, kana, a transliteration), which practice may accept. */
 const READING_HEADERS = ["pinyin", "romaji", "rōmaji", "reading", "readings", "latin letters", "transliteration", "roman", "said", "kana", "furigana", "拼音", "读法", "يُقرأ", "تُقرأ", "transcription", "transcripción", "translittération", "se lee", "leído", "lu", "se lit"];
 /** Headers of a column about how a word sounds: neither its meaning nor a reading. */
-const SOUND_HEADERS = ["sounds like", "sound like", "sound", "heard", "how it is usually heard", "said as", "pronunciation", "pronounced", "ipa", "stress", "syllables", "rhymes", "发音", "音标", "读音", "重读", "重音", "音节", "النطق", "نطق", "يُنطق", "اللفظ", "prononciation", "pronunciación", "pronúncia", "se pronuncia", "उच्चारण", "matamshi", "sauti", "pronuncia-se", "soa como", "como soa"];
+const SOUND_HEADERS = ["sounds like", "sound like", "sound", "heard", "how it is usually heard", "said as", "pronunciation", "pronounced", "ipa", "stress", "syllables", "rhymes", "发音", "音标", "读音", "重读", "重音", "音节", "النطق", "نطق", "يُنطق", "اللفظ", "prononciation", "pronunciación", "pronúncia", "se pronuncia", "उच्चारण", "উচ্চারণ", "matamshi", "sauti", "pronuncia-se", "soa como", "como soa"];
 /** Headers of a column about how words sound: a pronunciation table. */
 const PRONUNCIATION_HEADERS = ["meaning of the other word", "heard roughly"];
 /** Headers of a notes column: never the meaning. */
-const NOTES_HEADERS = ["what it implies", "what it does", "what it sounds like", "what it suggests", "what it is", "difference", "source", "season", "clue", "how you know", "tried by", "ce qu’il exprime", "ce qu'il exprime", "effect", "effet", "efecto", "效果", "الملاحظة", "mtego", "note", "notes", "usage", "use", "used", "uses", "when", "register", "example", "examples", "why", "from", "origin", "comment", "context", "who", "where", "tip", "用法", "说明", "备注", "例句", "例子", "注意", "什么时候", "场合", "语域", "ملاحظات", "ملاحظة", "الاستعمال", "الاستخدام", "متى", "مثال", "أمثلة", "notas", "nota", "uso", "ejemplo", "ejemplos", "cuándo", "registro", "remarques", "remarque", "exemple", "exemples", "quand", "टिप्पणी", "उदाहरण", "प्रयोग", "कब", "maelezo", "mfano", "mifano", "matumizi", "lini", "observação", "observações", "exemplo", "exemplos", "quando", "registro", "contexto", "efeito", "por que", "comentário", "onde", "diferença"];
+const NOTES_HEADERS = ["what it implies", "what it does", "what it sounds like", "what it suggests", "what it is", "difference", "source", "season", "clue", "how you know", "tried by", "ce qu’il exprime", "ce qu'il exprime", "effect", "effet", "efecto", "效果", "الملاحظة", "mtego", "note", "notes", "usage", "use", "used", "uses", "when", "register", "example", "examples", "why", "from", "origin", "comment", "context", "who", "where", "tip", "用法", "说明", "备注", "例句", "例子", "注意", "什么时候", "场合", "语域", "ملاحظات", "ملاحظة", "الاستعمال", "الاستخدام", "متى", "مثال", "أمثلة", "notas", "nota", "uso", "ejemplo", "ejemplos", "cuándo", "registro", "remarques", "remarque", "exemple", "exemples", "quand", "टिप्पणी", "उदाहरण", "प्रयोग", "कब", "টীকা", "উদাহরণ", "ব্যবহার", "খেয়াল করুন", "কখন", "maelezo", "mfano", "mifano", "matumizi", "lini", "observação", "observações", "exemplo", "exemplos", "quando", "registro", "contexto", "efeito", "por que", "comentário", "onde", "diferença"];
 /** Headers of a meaning column: the teaching language's name, or "meaning". */
-const MEANING_HEADERS = ["english", "meaning", "means", "translation", "gloss", "in english", "中文", "意思", "意义", "含义", "汉语", "翻译", "العربية", "بالعربية", "المعنى", "معنى", "معناها", "الترجمة", "español", "significado", "significa", "traducción", "en español", "français", "sens", "signification", "traduction", "en français", "हिन्दी", "हिंदी", "अर्थ", "मतलब", "kiswahili", "maana", "tafsiri", "kwa kiswahili", "português", "em português", "sentido", "tradução"];
+const MEANING_HEADERS = ["english", "meaning", "means", "translation", "gloss", "in english", "中文", "意思", "意义", "含义", "汉语", "翻译", "العربية", "بالعربية", "المعنى", "معنى", "معناها", "الترجمة", "español", "significado", "significa", "traducción", "en español", "français", "sens", "signification", "traduction", "en français", "हिन्दी", "हिंदी", "अर्थ", "मतलब", "বাংলা", "অর্থ", "মানে", "kiswahili", "maana", "tafsiri", "kwa kiswahili", "português", "em português", "sentido", "tradução"];
 /** A first header naming persons or cases: a paradigm. */
-const PARADIGM_HEADERS = ["person", "pronoun", "persona", "pronombre", "subject", "sujeto", "主语", "人称", "代词", "الضمير", "الفاعل", "sujet", "pronom", "personne", "सर्वनाम", "कर्ता", "kiwakilishi", "nafsi", "case", "падеж", "格", "tense", "tiempo", "时态", "الزمن", "temps", "काल", "wakati", "pronome", "pessoa", "sujeito", "tempo"];
+const PARADIGM_HEADERS = ["person", "pronoun", "persona", "pronombre", "subject", "sujeto", "主语", "人称", "代词", "الضمير", "الفاعل", "sujet", "pronom", "personne", "सर्वनाम", "कर्ता", "সর্বনাম", "কর্তা", "kiwakilishi", "nafsi", "case", "падеж", "格", "tense", "tiempo", "时态", "الزمن", "temps", "काल", "wakati", "pronome", "pessoa", "sujeito", "tempo"];
 /** A header naming characters or letters, not words: a script table. */
-const SCRIPT_HEADERS = ["simplified", "traditional", "简体", "繁体", "kanji", "kana", "letter", "letters", "character", "characters", "hiragana", "katakana", "字母", "汉字", "الحرف", "الحروف", "letra", "letras", "lettre", "lettres", "अक्षर", "वर्ण", "herufi", "radical", "stroke", "tone", "tones"];
+const SCRIPT_HEADERS = ["simplified", "traditional", "简体", "繁体", "kanji", "kana", "letter", "letters", "character", "characters", "hiragana", "katakana", "字母", "汉字", "الحرف", "الحروف", "letra", "letras", "lettre", "lettres", "अक्षर", "वर्ण", "অক্ষর", "হরফ", "herufi", "radical", "stroke", "tone", "tones"];
 /** A header marking a column of mistakes or of what is not said. */
-const WRONG_HEADERS = ["✗", "✘", "wrong", "incorrect", "not ", "avoid", "错误", "不说", "خطأ", "لا يُقال", "incorrecto", "no se dice", "faux", "on ne dit pas", "गलत", "si sahihi", "makosa", "errado", "não se diz", "não diga"];
+const WRONG_HEADERS = ["✗", "✘", "wrong", "incorrect", "not ", "avoid", "错误", "不说", "خطأ", "لا يُقال", "incorrecto", "no se dice", "faux", "on ne dit pas", "गलत", "ভুল", "si sahihi", "makosa", "errado", "não se diz", "não diga"];
 
 /* ---------- Words from a table ---------- */
 
@@ -397,7 +397,7 @@ export function wordsOfTable(table, course) {
     return skipAll(stats.some((s) => s.filled && (s.target + s.mixed) / s.filled >= 0.5) ? "mixed" : "no-word-column");
   }
   // Tables about sounds, letters and characters; paradigms; right and wrong; examples of a rule
-  if (stats.some((s) => s.phonemes > 0 && s.phonemes / s.filled >= 0.3) || has(h0, ["sound", "sounds", "vowel", "consonant", "spelling", "written", "字母", "元音", "辅音", "写法", "الصوت", "يُكتب", "sonido", "som", "escrito", "son", "écrit", "ध्वनि", "लिखा", "sauti"]) || table.header.some((h) => has(h, PRONUNCIATION_HEADERS)))
+  if (stats.some((s) => s.phonemes > 0 && s.phonemes / s.filled >= 0.3) || has(h0, ["sound", "sounds", "vowel", "consonant", "spelling", "written", "字母", "元音", "辅音", "写法", "الصوت", "يُكتب", "sonido", "som", "escrito", "son", "écrit", "ध्वनि", "लिखा", "ধ্বনি", "sauti"]) || table.header.some((h) => has(h, PRONUNCIATION_HEADERS)))
     return skipAll("pronunciation");
   if (targets.some((s) => has(s.header, SCRIPT_HEADERS)) || has(h0, SCRIPT_HEADERS)) return skipAll("characters");
   if (has(h0, PARADIGM_HEADERS)) return skipAll("paradigm");

@@ -1,0 +1,244 @@
+{
+  "lesson": "tulona",
+  "exercises": [
+    {
+      "id": "ib-tulona-halka-bag",
+      "type": "choice",
+      "prompt": "“নীল ব্যাগটা কালোটার **থেকে হালকা**।” কোনটি ঠিক?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*light* এক সিলেবলের শব্দ: *-er*, না *more*?",
+        "তুলনার “থেকে” ইংরেজিতে *from* নয়।"
+      ],
+      "solution": "**The blue bag is lighter than the black one.** ছোট বিশেষণে *-er*, আর তুলনার “থেকে” হলো *than*।",
+      "options": [
+        { "id": "a", "label": "The blue bag is lighter from the black one.", "correct": false, "feedback": "প্রায়: *lighter* ঠিক; তুলনার “থেকে” হলো *than*।" },
+        { "id": "b", "label": "The blue bag is more lighter than the black one.", "correct": false, "feedback": "প্রায়: *-er* থাকলে *more* লাগে না।" },
+        { "id": "c", "label": "The blue bag is lighter than the black one.", "correct": true, "feedback": "ঠিক! *-er* + *than*।" },
+        { "id": "d", "label": "The blue bag is light than the black one.", "correct": false, "feedback": "প্রায়: *than* ঠিক; বাংলায় বিশেষণ বদলায় না, ইংরেজিতে *lighter*।" }
+      ]
+    },
+    {
+      "id": "ib-tulona-easy-er",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*easy*-র তুলনার রূপ লিখুন (একটি শব্দ): *The second test was ______ than the first.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ব্যঞ্জন + *y*: বানান বদলায়।",
+        "*heavy → heavier*-এর মতো।"
+      ],
+      "solution": "**easier**: *y*-র জায়গায় *ier*।",
+      "answers": ["easier", "The second test was easier than the first"],
+      "feedback": [
+        { "match": "easyer", "message": "প্রায়: ব্যঞ্জনের পরের *y* বদলে *i* হয়।" },
+        { "match": "more easy", "message": "প্রায়: বোঝা যায়, তবে *-y*-তে শেষ হওয়া দুই সিলেবলের শব্দে *-ier*।" },
+        { "match": "more easier", "message": "প্রায়: *easier*-এর আগে *more* লাগে না।" },
+        { "match": "easiest", "message": "প্রায়: ওটি “সবচেয়ে সহজ”। এখানে *than* আছে, দুটির তুলনা।" },
+        { "match": "easy", "message": "প্রায়: *than* আছে, তাই তুলনার রূপ চাই।" }
+      ]
+    },
+    {
+      "id": "ib-tulona-the-swor",
+      "type": "choice",
+      "prompt": "কোথায় *the*-র উচ্চারণ **/ði/** হয়?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "পরের শব্দটি কোন **ধ্বনি** দিয়ে শুরু?",
+        "স্বরধ্বনির আগে /ði/।"
+      ],
+      "solution": "**the easiest**: *easiest* স্বরধ্বনি দিয়ে শুরু, তাই /ði/। বাকিগুলো ব্যঞ্জনধ্বনি দিয়ে শুরু, তাই /ðə/।",
+      "options": [
+        { "id": "a", "label": "the easiest", "correct": true, "feedback": "চমৎকার! স্বরধ্বনির আগে /ði/।" },
+        { "id": "b", "label": "the highest", "correct": false, "feedback": "এখনো না: *highest*-এর *h* ব্যঞ্জনধ্বনি, তাই /ðə/।" },
+        { "id": "c", "label": "the worst", "correct": false, "feedback": "এখনো না: *w* ব্যঞ্জনধ্বনি, তাই /ðə/।" },
+        { "id": "d", "label": "the youngest", "correct": false, "feedback": "এখনো না: *youngest*-এর শুরুর *y* ব্যঞ্জনধ্বনি, তাই /ðə/।" }
+      ]
+    },
+    {
+      "id": "ib-tulona-arnab-lomba",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ইংরেজিতে লিখুন (*Maria* দিয়ে শুরু): **মারিয়া আমার চেয়ে লম্বা।**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "মানুষের “লম্বা”: *long*, না *tall*?",
+        "ক্রম: মারিয়া, *is*, লম্বা + *-er*, *than*, আমি।"
+      ],
+      "solution": "**Maria is taller than me.** *than I am*-ও ঠিক, একটু আনুষ্ঠানিক।",
+      "answers": ["Maria is taller than me", "Maria is taller than I am", "Maria is taller than I", "Maria's taller than me", "Maria's taller than I am"],
+      "feedback": [
+        { "match": "Maria is longer than me", "message": "প্রায়: মানুষের উচ্চতায় *tall*; *long* চুল বা রাস্তার জন্য।" },
+        { "match": "Maria is more tall than me", "message": "প্রায়: *tall* ছোট শব্দ, তাই *taller*।" },
+        { "match": "Maria is more taller than me", "message": "প্রায়: *taller*-এর আগে *more* লাগে না।" },
+        { "match": "Maria is taller from me", "message": "প্রায়: তুলনায় *than*, *from* নয়।" },
+        { "match": "Maria taller than me", "message": "প্রায়: *is* বাদ পড়েছে।" },
+        { "match": "Maria is taller than my", "message": "প্রায়: *my* নয়, *me*।" }
+      ]
+    },
+    {
+      "id": "ib-tulona-kharap-chhobi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*bad*-এর ঠিক রূপ লিখুন (একটি শব্দ): *That was the ______ meal of the whole trip.* (= সবচেয়ে খারাপ)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*good, better, the best*-এর উল্টো দল।",
+        "*w* দিয়ে শুরু, *st*-তে শেষ।"
+      ],
+      "solution": "**worst**: *bad, worse, the worst*।",
+      "answers": ["worst", "That was the worst meal of the whole trip"],
+      "feedback": [
+        { "match": "baddest", "message": "প্রায়: *bad* অনিয়মিত।" },
+        { "match": "worse", "message": "প্রায়: *worse* “আরও খারাপ”। *the* আছে, “সবচেয়ে” চাই।" },
+        { "match": "most bad", "message": "প্রায়: *bad*-এর নিজের আলাদা রূপ আছে।" },
+        { "match": "worest", "message": "প্রায়: বানান *worst*, মাঝে *e* নেই।" },
+        { "match": "the worst", "message": "প্রায়: *the* বাক্যে আগেই আছে; শুধু শব্দটি লিখুন।" }
+      ]
+    },
+    {
+      "id": "ib-tulona-oto-gorom-noy",
+      "type": "choice",
+      "prompt": "“এ বছরের মেলা গত বছরের মতো **অত বড় নয়**।” কোনটি ঠিক?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“অত … নয়” → *not as … as*।",
+        "*as … as*-এর মাঝে সাদা বিশেষণ, *-er* নয়।"
+      ],
+      "solution": "**This year's fair isn't as big as last year's.** দুদিকে *as*, মাঝে সাদা *big*।",
+      "options": [
+        { "id": "a", "label": "This year's fair isn't as bigger as last year's.", "correct": false, "feedback": "প্রায়: *as … as*-এর মাঝে *-er* বসে না।" },
+        { "id": "b", "label": "This year's fair isn't as big as last year's.", "correct": true, "feedback": "বাহ! *not as big as*।" },
+        { "id": "c", "label": "This year's fair isn't as big like last year's.", "correct": false, "feedback": "প্রায়: “মতো” মানে *like* মনে হয়, কিন্তু এখানে দুদিকেই *as*।" },
+        { "id": "d", "label": "This year's fair isn't big than last year's.", "correct": false, "feedback": "এখনো না: *than*-এর আগে *-er* লাগে, আর “অত … নয়”-এর জন্য *as … as*।" }
+      ]
+    },
+    {
+      "id": "ib-tulona-ghor-boro",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ইংরেজিতে লিখুন: **টেবিলটা যথেষ্ট বড় নয়।** (*The table* দিয়ে শুরু; *big*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“যথেষ্ট” = *enough*।",
+        "বিশেষণের আগে, না পরে?"
+      ],
+      "solution": "**The table isn't big enough.** বাংলায় “যথেষ্ট বড়”, ইংরেজিতে উল্টো: *big enough*।",
+      "answers": ["The table isn't big enough", "The table is not big enough", "The table's not big enough"],
+      "feedback": [
+        { "match": "The table isn't enough big", "message": "প্রায়: *enough* বসে বিশেষণের পরে: *big enough*।" },
+        { "match": "The table is not enough big", "message": "প্রায়: *enough* বসে বিশেষণের পরে: *big enough*।" },
+        { "match": "The table not big enough", "message": "প্রায়: *is* বাদ পড়েছে।" },
+        { "match": "The table is big enough not", "message": "প্রায়: *not* বসে *is*-এর পরে।" },
+        { "match": "The table doesn't big enough", "message": "প্রায়: *big* ক্রিয়া নয়; তাই *isn't*।" },
+        { "match": "The table is too small", "message": "প্রায়: মানে একই, তবে এখানে *enough* দিয়ে লিখুন।" }
+      ]
+    },
+    {
+      "id": "ib-tulona-bored-boring",
+      "type": "choice",
+      "prompt": "বক্তৃতা তিন ঘণ্টা চলল। শ্রোতাদের অবস্থা? *The speech was long, and everyone was ______.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "মানুষের মনের অবস্থা, না যা সেই ভাব জাগায়?",
+        "“-কর” (বিরক্তিকর) হলে *-ing*; “বিরক্ত” হলে?"
+      ],
+      "solution": "**bored**। শ্রোতাদের মনের অবস্থা, তাই *-ed*। বক্তৃতাটি ছিল *boring*।",
+      "options": [
+        { "id": "a", "label": "boring", "correct": false, "feedback": "প্রায়: বক্তৃতাটি *boring*। মানুষগুলোর অবস্থা *-ed*।" },
+        { "id": "b", "label": "bore", "correct": false, "feedback": "এখনো না: *bore* এখানে বিশেষণ নয়। *-ed* চাই।" },
+        { "id": "c", "label": "boredom", "correct": false, "feedback": "এখনো না: *boredom* বিশেষ্য (একঘেয়েমি)।" },
+        { "id": "d", "label": "bored", "correct": true, "feedback": "একদম ঠিক! মনের অবস্থায় *-ed*।" }
+      ]
+    },
+    {
+      "id": "ib-tulona-in-na-of",
+      "type": "choice",
+      "prompt": "“এটা **শহরের** সবচেয়ে পুরোনো গ্রন্থাগার।” ফাঁকা জায়গায় কী বসবে? *This is ______ the city.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“সবচেয়ে” মানে *the* + *-est*।",
+        "জায়গার আগে *in*, না *of*?"
+      ],
+      "solution": "**the oldest library in**। জায়গার আগে *in*; সংখ্যার আগে *of* (*the oldest of the three*)।",
+      "options": [
+        { "id": "a", "label": "oldest library of", "correct": false, "feedback": "প্রায়: *the* বাদ পড়েছে, আর জায়গার আগে *in*।" },
+        { "id": "b", "label": "the older library in", "correct": false, "feedback": "প্রায়: *older* দুটির তুলনা। “সবচেয়ে” → *-est*।" },
+        { "id": "c", "label": "the most old library from", "correct": false, "feedback": "এখনো না: *old* ছোট শব্দ, তাই *-est*; আর জায়গার আগে *in*।" },
+        { "id": "d", "label": "the oldest library in", "correct": true, "feedback": "ঠিক! *the* + *-est* + *in* + জায়গা।" }
+      ]
+    },
+    {
+      "id": "ib-tulona-bondhuder-ekjon",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*One of* দিয়ে শুরু করে লিখুন: **আমার বোনদের একজন খুলনায় থাকে।** (*live*, *Khulna*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*one of my…*-এর পরে একবচন, না বহুবচন?",
+        "ক্রিয়া মেলে *one*-এর সঙ্গে, তাই *-s*।"
+      ],
+      "solution": "**One of my sisters lives in Khulna.** *sisters* বহুবচন, কিন্তু কর্তা *one*, তাই *lives*।",
+      "answers": ["One of my sisters lives in Khulna"],
+      "feedback": [
+        { "match": "One of my sister lives in Khulna", "message": "প্রায়: *one of my*-র পরে বহুবচন: *sisters*।" },
+        { "match": "One of my sisters live in Khulna", "message": "প্রায়: কর্তা *one*, তাই *lives*।" },
+        { "match": "One of my sister live in Khulna", "message": "প্রায়: *sisters* বহুবচন, আর *one*-এর সঙ্গে *lives*।" },
+        { "match": "One of my sisters is live in Khulna", "message": "প্রায়: *is* লাগবে না: *lives*।" },
+        { "match": "One of my sisters lives at Khulna", "message": "প্রায়: শহরের আগে *in*।" }
+      ]
+    },
+    {
+      "id": "ib-tulona-too-to",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*too … to* দিয়ে লিখুন: **বাক্সটা এত ভারী যে তোলা যায় না।** (*The box* দিয়ে শুরু; *heavy*, *lift*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*too* + বিশেষণ + *to* + মূল রূপ।",
+        "*The box is too…*"
+      ],
+      "solution": "**The box is too heavy to lift.** “এত … যে … না”-র “না” *too*-তেই আছে; আলাদা *not* লাগে না। শেষে *it*-ও লাগে না।",
+      "answers": ["The box is too heavy to lift", "The box's too heavy to lift", "The box is too heavy to be lifted"],
+      "feedback": [
+        { "match": "The box is too heavy to lift it", "message": "প্রায়: শেষে *it* লাগে না; *the box* আগেই বলা হয়েছে।" },
+        { "match": "The box is too heavy to not lift", "message": "প্রায়: *not* লাগে না; *too*-তেই “না” আছে।" },
+        { "match": "The box is so heavy to lift", "message": "প্রায়: *to* + ক্রিয়া চাইলে *so* নয়, *too*।" },
+        { "match": "The box is very heavy to lift", "message": "প্রায়: *very* মানে শুধু “খুব”। “তোলা যায় না” বোঝাতে *too*।" },
+        { "match": "The box too heavy to lift", "message": "প্রায়: *is* বাদ পড়েছে।" },
+        { "match": "The box is too heavy for lift", "message": "প্রায়: *for* নয়, *to* + মূল রূপ।" }
+      ]
+    },
+    {
+      "id": "ib-tulona-sob-thik",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "**সব** ঠিক বাক্য বেছে নিন।",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "তুলনার আগে *very* বসে কি?",
+        "বিশেষণের ক্রম: মত, আকার, বয়স, রং, কোথাকার, কীসের তৈরি।"
+      ],
+      "solution": "***She bought a beautiful old silver ring*** (মত, বয়স, কীসের তৈরি) আর ***My brother is two years older than me***। বাকিগুলো হবে *much cheaper*, *We were surprised*, *enough money*।",
+      "options": [
+        { "id": "a", "label": "Rickshaws are very cheaper than taxis.", "correct": false, "feedback": "প্রায়: তুলনার আগে *much* বা *a lot*।" },
+        { "id": "b", "label": "She bought a beautiful old silver ring.", "correct": true, "feedback": "ঠিক! মত, বয়স, তারপর কীসের তৈরি।" },
+        { "id": "c", "label": "We were surprising to hear the news.", "correct": false, "feedback": "প্রায়: আমাদের অবস্থা, তাই *surprised*।" },
+        { "id": "d", "label": "My brother is two years older than me.", "correct": true, "feedback": "ঠিক! বয়সের তফাত আগে, তারপর *older than*।" },
+        { "id": "e", "label": "We don't have money enough for two tickets.", "correct": false, "feedback": "প্রায়: বিশেষ্যের **আগে** *enough*: *enough money*।" }
+      ]
+    }
+  ]
+}
