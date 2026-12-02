@@ -27,6 +27,7 @@ Lumenary Lingua is the language division of [Lumenary Academy](https://lumenary.
 | ইংরেজি (বাংলায় শেখানো), English taught in Bengali (`content/lingua/ingreji/`) | Bengali | A1 to C2, 36 lessons | `/bn/ingreji/` |
 | Inglês, ensinado em português, English taught in Portuguese (`content/lingua/ingles-pt/`) | Portuguese | A1 to C2, 36 lessons | `/pt/ingles-pt/` |
 | Arabe, enseigné en français, Arabic taught in French (`content/lingua/arabe/`) | French | A1 to C2, 36 lessons | `/fr/arabe/` |
+| Bahasa Inggris, diajarkan dalam bahasa Indonesia, English taught in Indonesian (`content/lingua/bahasa-inggris/`) | Indonesian | A1 to C2, 36 lessons | `/id/bahasa-inggris/` |
 
 Each course follows the six levels of the Common European Framework of Reference for Languages, six lessons per level. English, taught in English, is the one course taught in the language it teaches: it is for people who already read a little English, or who want to learn English through English. Its A1 and A2 lessons explain everything in very plain English (short sentences, the most common words, many examples), and the explanations grow richer level by level. Every lesson was drafted with AI assistance and is awaiting review by a human teacher of the language, as the site says on every course page. More language pairs are planned; the front page lists them.
 
@@ -105,7 +106,6 @@ A course's pages exist only in the locale it is taught in: Spanish (taught in En
 
 1. Spanish, taught in Portuguese (`es` via `pt`)
 2. English, taught in Russian (`en` via `ru`)
-3. English, taught in Indonesian (`en` via `id`)
 
 Candidates only, not plans: `candidatePairs` lists, in the same order, the pairs among Lingua's 13 languages that are neither planned nor published, leaving out a language taught in itself (133 today). The rule would add Bengali, Swahili and Indonesian taught in English first, then each other language taught in Chinese (Hindi, Spanish, Arabic, French, Bengali, Portuguese, Russian, Swahili, Indonesian, German, Japanese), then each taught in Hindi, and so on. Because it serves the teaching language's speakers first, English taught in German is candidate 110 of 133 and English taught in Japanese candidate 122. `PAIRS` does not change by itself: adding a pair is the owner's decision. Regional varieties (Indian English, Rioplatense Spanish, Egyptian Arabic, Cantonese and the rest) are planned in [docs/varieties.md](docs/varieties.md), ordered by population the same way; nothing there is built yet. `tests/build-order.test.ts` checks the rule and this list.
 

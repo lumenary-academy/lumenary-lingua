@@ -73,6 +73,7 @@ GLOSS_SOURCES = {
     ("en", "hi"): {"tr": ["hi"]},
     ("en", "sw"): {"tr": ["sw"]},
     ("en", "pt"): {"tr": ["pt"]},
+    ("en", "id"): {"tr": ["id"]},
     ("pt", "es"): {"edition": "eswiktionary-Portuguese"},
     ("fr", "ar"): {},
 }
