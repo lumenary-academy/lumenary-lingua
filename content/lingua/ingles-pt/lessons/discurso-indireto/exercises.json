@@ -1,0 +1,498 @@
+{
+  "lesson": "discurso-indireto",
+  "exercises": [
+    {
+      "id": "ip-discurso-indireto-told-me",
+      "type": "choice",
+      "prompt": "Complete: *She ___ me she was tired.* (Ela me disse que estava cansada.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Há uma pessoa logo depois do verbo: *me*.",
+        "Só um destes verbos vem colado à pessoa."
+      ],
+      "solution": "***told***: *tell* + pessoa. Com *say* seria *She said she was tired*, sem *me*, ou *She said to me*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*said*",
+          "correct": false,
+          "feedback": "Quase: *say* não vem colado à pessoa. *She said she was tired*, ou *She told me*."
+        },
+        {
+          "id": "b",
+          "label": "*spoke*",
+          "correct": false,
+          "feedback": "Ainda não: *speak* é falar uma língua ou falar com alguém; não introduz “que…”."
+        },
+        {
+          "id": "c",
+          "label": "*told*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Told me*: *tell* e a pessoa andam juntos."
+        },
+        {
+          "id": "d",
+          "label": "*talked*",
+          "correct": false,
+          "feedback": "Ainda não: *talk* é conversar, e pede *to*: *She talked to me*."
+        }
+      ]
+    },
+    {
+      "id": "ip-discurso-indireto-would-come",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *say* e *come*): **Ele disse que viria.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O passado de *say* é *said*.",
+        "“Viria” = *would come*."
+      ],
+      "solution": "***He said (that) he would come.*** O futuro *will* recua para *would*, como “virá” recua para “viria”. O segundo *he* é obrigatório.",
+      "answers": [
+        "He said he would come",
+        "He said that he would come",
+        "He said he'd come",
+        "He said that he'd come",
+        "He said he was going to come",
+        "He said that he was going to come",
+        "He said he was coming",
+        "He said that he was coming"
+      ],
+      "feedback": [
+        {
+          "match": "He said that would come",
+          "message": "Quase: em inglês o sujeito se repete: *he would come*."
+        },
+        {
+          "match": "He said he will come",
+          "message": "Quase: pode-se ouvir, se ele ainda vem; mas “viria” é *would come*."
+        },
+        {
+          "match": "He told he would come",
+          "message": "Quase: *tell* pede uma pessoa (*told me*). Sem pessoa: *He said he would come*."
+        },
+        {
+          "match": "He spoke that he would come",
+          "message": "Ainda não: *speak* não introduz “que…”. Use *said*."
+        }
+      ]
+    },
+    {
+      "id": "ip-discurso-indireto-speak",
+      "type": "choice",
+      "prompt": "Complete: *My neighbour ___ four languages.* (Minha vizinha fala quatro línguas.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "É “falar” uma língua.",
+        "Cada verbo tem o seu papel: qual vai com as línguas?"
+      ],
+      "solution": "***speaks***: com línguas, sempre *speak*. *Talk* é conversar; *say*, dizer alguma coisa; *tell*, dizer a alguém.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*speaks*",
+          "correct": true,
+          "feedback": "Isso mesmo! Com línguas, *speak*."
+        },
+        {
+          "id": "b",
+          "label": "*talks*",
+          "correct": false,
+          "feedback": "Quase: *talk* é conversar. Com línguas, *speak*."
+        },
+        {
+          "id": "c",
+          "label": "*says*",
+          "correct": false,
+          "feedback": "Ainda não: *say* é dizer alguma coisa: *She says hello*."
+        },
+        {
+          "id": "d",
+          "label": "*tells*",
+          "correct": false,
+          "feedback": "Ainda não: *tell* é dizer a alguém: *She tells me everything*."
+        }
+      ]
+    },
+    {
+      "id": "ip-discurso-indireto-where-lived",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *ask* e *live*): **Ela me perguntou onde eu morava.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Sem *do* e sem inversão: sujeito, depois verbo.",
+        "O verbo recua para o passado: *lived*."
+      ],
+      "solution": "***She asked me where I lived.*** A ordem é a do português: *where* + *I* + *lived*, sem *did* e sem ponto de interrogação.",
+      "answers": [
+        "She asked me where I lived",
+        "She asked me where I was living",
+        "She asked where I lived",
+        "She asked where I was living",
+        "She asked me where I live",
+        "She asked where I live"
+      ],
+      "feedback": [
+        {
+          "match": "She asked me where did I live",
+          "message": "Quase: na pergunta relatada não se usa *did*: *where I lived*."
+        },
+        {
+          "match": "She asked me where do I live",
+          "message": "Quase: na pergunta relatada não se usa *do*: *where I lived*."
+        },
+        {
+          "match": "She asked to me where I lived",
+          "message": "Quase: *ask* vem colado à pessoa, sem *to*: *asked me*."
+        },
+        {
+          "match": "She asked me where lived I",
+          "message": "Quase: sujeito antes do verbo: *where I lived*."
+        }
+      ]
+    },
+    {
+      "id": "ip-discurso-indireto-station",
+      "type": "choice",
+      "prompt": "Qual pergunta está bem construída? (**Podia me dizer onde fica a estação?**)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A inversão já está em *Could you*.",
+        "Na segunda parte, sujeito e depois verbo."
+      ],
+      "solution": "***Could you tell me where the station is?*** Uma inversão basta (*Could you*); depois, a ordem é sujeito + verbo.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Could you tell me where is the station?*",
+          "correct": false,
+          "feedback": "Quase: na segunda parte não há inversão: *where the station is*."
+        },
+        {
+          "id": "b",
+          "label": "*Could you say me where the station is?*",
+          "correct": false,
+          "feedback": "Quase: com a pessoa, o verbo é *tell*: *tell me*."
+        },
+        {
+          "id": "c",
+          "label": "*Could you tell me where does the station be?*",
+          "correct": false,
+          "feedback": "Ainda não: *be* nunca usa *do*, e aqui não há inversão."
+        },
+        {
+          "id": "d",
+          "label": "*Could you tell me where the station is?*",
+          "correct": true,
+          "feedback": "Isso mesmo! Sujeito (*the station*) e depois o verbo (*is*)."
+        }
+      ]
+    },
+    {
+      "id": "ip-discurso-indireto-asked-to-wait",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *ask*): **Ele pediu que eu esperasse.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Sem subjuntivo: verbo + pessoa + *to* + verbo.",
+        "A pessoa, depois de *asked*, é *me*."
+      ],
+      "solution": "***He asked me to wait.*** “Pediu que eu esperasse” e “pediu para eu esperar” têm uma só tradução: *asked me to wait*.",
+      "answers": [
+        "He asked me to wait",
+        "He asked that I wait"
+      ],
+      "feedback": [
+        {
+          "match": "He asked that I waited",
+          "message": "Quase: depois de *ask*, pessoa + *to*: *He asked me to wait*."
+        },
+        {
+          "match": "He asked for me to wait",
+          "message": "Quase: aqui *ask* vem colado à pessoa, sem *for*: *asked me to wait*."
+        },
+        {
+          "match": "He asked me wait",
+          "message": "Quase: falta o *to*: *to wait*."
+        },
+        {
+          "match": "He asked I to wait",
+          "message": "Quase: depois do verbo, o pronome é *me*: *He asked me to wait*."
+        },
+        {
+          "match": "He asked to me to wait",
+          "message": "Quase: *ask* não leva *to* antes da pessoa: *asked me to wait*."
+        }
+      ]
+    },
+    {
+      "id": "ip-discurso-indireto-explain",
+      "type": "choice",
+      "prompt": "Como se diz **Pode me explicar a regra?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Explain* nunca vem colado à pessoa.",
+        "Primeiro a coisa, depois *to* + pessoa."
+      ],
+      "solution": "***Can you explain the rule to me?*** *Explain* + coisa + *to* + pessoa. *Explain me* não existe.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Can you explain me the rule?*",
+          "correct": false,
+          "feedback": "Quase: *explain* não vem colado à pessoa. *Explain the rule to me*."
+        },
+        {
+          "id": "b",
+          "label": "*Can you explain the rule to me?*",
+          "correct": true,
+          "feedback": "Isso mesmo! A coisa, depois *to me*."
+        },
+        {
+          "id": "c",
+          "label": "*Can you explain for me the rule?*",
+          "correct": false,
+          "feedback": "Quase: a preposição é *to*, e vem depois da coisa."
+        },
+        {
+          "id": "d",
+          "label": "*Can you to explain the rule?*",
+          "correct": false,
+          "feedback": "Ainda não: depois de *can*, sem *to*; e falta “me”, *to me*."
+        }
+      ]
+    },
+    {
+      "id": "ip-discurso-indireto-not-to-worry",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *tell* e *worry*): **Ela me disse para não me preocupar.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Tell* + pessoa + *to* + verbo.",
+        "Na negativa, *not* vem antes de *to*."
+      ],
+      "solution": "***She told me not to worry.*** *Not* vem antes de *to*. E *worry* não leva pronome: “preocupar-se” é só *worry*.",
+      "answers": [
+        "She told me not to worry",
+        "She told me to not worry",
+        "She told me I shouldn't worry",
+        "She told me I should not worry",
+        "She told me that I shouldn't worry"
+      ],
+      "feedback": [
+        {
+          "match": "She told me to don't worry",
+          "message": "Quase: a negativa de *to worry* é *not to worry*, sem *don't*."
+        },
+        {
+          "match": "She said me not to worry",
+          "message": "Quase: com a pessoa, o verbo é *tell*: *She told me not to worry*."
+        },
+        {
+          "match": "She told me not worry",
+          "message": "Quase: falta o *to*: *not to worry*."
+        },
+        {
+          "match": "She told me not to worry me",
+          "message": "Quase: *worry* já é “preocupar-se”; não precisa do segundo *me*."
+        }
+      ]
+    },
+    {
+      "id": "ip-discurso-indireto-backshift",
+      "type": "choice",
+      "prompt": "Ana: *“I can't come because I've lost my keys.”* Uma semana depois, você conta. Qual é a melhor forma?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Com *said*, os tempos recuam um passo.",
+        "*Can't* → ?  *Have lost* → ?"
+      ],
+      "solution": "***Ana said she couldn't come because she had lost her keys.*** *Can't* → *couldn't*; *have lost* → *had lost*; e *my* vira *her*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Ana said she couldn't come because she had lost her keys.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Os dois tempos recuaram, e *my* virou *her*."
+        },
+        {
+          "id": "b",
+          "label": "*Ana said she can't came because she lost her keys.*",
+          "correct": false,
+          "feedback": "Ainda não: depois de um modal, o verbo fica na base, e uma semana depois diz-se *couldn't come*."
+        },
+        {
+          "id": "c",
+          "label": "*Ana told she couldn't come because she had lost her keys.*",
+          "correct": false,
+          "feedback": "Quase: *tell* pede uma pessoa. Sem ela: *said*."
+        },
+        {
+          "id": "d",
+          "label": "*Ana said I couldn't come because I had lost my keys.*",
+          "correct": false,
+          "feedback": "Quase: quem perdeu as chaves foi ela: *she*, *her keys*."
+        }
+      ]
+    },
+    {
+      "id": "ip-discurso-indireto-asked-if",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *ask* e *ready*): **Eles perguntaram se eu estava pronto.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Se” da dúvida: *if* ou *whether*.",
+        "Depois, sujeito e verbo: *I was…*"
+      ],
+      "solution": "***They asked if I was ready.*** *Whether* também serve. Nada de inversão: *I was*, e não *was I*.",
+      "answers": [
+        "They asked if I was ready",
+        "They asked whether I was ready",
+        "They asked me if I was ready",
+        "They asked me whether I was ready"
+      ],
+      "feedback": [
+        {
+          "match": "They asked if was I ready",
+          "message": "Quase: sem inversão: *if I was ready*."
+        },
+        {
+          "match": "They asked was I ready",
+          "message": "Quase: em alguns lugares, como a Irlanda, ouve-se assim; a forma geral é *They asked if I was ready*."
+        },
+        {
+          "match": "They asked if I were ready",
+          "message": "Quase: aqui não é condição, é dúvida: *if I was ready*."
+        },
+        {
+          "match": "They asked that I was ready",
+          "message": "Quase: “perguntar se” é *ask if* ou *ask whether*."
+        }
+      ]
+    },
+    {
+      "id": "ip-discurso-indireto-suggest",
+      "type": "choice",
+      "prompt": "Como se diz **Ele sugeriu que fôssemos a pé**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Suggest* não se constrói com pessoa + *to*.",
+        "Depois de *suggest* vem *-ing* ou uma frase com *that*."
+      ],
+      "solution": "***He suggested walking*** (ou *He suggested that we walk / we should walk*). *Suggest* não aceita *us to walk*, ao contrário de *ask* e *tell*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*He suggested us to walk.*",
+          "correct": false,
+          "feedback": "Quase: *ask us to walk* existe, mas *suggest us to* não. Diga *suggested walking*."
+        },
+        {
+          "id": "b",
+          "label": "*He suggested to walk.*",
+          "correct": false,
+          "feedback": "Quase: depois de *suggest* não vem *to* + verbo, e sim *-ing*."
+        },
+        {
+          "id": "c",
+          "label": "*He suggested walking.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Suggest* + *-ing*."
+        },
+        {
+          "id": "d",
+          "label": "*He suggested us walk to.*",
+          "correct": false,
+          "feedback": "Ainda não: *suggest* não vem colado à pessoa. Diga *suggested walking*."
+        }
+      ]
+    },
+    {
+      "id": "ip-discurso-indireto-remind",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *remind* e *buy*): **Lembre-me de comprar pão.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Remind* + pessoa + *to* + verbo.",
+        "*Bread* não leva *a*."
+      ],
+      "solution": "***Remind me to buy bread.*** *Remind* é lembrar alguém; *remember* é lembrar-se. “De comprar” é *to buy*.",
+      "answers": [
+        "Remind me to buy bread",
+        "Remind me to buy some bread",
+        "Please remind me to buy bread",
+        "Please remind me to buy some bread",
+        "Remind me to buy the bread",
+        "Remind me to buy a loaf of bread"
+      ],
+      "feedback": [
+        {
+          "match": "Remember me to buy bread",
+          "message": "Quase: lembrar **alguém** é *remind*: *Remind me…*"
+        },
+        {
+          "match": "Remind me of buying bread",
+          "message": "Quase: *remind of* é “fazer lembrar”. Para uma tarefa: *remind me to buy*."
+        },
+        {
+          "match": "Remind me to buy a bread",
+          "message": "Quase: *bread* não se conta: *bread*, *some bread* ou *a loaf of bread*."
+        },
+        {
+          "match": "Remind me buy bread",
+          "message": "Quase: falta o *to*: *to buy*."
+        }
+      ]
+    },
+    {
+      "id": "ip-discurso-indireto-truth",
+      "type": "choice",
+      "prompt": "Complete: *Please ___ the truth.* (Por favor, diga a verdade.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "É uma das expressões em que o verbo dispensa a pessoa.",
+        "O mesmo verbo serve com *a story*, *a joke* e *a lie*."
+      ],
+      "solution": "***tell the truth***: expressão fixa, como *tell a lie*, *tell a story*, *tell a joke*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*say*",
+          "correct": false,
+          "feedback": "Quase: “dizer a verdade” é uma expressão fixa com *tell*."
+        },
+        {
+          "id": "b",
+          "label": "*tell*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Tell the truth*."
+        },
+        {
+          "id": "c",
+          "label": "*talk*",
+          "correct": false,
+          "feedback": "Ainda não: *talk* é conversar. A expressão é *tell the truth*."
+        }
+      ]
+    }
+  ]
+}

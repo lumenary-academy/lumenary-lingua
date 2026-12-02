@@ -1,0 +1,481 @@
+{
+  "lesson": "a-arte-da-oratoria",
+  "exercises": [
+    {
+      "id": "ip-a-arte-da-oratoria-tricolon",
+      "type": "choice",
+      "prompt": "*This was a room with no books, no lights and no chairs.* Que figura é esta?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Conte as partes que têm o mesmo molde.",
+        "O nome da figura lembra o número três."
+      ],
+      "solution": "**Um tricólon.** Três partes com o mesmo molde: *no* + nome. O ouvido gosta de três: duas parecem pouco, quatro cansam.",
+      "options": [
+        {
+          "id": "a",
+          "label": "um quiasmo",
+          "correct": false,
+          "feedback": "Ainda não: o quiasmo cruza duas ideias (A-B, B-A). Aqui há três partes iguais."
+        },
+        {
+          "id": "b",
+          "label": "um tricólon",
+          "correct": true,
+          "feedback": "Isso mesmo! Três partes com o mesmo molde."
+        },
+        {
+          "id": "c",
+          "label": "uma antítese",
+          "correct": false,
+          "feedback": "Ainda não: a antítese opõe dois contrários. Aqui as três partes vão no mesmo sentido."
+        },
+        {
+          "id": "d",
+          "label": "uma pergunta retórica",
+          "correct": false,
+          "feedback": "Ainda não: a frase não pergunta nada."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-arte-da-oratoria-questions",
+      "type": "text",
+      "lang": "en",
+      "prompt": "A sua palestra acabou. Pergunte ao público, com *any*: **Alguma dúvida?** (= alguma pergunta?)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Doubt*, em muitos lugares, é desconfiança.",
+        "O que o público faz são perguntas."
+      ],
+      "solution": "***Any questions?*** ou *Do you have any questions?* Na Índia também se diz *Any doubts?*, mas noutros lugares isso soaria como “vocês desconfiam de mim?”.",
+      "answers": [
+        "Any questions",
+        "Do you have any questions",
+        "Does anyone have any questions",
+        "Does anybody have any questions",
+        "Has anyone got any questions",
+        "Have you got any questions",
+        "Are there any questions",
+        "Any question",
+        "Do you have any question"
+      ],
+      "feedback": [
+        {
+          "match": "Any doubts",
+          "message": "Quase: assim se diz na Índia, mas noutros lugares *doubt* é desconfiança. Diga *Any questions?*"
+        },
+        {
+          "match": "Do you have any doubts",
+          "message": "Quase: assim se diz na Índia, mas noutros lugares *doubt* é desconfiança. Diga *Do you have any questions?*"
+        },
+        {
+          "match": "Some questions",
+          "message": "Quase: na pergunta aberta usa-se *any*: *Any questions?*"
+        },
+        {
+          "match": "Have any questions",
+          "message": "Quase: falta o auxiliar e o sujeito: *Do you have any questions?*"
+        }
+      ]
+    },
+    {
+      "id": "ip-a-arte-da-oratoria-audience",
+      "type": "choice",
+      "prompt": "Como se diz **o público** de uma palestra?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A palavra parece “audiência”.",
+        "*Assistance* é “ajuda”."
+      ],
+      "solution": "***the audience***: quem ouve uma palestra, um concerto, um discurso. Uma audiência de tribunal é *a hearing*, e *assistance* é ajuda.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*the assistance*",
+          "correct": false,
+          "feedback": "Ainda não: *assistance* é ajuda. O público é *the audience*."
+        },
+        {
+          "id": "b",
+          "label": "*the hearing*",
+          "correct": false,
+          "feedback": "Ainda não: *a hearing* é uma audiência de tribunal."
+        },
+        {
+          "id": "c",
+          "label": "*the publics*",
+          "correct": false,
+          "feedback": "Quase: *the public* é o público em geral, a população. Numa sala, *the audience*."
+        },
+        {
+          "id": "d",
+          "label": "*the audience*",
+          "correct": true,
+          "feedback": "Isso mesmo! Quem está na sala a ouvir."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-arte-da-oratoria-gave",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete com *give* no passado: *She ___ a wonderful speech last night.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Give* é irregular.",
+        "*give, ___, given*"
+      ],
+      "solution": "***gave***: um discurso *is given*, *is made* ou, mais formal, *is delivered*. Nunca *did a discourse*.",
+      "answers": [
+        "gave",
+        "She gave a wonderful speech last night"
+      ],
+      "feedback": [
+        {
+          "match": "gived",
+          "message": "Quase: *give* é irregular: *gave*."
+        },
+        {
+          "match": "given",
+          "message": "Quase: *given* é o particípio. No passado simples: *gave*."
+        },
+        {
+          "match": "did",
+          "message": "Quase: um discurso não se *does*: *gave a speech*."
+        },
+        {
+          "match": "has given",
+          "message": "Quase: com *last night*, o passado simples: *gave*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-arte-da-oratoria-logos",
+      "type": "choice",
+      "prompt": "Qual destas frases convence sobretudo por *logos*, a razão?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Procure números ou provas.",
+        "*Pathos* toca o coração; *ethos* fala de quem fala."
+      ],
+      "solution": "***Last year, nine out of ten students passed the exam.*** É um dado que se pode verificar. As outras apelam à confiança em quem fala (*ethos*) ou à emoção (*pathos*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I have been a nurse on this ward for twenty years.*",
+          "correct": false,
+          "feedback": "Quase: há um número, mas ele serve para dar confiança em quem fala: *ethos*."
+        },
+        {
+          "id": "b",
+          "label": "*Imagine your mother waiting alone in that corridor.*",
+          "correct": false,
+          "feedback": "Ainda não: a imagem toca o coração: *pathos*."
+        },
+        {
+          "id": "c",
+          "label": "*Last year, nine out of ten students passed the exam.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Um dado que se pode verificar."
+        },
+        {
+          "id": "d",
+          "label": "*Trust me: I have made every mistake already.*",
+          "correct": false,
+          "feedback": "Ainda não: aqui quem fala ganha a confiança do público, com humor: *ethos*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-arte-da-oratoria-friends",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete a antítese com o contrário de *enemies*, no plural: *We met as enemies; we part as ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Uma antítese opõe contrários no mesmo molde.",
+        "É a primeira palavra do verso de *Julius Caesar*."
+      ],
+      "solution": "***friends***: *We met as enemies; we part as friends.* O mesmo molde (*we* + verbo + *as*) e duas palavras opostas. *Part* aqui é “separar-se”.",
+      "answers": [
+        "friends",
+        "We met as enemies; we part as friends",
+        "We met as enemies, we part as friends"
+      ],
+      "feedback": [
+        {
+          "match": "friend",
+          "message": "Quase: *we* é plural: *friends*."
+        },
+        {
+          "match": "lovers",
+          "message": "Ainda não: o contrário de *enemies* é *friends*."
+        },
+        {
+          "match": "the friends",
+          "message": "Quase: depois de *as*, sem artigo, como em *as enemies*: *as friends*."
+        },
+        {
+          "match": "strangers",
+          "message": "Quase: *strangers* são desconhecidos. O contrário de *enemies* é *friends*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-arte-da-oratoria-anaphora",
+      "type": "choice",
+      "prompt": "Qual destas passagens usa a **anáfora**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Anáfora: o mesmo começo em frases seguidas.",
+        "Compare as primeiras palavras de cada frase."
+      ],
+      "solution": "***Every child has a name. Every child has a voice. Every child has a place here.*** As três frases começam por *Every child has*. Quando a repetição está no fim, chama-se epístrofe.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Every child has a name. Every child has a voice. Every child has a place here.*",
+          "correct": true,
+          "feedback": "Isso mesmo! O mesmo começo, três vezes."
+        },
+        {
+          "id": "b",
+          "label": "*The road was long, but the night was short.*",
+          "correct": false,
+          "feedback": "Ainda não: *long* e *short* se opõem: é uma antítese."
+        },
+        {
+          "id": "c",
+          "label": "*The house is ready, the table is ready, and we are ready.*",
+          "correct": false,
+          "feedback": "Quase: há repetição, mas no **fim** (*ready*): é a epístrofe."
+        },
+        {
+          "id": "d",
+          "label": "*Work to rest, and rest to work.*",
+          "correct": false,
+          "feedback": "Ainda não: as duas palavras se cruzam: é um quiasmo."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-arte-da-oratoria-chiasmus",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete o quiasmo (A-B, B-A) com um verbo: *Read to live, and live to ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O quiasmo cruza as duas palavras do começo.",
+        "Primeiro vem *read… live*; depois *live…*"
+      ],
+      "solution": "***read***: *Read to live, and live to read.* As palavras trocam de lugar, e a segunda metade responde à primeira.",
+      "answers": [
+        "read",
+        "Read to live, and live to read",
+        "Read to live and live to read"
+      ],
+      "feedback": [
+        {
+          "match": "live",
+          "message": "Quase: *live* já está na segunda metade. O cruzamento pede *read*."
+        },
+        {
+          "match": "reading",
+          "message": "Quase: depois deste *to* (finalidade), a forma base: *read*."
+        },
+        {
+          "match": "write",
+          "message": "Ainda não: o quiasmo volta a usar as mesmas palavras: *read*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-arte-da-oratoria-vieira",
+      "type": "choice",
+      "prompt": "Em 1654, no Maranhão, o padre António Vieira pregou um sermão célebre. A quem faz de conta que se dirige?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O sermão traz os ouvintes no título.",
+        "Eles vivem no mar."
+      ],
+      "solution": "**Aos peixes.** No *Sermão de Santo António aos Peixes*, Vieira elogia e repreende os peixes, para que os homens se reconheçam. É uma alegoria: fala-se de uma coisa para dizer outra.",
+      "options": [
+        {
+          "id": "a",
+          "label": "às estrelas",
+          "correct": false,
+          "feedback": "Quase: Vieira compara as palavras às estrelas noutro sermão, o da Sexagésima. Aqui fala aos peixes."
+        },
+        {
+          "id": "b",
+          "label": "aos pássaros",
+          "correct": false,
+          "feedback": "Quase: a pregação aos pássaros é tradição de São Francisco. Vieira fala aos peixes."
+        },
+        {
+          "id": "c",
+          "label": "aos reis",
+          "correct": false,
+          "feedback": "Ainda não: Vieira pregou também na corte, mas neste sermão fala aos peixes."
+        },
+        {
+          "id": "d",
+          "label": "aos peixes",
+          "correct": true,
+          "feedback": "Isso mesmo! Fala aos peixes para que os homens ouçam."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-arte-da-oratoria-brings",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete a fórmula de passagem (“o que me leva ao último ponto”) com *bring*: *Which ___ me to my last point.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Which* retoma a ideia inteira que veio antes: é singular.",
+        "Terceira pessoa do presente."
+      ],
+      "solution": "***brings***: *Which brings me to my last point.* *Which* retoma tudo o que se disse (o nosso “o que”) e pede o verbo no singular.",
+      "answers": [
+        "brings",
+        "Which brings me to my last point"
+      ],
+      "feedback": [
+        {
+          "match": "bring",
+          "message": "Quase: *which* retoma uma ideia, no singular: *brings*."
+        },
+        {
+          "match": "takes",
+          "message": "Quase: compreende-se, mas a fórmula é com *bring*: *brings*."
+        },
+        {
+          "match": "is bringing",
+          "message": "Quase: a fórmula está no presente simples: *brings*."
+        },
+        {
+          "match": "carries",
+          "message": "Ainda não: “levar” a um ponto da fala é *bring*: *brings*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-arte-da-oratoria-pauses",
+      "type": "choice",
+      "prompt": "Onde ficam as pausas mais naturais (marcadas com /)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Cada grupo deve ter sentido sozinho.",
+        "Não separe o artigo do nome nem o *to* do verbo."
+      ],
+      "solution": "***When I was a child / we had one book / and my mother knew it by heart.*** Cada grupo é uma ideia completa. Separar *a / child* ou *my / mother* quebra o que anda junto.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*When I was a / child we had one / book and my mother knew it by heart.*",
+          "correct": false,
+          "feedback": "Ainda não: o artigo e o número ficam com o seu nome: *a child*, *one book*."
+        },
+        {
+          "id": "b",
+          "label": "*When I was a child / we had one book / and my mother knew it by heart.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Uma ideia por grupo."
+        },
+        {
+          "id": "c",
+          "label": "*When / I was a child we had / one book and my / mother knew it by heart.*",
+          "correct": false,
+          "feedback": "Ainda não: *when* pertence ao seu grupo, e *my* não se separa de *mother*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-arte-da-oratoria-sum-up",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete a fórmula de fecho (“Resumindo, …”): *To ___ up, we need chairs, books and time.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "É um *phrasal verb* curto: três letras + *up*.",
+        "A mesma palavra quer dizer “soma”."
+      ],
+      "solution": "***sum***: *to sum up* é “resumir”, como quem faz a soma. *Resume* em inglês é “recomeçar”: falso amigo!",
+      "answers": [
+        "sum",
+        "To sum up, we need chairs, books and time",
+        "To sum up, we need chairs, books, and time"
+      ],
+      "feedback": [
+        {
+          "match": "resume",
+          "message": "Ainda não: falso amigo! *Resume* é recomeçar. Resumir é *sum up*."
+        },
+        {
+          "match": "some",
+          "message": "Quase: soa igual, mas escreve-se *sum*, “soma”."
+        },
+        {
+          "match": "summarize",
+          "message": "Quase: *to summarize* existe, mas sem *up*. Aqui, *sum up*."
+        },
+        {
+          "match": "finish",
+          "message": "Quase: *finish up* é acabar. Para resumir: *sum up*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-arte-da-oratoria-closing",
+      "type": "choice",
+      "prompt": "Você abriu a sua fala com a imagem de um banco vazio no jardim do bairro. Qual é o melhor fecho?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O fim de um bom discurso volta ao começo.",
+        "E pede alguma coisa pequena e precisa."
+      ],
+      "solution": "***Tomorrow, find that empty bench. Sit down, and leave room for one more.*** Volta à imagem do começo e faz um pedido claro. Os outros fechos apagam-se, desculpam-se ou acrescentam um assunto novo.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Well, that's all, I think. Sorry for my English.*",
+          "correct": false,
+          "feedback": "Ainda não: a última frase é a que fica. Não a gaste numa desculpa."
+        },
+        {
+          "id": "b",
+          "label": "*There are many other aspects that could be mentioned, such as parking.*",
+          "correct": false,
+          "feedback": "Ainda não: um assunto novo no fim dispersa o público."
+        },
+        {
+          "id": "c",
+          "label": "*Tomorrow, find that empty bench. Sit down, and leave room for one more.*",
+          "correct": true,
+          "feedback": "Isso mesmo! A imagem do começo e um pedido preciso."
+        },
+        {
+          "id": "d",
+          "label": "*In conclusion, I have concluded my conclusions.*",
+          "correct": false,
+          "feedback": "Quase: faz sorrir, mas não deixa nada ao público."
+        }
+      ]
+    }
+  ]
+}

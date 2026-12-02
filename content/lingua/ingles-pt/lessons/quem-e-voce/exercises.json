@@ -1,0 +1,484 @@
+{
+  "lesson": "quem-e-voce",
+  "exercises": [
+    {
+      "id": "ip-quem-e-voce-chave",
+      "type": "choice",
+      "prompt": "Complete: *Where is my key? ___ is on the table.* (Onde está a minha chave? Ela está na mesa.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Uma chave é uma pessoa ou uma coisa?",
+        "Em inglês, as coisas não são masculinas nem femininas."
+      ],
+      "solution": "***It** is on the table.* “Chave” é feminina em português, mas em inglês uma coisa é sempre *it*. *She* e *he* ficam para as pessoas, e muitas vezes para os animais de estimação.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*She*",
+          "correct": false,
+          "feedback": "Ainda não: o feminino de “chave” não passa para o inglês. *She* é para pessoas."
+        },
+        {
+          "id": "b",
+          "label": "*It*",
+          "correct": true,
+          "feedback": "Isso mesmo: uma coisa é *it*."
+        },
+        {
+          "id": "c",
+          "label": "*He*",
+          "correct": false,
+          "feedback": "Ainda não: *he* é para um homem ou um menino."
+        },
+        {
+          "id": "d",
+          "label": "(nada)",
+          "correct": false,
+          "feedback": "Ainda não: em português o sujeito pode sumir; em inglês, a frase precisa dele."
+        }
+      ]
+    },
+    {
+      "id": "ip-quem-e-voce-vinte-anos",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **Tenho vinte anos.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "O inglês não “tem” anos: ele “é” a idade.",
+        "Comece com *I'm* e ponha o número."
+      ],
+      "solution": "***I'm twenty.*** Também se diz *I'm twenty years old*. O verbo é *be*, e não *have*; e *years* nunca vem sozinho: ou só o número, ou *years old*.",
+      "answers": [
+        "I'm twenty",
+        "I am twenty",
+        "I'm twenty years old",
+        "I am twenty years old",
+        "I'm 20",
+        "I am 20",
+        "I'm 20 years old",
+        "I am 20 years old"
+      ],
+      "feedback": [
+        {
+          "match": "I have twenty years",
+          "message": "Ainda não: é “tenho vinte anos” palavra por palavra. Em inglês, a idade pede *be*: *I'm twenty*."
+        },
+        {
+          "match": "I have 20 years",
+          "message": "Ainda não: é “tenho 20 anos” palavra por palavra. Em inglês, a idade pede *be*: *I'm 20*."
+        },
+        {
+          "match": "I'm twenty years",
+          "message": "Quase: diga só o número, *I'm twenty*, ou acrescente *old*: *I'm twenty years old*."
+        },
+        {
+          "match": "Am twenty",
+          "message": "Quase: falta o sujeito: ***I** am twenty*."
+        }
+      ]
+    },
+    {
+      "id": "ip-quem-e-voce-sede",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza, com a palavra *thirsty*: **Estou com sede.** (ou: **Tenho sede.**)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Thirsty* é um adjetivo, como “sedento”.",
+        "O verbo é *be*, com *I*."
+      ],
+      "solution": "***I'm thirsty.*** Onde o português diz “estar com” ou “ter”, o inglês usa *be* e um adjetivo: *I'm hungry* (fome), *I'm cold* (frio), *I'm sleepy* (sono).",
+      "answers": [
+        "I'm thirsty",
+        "I am thirsty"
+      ],
+      "feedback": [
+        {
+          "match": "I have thirsty",
+          "message": "Quase: *thirsty* é um adjetivo e pede *be*: *I'm thirsty*."
+        },
+        {
+          "match": "I'm with thirsty",
+          "message": "Quase: tire o *with*. O “com” do português não passa para o inglês: *I'm thirsty*."
+        },
+        {
+          "match": "I am with thirsty",
+          "message": "Quase: tire o *with*. O “com” do português não passa para o inglês: *I am thirsty*."
+        },
+        {
+          "match": "I thirsty",
+          "message": "Quase: falta o verbo: *I'm thirsty*."
+        }
+      ]
+    },
+    {
+      "id": "ip-quem-e-voce-a-an",
+      "type": "choice",
+      "prompt": "Complete: *He's ___ university student.* (Ele é estudante universitário.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O que decide é o som, não a letra.",
+        "*University* começa com o som “iu”, como *you*."
+      ],
+      "solution": "***a** university student.* A palavra se escreve com vogal, mas começa com o som “iu”, que o inglês trata como consoante. Compare: *an engineer*, *an hour*, mas *a university*, *a house*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*an*",
+          "correct": false,
+          "feedback": "Quase: a letra é vogal, mas o som inicial é “iu”, tratado como consoante. Use *a*."
+        },
+        {
+          "id": "b",
+          "label": "(nada)",
+          "correct": false,
+          "feedback": "Ainda não: em português não há artigo, mas em inglês é preciso dizer *a* ou *an*."
+        },
+        {
+          "id": "c",
+          "label": "*a*",
+          "correct": true,
+          "feedback": "Muito bem: o ouvido decide, e o som é “iu”."
+        }
+      ]
+    },
+    {
+      "id": "ip-quem-e-voce-chuva",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza, com a palavra *raining*: **Está chovendo.** (ou: **Está a chover.**)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ninguém chove, mas a frase precisa de um sujeito.",
+        "O sujeito do tempo e da chuva é *it*."
+      ],
+      "solution": "***It's raining.*** Em português a frase não tem sujeito; em inglês, *it* guarda o lugar: *It's raining*, *It's cold*, *It's late*.",
+      "answers": [
+        "It's raining",
+        "It is raining"
+      ],
+      "feedback": [
+        {
+          "match": "Is raining",
+          "message": "Quase: falta o sujeito. Ponha *it* na frente: ***It** is raining*."
+        },
+        {
+          "match": "Raining",
+          "message": "Quase: faltam o sujeito e o verbo: *It's raining*."
+        },
+        {
+          "match": "It raining",
+          "message": "Quase: falta o verbo: *It **is** raining*."
+        },
+        {
+          "match": "Its raining",
+          "message": "Quase: só falta o apóstrofo de *it is*: *It's raining*."
+        }
+      ]
+    },
+    {
+      "id": "ip-quem-e-voce-resposta",
+      "type": "choice",
+      "prompt": "Alguém pergunta: *Are you Brazilian?* Você é. Qual é a resposta curta natural?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Em português diríamos só “Sou”.",
+        "Depois de *yes*, o verbo fica inteiro."
+      ],
+      "solution": "***Yes, I am.*** A resposta curta tem *yes*, o pronome e o verbo. No fim da frase, o verbo não se encurta: *Yes, I'm* não se diz. E *Yes, am* fica sem o sujeito.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Yes, I am.*",
+          "correct": true,
+          "feedback": "Exatamente: pronome e verbo inteiro."
+        },
+        {
+          "id": "b",
+          "label": "*Yes, am.*",
+          "correct": false,
+          "feedback": "Quase: é o nosso “Sou”, mas em inglês falta o sujeito: *Yes, I am*."
+        },
+        {
+          "id": "c",
+          "label": "*Yes, I'm.*",
+          "correct": false,
+          "feedback": "Quase: no fim da frase, o verbo não se encurta: *Yes, I am*."
+        },
+        {
+          "id": "d",
+          "label": "*Yes, you are.*",
+          "correct": false,
+          "feedback": "Ainda não: assim você fala da outra pessoa. Para falar de si: *Yes, I am*."
+        }
+      ]
+    },
+    {
+      "id": "ip-quem-e-voce-medica",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza: **Ela é médica.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Uma profissão no singular pede um artigo em inglês.",
+        "“Médico” e “médica” são a mesma palavra: *doctor*."
+      ],
+      "solution": "***She's a doctor.*** Ou *She is a doctor*. O artigo *a* é obrigatório com a profissão, e *doctor* serve para homens e mulheres.",
+      "answers": [
+        "She's a doctor",
+        "She is a doctor"
+      ],
+      "feedback": [
+        {
+          "match": "She is doctor",
+          "message": "Quase: falta o artigo: *She is **a** doctor*."
+        },
+        {
+          "match": "She's doctor",
+          "message": "Quase: falta o artigo: *She's **a** doctor*."
+        },
+        {
+          "match": "Is a doctor",
+          "message": "Quase: falta o sujeito: ***She** is a doctor*."
+        },
+        {
+          "match": "She is an doctor",
+          "message": "Quase: *doctor* começa com consoante, então o artigo é *a*: *She is a doctor*."
+        }
+      ]
+    },
+    {
+      "id": "ip-quem-e-voce-negacao",
+      "type": "choice",
+      "prompt": "Como se diz **Não estamos atrasados**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Em português, “não” vem antes do verbo. E em inglês?",
+        "*Not* vem depois de *be*, e muitas vezes se junta a ele."
+      ],
+      "solution": "***We aren't late.*** A negação vem **depois** do verbo *be*: *We are not late*, *We aren't late* ou *We're not late*. *No* não nega um verbo em inglês, e *be* não precisa de *don't*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*We no are late.*",
+          "correct": false,
+          "feedback": "Ainda não: é a ordem do português. Em inglês, *not* vem depois do verbo: *We are not late*."
+        },
+        {
+          "id": "b",
+          "label": "*Not are late.*",
+          "correct": false,
+          "feedback": "Ainda não: falta o sujeito *we*, e *not* vem depois do verbo."
+        },
+        {
+          "id": "c",
+          "label": "*We don't are late.*",
+          "correct": false,
+          "feedback": "Quase: *don't* serve a outros verbos, mas *be* nega sozinho: *We aren't late*."
+        },
+        {
+          "id": "d",
+          "label": "*We aren't late.*",
+          "correct": true,
+          "feedback": "Muito bem: *are* e *not* juntos, depois do sujeito."
+        }
+      ]
+    },
+    {
+      "id": "ip-quem-e-voce-mocambicanos",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza: **Eles são moçambicanos.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Eles” é *they*, e o verbo é *are*.",
+        "A nacionalidade de Moçambique é *Mozambican*."
+      ],
+      "solution": "***They're Mozambican.*** Ou *They are Mozambican*. O adjetivo não muda no plural e tem sempre maiúscula. *They're Mozambicans* também é possível: aí a palavra é um substantivo, “os moçambicanos”.",
+      "answers": [
+        "They're Mozambican",
+        "They are Mozambican",
+        "They're Mozambicans",
+        "They are Mozambicans",
+        "They're from Mozambique",
+        "They are from Mozambique"
+      ],
+      "feedback": [
+        {
+          "match": "They is Mozambican",
+          "message": "Quase: com *they*, o verbo é *are*: *They **are** Mozambican*."
+        },
+        {
+          "match": "Are Mozambican",
+          "message": "Quase: falta o sujeito: ***They** are Mozambican*."
+        },
+        {
+          "match": "They are Mozambique",
+          "message": "Quase: *Mozambique* é o país. A nacionalidade é *Mozambican*."
+        },
+        {
+          "match": "He are Mozambican",
+          "message": "Quase: *he* é “ele”. “Eles” é *they*: *They are Mozambican*."
+        }
+      ]
+    },
+    {
+      "id": "ip-quem-e-voce-maiuscula",
+      "type": "choice",
+      "prompt": "Qual frase está bem escrita em inglês?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Em português, “inglês” tem minúscula. E em inglês?",
+        "Procure maiúscula no pronome, na nacionalidade e na língua."
+      ],
+      "solution": "***I'm Angolan and I speak Portuguese.*** Em inglês têm maiúscula o pronome *I*, as nacionalidades (*Angolan*) e as línguas (*Portuguese*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I'm angolan and I speak portuguese.*",
+          "correct": false,
+          "feedback": "Ainda não: é o costume do português. Em inglês, as duas palavras têm maiúscula."
+        },
+        {
+          "id": "b",
+          "label": "*I'm Angolan and I speak Portuguese.*",
+          "correct": true,
+          "feedback": "Isso mesmo: tudo com maiúscula."
+        },
+        {
+          "id": "c",
+          "label": "*I'm Angolan and I speak portuguese.*",
+          "correct": false,
+          "feedback": "Quase: a nacionalidade está boa, mas a língua também tem maiúscula: *Portuguese*."
+        },
+        {
+          "id": "d",
+          "label": "*i'm Angolan and i speak Portuguese.*",
+          "correct": false,
+          "feedback": "Quase: *I* (eu) tem sempre maiúscula, mesmo no meio da frase."
+        }
+      ]
+    },
+    {
+      "id": "ip-quem-e-voce-pergunta",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Pergunte em inglês, com *from*: **Você é de Angola?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Na pergunta, o verbo vem antes do sujeito.",
+        "Comece com *Are you…*"
+      ],
+      "solution": "***Are you from Angola?*** Na pergunta com *be*, o verbo passa à frente: *You are…* vira *Are you…?* E a origem se diz com *from*, e não com *of*.",
+      "answers": [
+        "Are you from Angola"
+      ],
+      "feedback": [
+        {
+          "match": "You are from Angola",
+          "message": "Quase: assim é uma afirmação. Na pergunta, troque a ordem: ***Are you** from Angola?*"
+        },
+        {
+          "match": "You're from Angola",
+          "message": "Quase: assim é uma afirmação. Na pergunta, troque a ordem: ***Are you** from Angola?*"
+        },
+        {
+          "match": "Are you of Angola",
+          "message": "Quase: para a origem, “de” é *from*: *Are you **from** Angola?*"
+        },
+        {
+          "match": "Are from Angola",
+          "message": "Quase: falta o sujeito *you*: *Are **you** from Angola?*"
+        }
+      ]
+    },
+    {
+      "id": "ip-quem-e-voce-razao",
+      "type": "choice",
+      "prompt": "Um colega tem toda a razão. Como você diz a ele **Você tem razão**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Como na idade e na fome, o inglês não usa “ter” aqui.",
+        "O adjetivo é *right*."
+      ],
+      "solution": "***You're right.*** Com “ter razão”, o inglês usa *be* e o adjetivo *right*. O contrário é *You're wrong*. *Reason* quer dizer “motivo” ou “razão” em outro sentido.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*You have reason.*",
+          "correct": false,
+          "feedback": "Ainda não: é “você tem razão” palavra por palavra. Em inglês, diz-se com *be*."
+        },
+        {
+          "id": "b",
+          "label": "*You have right.*",
+          "correct": false,
+          "feedback": "Quase: a palavra *right* é boa, mas o verbo é *be*."
+        },
+        {
+          "id": "c",
+          "label": "*You're right.*",
+          "correct": true,
+          "feedback": "Muito bem: *be* e *right*."
+        },
+        {
+          "id": "d",
+          "label": "*You're with reason.*",
+          "correct": false,
+          "feedback": "Ainda não: o “com” do português não passa para o inglês. O adjetivo é *right*."
+        }
+      ]
+    },
+    {
+      "id": "ip-quem-e-voce-estudantes",
+      "type": "choice",
+      "prompt": "Complete: *They are two ___.* (São duas estudantes cabo-verdianas.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O adjetivo não muda no plural; o substantivo, sim.",
+        "A nacionalidade tem maiúscula e vem antes de *students*."
+      ],
+      "solution": "***Cape Verdean students.*** Só o substantivo *students* vai para o plural. O adjetivo fica igual, com maiúscula, e vem antes do substantivo, ao contrário do português.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Cape Verdeans students*",
+          "correct": false,
+          "feedback": "Quase: o adjetivo não vai para o plural: *Cape Verdean students*."
+        },
+        {
+          "id": "b",
+          "label": "*students Cape Verdean*",
+          "correct": false,
+          "feedback": "Quase: em inglês, o adjetivo vem **antes** do substantivo."
+        },
+        {
+          "id": "c",
+          "label": "*Cape Verdean student*",
+          "correct": false,
+          "feedback": "Quase: são duas, então o substantivo vai para o plural: *students*."
+        },
+        {
+          "id": "d",
+          "label": "*Cape Verdean students*",
+          "correct": true,
+          "feedback": "Exatamente: adjetivo igual, substantivo no plural."
+        }
+      ]
+    }
+  ]
+}

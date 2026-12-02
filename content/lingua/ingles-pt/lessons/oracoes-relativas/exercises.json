@@ -1,0 +1,512 @@
+{
+  "lesson": "oracoes-relativas",
+  "exercises": [
+    {
+      "id": "ip-oracoes-relativas-who",
+      "type": "choice",
+      "prompt": "Complete: *The woman ___ lives next door is a nurse.* (A mulher que mora ao lado é enfermeira.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "É uma pessoa.",
+        "Depois da lacuna vem o verbo: o relativo é sujeito e não pode cair."
+      ],
+      "solution": "***who***: para pessoas, sujeito da oração. *That* também serviria. Nada, não: antes de um verbo, o relativo fica.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*which*",
+          "correct": false,
+          "feedback": "Quase: *which* é para coisas. Para pessoas, *who* ou *that*."
+        },
+        {
+          "id": "b",
+          "label": "*who she*",
+          "correct": false,
+          "feedback": "Quase: *who* já é o sujeito; o *she* sobra."
+        },
+        {
+          "id": "c",
+          "label": "*who*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Who* + verbo."
+        },
+        {
+          "id": "d",
+          "label": "*whose*",
+          "correct": false,
+          "feedback": "Ainda não: *whose* é “cujo” e pede um nome a seguir."
+        }
+      ]
+    },
+    {
+      "id": "ip-oracoes-relativas-book-bought",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (só este pedaço): **o livro que comprei**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Depois do “que” vem um sujeito: *I*.",
+        "Não ponha *it* no fim."
+      ],
+      "solution": "***the book I bought***, ou *the book that I bought*, ou *the book which I bought*. O relativo é objeto: pode cair.",
+      "answers": [
+        "the book I bought",
+        "the book that I bought",
+        "the book which I bought",
+        "the book I've bought",
+        "the book that I've bought",
+        "the book which I've bought",
+        "the book I have bought",
+        "the book that I have bought",
+        "the book which I have bought"
+      ],
+      "feedback": [
+        {
+          "match": "the book that I bought it",
+          "message": "Quase: o relativo já é o objeto; tire o *it*."
+        },
+        {
+          "match": "the book I bought it",
+          "message": "Quase: tire o *it*: *the book I bought*."
+        },
+        {
+          "match": "the book that bought",
+          "message": "Quase: falta o sujeito *I*. Assim, o livro é que teria comprado alguma coisa!"
+        },
+        {
+          "match": "the book who I bought",
+          "message": "Quase: *who* é só para pessoas."
+        },
+        {
+          "match": "the book what I bought",
+          "message": "Quase: depois de um nome, *that*, *which* ou nada."
+        }
+      ]
+    },
+    {
+      "id": "ip-oracoes-relativas-drop",
+      "type": "choice",
+      "prompt": "Em qual destas frases o *that* **pode cair**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Olhe para a palavra logo depois de *that*.",
+        "Se for um verbo, fica; se for um sujeito, pode cair."
+      ],
+      "solution": "***The film that we saw was long.*** Depois de *that* vem um sujeito, *we*: *The film we saw was long*. Nas outras, *that* é o sujeito do verbo e tem de ficar.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The bus that goes to the beach is late.*",
+          "correct": false,
+          "feedback": "Ainda não: depois de *that* vem o verbo *goes*; *that* é o sujeito e fica."
+        },
+        {
+          "id": "b",
+          "label": "*The film that we saw was long.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Depois vem o sujeito *we*: *the film we saw*."
+        },
+        {
+          "id": "c",
+          "label": "*The boy that broke the glass is sorry.*",
+          "correct": false,
+          "feedback": "Ainda não: depois de *that* vem o verbo *broke*; *that* é o sujeito e fica."
+        },
+        {
+          "id": "d",
+          "label": "*The house that belongs to Ana is empty.*",
+          "correct": false,
+          "feedback": "Ainda não: depois de *that* vem o verbo *belongs*; *that* é o sujeito e fica."
+        }
+      ]
+    },
+    {
+      "id": "ip-oracoes-relativas-talked-to",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês, com a preposição no fim (use *teacher* e *talk*; só este pedaço): **a professora com quem falei**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Comece por *the teacher* e, logo depois, o sujeito *I*.",
+        "“Falar com” é *talk to*; a preposição fica no fim."
+      ],
+      "solution": "***the teacher I talked to***. O relativo (*who*, *that*) pode aparecer ou cair, mas o *to* fica sempre.",
+      "answers": [
+        "the teacher I talked to",
+        "the teacher who I talked to",
+        "the teacher that I talked to",
+        "the teacher whom I talked to",
+        "the teacher I talked with",
+        "the teacher who I talked with",
+        "the teacher that I talked with",
+        "the teacher whom I talked with",
+        "the teacher I was talking to",
+        "the teacher who I was talking to",
+        "the teacher that I was talking to",
+        "the teacher I've talked to",
+        "the teacher I have talked to"
+      ],
+      "feedback": [
+        {
+          "match": "the teacher I talked",
+          "message": "Quase: falta a preposição: *the teacher I talked to*."
+        },
+        {
+          "match": "the teacher that I talked",
+          "message": "Quase: falta a preposição: *the teacher that I talked to*."
+        },
+        {
+          "match": "the teacher with who I talked",
+          "message": "Quase: antes do relativo seria *with whom*. Na conversa, preposição no fim: *the teacher I talked to*."
+        },
+        {
+          "match": "the teacher I talked to her",
+          "message": "Quase: tire o *her*: o relativo já faz esse papel."
+        }
+      ]
+    },
+    {
+      "id": "ip-oracoes-relativas-which-clause",
+      "type": "choice",
+      "prompt": "Complete: *He arrived early, ___ surprised everyone.* (o que surpreendeu todos)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“O que” se refere à frase inteira.",
+        "Vem depois de vírgula."
+      ],
+      "solution": "***which***: depois de vírgula, para comentar a frase inteira. *What* quer dizer “aquilo que” e não tem nada antes.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*what*",
+          "correct": false,
+          "feedback": "Quase: *what* é “aquilo que”. Para comentar a frase inteira: *which*."
+        },
+        {
+          "id": "b",
+          "label": "*that*",
+          "correct": false,
+          "feedback": "Quase: depois de vírgula, *that* não serve como relativo."
+        },
+        {
+          "id": "c",
+          "label": "*the what*",
+          "correct": false,
+          "feedback": "Ainda não: o “o” de “o que” não se traduz. Diga *which*."
+        },
+        {
+          "id": "d",
+          "label": "*which*",
+          "correct": true,
+          "feedback": "Isso mesmo! *…, which surprised everyone.*"
+        }
+      ]
+    },
+    {
+      "id": "ip-oracoes-relativas-what-he-said",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *hear*): **Não ouvi o que ele disse.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“O que” = “a coisa que”, sem nome antes.",
+        "Depois, a ordem normal: sujeito + verbo."
+      ],
+      "solution": "***I didn't hear what he said.*** *What* = “aquilo que”. Depois dele, sujeito e verbo, sem inversão.",
+      "answers": [
+        "I didn't hear what he said",
+        "I did not hear what he said",
+        "I couldn't hear what he said",
+        "I could not hear what he said",
+        "I haven't heard what he said",
+        "I didn't hear what he was saying"
+      ],
+      "feedback": [
+        {
+          "match": "I didn't hear that he said",
+          "message": "Quase: sem nome antes, “o que” é *what*."
+        },
+        {
+          "match": "I didn't hear the what he said",
+          "message": "Quase: o “o” de “o que” não se traduz: *what he said*."
+        },
+        {
+          "match": "I didn't hear what did he say",
+          "message": "Quase: aqui não é pergunta, portanto sem *did*: *what he said*."
+        },
+        {
+          "match": "I didn't heard what he said",
+          "message": "Quase: depois de *didn't*, o verbo na base: *hear*."
+        }
+      ]
+    },
+    {
+      "id": "ip-oracoes-relativas-whose",
+      "type": "choice",
+      "prompt": "Como se diz **o vizinho cuja filha canta no coro**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Cujo, cuja, cujos, cujas” = uma só palavra.",
+        "Sem artigo depois dela."
+      ],
+      "solution": "***the neighbour whose daughter sings in the choir***. *Whose* não muda e não leva artigo. *Who's* é *who is*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*the neighbour whose daughter sings in the choir*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Whose* + nome, sem artigo."
+        },
+        {
+          "id": "b",
+          "label": "*the neighbour who's daughter sings in the choir*",
+          "correct": false,
+          "feedback": "Quase: *who's* é *who is*. “Cuja” é *whose*."
+        },
+        {
+          "id": "c",
+          "label": "*the neighbour whose the daughter sings in the choir*",
+          "correct": false,
+          "feedback": "Quase: depois de *whose*, sem artigo."
+        },
+        {
+          "id": "d",
+          "label": "*the neighbour that his daughter sings in the choir*",
+          "correct": false,
+          "feedback": "Quase: assim se ouve “que a filha dele”. Em inglês, uma palavra só: *whose*."
+        }
+      ]
+    },
+    {
+      "id": "ip-oracoes-relativas-everything",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *everything* e *know*; só este pedaço): **tudo o que eu sei**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Depois de *everything*, *that* ou nada.",
+        "“O que”, aqui, não é *what*."
+      ],
+      "solution": "***everything I know***, ou *everything that I know*. *Everything what* e *all what* não existem.",
+      "answers": [
+        "everything I know",
+        "everything that I know"
+      ],
+      "feedback": [
+        {
+          "match": "everything what I know",
+          "message": "Quase: depois de *everything*, *that* ou nada: *everything I know*."
+        },
+        {
+          "match": "all what I know",
+          "message": "Quase: diga *everything I know* ou *all I know*, sem *what*."
+        },
+        {
+          "match": "everything the I know",
+          "message": "Quase: o “o” de “o que” não se traduz."
+        },
+        {
+          "match": "everything which I know",
+          "message": "Quase: entende-se, mas depois de *everything* o natural é *that* ou nada."
+        }
+      ]
+    },
+    {
+      "id": "ip-oracoes-relativas-commas",
+      "type": "choice",
+      "prompt": "*My sister, who lives in Luanda, is a teacher.* O que as vírgulas dizem?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "As vírgulas separam um detalhe extra.",
+        "A regra é a mesma do português."
+      ],
+      "solution": "Com vírgulas, a oração é só um **detalhe extra**: quem ouve já sabe de que irmã se trata, provavelmente a única. Sem vírgulas, a oração diria **qual** das irmãs.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tenho várias irmãs, e falo da que mora em Luanda.",
+          "correct": false,
+          "feedback": "Quase: isso seria sem vírgulas: *My sister who lives in Luanda…*"
+        },
+        {
+          "id": "b",
+          "label": "Todas as minhas irmãs moram em Luanda.",
+          "correct": false,
+          "feedback": "Ainda não: fala-se de uma irmã só."
+        },
+        {
+          "id": "c",
+          "label": "Morar em Luanda é só um detalhe extra sobre a minha irmã.",
+          "correct": true,
+          "feedback": "Isso mesmo! Tire a oração, e a frase continua completa."
+        }
+      ]
+    },
+    {
+      "id": "ip-oracoes-relativas-town-born",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *town* e *where*; só este pedaço): **a cidade onde nasci**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Nascer é passivo em inglês: *be born*.",
+        "Depois de *where*, o sujeito *I*."
+      ],
+      "solution": "***the town where I was born***. “Nasci” = *I was born*. Também se diz *the town I was born in*.",
+      "answers": [
+        "the town where I was born",
+        "the town I was born in",
+        "the town that I was born in",
+        "the town which I was born in",
+        "the town in which I was born"
+      ],
+      "feedback": [
+        {
+          "match": "the town where I born",
+          "message": "Quase: falta o *was*: *I was born*."
+        },
+        {
+          "match": "the town where was born",
+          "message": "Quase: falta o sujeito: *where I was born*."
+        },
+        {
+          "match": "the town where I was born in",
+          "message": "Quase: *where* já contém o *in*. Escolha um: *where I was born* ou *I was born in*."
+        },
+        {
+          "match": "the town where I am born",
+          "message": "Quase: nascer aconteceu no passado: *I was born*."
+        }
+      ]
+    },
+    {
+      "id": "ip-oracoes-relativas-anyone-who",
+      "type": "choice",
+      "prompt": "Como se diz com naturalidade **Quem quiser ajudar é bem-vindo**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“Quem”, sem nome antes, não é só *who*.",
+        "“Quem quiser” = “qualquer pessoa que queira”."
+      ],
+      "solution": "***Anyone who wants to help is welcome.*** “Quem” sem nome antes é *anyone who*, *people who* ou *whoever*. E o futuro do subjuntivo “quiser” vira presente.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Who wants to help is welcome.*",
+          "correct": false,
+          "feedback": "Quase: sem nome antes, diga *Anyone who* ou *Whoever*."
+        },
+        {
+          "id": "b",
+          "label": "*Anyone who wants to help is welcome.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Anyone who*: qualquer pessoa que."
+        },
+        {
+          "id": "c",
+          "label": "*Anyone who will want help is welcome.*",
+          "correct": false,
+          "feedback": "Quase: “quiser” é presente em inglês, e “querer ajudar” é *want to help*."
+        },
+        {
+          "id": "d",
+          "label": "*The who wants to help is welcome.*",
+          "correct": false,
+          "feedback": "Ainda não: *the who* não existe. Diga *Anyone who*."
+        }
+      ]
+    },
+    {
+      "id": "ip-oracoes-relativas-best-film",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (comece por *It's* e use *film* e *ever*): **É o melhor filme que já vi.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“Já vi”, em toda a vida: *I've ever seen*.",
+        "Depois de um superlativo, *that* ou nada."
+      ],
+      "solution": "***It's the best film I've ever seen.*** Superlativo + (*that*) + *present perfect* com *ever*.",
+      "answers": [
+        "It's the best film I've ever seen",
+        "It's the best film I have ever seen",
+        "It's the best film that I've ever seen",
+        "It's the best film that I have ever seen",
+        "It is the best film I've ever seen",
+        "It is the best film I have ever seen",
+        "It is the best film that I've ever seen",
+        "It is the best film that I have ever seen",
+        "It's the best film I ever saw",
+        "It's the best film that I ever saw"
+      ],
+      "feedback": [
+        {
+          "match": "It's the best film what I've ever seen",
+          "message": "Quase: depois de um nome, *that* ou nada: *the best film I've ever seen*."
+        },
+        {
+          "match": "It's the best film I've already seen",
+          "message": "Quase: este “já” (em toda a vida) é *ever*."
+        },
+        {
+          "match": "It's the best film I've ever saw",
+          "message": "Quase: depois de *I've*, o particípio: *seen*."
+        },
+        {
+          "match": "It's the better film I've ever seen",
+          "message": "Quase: “o melhor” de todos é *the best*."
+        }
+      ]
+    },
+    {
+      "id": "ip-oracoes-relativas-formal",
+      "type": "choice",
+      "prompt": "Num texto formal, qual forma está correta para **a casa em que ele nasceu**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Com a preposição antes, só um relativo serve para coisas.",
+        "Nem *that*, nem *what*, nem *who*."
+      ],
+      "solution": "***the house in which he was born***. Depois de preposição: *which* para coisas, *whom* para pessoas. Na conversa: *the house he was born in* ou *the house where he was born*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*the house in that he was born*",
+          "correct": false,
+          "feedback": "Quase: depois de preposição, *that* não serve. Diga *in which*."
+        },
+        {
+          "id": "b",
+          "label": "*the house in what he was born*",
+          "correct": false,
+          "feedback": "Quase: depois de um nome, *what* não serve. Diga *in which*."
+        },
+        {
+          "id": "c",
+          "label": "*the house which he was born*",
+          "correct": false,
+          "feedback": "Quase: falta o *in*: *in which he was born* ou *which he was born in*."
+        },
+        {
+          "id": "d",
+          "label": "*the house in which he was born*",
+          "correct": true,
+          "feedback": "Isso mesmo! Preposição + *which*."
+        }
+      ]
+    }
+  ]
+}

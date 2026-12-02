@@ -76,6 +76,8 @@ FRAMES = {
     "hi": {"capital": "{name}: {country} की राजधानी", "city": "{name}: {country} का शहर", "region": "{name}: {country} का क्षेत्र", "river": "{name}: नदी", "mountain": "{name}: पर्वत या पर्वतमाला", "woman": "स्त्री का नाम", "man": "पुरुष का नाम", "unisex": "पुरुष या स्त्री का नाम", "surname": "उपनाम (कुलनाम)", "equiv": "{gloss} (≈ {name})", "from": "{gloss}, {name} से"},
     "zh": {"capital": "{name}：{country}首都", "city": "{name}：{country}城市", "region": "{name}：{country}地区", "river": "{name}：河流", "mountain": "{name}：山或山脉", "woman": "女子名", "man": "男子名", "unisex": "男女通用名", "surname": "姓氏", "equiv": "{gloss}（≈ {name}）", "from": "{gloss}，源自 {name}"},
     "sw": {"capital": "{name}: mji mkuu wa {country}", "city": "{name}: mji wa {country}", "region": "{name}: eneo la {country}", "river": "{name}: mto", "mountain": "{name}: mlima au safu ya milima", "woman": "jina la mwanamke", "man": "jina la mwanamume", "unisex": "jina la mwanamume au mwanamke", "surname": "jina la ukoo", "equiv": "{gloss} (≈ {name})", "from": "{gloss}, kutoka {name}"},
+    # The country in brackets: in Portuguese most countries take an article (capital do Brasil, da França, de Angola).
+    "pt": {"capital": "{name}: capital ({country})", "city": "{name}: cidade ({country})", "region": "{name}: região ({country})", "river": "{name}: rio", "mountain": "{name}: montanha ou cordilheira", "woman": "nome de mulher", "man": "nome de homem", "unisex": "nome de homem ou de mulher", "surname": "sobrenome / apelido (de família)", "equiv": "{gloss} (≈ {name})", "from": "{gloss}, de {name}"},
 }
 
 

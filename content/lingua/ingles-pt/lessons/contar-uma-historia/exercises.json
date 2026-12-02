@@ -1,0 +1,488 @@
+{
+  "lesson": "contar-uma-historia",
+  "exercises": [
+    {
+      "id": "ip-contar-uma-historia-already-started",
+      "type": "choice",
+      "prompt": "*When we arrived, the concert had started.* O que aconteceu?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Had started* olha para trás no tempo.",
+        "Qual dos dois fatos veio primeiro?"
+      ],
+      "solution": "O concerto começou **antes** da chegada: *had started* é “já tinha começado”. Se fosse *started*, o concerto teria começado quando chegamos.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Chegamos, e então o concerto começou.",
+          "correct": false,
+          "feedback": "Ainda não: para isso se diria *When we arrived, the concert started*."
+        },
+        {
+          "id": "b",
+          "label": "O concerto começou antes da nossa chegada.",
+          "correct": true,
+          "feedback": "Isso mesmo! *Had started*: já tinha começado."
+        },
+        {
+          "id": "c",
+          "label": "O concerto ainda não tinha começado.",
+          "correct": false,
+          "feedback": "Ainda não: para isso se diria *hadn't started yet*."
+        }
+      ]
+    },
+    {
+      "id": "ip-contar-uma-historia-train-left",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *leave* e *already*): **O trem / comboio já tinha saído.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Tinha” + particípio é *had* + particípio.",
+        "O particípio de *leave* é *left*."
+      ],
+      "solution": "***The train had already left.*** *Had* + particípio, com *already* no meio (ou no fim: *The train had left already*).",
+      "answers": [
+        "The train had already left",
+        "The train had left already",
+        "The train'd already left"
+      ],
+      "feedback": [
+        {
+          "match": "The train already left",
+          "message": "Quase: para “tinha saído” é preciso *had*: *The train had already left*."
+        },
+        {
+          "match": "The train has already left",
+          "message": "Quase: *has left* é “já saiu” (agora). Para “tinha saído”, use *had*."
+        },
+        {
+          "match": "The train had already leave",
+          "message": "Quase: depois de *had* vem o particípio: *left*."
+        },
+        {
+          "match": "The train had already leaved",
+          "message": "Quase: *leave* é irregular; o particípio é *left*."
+        }
+      ]
+    },
+    {
+      "id": "ip-contar-uma-historia-eventually",
+      "type": "choice",
+      "prompt": "*We looked everywhere, and eventually we found the cat.* O que quer dizer *eventually* aqui?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "É um falso amigo: não é “eventualmente”.",
+        "O gato foi encontrado ou não foi?"
+      ],
+      "solution": "***Eventually*** = por fim, depois de muito tempo. O gato foi mesmo encontrado. “Eventualmente” em português é uma coisa que talvez aconteça: em inglês, *possibly*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "talvez",
+          "correct": false,
+          "feedback": "Ainda não: “talvez” é *maybe* ou *perhaps*. Com *eventually*, a coisa aconteceu."
+        },
+        {
+          "id": "b",
+          "label": "de vez em quando",
+          "correct": false,
+          "feedback": "Ainda não: “de vez em quando” é *from time to time* ou *now and then*."
+        },
+        {
+          "id": "c",
+          "label": "de repente",
+          "correct": false,
+          "feedback": "Ainda não: “de repente” é *suddenly*. *Eventually* diz que demorou."
+        },
+        {
+          "id": "d",
+          "label": "por fim",
+          "correct": true,
+          "feedback": "Isso mesmo! Por fim, depois de muito procurar."
+        }
+      ]
+    },
+    {
+      "id": "ip-contar-uma-historia-waiting",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *wait*): **Eu esperava havia uma hora.** (= Fazia uma hora que eu esperava.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Espero há uma hora” é *I've been waiting for an hour*. Agora recue um passo.",
+        "*Have been* vira *had been*."
+      ],
+      "solution": "***I had been waiting for an hour.*** O português usa o imperfeito; o inglês, *had been* + *-ing*, com *for* para a duração.",
+      "answers": [
+        "I had been waiting for an hour",
+        "I'd been waiting for an hour",
+        "I had been waiting for one hour",
+        "I'd been waiting for one hour",
+        "I had been waiting an hour",
+        "I'd been waiting an hour",
+        "I had waited for an hour",
+        "I'd waited for an hour"
+      ],
+      "feedback": [
+        {
+          "match": "I was waiting for an hour",
+          "message": "Quase: se a espera vinha de antes e durava até aquele momento, diga *I had been waiting for an hour*."
+        },
+        {
+          "match": "I have been waiting for an hour",
+          "message": "Quase: isso é “espero há uma hora”, agora. Numa história, *had been waiting*."
+        },
+        {
+          "match": "I had been waiting since an hour",
+          "message": "Quase: *since* pede um ponto de partida (*since noon*). Para uma duração: *for an hour*."
+        },
+        {
+          "match": "I waited there is an hour",
+          "message": "Ainda não: esse “havia” de tempo não é *there is*. Use *for an hour*, com *had been waiting*."
+        }
+      ]
+    },
+    {
+      "id": "ip-contar-uma-historia-during",
+      "type": "choice",
+      "prompt": "Complete: *The lights went out ___ we were having dinner.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Depois da lacuna há um sujeito e um verbo: *we were having*.",
+        "Uma destas palavras só aceita um nome."
+      ],
+      "solution": "***while***: *while* + sujeito + verbo; *during* + nome (*during dinner*); *for* + quantidade de tempo (*for two hours*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*while*",
+          "correct": true,
+          "feedback": "Isso mesmo! *While we were having dinner*: enquanto jantávamos."
+        },
+        {
+          "id": "b",
+          "label": "*during*",
+          "correct": false,
+          "feedback": "Quase: *during* só aceita um nome: *during dinner*."
+        },
+        {
+          "id": "c",
+          "label": "*for*",
+          "correct": false,
+          "feedback": "Ainda não: *for* diz quanto tempo durou: *for an hour*."
+        },
+        {
+          "id": "d",
+          "label": "*meanwhile*",
+          "correct": false,
+          "feedback": "Quase: *meanwhile* é “enquanto isso” e não liga duas frases; *while* liga."
+        }
+      ]
+    },
+    {
+      "id": "ip-contar-uma-historia-never-seen",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **Eu nunca tinha visto neve.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Never* fica entre *had* e o particípio.",
+        "O particípio de *see* é *seen*; “neve” sem artigo."
+      ],
+      "solution": "***I had never seen snow (before).*** *Had* + *never* + particípio. *Before* no fim é opcional e muito natural.",
+      "answers": [
+        "I had never seen snow",
+        "I'd never seen snow",
+        "I had never seen snow before",
+        "I'd never seen snow before",
+        "I had never seen any snow",
+        "I'd never seen any snow",
+        "Never had I seen snow"
+      ],
+      "feedback": [
+        {
+          "match": "I had never saw snow",
+          "message": "Quase: depois de *had* vem o particípio: *seen*."
+        },
+        {
+          "match": "I have never seen snow",
+          "message": "Quase: isso é “nunca vi neve” (até hoje). Para “tinha visto”, use *had*."
+        },
+        {
+          "match": "I hadn't never seen snow",
+          "message": "Quase: uma negação só. *Never* já é negativo: *I had never seen snow*."
+        },
+        {
+          "match": "I never saw snow",
+          "message": "Quase: isso é “nunca vi neve”. Para “nunca tinha visto”: *I had never seen snow*."
+        }
+      ]
+    },
+    {
+      "id": "ip-contar-uma-historia-by-until",
+      "type": "choice",
+      "prompt": "A chefe diz: **Preciso do relatório até sexta** (no máximo). Como se diz?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "É um prazo, não uma coisa que continua.",
+        "Para o prazo, a preposição é curtinha."
+      ],
+      "solution": "***I need the report by Friday.*** *By* marca o prazo; *until* diz que uma coisa continua até certo momento (*I'm here until Friday*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I need the report until Friday.*",
+          "correct": false,
+          "feedback": "Quase: assim ela precisaria do relatório **durante** todos os dias até sexta. Para um prazo: *by Friday*."
+        },
+        {
+          "id": "b",
+          "label": "*I need the report to Friday.*",
+          "correct": false,
+          "feedback": "Ainda não: *to* não marca prazo."
+        },
+        {
+          "id": "c",
+          "label": "*I need the report by Friday.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *By Friday*: até sexta, no máximo."
+        }
+      ]
+    },
+    {
+      "id": "ip-contar-uma-historia-keys",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *forget*): **Ela tinha esquecido as chaves.** (as chaves dela)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O particípio de *forget* é *forgotten*.",
+        "Em inglês se diz de quem são as chaves."
+      ],
+      "solution": "***She had forgotten her keys.*** O inglês prefere o possessivo, *her keys*. Na fala: *She'd forgotten her keys*.",
+      "answers": [
+        "She had forgotten her keys",
+        "She'd forgotten her keys",
+        "She had forgotten the keys",
+        "She'd forgotten the keys",
+        "She had forgot her keys",
+        "She'd forgot her keys"
+      ],
+      "feedback": [
+        {
+          "match": "She had forget her keys",
+          "message": "Quase: depois de *had* vem o particípio: *forgotten*."
+        },
+        {
+          "match": "She has forgotten her keys",
+          "message": "Quase: isso é “ela esqueceu as chaves” (agora). Para “tinha esquecido”: *had forgotten*."
+        },
+        {
+          "match": "She forgot her keys",
+          "message": "Quase: isso é “ela esqueceu as chaves”. Para “tinha esquecido”: *had forgotten*."
+        },
+        {
+          "match": "She had forgotten your keys",
+          "message": "Quase: *your* é “de você”. Dela: *her keys*."
+        }
+      ]
+    },
+    {
+      "id": "ip-contar-uma-historia-id-had",
+      "type": "choice",
+      "prompt": "Em qual destas frases o *'d* é *had*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Olhe para a palavra que vem depois do *'d*.",
+        "Depois de *had* vem um particípio; depois de *would*, o verbo na base."
+      ],
+      "solution": "***I'd lost my ticket*** = *I had lost my ticket*: *lost* é particípio. Nas outras, o verbo está na base, e o *'d* é *would*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I'd like some water.*",
+          "correct": false,
+          "feedback": "Ainda não: *like* está na base, portanto é *I would like*."
+        },
+        {
+          "id": "b",
+          "label": "*I'd lost my ticket.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *I had lost*: eu tinha perdido."
+        },
+        {
+          "id": "c",
+          "label": "*I'd go if I could.*",
+          "correct": false,
+          "feedback": "Ainda não: *go* está na base, portanto é *I would go*."
+        },
+        {
+          "id": "d",
+          "label": "*I'd love to help.*",
+          "correct": false,
+          "feedback": "Ainda não: *love* está na base, portanto é *I would love*."
+        }
+      ]
+    },
+    {
+      "id": "ip-contar-uma-historia-end-up",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *end up*): **Acabamos ficando em casa.** (= Acabamos por ficar em casa.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“Acabar fazendo” = *end up* + verbo em *-ing*.",
+        "“Ficar em casa” = *stay at home* ou *stay home*."
+      ],
+      "solution": "***We ended up staying at home.*** *Ended up* + *-ing*. Na América do Norte é comum *staying home*, sem *at*.",
+      "answers": [
+        "We ended up staying at home",
+        "We ended up staying home",
+        "We ended up staying in"
+      ],
+      "feedback": [
+        {
+          "match": "We ended up to stay at home",
+          "message": "Quase: depois de *end up* vem *-ing*: *staying*."
+        },
+        {
+          "match": "We ended up stay at home",
+          "message": "Quase: depois de *end up* vem *-ing*: *staying*."
+        },
+        {
+          "match": "We ended up staying in home",
+          "message": "Quase: diz-se *at home* ou só *home*."
+        },
+        {
+          "match": "Ended up staying at home",
+          "message": "Quase: em inglês o sujeito se diz: *We ended up…*"
+        }
+      ]
+    },
+    {
+      "id": "ip-contar-uma-historia-after-that",
+      "type": "choice",
+      "prompt": "Como se diz **Almoçamos. Depois, fomos à praia**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Depois”, sozinho, não é *after*.",
+        "*After* precisa de algo a seguir."
+      ],
+      "solution": "***We had lunch. After that, we went to the beach.*** Também: *Then we went…* ou *Afterwards, we went…* *After* sozinho fica incompleto.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*We had lunch. After, we went to the beach.*",
+          "correct": false,
+          "feedback": "Quase: *after* pede algo a seguir. Diga *After that* ou *Then*."
+        },
+        {
+          "id": "b",
+          "label": "*We had lunch. Later that, we went to the beach.*",
+          "correct": false,
+          "feedback": "Quase: *later* fica sozinho; com *that*, diz-se *after that*."
+        },
+        {
+          "id": "c",
+          "label": "*We had lunch. After that, we went to the beach.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *After that*: depois disso."
+        },
+        {
+          "id": "d",
+          "label": "*We had lunch. Before, we went to the beach.*",
+          "correct": false,
+          "feedback": "Ainda não: *before* é “antes”."
+        }
+      ]
+    },
+    {
+      "id": "ip-contar-uma-historia-as-soon-as",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *as soon as* e *smile*): **Assim que ela me viu, sorriu.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Os dois fatos vão no *past simple*.",
+        "O sujeito *she* aparece duas vezes."
+      ],
+      "solution": "***As soon as she saw me, she smiled.*** *As soon as* = assim que. Em inglês o segundo *she* é obrigatório.",
+      "answers": [
+        "As soon as she saw me, she smiled",
+        "As soon as she saw me she smiled",
+        "She smiled as soon as she saw me",
+        "As soon as she saw me, she smiled at me"
+      ],
+      "feedback": [
+        {
+          "match": "As soon as she saw me, smiled",
+          "message": "Quase: em inglês o sujeito se repete: *she smiled*."
+        },
+        {
+          "match": "As soon as she seen me, she smiled",
+          "message": "Quase: o passado de *see* é *saw*; *seen* é o particípio."
+        },
+        {
+          "match": "As soon she saw me, she smiled",
+          "message": "Quase: a expressão tem dois *as*: *as soon as*."
+        },
+        {
+          "match": "As soon as she me saw, she smiled",
+          "message": "Quase: *me* vem depois do verbo: *she saw me*."
+        }
+      ]
+    },
+    {
+      "id": "ip-contar-uma-historia-sequence",
+      "type": "choice",
+      "prompt": "Os fatos vêm na ordem em que aconteceram. Qual é a forma mais natural? *She opened the door, ___ the light and sat down.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Primeiro abriu, depois acendeu, depois sentou-se: nada volta atrás.",
+        "Numa fila de ações, todas vão no mesmo tempo."
+      ],
+      "solution": "***turned on***: fatos em ordem vão no *past simple*. O *past perfect* serve para voltar atrás: *She had turned on the light before he arrived*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*had turned on*",
+          "correct": false,
+          "feedback": "Quase: *had turned on* voltaria atrás no tempo. Aqui a história só avança."
+        },
+        {
+          "id": "b",
+          "label": "*was turning on*",
+          "correct": false,
+          "feedback": "Ainda não: essa forma descreve um cenário em curso, e aqui temos uma ação completa."
+        },
+        {
+          "id": "c",
+          "label": "*has turned on*",
+          "correct": false,
+          "feedback": "Ainda não: o *present perfect* não serve para contar fatos em sequência."
+        },
+        {
+          "id": "d",
+          "label": "*turned on*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Opened, turned on, sat down*: três passos em ordem."
+        }
+      ]
+    }
+  ]
+}

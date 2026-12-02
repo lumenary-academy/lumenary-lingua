@@ -1,0 +1,454 @@
+{
+  "lesson": "os-ingleses-do-mundo",
+  "exercises": [
+    {
+      "id": "ip-os-ingleses-do-mundo-lift",
+      "type": "choice",
+      "prompt": "Num hotel de Edimburgo, uma placa indica *LIFT*. O que há ali?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Nos Estados Unidos, a placa diria *ELEVATOR*.",
+        "Serve para subir sem escada."
+      ],
+      "solution": "**O elevador.** *Lift* no Reino Unido, *elevator* nos Estados Unidos. O verbo *lift* quer dizer “erguer”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "A escada de emergência",
+          "correct": false,
+          "feedback": "Ainda não: seria *fire exit* ou *emergency stairs*."
+        },
+        {
+          "id": "b",
+          "label": "O elevador",
+          "correct": true,
+          "feedback": "Isso mesmo! *Lift* em Edimburgo, *elevator* em Chicago."
+        },
+        {
+          "id": "c",
+          "label": "A lavanderia / lavandaria",
+          "correct": false,
+          "feedback": "Ainda não: seria *laundry*."
+        },
+        {
+          "id": "d",
+          "label": "A academia de ginástica / o ginásio",
+          "correct": false,
+          "feedback": "Ainda não: seria *gym*, embora lá também se levantem pesos."
+        }
+      ]
+    },
+    {
+      "id": "ip-os-ingleses-do-mundo-vacation",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Dê a palavra americana para o britânico *holiday*, no sentido de **férias**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Começa por *v*.",
+        "Termina em *-ation*, como *information*."
+      ],
+      "solution": "***vacation***. Nos Estados Unidos, *holiday* é sobretudo um feriado. No Reino Unido, *holiday* serve para as férias, e o feriado é *a bank holiday* ou *a public holiday*.",
+      "answers": [
+        "vacation",
+        "a vacation"
+      ],
+      "feedback": [
+        {
+          "match": "vacations",
+          "message": "Quase: em português o plural é obrigatório, em inglês não: *a vacation*."
+        },
+        {
+          "match": "holidays",
+          "message": "Quase: é britânico, e o exercício pede a palavra americana: *vacation*."
+        },
+        {
+          "match": "vacancy",
+          "message": "Quase: *vacancy* é uma vaga. Férias: *vacation*."
+        }
+      ]
+    },
+    {
+      "id": "ip-os-ingleses-do-mundo-consistent",
+      "type": "choice",
+      "prompt": "Qual destas frases segue a ortografia **americana** do começo ao fim?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Procure *-or*, *-er* e um só *l*.",
+        "*color, center, traveled*."
+      ],
+      "solution": "***We traveled to the center to see the colors of the market.*** Um só *l*, *-er* e *-or*. A versão britânica: *We travelled to the centre to see the colours of the market*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*We travelled to the centre to see the colors of the market.*",
+          "correct": false,
+          "feedback": "Quase: *colors* é americano, mas *travelled* e *centre* são britânicos."
+        },
+        {
+          "id": "b",
+          "label": "*We travelled to the centre to see the colours of the market.*",
+          "correct": false,
+          "feedback": "Quase: é coerente, mas é a ortografia britânica."
+        },
+        {
+          "id": "c",
+          "label": "*We traveled to the centre to see the colours of the market.*",
+          "correct": false,
+          "feedback": "Quase: só *traveled* é americano."
+        },
+        {
+          "id": "d",
+          "label": "*We traveled to the center to see the colors of the market.*",
+          "correct": true,
+          "feedback": "Isso mesmo! As três palavras seguem a mesma ortografia."
+        }
+      ]
+    },
+    {
+      "id": "ip-os-ingleses-do-mundo-british-spelling",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Reescreva com a ortografia **britânica** (três palavras mudam): *My favorite color is gray.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Duas palavras ganham um *u*.",
+        "A cor se escreve com *e* no Reino Unido."
+      ],
+      "solution": "***My favourite colour is grey.*** *-our* em *favourite* e *colour*, e *grey* com *e*. Para lembrar: *gr**a**y* na **A**mérica, *gr**e**y* na Inglaterra (*England*).",
+      "answers": [
+        "My favourite colour is grey"
+      ],
+      "feedback": [
+        {
+          "match": "My favourite colour is gray",
+          "message": "Quase: falta só a cor: no Reino Unido, *grey*."
+        },
+        {
+          "match": "My favorite colour is grey",
+          "message": "Quase: falta o *u* de *favourite*."
+        },
+        {
+          "match": "My favourite color is grey",
+          "message": "Quase: falta o *u* de *colour*."
+        },
+        {
+          "match": "My favorite color is gray",
+          "message": "Ainda não: é a própria frase, com ortografia americana. Mude as três palavras."
+        }
+      ]
+    },
+    {
+      "id": "ip-os-ingleses-do-mundo-robot",
+      "type": "choice",
+      "prompt": "Em Durban, explicam o caminho: *Turn right at the second robot.* O que você procura?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Fica nas esquinas e muda de cor.",
+        "No Reino Unido, seria *the traffic lights*."
+      ],
+      "solution": "**O segundo semáforo.** Na África do Sul, *robot* é o semáforo. No resto do mundo, *traffic light(s)*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "O segundo semáforo",
+          "correct": true,
+          "feedback": "Isso mesmo! *Robot* é o semáforo na África do Sul."
+        },
+        {
+          "id": "b",
+          "label": "A segunda loja de aparelhos",
+          "correct": false,
+          "feedback": "Ainda não: aqui *robot* não é uma máquina de loja. Ele comanda o trânsito."
+        },
+        {
+          "id": "c",
+          "label": "A segunda rotatória / rotunda",
+          "correct": false,
+          "feedback": "Quase: está na rua, mas a rotatória / rotunda é *a circle* ou *a roundabout*."
+        }
+      ]
+    },
+    {
+      "id": "ip-os-ingleses-do-mundo-im-coming",
+      "type": "choice",
+      "prompt": "Em Kumasi, no Gana, uma colega se levanta, vai para a porta e diz: *I'm coming!* O que ela quer dizer?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ela está saindo / a sair, e não entrando / a entrar.",
+        "Ela pensa já no momento de voltar."
+      ],
+      "solution": "**“Já volto!”** No Gana e na Nigéria, *I'm coming* pode querer dizer que a pessoa sai por um instante e volta. Noutros lugares, seria *I'll be right back*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "“Venha comigo!”",
+          "correct": false,
+          "feedback": "Ainda não: seria *Come with me!*"
+        },
+        {
+          "id": "b",
+          "label": "“Vou embora e só volto amanhã.”",
+          "correct": false,
+          "feedback": "Ainda não: ela vai, mas volta logo."
+        },
+        {
+          "id": "c",
+          "label": "“Já volto!”",
+          "correct": true,
+          "feedback": "Isso mesmo! Ela sai e volta logo."
+        }
+      ]
+    },
+    {
+      "id": "ip-os-ingleses-do-mundo-prepone",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Em inglês indiano, uma só palavra, o contrário de *postpone*: *Can we ___ the meeting from five to three o'clock?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Post-* quer dizer “depois”. Que prefixo quer dizer “antes”?",
+        "*pre-* + *-pone*."
+      ],
+      "solution": "***prepone***: antecipar. É uma palavra corrente na Índia. Noutros lugares se diz *bring forward* (Reino Unido) ou *move up* (Estados Unidos).",
+      "answers": [
+        "prepone",
+        "pre-pone"
+      ],
+      "feedback": [
+        {
+          "match": "postpone",
+          "message": "Quase: *postpone* é adiar. De cinco para três horas é antecipar: *prepone*."
+        },
+        {
+          "match": "anticipate",
+          "message": "Quase: é um falso amigo. *Anticipate* quer dizer “prever”. Em inglês indiano: *prepone*."
+        },
+        {
+          "match": "bring forward",
+          "message": "Quase: é como se diz no Reino Unido. O exercício pede a palavra indiana: *prepone*."
+        },
+        {
+          "match": "move up",
+          "message": "Quase: é como se diz nos Estados Unidos. O exercício pede a palavra indiana: *prepone*."
+        }
+      ]
+    },
+    {
+      "id": "ip-os-ingleses-do-mundo-team-are",
+      "type": "choice",
+      "prompt": "Um locutor britânico diz: *The team are playing really well.* O que você pensa?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Team* é um grupo feito de pessoas.",
+        "Pode-se pensar no grupo ou nas pessoas."
+      ],
+      "solution": "**É uma forma normal no Reino Unido.** Com *team, family, staff*, o verbo pode ir para o singular (o grupo) ou para o plural (as pessoas). Nos Estados Unidos, prefere-se *The team is*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ele se enganou: *team* é sempre singular.",
+          "correct": false,
+          "feedback": "Ainda não: nos Estados Unidos prefere-se o singular, mas no Reino Unido os dois são normais."
+        },
+        {
+          "id": "b",
+          "label": "É uma forma normal no Reino Unido.",
+          "correct": true,
+          "feedback": "Isso mesmo! Ele pensa nas pessoas da equipe / equipa."
+        },
+        {
+          "id": "c",
+          "label": "Ele fala de várias equipes / equipas.",
+          "correct": false,
+          "feedback": "Ainda não: várias seriam *the teams*, com *-s*."
+        }
+      ]
+    },
+    {
+      "id": "ip-os-ingleses-do-mundo-after-eating",
+      "type": "choice",
+      "prompt": "Em Cork, você oferece um sanduíche / uma sandes, e o seu amigo diz: *Thanks, but I'm after eating.* Por que ele recusa?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*After* é “depois”: ele está “depois de comer”.",
+        "É o “acabar de” do inglês irlandês."
+      ],
+      "solution": "**Porque acabou de comer.** *I'm after eating* é o irlandês para *I've just eaten*. Vem de uma construção da língua irlandesa.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Porque vai comer mais tarde.",
+          "correct": false,
+          "feedback": "Ainda não: é o contrário. O ato já aconteceu."
+        },
+        {
+          "id": "b",
+          "label": "Porque procura outra comida.",
+          "correct": false,
+          "feedback": "Quase: noutros lugares, *to be after something* é procurar uma coisa. Mas com *-ing*, na Irlanda, é “acabar de”."
+        },
+        {
+          "id": "c",
+          "label": "Porque nunca come sanduíches / sandes.",
+          "correct": false,
+          "feedback": "Ainda não: seria *I never eat sandwiches*."
+        },
+        {
+          "id": "d",
+          "label": "Porque acabou de comer.",
+          "correct": true,
+          "feedback": "Isso mesmo! *I'm after eating* = *I've just eaten*."
+        }
+      ]
+    },
+    {
+      "id": "ip-os-ingleses-do-mundo-do-you-have",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Diga à maneira americana, com *do*: *Have you got a pen?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Tire *got*.",
+        "*Do* + *you* + *have* + o resto."
+      ],
+      "solution": "***Do you have a pen?*** É a forma americana, usada também no resto do mundo. *Have you got* é mais frequente no Reino Unido e na Irlanda.",
+      "answers": [
+        "Do you have a pen"
+      ],
+      "feedback": [
+        {
+          "match": "Do you have got a pen",
+          "message": "Quase: com *do*, tire *got*: *Do you have a pen?*"
+        },
+        {
+          "match": "Have you a pen",
+          "message": "Quase: existe, mas é antiga e britânica. Com *do*: *Do you have a pen?*"
+        },
+        {
+          "match": "Do you got a pen",
+          "message": "Quase: no inglês padrão, com *do* vem *have*: *Do you have a pen?*"
+        },
+        {
+          "match": "You have a pen",
+          "message": "Quase: falta o *do* da pergunta: *Do you have a pen?*"
+        }
+      ]
+    },
+    {
+      "id": "ip-os-ingleses-do-mundo-trousers",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Numa loja de Londres, você quer **calças** (a roupa de rua, e não a de baixo). Complete: *I'm looking for a pair of black ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "No Reino Unido, *pants* é roupa de baixo.",
+        "Começa por *tr-* e termina em *-s*."
+      ],
+      "solution": "***trousers***. Nos Estados Unidos e no Canadá, *pants* é o nome usual das calças, e *a pair of* acompanha as duas palavras.",
+      "answers": [
+        "trousers"
+      ],
+      "feedback": [
+        {
+          "match": "pants",
+          "message": "Quase: em Londres, *pants* é roupa de baixo. Peça *trousers*."
+        },
+        {
+          "match": "trouser",
+          "message": "Quase: a palavra vem sempre no plural: *trousers*."
+        },
+        {
+          "match": "jeans",
+          "message": "Quase: *jeans* são só as calças de ganga / de brim. A palavra geral é *trousers*."
+        }
+      ]
+    },
+    {
+      "id": "ip-os-ingleses-do-mundo-commonwealth",
+      "type": "choice",
+      "prompt": "Que país de língua oficial portuguesa entrou na Commonwealth em 1995?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Os seus seis vizinhos usam o inglês na vida oficial.",
+        "Fica na costa do oceano Índico."
+      ],
+      "solution": "**Moçambique.** Foi o primeiro membro sem antigo laço constitucional com o Reino Unido. Os seus vizinhos são a Tanzânia, o Malawi, a Zâmbia, o Zimbábue, a África do Sul e Essuatíni.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Moçambique",
+          "correct": true,
+          "feedback": "Isso mesmo! Cercado de vizinhos em que se usa o inglês."
+        },
+        {
+          "id": "b",
+          "label": "Cabo Verde",
+          "correct": false,
+          "feedback": "Ainda não: Cabo Verde tem muitos filhos em Massachusetts, mas não é membro da Commonwealth."
+        },
+        {
+          "id": "c",
+          "label": "Timor-Leste",
+          "correct": false,
+          "feedback": "Ainda não: em Timor-Leste o inglês é língua de trabalho, mas o país que entrou em 1995 fica na África."
+        },
+        {
+          "id": "d",
+          "label": "Guiné-Bissau",
+          "correct": false,
+          "feedback": "Ainda não: a Guiné-Bissau fica no Atlântico. Procure no Índico."
+        }
+      ]
+    },
+    {
+      "id": "ip-os-ingleses-do-mundo-cashew",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Que palavra inglesa, de seis letras, vem do português **caju**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Começa por *ca-*, e o *j* virou *sh*.",
+        "Muitas vezes vem seguida de *nut*."
+      ],
+      "solution": "***cashew*** /ˈkæʃuː/. O português recebeu “caju” do tupi e o passou a outras línguas. A castanha é *a cashew* ou *a cashew nut*.",
+      "answers": [
+        "cashew",
+        "a cashew",
+        "cashew nut",
+        "a cashew nut"
+      ],
+      "feedback": [
+        {
+          "match": "caju",
+          "message": "Quase: é a palavra portuguesa. Em inglês, o *j* virou *sh*: *cashew*."
+        },
+        {
+          "match": "cashue",
+          "message": "Quase: termina em *-ew*, como *new*: *cashew*."
+        },
+        {
+          "match": "cachew",
+          "message": "Quase: é *sh*, e não *ch*: *cashew*."
+        },
+        {
+          "match": "chestnut",
+          "message": "Quase: *chestnut* é a castanha europeia. A do caju é *cashew*."
+        }
+      ]
+    }
+  ]
+}
