@@ -1,0 +1,279 @@
+{
+  "lesson": "mots-voyageurs",
+  "exercises": [
+    {
+      "id": "af-voyageurs-sifr",
+      "type": "choice",
+      "prompt": "Quel mot arabe a donné à la fois *chiffre* et *zéro* ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Il veut dire « vide ».",
+        "Sa racine est ص ف ر."
+      ],
+      "options": [
+        { "id": "a", "label": "رَقْم", "correct": false, "feedback": "Pas encore : رَقْم veut dire « chiffre », mais le français ne l’a pas emprunté." },
+        { "id": "b", "label": "صِفْر", "correct": true, "feedback": "Oui : « vide », puis « zéro ». Il est entré deux fois en français." },
+        { "id": "c", "label": "عَدَد", "correct": false, "feedback": "Pas encore : عَدَد veut dire « nombre »." }
+      ],
+      "solution": "**صِفْر.** Le même mot a suivi deux chemins : *chiffre* et *zéro*."
+    },
+    {
+      "id": "af-voyageurs-article-cache",
+      "type": "choice",
+      "prompt": "Dans lequel de ces mots français l’article arabe est-il resté collé ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Cherchez la trace de الـ au début.",
+        "Pensez à الْإِكْسِير."
+      ],
+      "options": [
+        { "id": "a", "label": "sirop", "correct": false, "feedback": "Pas encore : شَرَاب est entré sans son article." },
+        { "id": "b", "label": "coton", "correct": false, "feedback": "Pas encore : قُطْن est entré sans son article." },
+        { "id": "c", "label": "alarme", "correct": false, "feedback": "Pas encore : ce mot vient de l’italien." },
+        { "id": "d", "label": "élixir", "correct": true, "feedback": "Oui : c’est الْإِكْسِير, avec son article." }
+      ],
+      "solution": "**Élixir**, de الْإِكْسِير. Comme *alcool*, *algèbre* et *alambic*."
+    },
+    {
+      "id": "af-voyageurs-magasin",
+      "type": "choice",
+      "prompt": "*Magasin* vient de مَخَازِن. Quelle est cette forme ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le singulier est مَخْزَن, « dépôt ».",
+        "Le schème مَفْعَل nomme un lieu."
+      ],
+      "options": [
+        { "id": "a", "label": "Le pluriel interne d’un nom de lieu", "correct": true, "feedback": "Oui : مَخْزَن est un nom de lieu, مَخَازِن son pluriel." },
+        { "id": "b", "label": "Le pluriel externe d’un participe", "correct": false, "feedback": "Pas encore : un pluriel externe garde le mot et ajoute ـُونَ ou ـَات." },
+        { "id": "c", "label": "Un diminutif", "correct": false, "feedback": "Pas encore : le diminutif suit le schème فُعَيْل." }
+      ],
+      "solution": "**Le pluriel interne d’un nom de lieu.** Le français a pris le pluriel pour un singulier."
+    },
+    {
+      "id": "af-voyageurs-cuisine",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Formez le nom de lieu sur le schème مَفْعَل avec la racine ط ب خ (cuisiner) : **une cuisine**. Un seul mot, sans article.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le préfixe du lieu est مَـ.",
+        "La deuxième lettre de la racine porte une fatha."
+      ],
+      "answers": [
+        "مَطْبَخ",
+        "مطبخ"
+      ],
+      "feedback": [
+        { "match": "مِطْبَخ", "message": "Presque : avec مِـ, on penserait à un instrument. Le lieu prend مَـ." },
+        { "match": "طَبَّاخ", "message": "Presque : c’est le cuisinier." },
+        { "match": "طباخ", "message": "Presque : c’est le cuisinier." },
+        { "match": "مَطْبُوخ", "message": "Presque : c’est le participe passif, « cuit »." },
+        { "match": "مطبوخ", "message": "Presque : c’est le participe passif, « cuit »." },
+        { "match": "مَطَابِخ", "message": "Presque : c’est le pluriel, « des cuisines »." },
+        { "match": "مطابخ", "message": "Presque : c’est le pluriel, « des cuisines »." }
+      ],
+      "solution": "**مَطْبَخ**, pluriel مَطَابِخ."
+    },
+    {
+      "id": "af-voyageurs-banques",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez le pluriel de بَنْك (banque) : **des banques**. Un seul mot.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le mot est entré dans un schème de pluriel interne.",
+        "Comme قَلْب (cœur), قُلُوب."
+      ],
+      "answers": [
+        "بُنُوك",
+        "بنوك"
+      ],
+      "feedback": [
+        { "match": "بَنْكَات", "message": "Presque : ce mot reçoit un pluriel interne, sur le schème فُعُول." },
+        { "match": "بنكات", "message": "Presque : ce mot reçoit un pluriel interne, sur le schème فُعُول." },
+        { "match": "بَنْكُون", "message": "Presque : cette marque sert aux hommes. Ici, il faut un pluriel interne." },
+        { "match": "بنكون", "message": "Presque : cette marque sert aux hommes. Ici, il faut un pluriel interne." },
+        { "match": "أَبْنَاك", "message": "Presque : ce pluriel est courant au Maroc ; la leçon enseigne بُنُوك." },
+        { "match": "أبناك", "message": "Presque : ce pluriel est courant au Maroc ; la leçon enseigne بُنُوك." }
+      ],
+      "solution": "**بُنُوك**, sur le schème فُعُول."
+    },
+    {
+      "id": "af-voyageurs-films",
+      "type": "choice",
+      "prompt": "Quel est le pluriel de فِيلْم ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le mot a reçu un pluriel interne.",
+        "Comme قَلَم (stylo), أَقْلَام."
+      ],
+      "options": [
+        { "id": "a", "label": "فِيلْمُون", "correct": false, "feedback": "Pas encore : ـُون sert aux êtres humains masculins." },
+        { "id": "b", "label": "فُلُوم", "correct": false, "feedback": "Pas encore : ce n’est pas le schème choisi par l’usage." },
+        { "id": "c", "label": "أَفْلَام", "correct": true, "feedback": "Oui : le schème أَفْعَال." }
+      ],
+      "solution": "**أَفْلَام.** L’arabe a vu trois consonnes, ف ل م, et les a traitées comme une racine."
+    },
+    {
+      "id": "af-voyageurs-ascenseur",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Formez le nom d’instrument sur le schème مِفْعَل avec la racine ص ع د (monter) : **un ascenseur**. Un seul mot, sans article.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le préfixe de l’instrument est مِـ.",
+        "La deuxième lettre de la racine porte une fatha."
+      ],
+      "answers": [
+        "مِصْعَد",
+        "مصعد"
+      ],
+      "feedback": [
+        { "match": "مَصْعَد", "message": "Presque : avec مَـ, c’est un schème de lieu. L’instrument prend مِـ." },
+        { "match": "صَاعِد", "message": "Presque : c’est le participe actif, « qui monte »." },
+        { "match": "صاعد", "message": "Presque : c’est le participe actif, « qui monte »." },
+        { "match": "مِصْعَاد", "message": "Presque : on demande le schème مِفْعَل, sans voyelle longue." },
+        { "match": "مصعاد", "message": "Presque : on demande le schème مِفْعَل, sans voyelle longue." }
+      ],
+      "solution": "**مِصْعَد.**"
+    },
+    {
+      "id": "af-voyageurs-andalou",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Formez l’adjectif de relation (*nisba*) de الْأَنْدَلُس, au masculin : **andalou**. Un seul mot, sans article.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Retirez l’article.",
+        "Ajoutez ـِيّ."
+      ],
+      "answers": [
+        "أَنْدَلُسِيّ",
+        "أندلسي"
+      ],
+      "feedback": [
+        { "match": "الْأَنْدَلُسِيّ", "message": "Presque : on demande le mot sans l’article." },
+        { "match": "الأندلسي", "message": "Presque : on demande le mot sans l’article." },
+        { "match": "أَنْدَلُسِيَّة", "message": "Presque : c’est le féminin." },
+        { "match": "أندلسية", "message": "Presque : c’est le féminin." },
+        { "match": "الْأَنْدَلُس", "message": "Presque : c’est le nom du pays." },
+        { "match": "الأندلس", "message": "Presque : c’est le nom du pays." },
+        { "match": "أندلسى", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**أَنْدَلُسِيّ**, féminin أَنْدَلُسِيَّة."
+    },
+    {
+      "id": "af-voyageurs-buhayra",
+      "type": "choice",
+      "prompt": "بَحْر veut dire « mer ». Que veut dire بُحَيْرَة ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le schème est فُعَيْل, avec ة.",
+        "C’est un diminutif."
+      ],
+      "options": [
+        { "id": "a", "label": "un marin", "correct": false, "feedback": "Pas encore : « marin » se dit بَحَّار." },
+        { "id": "b", "label": "un lac", "correct": true, "feedback": "Oui : « petite mer »." },
+        { "id": "c", "label": "maritime", "correct": false, "feedback": "Pas encore : c’est la nisba, بَحْرِيّ." }
+      ],
+      "solution": "**Un lac.** Le diminutif (فُعَيْل) sert ici à créer un mot nouveau."
+    },
+    {
+      "id": "af-voyageurs-alcool",
+      "type": "choice",
+      "prompt": "Une infirmière cherche de l’alcool pour désinfecter. Quel mot lit-elle sur le flacon ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Le mot arabe qui a donné *alcool* a gardé son vieux sens.",
+        "كُحْل est une poudre pour les yeux."
+      ],
+      "options": [
+        { "id": "a", "label": "كُحْل", "correct": false, "feedback": "Pas encore : c’est le khôl." },
+        { "id": "b", "label": "كُحُول", "correct": true, "feedback": "Oui : l’alcool d’aujourd’hui." },
+        { "id": "c", "label": "شَرَاب", "correct": false, "feedback": "Pas encore : c’est une boisson, ou un sirop." }
+      ],
+      "solution": "**كُحُول.** Les mots voyageurs sont souvent de faux amis."
+    },
+    {
+      "id": "af-voyageurs-discutee",
+      "type": "choice",
+      "prompt": "Pour lequel de ces mots l’origine arabe est-elle discutée ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "On a pensé à un mot qui veut dire « le dé ».",
+        "Les trois autres sont bien établis."
+      ],
+      "options": [
+        { "id": "a", "label": "coton", "correct": false, "feedback": "Pas encore : قُطْن est bien établi." },
+        { "id": "b", "label": "sirop", "correct": false, "feedback": "Pas encore : شَرَاب est bien établi." },
+        { "id": "c", "label": "hasard", "correct": true, "feedback": "Oui : on propose الزَّهْر, « le dé », sans certitude." },
+        { "id": "d", "label": "safran", "correct": false, "feedback": "Pas encore : زَعْفَرَان est bien établi." }
+      ],
+      "solution": "**Hasard.** Un bon dictionnaire note alors « origine discutée »."
+    },
+    {
+      "id": "af-voyageurs-passe-espagnol",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez, le verbe en premier : « Le mot est passé à l’espagnol. » (mot : كَلِمَة ; passer à : اِنْتَقَلَ إِلَى ; l’espagnol : الْإِسْبَانِيَّة)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Le sujet est féminin : le verbe prend ـَتْ.",
+        "Devant l’article, ce ت prend une kasra ; après إِلَى, le génitif."
+      ],
+      "answers": [
+        "اِنْتَقَلَتِ الْكَلِمَةُ إِلَى الْإِسْبَانِيَّةِ",
+        "انتقلت الكلمة إلى الإسبانية",
+        "الْكَلِمَةُ انْتَقَلَتْ إِلَى الْإِسْبَانِيَّةِ",
+        "الكلمة انتقلت إلى الإسبانية",
+        "اِنْتَقَلَتِ الْكَلِمَةُ إِلَى اللُّغَةِ الْإِسْبَانِيَّةِ",
+        "انتقلت الكلمة إلى اللغة الإسبانية"
+      ],
+      "feedback": [
+        { "match": "اِنْتَقَلَ الْكَلِمَةُ إِلَى الْإِسْبَانِيَّةِ", "message": "Presque : كَلِمَة est féminin, le verbe prend ـَتْ." },
+        { "match": "انتقل الكلمة إلى الإسبانية", "message": "Presque : كَلِمَة est féminin, le verbe prend ـَتْ." },
+        { "match": "تَنْتَقِلُ الْكَلِمَةُ إِلَى الْإِسْبَانِيَّةِ", "message": "Presque : c’est le présent ; il faut l’accompli." },
+        { "match": "تنتقل الكلمة إلى الإسبانية", "message": "Presque : c’est le présent ; il faut l’accompli." },
+        { "match": "نَقَلَتِ الْكَلِمَةُ إِلَى الْإِسْبَانِيَّةِ", "message": "Presque : نَقَلَ veut dire « transporter » ; il faut la forme VIII." },
+        { "match": "نقلت الكلمة إلى الإسبانية", "message": "Presque : نَقَلَ veut dire « transporter » ; il faut la forme VIII." },
+        { "match": "انتقلت الكلمه إلى الإسبانيه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "انتقلت الكلمة إلي الإسبانية", "message": "Presque : à la fin de ce mot, la lettre est ى (*alif maqṣūra*, sans points), qui se dit *ā*. ي, avec deux points dessous, est *yāʾ*." },
+        { "match": "الكلمه انتقلت إلى الإسبانيه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "الكلمة انتقلت إلي الإسبانية", "message": "Presque : à la fin de ce mot, la lettre est ى (*alif maqṣūra*, sans points), qui se dit *ā*. ي, avec deux points dessous, est *yāʾ*." },
+        { "match": "انتقلت الكلمه إلى اللغه الإسبانيه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "انتقلت الكلمة إلي اللغة الإسبانية", "message": "Presque : à la fin de ce mot, la lettre est ى (*alif maqṣūra*, sans points), qui se dit *ā*. ي, avec deux points dessous, est *yāʾ*." }
+      ],
+      "solution": "**اِنْتَقَلَتِ الْكَلِمَةُ إِلَى الْإِسْبَانِيَّةِ.**"
+    },
+    {
+      "id": "af-voyageurs-oulemas",
+      "type": "choice",
+      "prompt": "Pourquoi dit-on que « les oulémas » portent deux marques de pluriel ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le singulier arabe est عَالِم.",
+        "Regardez عُلَمَاء."
+      ],
+      "options": [
+        { "id": "a", "label": "Parce que عُلَمَاء est déjà un pluriel, et que le français ajoute un *s*.", "correct": true, "feedback": "Oui : عَالِم, pluriel عُلَمَاء." },
+        { "id": "b", "label": "Parce que l’article arabe est collé au mot.", "correct": false, "feedback": "Pas encore : il n’y a pas d’article dans ce mot." },
+        { "id": "c", "label": "Parce que c’est un duel.", "correct": false, "feedback": "Pas encore : le duel serait عَالِمَانِ." }
+      ],
+      "solution": "عُلَمَاء est le pluriel interne de عَالِم (savant) ; le *s* français en ajoute un second."
+    }
+  ]
+}

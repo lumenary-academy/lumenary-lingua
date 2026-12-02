@@ -1,0 +1,277 @@
+{
+  "lesson": "les-nombres-en-entier",
+  "exercises": [
+    {
+      "id": "af-nombres-trois-cents",
+      "type": "choice",
+      "prompt": "Comment dit-on « trois cents » ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "مِئَة reste au singulier.",
+        "مِئَة est féminin : l’unité prend la forme sans ة."
+      ],
+      "options": [
+        { "id": "a", "label": "ثَلَاثُ مِئَاتٍ", "correct": false, "feedback": "Pas encore : après 3 à 9, مِئَة reste au singulier." },
+        { "id": "b", "label": "ثَلَاثَةُ مِئَةٍ", "correct": false, "feedback": "Pas encore : مِئَة est féminin, l’unité prend la forme sans ة." },
+        { "id": "c", "label": "ثَلَاثُمِئَةٍ", "correct": true, "feedback": "Oui : l’unité sans ة, et مِئَة au singulier." }
+      ],
+      "solution": "**ثَلَاثُمِئَةٍ.** Le français met un *s* à « cents », l’arabe garde le singulier."
+    },
+    {
+      "id": "af-nombres-chiffres",
+      "type": "choice",
+      "prompt": "Sur une étiquette du Caire, vous lisez ٧٥٠. Quel est le prix ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le nombre se lit de gauche à droite.",
+        "٧ vaut 7, le rond vaut 5 et le point vaut 0."
+      ],
+      "options": [
+        { "id": "a", "label": "750", "correct": true, "feedback": "Oui : ٧ = 7, ٥ = 5, ٠ = 0." },
+        { "id": "b", "label": "805", "correct": false, "feedback": "Pas encore : ٧ est 7 (8 s’écrit ٨), et c’est le rond ٥ qui vaut 5." },
+        { "id": "c", "label": "650", "correct": false, "feedback": "Pas encore : 6 s’écrit ٦." },
+        { "id": "d", "label": "700", "correct": false, "feedback": "Pas encore : le rond ٥ n’est pas un zéro, il vaut 5." }
+      ],
+      "solution": "**750.** Le zéro est un point (٠), le cinq un rond (٥)."
+    },
+    {
+      "id": "af-nombres-deux-mille",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez en un mot le nombre **deux mille**, comme sujet d’une phrase.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "C’est le duel de أَلْف.",
+        "Au nominatif, le duel finit par ـَانِ."
+      ],
+      "answers": [
+        "أَلْفَانِ",
+        "ألفان"
+      ],
+      "feedback": [
+        { "match": "أَلْفَيْنِ", "message": "Presque : c’est le duel de l’accusatif et du génitif." },
+        { "match": "ألفين", "message": "Presque : c’est le duel de l’accusatif et du génitif." },
+        { "match": "اِثْنَانِ أَلْفٍ", "message": "Presque : on ne dit pas le mot « deux », le duel suffit." },
+        { "match": "اثنان ألف", "message": "Presque : on ne dit pas le mot « deux », le duel suffit." },
+        { "match": "أَلْفَا", "message": "Presque : le ن ne tombe que devant un nom compté." },
+        { "match": "ألفا", "message": "Presque : le ن ne tombe que devant un nom compté." },
+        { "match": "آلَافٌ", "message": "Presque : c’est le pluriel, « des milliers »." },
+        { "match": "آلاف", "message": "Presque : c’est le pluriel, « des milliers »." }
+      ],
+      "solution": "**أَلْفَانِ.** Devant un nom : أَلْفَا كِتَابٍ (deux mille livres)."
+    },
+    {
+      "id": "af-nombres-derniere-partie",
+      "type": "choice",
+      "prompt": "Pour « 1 348 dinars », quel mot vient après أَلْفٌ وَثَلَاثُمِئَةٍ وَثَمَانِيَةٌ وَأَرْبَعُونَ ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La fin du nombre est 48.",
+        "De 11 à 99 : singulier, accusatif."
+      ],
+      "options": [
+        { "id": "a", "label": "دَنَانِيرَ", "correct": false, "feedback": "Pas encore : le pluriel suit 3 à 10." },
+        { "id": "b", "label": "دِينَارًا", "correct": true, "feedback": "Oui : après 48, l’accusatif singulier." },
+        { "id": "c", "label": "دِينَارٍ", "correct": false, "feedback": "Pas encore : le génitif singulier suit une centaine ou un millier." }
+      ],
+      "solution": "**دِينَارًا.** Seule la dernière partie compte, ici 48."
+    },
+    {
+      "id": "af-nombres-mille-et-une",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez en arabe **mille et une nuits** : « mille nuits et une nuit » (nuit : لَيْلَة ; mille : أَلْف).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Après أَلْف, le génitif singulier.",
+        "Puis « et une nuit » : وَ, et le mot encore une fois."
+      ],
+      "answers": [
+        "أَلْفُ لَيْلَةٍ وَلَيْلَةٌ",
+        "ألف ليلة وليلة"
+      ],
+      "feedback": [
+        { "match": "أَلْفُ لَيَالٍ وَلَيْلَةٌ", "message": "Presque : après أَلْف, le nom reste au singulier." },
+        { "match": "ألف ليال وليلة", "message": "Presque : après أَلْف, le nom reste au singulier." },
+        { "match": "أَلْفُ لَيْلَةٍ", "message": "Presque : ajoutez « et une nuit »." },
+        { "match": "ألف ليلة", "message": "Presque : ajoutez « et une nuit »." },
+        { "match": "أَلْفٌ وَوَاحِدَةُ لَيْلَةٍ", "message": "Presque : on répète le nom, sans le mot « une »." },
+        { "match": "ألف وواحدة ليلة", "message": "Presque : on répète le nom, sans le mot « une »." },
+        { "match": "ألف ليله وليله", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**أَلْفُ لَيْلَةٍ وَلَيْلَةٌ.** Quand un nombre finit par 1 ou 2, on répète le nom."
+    },
+    {
+      "id": "af-nombres-siecle",
+      "type": "choice",
+      "prompt": "Comment dit-on « le vingt et unième siècle » ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le mot قَرْن est masculin.",
+        "« Unième » n’existe que dans les composés : الْحَادِي."
+      ],
+      "options": [
+        { "id": "a", "label": "الْقَرْنُ الْحَادِي وَالْعِشْرُونَ", "correct": true, "feedback": "Oui : l’unité ordinale, puis la dizaine." },
+        { "id": "b", "label": "الْقَرْنُ الْأَوَّلُ وَالْعِشْرُونَ", "correct": false, "feedback": "Pas encore : dans un composé, on emploie الْحَادِي." },
+        { "id": "c", "label": "الْقَرْنُ الْعِشْرُونَ وَالْأَوَّلُ", "correct": false, "feedback": "Pas encore : l’unité vient avant la dizaine." }
+      ],
+      "solution": "**الْقَرْنُ الْحَادِي وَالْعِشْرُونَ.**"
+    },
+    {
+      "id": "af-nombres-trois-mille-livres",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez, comme sujet : « trois mille livres » (livre : كِتَاب).",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "أَلْف est masculin : 3 prend la forme avec ة, et أَلْف passe au pluriel آلَاف.",
+        "Après les milliers, le nom compté est au singulier."
+      ],
+      "answers": [
+        "ثَلَاثَةُ آلَافِ كِتَابٍ",
+        "ثلاثة آلاف كتاب"
+      ],
+      "feedback": [
+        { "match": "ثَلَاثَةُ أَلْفِ كِتَابٍ", "message": "Presque : après 3 à 10, « mille » se met au pluriel, آلَاف." },
+        { "match": "ثلاثة ألف كتاب", "message": "Presque : après 3 à 10, « mille » se met au pluriel, آلَاف." },
+        { "match": "ثَلَاثُ آلَافِ كِتَابٍ", "message": "Presque : أَلْف est masculin, donc ثَلَاثَة avec ة." },
+        { "match": "ثلاث آلاف كتاب", "message": "Presque : أَلْف est masculin, donc ثَلَاثَة avec ة." },
+        { "match": "ثَلَاثَةُ آلَافِ كُتُبٍ", "message": "Presque : après les milliers, le nom compté reste au singulier." },
+        { "match": "ثلاثة آلاف كتب", "message": "Presque : après les milliers, le nom compté reste au singulier." },
+        { "match": "ثَلَاثَةُ آلَافٍ كِتَابًا", "message": "Presque : après les milliers, le nom est au génitif." },
+        { "match": "ثلاثة آلاف كتابا", "message": "Presque : après les milliers, le nom est au génitif." },
+        { "match": "ثلاثه آلاف كتاب", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**ثَلَاثَةُ آلَافِ كِتَابٍ.** Le pluriel porte sur « mille », pas sur « livre »."
+    },
+    {
+      "id": "af-nombres-date",
+      "type": "choice",
+      "prompt": "Comment écrit-on, en style soigné, « le cinq mars » ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le français prend un nombre simple, l’arabe un ordinal.",
+        "« Le cinquième de mars »."
+      ],
+      "options": [
+        { "id": "a", "label": "خَمْسَةُ مَارِس", "correct": false, "feedback": "Pas encore : on l’entend à l’oral ; à l’écrit soigné, on emploie l’ordinal." },
+        { "id": "b", "label": "الْخَامِسُ مِنْ مَارِس", "correct": true, "feedback": "Oui : « le cinquième de mars »." },
+        { "id": "c", "label": "الْخَمْسَةُ مِنْ مَارِس", "correct": false, "feedback": "Pas encore : il faut l’ordinal, sur le schème فَاعِل." }
+      ],
+      "solution": "**الْخَامِسُ مِنْ مَارِس.** L’arabe garde l’ordinal tous les jours du mois."
+    },
+    {
+      "id": "af-nombres-jwilia",
+      "type": "choice",
+      "prompt": "Un journal porte la date 14 جويلية. D’où vient-il sans doute, et de quel mois s’agit-il ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Lisez le mois à voix haute : il vient du français.",
+        "Les chiffres 0 à 9 s’impriment au Maghreb."
+      ],
+      "options": [
+        { "id": "a", "label": "De Beyrouth, en juillet", "correct": false, "feedback": "Pas encore : au Levant, juillet se dit تموز." },
+        { "id": "b", "label": "Du Caire, en juin", "correct": false, "feedback": "Pas encore : en Égypte, juin se dit يونيو." },
+        { "id": "c", "label": "De Rabat, en août", "correct": false, "feedback": "Pas encore : au Maroc, août se dit غشت." },
+        { "id": "d", "label": "D’Alger ou de Tunis, en juillet", "correct": true, "feedback": "Oui : جويلية vient de « juillet »." }
+      ],
+      "solution": "**D’Alger ou de Tunis, en juillet.** Au Maroc, juillet est يوليوز ; au Caire, يوليو ; à Beyrouth, تموز."
+    },
+    {
+      "id": "af-nombres-trois-quarts",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez en deux mots : **trois quarts** (quart : رُبْع, pluriel أَرْبَاع).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "رُبْع est masculin : 3 prend la forme avec ة.",
+        "Après 3, le pluriel au génitif."
+      ],
+      "answers": [
+        "ثَلَاثَةُ أَرْبَاعٍ",
+        "ثلاثة أرباع"
+      ],
+      "feedback": [
+        { "match": "ثَلَاثُ أَرْبَاعٍ", "message": "Presque : رُبْع est masculin, donc ثَلَاثَة avec ة." },
+        { "match": "ثلاث أرباع", "message": "Presque : رُبْع est masculin, donc ثَلَاثَة avec ة." },
+        { "match": "ثَلَاثَةُ رُبْعٍ", "message": "Presque : après 3 à 10, le pluriel أَرْبَاع." },
+        { "match": "ثلاثة ربع", "message": "Presque : après 3 à 10, le pluriel أَرْبَاع." },
+        { "match": "رُبْعَانِ", "message": "Presque : ce sont deux quarts." },
+        { "match": "ربعان", "message": "Presque : ce sont deux quarts." },
+        { "match": "ثلاثه أرباع", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**ثَلَاثَةُ أَرْبَاعٍ.** Même règle que ثَلَاثَةُ كُتُبٍ."
+    },
+    {
+      "id": "af-nombres-pour-cent",
+      "type": "choice",
+      "prompt": "Comment lit-on ١٥٪ ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Pour cent » : فِي الْمِئَةِ.",
+        "De 13 à 19, on dit l’unité, puis « dix »."
+      ],
+      "options": [
+        { "id": "a", "label": "خَمْسَةٌ وَعَشَرَةٌ فِي الْمِئَةِ", "correct": false, "feedback": "Pas encore : de 11 à 19, pas de وَ entre les deux mots." },
+        { "id": "b", "label": "خَمْسَةَ عَشَرَ فِي الْمِئَةِ", "correct": true, "feedback": "Oui : quinze, puis « dans la centaine »." },
+        { "id": "c", "label": "خَمْسُونَ فِي الْمِئَةِ", "correct": false, "feedback": "Pas encore : خَمْسُونَ vaut 50." }
+      ],
+      "solution": "**خَمْسَةَ عَشَرَ فِي الْمِئَةِ.** On dit aussi بِالْمِئَةِ."
+    },
+    {
+      "id": "af-nombres-premiere-fois",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez, avec l’article : « la première fois » (fois : مَرَّة).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "مَرَّة est féminin.",
+        "Le féminin de الْأَوَّل est irrégulier."
+      ],
+      "answers": [
+        "الْمَرَّةُ الْأُولَى",
+        "المرة الأولى"
+      ],
+      "feedback": [
+        { "match": "الْمَرَّةُ الْأَوَّلُ", "message": "Presque : مَرَّة est féminin, donc الْأُولَى." },
+        { "match": "المرة الأول", "message": "Presque : مَرَّة est féminin, donc الْأُولَى." },
+        { "match": "الْمَرَّةُ الْأَوَّلَةُ", "message": "Presque : le féminin de الْأَوَّل est الْأُولَى." },
+        { "match": "المرة الأولة", "message": "Presque : le féminin de الْأَوَّل est الْأُولَى." },
+        { "match": "الْمَرَّةُ الْوَاحِدَةُ", "message": "Presque : c’est « la seule fois » ; il faut l’ordinal." },
+        { "match": "المرة الواحدة", "message": "Presque : c’est « la seule fois » ; il faut l’ordinal." },
+        { "match": "المره الأولى", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "المرة الأولي", "message": "Presque : à la fin de ce mot, la lettre est ى (*alif maqṣūra*, sans points), qui se dit *ā*. ي, avec deux points dessous, est *yāʾ*." }
+      ],
+      "solution": "**الْمَرَّةُ الْأُولَى.** Comme *premier*, cet ordinal est irrégulier."
+    },
+    {
+      "id": "af-nombres-quatre-vingt-trois",
+      "type": "choice",
+      "prompt": "Comment dit-on 83 ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Les dizaines sont régulières : 80 vient de 8.",
+        "L’unité passe devant."
+      ],
+      "options": [
+        { "id": "a", "label": "ثَمَانُونَ وَثَلَاثَةٌ", "correct": false, "feedback": "Pas encore : l’unité passe devant la dizaine." },
+        { "id": "b", "label": "ثَلَاثَةٌ وَثَمَانُونَ", "correct": true, "feedback": "Oui : « trois et quatre-vingts »." },
+        { "id": "c", "label": "ثَلَاثَةَ عَشَرَ", "correct": false, "feedback": "Pas encore : c’est 13." }
+      ],
+      "solution": "**ثَلَاثَةٌ وَثَمَانُونَ**, « trois et quatre-vingts »."
+    }
+  ]
+}

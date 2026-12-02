@@ -1,0 +1,273 @@
+{
+  "lesson": "le-passif-et-l-actualite",
+  "exercises": [
+    {
+      "id": "af-passif-musee",
+      "type": "choice",
+      "prompt": "Que veut dire فُتِحَ الْمَتْحَفُ ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Regardez la première voyelle du verbe.",
+        "Damma puis kasra : passif."
+      ],
+      "options": [
+        { "id": "a", "label": "Il a ouvert le musée.", "correct": false, "feedback": "Pas encore : ce serait فَتَحَ الْمَتْحَفَ, avec un objet à l’accusatif." },
+        { "id": "b", "label": "On a ouvert le musée.", "correct": true, "feedback": "Oui : passif accompli, sans auteur." },
+        { "id": "c", "label": "On ouvrira le musée.", "correct": false, "feedback": "Pas encore : فُتِحَ est un accompli." }
+      ],
+      "solution": "**On a ouvert le musée**, ou « Le musée a été ouvert ». L’arabe a une seule forme pour les deux."
+    },
+    {
+      "id": "af-passif-yulan",
+      "type": "choice",
+      "prompt": "يُعْلِنُ veut dire « il annonce ». Comment dit-on « il est annoncé » ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "À l’inaccompli, le préfixe a une damma ; ici il l’a déjà.",
+        "Changez la voyelle avant la dernière lettre."
+      ],
+      "options": [
+        { "id": "a", "label": "أُعْلِنَ", "correct": false, "feedback": "Pas encore : c’est l’accompli, « il a été annoncé »." },
+        { "id": "b", "label": "يَعْلُنُ", "correct": false, "feedback": "Pas encore : le préfixe du passif porte une damma." },
+        { "id": "c", "label": "يُعْلَنُ", "correct": true, "feedback": "Oui : fatha avant la dernière lettre." }
+      ],
+      "solution": "**يُعْلَنُ.** À la forme IV, seule la voyelle avant la dernière lettre distingue l’actif du passif."
+    },
+    {
+      "id": "af-passif-voiture-vendue",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez, le verbe en premier : « La voiture a été vendue. » (vendre : بَاعَ ; la voiture : السَّيَّارَة)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le passif de بَاعَ est بِيعَ.",
+        "Le sujet est féminin ; devant l’article, le ت prend une kasra."
+      ],
+      "answers": [
+        "بِيعَتِ السَّيَّارَةُ",
+        "بيعت السيارة",
+        "السَّيَّارَةُ بِيعَتْ",
+        "السيارة بيعت"
+      ],
+      "feedback": [
+        { "match": "بَاعَتِ السَّيَّارَةُ", "message": "Presque : c’est l’actif, « la voiture a vendu »." },
+        { "match": "باعت السيارة", "message": "Presque : c’est l’actif, « la voiture a vendu »." },
+        { "match": "بِيعَ السَّيَّارَةُ", "message": "Presque : le sujet est féminin, ajoutez ـَتْ au verbe." },
+        { "match": "بيع السيارة", "message": "Presque : le sujet est féminin, ajoutez ـَتْ au verbe." },
+        { "match": "تُبَاعُ السَّيَّارَةُ", "message": "Presque : c’est le présent, « la voiture est vendue, se vend »." },
+        { "match": "تباع السيارة", "message": "Presque : c’est le présent, « la voiture est vendue, se vend »." },
+        { "match": "بيعت السياره", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "السياره بيعت", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**بِيعَتِ السَّيَّارَةُ.** Verbe creux : l’*ā* de بَاعَ devient *ī*."
+    },
+    {
+      "id": "af-passif-on-dit",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez en deux mots : « On dit que… » (au présent ; dire : قَالَ ; le « que » est celui de قَالَ)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le passif inaccompli de قَالَ a un *ā* long.",
+        "Après قَالَ, « que » se dit إِنَّ."
+      ],
+      "answers": [
+        "يُقَالُ إِنَّ",
+        "يقال إن"
+      ],
+      "feedback": [
+        { "match": "يُقَالُ أَنَّ", "message": "Presque : après le verbe « dire », on emploie إِنَّ, avec une kasra." },
+        { "match": "يقال أن", "message": "Presque : après le verbe « dire », on emploie إِنَّ, avec une kasra." },
+        { "match": "قِيلَ إِنَّ", "message": "Presque : c’est le passé, « on a dit que »." },
+        { "match": "قيل إن", "message": "Presque : c’est le passé, « on a dit que »." },
+        { "match": "يَقُولُ إِنَّ", "message": "Presque : c’est l’actif, « il dit que »." },
+        { "match": "يقول إن", "message": "Presque : c’est l’actif, « il dit que »." }
+      ],
+      "solution": "**يُقَالُ إِنَّ…** Notre « on » devient ici un passif."
+    },
+    {
+      "id": "af-passif-debattu",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "La forme III نَاقَشَ veut dire « débattre ». Écrivez en un mot : **il a été débattu**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Damma au début : l’*ā* long devient *ū* long.",
+        "Kasra avant la dernière lettre."
+      ],
+      "answers": [
+        "نُوقِشَ",
+        "نوقش"
+      ],
+      "feedback": [
+        { "match": "نَاقَشَ", "message": "Presque : c’est l’actif, « il a débattu »." },
+        { "match": "ناقش", "message": "Presque : c’est l’actif, « il a débattu »." },
+        { "match": "يُنَاقَشُ", "message": "Presque : c’est l’inaccompli, « il est débattu »." },
+        { "match": "يناقش", "message": "Presque : c’est l’inaccompli, « il est débattu »." },
+        { "match": "نُقِشَ", "message": "Presque : gardez la voyelle longue, elle devient و." },
+        { "match": "نقش", "message": "Presque : gardez la voyelle longue, elle devient و." }
+      ],
+      "solution": "**نُوقِشَ.** Comme شَاهَدَ (voir), شُوهِدَ (être vu)."
+    },
+    {
+      "id": "af-passif-par-ministre",
+      "type": "choice",
+      "prompt": "« La bibliothèque a été inaugurée par la ministre. » Quelle phrase les guides de style conseillent-ils ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’auteur est connu.",
+        "Alors l’arabe en fait le sujet."
+      ],
+      "options": [
+        { "id": "a", "label": "اُفْتُتِحَتِ الْمَكْتَبَةُ بِالْوَزِيرَةِ.", "correct": false, "feedback": "Pas encore : بِـ voudrait dire « au moyen de la ministre »." },
+        { "id": "b", "label": "كَانَتِ الْمَكْتَبَةُ مُفْتَتَحَةً الْوَزِيرَةُ.", "correct": false, "feedback": "Pas encore : ce calque de « être + participe » n’est pas une phrase arabe." },
+        { "id": "c", "label": "اِفْتَتَحَتِ الْوَزِيرَةُ الْمَكْتَبَةَ.", "correct": true, "feedback": "Oui : l’auteur est connu, donc l’actif." }
+      ],
+      "solution": "**اِفْتَتَحَتِ الْوَزِيرَةُ الْمَكْتَبَةَ.** Le passif arabe sert à taire l’auteur."
+    },
+    {
+      "id": "af-passif-permis",
+      "type": "choice",
+      "prompt": "Comment dit-on « On a permis à Awa d’entrer » ? (permettre à : سَمَحَ لِـ)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Le verbe a une préposition : le passif est impersonnel.",
+        "Il reste au masculin singulier."
+      ],
+      "options": [
+        { "id": "a", "label": "سُمِحَ لِآوَا بِالدُّخُولِ.", "correct": true, "feedback": "Oui : masculin singulier, et la préposition reste." },
+        { "id": "b", "label": "سُمِحَتْ آوَا بِالدُّخُولِ.", "correct": false, "feedback": "Pas encore : Awa n’est pas le sujet ; la préposition لِـ reste devant son nom." },
+        { "id": "c", "label": "سَمَحَتْ آوَا بِالدُّخُولِ.", "correct": false, "feedback": "Pas encore : c’est l’actif, « Awa a permis l’entrée »." }
+      ],
+      "solution": "**سُمِحَ لِآوَا بِالدُّخُولِ.** Mot à mot : « il a été permis à Awa l’entrée »."
+    },
+    {
+      "id": "af-passif-choisi",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "La forme VIII اِخْتَارَ veut dire « choisir ». Écrivez en un mot : **il a été choisi**.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "L’*ā* long d’un Verbe creux devient *ī* au passif accompli.",
+        "Le début prend une damma, l’alif reste sans hamza."
+      ],
+      "answers": [
+        "اُخْتِيرَ",
+        "اختير"
+      ],
+      "feedback": [
+        { "match": "اِخْتَارَ", "message": "Presque : c’est l’actif, « il a choisi »." },
+        { "match": "اختار", "message": "Presque : c’est l’actif, « il a choisi »." },
+        { "match": "يُخْتَارُ", "message": "Presque : c’est l’inaccompli, « il est choisi »." },
+        { "match": "يختار", "message": "Presque : c’est l’inaccompli, « il est choisi »." },
+        { "match": "أُخْتِيرَ", "message": "Presque : l’alif de la forme VIII s’écrit sans hamza." },
+        { "match": "أختير", "message": "Presque : l’alif de la forme VIII s’écrit sans hamza." },
+        { "match": "خِيرَ", "message": "Presque : gardez le ت et l’alif de la forme VIII." },
+        { "match": "خير", "message": "Presque : gardez le ت et l’alif de la forme VIII." }
+      ],
+      "solution": "**اُخْتِيرَ.** Comme بِيعَ et قِيلَ, il a un *ī* long."
+    },
+    {
+      "id": "af-passif-sans-voyelles",
+      "type": "choice",
+      "prompt": "Sans voyelles : نشر الخبر أمس. Comment lire le premier mot ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Qui publie, dans cette phrase ?",
+        "Une nouvelle ne publie rien."
+      ],
+      "options": [
+        { "id": "a", "label": "نَشَرَ", "correct": false, "feedback": "Pas encore : il faudrait quelqu’un qui publie." },
+        { "id": "b", "label": "نُشِرَ", "correct": true, "feedback": "Oui : « la nouvelle a été publiée hier »." },
+        { "id": "c", "label": "نَشْرُ", "correct": false, "feedback": "Pas encore : le masdar ferait un titre, « publication de la nouvelle », mais « hier » et le point montrent une phrase entière." }
+      ],
+      "solution": "**نُشِرَ الْخَبَرُ أَمْسِ.** Personne n’agit dans la phrase : passif."
+    },
+    {
+      "id": "af-passif-qama-bi",
+      "type": "choice",
+      "prompt": "قَامَ الْمُدِيرُ بِشِرَاءِ الْحَاسُوبِ. Quelle phrase dit la même chose plus simplement ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "قَامَ بِـ ressemble à « procéder à ».",
+        "شِرَاء est le masdar de اِشْتَرَى."
+      ],
+      "options": [
+        { "id": "a", "label": "قَامَ الْمُدِيرُ وَاشْتَرَى.", "correct": false, "feedback": "Pas encore : ici, قَامَ voudrait dire « se lever »." },
+        { "id": "b", "label": "تَمَّ الْمُدِيرُ الْحَاسُوبَ.", "correct": false, "feedback": "Pas encore : تَمَّ veut un masdar." },
+        { "id": "c", "label": "اُشْتُرِيَ الْمُدِيرُ.", "correct": false, "feedback": "Pas encore : « le directeur a été acheté » !" },
+        { "id": "d", "label": "اِشْتَرَى الْمُدِيرُ الْحَاسُوبَ.", "correct": true, "feedback": "Oui : un verbe simple suffit." }
+      ],
+      "solution": "**اِشْتَرَى الْمُدِيرُ الْحَاسُوبَ** : le directeur a acheté l’ordinateur."
+    },
+    {
+      "id": "af-passif-tamma",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez avec تَمَّ : « Le musée a été inauguré. » (inauguration : اِفْتِتَاح ; le musée : الْمَتْحَف)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "تَمَّ, puis le masdar, puis le musée en annexion.",
+        "Le premier terme d’une annexion n’a pas d’article."
+      ],
+      "answers": [
+        "تَمَّ افْتِتَاحُ الْمَتْحَفِ",
+        "تم افتتاح المتحف"
+      ],
+      "feedback": [
+        { "match": "تَمَّ الِافْتِتَاحُ الْمَتْحَفُ", "message": "Presque : dans une annexion, le premier mot n’a pas d’article." },
+        { "match": "تم الافتتاح المتحف", "message": "Presque : dans une annexion, le premier mot n’a pas d’article." },
+        { "match": "اُفْتُتِحَ الْمَتْحَفُ", "message": "C’est juste aussi, et plus léger ; mais on demande ici تَمَّ." },
+        { "match": "افتتح المتحف", "message": "C’est juste aussi, et plus léger ; mais on demande ici تَمَّ." },
+        { "match": "تَمَّ افْتَتَحَ الْمَتْحَفُ", "message": "Presque : après تَمَّ vient un masdar, pas un verbe." },
+        { "match": "تم افتتح المتحف", "message": "Presque : après تَمَّ vient un masdar, pas un verbe." }
+      ],
+      "solution": "**تَمَّ افْتِتَاحُ الْمَتْحَفِ** : mot à mot, « s’est accomplie l’inauguration du musée »."
+    },
+    {
+      "id": "af-passif-titre",
+      "type": "choice",
+      "prompt": "Un titre de journal : ارتفاع أسعار القمح. (القمح : le blé) Que s’est-il passé ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le premier mot est un masdar de forme VIII.",
+        "Rappelez-vous رَفَعَ (lever)."
+      ],
+      "options": [
+        { "id": "a", "label": "Les prix du blé ont augmenté.", "correct": true, "feedback": "Oui : « Hausse des prix du blé »." },
+        { "id": "b", "label": "Les prix du blé ont baissé.", "correct": false, "feedback": "Pas encore : la baisse se dit اِنْخِفَاض." },
+        { "id": "c", "label": "On a vendu le blé.", "correct": false, "feedback": "Pas encore : il s’agit des prix, أَسْعَار." }
+      ],
+      "solution": "**Hausse des prix du blé.** Comme en français, un titre se passe souvent de verbe."
+    },
+    {
+      "id": "af-passif-naitre",
+      "type": "choice",
+      "prompt": "Comment dit-on « Je suis née à Genève » ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En arabe, « naître » est un passif : être mis au monde.",
+        "Damma puis kasra."
+      ],
+      "options": [
+        { "id": "a", "label": "وَلَدْتُ فِي جُنَيْف.", "correct": false, "feedback": "Pas encore : à l’actif, « j’ai mis (un enfant) au monde »." },
+        { "id": "b", "label": "وُلِدْتُ فِي جُنَيْف.", "correct": true, "feedback": "Oui : passif accompli, à la première personne." },
+        { "id": "c", "label": "أَنَا وَلَدٌ فِي جُنَيْف.", "correct": false, "feedback": "Pas encore : وَلَد veut dire « garçon »." }
+      ],
+      "solution": "**وُلِدْتُ فِي جُنَيْف.** La forme est la même pour un homme et pour une femme."
+    }
+  ]
+}
