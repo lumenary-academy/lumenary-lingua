@@ -24,6 +24,7 @@ Lumenary Lingua is the language division of [Lumenary Academy](https://lumenary.
 | Kiingereza kwa Kiswahili, English taught in Swahili (`content/lingua/kiingereza/`) | Swahili | A1 to C2, 36 lessons | `/sw/kiingereza/` |
 | Anglais, enseigné en français, English taught in French (`content/lingua/anglais/`) | French | A1 to C2, 36 lessons | `/fr/anglais/` |
 | الفرنسية بالعربية (`content/lingua/faransiya/`) | Arabic | A1 to C2, 36 lessons | `/ar/faransiya/` |
+| Arabe, enseigné en français, Arabic taught in French (`content/lingua/arabe/`) | French | A1 to C2, 36 lessons | `/fr/arabe/` |
 
 Each course follows the six levels of the Common European Framework of Reference for Languages, six lessons per level. English, taught in English, is the one course taught in the language it teaches: it is for people who already read a little English, or who want to learn English through English. Its A1 and A2 lessons explain everything in very plain English (short sentences, the most common words, many examples), and the explanations grow richer level by level. Every lesson was drafted with AI assistance and is awaiting review by a human teacher of the language, as the site says on every course page. More language pairs are planned; the front page lists them.
 
@@ -100,12 +101,11 @@ A course's pages exist only in the locale it is taught in: Spanish (taught in En
 
 **What is built next: by population** (the owner's rule of 1 December 2026: "What we build should follow population"). Planned pairs are built in the order of `byBuildOrder` (`src/lib/pairs.ts`): first by the speakers of the language a pair is taught in, the people it serves, then by the speakers of the language it teaches, from the same CLDR figures (`src/lib/speakers.ts`). `buildQueue` gives the planned pairs that have no course yet, in that order. Today:
 
-1. Arabic, taught in French (`ar` via `fr`)
-2. English, taught in Bengali (`en` via `bn`)
-3. English, taught in Portuguese (`en` via `pt`)
-4. Spanish, taught in Portuguese (`es` via `pt`)
-5. English, taught in Russian (`en` via `ru`)
-6. English, taught in Indonesian (`en` via `id`)
+1. English, taught in Bengali (`en` via `bn`)
+2. English, taught in Portuguese (`en` via `pt`)
+3. Spanish, taught in Portuguese (`es` via `pt`)
+4. English, taught in Russian (`en` via `ru`)
+5. English, taught in Indonesian (`en` via `id`)
 
 Candidates only, not plans: `candidatePairs` lists, in the same order, the pairs among Lingua's 13 languages that are neither planned nor published, leaving out a language taught in itself (133 today). The rule would add Bengali, Swahili and Indonesian taught in English first, then each other language taught in Chinese (Hindi, Spanish, Arabic, French, Bengali, Portuguese, Russian, Swahili, Indonesian, German, Japanese), then each taught in Hindi, and so on. Because it serves the teaching language's speakers first, English taught in German is candidate 110 of 133 and English taught in Japanese candidate 122. `PAIRS` does not change by itself: adding a pair is the owner's decision. Regional varieties (Indian English, Rioplatense Spanish, Egyptian Arabic, Cantonese and the rest) are planned in [docs/varieties.md](docs/varieties.md), ordered by population the same way; nothing there is built yet. `tests/build-order.test.ts` checks the rule and this list.
 
