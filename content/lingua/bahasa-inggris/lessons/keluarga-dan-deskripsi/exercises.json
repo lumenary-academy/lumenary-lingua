@@ -1,0 +1,574 @@
+{
+  "lesson": "keluarga-dan-deskripsi",
+  "exercises": [
+    {
+      "id": "bi-keluarga-dan-deskripsi-kel-kakak",
+      "type": "choice",
+      "prompt": "Maria punya **kakak perempuan**. Bagaimana ia menyebutnya?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Kata Inggrisnya memberi tahu jenis kelamin: *brother* atau *sister*?",
+        "Untuk “kakak”, tambahkan kata yang berarti “lebih tua”."
+      ],
+      "solution": "***my older sister.*** *Sister* karena perempuan, *older* karena kakak. Pemilik (*my*) ada di depan.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*my younger sister*",
+          "correct": false,
+          "feedback": "Belum tepat: *younger* berarti lebih muda, jadi itu adik perempuan."
+        },
+        {
+          "id": "b",
+          "label": "*my older brother*",
+          "correct": false,
+          "feedback": "Belum tepat: *brother* dipakai untuk laki-laki."
+        },
+        {
+          "id": "c",
+          "label": "*sister older my*",
+          "correct": false,
+          "feedback": "Hampir: kata-katanya benar, tetapi urutannya masih urutan Indonesia. Dalam bahasa Inggris *my* dan *older* ada di depan."
+        },
+        {
+          "id": "d",
+          "label": "*my older sister*",
+          "correct": true,
+          "feedback": "Tepat! *Older* = kakak, *sister* = perempuan."
+        }
+      ]
+    },
+    {
+      "id": "bi-keluarga-dan-deskripsi-kel-kamar-saya",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **kamar saya** (dua kata; “kamar” = *room*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Kata mana yang ada di depan dalam bahasa Inggris?",
+        "“Saya” sebagai pemilik bukan *I*."
+      ],
+      "solution": "***my room.*** Pemilik ada di depan benda, dan bentuknya *my*.",
+      "answers": [
+        "my room",
+        "my bedroom"
+      ],
+      "feedback": [
+        {
+          "match": "room my",
+          "message": "Hampir: pemilik ada di depan, jadi *my* dulu."
+        },
+        {
+          "match": "bedroom my",
+          "message": "Hampir: pemilik ada di depan, jadi *my* dulu."
+        },
+        {
+          "match": "I room",
+          "message": "Hampir: sebagai pemilik, “saya” menjadi *my*."
+        },
+        {
+          "match": "room I",
+          "message": "Hampir: sebagai pemilik, “saya” menjadi *my*."
+        },
+        {
+          "match": "me room",
+          "message": "Hampir: sebagai pemilik, “saya” menjadi *my*."
+        },
+        {
+          "match": "room me",
+          "message": "Hampir: sebagai pemilik, “saya” menjadi *my*."
+        },
+        {
+          "match": "my rooms",
+          "message": "Hampir: *rooms* berarti lebih dari satu kamar."
+        }
+      ]
+    },
+    {
+      "id": "bi-keluarga-dan-deskripsi-kel-tiga-anak",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **tiga anak** (dua kata)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Setelah angka, kata bendanya harus jamak.",
+        "Jamak *child* tidak memakai *-s*."
+      ],
+      "solution": "***three children.*** *Child* punya jamak sendiri: *children*.",
+      "answers": [
+        "three children",
+        "3 children",
+        "three kids",
+        "3 kids"
+      ],
+      "feedback": [
+        {
+          "match": "three child",
+          "message": "Hampir: setelah *three*, pakailah bentuk jamak."
+        },
+        {
+          "match": "3 child",
+          "message": "Hampir: setelah *three*, pakailah bentuk jamak."
+        },
+        {
+          "match": "three kid",
+          "message": "Hampir: setelah *three*, pakailah bentuk jamak."
+        },
+        {
+          "match": "three childs",
+          "message": "Hampir: jamak *child* tidak memakai *-s*. Ingat *children*."
+        },
+        {
+          "match": "3 childs",
+          "message": "Hampir: jamak *child* tidak memakai *-s*. Ingat *children*."
+        },
+        {
+          "match": "three childrens",
+          "message": "Hampir: *children* sudah jamak, jadi tanpa *-s*."
+        },
+        {
+          "match": "3 childrens",
+          "message": "Hampir: *children* sudah jamak, jadi tanpa *-s*."
+        },
+        {
+          "match": "tree children",
+          "message": "Hampir: *tree* berarti pohon. Angka tiga ditulis *three*."
+        },
+        {
+          "match": "tree child",
+          "message": "Hampir: *tree* berarti pohon. Angka tiga ditulis *three*."
+        }
+      ]
+    },
+    {
+      "id": "bi-keluarga-dan-deskripsi-kel-istrinya",
+      "type": "choice",
+      "prompt": "Anda memperkenalkan Bayu dan **istrinya**. Lengkapi: *This is Bayu, and this is ___ wife.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Siapa pemilik “-nya” di sini?",
+        "Bayu laki-laki. Yang menentukan adalah pemiliknya."
+      ],
+      "solution": "***his.*** “-nya” menunjuk kepada Bayu, seorang laki-laki. Istrinya memang perempuan, tetapi itu tidak memengaruhi pilihan *his* atau *her*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*her*",
+          "correct": false,
+          "feedback": "Belum tepat: *her* berarti milik perempuan. Di sini pemiliknya Bayu."
+        },
+        {
+          "id": "b",
+          "label": "*his*",
+          "correct": true,
+          "feedback": "Betul! Pemiliknya Bayu, jadi *his*."
+        },
+        {
+          "id": "c",
+          "label": "*he*",
+          "correct": false,
+          "feedback": "Hampir: *he* adalah “dia” sebagai pelaku. Untuk pemilik ada bentuk lain."
+        },
+        {
+          "id": "d",
+          "label": "*he’s*",
+          "correct": false,
+          "feedback": "Hampir: bunyinya mirip, tetapi *he’s* adalah bentuk pendek dari *he is*."
+        }
+      ]
+    },
+    {
+      "id": "bi-keluarga-dan-deskripsi-kel-rumah-made",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Rumah Made besar.** (empat kata, mulailah dengan *Made’s*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Setelah pemilik, sebutkan bendanya.",
+        "Jangan lupa kata kerja kecil sebelum *big*."
+      ],
+      "solution": "***Made’s house is big.*** Pemilik + *’s* di depan benda, lalu *is*, lalu kata sifat.",
+      "answers": [
+        "Made's house is big",
+        "Made's house is large",
+        "Made's home is big"
+      ],
+      "feedback": [
+        {
+          "match": "Made's house big",
+          "message": "Hampir: sebelum *big* harus ada *is*."
+        },
+        {
+          "match": "Made's house large",
+          "message": "Hampir: sebelum *big* harus ada *is*."
+        },
+        {
+          "match": "House Made is big",
+          "message": "Hampir: pemiliknya di depan: *Made’s house*."
+        },
+        {
+          "match": "House Made's is big",
+          "message": "Hampir: pemiliknya di depan: *Made’s house*."
+        },
+        {
+          "match": "Made house is big",
+          "message": "Hampir: nama pemilik mendapat *’s*."
+        },
+        {
+          "match": "Made's big house",
+          "message": "Hampir: *Made’s big house* berarti “rumah besar Made”. Untuk kalimat, taruh *is* di antara *house* dan *big*."
+        },
+        {
+          "match": "Made's big house is",
+          "message": "Hampir: *Made’s big house* berarti “rumah besar Made”. Untuk kalimat, taruh *is* di antara *house* dan *big*."
+        },
+        {
+          "match": "Mades house is big",
+          "message": "Hampir: tulis apostrofnya: *Made’s*."
+        }
+      ]
+    },
+    {
+      "id": "bi-keluarga-dan-deskripsi-kel-ini-sepupu",
+      "type": "choice",
+      "prompt": "Bagaimana mengatakan **“Ini sepupu-sepupu saya”**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Satu orang atau lebih dari satu?",
+        "Bentuk jamak *this* adalah *these*; kata kerjanya juga berubah."
+      ],
+      "solution": "***These are my cousins.*** Tiga hal menunjukkan jamak: *these*, *are*, dan *-s* pada *cousins*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*These are my cousins.*",
+          "correct": true,
+          "feedback": "Benar sekali! *These*, *are*, dan *-s* semuanya jamak."
+        },
+        {
+          "id": "b",
+          "label": "*This is my cousins.*",
+          "correct": false,
+          "feedback": "Belum tepat: *cousins* jamak, jadi *this is* tidak cocok."
+        },
+        {
+          "id": "c",
+          "label": "*These is my cousins.*",
+          "correct": false,
+          "feedback": "Hampir: *these* sudah benar, tetapi kata kerjanya *are*."
+        },
+        {
+          "id": "d",
+          "label": "*These are my cousin.*",
+          "correct": false,
+          "feedback": "Hampir: *cousin* masih perlu *-s*."
+        }
+      ]
+    },
+    {
+      "id": "bi-keluarga-dan-deskripsi-kel-rambut-pendek",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Dia punya rambut pendek.** (“dia” = perempuan; empat kata, mulailah dengan *She*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Punya” setelah *she* bukan *have*.",
+        "Kata sifatnya di depan *hair*, dan *hair* tanpa *a*."
+      ],
+      "solution": "***She has short hair.*** *Has* untuk *she*, *short* di depan *hair*, tanpa *a*. Bentuk Britania *She’s got short hair* juga benar.",
+      "answers": [
+        "She has short hair",
+        "She's got short hair",
+        "She has got short hair"
+      ],
+      "feedback": [
+        {
+          "match": "She have short hair",
+          "message": "Hampir: setelah *she* pakailah *has*."
+        },
+        {
+          "match": "She has a short hair",
+          "message": "Hampir: untuk rambut di kepala, *hair* tanpa *a*."
+        },
+        {
+          "match": "She has hair short",
+          "message": "Hampir: kata sifat ada di depan benda: *short hair*."
+        },
+        {
+          "match": "She is short hair",
+          "message": "Belum tepat: orangnya bukan rambut. Pakailah *has*."
+        },
+        {
+          "match": "She's short hair",
+          "message": "Belum tepat: orangnya bukan rambut. Pakailah *has*."
+        },
+        {
+          "match": "She has short hairs",
+          "message": "Hampir: rambut di kepala cukup *hair*, tanpa *-s*."
+        }
+      ]
+    },
+    {
+      "id": "bi-keluarga-dan-deskripsi-kel-mobil-merah",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **dua mobil merah** (tiga kata; “mobil” = *car*, “merah” = *red*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Urutannya: angka, kata sifat, benda.",
+        "Hanya bendanya yang mendapat *-s*."
+      ],
+      "solution": "***two red cars.*** Kata sifat di depan dan tidak berubah; *-s* hanya pada *cars*.",
+      "answers": [
+        "two red cars",
+        "2 red cars"
+      ],
+      "feedback": [
+        {
+          "match": "two cars red",
+          "message": "Hampir: kata sifat ada di depan benda: *red cars*."
+        },
+        {
+          "match": "2 cars red",
+          "message": "Hampir: kata sifat ada di depan benda: *red cars*."
+        },
+        {
+          "match": "two red car",
+          "message": "Hampir: setelah *two*, benda mendapat *-s*."
+        },
+        {
+          "match": "2 red car",
+          "message": "Hampir: setelah *two*, benda mendapat *-s*."
+        },
+        {
+          "match": "two reds cars",
+          "message": "Hampir: kata sifat tidak pernah mendapat *-s*."
+        },
+        {
+          "match": "two reds car",
+          "message": "Hampir: kata sifat tidak pernah mendapat *-s*."
+        },
+        {
+          "match": "two car red",
+          "message": "Hampir: ada dua hal: *red* pindah ke depan, dan *car* mendapat *-s*."
+        },
+        {
+          "match": "2 car red",
+          "message": "Hampir: ada dua hal: *red* pindah ke depan, dan *car* mendapat *-s*."
+        }
+      ]
+    },
+    {
+      "id": "bi-keluarga-dan-deskripsi-kel-keponakan",
+      "type": "choice",
+      "prompt": "Kakak Yohanes punya seorang **anak perempuan**. Siapakah anak itu bagi Yohanes?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Keponakan” punya dua terjemahan.",
+        "*Nephew* untuk laki-laki."
+      ],
+      "solution": "***his niece.*** Keponakan perempuan adalah *niece*; keponakan laki-laki *nephew*. *His* karena Yohanes laki-laki.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*his nephew*",
+          "correct": false,
+          "feedback": "Belum tepat: *nephew* adalah keponakan laki-laki."
+        },
+        {
+          "id": "b",
+          "label": "*his cousin*",
+          "correct": false,
+          "feedback": "Belum tepat: *cousin* adalah sepupu."
+        },
+        {
+          "id": "c",
+          "label": "*his niece*",
+          "correct": true,
+          "feedback": "Bagus! *Niece* = keponakan perempuan."
+        },
+        {
+          "id": "d",
+          "label": "*her niece*",
+          "correct": false,
+          "feedback": "Hampir: *niece* sudah benar, tetapi Yohanes laki-laki, jadi *his*."
+        }
+      ]
+    },
+    {
+      "id": "bi-keluarga-dan-deskripsi-kel-parents-apostrof",
+      "type": "choice",
+      "prompt": "Bagaimana menulis **“rumah orang tua saya”** (rumah ayah dan ibu)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Parents* jamak dan sudah berakhir dengan *-s*.",
+        "Kalau kata jamaknya sudah berakhir dengan *-s*, apostrofnya ditaruh di mana?"
+      ],
+      "solution": "***my parents’ house.*** *Parents* sudah berakhir dengan *-s*, jadi cukup apostrof di belakangnya. *My parent’s house* adalah rumah ayah saja atau ibu saja.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*my parent’s house*",
+          "correct": false,
+          "feedback": "Hampir: apostrof sebelum *s* berarti hanya satu orang, ayah atau ibu."
+        },
+        {
+          "id": "b",
+          "label": "*my parents’ house*",
+          "correct": true,
+          "feedback": "Tepat! Dua orang, jadi apostrofnya setelah *-s*."
+        },
+        {
+          "id": "c",
+          "label": "*my parents house*",
+          "correct": false,
+          "feedback": "Hampir: apostrofnya belum ditulis."
+        },
+        {
+          "id": "d",
+          "label": "*house my parents’*",
+          "correct": false,
+          "feedback": "Belum tepat: pemiliknya harus di depan *house*."
+        }
+      ]
+    },
+    {
+      "id": "bi-keluarga-dan-deskripsi-kel-women",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Perempuan-perempuan itu ramah.** (empat kata, mulailah dengan *Those*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Those* adalah jamak, jadi bendanya juga jamak.",
+        "Jamak *woman* tidak memakai *-s*, dan kata kerjanya *are*."
+      ],
+      "solution": "***Those women are friendly.*** *Those* dan *women* jamak, jadi kata kerjanya *are*.",
+      "answers": [
+        "Those women are friendly",
+        "Those ladies are friendly",
+        "Those women are kind"
+      ],
+      "feedback": [
+        {
+          "match": "Those woman are friendly",
+          "message": "Hampir: setelah *those*, *woman* menjadi *women*."
+        },
+        {
+          "match": "Those woman is friendly",
+          "message": "Hampir: setelah *those*, *woman* menjadi *women*."
+        },
+        {
+          "match": "Those womans are friendly",
+          "message": "Hampir: jamaknya *women*, tanpa *-s*."
+        },
+        {
+          "match": "Those womens are friendly",
+          "message": "Hampir: jamaknya *women*, tanpa *-s*."
+        },
+        {
+          "match": "Those women is friendly",
+          "message": "Hampir: untuk jamak pakailah *are*."
+        },
+        {
+          "match": "Those women friendly",
+          "message": "Hampir: sebelum *friendly* harus ada *are*."
+        }
+      ]
+    },
+    {
+      "id": "bi-keluarga-dan-deskripsi-kel-have-has",
+      "type": "choice",
+      "prompt": "Lengkapi: *My sister’s children ___ curly hair.* (Anak-anak saudara perempuan saya berambut keriting.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Siapa yang berambut keriting: saudara perempuan saya, atau anak-anaknya?",
+        "*Children* jamak, sama seperti *they*."
+      ],
+      "solution": "***have.*** Pokok kalimatnya *children* (mereka), bukan *my sister*. Karena itu *have*, seperti *they have*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*has*",
+          "correct": false,
+          "feedback": "Hampir: *has* cocok untuk *my sister*, tetapi di sini yang dibicarakan *children*."
+        },
+        {
+          "id": "b",
+          "label": "*are*",
+          "correct": false,
+          "feedback": "Belum tepat: orangnya bukan rambut. Untuk ciri badan seperti rambut, pakailah “punya”."
+        },
+        {
+          "id": "c",
+          "label": "*is*",
+          "correct": false,
+          "feedback": "Belum tepat: *is* tidak berarti “punya”, dan *children* jamak."
+        },
+        {
+          "id": "d",
+          "label": "*have*",
+          "correct": true,
+          "feedback": "Ya! *Children* = *they*, jadi *have*."
+        }
+      ]
+    },
+    {
+      "id": "bi-keluarga-dan-deskripsi-kel-dua-adik",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Saya punya dua adik perempuan dan satu kakak laki-laki.** (pakai *younger* dan *older*, mulailah dengan *I have*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“Adik perempuan” terdiri atas dua kata dalam bahasa Inggris.",
+        "Dua adik: jangan lupa *-s*. Satu kakak: tanpa *-s*."
+      ],
+      "solution": "***I have two younger sisters and one older brother.*** *Sisters* jamak, *brother* tunggal. *An older brother* juga benar.",
+      "answers": [
+        "I have two younger sisters and one older brother",
+        "I have two younger sisters and an older brother",
+        "I have 2 younger sisters and 1 older brother",
+        "I have 2 younger sisters and one older brother",
+        "I have 2 younger sisters and an older brother",
+        "I have got two younger sisters and one older brother",
+        "I have got two younger sisters and an older brother",
+        "I've got two younger sisters and one older brother",
+        "I've got two younger sisters and an older brother"
+      ],
+      "feedback": [
+        {
+          "match": "I have two younger sister and one older brother",
+          "message": "Hampir: setelah *two*, *sister* mendapat *-s*."
+        },
+        {
+          "match": "I have two younger sister and an older brother",
+          "message": "Hampir: setelah *two*, *sister* mendapat *-s*."
+        },
+        {
+          "match": "I have two sisters younger and one brother older",
+          "message": "Hampir: *younger* dan *older* ada di depan benda."
+        },
+        {
+          "match": "I have two younger sisters and a older brother",
+          "message": "Hampir: sebelum *older*, yang diawali bunyi vokal, pakailah *an*."
+        },
+        {
+          "match": "I have two youngers sisters and one older brother",
+          "message": "Hampir: *younger* tidak mendapat *-s*."
+        }
+      ]
+    }
+  ]
+}

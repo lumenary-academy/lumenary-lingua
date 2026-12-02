@@ -1,0 +1,449 @@
+{
+  "lesson": "klausa-dengan-yang",
+  "exercises": [
+    {
+      "id": "bi-klausa-dengan-yang-rumah-putih",
+      "type": "choice",
+      "prompt": "Terjemahan mana yang paling wajar untuk **“rumah yang putih”**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Sesudah “yang” hanya ada kata sifat.",
+        "Kata sifat pindah ke depan."
+      ],
+      "solution": "***a white house***. Kalau keterangannya hanya kata sifat, “yang” tidak diterjemahkan.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*a house who white*",
+          "correct": false,
+          "feedback": "Belum tepat: *who* untuk orang, dan di sini tidak perlu klausa."
+        },
+        {
+          "id": "b",
+          "label": "*a house that white*",
+          "correct": false,
+          "feedback": "Belum tepat: klausa memerlukan verba; di sini kata sifat cukup ditaruh di depan."
+        },
+        {
+          "id": "c",
+          "label": "*a white house*",
+          "correct": true,
+          "feedback": "Tepat! Kata sifat di depan."
+        },
+        {
+          "id": "d",
+          "label": "*a house white*",
+          "correct": false,
+          "feedback": "Hampir: urutannya masih urutan Indonesia."
+        }
+      ]
+    },
+    {
+      "id": "bi-klausa-dengan-yang-guru-yang",
+      "type": "choice",
+      "prompt": "Lengkapi: *The teacher ___ taught me English is from Ghana.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Orang atau benda?",
+        "“Yang” di sini subjek dari *taught*."
+      ],
+      "solution": "***who*** (atau *that*). Untuk orang sebagai subjek, kata penghubung wajib ada.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*which*",
+          "correct": false,
+          "feedback": "Belum tepat: *which* untuk benda."
+        },
+        {
+          "id": "b",
+          "label": "*(tanpa kata apa pun)*",
+          "correct": false,
+          "feedback": "Belum tepat: kalau “yang” adalah subjek, kata penghubung tidak boleh hilang."
+        },
+        {
+          "id": "c",
+          "label": "*whose*",
+          "correct": false,
+          "feedback": "Belum tepat: *whose* berarti “yang …-nya”."
+        },
+        {
+          "id": "d",
+          "label": "*who*",
+          "correct": true,
+          "feedback": "Betul! *Who* untuk orang."
+        }
+      ]
+    },
+    {
+      "id": "bi-klausa-dengan-yang-yang-merah",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Anda memilih baju. “Saya mau **yang biru**.” *I want ___.* (tiga kata)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Kata sifat tidak suka berdiri sendirian.",
+        "*the* + warna + pengganti benda."
+      ],
+      "solution": "***the blue one***: *I want the blue one.* *One* menggantikan *shirt*.",
+      "answers": [
+        "the blue one"
+      ],
+      "feedback": [
+        {
+          "match": "the blue",
+          "message": "Hampir: sesudah kata sifat diperlukan *one*."
+        },
+        {
+          "match": "blue",
+          "message": "Hampir: sesudah kata sifat diperlukan *one*."
+        },
+        {
+          "match": "blue one",
+          "message": "Hampir: “yang biru” sudah tertentu, jadi *the*."
+        },
+        {
+          "match": "a blue one",
+          "message": "Hampir: “yang biru” sudah tertentu, jadi *the*."
+        },
+        {
+          "match": "the blue ones",
+          "message": "Hampir: *ones* untuk lebih dari satu. Di sini satu baju."
+        }
+      ]
+    },
+    {
+      "id": "bi-klausa-dengan-yang-film-ditonton",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **film yang kita tonton kemarin** (*the film …*; *watch*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Yang” di sini objek.",
+        "*that* boleh hilang; jangan ulangi objeknya."
+      ],
+      "solution": "***the film we watched yesterday***. *That* atau *which* boleh ada, boleh hilang; *it* tidak boleh.",
+      "answers": [
+        "the film we watched yesterday",
+        "the film that we watched yesterday",
+        "the film which we watched yesterday",
+        "the movie we watched yesterday",
+        "the movie that we watched yesterday",
+        "the movie which we watched yesterday",
+        "the film we saw yesterday",
+        "the film that we saw yesterday"
+      ],
+      "feedback": [
+        {
+          "match": "the film we watched it yesterday",
+          "message": "Hampir: objeknya sudah disebut di depan, jadi tanpa *it*."
+        },
+        {
+          "match": "the film that we watched it yesterday",
+          "message": "Hampir: objeknya sudah disebut di depan, jadi tanpa *it*."
+        },
+        {
+          "match": "the film we watch yesterday",
+          "message": "Hampir: *yesterday* meminta bentuk lampau: *watched*."
+        },
+        {
+          "match": "the film that we watch yesterday",
+          "message": "Hampir: *yesterday* meminta bentuk lampau: *watched*."
+        },
+        {
+          "match": "the film who we watched yesterday",
+          "message": "Belum tepat: *who* untuk orang."
+        }
+      ]
+    },
+    {
+      "id": "bi-klausa-dengan-yang-whose-dog",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“Tetangga yang anjingnya hilang.” Lengkapi dengan satu kata: *the neighbour ___ dog is missing*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Yang …-nya” menjadi satu kata.",
+        "Bunyinya sama dengan *who's*."
+      ],
+      "solution": "***whose***. “Yang” dan “-nya” melebur menjadi *whose*, tanpa *the* sesudahnya.",
+      "answers": [
+        "whose"
+      ],
+      "feedback": [
+        {
+          "match": "who",
+          "message": "Hampir: “-nya” belum terwakili. “Yang …-nya” adalah *whose*."
+        },
+        {
+          "match": "which",
+          "message": "Hampir: “-nya” belum terwakili. “Yang …-nya” adalah *whose*."
+        },
+        {
+          "match": "that",
+          "message": "Hampir: “-nya” belum terwakili. “Yang …-nya” adalah *whose*."
+        },
+        {
+          "match": "who's",
+          "message": "Hampir: *who's* adalah *who is*. Untuk kepunyaan: *whose*."
+        },
+        {
+          "match": "who his",
+          "message": "Hampir: *who's* adalah *who is*. Untuk kepunyaan: *whose*."
+        }
+      ]
+    },
+    {
+      "id": "bi-klausa-dengan-yang-bicara-dengan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **perempuan yang saya ajak bicara** (*the woman I talked …*, satu kata lagi)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Preposisinya tinggal di akhir.",
+        "*talk … someone*"
+      ],
+      "solution": "***to*** (atau *with*): *the woman I talked to*. Dalam bahasa Inggris preposisi boleh tertinggal di akhir klausa.",
+      "answers": [
+        "to",
+        "with"
+      ],
+      "feedback": [
+        {
+          "match": "to her",
+          "message": "Hampir: orangnya sudah disebut di depan, jadi tanpa *her*."
+        },
+        {
+          "match": "with her",
+          "message": "Hampir: orangnya sudah disebut di depan, jadi tanpa *her*."
+        },
+        {
+          "match": "about",
+          "message": "Belum tepat: *talk about* berarti membicarakan."
+        }
+      ]
+    },
+    {
+      "id": "bi-klausa-dengan-yang-subjek-objek",
+      "type": "choice",
+      "prompt": "Dalam kalimat mana *who* atau *that* **boleh hilang**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Cari “yang” yang menjadi objek.",
+        "Sesudahnya ada pelaku lain."
+      ],
+      "solution": "***The friend who I invited is late.*** Pelaku *invited* adalah *I*, jadi *who* adalah objek dan boleh hilang: *the friend I invited*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The friend who I invited is late.*",
+          "correct": true,
+          "feedback": "Tepat! Pelakunya *I*, jadi *who* boleh hilang."
+        },
+        {
+          "id": "b",
+          "label": "*The friend who invited me is late.*",
+          "correct": false,
+          "feedback": "Belum tepat: *who* di sini pelaku dari *invited*."
+        },
+        {
+          "id": "c",
+          "label": "*The bus that goes to the beach is late.*",
+          "correct": false,
+          "feedback": "Belum tepat: *that* di sini pelaku dari *goes*."
+        }
+      ]
+    },
+    {
+      "id": "bi-klausa-dengan-yang-tempat-lahir",
+      "type": "choice",
+      "prompt": "Lengkapi: *This is the village ___ my parents were born.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Yang dibicarakan tempat.",
+        "Sesudahnya kalimat lengkap: *my parents were born*."
+      ],
+      "solution": "***where***. Untuk tempat, dengan kalimat lengkap sesudahnya. *In which* juga benar, tetapi lebih resmi.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*which*",
+          "correct": false,
+          "feedback": "Hampir: *which* memerlukan *in*: *the village in which…*"
+        },
+        {
+          "id": "b",
+          "label": "*who*",
+          "correct": false,
+          "feedback": "Belum tepat: *who* untuk orang."
+        },
+        {
+          "id": "c",
+          "label": "*where*",
+          "correct": true,
+          "feedback": "Bagus! Tempat + kalimat lengkap."
+        },
+        {
+          "id": "d",
+          "label": "*what*",
+          "correct": false,
+          "feedback": "Belum tepat: *what* tidak dipakai sesudah kata benda."
+        }
+      ]
+    },
+    {
+      "id": "bi-klausa-dengan-yang-what-said",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Saya tidak mengerti apa yang dia katakan.** (“dia” = perempuan) *I don't understand ___ ___ ___.* (tiga kata; *say*, kala lampau)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Apa yang” = satu kata.",
+        "*what* + pelaku + verba."
+      ],
+      "solution": "***what she said***: *I don't understand what she said.* Urutannya tetap pelaku lalu verba.",
+      "answers": [
+        "what she said"
+      ],
+      "feedback": [
+        {
+          "match": "what that she said",
+          "message": "Hampir: *what* sudah berarti “hal yang”."
+        },
+        {
+          "match": "that what she said",
+          "message": "Hampir: *what* sudah berarti “hal yang”."
+        },
+        {
+          "match": "the thing what she said",
+          "message": "Hampir: *what* sudah berarti “hal yang”."
+        },
+        {
+          "match": "what did she say",
+          "message": "Hampir: di dalam kalimat, urutannya bukan urutan pertanyaan."
+        },
+        {
+          "match": "what she say",
+          "message": "Hampir: kala lampau: *said*."
+        },
+        {
+          "match": "what she says",
+          "message": "Hampir: kala lampau: *said*."
+        }
+      ]
+    },
+    {
+      "id": "bi-klausa-dengan-yang-koma",
+      "type": "choice",
+      "prompt": "Sari hanya punya satu kakak laki-laki. Kalimat mana yang tepat?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Kakaknya sudah jelas, jadi klausanya hanya tambahan.",
+        "Sesudah koma, *that* tidak dipakai."
+      ],
+      "solution": "***Sari's brother, who works in Batam, is visiting.*** Klausa tambahan memakai koma dan *who*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Sari's brother, that works in Batam, is visiting.*",
+          "correct": false,
+          "feedback": "Hampir: sesudah koma dipakai *who*, bukan *that*."
+        },
+        {
+          "id": "b",
+          "label": "*Sari's brother, who works in Batam, is visiting.*",
+          "correct": true,
+          "feedback": "Benar sekali! Koma + *who*."
+        },
+        {
+          "id": "c",
+          "label": "*Sari's brother, works in Batam, is visiting.*",
+          "correct": false,
+          "feedback": "Belum tepat: kata penghubung tidak boleh hilang."
+        },
+        {
+          "id": "d",
+          "label": "*Sari's brother who works in Batam is visiting.*",
+          "correct": false,
+          "feedback": "Hampir: tanpa koma, artinya Sari punya beberapa kakak laki-laki."
+        }
+      ]
+    },
+    {
+      "id": "bi-klausa-dengan-yang-orang-tinggal",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Perbaiki dengan menambahkan satu kata: *Students live far away often arrive late.* Kata apa yang hilang sesudah *Students*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Verba *live* memerlukan subjek penghubung.",
+        "Untuk orang."
+      ],
+      "solution": "***who*** (atau *that*): *Students who live far away often arrive late.* Sebagai subjek, kata penghubung wajib ada.",
+      "answers": [
+        "who",
+        "that"
+      ],
+      "feedback": [
+        {
+          "match": "which",
+          "message": "Hampir: *which* untuk benda. Mahasiswa adalah orang."
+        },
+        {
+          "match": "whose",
+          "message": "Belum tepat: di sini diperlukan subjek untuk *live*."
+        },
+        {
+          "match": "whom",
+          "message": "Belum tepat: di sini diperlukan subjek untuk *live*."
+        }
+      ]
+    },
+    {
+      "id": "bi-klausa-dengan-yang-pena",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Anda lupa kata *scissors*. Jelaskan: “benda yang kita pakai untuk memotong kertas”. Lengkapi: *a thing you use ___ ___ paper* (dua kata; *cut*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Tujuan dinyatakan dengan *to*.",
+        "*use something to* + verba."
+      ],
+      "solution": "***to cut***: *a thing you use to cut paper*. *That* sesudah *thing* boleh ada.",
+      "answers": [
+        "to cut",
+        "for cutting"
+      ],
+      "feedback": [
+        {
+          "match": "for cut",
+          "message": "Hampir: tujuan memakai *to cut* atau *for cutting*."
+        },
+        {
+          "match": "for to cut",
+          "message": "Hampir: tujuan memakai *to cut* atau *for cutting*."
+        },
+        {
+          "match": "cut",
+          "message": "Hampir: tambahkan *to*: *to cut*."
+        },
+        {
+          "match": "cutting",
+          "message": "Hampir: tambahkan *to*: *to cut*."
+        }
+      ]
+    }
+  ]
+}
