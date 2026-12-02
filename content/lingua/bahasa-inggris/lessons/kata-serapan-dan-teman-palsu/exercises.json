@@ -1,0 +1,469 @@
+{
+  "lesson": "kata-serapan-dan-teman-palsu",
+  "exercises": [
+    {
+      "id": "bi-kata-serapan-dan-teman-palsu-map",
+      "type": "choice",
+      "prompt": "Anda perlu **map** untuk menyimpan surat. Apa yang Anda minta?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Map* dalam bahasa Inggris berarti peta.",
+        "Kata ini juga dipakai di komputer."
+      ],
+      "solution": "***a folder***. *A map* akan memberi Anda peta.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*a folder*",
+          "correct": true,
+          "feedback": "Tepat! Di komputer pun namanya *folder*."
+        },
+        {
+          "id": "b",
+          "label": "*a map*",
+          "correct": false,
+          "feedback": "Belum tepat: Anda akan diberi peta."
+        },
+        {
+          "id": "c",
+          "label": "*a paper*",
+          "correct": false,
+          "feedback": "Belum tepat: itu kertasnya, bukan tempatnya."
+        }
+      ]
+    },
+    {
+      "id": "bi-kata-serapan-dan-teman-palsu-rok",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Apa bahasa Inggrisnya **rok**? (pakaian; dengan *a*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Bukan *a rock*.",
+        "*sk_rt*"
+      ],
+      "solution": "***a skirt***. *A rock* berarti batu, dan bisa juga musik.",
+      "answers": [
+        "a skirt",
+        "skirt",
+        "skirts"
+      ],
+      "feedback": [
+        {
+          "match": "a rock",
+          "message": "Belum tepat: *a rock* berarti batu."
+        },
+        {
+          "match": "rock",
+          "message": "Belum tepat: *a rock* berarti batu."
+        },
+        {
+          "match": "a rok",
+          "message": "Belum tepat: *a rock* berarti batu."
+        },
+        {
+          "match": "a shirt",
+          "message": "Hampir: *a shirt* berarti kemeja. Rok: *sk…*"
+        },
+        {
+          "match": "shirt",
+          "message": "Hampir: *a shirt* berarti kemeja. Rok: *sk…*"
+        },
+        {
+          "match": "a dress",
+          "message": "Hampir: *a dress* berarti gaun."
+        }
+      ]
+    },
+    {
+      "id": "bi-kata-serapan-dan-teman-palsu-ban",
+      "type": "choice",
+      "prompt": "*There is a ban on plastic bags.* Apa artinya?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*A ban* bukan roda.",
+        "Ada yang tidak boleh."
+      ],
+      "solution": "**Ada larangan kantong plastik.** *A ban* = larangan. Ban mobil: *a tyre* (Amerika *a tire*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ada ban di atas kantong plastik.",
+          "correct": false,
+          "feedback": "Belum tepat: ban mobil adalah *a tyre*."
+        },
+        {
+          "id": "b",
+          "label": "Ada pita di kantong plastik.",
+          "correct": false,
+          "feedback": "Belum tepat: pita adalah *a ribbon* atau *tape*."
+        },
+        {
+          "id": "c",
+          "label": "Ada larangan kantong plastik.",
+          "correct": true,
+          "feedback": "Betul! *A ban* = larangan."
+        }
+      ]
+    },
+    {
+      "id": "bi-kata-serapan-dan-teman-palsu-absent",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Saya tidak hadir kemarin.** (pakai *absent*; empat kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Absent* kata sifat.",
+        "Kata sifat memerlukan *be*, di sini lampau."
+      ],
+      "solution": "***I was absent yesterday.*** Kata sifat tidak bisa berdiri tanpa *be*.",
+      "answers": [
+        "I was absent yesterday",
+        "Yesterday I was absent"
+      ],
+      "feedback": [
+        {
+          "match": "I absent yesterday",
+          "message": "Hampir: *absent* kata sifat, jadi perlu *was*."
+        },
+        {
+          "match": "I absented yesterday",
+          "message": "Hampir: *absent* kata sifat, jadi perlu *was*."
+        },
+        {
+          "match": "I am absent yesterday",
+          "message": "Hampir: *yesterday* meminta *was*."
+        },
+        {
+          "match": "I'm absent yesterday",
+          "message": "Hampir: *yesterday* meminta *was*."
+        },
+        {
+          "match": "I was absen yesterday",
+          "message": "Hampir: susunannya *I was absent yesterday*."
+        },
+        {
+          "match": "I didn't absent yesterday",
+          "message": "Hampir: susunannya *I was absent yesterday*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kata-serapan-dan-teman-palsu-mengabsen",
+      "type": "choice",
+      "prompt": "“Guru sedang **mengabsen**.” Terjemahan mana yang tepat?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Guru mencatat siapa yang hadir.",
+        "*Absent* justru berarti tidak hadir."
+      ],
+      "solution": "***The teacher is taking attendance.*** Di Britania juga *taking the register*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The teacher is absent.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu berarti gurunya tidak hadir!"
+        },
+        {
+          "id": "b",
+          "label": "*The teacher is taking attendance.*",
+          "correct": true,
+          "feedback": "Benar sekali! Mencatat kehadiran."
+        },
+        {
+          "id": "c",
+          "label": "*The teacher is absenting the students.*",
+          "correct": false,
+          "feedback": "Belum tepat: *absent* tidak dipakai seperti ini."
+        }
+      ]
+    },
+    {
+      "id": "bi-kata-serapan-dan-teman-palsu-simpatik",
+      "type": "choice",
+      "prompt": "“Pak Andi orangnya **simpatik**”, maksudnya ramah dan menyenangkan. Pilih terjemahannya.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Sympathetic* berarti penuh pengertian terhadap kesusahan orang.",
+        "Cari “mudah disukai”."
+      ],
+      "solution": "***Pak Andi is very likeable.*** *Sympathetic* dipakai kalau seseorang memahami kesusahan orang lain.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Pak Andi is very sympathetic.*",
+          "correct": false,
+          "feedback": "Hampir: itu berarti ia penuh pengertian, bukan ramah pada umumnya."
+        },
+        {
+          "id": "b",
+          "label": "*Pak Andi is very sympathy.*",
+          "correct": false,
+          "feedback": "Belum tepat: *sympathy* nomina."
+        },
+        {
+          "id": "c",
+          "label": "*Pak Andi is very simple.*",
+          "correct": false,
+          "feedback": "Belum tepat: *simple* berarti sederhana."
+        },
+        {
+          "id": "d",
+          "label": "*Pak Andi is very likeable.*",
+          "correct": true,
+          "feedback": "Tepat! Mudah disukai."
+        }
+      ]
+    },
+    {
+      "id": "bi-kata-serapan-dan-teman-palsu-eventually",
+      "type": "choice",
+      "prompt": "*We eventually found the house.* Apa artinya?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Bukan “kebetulan”.",
+        "Sesudah usaha atau waktu yang lama."
+      ],
+      "solution": "**Akhirnya kami menemukan rumah itu.** *Eventually* = akhirnya.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kebetulan kami menemukan rumah itu.",
+          "correct": false,
+          "feedback": "Belum tepat: kebetulan adalah *by chance*."
+        },
+        {
+          "id": "b",
+          "label": "Akhirnya kami menemukan rumah itu.",
+          "correct": true,
+          "feedback": "Bagus! Sesudah mencari lama."
+        },
+        {
+          "id": "c",
+          "label": "Mungkin kami menemukan rumah itu.",
+          "correct": false,
+          "feedback": "Belum tepat: mungkin adalah *maybe*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kata-serapan-dan-teman-palsu-pabrik",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi: “Ia bekerja di **pabrik** kertas.” *She works in a paper ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Bukan *fabric*.",
+        "*f_ct_ry*"
+      ],
+      "solution": "***factory***. *Fabric* berarti kain. *Mill* juga dipakai untuk pabrik kertas.",
+      "answers": [
+        "factory",
+        "mill"
+      ],
+      "feedback": [
+        {
+          "match": "fabric",
+          "message": "Belum tepat: *fabric* berarti kain."
+        },
+        {
+          "match": "fabrik",
+          "message": "Belum tepat: *fabric* berarti kain."
+        },
+        {
+          "match": "pabrik",
+          "message": "Belum tepat: *fabric* berarti kain."
+        },
+        {
+          "match": "factori",
+          "message": "Hampir: ejaannya *factory*."
+        },
+        {
+          "match": "factery",
+          "message": "Hampir: ejaannya *factory*."
+        },
+        {
+          "match": "factry",
+          "message": "Hampir: ejaannya *factory*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kata-serapan-dan-teman-palsu-kuitansi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Anda sudah membayar dan ingin bukti. *Can I have a ___, please?* (satu kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Huruf *p*-nya diam.",
+        "*Bill* datang sebelum membayar; ini sesudahnya."
+      ],
+      "solution": "***receipt***. *Bill* = tagihan, sebelum membayar; *receipt* = bukti, sesudah membayar.",
+      "answers": [
+        "receipt"
+      ],
+      "feedback": [
+        {
+          "match": "bill",
+          "message": "Hampir: itu tagihan sebelum membayar. Bukti sesudah membayar: *receipt*."
+        },
+        {
+          "match": "check",
+          "message": "Hampir: itu tagihan sebelum membayar. Bukti sesudah membayar: *receipt*."
+        },
+        {
+          "match": "reciept",
+          "message": "Hampir: ejaannya *receipt*, dengan *ei* dan *p* yang diam."
+        },
+        {
+          "match": "receit",
+          "message": "Hampir: ejaannya *receipt*, dengan *ei* dan *p* yang diam."
+        },
+        {
+          "match": "resit",
+          "message": "Hampir: ejaannya *receipt*, dengan *ei* dan *p* yang diam."
+        },
+        {
+          "match": "recipe",
+          "message": "Hampir: ejaannya *receipt*, dengan *ei* dan *p* yang diam."
+        },
+        {
+          "match": "quitance",
+          "message": "Belum tepat: kata sehari-harinya *receipt*."
+        },
+        {
+          "match": "kuitansi",
+          "message": "Belum tepat: kata sehari-harinya *receipt*."
+        },
+        {
+          "match": "quittance",
+          "message": "Belum tepat: kata sehari-harinya *receipt*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kata-serapan-dan-teman-palsu-stopkontak",
+      "type": "choice",
+      "prompt": "Anda lupa kata *socket*. Penjelasan mana yang paling menolong?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Sebut gunanya.",
+        "Susunannya harus benar: *the thing you put … into*."
+      ],
+      "solution": "***the thing you put a plug into***. Sebut gunanya, dengan preposisi di akhir.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*the thing you put a plug into*",
+          "correct": true,
+          "feedback": "Benar sekali! Jelas, dan preposisinya di akhir."
+        },
+        {
+          "id": "b",
+          "label": "*the stop contact*",
+          "correct": false,
+          "feedback": "Belum tepat: kata ini tidak dikenal dalam bahasa Inggris."
+        },
+        {
+          "id": "c",
+          "label": "*the thing which electricity*",
+          "correct": false,
+          "feedback": "Belum tepat: kalimatnya belum lengkap."
+        }
+      ]
+    },
+    {
+      "id": "bi-kata-serapan-dan-teman-palsu-konsekuen",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi: “Ia orang yang **konsekuen**: kata dan perbuatannya sama.” *He is ___: he does what he says.* (kata sifat)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Bukan *consequent*.",
+        "*cons_st_nt*"
+      ],
+      "solution": "***consistent***. *Consequent* berarti “yang diakibatkan”.",
+      "answers": [
+        "consistent"
+      ],
+      "feedback": [
+        {
+          "match": "consequent",
+          "message": "Belum tepat: *consequent* berarti yang diakibatkan."
+        },
+        {
+          "match": "consequence",
+          "message": "Belum tepat: *consequent* berarti yang diakibatkan."
+        },
+        {
+          "match": "consekuen",
+          "message": "Belum tepat: *consequent* berarti yang diakibatkan."
+        },
+        {
+          "match": "consistant",
+          "message": "Hampir: ejaan Inggrisnya *consistent*."
+        },
+        {
+          "match": "konsisten",
+          "message": "Hampir: ejaan Inggrisnya *consistent*."
+        },
+        {
+          "match": "consisten",
+          "message": "Hampir: ejaan Inggrisnya *consistent*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kata-serapan-dan-teman-palsu-actually",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi: “**Sebenarnya**, saya belum pernah ke sana.” *___, I've never been there.* (satu kata)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Mirip “aktual”, tetapi artinya lain.",
+        "Diawali *A*."
+      ],
+      "solution": "***Actually***. Kata ini meluruskan dugaan orang dengan sopan.",
+      "answers": [
+        "Actually",
+        "In fact",
+        "To be honest"
+      ],
+      "feedback": [
+        {
+          "match": "Aktually",
+          "message": "Hampir: ejaannya *Actually*, dengan dua *l*."
+        },
+        {
+          "match": "Actualy",
+          "message": "Hampir: ejaannya *Actually*, dengan dua *l*."
+        },
+        {
+          "match": "Actual",
+          "message": "Hampir: ejaannya *Actually*, dengan dua *l*."
+        },
+        {
+          "match": "Recently",
+          "message": "Belum tepat: itu soal waktu. “Sebenarnya” adalah *actually*."
+        },
+        {
+          "match": "Currently",
+          "message": "Belum tepat: itu soal waktu. “Sebenarnya” adalah *actually*."
+        }
+      ]
+    }
+  ]
+}

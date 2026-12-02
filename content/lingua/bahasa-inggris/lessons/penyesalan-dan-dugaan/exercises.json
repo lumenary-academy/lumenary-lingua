@@ -1,0 +1,570 @@
+{
+  "lesson": "penyesalan-dan-dugaan",
+  "exercises": [
+    {
+      "id": "bi-penyesalan-dan-dugaan-berenang",
+      "type": "choice",
+      "prompt": "“Andai saya **bisa** berenang.” Pilih yang tepat: *I wish I ___ swim.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Kenyataannya: sekarang saya tidak bisa.",
+        "Mundurkan *can* satu langkah."
+      ],
+      "solution": "***could***. Sesudah *wish*, *can* menjadi *could*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*can*",
+          "correct": false,
+          "feedback": "Hampir: sesudah *wish*, verbanya mundur satu langkah."
+        },
+        {
+          "id": "b",
+          "label": "*would can*",
+          "correct": false,
+          "feedback": "Belum tepat: *would* dan *can* tidak bisa dipakai bersama."
+        },
+        {
+          "id": "c",
+          "label": "*could*",
+          "correct": true,
+          "feedback": "Tepat! *Can* mundur menjadi *could*."
+        },
+        {
+          "id": "d",
+          "label": "*will*",
+          "correct": false,
+          "feedback": "Belum tepat: yang diandaikan kemampuan, dan verbanya harus mundur."
+        }
+      ]
+    },
+    {
+      "id": "bi-penyesalan-dan-dugaan-semoga-cuaca",
+      "type": "choice",
+      "prompt": "“**Semoga** besok cuacanya bagus.” Pilih yang tepat.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Cuaca besok: masih mungkin bagus atau sudah pasti tidak?",
+        "Harapan yang masih mungkin memakai *hope*."
+      ],
+      "solution": "***I hope the weather is nice tomorrow.*** Hari esok masih terbuka, jadi *hope*, bukan *wish*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I hope the weather is nice tomorrow.*",
+          "correct": true,
+          "feedback": "Betul! Harapan yang masih mungkin."
+        },
+        {
+          "id": "b",
+          "label": "*I wish the weather is nice tomorrow.*",
+          "correct": false,
+          "feedback": "Hampir: untuk harapan yang masih mungkin dipakai *hope*."
+        },
+        {
+          "id": "c",
+          "label": "*I hope the weather had been nice tomorrow.*",
+          "correct": false,
+          "feedback": "Belum tepat: *had been* menunjuk masa lalu."
+        }
+      ]
+    },
+    {
+      "id": "bi-penyesalan-dan-dugaan-seharusnya-menelepon",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Siti tidak menelepon kemarin, dan Anda menyayangkannya. Lengkapi: *She should ___ ___ me yesterday.* (dua kata; *call*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Sesudah *should*, untuk masa lalu: satu kata kecil + bentuk ketiga.",
+        "Kata kecil itu selalu *have*."
+      ],
+      "solution": "***have called***: *She should have called me yesterday.* *Have* tidak berubah, juga sesudah *she*.",
+      "answers": [
+        "have called",
+        "She should have called me yesterday",
+        "She should've called me yesterday"
+      ],
+      "feedback": [
+        {
+          "match": "has called",
+          "message": "Hampir: sesudah *should* selalu *have*."
+        },
+        {
+          "match": "had called",
+          "message": "Hampir: sesudah *should* selalu *have*."
+        },
+        {
+          "match": "have call",
+          "message": "Hampir: sesudah *have* dipakai bentuk ketiga, *called*."
+        },
+        {
+          "match": "of called",
+          "message": "Hampir: bunyinya mirip, tetapi ejaannya *have*."
+        }
+      ]
+    },
+    {
+      "id": "bi-penyesalan-dan-dugaan-payung",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Anda kehujanan. Terjemahkan: **Andai tadi saya membawa payung.** (*I wish I …*; bawa = *bring*; payung = *an umbrella*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Peristiwanya sudah lewat: mundur sampai *had*.",
+        "*bring, brought, brought*."
+      ],
+      "solution": "***I wish I had brought an umbrella.*** Penyesalan tentang masa lalu: *wish* + *had* + bentuk ketiga.",
+      "answers": [
+        "I wish I had brought an umbrella",
+        "I wish I'd brought an umbrella",
+        "had brought an umbrella",
+        "I wish I had brought my umbrella",
+        "I wish I'd brought my umbrella",
+        "I wish I had brought an umbrella with me",
+        "I wish I'd brought an umbrella with me"
+      ],
+      "feedback": [
+        {
+          "match": "I wish I brought an umbrella",
+          "message": "Hampir: itu andaian tentang sekarang atau kebiasaan. Untuk tadi: *had brought*."
+        },
+        {
+          "match": "I wish I brought my umbrella",
+          "message": "Hampir: itu andaian tentang sekarang atau kebiasaan. Untuk tadi: *had brought*."
+        },
+        {
+          "match": "I wish I have brought an umbrella",
+          "message": "Hampir: *have* mundur menjadi *had*."
+        },
+        {
+          "match": "I wish I had bring an umbrella",
+          "message": "Hampir: bentuk ketiganya *brought*."
+        },
+        {
+          "match": "I wish I had bringed an umbrella",
+          "message": "Hampir: bentuk ketiganya *brought*."
+        },
+        {
+          "match": "I wish I would have brought an umbrella",
+          "message": "Hampir: dalam tulisan baku, sesudah *wish* dipakai *had brought*."
+        }
+      ]
+    },
+    {
+      "id": "bi-penyesalan-dan-dugaan-lampu-mati",
+      "type": "choice",
+      "prompt": "Anda melihat rumah Dewi: pintunya terkunci, lampunya mati, mobilnya tidak ada. Anda **yakin** ia sudah keluar. Pilih yang tepat.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ada tiga petunjuk kuat. Seberapa yakin Anda?",
+        "“Pasti” tentang masa lalu: *must …*"
+      ],
+      "solution": "***Dewi must have gone out.*** Dugaan yang kuat tentang peristiwa yang sudah terjadi: *must have* + bentuk ketiga.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Dewi might have gone out.*",
+          "correct": false,
+          "feedback": "Hampir: *might* berarti “mungkin”. Anda yakin, jadi *must*."
+        },
+        {
+          "id": "b",
+          "label": "*Dewi must have gone out.*",
+          "correct": true,
+          "feedback": "Tepat! Petunjuknya kuat."
+        },
+        {
+          "id": "c",
+          "label": "*Dewi must go out.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu berarti “Dewi harus keluar”."
+        },
+        {
+          "id": "d",
+          "label": "*Dewi can't have gone out.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu berarti “tidak mungkin ia keluar”."
+        }
+      ]
+    },
+    {
+      "id": "bi-penyesalan-dan-dugaan-tidak-mungkin",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Bayu melihat Asep (laki-laki) di pasar satu menit yang lalu. Jadi, **tidak mungkin Asep sudah pulang**. Lengkapi: *He ___ ___ gone home.* (dua kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Tidak mungkin” bukan *might not*.",
+        "*can't* + *have*."
+      ],
+      "solution": "***can't have***: *He can't have gone home.* *Couldn't have* juga benar.",
+      "answers": [
+        "can't have",
+        "cannot have",
+        "can not have",
+        "couldn't have",
+        "could not have",
+        "He can't have gone home",
+        "He couldn't have gone home",
+        "He cannot have gone home",
+        "He could not have gone home",
+        "He can not have gone home"
+      ],
+      "feedback": [
+        {
+          "match": "might not",
+          "message": "Belum tepat: itu “mungkin tidak”, dan *have* masih kurang."
+        },
+        {
+          "match": "can't has",
+          "message": "Hampir: sesudah *can't* selalu *have*."
+        },
+        {
+          "match": "can't had",
+          "message": "Hampir: sesudah *can't* selalu *have*."
+        },
+        {
+          "match": "couldn't had",
+          "message": "Hampir: sesudah *can't* selalu *have*."
+        },
+        {
+          "match": "must have",
+          "message": "Belum tepat: itu kebalikannya, “pasti sudah”."
+        },
+        {
+          "match": "impossible have",
+          "message": "Belum tepat: pakailah kata bantu *can't*."
+        }
+      ]
+    },
+    {
+      "id": "bi-penyesalan-dan-dugaan-mungkin-tidak",
+      "type": "choice",
+      "prompt": "“Mungkin dia **tidak** melihat pesan itu.” Pilih yang tepat (dia = Priya, perempuan).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Mungkin tidak” atau “tidak mungkin”?",
+        "*might* + *not* + *have*."
+      ],
+      "solution": "***She might not have seen the message.*** *Might not have* = mungkin tidak; *can't have* = tidak mungkin.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*She can't have seen the message.*",
+          "correct": false,
+          "feedback": "Hampir: itu berarti “tidak mungkin dia melihatnya”."
+        },
+        {
+          "id": "b",
+          "label": "*She must have seen the message.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu berarti “dia pasti sudah melihatnya”."
+        },
+        {
+          "id": "c",
+          "label": "*She should not have seen the message.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu berarti “seharusnya dia tidak melihatnya”."
+        },
+        {
+          "id": "d",
+          "label": "*She might not have seen the message.*",
+          "correct": true,
+          "feedback": "Bagus! Mungkin tidak."
+        }
+      ]
+    },
+    {
+      "id": "bi-penyesalan-dan-dugaan-kalau-tahu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Kalau saya tahu, saya pasti membantu.** Ini tentang masa lalu. (*If I had …, I would …*; tahu = *know*, membantu = *help*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Bagian *if*: *had* + bentuk ketiga.",
+        "Bagian kedua: *would have* + bentuk ketiga."
+      ],
+      "solution": "***If I had known, I would have helped.*** Keduanya tidak terjadi: saya tidak tahu, dan saya tidak membantu.",
+      "answers": [
+        "If I had known, I would have helped",
+        "If I'd known, I would have helped",
+        "If I had known, I'd have helped",
+        "If I'd known, I'd have helped",
+        "If I had known, I would've helped",
+        "If I'd known, I would've helped",
+        "If I had known I would have helped",
+        "If I'd known I would have helped",
+        "If I'd known I'd have helped",
+        "If I had known I'd have helped",
+        "If I had known, I would have helped you",
+        "If I'd known, I would have helped you",
+        "If I'd known, I'd have helped you",
+        "If I had known, I would definitely have helped",
+        "If I'd known, I would definitely have helped"
+      ],
+      "feedback": [
+        {
+          "match": "If I knew, I would help",
+          "message": "Hampir: itu tentang sekarang. Untuk masa lalu: *had known … would have helped*."
+        },
+        {
+          "match": "If I knew I would help",
+          "message": "Hampir: itu tentang sekarang. Untuk masa lalu: *had known … would have helped*."
+        },
+        {
+          "match": "If I would have known, I would have helped",
+          "message": "Hampir: *would* hanya di bagian kedua. Bagian *if*: *had known*."
+        },
+        {
+          "match": "If I would have known I would have helped",
+          "message": "Hampir: *would* hanya di bagian kedua. Bagian *if*: *had known*."
+        },
+        {
+          "match": "If I had known, I would help",
+          "message": "Hampir: bagian kedua juga tentang masa lalu: *would have helped*."
+        },
+        {
+          "match": "If I had known I would help",
+          "message": "Hampir: bagian kedua juga tentang masa lalu: *would have helped*."
+        },
+        {
+          "match": "If I had knew, I would have helped",
+          "message": "Hampir: bentuk ketiganya *known*."
+        },
+        {
+          "match": "If I had know, I would have helped",
+          "message": "Hampir: bentuk ketiganya *known*."
+        }
+      ]
+    },
+    {
+      "id": "bi-penyesalan-dan-dugaan-seharusnya-tidak",
+      "type": "choice",
+      "prompt": "Anda berteriak kepada adik Anda, lalu menyesal: “**Seharusnya saya tidak berteriak**.” Pilih yang tepat.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Teriakannya sudah terjadi.",
+        "*shouldn't* + *have* + bentuk ketiga."
+      ],
+      "solution": "***I shouldn't have shouted.*** *Shouldn't have* berarti sesuatu sudah terjadi, padahal sebaiknya tidak.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I shouldn't shout.*",
+          "correct": false,
+          "feedback": "Hampir: itu nasihat untuk sekarang atau pada umumnya."
+        },
+        {
+          "id": "b",
+          "label": "*I shouldn't have shouted.*",
+          "correct": true,
+          "feedback": "Benar sekali! Sudah terjadi, dan Anda menyesal."
+        },
+        {
+          "id": "c",
+          "label": "*I shouldn't had shouted.*",
+          "correct": false,
+          "feedback": "Hampir: sesudah *shouldn't* selalu *have*."
+        },
+        {
+          "id": "d",
+          "label": "*I didn't should shout.*",
+          "correct": false,
+          "feedback": "Belum tepat: *should* tidak memakai *did*."
+        }
+      ]
+    },
+    {
+      "id": "bi-penyesalan-dan-dugaan-dua-d",
+      "type": "choice",
+      "prompt": "*If she'd asked, I'd have helped her.* Apa kepanjangan kedua *'d* itu, berurutan?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Lihat kata sesudahnya: bentuk ketiga atau *have*?",
+        "Di depan *have* dipakai *would*."
+      ],
+      "solution": "***had … would***: *If she had asked, I would have helped her.* Bagian *if* memakai *had*; akibatnya memakai *would have*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*would … had*",
+          "correct": false,
+          "feedback": "Belum tepat: terbalik."
+        },
+        {
+          "id": "b",
+          "label": "*had … had*",
+          "correct": false,
+          "feedback": "Hampir: yang pertama benar. Di depan *have helped* dipakai *would*."
+        },
+        {
+          "id": "c",
+          "label": "*had … would*",
+          "correct": true,
+          "feedback": "Tepat! *Had asked*, lalu *would have helped*."
+        },
+        {
+          "id": "d",
+          "label": "*would … would*",
+          "correct": false,
+          "feedback": "Hampir: yang kedua benar. Bagian *if* memakai *had*."
+        }
+      ]
+    },
+    {
+      "id": "bi-penyesalan-dan-dugaan-campuran",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Campuran: tadi malam saya tidak tidur, **maka sekarang** saya mengantuk. Lengkapi: *If I had slept last night, I ___ ___ sleepy now.* (dua kata; jangan lupa negatifnya)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Akibatnya tentang **sekarang**, jadi bukan *would have*.",
+        "Negatif dari *would* + *be*."
+      ],
+      "solution": "***wouldn't be***: *If I had slept last night, I wouldn't be sleepy now.* Sebabnya masa lalu, akibatnya sekarang.",
+      "answers": [
+        "wouldn't be",
+        "would not be",
+        "If I had slept last night, I wouldn't be sleepy now",
+        "If I had slept last night, I would not be sleepy now"
+      ],
+      "feedback": [
+        {
+          "match": "wouldn't have been",
+          "message": "Hampir: kata *now* menunjuk sekarang, jadi *wouldn't be*."
+        },
+        {
+          "match": "would not have been",
+          "message": "Hampir: kata *now* menunjuk sekarang, jadi *wouldn't be*."
+        },
+        {
+          "match": "would be",
+          "message": "Hampir: negatifnya masih kurang."
+        },
+        {
+          "match": "won't be",
+          "message": "Hampir: ini andaian, jadi *would*."
+        },
+        {
+          "match": "am not",
+          "message": "Hampir: ini andaian, jadi *would*."
+        },
+        {
+          "match": "wouldn't am",
+          "message": "Hampir: sesudah *wouldn't* dipakai *be*."
+        },
+        {
+          "match": "wouldn't is",
+          "message": "Hampir: sesudah *wouldn't* dipakai *be*."
+        },
+        {
+          "match": "wouldn't",
+          "message": "Hampir: sesudah *wouldn't* dipakai *be*."
+        }
+      ]
+    },
+    {
+      "id": "bi-penyesalan-dan-dugaan-tersesat",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tom belum datang juga. Terjemahkan: **Dia mungkin tersesat.** Dugaan tentang yang sudah terjadi; pakailah *might* dan *get lost*. (*He …*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*might* + *have* + bentuk ketiga.",
+        "*get, got, got* (atau *gotten*)."
+      ],
+      "solution": "***He might have got lost.*** *Gotten* juga benar dalam bahasa Inggris Amerika.",
+      "answers": [
+        "He might have got lost",
+        "He might have gotten lost",
+        "He might've got lost",
+        "He might've gotten lost",
+        "might have got lost",
+        "might have gotten lost"
+      ],
+      "feedback": [
+        {
+          "match": "He might got lost",
+          "message": "Hampir: *have* masih kurang."
+        },
+        {
+          "match": "He might gotten lost",
+          "message": "Hampir: *have* masih kurang."
+        },
+        {
+          "match": "He might be lost",
+          "message": "Hampir: itu dugaan tentang keadaan sekarang. Pakailah *get lost* dengan *have*."
+        },
+        {
+          "match": "He might get lost",
+          "message": "Hampir: itu tentang nanti. Untuk yang sudah terjadi: *might have …*"
+        },
+        {
+          "match": "He might has got lost",
+          "message": "Hampir: sesudah *might* selalu *have*."
+        },
+        {
+          "match": "He might had got lost",
+          "message": "Hampir: sesudah *might* selalu *have*."
+        },
+        {
+          "match": "He might has gotten lost",
+          "message": "Hampir: sesudah *might* selalu *have*."
+        },
+        {
+          "match": "He maybe got lost",
+          "message": "Hampir: artinya dekat, tetapi yang diminta *might*."
+        },
+        {
+          "match": "Maybe he got lost",
+          "message": "Hampir: artinya dekat, tetapi yang diminta *might*."
+        }
+      ]
+    },
+    {
+      "id": "bi-penyesalan-dan-dugaan-hadiah",
+      "type": "choice",
+      "prompt": "Aiko memberi Anda oleh-oleh. Anda menjawab: *Oh, you shouldn't have!* Apa maksudnya?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Apakah Anda sedang marah?",
+        "Ucapan ini biasanya diikuti *Thank you so much!*"
+      ],
+      "solution": "**Ucapan terima kasih yang hangat.** Kira-kira sama dengan “Aduh, jadi merepotkan!”",
+      "options": [
+        {
+          "id": "a",
+          "label": "Anda menegur Aiko karena bersalah",
+          "correct": false,
+          "feedback": "Belum tepat: secara harfiah memang “seharusnya jangan”, tetapi saat menerima hadiah ini ucapan yang hangat."
+        },
+        {
+          "id": "b",
+          "label": "Anda berterima kasih dengan hangat",
+          "correct": true,
+          "feedback": "Tepat! Seperti “Aduh, jadi merepotkan!”"
+        },
+        {
+          "id": "c",
+          "label": "Anda menolak hadiah itu",
+          "correct": false,
+          "feedback": "Belum tepat: hadiahnya tetap diterima."
+        }
+      ]
+    }
+  ]
+}

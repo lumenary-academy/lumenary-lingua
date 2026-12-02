@@ -1,0 +1,483 @@
+{
+  "lesson": "menulis-dengan-tepat",
+  "exercises": [
+    {
+      "id": "bi-menulis-dengan-tepat-its",
+      "type": "choice",
+      "prompt": "Pilih kata yang tepat: *The village is proud of ___ new bridge.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Apakah *it is* cocok di situ?",
+        "Artinya “-nya”, milik desa itu."
+      ],
+      "solution": "***its***. *It is new bridge* tidak cocok, jadi tidak ada apostrof. *Its* menyatakan milik.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*it's*",
+          "correct": false,
+          "feedback": "Hampir: itu kependekan dari *it is* atau *it has*."
+        },
+        {
+          "id": "b",
+          "label": "*its*",
+          "correct": true,
+          "feedback": "Tepat! Milik, tanpa apostrof, seperti *his*."
+        },
+        {
+          "id": "c",
+          "label": "*its'*",
+          "correct": false,
+          "feedback": "Belum tepat: bentuk ini tidak ada."
+        }
+      ]
+    },
+    {
+      "id": "bi-menulis-dengan-tepat-fewer",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi dengan “lebih sedikit”: *There were ___ mistakes in your second draft.* (satu kata)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Dapatkah *mistakes* dihitung?",
+        "Pasangannya *less* untuk yang tidak dapat dihitung."
+      ],
+      "solution": "***fewer***: *fewer mistakes*. Kesalahan dapat dihitung, jadi *fewer*, bukan *less*.",
+      "answers": [
+        "fewer"
+      ],
+      "feedback": [
+        {
+          "match": "less",
+          "message": "Hampir: *less* untuk yang tidak dapat dihitung, seperti *less time*. *Mistakes* dapat dihitung."
+        },
+        {
+          "match": "few",
+          "message": "Hampir: yang diminta bentuk perbandingan, “lebih sedikit”."
+        },
+        {
+          "match": "a few",
+          "message": "Hampir: yang diminta bentuk perbandingan, “lebih sedikit”."
+        },
+        {
+          "match": "little",
+          "message": "Hampir: yang diminta bentuk perbandingan, “lebih sedikit”."
+        }
+      ]
+    },
+    {
+      "id": "bi-menulis-dengan-tepat-splice",
+      "type": "choice",
+      "prompt": "Mana yang tanda bacanya **tepat**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ada dua kalimat lengkap. Apa yang boleh menyambungnya?",
+        "Koma saja tidak cukup."
+      ],
+      "solution": "***The shop was shut; we came back the next day.*** Titik koma boleh berdiri di antara dua kalimat lengkap yang berkaitan.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The shop was shut, we came back the next day.*",
+          "correct": false,
+          "feedback": "Hampir: ini *comma splice*; koma saja tidak cukup."
+        },
+        {
+          "id": "b",
+          "label": "*The shop, was shut; we came back the next day.*",
+          "correct": false,
+          "feedback": "Belum tepat: jangan memisahkan subjek dari verbanya."
+        },
+        {
+          "id": "c",
+          "label": "*The shop was shut; we came back the next day.*",
+          "correct": true,
+          "feedback": "Betul! Dua kalimat lengkap, satu titik koma."
+        },
+        {
+          "id": "d",
+          "label": "*The shop was shut we came back the next day.*",
+          "correct": false,
+          "feedback": "Belum tepat: tanpa tanda apa pun, kedua kalimat bertabrakan."
+        }
+      ]
+    },
+    {
+      "id": "bi-menulis-dengan-tepat-compared",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Ganti nomina dengan verba: *They made a comparison of the two maps.* → *They ___ the two maps.* (satu kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Tindakannya tersembunyi dalam *comparison*.",
+        "Verba *compare* dalam bentuk lampau."
+      ],
+      "solution": "***compared***: *They compared the two maps.* Satu verba menggantikan empat kata.",
+      "answers": [
+        "compared"
+      ],
+      "feedback": [
+        {
+          "match": "compare",
+          "message": "Hampir: *made* adalah bentuk lampau."
+        },
+        {
+          "match": "compares",
+          "message": "Hampir: *made* adalah bentuk lampau."
+        },
+        {
+          "match": "comparison",
+          "message": "Hampir: pakailah satu verba dalam bentuk lampau."
+        },
+        {
+          "match": "did compare",
+          "message": "Hampir: pakailah satu verba dalam bentuk lampau."
+        },
+        {
+          "match": "compaired",
+          "message": "Hampir: ejaannya *compared*."
+        },
+        {
+          "match": "comparred",
+          "message": "Hampir: ejaannya *compared*."
+        }
+      ]
+    },
+    {
+      "id": "bi-menulis-dengan-tepat-has",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*has* atau *have*? *The cost of the new windows ___ doubled.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Coret keterangan *of the new windows*.",
+        "Apa kepala subjeknya?"
+      ],
+      "solution": "***has***: kepala subjeknya *cost*, tunggal. *Windows* hanya berdiri lebih dekat.",
+      "answers": [
+        "has"
+      ],
+      "feedback": [
+        {
+          "match": "have",
+          "message": "Hampir: *windows* memang jamak, tetapi kepala subjeknya *cost*."
+        },
+        {
+          "match": "had",
+          "message": "Belum tepat: pilih antara *has* dan *have*."
+        },
+        {
+          "match": "is",
+          "message": "Belum tepat: pilih antara *has* dan *have*."
+        },
+        {
+          "match": "are",
+          "message": "Belum tepat: pilih antara *has* dan *have*."
+        }
+      ]
+    },
+    {
+      "id": "bi-menulis-dengan-tepat-menggantung",
+      "type": "choice",
+      "prompt": "Mana yang **tidak** memiliki keterangan menggantung?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Siapa pelaku *-ing*? Samakah dengan subjek sesudah koma?",
+        "Yang membuka jendela haruslah orang."
+      ],
+      "solution": "***Opening the window, Aiko heard the birds.*** Aiko yang membuka jendela dan Aiko yang mendengar.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Opening the window, Aiko heard the birds.*",
+          "correct": true,
+          "feedback": "Bagus! Pelakunya sama: Aiko."
+        },
+        {
+          "id": "b",
+          "label": "*Opening the window, the birds began to sing.*",
+          "correct": false,
+          "feedback": "Belum tepat: burung tidak membuka jendela."
+        },
+        {
+          "id": "c",
+          "label": "*Opening the window, the room filled with birdsong.*",
+          "correct": false,
+          "feedback": "Belum tepat: ruangan tidak membuka jendela."
+        },
+        {
+          "id": "d",
+          "label": "*Opening the window, birdsong was heard by Aiko.*",
+          "correct": false,
+          "feedback": "Hampir: Aiko memang disebut, tetapi subjeknya *birdsong*."
+        }
+      ]
+    },
+    {
+      "id": "bi-menulis-dengan-tepat-affected",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi dengan “memengaruhi” dalam bentuk lampau: *The heat ___ everyone's concentration.* (satu kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Affect* atau *effect*: mana verbanya?",
+        "Tambahkan *-ed*."
+      ],
+      "solution": "***affected***: *affect* adalah verba “memengaruhi”; *effect* biasanya nomina “pengaruh”.",
+      "answers": [
+        "affected"
+      ],
+      "feedback": [
+        {
+          "match": "effected",
+          "message": "Hampir: *effect* biasanya nomina. Verba *to effect* ada, tetapi artinya “mewujudkan”."
+        },
+        {
+          "match": "effect",
+          "message": "Hampir: *effect* biasanya nomina. Verba *to effect* ada, tetapi artinya “mewujudkan”."
+        },
+        {
+          "match": "affect",
+          "message": "Hampir: yang diminta bentuk lampau."
+        },
+        {
+          "match": "affects",
+          "message": "Hampir: yang diminta bentuk lampau."
+        },
+        {
+          "match": "influenced",
+          "message": "Hampir: artinya cocok, tetapi di sini dilatih pasangan *affect* dan *effect*."
+        },
+        {
+          "match": "impacted",
+          "message": "Hampir: artinya cocok, tetapi di sini dilatih pasangan *affect* dan *effect*."
+        }
+      ]
+    },
+    {
+      "id": "bi-menulis-dengan-tepat-sejajar",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Jaga kesejajaran: *Amina is good at drawing, telling stories, and ___ (solve) problems.* (satu kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Dua unsur pertama memakai bentuk apa?",
+        "Bentuk *-ing*."
+      ],
+      "solution": "***solving***: *drawing, telling, solving* sejajar, dan sesudah *at* memang diperlukan bentuk *-ing*.",
+      "answers": [
+        "solving"
+      ],
+      "feedback": [
+        {
+          "match": "solve",
+          "message": "Hampir: samakan bentuknya dengan *drawing* dan *telling*."
+        },
+        {
+          "match": "to solve",
+          "message": "Hampir: samakan bentuknya dengan *drawing* dan *telling*."
+        },
+        {
+          "match": "solves",
+          "message": "Hampir: samakan bentuknya dengan *drawing* dan *telling*."
+        },
+        {
+          "match": "solveing",
+          "message": "Hampir: huruf *e* hilang sebelum *-ing*."
+        }
+      ]
+    },
+    {
+      "id": "bi-menulis-dengan-tepat-apostrof",
+      "type": "choice",
+      "prompt": "“Ruang **para guru**” (gurunya banyak). Mana yang tepat?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Tulis dahulu jamaknya, lalu tambahkan tanda milik.",
+        "Jamak yang berakhir *-s* hanya mendapat apostrof."
+      ],
+      "solution": "***the teachers' room***. Jamaknya *teachers*, lalu apostrof di belakangnya.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*the teacher's room*",
+          "correct": false,
+          "feedback": "Hampir: itu ruang satu guru."
+        },
+        {
+          "id": "b",
+          "label": "*the teachers room's*",
+          "correct": false,
+          "feedback": "Belum tepat: apostrofnya menempel pada pemiliknya."
+        },
+        {
+          "id": "c",
+          "label": "*the teachers's room*",
+          "correct": false,
+          "feedback": "Hampir: jamak yang berakhir *-s* tidak mendapat *-s* lagi."
+        },
+        {
+          "id": "d",
+          "label": "*the teachers' room*",
+          "correct": true,
+          "feedback": "Benar sekali! Banyak guru, satu ruang."
+        }
+      ]
+    },
+    {
+      "id": "bi-menulis-dengan-tepat-to-celebrate",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Ringkaskan “dalam rangka”: *In the framework of celebrating the school's birthday, we planted trees.* → *___ ___ the school's birthday, we planted trees.* (dua kata)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Tujuan cukup dinyatakan dengan satu kata kecil dan verba.",
+        "*to* + bentuk dasar."
+      ],
+      "solution": "***To celebrate***: *To celebrate the school's birthday, we planted trees.* “Dalam rangka” hampir selalu cukup dengan *to* atau *for*.",
+      "answers": [
+        "to celebrate"
+      ],
+      "feedback": [
+        {
+          "match": "for celebrating",
+          "message": "Hampir: untuk tujuan seseorang, pakailah *to* + bentuk dasar."
+        },
+        {
+          "match": "for celebrate",
+          "message": "Hampir: untuk tujuan seseorang, pakailah *to* + bentuk dasar."
+        },
+        {
+          "match": "to celebrating",
+          "message": "Hampir: untuk tujuan seseorang, pakailah *to* + bentuk dasar."
+        },
+        {
+          "match": "in celebrating",
+          "message": "Hampir: itu menyatakan cara, bukan tujuan."
+        },
+        {
+          "match": "by celebrating",
+          "message": "Hampir: itu menyatakan cara, bukan tujuan."
+        }
+      ]
+    },
+    {
+      "id": "bi-menulis-dengan-tepat-which",
+      "type": "choice",
+      "prompt": "Anda hanya punya **satu** sepeda. Sebagai keterangan tambahan, Anda menyebut bahwa sepeda itu milik kakek dahulu. Mana yang tepat?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Keterangan tambahan diapit koma.",
+        "*That* tidak dipakai di antara koma seperti ini."
+      ],
+      "solution": "***My bicycle, which belonged to my grandfather, still runs well.*** Keterangannya tambahan, jadi *which* dan dua koma.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*My bicycle that belonged to my grandfather still runs well.*",
+          "correct": false,
+          "feedback": "Hampir: tanpa koma, terkesan Anda punya beberapa sepeda."
+        },
+        {
+          "id": "b",
+          "label": "*My bicycle, which belonged to my grandfather, still runs well.*",
+          "correct": true,
+          "feedback": "Tepat! Tambahan, *which*, dan dua koma."
+        },
+        {
+          "id": "c",
+          "label": "*My bicycle, that belonged to my grandfather, still runs well.*",
+          "correct": false,
+          "feedback": "Hampir: komanya benar, tetapi klausa tambahan memakai *which*."
+        },
+        {
+          "id": "d",
+          "label": "*My bicycle, which belonged to my grandfather still runs well.*",
+          "correct": false,
+          "feedback": "Hampir: koma kedua hilang."
+        }
+      ]
+    },
+    {
+      "id": "bi-menulis-dengan-tepat-titik-dua",
+      "type": "choice",
+      "prompt": "Tanda baca mana yang tepat? *Priya had only one wish ___ a whole day without meetings.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Yang di depan adalah kalimat lengkap. Apa yang di belakang?",
+        "Bagian belakang menjelaskan *one wish*."
+      ],
+      "solution": "**Titik dua.** Kalimat lengkap di depan, penjelasan di belakang. Titik koma di sini memerlukan kalimat lengkap di kedua sisinya.",
+      "options": [
+        {
+          "id": "a",
+          "label": "titik koma",
+          "correct": false,
+          "feedback": "Hampir: sesudah titik koma seharusnya ada kalimat lengkap."
+        },
+        {
+          "id": "b",
+          "label": "tanpa tanda baca",
+          "correct": false,
+          "feedback": "Belum tepat: penjelasan itu perlu diperkenalkan."
+        },
+        {
+          "id": "c",
+          "label": "titik dua",
+          "correct": true,
+          "feedback": "Tepat! Penjelasan sesudah kalimat lengkap."
+        }
+      ]
+    },
+    {
+      "id": "bi-menulis-dengan-tepat-number-of",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*is* atau *are*? *A number of parents ___ helping in the garden today.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Apakah *a number of* sama dengan *the number of*?",
+        "*A number of* berarti “beberapa”."
+      ],
+      "solution": "***are***: *a number of parents* = “beberapa orang tua”, jamak. *The number of parents* (jumlahnya) barulah tunggal.",
+      "answers": [
+        "are"
+      ],
+      "feedback": [
+        {
+          "match": "is",
+          "message": "Hampir: *the number of* tunggal, tetapi *a number of* jamak."
+        },
+        {
+          "match": "was",
+          "message": "Belum tepat: pilih antara *is* dan *are*; perhatikan *today* dan *helping*."
+        },
+        {
+          "match": "were",
+          "message": "Belum tepat: pilih antara *is* dan *are*; perhatikan *today* dan *helping*."
+        },
+        {
+          "match": "have",
+          "message": "Belum tepat: pilih antara *is* dan *are*; perhatikan *today* dan *helping*."
+        },
+        {
+          "match": "has",
+          "message": "Belum tepat: pilih antara *is* dan *are*; perhatikan *today* dan *helping*."
+        }
+      ]
+    }
+  ]
+}

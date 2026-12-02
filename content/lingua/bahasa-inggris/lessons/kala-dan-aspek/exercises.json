@@ -1,0 +1,541 @@
+{
+  "lesson": "kala-dan-aspek",
+  "exercises": [
+    {
+      "id": "bi-kala-dan-aspek-di-manado",
+      "type": "choice",
+      "prompt": "“Saya **sudah** tinggal di Manado **selama** dua tahun” (dan masih di sana). Pilih yang tepat.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Dulu dan sekarang terhubung.",
+        "Cari bentuk *perfect*."
+      ],
+      "solution": "***I've been living in Manado for two years.*** Keadaan dari dulu sampai sekarang meminta *perfect*. *I've lived* juga benar.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I already live in Manado two years.*",
+          "correct": false,
+          "feedback": "Hampir: perlu *perfect* dan *for*."
+        },
+        {
+          "id": "b",
+          "label": "*I've been living in Manado for two years.*",
+          "correct": true,
+          "feedback": "Tepat! Dari dulu sampai sekarang."
+        },
+        {
+          "id": "c",
+          "label": "*I'm living in Manado since two years.*",
+          "correct": false,
+          "feedback": "Belum tepat: *since* dengan titik awal, dan kalanya *perfect*."
+        },
+        {
+          "id": "d",
+          "label": "*I lived in Manado for two years.*",
+          "correct": false,
+          "feedback": "Hampir: itu berarti Anda sudah tidak tinggal di sana."
+        }
+      ]
+    },
+    {
+      "id": "bi-kala-dan-aspek-baru-saja",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi: “Dewi **baru saja** pulang.” *Dewi has ___ gone home.* (satu kata)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Bukan *new*.",
+        "Kata ini juga dapat berarti “hanya” atau “adil”."
+      ],
+      "solution": "***just***: *Dewi has just gone home.* *Just* berdiri di antara *has* dan bentuk ketiga.",
+      "answers": [
+        "just"
+      ],
+      "feedback": [
+        {
+          "match": "new",
+          "message": "Belum tepat: *new* untuk benda yang baru."
+        },
+        {
+          "match": "newly",
+          "message": "Belum tepat: *new* untuk benda yang baru."
+        },
+        {
+          "match": "already",
+          "message": "Hampir: *already* berarti “sudah”."
+        },
+        {
+          "match": "recently",
+          "message": "Hampir: *recently* berarti “belum lama ini”, lebih jauh daripada “baru saja”."
+        },
+        {
+          "match": "only",
+          "message": "Hampir: *only* untuk “baru dua”, “baru sedikit”."
+        }
+      ]
+    },
+    {
+      "id": "bi-kala-dan-aspek-jam-sepuluh",
+      "type": "choice",
+      "prompt": "“Besok pukul sepuluh saya **sedang** mengikuti ujian.” Pilih yang tepat.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Sedang” pada masa depan.",
+        "*will be* + *-ing*."
+      ],
+      "solution": "***I'll be taking the exam at ten tomorrow.*** *Will be* + *-ing* menempatkan kita di tengah kejadian yang akan datang.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I'll have taken the exam at ten tomorrow.*",
+          "correct": false,
+          "feedback": "Hampir: itu berarti ujiannya sudah selesai."
+        },
+        {
+          "id": "b",
+          "label": "*I was taking the exam at ten tomorrow.*",
+          "correct": false,
+          "feedback": "Belum tepat: *was* untuk masa lampau."
+        },
+        {
+          "id": "c",
+          "label": "*I will taking the exam at ten tomorrow.*",
+          "correct": false,
+          "feedback": "Hampir: kata *be* masih kurang."
+        },
+        {
+          "id": "d",
+          "label": "*I'll be taking the exam at ten tomorrow.*",
+          "correct": true,
+          "feedback": "Betul! “Sedang” di masa depan."
+        }
+      ]
+    },
+    {
+      "id": "bi-kala-dan-aspek-jumat-selesai",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“Hari Jumat, laporannya **sudah** saya selesaikan.” *By Friday I ___ the report.* (tiga kata; *finish*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Sudah” yang dilihat dari masa depan.",
+        "*will have* + bentuk ketiga."
+      ],
+      "solution": "***will have finished***: *By Friday I will have finished the report.*",
+      "answers": [
+        "will have finished",
+        "shall have finished"
+      ],
+      "feedback": [
+        {
+          "match": "have finished",
+          "message": "Hampir: titiknya di masa depan, jadi tambahkan *will*."
+        },
+        {
+          "match": "had finished",
+          "message": "Hampir: titiknya di masa depan, jadi tambahkan *will*."
+        },
+        {
+          "match": "already finish",
+          "message": "Hampir: titiknya di masa depan, jadi tambahkan *will*."
+        },
+        {
+          "match": "will finished",
+          "message": "Hampir: susunannya *will have* + bentuk ketiga."
+        },
+        {
+          "match": "will has finished",
+          "message": "Hampir: susunannya *will have* + bentuk ketiga."
+        },
+        {
+          "match": "will be finishing",
+          "message": "Hampir: itu berarti “sedang menyelesaikan”."
+        },
+        {
+          "match": "will have finish",
+          "message": "Hampir: sesudah *have*, pakailah *finished*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kala-dan-aspek-bersikap-kasar",
+      "type": "choice",
+      "prompt": "Yohanes biasanya ramah, tetapi hari ini **bertingkah** kasar. Pilih yang tepat.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Sifat tetap, atau tingkah laku sementara?",
+        "*Be* pun bisa memakai *-ing*."
+      ],
+      "solution": "***He's being rude today.*** *Is being* menunjukkan tingkah laku saat ini, bukan sifat.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*He's rude person today.*",
+          "correct": false,
+          "feedback": "Belum tepat: kurang *a*, dan *person* menunjuk sifat tetap."
+        },
+        {
+          "id": "b",
+          "label": "*He's being rude today.*",
+          "correct": true,
+          "feedback": "Bagus! Tingkah laku sementara."
+        },
+        {
+          "id": "c",
+          "label": "*He's rudely today.*",
+          "correct": false,
+          "feedback": "Belum tepat: sesudah *be*, pakailah adjektiva."
+        },
+        {
+          "id": "d",
+          "label": "*He has been rude person.*",
+          "correct": false,
+          "feedback": "Belum tepat: kurang *a*, dan artinya bergeser."
+        }
+      ]
+    },
+    {
+      "id": "bi-kala-dan-aspek-tadinya-mau",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“**Tadinya** saya **mau** menelepon, tetapi ketiduran.” *I ___ call you, but I fell asleep.* (tiga kata, dengan *going*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Rencana yang tidak jadi.",
+        "Bentuk lampau dari *am going to*."
+      ],
+      "solution": "***was going to***: *I was going to call you, but I fell asleep.*",
+      "answers": [
+        "was going to"
+      ],
+      "feedback": [
+        {
+          "match": "am going to",
+          "message": "Hampir: rencananya di masa lampau, jadi *was*."
+        },
+        {
+          "match": "I'm going to",
+          "message": "Hampir: rencananya di masa lampau, jadi *was*."
+        },
+        {
+          "match": "was go to",
+          "message": "Hampir: untuk *I*, bentuknya *was going to*."
+        },
+        {
+          "match": "were going to",
+          "message": "Hampir: untuk *I*, bentuknya *was going to*."
+        },
+        {
+          "match": "have going to",
+          "message": "Belum tepat: pakailah *was going to*."
+        },
+        {
+          "match": "had going to",
+          "message": "Belum tepat: pakailah *was going to*."
+        },
+        {
+          "match": "will going to",
+          "message": "Belum tepat: pakailah *was going to*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kala-dan-aspek-dua-belas-email",
+      "type": "choice",
+      "prompt": "Baru pukul sepuluh. Lengkapi: *I ___ twelve emails already this morning.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ada jumlah: dua belas.",
+        "Hasil atau proses?"
+      ],
+      "solution": "***have written***. Jumlah menyorot hasil, jadi *perfect* biasa. Proses: *I've been writing emails all morning*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*have written*",
+          "correct": true,
+          "feedback": "Tepat! Dua belas email adalah hasilnya."
+        },
+        {
+          "id": "b",
+          "label": "*have been writing*",
+          "correct": false,
+          "feedback": "Hampir: bentuk ini menyorot proses; dengan jumlah, pakailah *have written*."
+        },
+        {
+          "id": "c",
+          "label": "*am writing*",
+          "correct": false,
+          "feedback": "Belum tepat: *already* dan jumlah menunjukkan hasil."
+        },
+        {
+          "id": "d",
+          "label": "*have wrote*",
+          "correct": false,
+          "feedback": "Hampir: bentuk ketiganya *written*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kala-dan-aspek-habis-menangis",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“Matamu merah. Kamu **habis menangis**?” *Your eyes are red. Have you ___?* (dua kata; *cry*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Jejaknya masih terlihat.",
+        "*been* + *-ing*."
+      ],
+      "solution": "***been crying***: *Have you been crying?* Jejak yang masih terlihat suka *perfect continuous*.",
+      "answers": [
+        "been crying"
+      ],
+      "feedback": [
+        {
+          "match": "been cry",
+          "message": "Hampir: susunannya *been* + *crying*."
+        },
+        {
+          "match": "being crying",
+          "message": "Hampir: susunannya *been* + *crying*."
+        },
+        {
+          "match": "been cried",
+          "message": "Hampir: susunannya *been* + *crying*."
+        },
+        {
+          "match": "just cried",
+          "message": "Hampir: yang disorot kegiatannya, jadi *been crying*."
+        },
+        {
+          "match": "already cried",
+          "message": "Hampir: yang disorot kegiatannya, jadi *been crying*."
+        },
+        {
+          "match": "finished crying",
+          "message": "Hampir: “habis” di sini bukan “selesai”."
+        }
+      ]
+    },
+    {
+      "id": "bi-kala-dan-aspek-kalau-sudah-makan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“Kalau **sudah** makan, saya telepon.” *I'll call you when I ___ eaten.* (satu kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Sesudah *when* tidak ada *will*.",
+        "Kata bantu untuk “sudah”."
+      ],
+      "solution": "***have***: *I'll call you when I have eaten.* Tanpa *will* sesudah *when*.",
+      "answers": [
+        "have",
+        "'ve"
+      ],
+      "feedback": [
+        {
+          "match": "will",
+          "message": "Hampir: sesudah *when* untuk masa depan, *will* tidak dipakai."
+        },
+        {
+          "match": "will have",
+          "message": "Hampir: sesudah *when* untuk masa depan, *will* tidak dipakai."
+        },
+        {
+          "match": "'ll have",
+          "message": "Hampir: sesudah *when* untuk masa depan, *will* tidak dipakai."
+        },
+        {
+          "match": "had",
+          "message": "Hampir: untuk *I* dan masa depan seperti ini, pakailah *have*."
+        },
+        {
+          "match": "has",
+          "message": "Hampir: untuk *I* dan masa depan seperti ini, pakailah *have*."
+        },
+        {
+          "match": "am",
+          "message": "Hampir: untuk *I* dan masa depan seperti ini, pakailah *have*."
+        },
+        {
+          "match": "already",
+          "message": "Hampir: yang kurang satu verba bantu."
+        },
+        {
+          "match": "already have",
+          "message": "Hampir: yang kurang satu verba bantu."
+        }
+      ]
+    },
+    {
+      "id": "bi-kala-dan-aspek-mengajar-dua-puluh",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“Desember nanti, Bu Maria **sudah mengajar** di sini **selama** dua puluh tahun.” *By December Maria ___ here for twenty years.* (empat kata; *teach*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Titik di masa depan, proses yang panjang.",
+        "*will have been* + …"
+      ],
+      "solution": "***will have been teaching***: *By December Maria will have been teaching here for twenty years.*",
+      "answers": [
+        "will have been teaching"
+      ],
+      "feedback": [
+        {
+          "match": "will have taught",
+          "message": "Hampir: diminta empat kata yang menyorot proses (*-ing*)."
+        },
+        {
+          "match": "will have teached",
+          "message": "Hampir: diminta empat kata yang menyorot proses (*-ing*)."
+        },
+        {
+          "match": "has been teaching",
+          "message": "Hampir: titiknya di masa depan, jadi tambahkan *will*."
+        },
+        {
+          "match": "had been teaching",
+          "message": "Hampir: titiknya di masa depan, jadi tambahkan *will*."
+        },
+        {
+          "match": "have been teaching",
+          "message": "Hampir: titiknya di masa depan, jadi tambahkan *will*."
+        },
+        {
+          "match": "will be teaching",
+          "message": "Hampir: “sudah selama” memerlukan *will have been*."
+        },
+        {
+          "match": "will been teaching",
+          "message": "Hampir: “sudah selama” memerlukan *will have been*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kala-dan-aspek-tidak-sempat",
+      "type": "choice",
+      "prompt": "“Saya tidak **sempat** sarapan.” Terjemahan mana yang paling tepat?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“Sempat” berarti punya waktu.",
+        "Bukan soal boleh atau mampu."
+      ],
+      "solution": "***I didn't have time for breakfast.*** “Tidak sempat” = tidak punya waktu. *I didn't manage to have breakfast* juga dipakai.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I haven't ever had breakfast.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu “belum pernah sarapan”."
+        },
+        {
+          "id": "b",
+          "label": "*I wasn't allowed to have breakfast.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu “tidak boleh”."
+        },
+        {
+          "id": "c",
+          "label": "*I didn't have time for breakfast.*",
+          "correct": true,
+          "feedback": "Benar sekali! Waktunya tidak ada."
+        },
+        {
+          "id": "d",
+          "label": "*I didn't want breakfast.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu “tidak mau”."
+        }
+      ]
+    },
+    {
+      "id": "bi-kala-dan-aspek-was-wondering",
+      "type": "choice",
+      "prompt": "Priya menulis: *I was wondering if you could check my draft.* Mengapa ia memakai **bentuk lampau**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Apakah ia bertanya tentang masa lampau?",
+        "Pikirkan jarak dan kesantunan."
+      ],
+      "solution": "**Supaya permintaannya lebih halus.** Bentuk lampau di sini memberi jarak, bukan waktu.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Karena ia sudah tidak memerlukan bantuan.",
+          "correct": false,
+          "feedback": "Belum tepat: ia memerlukannya sekarang."
+        },
+        {
+          "id": "b",
+          "label": "Karena drafnya ditulis kemarin.",
+          "correct": false,
+          "feedback": "Belum tepat: waktu menulis draf tidak disebut."
+        },
+        {
+          "id": "c",
+          "label": "Karena *wonder* selalu memakai bentuk lampau.",
+          "correct": false,
+          "feedback": "Belum tepat: *I wonder if…* juga ada."
+        },
+        {
+          "id": "d",
+          "label": "Supaya permintaannya terdengar lebih halus.",
+          "correct": true,
+          "feedback": "Tepat! Jarak waktu menjadi jarak sopan."
+        }
+      ]
+    },
+    {
+      "id": "bi-kala-dan-aspek-cerita-kini",
+      "type": "choice",
+      "prompt": "Lanjutkan cerita lisan ini tanpa melompat kala: *So I'm waiting for the lift, the doors open, and there ___*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Semua verba sebelumnya dalam kala kini.",
+        "Pilih verba kala kini."
+      ],
+      "solution": "***is my old teacher, holding a cake!*** Ceritanya memakai kala kini dari awal, jadi lanjutannya juga.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*is my old teacher, holding a cake!*",
+          "correct": true,
+          "feedback": "Ya! Kala kini dari awal sampai akhir."
+        },
+        {
+          "id": "b",
+          "label": "*was my old teacher, holding a cake!*",
+          "correct": false,
+          "feedback": "Hampir: ceritanya melompat ke masa lampau."
+        },
+        {
+          "id": "c",
+          "label": "*will be my old teacher, holding a cake!*",
+          "correct": false,
+          "feedback": "Belum tepat: ini melompat ke masa depan."
+        },
+        {
+          "id": "d",
+          "label": "*had been my old teacher, holding a cake!*",
+          "correct": false,
+          "feedback": "Belum tepat: ini melompat lebih jauh ke belakang."
+        }
+      ]
+    }
+  ]
+}
