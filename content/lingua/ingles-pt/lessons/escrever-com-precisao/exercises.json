@@ -1,0 +1,471 @@
+{
+  "lesson": "escrever-com-precisao",
+  "exercises": [
+    {
+      "id": "ip-escrever-com-precisao-its",
+      "type": "choice",
+      "prompt": "Complete: *The school painted ___ front door blue.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Experimente dizer *it is* no lugar. A frase aguenta?",
+        "É posse: a porta da escola."
+      ],
+      "solution": "***its***: é a posse de uma coisa, sem apóstrofo, como *his* e *her*. *It's* é só *it is* ou *it has*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*it's*",
+          "correct": false,
+          "feedback": "Quase: *it's* é *it is*. *The school painted it is front door* não faz sentido."
+        },
+        {
+          "id": "b",
+          "label": "*its'*",
+          "correct": false,
+          "feedback": "Ainda não: esta forma não existe em inglês."
+        },
+        {
+          "id": "c",
+          "label": "*its*",
+          "correct": true,
+          "feedback": "Isso mesmo! Posse, sem apóstrofo."
+        },
+        {
+          "id": "d",
+          "label": "*it*",
+          "correct": false,
+          "feedback": "Quase: falta a posse. *It* é “ele, ela, isso”; *its* é “seu, sua”."
+        }
+      ]
+    },
+    {
+      "id": "ip-escrever-com-precisao-every-day",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Troque a fórmula comprida por duas palavras, com *every*: *She writes on a daily basis.* → *She writes ___.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Daily* vem de *day*.",
+        "São duas palavras separadas; juntas, formam um adjetivo."
+      ],
+      "solution": "***every day***, em duas palavras. *Everyday*, numa só palavra, é o adjetivo “de todos os dias”: *everyday clothes*.",
+      "answers": [
+        "every day",
+        "She writes every day"
+      ],
+      "feedback": [
+        {
+          "match": "everyday",
+          "message": "Quase: numa só palavra é adjetivo (*everyday life*). Aqui, separado: *every day*."
+        },
+        {
+          "match": "every days",
+          "message": "Quase: depois de *every*, o singular: *every day*."
+        },
+        {
+          "match": "all days",
+          "message": "Quase: é o decalque de “todos os dias”. Em inglês, *every day*."
+        },
+        {
+          "match": "daily",
+          "message": "Quase: *daily* também é bom e conciso, mas o pedido é com *every*: *every day*."
+        }
+      ]
+    },
+    {
+      "id": "ip-escrever-com-precisao-splice",
+      "type": "choice",
+      "prompt": "Qual destas frases está bem pontuada em inglês?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Uma vírgula sozinha não prende duas frases completas.",
+        "*However* é advérbio: não liga frases."
+      ],
+      "solution": "***The bus was full; however, we found two seats.*** Antes de *however*, ponto ou ponto e vírgula; depois dele, vírgula. Também serve *The bus was full, but we found two seats*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The bus was full; however, we found two seats.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Ponto e vírgula antes, vírgula depois."
+        },
+        {
+          "id": "b",
+          "label": "*The bus was full, however we found two seats.*",
+          "correct": false,
+          "feedback": "Quase: é um *comma splice*. *However* não é conjunção como *but*."
+        },
+        {
+          "id": "c",
+          "label": "*The bus was full, we found two seats.*",
+          "correct": false,
+          "feedback": "Ainda não: são duas frases completas presas só por uma vírgula."
+        },
+        {
+          "id": "d",
+          "label": "*The bus, was full but we found two seats.*",
+          "correct": false,
+          "feedback": "Ainda não: nunca se separa o sujeito (*The bus*) do verbo (*was*) com uma vírgula."
+        }
+      ]
+    },
+    {
+      "id": "ip-escrever-com-precisao-so",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Conserte com a conjunção *so*, sem mudar mais nada: *The shop was closed, we went home.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Guarde a vírgula e acrescente a conjunção logo depois.",
+        "*So* aqui é “por isso, então”."
+      ],
+      "solution": "***The shop was closed, so we went home.*** A vírgula fica, e *so* liga as duas frases. Com frases curtas, muitos escrevem também sem a vírgula.",
+      "answers": [
+        "The shop was closed, so we went home",
+        "The shop was closed so we went home"
+      ],
+      "feedback": [
+        {
+          "match": "The shop was closed, we so went home",
+          "message": "Quase: *so* vem no começo da segunda frase: *so we went home*."
+        },
+        {
+          "match": "The shop was closed, because of this we went home",
+          "message": "Quase: *because of this* não é conjunção; continua a ser um *comma splice*. Use *so*."
+        },
+        {
+          "match": "So the shop was closed, we went home",
+          "message": "Quase: *so* fica entre as duas frases, antes do resultado."
+        },
+        {
+          "match": "The shop was closed; we went home",
+          "message": "Quase: também conserta a frase, mas o pedido é com *so*."
+        }
+      ]
+    },
+    {
+      "id": "ip-escrever-com-precisao-dangling",
+      "type": "choice",
+      "prompt": "Qual destas frases tem um **modificador solto**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Veja quem faz a ação do começo.",
+        "Essa pessoa é o sujeito logo depois da vírgula?"
+      ],
+      "solution": "***Walking along the beach, a shell caught my eye.*** Quem caminhava? Pela frase, a concha. Correção: *Walking along the beach, I noticed a shell.*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Walking along the beach, I noticed a shell.*",
+          "correct": false,
+          "feedback": "Ainda não: aqui quem caminha é *I*, e está logo depois da vírgula. Tudo certo."
+        },
+        {
+          "id": "b",
+          "label": "*Before leaving, Rosa closed the windows.*",
+          "correct": false,
+          "feedback": "Ainda não: quem sai é Rosa, o sujeito. Tudo certo."
+        },
+        {
+          "id": "c",
+          "label": "*Tired but happy, the children fell asleep.*",
+          "correct": false,
+          "feedback": "Ainda não: cansadas e felizes estavam as crianças. Tudo certo."
+        },
+        {
+          "id": "d",
+          "label": "*Walking along the beach, a shell caught my eye.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Pela frase, quem passeava era a concha."
+        }
+      ]
+    },
+    {
+      "id": "ip-escrever-com-precisao-loose",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete com *lose* ou *loose*: *This button is ___; I must sew it back on.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Aqui se precisa do adjetivo “solto”.",
+        "Uma das duas palavras “perdeu” um *o*."
+      ],
+      "solution": "***loose***: adjetivo, “solto, folgado”, com /s/ no fim. *Lose*, com /z/, é o verbo “perder”.",
+      "answers": [
+        "loose"
+      ],
+      "feedback": [
+        {
+          "match": "lose",
+          "message": "Quase: *lose* é o verbo “perder”. O adjetivo “solto” tem dois *o*: *loose*."
+        },
+        {
+          "match": "lost",
+          "message": "Quase: *lost* é “perdido”. O botão ainda está lá, mas solto: *loose*."
+        },
+        {
+          "match": "losed",
+          "message": "Ainda não: escolha entre *lose* e *loose*. O adjetivo é *loose*."
+        }
+      ]
+    },
+    {
+      "id": "ip-escrever-com-precisao-only",
+      "type": "choice",
+      "prompt": "Você quer escrever, sem ambiguidade: **O museu só abre ao sábado.** Qual frase escolhe?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ponha *only* encostado ao que ele limita.",
+        "O que é limitado: o museu ou o dia?"
+      ],
+      "solution": "***The museum opens only on Saturdays.*** *Only* limita o dia e fica junto dele. *Only the museum…* diria que nenhum outro lugar abre.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Only the museum opens on Saturdays.*",
+          "correct": false,
+          "feedback": "Quase: assim só o museu abre, e mais nada na cidade."
+        },
+        {
+          "id": "b",
+          "label": "*The only museum opens on Saturdays.*",
+          "correct": false,
+          "feedback": "Quase: isto é “o único museu abre ao sábado”."
+        },
+        {
+          "id": "c",
+          "label": "*The museum opens only on Saturdays.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Only* encostado ao dia."
+        },
+        {
+          "id": "d",
+          "label": "*The museum opens on Saturdays the only.*",
+          "correct": false,
+          "feedback": "Ainda não: *only* não vai para o fim com *the*. Diga *only on Saturdays*."
+        }
+      ]
+    },
+    {
+      "id": "ip-escrever-com-precisao-than",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete com *then* ou *than*: *This bridge is longer ___ the old one.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A frase compara duas pontes.",
+        "*Then* é de tempo, como *when*."
+      ],
+      "solution": "***than***: compara, “do que”. *Then* é “então, depois”. Na fala, *than* encolhe para /ðən/, e por isso se trocam ao escrever.",
+      "answers": [
+        "than"
+      ],
+      "feedback": [
+        {
+          "match": "then",
+          "message": "Quase: *then* é “então, depois”. Para comparar: *than*."
+        },
+        {
+          "match": "that",
+          "message": "Quase: “do que” numa comparação é *than*."
+        },
+        {
+          "match": "of",
+          "message": "Ainda não: depois de um comparativo, *than*."
+        }
+      ]
+    },
+    {
+      "id": "ip-escrever-com-precisao-speech",
+      "type": "choice",
+      "prompt": "Como se pontua em inglês **— Estou pronta — disse Marta.**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O inglês usa aspas no diálogo, não travessão.",
+        "Antes de *Marta said*, a frase de Marta acaba com vírgula, dentro das aspas."
+      ],
+      "solution": "**“I'm ready,” said Marta.** As aspas abrem e fecham a fala, e a vírgula fica dentro delas, tanto na Grã-Bretanha como nos Estados Unidos. *Marta said* também serve.",
+      "options": [
+        {
+          "id": "a",
+          "label": "— I'm ready — said Marta.",
+          "correct": false,
+          "feedback": "Quase: é a pontuação portuguesa. Em inglês, o diálogo vai entre aspas."
+        },
+        {
+          "id": "b",
+          "label": "“I'm ready,” said Marta.",
+          "correct": true,
+          "feedback": "Isso mesmo! Aspas, e a vírgula dentro delas."
+        },
+        {
+          "id": "c",
+          "label": "“I'm ready.” said Marta.",
+          "correct": false,
+          "feedback": "Quase: com *said Marta* a seguir, a frase ainda não acabou. Vírgula em vez de ponto."
+        },
+        {
+          "id": "d",
+          "label": "“I'm ready” said Marta.",
+          "correct": false,
+          "feedback": "Quase: falta a vírgula antes de fechar as aspas."
+        }
+      ]
+    },
+    {
+      "id": "ip-escrever-com-precisao-long-term",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza o adjetivo composto de **um projeto de longo prazo**: *a ___ project*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Longo” + “prazo”, *long* + *term*.",
+        "Antes do nome, o adjetivo composto leva hífen."
+      ],
+      "solution": "***long-term***: com hífen antes do nome. “A longo prazo”, depois do verbo, é *in the long term*, sem hífen.",
+      "answers": [
+        "long-term",
+        "a long-term project"
+      ],
+      "feedback": [
+        {
+          "match": "long term",
+          "message": "Quase: antes do nome, o adjetivo composto leva hífen: *long-term*."
+        },
+        {
+          "match": "long-terms",
+          "message": "Quase: o adjetivo não leva *-s*: *long-term*."
+        },
+        {
+          "match": "long-time",
+          "message": "Quase: *long-time* é “de longa data” (*a long-time friend*). “De longo prazo” é *long-term*."
+        },
+        {
+          "match": "longterm",
+          "message": "Quase: escreve-se com hífen: *long-term*."
+        }
+      ]
+    },
+    {
+      "id": "ip-escrever-com-precisao-agreed",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Troque o nome por um verbo no passado: *They reached an agreement to meet on Friday.* → *They ___ to meet on Friday.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Dentro de *agreement* há um verbo.",
+        "É regular: termina em *-ed*."
+      ],
+      "solution": "***agreed***: *They agreed to meet on Friday.* Um verbo faz o trabalho de três palavras. E nunca *were agreed* para “concordaram”: *agree* é verbo.",
+      "answers": [
+        "agreed",
+        "They agreed to meet on Friday"
+      ],
+      "feedback": [
+        {
+          "match": "agree",
+          "message": "Quase: *reached* está no passado: *agreed*."
+        },
+        {
+          "match": "were agree",
+          "message": "Ainda não: *agree* é verbo e não leva *be*: *agreed*."
+        },
+        {
+          "match": "made an agreement",
+          "message": "Quase: isto continua a ser um nome com um verbo vazio. Um verbo só: *agreed*."
+        },
+        {
+          "match": "accorded",
+          "message": "Ainda não: *accord* é outra coisa. O verbo de *agreement* é *agree*: *agreed*."
+        }
+      ]
+    },
+    {
+      "id": "ip-escrever-com-precisao-serial",
+      "type": "choice",
+      "prompt": "*I had lunch with my cousins, Ruth and Daniel.* Ruth e Daniel **não** são seus primos. Como escrever sem confusão?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Da maneira como está, os dois nomes parecem explicar *my cousins*.",
+        "Procure a frase em que os três elementos são mesmo três."
+      ],
+      "solution": "***I had lunch with Ruth, Daniel, and my cousins.*** Mudar a ordem resolve sempre, com ou sem vírgula de série. A vírgula de série sozinha (*my cousins, Ruth, and Daniel*) também separa os três.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I had lunch with my cousins Ruth and Daniel.*",
+          "correct": false,
+          "feedback": "Quase: sem vírgula, os dois nomes ficam ainda mais presos a *my cousins*."
+        },
+        {
+          "id": "b",
+          "label": "*I had lunch with my cousins: Ruth and Daniel.*",
+          "correct": false,
+          "feedback": "Ainda não: os dois-pontos dizem justamente que os primos são Ruth e Daniel."
+        },
+        {
+          "id": "c",
+          "label": "*I had lunch with Ruth, Daniel, and my cousins.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Nesta ordem, ninguém se engana."
+        },
+        {
+          "id": "d",
+          "label": "*I had lunch with my cousins (Ruth and Daniel).*",
+          "correct": false,
+          "feedback": "Ainda não: os parênteses também dizem quem são os primos."
+        }
+      ]
+    },
+    {
+      "id": "ip-escrever-com-precisao-best",
+      "type": "choice",
+      "prompt": "Qual é a versão mais clara e concisa, com a mesma informação?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Conte as palavras e procure o verbo forte.",
+        "Verifique também o apóstrofo e a vírgula."
+      ],
+      "solution": "***The committee reviewed its budget because costs had risen.*** Um verbo forte (*reviewed*), *because* no lugar da fórmula, e *its* sem apóstrofo.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*A review of the budget of the committee was carried out by the same due to the fact that costs had risen.*",
+          "correct": false,
+          "feedback": "Ainda não: há um nome no lugar do verbo, uma passiva, *the same* (decalque de “o mesmo”) e uma fórmula comprida."
+        },
+        {
+          "id": "b",
+          "label": "*The committee reviewed it's budget, costs had risen.*",
+          "correct": false,
+          "feedback": "Quase: é curta, mas *it's* deveria ser *its*, e a vírgula prende sozinha duas frases."
+        },
+        {
+          "id": "c",
+          "label": "*Having risen, the committee reviewed the costs of its budget.*",
+          "correct": false,
+          "feedback": "Quase: é um modificador solto. Pela frase, foi a comissão que subiu."
+        },
+        {
+          "id": "d",
+          "label": "*The committee reviewed its budget because costs had risen.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Nove palavras, e nenhuma a mais."
+        }
+      ]
+    }
+  ]
+}

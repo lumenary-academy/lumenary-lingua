@@ -1,0 +1,480 @@
+{
+  "lesson": "dar-enfase",
+  "exercises": [
+    {
+      "id": "ip-dar-enfase-voice",
+      "type": "choice",
+      "prompt": "Alguém diz, carregando na palavra *me*: *Ana didn't give ME the key.* O que fica subentendido?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A palavra dita com força é a que se opõe a outra coisa.",
+        "Aqui a força está na pessoa que recebe."
+      ],
+      "solution": "**Ana deu a chave a outra pessoa.** A força em *me* opõe “a mim” a “outra pessoa”. Com força em *Ana*, quem deu foi outro; em *give*, ela não deu, talvez só tenha emprestado; em *key*, deu outra coisa.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Foi outra pessoa que me deu a chave.",
+          "correct": false,
+          "feedback": "Ainda não: para isso, a força cairia em *Ana*."
+        },
+        {
+          "id": "b",
+          "label": "Ana só me emprestou a chave.",
+          "correct": false,
+          "feedback": "Ainda não: para opor “dar” a “emprestar”, a força cairia em *give*."
+        },
+        {
+          "id": "c",
+          "label": "Ana deu a chave a outra pessoa.",
+          "correct": true,
+          "feedback": "Isso mesmo! *ME* se opõe a outra pessoa: “não foi a mim que ela deu”."
+        },
+        {
+          "id": "d",
+          "label": "Ana me deu outra coisa, e não a chave.",
+          "correct": false,
+          "feedback": "Ainda não: para isso, a força cairia em *key*."
+        }
+      ]
+    },
+    {
+      "id": "ip-dar-enfase-my-parents",
+      "type": "choice",
+      "prompt": "Traduza por escrito: **Foram os meus pais que ligaram.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "O inglês exige um sujeito antes do verbo.",
+        "Nesta construção, o verbo *be* fica no singular, mesmo com uma palavra no plural depois."
+      ],
+      "solution": "***It was my parents who called.*** O sujeito *it* não pode faltar, e *was* não vai para o plural, embora o português diga “foram”. *Parents* são os pais; os parentes são *relatives*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Were my parents who called.*",
+          "correct": false,
+          "feedback": "Ainda não: falta o sujeito *it*, e o verbo fica no singular: *It was…*"
+        },
+        {
+          "id": "b",
+          "label": "*It was my parents who called.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *It was*, mesmo com *parents* no plural."
+        },
+        {
+          "id": "c",
+          "label": "*It were my parents that called.*",
+          "correct": false,
+          "feedback": "Quase: *that* também serviria, mas com *it* o verbo fica no singular: *It was my parents…*"
+        },
+        {
+          "id": "d",
+          "label": "*It was my parents what called.*",
+          "correct": false,
+          "feedback": "Quase: depois da parte forte, usa-se *who* ou *that* para pessoas, e não *what*."
+        }
+      ]
+    },
+    {
+      "id": "ip-dar-enfase-where",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês, do jeito mais natural: **Onde é que ela mora?** (use *live*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "O “é que” não se traduz.",
+        "Quem dá apoio à pergunta em inglês é o auxiliar *does*."
+      ],
+      "solution": "***Where does she live?*** O “é que” é só um apoio da pergunta em português, e o inglês já tem o seu: *do, does, did*. *Where is it that she lives?* existe, mas é uma pergunta insistente, de quem esqueceu a resposta, por exemplo.",
+      "answers": [
+        "Where does she live",
+        "Where's she live"
+      ],
+      "feedback": [
+        {
+          "match": "Where is that she lives",
+          "message": "Quase: é a tradução do “é que”. Em inglês, basta *does*: *Where does she live?*"
+        },
+        {
+          "match": "Where is it that she lives",
+          "message": "Quase: a frase existe, mas é insistente. A pergunta comum é *Where does she live?*"
+        },
+        {
+          "match": "Where she lives",
+          "message": "Ainda não: falta o auxiliar da pergunta: *Where does she live?*"
+        },
+        {
+          "match": "Where does she lives",
+          "message": "Quase: o *-s* já está em *does*, e o verbo volta à forma simples: *live*."
+        }
+      ]
+    },
+    {
+      "id": "ip-dar-enfase-what-i-need",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês, começando por *What*: **O que eu preciso é de um descanso.** (use *a rest*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“O que” é uma só palavra: *what*.",
+        "*What* + *I need* + *is* + a parte forte. O “de” desaparece."
+      ],
+      "solution": "***What I need is a rest.*** Há um só verbo *be* no meio, sem vírgula e sem *it*. O “de” de “precisar de” não existe em inglês: *need* vem direto.",
+      "answers": [
+        "What I need is a rest",
+        "What I need is some rest",
+        "What I need is rest",
+        "What I need is to rest",
+        "What I really need is a rest"
+      ],
+      "feedback": [
+        {
+          "match": "What I need is of a rest",
+          "message": "Quase: *need* não leva preposição. Tire o *of*: *What I need is a rest*."
+        },
+        {
+          "match": "The what I need is a rest",
+          "message": "Quase: “o que” é só *what*, sem *the*: *What I need is a rest*."
+        },
+        {
+          "match": "That what I need is a rest",
+          "message": "Quase: “o que” é só *what*: *What I need is a rest*."
+        },
+        {
+          "match": "What I need it's a rest",
+          "message": "Quase: um só verbo, sem *it*: *What I need is a rest*."
+        }
+      ]
+    },
+    {
+      "id": "ip-dar-enfase-never-have-i",
+      "type": "choice",
+      "prompt": "Complete esta frase escrita: *Never ___ such a warm welcome.* (receive)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Com *never* no começo, a ordem é a de uma pergunta.",
+        "Pense em *Have we received…?*"
+      ],
+      "solution": "***have we received***: *Never have we received such a warm welcome.* “Nunca recebemos uma acolhida tão calorosa.” Sem inversão, *never* volta ao seu lugar: *We have never received…*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*have we received*",
+          "correct": true,
+          "feedback": "Isso mesmo! Auxiliar, sujeito, particípio, como numa pergunta."
+        },
+        {
+          "id": "b",
+          "label": "*we have received*",
+          "correct": false,
+          "feedback": "Quase: é a ordem do português. Com *never* no começo, o inglês inverte: *have we received*."
+        },
+        {
+          "id": "c",
+          "label": "*received we*",
+          "correct": false,
+          "feedback": "Ainda não: quem se inverte é o auxiliar (*have* ou *did*), e não o verbo principal."
+        },
+        {
+          "id": "d",
+          "label": "*did we received*",
+          "correct": false,
+          "feedback": "Quase: depois de *did* vem a forma simples, *receive*; e aqui a experiência pede *have we received*."
+        }
+      ]
+    },
+    {
+      "id": "ip-dar-enfase-not-until",
+      "type": "choice",
+      "prompt": "Traduza: **Só em 2020 é que entendi.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O inglês diz, palavra por palavra, “não foi até 2020 que…”.",
+        "Se a frase começa por *Only in 2020*, é preciso inverter."
+      ],
+      "solution": "***It wasn't until 2020 that I understood.*** Também serve *Only in 2020 did I understand*, com inversão e num tom mais formal, ou *I didn't understand until 2020*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Only in 2020 is that I understood.*",
+          "correct": false,
+          "feedback": "Ainda não: é o “é que” traduzido. Com *Only in 2020* no começo, diga *did I understand*."
+        },
+        {
+          "id": "b",
+          "label": "*Only in 2020 I have understood.*",
+          "correct": false,
+          "feedback": "Ainda não: falta a inversão, e com uma data passada usa-se o *past simple*: *Only in 2020 did I understand*."
+        },
+        {
+          "id": "c",
+          "label": "*It was until 2020 that I understood.*",
+          "correct": false,
+          "feedback": "Quase: falta a negação. *It wasn't until 2020 that…*"
+        },
+        {
+          "id": "d",
+          "label": "*It wasn't until 2020 that I understood.*",
+          "correct": true,
+          "feedback": "Isso mesmo! É a maneira mais comum de dizer “só… é que”."
+        }
+      ]
+    },
+    {
+      "id": "ip-dar-enfase-no-sooner",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Reescreva começando por *No sooner*: *We had no sooner left the house than it began to rain.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ponha *had* antes de *we*.",
+        "O resto da frase não muda, e o par de *no sooner* é *than*."
+      ],
+      "solution": "***No sooner had we left the house than it began to rain.*** “Mal saímos de casa, começou a chover.” *Sooner* é um comparativo (“mais cedo”), por isso pede *than*. Com *hardly*, seria *when*: *Hardly had we left the house when…*",
+      "answers": [
+        "No sooner had we left the house than it began to rain",
+        "No sooner had we left the house, than it began to rain",
+        "No sooner had we left the house than it started to rain",
+        "No sooner had we left the house than it began raining"
+      ],
+      "feedback": [
+        {
+          "match": "No sooner we had left the house than it began to rain",
+          "message": "Quase: com *no sooner* no começo, *had* passa para a frente de *we*."
+        },
+        {
+          "match": "No sooner had we left the house when it began to rain",
+          "message": "Quase: *no sooner* pede *than*; *when* é o par de *hardly*."
+        },
+        {
+          "match": "No sooner had we left the house that it began to rain",
+          "message": "Quase: é *than* (“do que”), e não *that*."
+        },
+        {
+          "match": "No sooner did we leave the house than it began to rain",
+          "message": "Quase: esta forma também existe, mas aqui mantenha o *past perfect* da frase: *had we left*."
+        }
+      ]
+    },
+    {
+      "id": "ip-dar-enfase-should-you",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Reescreva sem *if*, começando por *Should*: *If you need help, please call us.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Should* toma o lugar de *if*.",
+        "Depois: o sujeito e o verbo na forma simples."
+      ],
+      "solution": "***Should you need help, please call us.*** É a forma dos e-mails e dos avisos. Aqui *should* não quer dizer “deveria”: equivale a “caso precise”, “se precisar”.",
+      "answers": [
+        "Should you need help, please call us",
+        "Should you need help please call us",
+        "Should you need any help, please call us",
+        "Should you need any help please call us"
+      ],
+      "feedback": [
+        {
+          "match": "Should you needed help, please call us",
+          "message": "Quase: depois de *should*, o verbo fica na forma simples: *need*."
+        },
+        {
+          "match": "Should if you need help, please call us",
+          "message": "Quase: *should* toma o lugar de *if*; tire o *if*."
+        },
+        {
+          "match": "Should need you help, please call us",
+          "message": "Quase: primeiro o sujeito, depois o verbo: *Should you need*."
+        },
+        {
+          "match": "Should you need of help, please call us",
+          "message": "Quase: *need* não leva preposição: *Should you need help*."
+        }
+      ]
+    },
+    {
+      "id": "ip-dar-enfase-did-lock",
+      "type": "choice",
+      "prompt": "Sua irmã diz: *You didn't lock the door!* Você protesta: **Tranquei, sim!**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O “sim” depois do verbo é dito, em inglês, por um auxiliar com força.",
+        "A frase está no passado: *did* + verbo na forma simples."
+      ],
+      "solution": "***I DID lock it!*** O *did* de reforço contradiz a outra pessoa, como o nosso “sim” depois do verbo. Também se pode responder só *Yes, I did!*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I locked yes!*",
+          "correct": false,
+          "feedback": "Ainda não: é a ordem do português. O inglês reforça com *did*: *I did lock it!*"
+        },
+        {
+          "id": "b",
+          "label": "*I DID lock it!*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Did* com força, e o verbo na forma simples."
+        },
+        {
+          "id": "c",
+          "label": "*I DID locked it!*",
+          "correct": false,
+          "feedback": "Quase: o passado já está em *did*. O verbo fica na forma simples: *lock*."
+        },
+        {
+          "id": "d",
+          "label": "*Yes, I locked!*",
+          "correct": false,
+          "feedback": "Quase: *lock* pede um complemento (*it*), e a resposta curta é *Yes, I did!*"
+        }
+      ]
+    },
+    {
+      "id": "ip-dar-enfase-echo",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Responda em três palavras, com o auxiliar: *Do you play the guitar?* — **Toco.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A resposta repete o auxiliar da pergunta, não o verbo.",
+        "A pergunta tem *do*."
+      ],
+      "solution": "***Yes, I do.*** O português repete o verbo (“Toco”); o inglês repete o auxiliar da pergunta. *Yes, I play* soa incompleto.",
+      "answers": [
+        "Yes, I do",
+        "Yes I do",
+        "I do"
+      ],
+      "feedback": [
+        {
+          "match": "Yes, I play",
+          "message": "Quase: repita o auxiliar da pergunta (*do*), e não o verbo: *Yes, I do*."
+        },
+        {
+          "match": "I play",
+          "message": "Quase: o inglês responde com o auxiliar: *Yes, I do*."
+        },
+        {
+          "match": "Yes, I am",
+          "message": "Ainda não: a pergunta começa por *Do*, e não por *Are*. A resposta é *Yes, I do*."
+        }
+      ]
+    },
+    {
+      "id": "ip-dar-enfase-neither",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Uma amiga diz: *I don't like waiting.* Responda **Eu também não**, em três palavras, com *neither*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Depois de *neither*, a ordem é a de uma pergunta.",
+        "O auxiliar é o mesmo da frase da sua amiga: *do*."
+      ],
+      "solution": "***Neither do I.*** *Neither* já contém o “não”, por isso o auxiliar fica na afirmativa e vem antes de *I*. Na conversa também se diz *Me neither*, e na escrita formal *Nor do I*.",
+      "answers": [
+        "Neither do I",
+        "Me neither",
+        "Nor do I"
+      ],
+      "feedback": [
+        {
+          "match": "Neither I do",
+          "message": "Quase: inverta. Depois de *neither*, o auxiliar vem antes do sujeito: *Neither do I*."
+        },
+        {
+          "match": "Neither don't I",
+          "message": "Quase: *neither* já é negativo; basta *do*: *Neither do I*."
+        },
+        {
+          "match": "Neither am I",
+          "message": "Quase: a frase tem *don't*, por isso o auxiliar é *do*: *Neither do I*."
+        },
+        {
+          "match": "Me too",
+          "message": "Ainda não: *Me too* só concorda com uma frase afirmativa. Com a negação: *Neither do I*."
+        }
+      ]
+    },
+    {
+      "id": "ip-dar-enfase-the-thing-is",
+      "type": "choice",
+      "prompt": "Perguntam por que você não foi à reunião. Traduza a sua explicação: **É que o meu filho estava doente.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Este “é que” apresenta uma explicação. Não é uma pergunta.",
+        "O inglês usa uma fórmula pronta com a palavra *thing*."
+      ],
+      "solution": "***The thing is, my son was ill.*** *The thing is* (ou *It's just that…*) apresenta uma explicação, como o nosso “é que…”. Nos Estados Unidos, diz-se mais *sick* do que *ill*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Is that my son was ill.*",
+          "correct": false,
+          "feedback": "Ainda não: a frase fica sem sujeito. Diga *The thing is, my son was ill*."
+        },
+        {
+          "id": "b",
+          "label": "*It was my son who was ill.*",
+          "correct": false,
+          "feedback": "Quase: a frase é correta, mas quer dizer “foi o meu filho que esteve doente (e não outra pessoa)”. Para explicar: *The thing is…*"
+        },
+        {
+          "id": "c",
+          "label": "*What my son was ill.*",
+          "correct": false,
+          "feedback": "Ainda não: *what* não apresenta explicações. Diga *The thing is…*"
+        },
+        {
+          "id": "d",
+          "label": "*The thing is, my son was ill.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *The thing is* apresenta a explicação, como o “é que”."
+        }
+      ]
+    },
+    {
+      "id": "ip-dar-enfase-had-they",
+      "type": "choice",
+      "prompt": "*Had they gone home ten minutes earlier, we would have spent the night at sea.* O que quer dizer?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Had they gone* não é uma pergunta: não há ponto de interrogação.",
+        "É uma condição sem *if*: *If they had gone…*"
+      ],
+      "solution": "**Se eles tivessem ido para casa dez minutos mais cedo, teríamos passado a noite no mar.** *Had they gone* equivale a *If they had gone*. O português também pode dizer “Tivessem eles ido…”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Eles foram para casa dez minutos antes, e passamos a noite no mar.",
+          "correct": false,
+          "feedback": "Ainda não: nada disso aconteceu. É uma hipótese sobre o passado."
+        },
+        {
+          "id": "b",
+          "label": "Se eles tivessem ido para casa dez minutos mais cedo, teríamos passado a noite no mar.",
+          "correct": true,
+          "feedback": "Isso mesmo! *Had they gone* = *If they had gone*."
+        },
+        {
+          "id": "c",
+          "label": "Eles tinham ido para casa dez minutos antes de passarmos a noite no mar?",
+          "correct": false,
+          "feedback": "Ainda não: não é uma pergunta. *Had* + sujeito + particípio toma aqui o lugar de *if*."
+        }
+      ]
+    }
+  ]
+}

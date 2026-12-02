@@ -1,0 +1,477 @@
+{
+  "lesson": "comer-e-se-orientar",
+  "exercises": [
+    {
+      "id": "ip-comer-e-se-orientar-life",
+      "type": "choice",
+      "prompt": "Traduza: **A vida é curta.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A frase fala da vida em geral ou de uma vida precisa?",
+        "Nas generalizações, o inglês deixa o artigo de fora."
+      ],
+      "solution": "***Life is short.*** A vida em geral: sem artigo. Com *the*, o ouvinte espera uma vida precisa, como em *the life of a nurse* (a vida de uma enfermeira).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The life is short.*",
+          "correct": false,
+          "feedback": "Quase: é o “a” de “a vida” que entrou na frase. Para falar em geral, o inglês não põe *the*."
+        },
+        {
+          "id": "b",
+          "label": "*A life is short.*",
+          "correct": false,
+          "feedback": "Ainda não: o “a” do português é artigo definido, e o *a* do inglês quer dizer “uma”. Aqui não se usa artigo nenhum."
+        },
+        {
+          "id": "c",
+          "label": "*Life is short.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Uma ideia em geral, sem artigo."
+        },
+        {
+          "id": "d",
+          "label": "*Life short.*",
+          "correct": false,
+          "feedback": "Ainda não: falta o verbo. O inglês precisa de *is*."
+        }
+      ]
+    },
+    {
+      "id": "ip-comer-e-se-orientar-sugar",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **O açúcar é barato.** (o açúcar em geral; use *cheap*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "É o açúcar em geral, não o açúcar daquela xícara.",
+        "*Sugar* + *is* + *cheap*."
+      ],
+      "solution": "***Sugar is cheap.*** Uma coisa em geral não leva artigo. *The sugar is cheap* falaria de um açúcar preciso, por exemplo o desta loja.",
+      "answers": [
+        "Sugar is cheap",
+        "Sugar's cheap"
+      ],
+      "feedback": [
+        {
+          "match": "The sugar is cheap",
+          "message": "Quase: com *the*, é um açúcar preciso. Para o açúcar em geral: *Sugar is cheap*."
+        },
+        {
+          "match": "Sugar are cheap",
+          "message": "Quase: *sugar* não se conta e pede o verbo no singular: *Sugar is cheap*."
+        },
+        {
+          "match": "Sugar cheap",
+          "message": "Ainda não: falta o verbo *is*. *Sugar is cheap*."
+        }
+      ]
+    },
+    {
+      "id": "ip-comer-e-se-orientar-information",
+      "type": "choice",
+      "prompt": "No posto de turismo: *Excuse me, can I have some ___ about the castle?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Informações” é plural em português. E em inglês?",
+        "É um nome incontável: pense em *some water*."
+      ],
+      "solution": "***information***: em inglês, este nome não se conta. Não tem *-s* nem *an*. Para dizer “uma informação”: *a piece of information* ou *some information*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*information*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Some information*, sem *-s*."
+        },
+        {
+          "id": "b",
+          "label": "*informations*",
+          "correct": false,
+          "feedback": "Ainda não: apesar de “informações”, *information* não tem plural."
+        },
+        {
+          "id": "c",
+          "label": "*an information*",
+          "correct": false,
+          "feedback": "Ainda não: um nome incontável não aceita *an*, e *some an* não se combina."
+        }
+      ]
+    },
+    {
+      "id": "ip-comer-e-se-orientar-advice",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **Preciso de um conselho.** (use *need*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Advice* não se conta: não aceita *an*.",
+        "*I need some…* ou *I need a piece of…*; e “precisar de” não leva preposição em inglês."
+      ],
+      "solution": "***I need some advice.*** *Advice* não tem *an* nem *-s*. Também se diz *I need advice* ou, para um só conselho, *I need a piece of advice*. E *need* vem direto, sem o “de” do português.",
+      "answers": [
+        "I need some advice",
+        "I need advice",
+        "I need a piece of advice",
+        "I need a bit of advice",
+        "I need a little advice",
+        "I need a word of advice"
+      ],
+      "feedback": [
+        {
+          "match": "I need an advice",
+          "message": "Quase: *advice* não aceita *an*. Diga *some advice* ou *a piece of advice*."
+        },
+        {
+          "match": "I need some advices",
+          "message": "Quase: *advice* não tem plural: *some advice*."
+        },
+        {
+          "match": "I need of some advice",
+          "message": "Quase: “precisar de” é só *need*, sem preposição: *I need some advice*."
+        },
+        {
+          "match": "I need a advice",
+          "message": "Quase: *advice* não se conta, por isso não aceita *a* nem *an*: *some advice*."
+        }
+      ]
+    },
+    {
+      "id": "ip-comer-e-se-orientar-there-is",
+      "type": "choice",
+      "prompt": "Traduza: **Tem um banco aqui perto.** (= Há um banco aqui perto.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Quem tem o banco? Ninguém: ele só existe ali.",
+        "“Tem” sem dono é *there is*."
+      ],
+      "solution": "***There's a bank near here.*** Quando a frase não tem dono, “tem” e “há” se dizem *there is* ou *there are*. *Have* precisa de alguém que tenha: *My street has a bank*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Have a bank near here.*",
+          "correct": false,
+          "feedback": "Ainda não: *have* precisa de um dono. “Tem” no sentido de “existe” é *there is*."
+        },
+        {
+          "id": "b",
+          "label": "*It has a bank near here.*",
+          "correct": false,
+          "feedback": "Quase: a frase ganhou um sujeito, mas *it* não é ninguém aqui. Use *there is*."
+        },
+        {
+          "id": "c",
+          "label": "*There have a bank near here.*",
+          "correct": false,
+          "feedback": "Quase: *there* está certo, mas o verbo é *be*: *There is…*"
+        },
+        {
+          "id": "d",
+          "label": "*There's a bank near here.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *There is*, contraído em *there's*."
+        }
+      ]
+    },
+    {
+      "id": "ip-comer-e-se-orientar-pharmacies",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **Há três farmácias nesta rua.** (use *pharmacy* e *street*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Há” não muda no plural; o inglês muda.",
+        "“Nesta rua”: *in this street* (britânico) ou *on this street* (americano). O plural de *pharmacy* termina em *-ies*."
+      ],
+      "solution": "***There are three pharmacies on this street.*** Com plural, *there are*. Na Grã-Bretanha diz-se *in this street*; nos Estados Unidos, *on this street*.",
+      "answers": [
+        "There are three pharmacies on this street",
+        "There are three pharmacies in this street",
+        "There are 3 pharmacies on this street",
+        "There are 3 pharmacies in this street",
+        "There're three pharmacies on this street",
+        "There're three pharmacies in this street"
+      ],
+      "feedback": [
+        {
+          "match": "There is three pharmacies on this street",
+          "message": "Quase: *three pharmacies* é plural, então *There are…*"
+        },
+        {
+          "match": "There is three pharmacies in this street",
+          "message": "Quase: *three pharmacies* é plural, então *There are…*"
+        },
+        {
+          "match": "Have three pharmacies in this street",
+          "message": "Ainda não: “há” sem dono é *there are*: *There are three pharmacies…*"
+        },
+        {
+          "match": "There are three pharmacys in this street",
+          "message": "Quase: consoante + *y* faz o plural em *-ies*: *pharmacies*."
+        }
+      ]
+    },
+    {
+      "id": "ip-comer-e-se-orientar-any-money",
+      "type": "choice",
+      "prompt": "Complete: *I don't have ___ money.* (= Não tenho nenhum dinheiro.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A frase já tem uma negação: *don't*.",
+        "No inglês padrão, uma negação basta."
+      ],
+      "solution": "***any***: a negação já está em *don't*. Também se pode dizer *I have no money*, com a negação em *no* e sem *don't*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*no*",
+          "correct": false,
+          "feedback": "Ainda não: em português as duas negações se somam, mas no inglês padrão basta uma. Com *don't*, use *any*."
+        },
+        {
+          "id": "b",
+          "label": "*any*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Not … any*: uma negação só."
+        },
+        {
+          "id": "c",
+          "label": "*none*",
+          "correct": false,
+          "feedback": "Ainda não: *none* é “nenhum” sozinho, sem nome depois: *How much money? None.*"
+        },
+        {
+          "id": "d",
+          "label": "*many*",
+          "correct": false,
+          "feedback": "Ainda não: *many* vai com o que se conta, e *money* não se conta."
+        }
+      ]
+    },
+    {
+      "id": "ip-comer-e-se-orientar-is-there",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Pergunte em inglês: **Tem um supermercado aqui perto?** (use *near here*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Tem” sem dono é *there is*.",
+        "Na pergunta, *is* passa para a frente de *there*."
+      ],
+      "solution": "***Is there a supermarket near here?*** A afirmação *There is…* vira pergunta quando *is* passa para a frente. Para ser gentil, comece por *Excuse me*.",
+      "answers": [
+        "Is there a supermarket near here",
+        "Excuse me, is there a supermarket near here",
+        "Excuse me is there a supermarket near here",
+        "Is there any supermarket near here",
+        "Is there a supermarket around here",
+        "Is there a supermarket nearby",
+        "Is there a supermarket close to here"
+      ],
+      "feedback": [
+        {
+          "match": "Have a supermarket near here",
+          "message": "Ainda não: sem dono, “tem” é *there is*. Na pergunta: *Is there a supermarket near here?*"
+        },
+        {
+          "match": "There is a supermarket near here",
+          "message": "Quase: isto é uma afirmação. Na pergunta, troque a ordem: *Is there…?*"
+        },
+        {
+          "match": "Does it have a supermarket near here",
+          "message": "Ainda não: a pergunta ficou bem montada, mas “tem” aqui é *there is*: *Is there…?*"
+        },
+        {
+          "match": "Does there have a supermarket near here",
+          "message": "Quase: *there* pede o verbo *be*: *Is there a supermarket near here?*"
+        }
+      ]
+    },
+    {
+      "id": "ip-comer-e-se-orientar-joao-brazil",
+      "type": "choice",
+      "prompt": "Traduza: **O João mora no Brasil.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Conte os artigos da frase portuguesa: há um em “o João” e outro escondido em “no”.",
+        "O inglês não põe artigo em nomes de pessoas nem em quase todos os países."
+      ],
+      "solution": "***João lives in Brazil.*** Sem artigo antes do nome de pessoa e sem artigo antes do país. Alguns países o conservam, como *the United States*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The João lives in Brazil.*",
+          "correct": false,
+          "feedback": "Quase: o país está perfeito, mas o nome de pessoa também não leva *the*."
+        },
+        {
+          "id": "b",
+          "label": "*João lives in Brazil.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Nem *the João* nem *the Brazil*."
+        },
+        {
+          "id": "c",
+          "label": "*João lives in the Brazil.*",
+          "correct": false,
+          "feedback": "Quase: “no Brasil” esconde um artigo (em + o), mas *Brazil* não leva *the*."
+        },
+        {
+          "id": "d",
+          "label": "*João lives at Brazil.*",
+          "correct": false,
+          "feedback": "Ainda não: com países e cidades, “em” é *in*."
+        }
+      ]
+    },
+    {
+      "id": "ip-comer-e-se-orientar-at-home",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **A Marta está em casa.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O artigo antes de um nome de pessoa fica de fora.",
+        "“Em casa” é uma expressão fixa, com *at*."
+      ],
+      "solution": "***Marta is at home.*** Sem *the* antes do nome, e *at home* sem artigo. Também se ouve *Marta is home*, sobretudo na América do Norte.",
+      "answers": [
+        "Marta is at home",
+        "Marta's at home",
+        "Marta is home",
+        "Marta's home"
+      ],
+      "feedback": [
+        {
+          "match": "Marta is in home",
+          "message": "Quase: “em casa” é *at home*: *Marta is at home*."
+        },
+        {
+          "match": "The Marta is at home",
+          "message": "Quase: só falta tirar o artigo do nome: *Marta is at home*."
+        },
+        {
+          "match": "Marta is in house",
+          "message": "Ainda não: o lugar onde se vive é *home*, e a expressão é *at home*."
+        },
+        {
+          "match": "Marta is at the home",
+          "message": "Quase: *at home* não leva artigo."
+        }
+      ]
+    },
+    {
+      "id": "ip-comer-e-se-orientar-floor",
+      "type": "choice",
+      "prompt": "Em Chicago, dizem a você: *The office is on the first floor.* Para onde você vai?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Nos Estados Unidos, por onde começa a contagem dos andares?",
+        "Na Grã-Bretanha, a resposta seria outra."
+      ],
+      "solution": "**Para o piso da rua**: nos Estados Unidos, *the first floor* é o térreo / rés do chão. Na Grã-Bretanha e na Irlanda, esse piso é *the ground floor*, e *the first floor* é o andar de cima, como em português.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Para o piso da rua: o térreo / rés do chão",
+          "correct": true,
+          "feedback": "Isso mesmo! Nos Estados Unidos, a contagem começa no piso da rua."
+        },
+        {
+          "id": "b",
+          "label": "Um andar acima do piso da rua",
+          "correct": false,
+          "feedback": "Ainda não: seria assim em Londres ou em Dublin, como em português. Em Chicago, *the first floor* é o piso da rua."
+        },
+        {
+          "id": "c",
+          "label": "Dois andares acima do piso da rua",
+          "correct": false,
+          "feedback": "Ainda não: nos Estados Unidos, esse é *the third floor*."
+        }
+      ]
+    },
+    {
+      "id": "ip-comer-e-se-orientar-how-much",
+      "type": "choice",
+      "prompt": "Complete: *How ___ rice do we need for ten people?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Você conta o arroz (um arroz, dois arrozes)?",
+        "*Many* para o que se conta, *much* para o que não se conta."
+      ],
+      "solution": "***much***: *rice* não se conta, então *How much rice?* Com algo que se conta, como *eggs*, seria *How many eggs?*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*many*",
+          "correct": false,
+          "feedback": "Ainda não: *many* vai com plurais, como *eggs*. *Rice* não se conta."
+        },
+        {
+          "id": "b",
+          "label": "*a lot of*",
+          "correct": false,
+          "feedback": "Ainda não: *a lot of* vale para a afirmação, mas não vem depois de *how*."
+        },
+        {
+          "id": "c",
+          "label": "*much*",
+          "correct": true,
+          "feedback": "Isso mesmo! *How much* com o que não se conta."
+        }
+      ]
+    },
+    {
+      "id": "ip-comer-e-se-orientar-ill-have",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Num restaurante, escolha em inglês: **Vou querer a sopa de legumes, por favor.** (comece por *I'll have*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Em “sopa de legumes”, o inglês põe primeiro o ingrediente: *… soup*.",
+        "O ingrediente fica no singular, como um adjetivo: *vegetable*."
+      ],
+      "solution": "***I'll have the vegetable soup, please.*** O ingrediente vem antes e no singular: *vegetable soup*, *chicken sandwich*, *apple juice*. Usa-se *the* porque é a sopa que está no cardápio.",
+      "answers": [
+        "I'll have the vegetable soup, please",
+        "I'll have the vegetable soup please",
+        "I'll have the vegetable soup",
+        "I will have the vegetable soup, please",
+        "I will have the vegetable soup please",
+        "I'll have vegetable soup, please",
+        "I'll have vegetable soup please",
+        "I'll have some vegetable soup, please",
+        "I'll have some vegetable soup please"
+      ],
+      "feedback": [
+        {
+          "match": "I'll have the soup of vegetables, please",
+          "message": "Quase: compreende-se, mas o inglês põe o ingrediente na frente: *the vegetable soup*."
+        },
+        {
+          "match": "I'll have the vegetables soup, please",
+          "message": "Quase: o ingrediente fica no singular: *the vegetable soup*."
+        },
+        {
+          "match": "I'll have the soup vegetable, please",
+          "message": "Quase: troque a ordem. Primeiro o ingrediente: *vegetable soup*."
+        }
+      ]
+    }
+  ]
+}

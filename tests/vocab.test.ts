@@ -22,7 +22,7 @@ const ids = courseIds();
 const LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"];
 
 describe("vocab.json", () => {
-  it("is read from all eighteen courses", () => {
+  it("is read from every course", () => {
     expect(ids.length).toBe(courses.getCourses().length);
     expect(ids.length).toBeGreaterThanOrEqual(18);
   });

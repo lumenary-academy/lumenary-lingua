@@ -1,0 +1,513 @@
+{
+  "lesson": "se-e-condicoes",
+  "exercises": [
+    {
+      "id": "ip-se-e-condicoes-if-it-rains",
+      "type": "choice",
+      "prompt": "Como se diz **Se chover no sábado, ficamos em casa**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Depois de *if*, para o futuro, vai o presente.",
+        "A consequência futura leva *will*."
+      ],
+      "solution": "***If it rains on Saturday, we'll stay at home.*** Presente do lado do *if* (*rains*), *will* do outro lado.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*If it will rain on Saturday, we'll stay at home.*",
+          "correct": false,
+          "feedback": "Quase: depois desse *if* não se usa *will*. “Se chover” é *if it rains*."
+        },
+        {
+          "id": "b",
+          "label": "*If it rain on Saturday, we'll stay at home.*",
+          "correct": false,
+          "feedback": "Quase: falta o *-s*: *it rains*."
+        },
+        {
+          "id": "c",
+          "label": "*If it rains on Saturday, we'll stay at home.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Presente depois de *if*, *will* na consequência."
+        },
+        {
+          "id": "d",
+          "label": "*If it rained on Saturday, we'll stay at home.*",
+          "correct": false,
+          "feedback": "Quase: *rained* pediria *we'd stay*. Para uma possibilidade real, *if it rains*."
+        }
+      ]
+    },
+    {
+      "id": "ip-se-e-condicoes-have-time",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês, começando por *If* (use *call*): **Se eu tiver tempo, vou ligar para você.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Se eu tiver” vira presente: *If I have…*",
+        "“Vou ligar” é uma promessa: *I'll call*."
+      ],
+      "solution": "***If I have time, I'll call you.*** O futuro do subjuntivo português é um simples presente em inglês, e *call* não leva *to*.",
+      "answers": [
+        "If I have time, I'll call you",
+        "If I have time I'll call you",
+        "If I have time, I will call you",
+        "If I have time I will call you",
+        "If I have the time, I'll call you",
+        "If I have the time I'll call you",
+        "If I have the time, I will call you",
+        "If I have time, I'm going to call you",
+        "If I have time, I am going to call you",
+        "If I have time, I'll give you a call",
+        "If I have time, I will give you a call",
+        "If I've got time, I'll call you",
+        "If I have got time, I'll call you"
+      ],
+      "feedback": [
+        {
+          "match": "If I will have time, I will call you",
+          "message": "Quase: depois de *if*, presente: *If I have time*."
+        },
+        {
+          "match": "If I have time, I call you",
+          "message": "Quase: a consequência futura leva *will*: *I'll call you*."
+        },
+        {
+          "match": "If I have time, I'll call to you",
+          "message": "Quase: *call* não leva *to*: *call you*."
+        },
+        {
+          "match": "If I had time, I would call you",
+          "message": "Quase: isso é “se eu tivesse tempo, ligaria”. Para “se eu tiver”: *If I have time, I'll call you*."
+        }
+      ]
+    },
+    {
+      "id": "ip-se-e-condicoes-would-after-if",
+      "type": "choice",
+      "prompt": "Complete: *If you ___ more, you'd feel better.* (Se você descansasse mais, se sentiria melhor.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Descansasse” corresponde ao passado simples em inglês.",
+        "Depois de *if*, nunca *would*."
+      ],
+      "solution": "***rested***: “se descansasse” → *if you rested*. O *would* está na outra parte: *you'd feel better*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*rested*",
+          "correct": true,
+          "feedback": "Isso mesmo! Passado simples do lado do *if*."
+        },
+        {
+          "id": "b",
+          "label": "*would rest*",
+          "correct": false,
+          "feedback": "Quase: o *would* já está em *you'd feel*. Depois de *if*, *rested*."
+        },
+        {
+          "id": "c",
+          "label": "*will rest*",
+          "correct": false,
+          "feedback": "Ainda não: depois desse *if* não se usa *will*, e *you'd* pede o passado simples."
+        },
+        {
+          "id": "d",
+          "label": "*had rest*",
+          "correct": false,
+          "feedback": "Ainda não: “se você descansasse” é o passado simples: *rested*."
+        }
+      ]
+    },
+    {
+      "id": "ip-se-e-condicoes-had-money",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês, começando por *If*: **Se eu tivesse dinheiro, comprava uma casa.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Se eu tivesse” → passado simples de *have*.",
+        "“Comprava”, aqui, quer dizer “compraria”."
+      ],
+      "solution": "***If I had money, I would buy a house.*** “Tivesse” → *had*; “comprava” no lugar de “compraria” → *would buy*, nunca *bought*.",
+      "answers": [
+        "If I had money, I would buy a house",
+        "If I had money I would buy a house",
+        "If I had money, I'd buy a house",
+        "If I had money I'd buy a house",
+        "If I had the money, I would buy a house",
+        "If I had the money I would buy a house",
+        "If I had the money, I'd buy a house",
+        "If I had the money I'd buy a house",
+        "If I had some money, I would buy a house",
+        "If I had some money, I'd buy a house"
+      ],
+      "feedback": [
+        {
+          "match": "If I had money, I bought a house",
+          "message": "Quase: “comprava”, aqui, é “compraria”: *I would buy*."
+        },
+        {
+          "match": "If I would have money, I would buy a house",
+          "message": "Quase: depois de *if*, sem *would*: *If I had money*."
+        },
+        {
+          "match": "If I have money, I will buy a house",
+          "message": "Quase: isso é “se eu tiver dinheiro, vou comprar”. Para “tivesse”: *If I had…, I would…*"
+        },
+        {
+          "match": "If I had money, I would bought a house",
+          "message": "Quase: depois de *would*, o verbo na base: *buy*."
+        }
+      ]
+    },
+    {
+      "id": "ip-se-e-condicoes-unless",
+      "type": "choice",
+      "prompt": "Como se diz **Não vou, a não ser que você venha comigo**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Unless* já contém uma negação.",
+        "Depois de *unless*, presente."
+      ],
+      "solution": "***I won't go unless you come with me.*** *Unless* = *if… not*. Por isso não se põe outra negação depois dele, nem *will*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I won't go unless you don't come with me.*",
+          "correct": false,
+          "feedback": "Quase: *unless* já é negativo. Assim você diria o contrário: “só vou se você não vier”!"
+        },
+        {
+          "id": "b",
+          "label": "*I won't go unless you come with me.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Unless* + presente."
+        },
+        {
+          "id": "c",
+          "label": "*I won't go unless you will come with me.*",
+          "correct": false,
+          "feedback": "Quase: depois de *unless*, presente: *unless you come*."
+        },
+        {
+          "id": "d",
+          "label": "*I won't go as long as you come with me.*",
+          "correct": false,
+          "feedback": "Ainda não: *as long as* é “desde que”. A frase ficaria sem sentido."
+        }
+      ]
+    },
+    {
+      "id": "ip-se-e-condicoes-in-case",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *take* e *in case*): **Leve um guarda-chuva, para o caso de chover.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Comece com o verbo: *Take…*; antes de *umbrella*, *an*.",
+        "Depois de *in case*, presente com sujeito: *it rains*."
+      ],
+      "solution": "***Take an umbrella in case it rains.*** *In case* é prevenção, e depois dele vai o presente. O sujeito *it* não pode faltar.",
+      "answers": [
+        "Take an umbrella in case it rains",
+        "Take an umbrella, in case it rains",
+        "Take your umbrella in case it rains",
+        "Take an umbrella with you in case it rains",
+        "Take an umbrella just in case it rains",
+        "Take an umbrella, just in case it rains",
+        "Take an umbrella in case it should rain"
+      ],
+      "feedback": [
+        {
+          "match": "Take an umbrella in case rains",
+          "message": "Quase: falta o sujeito *it*: *in case it rains*."
+        },
+        {
+          "match": "Take an umbrella in case of rain",
+          "message": "Quase: *in case of* + nome existe, sobretudo em avisos. Aqui use um verbo: *in case it rains*."
+        },
+        {
+          "match": "Take an umbrella in case it will rain",
+          "message": "Quase: depois de *in case*, presente: *it rains*."
+        },
+        {
+          "match": "Take a umbrella in case it rains",
+          "message": "Quase: antes de som de vogal, *an*: *an umbrella*."
+        }
+      ]
+    },
+    {
+      "id": "ip-se-e-condicoes-as-long-as",
+      "type": "choice",
+      "prompt": "Como se diz **Você pode vir, desde que não faça barulho**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Este “desde que” é condição, não tempo.",
+        "*Since* é o “desde que” do tempo."
+      ],
+      "solution": "***You can come as long as you don't make any noise.*** “Desde que” de condição é *as long as* ou *provided*. *Since* marca um ponto de partida no tempo.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*You can come since you don't make any noise.*",
+          "correct": false,
+          "feedback": "Quase: *since* é “desde que” no tempo, ou “já que”. Para a condição: *as long as*."
+        },
+        {
+          "id": "b",
+          "label": "*You can come in case you don't make any noise.*",
+          "correct": false,
+          "feedback": "Ainda não: *in case* é prevenção, “para o caso de”."
+        },
+        {
+          "id": "c",
+          "label": "*You can come unless you don't make any noise.*",
+          "correct": false,
+          "feedback": "Ainda não: isso diria “a não ser que você fique em silêncio”."
+        },
+        {
+          "id": "d",
+          "label": "*You can come as long as you don't make any noise.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *As long as*: contanto que."
+        }
+      ]
+    },
+    {
+      "id": "ip-se-e-condicoes-what-if",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *what if*): **E se eles não vierem?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Vierem” é futuro do subjuntivo: em inglês, presente.",
+        "Negativa do presente com *they*: *don't*."
+      ],
+      "solution": "***What if they don't come?*** Depois de *what if*, o presente serve para o que pode acontecer.",
+      "answers": [
+        "What if they don't come",
+        "What if they do not come",
+        "And what if they don't come",
+        "And what if they do not come",
+        "What if they aren't coming",
+        "What if they're not coming"
+      ],
+      "feedback": [
+        {
+          "match": "What if they won't come",
+          "message": "Quase: depois de *what if*, para o futuro, presente: *they don't come*."
+        },
+        {
+          "match": "And if they don't come",
+          "message": "Quase: em inglês, “e se…?” é *what if…?*"
+        },
+        {
+          "match": "What if they didn't come",
+          "message": "Quase: isso é “e se eles não viessem?”. Para “vierem”: *don't come*."
+        },
+        {
+          "match": "What if they not come",
+          "message": "Quase: a negativa pede *don't*: *What if they don't come?*"
+        }
+      ]
+    },
+    {
+      "id": "ip-se-e-condicoes-doubt",
+      "type": "choice",
+      "prompt": "Em qual destas frases *will* está bem empregado depois de *if*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Traduza cada *if*: é condição (“se vier”) ou dúvida (“se virá”)?",
+        "Depois de “não sei se…”, o futuro é possível."
+      ],
+      "solution": "***I don't know if he'll come.*** Aqui *if* é o “se” da dúvida (= *whether*): “não sei se ele virá”. Nas condições (“se ele vier”), usa-se o presente.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*If he'll come, we'll have dinner.*",
+          "correct": false,
+          "feedback": "Ainda não: é condição, “se ele vier”: *If he comes*."
+        },
+        {
+          "id": "b",
+          "label": "*I'll be happy if he'll come.*",
+          "correct": false,
+          "feedback": "Ainda não: é condição, “se ele vier”: *if he comes*."
+        },
+        {
+          "id": "c",
+          "label": "*I don't know if he'll come.*",
+          "correct": true,
+          "feedback": "Isso mesmo! É a dúvida: “não sei se ele vem / virá”."
+        },
+        {
+          "id": "d",
+          "label": "*Call me if he'll come.*",
+          "correct": false,
+          "feedback": "Ainda não: é condição, “se ele vier”: *if he comes*."
+        }
+      ]
+    },
+    {
+      "id": "ip-se-e-condicoes-if-i-were-you",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Dê um conselho em inglês, começando por *If* (use *were* e *accept*): **No seu lugar, eu aceitaria.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A expressão fixa é *If I were…*",
+        "“Eu aceitaria” = *I would accept*."
+      ],
+      "solution": "***If I were you, I would accept.*** “No seu lugar” e “se eu fosse você” são a mesma expressão em inglês.",
+      "answers": [
+        "If I were you, I would accept",
+        "If I were you I would accept",
+        "If I were you, I'd accept",
+        "If I were you I'd accept",
+        "If I were you, I would accept it",
+        "If I were you, I'd accept it",
+        "If I were in your place, I would accept",
+        "If I were in your place, I'd accept",
+        "If I were in your shoes, I would accept",
+        "If I were in your shoes, I'd accept"
+      ],
+      "feedback": [
+        {
+          "match": "If I was you, I would accept",
+          "message": "Quase: na conversa ouve-se *was*, mas aqui se pede a forma cuidada: *If I were you*."
+        },
+        {
+          "match": "If I would be you, I would accept",
+          "message": "Quase: depois de *if*, sem *would*: *If I were you*."
+        },
+        {
+          "match": "If I were you, I accepted",
+          "message": "Quase: “eu aceitaria” é *I would accept*."
+        },
+        {
+          "match": "If I were you, I will accept",
+          "message": "Quase: com *were*, a outra parte leva *would*: *I would accept*."
+        }
+      ]
+    },
+    {
+      "id": "ip-se-e-condicoes-otherwise",
+      "type": "choice",
+      "prompt": "Complete: *Let's leave now, ___ we'll miss the bus.* (senão)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Senão” = “caso contrário”.",
+        "*Unless* é “a não ser que”."
+      ],
+      "solution": "***otherwise***: “senão, caso contrário”. Também se diz *or* ou *or else*: *Let's leave now, or we'll miss the bus*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*otherwise*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Otherwise*: senão."
+        },
+        {
+          "id": "b",
+          "label": "*unless*",
+          "correct": false,
+          "feedback": "Ainda não: *unless* é “a não ser que”."
+        },
+        {
+          "id": "c",
+          "label": "*if not that*",
+          "correct": false,
+          "feedback": "Ainda não: “senão” é uma palavra só, e em inglês é *otherwise*."
+        },
+        {
+          "id": "d",
+          "label": "*even if*",
+          "correct": false,
+          "feedback": "Ainda não: *even if* é “mesmo que”."
+        }
+      ]
+    },
+    {
+      "id": "ip-se-e-condicoes-unless-walk",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (comece por *We'll walk* e use *unless*): **Vamos a pé, a não ser que chova.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Depois de *unless*, o verbo fica afirmativo e no presente.",
+        "O sujeito da chuva é *it*."
+      ],
+      "solution": "***We'll walk unless it rains.*** *Unless* + presente: o subjuntivo “chova” vira *rains*.",
+      "answers": [
+        "We'll walk unless it rains",
+        "We'll walk, unless it rains",
+        "We will walk unless it rains",
+        "We will walk, unless it rains"
+      ],
+      "feedback": [
+        {
+          "match": "We'll walk unless it doesn't rain",
+          "message": "Quase: *unless* já é negativo; assim você iria a pé só na chuva! Diga *unless it rains*."
+        },
+        {
+          "match": "We'll walk unless it will rain",
+          "message": "Quase: depois de *unless*, presente: *it rains*."
+        },
+        {
+          "match": "We'll walk unless rains",
+          "message": "Quase: falta o sujeito: *unless it rains*."
+        },
+        {
+          "match": "We'll walk unless it rain",
+          "message": "Quase: com *it*, o verbo leva *-s*: *it rains*."
+        }
+      ]
+    },
+    {
+      "id": "ip-se-e-condicoes-general-truth",
+      "type": "choice",
+      "prompt": "*If I eat late, I don't sleep well.* O que quer dizer quem fala?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Há presente dos dois lados.",
+        "Não há *will* nem *would*."
+      ],
+      "solution": "Com **presente dos dois lados**, fala-se de uma verdade geral: sempre que como tarde, durmo mal. Para uma vez no futuro: *If I eat late, I won't sleep well*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Hoje à noite vai comer tarde e teme dormir mal.",
+          "correct": false,
+          "feedback": "Quase: para esta noite, seria *If I eat late, I won't sleep well*."
+        },
+        {
+          "id": "b",
+          "label": "Sempre que come tarde, dorme mal.",
+          "correct": true,
+          "feedback": "Isso mesmo! Presente + presente: é sempre assim."
+        },
+        {
+          "id": "c",
+          "label": "Nunca come tarde, mas imagina o que aconteceria.",
+          "correct": false,
+          "feedback": "Ainda não: para imaginar, seria *If I ate late, I wouldn't sleep well*."
+        }
+      ]
+    }
+  ]
+}
