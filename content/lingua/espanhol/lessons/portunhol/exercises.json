@@ -1,0 +1,492 @@
+{
+  "lesson": "portunhol",
+  "exercises": [
+    {
+      "id": "ep-portunhol-forca",
+      "type": "choice",
+      "prompt": "Em qual destas palavras espanholas a força fica na **mesma sílaba** que em português?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Em espanhol, *-ia* sem acento é uma sílaba só, e fraca.",
+        "Quando a força fica no *i*, o espanhol escreve *-ía*."
+      ],
+      "solution": "***La fotografía*** e “a fotografia” têm as duas a força no *i*: fo-to-gra-FÍ-a. O acento escrito mostra isso. Em *alergia, democracia, terapia*, sem acento, a força fica antes.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*la alergia*",
+          "correct": false,
+          "feedback": "Ainda não: em espanhol é a-LER-gia; em português, a-ler-GI-a."
+        },
+        {
+          "id": "b",
+          "label": "*la democracia*",
+          "correct": false,
+          "feedback": "Ainda não: em espanhol é de-mo-CRA-cia; em português, de-mo-cra-CI-a."
+        },
+        {
+          "id": "c",
+          "label": "*la fotografía*",
+          "correct": true,
+          "feedback": "Isso mesmo! O acento de *-ía* mostra a força no *i*, como em português."
+        },
+        {
+          "id": "d",
+          "label": "*la terapia*",
+          "correct": false,
+          "feedback": "Ainda não: em espanhol é te-RA-pia; em português, te-ra-PI-a."
+        }
+      ]
+    },
+    {
+      "id": "ep-portunhol-otra-taza",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Quero uma outra xícara / chávena de café.** (comece com *Quiero* e use *otro* ou *otra*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Antes de *otro* e *otra*, o espanhol não põe *un* nem *una*.",
+        "“Xícara” ou “chávena” é *taza*, feminino."
+      ],
+      "solution": "***Quiero otra taza de café.*** “Uma outra” é só *otra*. Também se diz *una taza más de café*.",
+      "answers": [
+        "Quiero otra taza de café",
+        "Yo quiero otra taza de café",
+        "Quiero otra tacita de café",
+        "Quiero otro pocillo de café"
+      ],
+      "feedback": [
+        {
+          "match": "Quiero una otra taza de café",
+          "message": "Quase: antes de *otra* não se põe *una*. Diga *otra taza*."
+        },
+        {
+          "match": "Quiero otra copa de café",
+          "message": "Quase: *copa* é taça. Para o café, *taza*."
+        },
+        {
+          "match": "Quiero otra xícara de café",
+          "message": "Quase: só falta a palavra espanhola, *taza*."
+        },
+        {
+          "match": "Quiero otro taza de café",
+          "message": "Quase: *taza* é feminino, por isso *otra*."
+        }
+      ]
+    },
+    {
+      "id": "ep-portunhol-genero",
+      "type": "choice",
+      "prompt": "Qual frase tem **todos** os gêneros do espanhol?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Os três nomes mudam de gênero de uma língua para a outra.",
+        "Em espanhol: *equipo* masculino, *análisis* masculino, *alarma* feminino."
+      ],
+      "solution": "***El equipo terminó el análisis cuando sonó la alarma.*** Em português são “a equipe / a equipa”, “a análise” e “o alarme”: os três trocam.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*La equipo terminó la análisis cuando sonó la alarma.*",
+          "correct": false,
+          "feedback": "Quase: *la alarma* está certo. Mas *equipo* e *análisis* são masculinos."
+        },
+        {
+          "id": "b",
+          "label": "*El equipo terminó el análisis cuando sonó la alarma.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Os três gêneros são o contrário dos do português."
+        },
+        {
+          "id": "c",
+          "label": "*El equipo terminó la análisis cuando sonó el alarma.*",
+          "correct": false,
+          "feedback": "Quase: *el equipo* está certo. Faltam *el análisis* e *la alarma*."
+        },
+        {
+          "id": "d",
+          "label": "*El equipo terminó el análisis cuando sonó el alarme.*",
+          "correct": false,
+          "feedback": "Quase: só falta *la alarma*, com *a* no fim e no feminino."
+        }
+      ]
+    },
+    {
+      "id": "ep-portunhol-hermano",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Vi o teu irmão na terça.** (com *tú*; comece com *Vi*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Uma pessoa, depois de *vi*, leva uma palavrinha antes.",
+        "O dia da semana leva só *el*, sem *en*."
+      ],
+      "solution": "***Vi a tu hermano el martes.*** O espanhol diz o *a* diante da pessoa, e cala o artigo antes de *tu* e o *en* antes do dia.",
+      "answers": [
+        "Vi a tu hermano el martes",
+        "Yo vi a tu hermano el martes",
+        "Vi el martes a tu hermano",
+        "El martes vi a tu hermano",
+        "Vi a tu hermano este martes",
+        "Vi a tu hermano el martes pasado"
+      ],
+      "feedback": [
+        {
+          "match": "Vi tu hermano el martes",
+          "message": "Quase: diante de uma pessoa, o espanhol põe *a*: *Vi a tu hermano*."
+        },
+        {
+          "match": "Vi a tu hermano en el martes",
+          "message": "Quase: com os dias da semana, o *en* fica de fora: *el martes*."
+        },
+        {
+          "match": "Vi al tu hermano el martes",
+          "message": "Quase: antes de *tu* não há artigo: *a tu hermano*."
+        },
+        {
+          "match": "Vi a tu hermano en la terça",
+          "message": "Quase: falta o dia em espanhol, *el martes*."
+        }
+      ]
+    },
+    {
+      "id": "ep-portunhol-letras",
+      "type": "choice",
+      "prompt": "Qual frase está **bem escrita**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Em espanhol, *qu* só aparece antes de *e* e *i*.",
+        "O “im-” do português antes de *m* passa a *inm-*."
+      ],
+      "solution": "***Cuando cambió el gobierno, la reacción fue inmediata.*** *Cuando* com *c*, *gobierno* com *b*, *reacción* com dois *c* (como *acto, acción*), *inmediata* com *nm*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Quando cambió el gobierno, la reacción fue inmediata.*",
+          "correct": false,
+          "feedback": "Quase: só falta o *c* de *cuando*."
+        },
+        {
+          "id": "b",
+          "label": "*Cuando cambió el govierno, la reacción fue imediata.*",
+          "correct": false,
+          "feedback": "Ainda não: escreve-se *gobierno*, com *b*, e *inmediata*, com *nm*."
+        },
+        {
+          "id": "c",
+          "label": "*Cuando cambió el gobierno, la reación fue inmediata.*",
+          "correct": false,
+          "feedback": "Quase: *reacción* leva dois *c*, como *acción* e *dirección*."
+        },
+        {
+          "id": "d",
+          "label": "*Cuando cambió el gobierno, la reacción fue inmediata.*",
+          "correct": true,
+          "feedback": "Isso mesmo! As quatro palavras estão no lugar."
+        }
+      ]
+    },
+    {
+      "id": "ep-portunhol-todo-el-mundo",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Todo mundo já sabe. / Toda a gente já sabe.** (comece com *Todo* e diga também o “isso”, com um pronome curto)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Entre *todo* e *mundo* há um artigo.",
+        "O pronome curto é *lo*, antes do verbo."
+      ],
+      "solution": "***Todo el mundo ya lo sabe.*** O espanhol diz o *el* e o *lo* que o português costuma calar. Também: *Todo el mundo lo sabe ya*.",
+      "answers": [
+        "Todo el mundo ya lo sabe",
+        "Todo el mundo lo sabe ya",
+        "Todo el mundo lo sabe",
+        "Todo el mundo ya sabe eso",
+        "Todo el mundo sabe eso ya"
+      ],
+      "feedback": [
+        {
+          "match": "Todo mundo ya lo sabe",
+          "message": "Quase: falta o artigo: *todo el mundo*."
+        },
+        {
+          "match": "Todo el mundo ya sabe",
+          "message": "Quase: entende-se, mas aqui o espanhol diz o *lo*: *ya lo sabe*."
+        },
+        {
+          "match": "Todo el mundo ya sabe lo",
+          "message": "Quase: o pronome vai antes do verbo: *ya lo sabe*."
+        },
+        {
+          "match": "Todo el mundo ya lo saben",
+          "message": "Quase: *todo el mundo* pede o verbo no singular: *sabe*."
+        }
+      ]
+    },
+    {
+      "id": "ep-portunhol-alguien-mas",
+      "type": "choice",
+      "prompt": "Traduza: **Mais alguém quer ir? Não, mais ninguém.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Com *alguien, nadie, algo, nada*, o *más* troca de lugar.",
+        "Na pergunta, *alguien*; na resposta negativa, *nadie*."
+      ],
+      "solution": "***¿Alguien más quiere ir? No, nadie más.*** No espanhol geral, *más* vem depois de *alguien* e *nadie*. *Más nadie* também se ouve, nas Canárias e no Caribe.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*¿Alguien más quiere ir? No, nadie más.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Alguien más, nadie más*: a ordem contrária à do português."
+        },
+        {
+          "id": "b",
+          "label": "*¿Más alguien quiere ir? No, nadie más.*",
+          "correct": false,
+          "feedback": "Quase: a resposta está certa. Na pergunta, *alguien más*."
+        },
+        {
+          "id": "c",
+          "label": "*¿Alguien más quiere ir? No, más ninguien.*",
+          "correct": false,
+          "feedback": "Quase: a pergunta está certa. “Ninguém” é *nadie*, e o *más* vem depois."
+        },
+        {
+          "id": "d",
+          "label": "*¿Mais alguien quiere ir? No, mais nadie.*",
+          "correct": false,
+          "feedback": "Ainda não: “mais” é *más*, e vem depois de *alguien* e *nadie*."
+        }
+      ]
+    },
+    {
+      "id": "ep-portunhol-voy-a-contarte",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Reescreva em espanhol de hoje a frase em portunhol: *Voy te contar un secreto.* (com *tú*, sem mudar as outras palavras)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Falta uma palavrinha entre *voy* e o infinitivo.",
+        "O pronome vai antes de *voy* ou colado a *contar*."
+      ],
+      "solution": "***Te voy a contar un secreto.*** Ou *Voy a contarte un secreto*. Entre *voy a* e o infinitivo nunca entra um pronome.",
+      "answers": [
+        "Te voy a contar un secreto",
+        "Voy a contarte un secreto",
+        "Yo te voy a contar un secreto",
+        "Yo voy a contarte un secreto"
+      ],
+      "feedback": [
+        {
+          "match": "Voy a te contar un secreto",
+          "message": "Quase: o *a* está certo. Mas o *te* vai antes de *voy* ou no fim: *contarte*."
+        },
+        {
+          "match": "Voy contarte un secreto",
+          "message": "Quase: o pronome está no lugar. Só falta o *a*: *voy a contarte*."
+        },
+        {
+          "match": "Te voy contar un secreto",
+          "message": "Quase: o pronome está no lugar. Só falta o *a*: *te voy a contar*."
+        }
+      ]
+    },
+    {
+      "id": "ep-portunhol-zelo",
+      "type": "choice",
+      "prompt": "Em qual frase **não** há excesso de zelo (um ditongo ou um *-ión* a mais)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Nem todo *o* vira *ue*: “norte”, “modo” e “corto” ficam com *o*.",
+        "“Coração, razão, limão” não levam *i*."
+      ],
+      "solution": "***El camino más corto va por la puerta del norte.*** “Porta” dá *puerta*, mas *corto* e *norte* ficam com *o* simples.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Tienes razión: el salón es grande.*",
+          "correct": false,
+          "feedback": "Ainda não: diz-se *razón*, sem *i*, como *corazón*."
+        },
+        {
+          "id": "b",
+          "label": "*El camino más cuerto va por la puerta del norte.*",
+          "correct": false,
+          "feedback": "Quase: *puerta* e *norte* estão certos. “Curto” é *corto*."
+        },
+        {
+          "id": "c",
+          "label": "*El camino más corto va por la puerta del norte.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Só *puerta* leva o ditongo."
+        },
+        {
+          "id": "d",
+          "label": "*De ese muedo me duele el corazón.*",
+          "correct": false,
+          "feedback": "Quase: *corazón* está certo. “Modo” fica *modo*."
+        }
+      ]
+    },
+    {
+      "id": "ep-portunhol-salgamos",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Reescreva em espanhol a frase em portunhol: *Es mejor salirmos en la segunda.* (“nós”, **na segunda-feira**)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Duas correções: o infinitivo pessoal e o dia.",
+        "*Es mejor que* + presente do subjuntivo; o dia leva só *el*."
+      ],
+      "solution": "***Es mejor que salgamos el lunes.*** O infinitivo espanhol não muda com a pessoa, e “na segunda” é *el lunes*, sem *en*.",
+      "answers": [
+        "Es mejor que salgamos el lunes",
+        "Es mejor que nosotros salgamos el lunes",
+        "Es mejor que nosotras salgamos el lunes",
+        "Es mejor que el lunes salgamos"
+      ],
+      "feedback": [
+        {
+          "match": "Es mejor salirmos el lunes",
+          "message": "Quase: o dia está certo. “Sairmos” pede *que salgamos*."
+        },
+        {
+          "match": "Es mejor salir el lunes",
+          "message": "Quase: é uma boa frase, mas não diz quem. Para “sairmos”, *que salgamos*."
+        },
+        {
+          "match": "Es mejor que salgamos en el lunes",
+          "message": "Quase: só sobra o *en*: *el lunes*."
+        },
+        {
+          "match": "Es mejor que salimos el lunes",
+          "message": "Quase: depois de *es mejor que*, o subjuntivo: *salgamos*."
+        }
+      ]
+    },
+    {
+      "id": "ep-portunhol-sendos",
+      "type": "choice",
+      "prompt": "O que diz a frase *Los dos niños traían sendos globos*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Sendos* reparte: olhe quantos balões cabem a cada menino.",
+        "Não é “ambos”, nem “enormes”."
+      ],
+      "solution": "***Sendos*** quer dizer “um para cada um”: cada menino trazia o seu balão. É uma palavra da escrita cuidada.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Os dois meninos traziam juntos um balão.",
+          "correct": false,
+          "feedback": "Ainda não: *sendos* reparte as coisas, uma por pessoa."
+        },
+        {
+          "id": "b",
+          "label": "Cada um dos dois meninos trazia um balão.",
+          "correct": true,
+          "feedback": "Isso mesmo! *Sendos globos*: um balão para cada um."
+        },
+        {
+          "id": "c",
+          "label": "Os dois meninos traziam balões enormes.",
+          "correct": false,
+          "feedback": "Ainda não: às vezes se usa assim, mas *sendos* não fala do tamanho."
+        },
+        {
+          "id": "d",
+          "label": "Os dois meninos traziam ambos os balões.",
+          "correct": false,
+          "feedback": "Quase: “ambos” também fala de dois, mas *sendos* diz quantos cabem a cada um."
+        }
+      ]
+    },
+    {
+      "id": "ep-portunhol-el-viaje",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Reescreva em espanhol a frase em portunhol: *La viaje fue larga, mas gusté.* (use *pero* e o verbo *gustar*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O gênero de *viaje* muda também o adjetivo.",
+        "Com *gustar*, a viagem é o sujeito: a mim agradou."
+      ],
+      "solution": "***El viaje fue largo, pero me gustó.*** *Viaje* é masculino, e *gustar* funciona ao contrário de “gostar”: (*el viaje*) *me gustó*.",
+      "answers": [
+        "El viaje fue largo, pero me gustó",
+        "El viaje fue largo pero me gustó",
+        "El viaje fue largo, pero a mí me gustó",
+        "El viaje fue largo pero a mí me gustó"
+      ],
+      "feedback": [
+        {
+          "match": "El viaje fue largo, pero gusté",
+          "message": "Quase: a primeira parte está certa. Depois, *me gustó*: foi a viagem que agradou."
+        },
+        {
+          "match": "La viaje fue larga, pero me gustó",
+          "message": "Quase: *me gustó* está certo. Mas *viaje* é masculino: *el viaje, largo*."
+        },
+        {
+          "match": "El viaje fue larga, pero me gustó",
+          "message": "Quase: o adjetivo acompanha *el viaje*: *largo*."
+        },
+        {
+          "match": "El viaje fue largo, pero me gusté",
+          "message": "Quase: *me gusté* seria “gostei de mim”. Foi a viagem: *me gustó*."
+        }
+      ]
+    },
+    {
+      "id": "ep-portunhol-fronteira",
+      "type": "choice",
+      "prompt": "Uma amiga diz que o *portuñol* de Rivera é “português mal aprendido”. Qual resposta combina com a lição?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Há duas coisas com o mesmo nome.",
+        "Uma é etapa de quem aprende; a outra é língua de casa."
+      ],
+      "solution": "***Es la lengua materna de mucha gente, con sus propias reglas.*** O portunhol de quem aprende é uma etapa. O da fronteira passa de pais para filhos e tem as suas regras.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Sí, cada uno lo mezcla a su manera, como un turista.*",
+          "correct": false,
+          "feedback": "Ainda não: isso descreve a mistura de quem aprende, não a fala da fronteira."
+        },
+        {
+          "id": "b",
+          "label": "*Sí, por eso nadie lo estudia.*",
+          "correct": false,
+          "feedback": "Ainda não: os linguistas o estudam, e a lei uruguaia de educação o menciona."
+        },
+        {
+          "id": "c",
+          "label": "*No, es un invento de los escritores.*",
+          "correct": false,
+          "feedback": "Ainda não: fala-se nas famílias do norte do Uruguai há cerca de dois séculos."
+        },
+        {
+          "id": "d",
+          "label": "*No, es la lengua materna de mucha gente, con sus propias reglas.*",
+          "correct": true,
+          "feedback": "Isso mesmo! É uma língua de casa, e não um erro."
+        }
+      ]
+    }
+  ]
+}

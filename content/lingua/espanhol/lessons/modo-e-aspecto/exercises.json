@@ -1,0 +1,513 @@
+{
+  "lesson": "modo-e-aspecto",
+  "exercises": [
+    {
+      "id": "ep-modo-e-aspecto-habra-salido",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Ninguém atende na casa de Inés. Suponha, com o **futuro** de *haber* e o verbo *salir*: **Ela deve ter saído.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Dê um passo para o futuro: *ha salido* vira…",
+        "O particípio com *haber* não muda: *salido*."
+      ],
+      "solution": "***Habrá salido.*** O presente *ha* vira *habrá*, e a frase passa de fato a suposição. Também se diz *Debe de haber salido*.",
+      "answers": [
+        "Habrá salido",
+        "Ella habrá salido",
+        "Inés habrá salido",
+        "Habrá salido Inés",
+        "Ya habrá salido",
+        "Habrá salido ella",
+        "Debe de haber salido",
+        "Debe haber salido"
+      ],
+      "feedback": [
+        {
+          "match": "Tendrá salido",
+          "message": "Quase: o futuro está certo, mas o auxiliar é *haber*: *Habrá salido*."
+        },
+        {
+          "match": "Debe ter salido",
+          "message": "Quase: “ter” aqui é *haber*. Com o futuro: *Habrá salido*."
+        },
+        {
+          "match": "Habrá salida",
+          "message": "Quase: com *haber*, o particípio não muda: *salido*."
+        },
+        {
+          "match": "Habría salido",
+          "message": "Quase: *habría* supõe num tempo anterior ao passado. Agora, *habrá*."
+        }
+      ]
+    },
+    {
+      "id": "ep-modo-e-aspecto-noticia",
+      "type": "choice",
+      "prompt": "Você fala ao telefone e quer **dar a notícia** de que mora perto. Qual frase escolhe?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "O indicativo afirma; o subjuntivo passa por cima.",
+        "A outra pessoa ainda não sabe que você mora perto."
+      ],
+      "solution": "***Aunque vivo cerca, nunca he entrado en ese museo.*** Com o indicativo, *vivo* é informação nova. *Aunque viva cerca* seria para algo incerto ou já sabido.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Aunque viva cerca, nunca he entrado en ese museo.*",
+          "correct": false,
+          "feedback": "Quase: “embora” pediria o subjuntivo, mas *aunque* deixa escolher. Para dar a notícia, indicativo."
+        },
+        {
+          "id": "b",
+          "label": "*Aunque viviere cerca, nunca he entrado en ese museo.*",
+          "correct": false,
+          "feedback": "Ainda não: *viviere* é o velho futuro do subjuntivo, que já não se usa na conversa."
+        },
+        {
+          "id": "c",
+          "label": "*Aunque vivo cerca, nunca he entrado en ese museo.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Vivo* afirma: a outra pessoa fica sabendo."
+        },
+        {
+          "id": "d",
+          "label": "*Aunque viviera cerca, nunca he entrado en ese museo.*",
+          "correct": false,
+          "feedback": "Ainda não: *aunque viviera* é “mesmo que eu morasse”, uma hipótese."
+        }
+      ]
+    },
+    {
+      "id": "ep-modo-e-aspecto-serian",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Complete com o verbo *ser*, para **Deviam ser dez horas quando ela chegou**: *___ las diez cuando llegó.* (uma palavra só)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O fato seria *Eran las diez*. A suposição dá um passo para o futuro.",
+        "O imperfeito vira condicional."
+      ],
+      "solution": "***Serían*** *las diez cuando llegó.* *Eran* afirma; *serían* supõe. Para agora: *Serán las diez*.",
+      "answers": [
+        "Serían",
+        "Serían las diez cuando llegó"
+      ],
+      "feedback": [
+        {
+          "match": "Eran",
+          "message": "Quase: *eran* afirma a hora. Para supor, o condicional: *Serían*."
+        },
+        {
+          "match": "Serán",
+          "message": "Quase: *serán* supõe a hora de agora. No passado, *Serían*."
+        },
+        {
+          "match": "Sería",
+          "message": "Quase: são dez horas, no plural: *Serían*."
+        },
+        {
+          "match": "Fueran",
+          "message": "Ainda não: aqui não há subjuntivo. A suposição do passado é o condicional: *Serían*."
+        }
+      ]
+    },
+    {
+      "id": "ep-modo-e-aspecto-insiste",
+      "type": "choice",
+      "prompt": "O que quer dizer *Doña Elvira insiste en que cantemos*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Cantemos* é subjuntivo.",
+        "Com o subjuntivo, *insistir en que* pede; com o indicativo, afirma."
+      ],
+      "solution": "Ela **pede com insistência** que cantemos. Com o indicativo, *insiste en que cantamos*, ela afirmaria que cantamos.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ela pede, com insistência, para cantarmos.",
+          "correct": true,
+          "feedback": "Isso mesmo! O subjuntivo transforma a afirmação em pedido."
+        },
+        {
+          "id": "b",
+          "label": "Ela afirma, com insistência, que nós cantamos.",
+          "correct": false,
+          "feedback": "Quase: para afirmar, seria *insiste en que cantamos*, no indicativo."
+        },
+        {
+          "id": "c",
+          "label": "Ela lamenta que cantemos.",
+          "correct": false,
+          "feedback": "Ainda não: lamentar seria *siente que cantemos*."
+        },
+        {
+          "id": "d",
+          "label": "Ela duvida que cantemos.",
+          "correct": false,
+          "feedback": "Ainda não: duvidar seria *duda que cantemos*."
+        }
+      ]
+    },
+    {
+      "id": "ep-modo-e-aspecto-supe",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Soube a notícia ontem.** (“eu”; use *saber* ou *enterarse de*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Soube” conta o instante em que você ficou sabendo.",
+        "Pretérito: *supe* ou *me enteré de*."
+      ],
+      "solution": "***Supe la noticia ayer.*** Ou *Me enteré de la noticia ayer*. *Sabía* diria que você já a conhecia.",
+      "answers": [
+        "Supe la noticia ayer",
+        "Yo supe la noticia ayer",
+        "Ayer supe la noticia",
+        "Ayer, supe la noticia",
+        "Supe ayer la noticia",
+        "Me enteré de la noticia ayer",
+        "Yo me enteré de la noticia ayer",
+        "Ayer me enteré de la noticia",
+        "Me enteré ayer de la noticia"
+      ],
+      "feedback": [
+        {
+          "match": "Sabía la noticia ayer",
+          "message": "Quase: *sabía* diz que você já a conhecia. O instante é *supe*."
+        },
+        {
+          "match": "Soube la noticia ayer",
+          "message": "Quase: “soube” em espanhol é *supe*."
+        },
+        {
+          "match": "Me enteré la noticia ayer",
+          "message": "Quase: *enterarse* pede *de*: *Me enteré de la noticia*."
+        },
+        {
+          "match": "He sabido la noticia ayer",
+          "message": "Quase: com *ayer*, o pretérito: *supe*."
+        }
+      ]
+    },
+    {
+      "id": "ep-modo-e-aspecto-tuve-que",
+      "type": "choice",
+      "prompt": "Qual frase garante que a viagem **aconteceu**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O imperfeito mostra a obrigação, sem dizer o fim.",
+        "O pretérito fecha a ação: “tive de ir, e fui”."
+      ],
+      "solution": "***Tuve que ir a Quito.*** Com *tuve que*, fui. Com *tenía que*, havia a obrigação, e não sabemos se a viagem se fez.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Tenía que ir a Quito.*",
+          "correct": false,
+          "feedback": "Ainda não: havia a obrigação, mas não sabemos se a pessoa foi."
+        },
+        {
+          "id": "b",
+          "label": "*Quería ir a Quito.*",
+          "correct": false,
+          "feedback": "Ainda não: *quería* só fala da vontade."
+        },
+        {
+          "id": "c",
+          "label": "*Debía ir a Quito.*",
+          "correct": false,
+          "feedback": "Ainda não: *debía*, como *tenía que*, deixa o fim em aberto."
+        },
+        {
+          "id": "d",
+          "label": "*Tuve que ir a Quito.*",
+          "correct": true,
+          "feedback": "Isso mesmo! O pretérito fecha a ação."
+        }
+      ]
+    },
+    {
+      "id": "ep-modo-e-aspecto-hecho-de-que",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Complete com *llamar* (**ela**), para **O fato / facto de ela não ter ligado me preocupa / preocupa-me**: *El hecho de que no ___ me preocupa.* (duas palavras, no subjuntivo)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O fato é certo, mas a notícia é a preocupação: subjuntivo.",
+        "“Ter ligado”: *haber* no presente do subjuntivo + particípio."
+      ],
+      "solution": "*El hecho de que no* ***haya llamado*** *me preocupa.* O infinitivo pessoal “ela não ter ligado” vira *que no haya llamado*.",
+      "answers": [
+        "haya llamado",
+        "ella haya llamado",
+        "haya llamado ella",
+        "El hecho de que no haya llamado me preocupa"
+      ],
+      "feedback": [
+        {
+          "match": "ha llamado",
+          "message": "Quase: ouve-se na fala. Aqui pedimos o subjuntivo: *haya llamado*."
+        },
+        {
+          "match": "tenga llamado",
+          "message": "Quase: o modo está certo. O auxiliar é *haber*: *haya*."
+        },
+        {
+          "match": "haber llamado",
+          "message": "Quase: o infinitivo pessoal não viaja. Depois de *que*, *haya llamado*."
+        },
+        {
+          "match": "haya llamada",
+          "message": "Quase: com *haber*, o particípio não muda: *llamado*."
+        }
+      ]
+    },
+    {
+      "id": "ep-modo-e-aspecto-seguramente",
+      "type": "choice",
+      "prompt": "Uma colega escreve: *Seguramente iré a la reunión.* O que se deve entender, quase sempre?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "É um falso amigo.",
+        "Para a certeza, o espanhol diz *seguro que* ou *sin duda*."
+      ],
+      "solution": "“**Provavelmente** irei à reunião.” *Seguramente* perdeu quase toda a segurança. Para “com certeza”: *Seguro que voy* ou *Sin duda iré*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Com certeza irei à reunião.",
+          "correct": false,
+          "feedback": "Quase: é o sentido português. Em espanhol, para isso: *seguro que voy*."
+        },
+        {
+          "id": "b",
+          "label": "Provavelmente irei à reunião.",
+          "correct": true,
+          "feedback": "Isso mesmo! *Seguramente* é quase sempre “provavelmente”."
+        },
+        {
+          "id": "c",
+          "label": "Irei à reunião em segurança.",
+          "correct": false,
+          "feedback": "Ainda não: “em segurança” seria *a salvo* ou *de forma segura*."
+        },
+        {
+          "id": "d",
+          "label": "Duvido que eu vá à reunião.",
+          "correct": false,
+          "feedback": "Ainda não: *seguramente* aposta no sim, só não garante."
+        }
+      ]
+    },
+    {
+      "id": "ep-modo-e-aspecto-avisarme",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Podias ter-me avisado. / Podia ter me avisado.** (com *tú*; use *poder, haber* e *avisar*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“Ter” aqui é *haber*, no infinitivo.",
+        "O pronome vai no fim de *haber* ou antes de tudo."
+      ],
+      "solution": "***Podrías haberme avisado.*** Ou *Me podrías haber avisado*. *Podías* e *pudiste* também servem nesta censura amigável.",
+      "answers": [
+        "Podrías haberme avisado",
+        "Tú podrías haberme avisado",
+        "Me podrías haber avisado",
+        "Podías haberme avisado",
+        "Tú podías haberme avisado",
+        "Me podías haber avisado",
+        "Pudiste haberme avisado",
+        "Me pudiste haber avisado",
+        "Podrías habérmelo avisado",
+        "Me lo podrías haber avisado",
+        "Podías habérmelo avisado",
+        "Pudiste habérmelo avisado",
+        "Pudieras haberme avisado",
+        "Me pudieras haber avisado"
+      ],
+      "feedback": [
+        {
+          "match": "Podrías tenerme avisado",
+          "message": "Quase: a ordem está certa. O auxiliar é *haber*: *haberme avisado*."
+        },
+        {
+          "match": "Podrías me haber avisado",
+          "message": "Quase: o pronome não fica no meio. *Me podrías haber avisado* ou *Podrías haberme avisado*."
+        },
+        {
+          "match": "Podrías haber me avisado",
+          "message": "Quase: com o infinitivo, o pronome escreve-se junto: *haberme*."
+        },
+        {
+          "match": "Podías ter me avisado",
+          "message": "Quase: “ter” aqui é *haber*: *Podías haberme avisado*."
+        }
+      ]
+    },
+    {
+      "id": "ep-modo-e-aspecto-sera-listo",
+      "type": "choice",
+      "prompt": "O que diz *Será muy simpático, pero nunca saluda*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O futuro não fala aqui de amanhã.",
+        "Primeiro concede uma coisa; o *pero* a contraria."
+      ],
+      "solution": "“**Pode até ser** muito simpático, mas nunca cumprimenta.” O futuro concede sem afirmar: quem fala não está convencido.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Um dia será muito simpático, mas hoje não cumprimenta.",
+          "correct": false,
+          "feedback": "Ainda não: antes de *pero*, este futuro não fala de amanhã."
+        },
+        {
+          "id": "b",
+          "label": "Sei que é muito simpático, mas nunca cumprimenta.",
+          "correct": false,
+          "feedback": "Quase: assim seria *Es muy simpático, pero…* O futuro não afirma, só concede."
+        },
+        {
+          "id": "c",
+          "label": "Se fosse muito simpático, cumprimentaria.",
+          "correct": false,
+          "feedback": "Ainda não: a hipótese seria *Si fuera muy simpático, saludaría*."
+        },
+        {
+          "id": "d",
+          "label": "Pode até ser muito simpático, mas nunca cumprimenta.",
+          "correct": true,
+          "feedback": "Isso mesmo! O futuro concede, e o *pero* contraria."
+        }
+      ]
+    },
+    {
+      "id": "ep-modo-e-aspecto-de-seguir",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **A continuar assim, chegaremos tarde.** (comece com *De*; use *seguir* e o futuro de *llegar*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O “a” + infinitivo do português vira *de* + infinitivo.",
+        "“Assim” é *así*."
+      ],
+      "solution": "***De seguir así, llegaremos tarde.*** *De* + infinitivo vale por *si seguimos así*.",
+      "answers": [
+        "De seguir así, llegaremos tarde",
+        "De seguir así llegaremos tarde",
+        "De seguir así, nosotros llegaremos tarde",
+        "De seguir así, vamos a llegar tarde",
+        "De seguir así vamos a llegar tarde",
+        "De continuar así, llegaremos tarde",
+        "De continuar así llegaremos tarde"
+      ],
+      "feedback": [
+        {
+          "match": "A seguir así, llegaremos tarde",
+          "message": "Quase: só muda a preposição: *De seguir así*."
+        },
+        {
+          "match": "De seguirmos así, llegaremos tarde",
+          "message": "Quase: o infinitivo espanhol não muda com a pessoa: *De seguir así*."
+        },
+        {
+          "match": "De seguir asín, llegaremos tarde",
+          "message": "Quase: na escrita, *así*, sem *n*."
+        },
+        {
+          "match": "De seguir así, llegaríamos tarde",
+          "message": "Quase: é uma boa frase, mas “chegaremos” é *llegaremos*."
+        }
+      ]
+    },
+    {
+      "id": "ep-modo-e-aspecto-consciente",
+      "type": "choice",
+      "prompt": "Uma enfermeira de Sevilha quer dizer que o doente **já acordou da anestesia**. O que diz?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Um adjetivo, dois verbos, dois sentidos.",
+        "Um estado, agora: *estar*."
+      ],
+      "solution": "***El paciente ya está consciente.*** *Estar consciente* é não ter perdido os sentidos. *Ser consciente de* é ter consciência de algo.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*El paciente ya es consciente.*",
+          "correct": false,
+          "feedback": "Quase: *ser consciente de algo* é ter consciência disso. Para o estado, *estar*."
+        },
+        {
+          "id": "b",
+          "label": "*El paciente ya está consciente.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Estar consciente* é estar acordado, com os sentidos."
+        },
+        {
+          "id": "c",
+          "label": "*El paciente ya es despierto.*",
+          "correct": false,
+          "feedback": "Quase: *ser despierto* é ser vivo, esperto. Acordado é *estar despierto*."
+        },
+        {
+          "id": "d",
+          "label": "*El paciente ya está atento.*",
+          "correct": false,
+          "feedback": "Ainda não: *estar atento* é prestar atenção."
+        }
+      ]
+    },
+    {
+      "id": "ep-modo-e-aspecto-construyera",
+      "type": "choice",
+      "prompt": "Num jornal, lê-se: *Volvió al pueblo que dejara de niño.* Como se diria na **conversa**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Este *dejara* é primo de “deixara”.",
+        "Na conversa, o passado do passado é *había* + particípio."
+      ],
+      "solution": "*Volvió al pueblo que* ***había dejado*** *de niño.* É o velho valor de *-ra*, como em “deixara”: hoje só na escrita.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Volvió al pueblo que había dejado de niño.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Dejara*, aqui, é “deixara”, “tinha deixado”."
+        },
+        {
+          "id": "b",
+          "label": "*Volvió al pueblo que dejaría de niño.*",
+          "correct": false,
+          "feedback": "Ainda não: *dejaría* é “deixaria”. Ele já tinha deixado."
+        },
+        {
+          "id": "c",
+          "label": "*Volvió al pueblo que tenía dejado de niño.*",
+          "correct": false,
+          "feedback": "Quase: o sentido é esse, mas o auxiliar é *haber*: *había dejado*."
+        },
+        {
+          "id": "d",
+          "label": "*Volvió al pueblo que deje de niño.*",
+          "correct": false,
+          "feedback": "Ainda não: *deje* fala de algo que ainda não aconteceu."
+        }
+      ]
+    }
+  ]
+}
