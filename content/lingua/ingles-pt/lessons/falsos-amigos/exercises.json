@@ -1,0 +1,476 @@
+{
+  "lesson": "falsos-amigos",
+  "exercises": [
+    {
+      "id": "ip-falsos-amigos-push",
+      "type": "choice",
+      "prompt": "Numa porta está escrito *PUSH*. O que você faz?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A palavra se parece com “puxe”, e é justamente por isso que engana.",
+        "O contrário de *push* é *pull*, que é “puxar”."
+      ],
+      "solution": "***Empurra.*** *Push* é “empurre”. “Puxe” é *Pull*. São dois pares para aprender juntos: *push* = empurrar, *pull* = puxar.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Puxa a porta.",
+          "correct": false,
+          "feedback": "Ainda não: *push* parece “puxe”, mas é o contrário. Para puxar, estaria escrito *PULL*."
+        },
+        {
+          "id": "b",
+          "label": "Toca a campainha.",
+          "correct": false,
+          "feedback": "Ainda não: para isso estaria escrito *RING THE BELL*."
+        },
+        {
+          "id": "c",
+          "label": "Empurra a porta.",
+          "correct": true,
+          "feedback": "Isso mesmo! *Push* é empurrar."
+        }
+      ]
+    },
+    {
+      "id": "ip-falsos-amigos-relatives",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **Tenho parentes em Lisboa.** (comece por *I have*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Parents* são só o pai e a mãe.",
+        "A palavra para o resto da família começa por *rel-*."
+      ],
+      "solution": "***I have relatives in Lisbon.*** “Parentes” são *relatives*. *I have parents in Lisbon* diria que o seu pai e a sua mãe moram lá.",
+      "answers": [
+        "I have relatives in Lisbon",
+        "I have some relatives in Lisbon",
+        "I have relations in Lisbon",
+        "I have family in Lisbon",
+        "I have relatives in Lisboa",
+        "I have some relatives in Lisboa",
+        "I have family in Lisboa",
+        "I have got relatives in Lisbon",
+        "I've got relatives in Lisbon",
+        "I've got some relatives in Lisbon"
+      ],
+      "feedback": [
+        {
+          "match": "I have parents in Lisbon",
+          "message": "Quase: *parents* são o pai e a mãe. “Parentes” são *relatives*."
+        },
+        {
+          "match": "I have familiars in Lisbon",
+          "message": "Quase: “familiares” não vira *familiars*. Diga *relatives*."
+        },
+        {
+          "match": "Have relatives in Lisbon",
+          "message": "Quase: a palavra está certa, mas falta o sujeito. Em inglês ele aparece sempre: *I have relatives in Lisbon*."
+        }
+      ]
+    },
+    {
+      "id": "ip-falsos-amigos-actually",
+      "type": "choice",
+      "prompt": "Wanjiru, de Nairóbi, diz: *People think I'm a nurse, but actually I'm a doctor.* O que quer dizer *actually*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ela corrige uma ideia falsa.",
+        "Se falasse do tempo, diria *currently* ou *at the moment*."
+      ],
+      "solution": "***Na verdade.*** *Actually* apresenta uma correção ou uma surpresa. “Atualmente” é *currently*, *at the moment* ou *nowadays*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "na verdade",
+          "correct": true,
+          "feedback": "Isso mesmo! Ela corrige o que as pessoas pensam."
+        },
+        {
+          "id": "b",
+          "label": "atualmente",
+          "correct": false,
+          "feedback": "Ainda não: as palavras se parecem, mas *actually* não fala do tempo. “Atualmente” é *currently*."
+        },
+        {
+          "id": "c",
+          "label": "finalmente",
+          "correct": false,
+          "feedback": "Ainda não: “finalmente” é *finally* ou *at last*."
+        },
+        {
+          "id": "d",
+          "label": "ativamente",
+          "correct": false,
+          "feedback": "Ainda não: “ativamente” é *actively*."
+        }
+      ]
+    },
+    {
+      "id": "ip-falsos-amigos-intend",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **Pretendo aprender espanhol.** (use *intend*, sem *-ing*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Pretend* é “fingir”. O verbo pedido é *intend*.",
+        "Depois de *intend*: *to* e o verbo. Os nomes de línguas têm maiúscula."
+      ],
+      "solution": "***I intend to learn Spanish.*** “Pretender” é *intend to*, *plan to* ou *be going to*. *I pretend to learn Spanish* seria “finjo que aprendo espanhol”.",
+      "answers": [
+        "I intend to learn Spanish",
+        "I do intend to learn Spanish"
+      ],
+      "feedback": [
+        {
+          "match": "I pretend to learn Spanish",
+          "message": "Quase: *pretend* é “fingir”. Você quer mesmo aprender: *I intend to learn Spanish*."
+        },
+        {
+          "match": "I intend learn Spanish",
+          "message": "Quase: falta o *to* entre os dois verbos: *intend to learn*."
+        },
+        {
+          "match": "Intend to learn Spanish",
+          "message": "Quase: falta o sujeito *I*."
+        },
+        {
+          "match": "I intend to learn the Spanish",
+          "message": "Quase: os nomes de línguas não levam artigo: *learn Spanish*."
+        }
+      ]
+    },
+    {
+      "id": "ip-falsos-amigos-eventually",
+      "type": "choice",
+      "prompt": "*The bus was two hours late, but it eventually came.* O ônibus / autocarro …",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Veja o verbo: *came* é um fato, não uma possibilidade.",
+        "*Eventually* conta o fim de uma espera."
+      ],
+      "solution": "***… acabou por chegar.*** *Eventually* é “no fim, depois de algum tempo”. O nosso “eventualmente” é uma possibilidade: *possibly* ou, quando é “de vez em quando”, *occasionally*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "… talvez tenha chegado.",
+          "correct": false,
+          "feedback": "Ainda não: isso é o nosso “eventualmente”. *Eventually* dá certeza do fim."
+        },
+        {
+          "id": "b",
+          "label": "… chega de vez em quando.",
+          "correct": false,
+          "feedback": "Ainda não: “de vez em quando” é *occasionally*."
+        },
+        {
+          "id": "c",
+          "label": "… acabou por chegar.",
+          "correct": true,
+          "feedback": "Isso mesmo! Depois da espera, ele veio."
+        },
+        {
+          "id": "d",
+          "label": "… nunca chegou.",
+          "correct": false,
+          "feedback": "Ainda não: *it came* diz que chegou."
+        }
+      ]
+    },
+    {
+      "id": "ip-falsos-amigos-watched",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **Assistimos a um filme ontem.** (use *yesterday* no fim)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Vocês ajudaram o filme ou olharam para ele?",
+        "O verbo é *watch*, no passado e sem preposição."
+      ],
+      "solution": "***We watched a film yesterday.*** “Assistir a” um filme, um jogo, um programa é *watch*, sem preposição. *Assist* é “ajudar”. Filme: *film* na Grã-Bretanha, *movie* nos Estados Unidos.",
+      "answers": [
+        "We watched a film yesterday",
+        "We watched a movie yesterday",
+        "We saw a film yesterday",
+        "We saw a movie yesterday"
+      ],
+      "feedback": [
+        {
+          "match": "We assisted a film yesterday",
+          "message": "Quase: *assist* é “ajudar”. Para um filme, use *watch*: *We watched a film yesterday*."
+        },
+        {
+          "match": "We assisted to a film yesterday",
+          "message": "Quase: *assist* é “ajudar”, e o “a” de “assistir a” desaparece: *We watched a film yesterday*."
+        },
+        {
+          "match": "We watched to a film yesterday",
+          "message": "Quase: o verbo está certo, mas *watch* não leva preposição: *watched a film*."
+        },
+        {
+          "match": "We attended a film yesterday",
+          "message": "Quase: *attend* serve para aulas, reuniões e cerimônias. Um filme se vê: *watched*."
+        }
+      ]
+    },
+    {
+      "id": "ip-falsos-amigos-sympathetic",
+      "type": "choice",
+      "prompt": "Você quer elogiar o novo vizinho, que sorri e cumprimenta toda a gente: “Ele é muito simpático.”",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Sympathetic* supõe um problema ou uma dor que a pessoa compreende.",
+        "Procure o adjetivo mais simples para “agradável”."
+      ],
+      "solution": "***He's very friendly.*** “Simpático” é *nice* ou *friendly*. *Sympathetic* é “compreensivo”: *When my father was ill, she was very sympathetic*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*He's very sympathetic.*",
+          "correct": false,
+          "feedback": "Quase: *sympathetic* é quem compreende o sofrimento dos outros. Aqui ele só é agradável."
+        },
+        {
+          "id": "b",
+          "label": "*He's very friendly.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Friendly* ou *nice*."
+        },
+        {
+          "id": "c",
+          "label": "*He's very sensible.*",
+          "correct": false,
+          "feedback": "Ainda não: *sensible* é “sensato”."
+        },
+        {
+          "id": "d",
+          "label": "*He's very educated.*",
+          "correct": false,
+          "feedback": "Ainda não: *educated* é “instruído, com estudos”. “Bem-educado” é *polite*."
+        }
+      ]
+    },
+    {
+      "id": "ip-falsos-amigos-library",
+      "type": "choice",
+      "prompt": "Você quer **comprar** um livro em Edimburgo. O que pergunta?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Numa *library* os livros se emprestam.",
+        "Uma loja (*shop*) de livros (*book*)…"
+      ],
+      "solution": "***Is there a bookshop near here?*** “Livraria” é *bookshop* (britânico) ou *bookstore* (americano). *Library* é “biblioteca”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Is there a library near here?*",
+          "correct": false,
+          "feedback": "Quase: vão indicar uma biblioteca, onde se pode ler, mas não comprar."
+        },
+        {
+          "id": "b",
+          "label": "*Is there a fabric near here?*",
+          "correct": false,
+          "feedback": "Ainda não: *fabric* é “tecido”. Procure a loja de livros."
+        },
+        {
+          "id": "c",
+          "label": "*Is there an office near here?*",
+          "correct": false,
+          "feedback": "Ainda não: *office* é “escritório”."
+        },
+        {
+          "id": "d",
+          "label": "*Is there a bookshop near here?*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Bookshop*, ou *bookstore* nos Estados Unidos."
+        }
+      ]
+    },
+    {
+      "id": "ip-falsos-amigos-realized",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **Percebi que a porta estava aberta.** (use *realize* e *open*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Realize* é “perceber, dar-se conta”: ponha-o no passado.",
+        "“Que” é *that*, e pode ficar de fora."
+      ],
+      "solution": "***I realized (that) the door was open.*** *Realize* é “perceber”. Escreve-se *realize* nos Estados Unidos e, na Grã-Bretanha, muitas vezes *realise*. “Realizar um trabalho” é *carry out*.",
+      "answers": [
+        "I realized that the door was open",
+        "I realized the door was open",
+        "I realised that the door was open",
+        "I realised the door was open"
+      ],
+      "feedback": [
+        {
+          "match": "I realize that the door was open",
+          "message": "Quase: “percebi” é passado: *I realized*."
+        },
+        {
+          "match": "I realized what the door was open",
+          "message": "Quase: este “que” liga duas frases, e é *that*, não *what*."
+        },
+        {
+          "match": "I realized that the door was opened",
+          "message": "Quase: o estado da porta é o adjetivo *open*: *the door was open*."
+        }
+      ]
+    },
+    {
+      "id": "ip-falsos-amigos-compromise",
+      "type": "choice",
+      "prompt": "Complete: *I can't come at three. I have ___ with the dentist.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Uma hora marcada com um profissional.",
+        "Um *compromise* é um acordo em que cada lado cede."
+      ],
+      "solution": "***an appointment***: hora marcada com médico, dentista, banco. *A compromise* é um meio-termo. Com amigos: *I have plans* ou *I'm meeting a friend*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*an appointment*",
+          "correct": true,
+          "feedback": "Isso mesmo! Hora marcada: *an appointment*."
+        },
+        {
+          "id": "b",
+          "label": "*a compromise*",
+          "correct": false,
+          "feedback": "Quase: “compromisso” parece *compromise*, mas este é um meio-termo numa negociação."
+        },
+        {
+          "id": "c",
+          "label": "*a policy*",
+          "correct": false,
+          "feedback": "Ainda não: *policy* é uma norma ou uma apólice de seguro."
+        },
+        {
+          "id": "d",
+          "label": "*a notice*",
+          "correct": false,
+          "feedback": "Ainda não: *a notice* é um aviso escrito."
+        }
+      ]
+    },
+    {
+      "id": "ip-falsos-amigos-stand",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete com uma só palavra de cinco letras: **Não suporto este calor.** *I can't ___ this heat.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Support* é “apoiar”.",
+        "O verbo quer dizer também “estar de pé”."
+      ],
+      "solution": "***stand***: *I can't stand this heat.* Também se diz *I can't bear this heat* ou *I can't put up with this heat*. *Support* é “apoiar, sustentar”.",
+      "answers": [
+        "stand",
+        "I can't stand this heat",
+        "I cannot stand this heat"
+      ],
+      "feedback": [
+        {
+          "match": "support",
+          "message": "Quase: *support* é “apoiar”. Para “suportar, aguentar”, o verbo de cinco letras é *stand*."
+        },
+        {
+          "match": "bear",
+          "message": "Quase: *bear* também se diz, e muito bem, mas tem quatro letras. Procure o de cinco."
+        },
+        {
+          "match": "carry",
+          "message": "Ainda não: *carry* é “levar, carregar”. Pense no verbo que é também “estar de pé”."
+        }
+      ]
+    },
+    {
+      "id": "ip-falsos-amigos-latest",
+      "type": "choice",
+      "prompt": "Uma autora de Harare escreveu cinco livros e já trabalha no sexto. “Gostei muito do **último** livro dela.”",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Ela vai escrever outros: este é o mais recente.",
+        "*Last* fecha a série; qual superlativo quer dizer “mais recente”?"
+      ],
+      "solution": "***I loved her latest book.*** *Latest* é o mais recente; *last* pode fazer pensar que não haverá outro. *Ultimate* é “supremo, definitivo”, e *later* é “mais tarde”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I loved her ultimate book.*",
+          "correct": false,
+          "feedback": "Ainda não: *ultimate* é “supremo, definitivo”. O mais recente é *latest*."
+        },
+        {
+          "id": "b",
+          "label": "*I loved her latest book.*",
+          "correct": true,
+          "feedback": "Isso mesmo! O mais recente, com outros por vir."
+        },
+        {
+          "id": "c",
+          "label": "*I loved her later book.*",
+          "correct": false,
+          "feedback": "Quase: *later* compara dois momentos, “posterior”. O mais recente é *latest*."
+        },
+        {
+          "id": "d",
+          "label": "*I loved her eventual book.*",
+          "correct": false,
+          "feedback": "Ainda não: *eventual* é “final, que vem depois de muito tempo”."
+        }
+      ]
+    },
+    {
+      "id": "ip-falsos-amigos-currently",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **Atualmente ela trabalha numa fábrica.** (comece por *She*, use o presente simples e ponha *currently* antes do verbo)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Aqui há duas armadilhas: “atualmente” e “fábrica”.",
+        "*Fabric* é “tecido”. A palavra certa termina em *-tory*."
+      ],
+      "solution": "***She currently works in a factory.*** “Atualmente” é *currently* (e não *actually*), e “fábrica” é *factory* (e não *fabric*, “tecido”).",
+      "answers": [
+        "She currently works in a factory",
+        "She currently works at a factory"
+      ],
+      "feedback": [
+        {
+          "match": "She actually works in a factory",
+          "message": "Quase: *actually* é “na verdade”. Para “atualmente”, *currently*."
+        },
+        {
+          "match": "She currently works in a fabric",
+          "message": "Quase: *fabric* é “tecido”. “Fábrica” é *factory*."
+        },
+        {
+          "match": "She actually works in a fabric",
+          "message": "Ainda não: as duas palavras são falsos amigos. “Atualmente” é *currently*, e “fábrica” é *factory*."
+        },
+        {
+          "match": "She currently work in a factory",
+          "message": "Quase: com *she*, o verbo leva *-s*: *works*."
+        }
+      ]
+    }
+  ]
+}
