@@ -1,15 +1,15 @@
 import { LOCALE_META, type Locale } from "@lumenary/core/i18n";
-import { allCoreSets, coreSetFile, setName } from "@/lib/core-words";
 import { courses, href, i18n } from "@/lib/site";
+import { allSets, setFile, setName, vocabSummary } from "@/lib/vocab";
 
-// The static export writes two files per set of core words: /vocabulary/<course>/core/<level>-<set>.json,
+// The static export writes two files per set of words: /vocabulary/<course>/words/<level>-<set>.json,
 // which the vocabulary page loads to practise the set (src/components/VocabPractice.tsx), and the same
 // words as a plain HTML table, …/<level>-<set>.html, the set's word list without JavaScript.
 export const dynamic = "force-static";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return allCoreSets().flatMap(({ course, level, n }) => ["json", "html"].map((ext) => ({ course, file: `${setName(level, n)}.${ext}` })));
+  return allSets().flatMap(({ course, level, n }) => ["json", "html"].map((ext) => ({ course, file: `${setName(level, n)}.${ext}` })));
 }
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]!);
@@ -19,17 +19,20 @@ export async function GET(_request: Request, { params }: { params: Promise<{ cou
   const m = /^([a-c][12])-(\d{3})\.(json|html)$/.exec(file);
   if (!m) return new Response(null, { status: 404 });
   const [, level, num, ext] = m as unknown as [string, string, string, string];
-  const set = coreSetFile(course, level, Number(num));
+  const set = setFile(course, level, Number(num));
   if (ext === "json") return Response.json(set);
 
   const c = courses.getCourse(course, "lingua")!;
   const locale = c.course.locale as Locale;
   const t = await i18n.getT(locale);
   const short = c.course.levels.find((l) => l.id === level)?.short ?? level.toUpperCase();
-  const title = `${t("vocab.core.title")} · ${t("vocab.core.setTitle", { level: short, n: String(Number(num)) })}`;
+  const title = `${t("vocab.wordsTitle")} · ${t("vocab.core.setTitle", { level: short, n: String(Number(num)) })}`;
+  // a course with the lessons' words alone has nothing from wordfreq and Wiktionary to credit
+  const credit = vocabSummary(course) ? `<p><small>${esc(t("vocab.core.credit"))}</small></p>\n` : "";
   const dir = LOCALE_META[locale].dir;
+  const region = new Intl.DisplayNames([LOCALE_META[locale].intl], { type: "region" });
   const rows = set.words
-    .map((w) => `<tr><td lang="${esc(w.l)}" dir="auto">${esc(w.w)}${w.r || w.ro ? ` <small>${esc([w.r, w.ro].filter(Boolean).join(" · "))}</small>` : ""}</td><td>${esc(w.m)}</td></tr>`)
+    .map((w) => `<tr><td lang="${esc(w.l)}" dir="auto">${esc(w.w)}${w.r || w.ro ? ` <small>${esc([w.r, w.ro].filter(Boolean).join(" · "))}</small>` : ""}${w.g ? ` <small>${esc(region.of(w.g) ?? w.g)}</small>` : ""}</td><td>${esc(w.m)}</td></tr>`)
     .join("\n");
   const html = `<!doctype html>
 <html lang="${esc(LOCALE_META[locale].tag)}" dir="${dir}">
@@ -57,8 +60,7 @@ td:first-child{font-weight:600}small{display:block;font-weight:400;color:var(--m
 ${rows}
 </tbody>
 </table>
-<p><small>${esc(t("vocab.core.credit"))}</small></p>
-</body>
+${credit}</body>
 </html>
 `;
   return new Response(html, { headers: { "content-type": "text/html; charset=utf-8" } });

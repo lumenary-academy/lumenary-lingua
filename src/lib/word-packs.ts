@@ -1,10 +1,10 @@
 /**
- * Word packs: in the iOS and Android apps, each course's core words are downloaded level by level, as
- * data, from the website (lingua.lumenary.academy), and kept on the device for offline use; the apps no
- * longer carry them (scripts/mobile-web.mjs leaves out /vocabulary/<course>/core/). The website loads the
- * same files directly, as before.
+ * Word packs: in the iOS and Android apps, each course's words are downloaded level by level, as
+ * data, from the website (lingua.lumenary.academy), and kept on the device for offline use; the apps
+ * do not carry them (scripts/mobile-web.mjs leaves out /vocabulary/<course>/words/), but for the words the
+ * lessons teach (/vocabulary/<course>/lessons.json). The website loads the same files directly.
  *
- * A pack is one level of one course: its set files (/vocabulary/<course>/core/<level>-<set>.json), listed
+ * A pack is one level of one course: its set files (/vocabulary/<course>/words/<level>-<set>.json), listed
  * with their total size and a SHA-256 of their contents in /vocabulary/packs.json (written at build time
  * by src/app/vocabulary/packs.json/route.ts, and bundled in the apps). A download fetches every file
  * anonymously (no cookie, no identifier), checks the hash, and only then stores the files and the pack's

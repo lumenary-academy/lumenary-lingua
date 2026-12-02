@@ -9,9 +9,10 @@
  * - app.js opens other sites in the system browser and reads <Say> phrases aloud with the device's
  *   own voices (Android's WebView has no speech synthesis). It does nothing outside the apps.
  *
- * The apps carry every page and file of the site except the core words' and the names and places' set
- * files (/vocabulary/<course>/core/ and …/names-places/): those are word packs, downloaded level by level from the website when a
- * learner asks for them (src/lib/word-packs.ts). Their list, /vocabulary/packs.json, is carried.
+ * The apps carry every page and file of the site except the set files of the words and of the names and places
+ * (/vocabulary/<course>/words/ and …/names-places/): those are word packs, downloaded level by level from the
+ * website when a learner asks for them (src/lib/word-packs.ts). Their list, /vocabulary/packs.json, is carried, and
+ * so are each course's lesson words, /vocabulary/<course>/lessons.json.
  *
  * `npx cap sync` then copies mobile/www into ios/ and android/.
  */
@@ -38,7 +39,7 @@ export function forApp(html) {
 }
 
 /** Whether a file of the export (its path relative to out/, with /) goes into the apps: not the word packs. */
-export const forApps = (rel) => !/^vocabulary\/[^/]+\/(core|names-places)(\/|$)/.test(rel);
+export const forApps = (rel) => !/^vocabulary\/[^/]+\/(words|names-places)(\/|$)/.test(rel);
 
 function* files(dir) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {

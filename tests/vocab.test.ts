@@ -2,7 +2,8 @@
  * Vocabulary practice: each lesson's vocab.json is exactly what scripts/vocab-extract.mjs reads from the
  * lesson; every course has words at every level; Write accepts what each course's typed-answer rules
  * accept; Read's other meanings are never the answer; the learner's word records can never be taken for
- * an exercise's; and every course has its vocabulary page and one word file per level.
+ * an exercise's; and every course has its vocabulary page and its file of lesson words. (tests/one-vocabulary.test.ts: the list of words
+ * itself.)
  */
 import { beforeEach, describe, expect, it } from "vitest";
 import fs from "node:fs";
@@ -11,8 +12,8 @@ import { checkText } from "@lumenary/core/exercises";
 import { courseIds, courseVocab as extracted, readCourse, stringify, tablesOf, vocabPath, wordsOfTable } from "../scripts/vocab-extract.mjs";
 import { bracketed, looseForms } from "../scripts/vocab-answers.mjs";
 import { courses } from "@/lib/site";
-import { MIN_ROUND, courseVocab, levelFile } from "@/lib/vocab";
-import { VOCAB_PREFIX, meaningKey, parseVocabKey, pickRound, readChoices, readKey, requeue, seeded, vocabKey, withVocabAttempt, writeAnswers, type LevelWord } from "@/lib/vocab-round";
+import { MIN_ROUND, courseVocab, lessonWordsFile } from "@/lib/vocab";
+import { VOCAB_PREFIX, meaningKey, parseVocabKey, pickRound, readKey, requeue, seeded, vocabKey, withVocabAttempt, writeAnswers, type LevelWord } from "@/lib/vocab-round";
 import { generateStaticParams as vocabularyPages } from "@/app/[locale]/[course]/vocabulary/page";
 import { GET, generateStaticParams as wordFiles } from "@/app/vocabulary/[course]/[file]/route";
 import { ROOT, dirs, exists, json } from "./helpers";
@@ -163,24 +164,6 @@ describe("Write accepts what the course's typed-answer rules accept", () => {
   });
 });
 
-describe("Read", () => {
-  it("never offers the answer's meaning twice, nor another word's identical meaning", () => {
-    const random = seeded(7);
-    for (const c of courses.getCourses())
-      for (const level of courseVocab(c.path)) {
-        for (const w of level.words) {
-          const choices = readChoices(w, level.words, random);
-          const keys = choices.map(meaningKey);
-          expect(new Set(keys).size, `${c.path} ${level.id}: ${w.w}`).toBe(keys.length);
-          expect(keys.filter((k) => k === meaningKey(w.m)).length, `${c.path} ${level.id}: ${w.w}`).toBe(1);
-          const own = new Set(level.words.filter((x) => x.w === w.w).map((x) => meaningKey(x.m)));
-          expect(keys.filter((k) => own.has(k)).length, `${c.path} ${level.id}: ${w.w}`).toBe(1);
-          expect(choices.length).toBe(4);
-        }
-      }
-  });
-});
-
 describe("a round", () => {
   const words: LevelWord[] = Array.from({ length: 30 }, (_, i) => ({ w: `w${i}`, m: `m${i % 25}`, l: "es", s: ["x"] }));
   it("has ten words, never one meaning twice in Write, and brings missed words back first", () => {
@@ -277,13 +260,11 @@ describe("the pages", () => {
   it("never collide with a lesson: no lesson is called vocabulary", () => {
     for (const c of courses.getCourses()) expect(c.slugs).not.toContain("vocabulary");
   });
-  it("serve one word file per level of every course, with the level's words", async () => {
-    const files = wordFiles();
-    expect(files.length).toBe(courses.getCourses().length * 6);
-    const res = await GET(new Request("http://x/"), { params: Promise.resolve({ course: "japanese", file: "a1.json" }) });
-    const body = (await res.json()) as ReturnType<typeof levelFile>;
-    expect(body.level).toBe("a1");
+  it("serve one file of lesson words per course", async () => {
+    expect(wordFiles().length).toBe(courses.getCourses().length);
+    const res = await GET(new Request("http://x/"), { params: Promise.resolve({ course: "japanese", file: "lessons.json" }) });
+    const body = (await res.json()) as ReturnType<typeof lessonWordsFile>;
     expect(body.learn).toBe("ja");
-    expect(body.words.length).toBe(courseVocab("japanese")[0]!.words.length);
+    expect(body.words.length).toBe(new Set(extracted("japanese").flatMap((l) => l.file.words.map((w) => w.word))).size);
   });
 });

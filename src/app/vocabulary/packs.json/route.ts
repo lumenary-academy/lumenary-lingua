@@ -1,6 +1,6 @@
-import { packManifest } from "@/lib/core-words";
+import { packManifest } from "@/lib/vocab";
 
-// /vocabulary/packs.json: every course's core words as packs, one per level, with their files, size and
+// /vocabulary/packs.json: every course's words as packs, one per level, and its names and places, with their files, size and
 // SHA-256 (src/lib/word-packs.ts). The apps carry this file and download the packs from the website.
 export const dynamic = "force-static";
 

@@ -1,12 +1,14 @@
+import { sameSense } from "../../scripts/vocab-gloss.mjs";
+
 /**
- * Vocabulary practice in the browser, the pure part (no React, no storage): the words of a level as
- * the page loads them, how a round is chosen, Read's four meanings, Write's accepted answers, and the
+ * Vocabulary practice in the browser, the pure part (no React, no storage): the words of a set or a
+ * lesson as the page loads them, how a round is chosen, Read's four meanings, Write's accepted answers, and the
  * learner's record of each word in their optional progress.
  */
 
-/** One word of a level, as /vocabulary/<course>/<level>.json lists it. */
+/** One word, as /vocabulary/<course>/words/<level>-<set>.json and /vocabulary/<course>/lessons.json list it. */
 export interface LevelWord {
-  /** The word or phrase, as the lesson writes it. */
+  /** The word or phrase. */
   w: string;
   /** Its meaning, in the language the course is taught in. */
   m: string;
@@ -18,20 +20,45 @@ export interface LevelWord {
   ro?: string;
   /** The region it belongs to, when the lesson gives a form for each (BR, PT, GB, US, TW …). */
   g?: string;
-  /** The lessons it comes from (their slugs). */
+  /** The lessons that teach it (their slugs), if any. */
   s: string[];
+  /** Its level, in the course's lesson words (lessons.json): a lesson's word can be of an earlier level than the lesson. */
+  v?: string;
+  /** In lessons.json: the meaning (and region) a lesson gives it, where that is not `m`. */
+  lm?: Record<string, { m: string; g?: string }>;
   /** Other ways Write accepts it: its own widened forms and every word of the course with the same meaning. */
   a?: string[];
   /** The word as its progress record names it, when that is not `w`: a place or a person's name, "place:Alemania". */
   k?: string;
 }
 
-export interface VocabLevelFile {
+/** One set of a level (or of names and places). */
+export interface VocabSetFile {
   version: 1;
   course: string;
   learn: string;
   level: string;
+  set: number;
   words: LevelWord[];
+}
+/** Every word the course's lessons teach. */
+export interface LessonWordsFile {
+  version: 1;
+  course: string;
+  learn: string;
+  words: LevelWord[];
+}
+
+/** A lesson's words out of the course's lesson words, each with the meaning that lesson gives it. */
+export function wordsOfLesson(words: readonly LevelWord[], slug: string): LevelWord[] {
+  return words
+    .filter((w) => w.s.includes(slug))
+    .map((w) => {
+      const own = w.lm?.[slug];
+      if (!own) return w;
+      const { g: _g, ...rest } = w;
+      return { ...rest, m: own.m, ...(own.g ? { g: own.g } : {}) };
+    });
 }
 
 export type Mode = "read" | "write";
@@ -70,8 +97,9 @@ export function parseVocabKey(key: string): { mode: Mode; course: string; word: 
 
 /**
  * One word's record: how often it was answered right, and tried, and whether the last try missed; and
- * `in`, the levels whose practice it was answered right in (recorded since the vocabulary achievements;
- * older records have none, and count for no level).
+ * `in`, the level it was answered right in (recorded since the vocabulary achievements; older records have none,
+ * and count for no level). Until the lesson words and the core words became one list, `in` named the lesson's
+ * level or `core-<band>`, and could name several: `levelOfRecord` (src/lib/achievements.ts) reads those.
  */
 export interface VocabRecord {
   right: number;
@@ -153,23 +181,26 @@ export function pickRound(pool: readonly LevelWord[], opts: { mode: Mode; course
 }
 
 /**
- * Read's choices for a word: its meaning and three others from the same level, in random order. None of
- * the others is the same meaning (or the meaning of the same word elsewhere), and no two are alike.
- * Fewer than four when the level has too few distinct meanings.
+ * Read's choices for a word: its meaning and three others from the same set (or the same level's lessons), in random
+ * order. None of the others is the same meaning (or another meaning of the same word), and no two are alike. One
+ * that shares a part with the answer ("to speak" and "to speak, to talk") is offered only when there are too few
+ * others. Fewer than four when there are too few distinct meanings.
  */
 export function readChoices(word: LevelWord, pool: readonly LevelWord[], random: () => number = Math.random): string[] {
-  const own = new Set(pool.filter((x) => x.w === word.w).map((x) => meaningKey(x.m)));
-  own.add(meaningKey(word.m));
+  const meanings = (x: LevelWord) => [x.m, ...Object.values(x.lm ?? {}).map((v) => v.m)];
+  const own = [word, ...pool.filter((x) => x.w === word.w)].flatMap(meanings);
+  const taken = new Set(own.map(meaningKey));
   const others: string[] = [];
-  const taken = new Set(own);
+  const near: string[] = [];
   for (const x of shuffle(pool, random)) {
     const k = meaningKey(x.m);
     if (taken.has(k)) continue;
     taken.add(k);
-    others.push(x.m);
+    if (own.some((m) => sameSense(m, x.m))) near.push(x.m);
+    else others.push(x.m);
     if (others.length === 3) break;
   }
-  return shuffle([word.m, ...others], random);
+  return shuffle([word.m, ...[...others, ...near].slice(0, 3)], random);
 }
 
 /** Everything Write accepts for a word: the word, and its other forms. */

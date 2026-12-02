@@ -19,7 +19,7 @@ export function loadVocab(): VocabRecords {
   return (load() as StoreWithVocab).vocab ?? {};
 }
 
-/** Records one checked answer (Write's key or Read's), with the level practised; does nothing while progress is off. */
+/** Records one checked answer (Write's key or Read's), with the word's level; does nothing while progress is off. */
 export function recordWord(key: string, right: boolean, level?: string) {
   if (!isEnabled()) return;
   const store = load() as StoreWithVocab;

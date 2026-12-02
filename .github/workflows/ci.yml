@@ -29,8 +29,9 @@ jobs:
         run: npm run typecheck
 
       # The core-word lists (content/core-words/) against scripts/core-words.py's rules; no download, no wordfreq.
-      - name: Core words
-        run: python3 scripts/core-words.py --check && python3 scripts/names-places.py --check
+      # Then the lessons' words, and the one vocabulary made of both (content/vocabulary/).
+      - name: Words
+        run: python3 scripts/core-words.py --check && python3 scripts/names-places.py --check && node scripts/vocab-extract.mjs --check && node scripts/vocab-build.mjs --check
 
       - name: Tests
         run: npm test
