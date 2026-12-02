@@ -1,0 +1,479 @@
+{
+  "lesson": "meu-dia",
+  "exercises": [
+    {
+      "id": "ip-meu-dia-moro",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **Moro em Luanda.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "O sujeito não pode faltar.",
+        "“Morar” é *live*, e “em”, com uma cidade, é *in*."
+      ],
+      "solution": "***I live in Luanda.*** Em português basta “moro”; em inglês, o *I* é obrigatório, porque o verbo *live* sozinho não diz quem mora.",
+      "answers": [
+        "I live in Luanda"
+      ],
+      "feedback": [
+        {
+          "match": "Live in Luanda",
+          "message": "Quase: falta o sujeito: ***I** live in Luanda*."
+        },
+        {
+          "match": "I live at Luanda",
+          "message": "Quase: com uma cidade, use *in*: *I live **in** Luanda*."
+        },
+        {
+          "match": "I leave in Luanda",
+          "message": "Quase: *leave*, com “i” longo, é “sair”. Morar é *live*: *I live in Luanda*."
+        },
+        {
+          "match": "I lives in Luanda",
+          "message": "Quase: o *-s* é só para *he*, *she* e *it*: *I live in Luanda*."
+        }
+      ]
+    },
+    {
+      "id": "ip-meu-dia-goes",
+      "type": "choice",
+      "prompt": "Complete: *My brother ___ to school by bus.* (Meu irmão vai para a escola de ônibus / de autocarro.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*My brother* é *he*.",
+        "Com *go*, a terminação é *-es*."
+      ],
+      "solution": "***goes***. Com *he*, *she* ou *it*, o verbo ganha *-s*; em *go* e *do*, *-es*: *goes*, *does*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*go*",
+          "correct": false,
+          "feedback": "Quase: *my brother* é *he*, e o verbo precisa do *-s*."
+        },
+        {
+          "id": "b",
+          "label": "*gos*",
+          "correct": false,
+          "feedback": "Quase: a ideia é essa, mas *go* leva *-es*: *goes*."
+        },
+        {
+          "id": "c",
+          "label": "*goes*",
+          "correct": true,
+          "feedback": "Muito bem: *he goes*."
+        },
+        {
+          "id": "d",
+          "label": "*is go*",
+          "correct": false,
+          "feedback": "Ainda não: para um hábito, basta o verbo, sem *is*."
+        }
+      ]
+    },
+    {
+      "id": "ip-meu-dia-trabalha",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza: **Ela trabalha aqui.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Trabalhar” é *work*; “aqui” é *here*.",
+        "Com *she*, o verbo ganha uma letra."
+      ],
+      "solution": "***She works here.*** Com *he*, *she* e *it*, o presente simples leva *-s*. Em *works*, esse *-s* soa /s/, sem vogal a mais: uma sílaba só.",
+      "answers": [
+        "She works here"
+      ],
+      "feedback": [
+        {
+          "match": "She work here",
+          "message": "Quase: com *she*, o verbo leva *-s*: *She work**s** here*."
+        },
+        {
+          "match": "Works here",
+          "message": "Quase: falta o sujeito: ***She** works here*."
+        },
+        {
+          "match": "She is work here",
+          "message": "Quase: tire o *is* e ponha o *-s*: *She works here*."
+        },
+        {
+          "match": "She works hear",
+          "message": "Quase: *hear* é “ouvir”. “Aqui” é *here*: *She works here*."
+        }
+      ]
+    },
+    {
+      "id": "ip-meu-dia-nao-gosto",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza: **Não gosto de café.** (café: *coffee*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A negação precisa de *don't*.",
+        "*Like* não tem “de”."
+      ],
+      "solution": "***I don't like coffee.*** A forma inteira é *I do not like coffee*. O “não” do português vira *don't*, e o “de” some, porque *like* vai direto à coisa.",
+      "answers": [
+        "I don't like coffee",
+        "I do not like coffee"
+      ],
+      "feedback": [
+        {
+          "match": "I no like coffee",
+          "message": "Quase: o “não” de um verbo é *don't*: *I **don't** like coffee*."
+        },
+        {
+          "match": "I not like coffee",
+          "message": "Quase: falta o *do*: *I **do** not like coffee* ou *I don't like coffee*."
+        },
+        {
+          "match": "I don't like of coffee",
+          "message": "Quase: *like* não leva “de”: *I don't like coffee*."
+        },
+        {
+          "match": "Don't like coffee",
+          "message": "Quase: falta o sujeito: ***I** don't like coffee*."
+        }
+      ]
+    },
+    {
+      "id": "ip-meu-dia-does",
+      "type": "choice",
+      "prompt": "Complete: *What time ___ she get up?* (A que horas ela se levanta?)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A pergunta precisa de *do* ou *does*.",
+        "O sujeito é *she*."
+      ],
+      "solution": "***does***. Com *he*, *she* e *it*, a pergunta se faz com *does*, e o verbo fica sem *-s*: *What time does she get up?*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*does*",
+          "correct": true,
+          "feedback": "Isso mesmo: *does* com *she*, e *get up* sem *-s*."
+        },
+        {
+          "id": "b",
+          "label": "*do*",
+          "correct": false,
+          "feedback": "Quase: *do* é para *I*, *you*, *we* e *they*. Com *she*, é *does*."
+        },
+        {
+          "id": "c",
+          "label": "*is*",
+          "correct": false,
+          "feedback": "Ainda não: *is* não se junta a *get up* sem *-ing*. Para um hábito, use *does*."
+        },
+        {
+          "id": "d",
+          "label": "(nada)",
+          "correct": false,
+          "feedback": "Ainda não: em português a pergunta não tem palavra a mais; em inglês, tem."
+        }
+      ]
+    },
+    {
+      "id": "ip-meu-dia-fala-ingles",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Em uma loja, você pergunta: **Você fala inglês?** Escreva a pergunta em inglês, com *speak*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A pergunta começa com *Do*.",
+        "Ordem: *do* + sujeito + verbo + língua, com maiúscula."
+      ],
+      "solution": "***Do you speak English?*** O *do* abre a pergunta e não se traduz. Já o verbo *be* pergunta sozinho, sem *do*: *Are you English?*",
+      "answers": [
+        "Do you speak English"
+      ],
+      "feedback": [
+        {
+          "match": "You speak English",
+          "message": "Quase: falta o *do* na frente: ***Do** you speak English?*"
+        },
+        {
+          "match": "Speak you English",
+          "message": "Quase: só *be* troca de lugar com o sujeito. Aqui se usa *do*: *Do you speak English?*"
+        },
+        {
+          "match": "Are you speak English",
+          "message": "Quase: *are* não serve com *speak*. Use *do*: ***Do** you speak English?*"
+        },
+        {
+          "match": "Does you speak English",
+          "message": "Quase: *does* é para *he*, *she* e *it*. Com *you*: ***Do** you speak English?*"
+        }
+      ]
+    },
+    {
+      "id": "ip-meu-dia-ordem",
+      "type": "choice",
+      "prompt": "Qual frase diz bem **Sempre me levanto às seis**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Always* vem antes do verbo, mas depois do sujeito.",
+        "“Levantar-se” não tem “se” em inglês."
+      ],
+      "solution": "***I always get up at six.*** Sujeito, palavra de frequência, verbo, e o resto. Com *be*, a ordem muda: *I am always tired*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Always I get up me at six.*",
+          "correct": false,
+          "feedback": "Ainda não: *always* vem depois do sujeito, e *get up* não leva *me*."
+        },
+        {
+          "id": "b",
+          "label": "*I get always up at six.*",
+          "correct": false,
+          "feedback": "Quase: *always* vem antes do verbo inteiro: *always get up*."
+        },
+        {
+          "id": "c",
+          "label": "*I get up at six always.*",
+          "correct": false,
+          "feedback": "Quase: entende-se, mas o lugar natural é antes do verbo: *I always get up*."
+        },
+        {
+          "id": "d",
+          "label": "*I always get up at six.*",
+          "correct": true,
+          "feedback": "Exatamente: depois do sujeito e antes do verbo."
+        }
+      ]
+    },
+    {
+      "id": "ip-meu-dia-almocando",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Alguém telefona à uma da tarde. Diga, com *have* e *-ing*: **Estou almoçando.** (ou: **Estou a almoçar.**)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Almoçar” é *have lunch*.",
+        "Em *having*, o *e* de *have* cai. Comece com *I'm*."
+      ],
+      "solution": "***I'm having lunch.*** Para o que acontece agora: *be* e o verbo com *-ing*. “Almoçar” é *have lunch*, sem artigo, e o *e* mudo cai em *having*.",
+      "answers": [
+        "I'm having lunch",
+        "I am having lunch",
+        "I'm having my lunch",
+        "I am having my lunch"
+      ],
+      "feedback": [
+        {
+          "match": "I have lunch",
+          "message": "Quase: assim é um hábito, “almoço”. Para agora, use *-ing*: *I'm having lunch*."
+        },
+        {
+          "match": "I having lunch",
+          "message": "Quase: falta o verbo *be*: *I **am** having lunch*, ou *I'm having lunch*."
+        },
+        {
+          "match": "I'm haveing lunch",
+          "message": "Quase: o *e* mudo cai antes de *-ing*: *having*."
+        },
+        {
+          "match": "I'm having the lunch",
+          "message": "Quase: as refeições vêm sem artigo: *I'm having lunch*."
+        }
+      ]
+    },
+    {
+      "id": "ip-meu-dia-doesnt",
+      "type": "choice",
+      "prompt": "Complete: *He doesn't ___ meat.* (Ele não come carne.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Onde já está o *-s* nesta frase?",
+        "Depois de *doesn't*, o verbo fica sem nada."
+      ],
+      "solution": "***eat***. O *-s* já está em *does*; o verbo fica como no dicionário: *He eats*, mas *He doesn't eat*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*eats*",
+          "correct": false,
+          "feedback": "Quase: o *-s* já está em *doesn't*, e não aparece duas vezes."
+        },
+        {
+          "id": "b",
+          "label": "*eat*",
+          "correct": true,
+          "feedback": "Muito bem: depois de *doesn't*, o verbo simples."
+        },
+        {
+          "id": "c",
+          "label": "*eating*",
+          "correct": false,
+          "feedback": "Ainda não: *-ing* pede *be*: *He isn't eating*, “não está comendo”."
+        },
+        {
+          "id": "d",
+          "label": "*to eat*",
+          "correct": false,
+          "feedback": "Quase: depois de *doesn't* não se usa *to*."
+        }
+      ]
+    },
+    {
+      "id": "ip-meu-dia-dever",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza, com *my*: **Faço o meu dever de casa.** (ou: **Faço os meus trabalhos de casa.**) Use *homework*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "É uma tarefa: *make* ou *do*?",
+        "*Homework* não tem plural."
+      ],
+      "solution": "***I do my homework.*** Uma tarefa pede *do*; *make* é para o que se cria, como um bolo. *Homework* fica sempre no singular, mesmo que sejam muitos trabalhos.",
+      "answers": [
+        "I do my homework"
+      ],
+      "feedback": [
+        {
+          "match": "I make my homework",
+          "message": "Quase: uma tarefa pede *do*: *I **do** my homework*."
+        },
+        {
+          "match": "I do my homeworks",
+          "message": "Quase: *homework* não tem plural: *I do my homework*."
+        },
+        {
+          "match": "I do the my homework",
+          "message": "Quase: antes de *my* não há artigo: *I do my homework*."
+        },
+        {
+          "match": "Do my homework",
+          "message": "Quase: falta o sujeito: ***I** do my homework*."
+        }
+      ]
+    },
+    {
+      "id": "ip-meu-dia-som-es",
+      "type": "choice",
+      "prompt": "Em qual destes verbos a terminação soa /ɪz/ e forma uma **sílaba a mais**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Isso acontece depois de sons como “tch”, “x”, “s” e “z”.",
+        "Diga cada verbo sem o *-s* e ouça o último som."
+      ],
+      "solution": "***watches***, /ˈwɒtʃɪz/ (americano: /ˈwɑːtʃɪz/), duas sílabas. *Works* termina em /s/, e *lives* e *goes*, em /z/: uma sílaba cada um.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*works*",
+          "correct": false,
+          "feedback": "Ainda não: depois de /k/, só um /s/. *Works* tem uma sílaba."
+        },
+        {
+          "id": "b",
+          "label": "*lives*",
+          "correct": false,
+          "feedback": "Ainda não: depois de /v/, só um /z/. *Lives* tem uma sílaba."
+        },
+        {
+          "id": "c",
+          "label": "*watches*",
+          "correct": true,
+          "feedback": "Isso mesmo: depois de “tch”, vem /ɪz/."
+        },
+        {
+          "id": "d",
+          "label": "*goes*",
+          "correct": false,
+          "feedback": "Ainda não: apesar do *-es* escrito, *goes* soa com um só /z/ no fim."
+        }
+      ]
+    },
+    {
+      "id": "ip-meu-dia-gostando",
+      "type": "choice",
+      "prompt": "Você está lendo um livro e gosta dele. Qual é a forma mais geral de dizer **Estou gostando deste livro**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Os verbos de gosto e de vontade costumam ficar no presente simples.",
+        "*Like* não leva *of*."
+      ],
+      "solution": "***I like this book.*** *Like*, *want*, *need*, *know* e *understand* costumam ficar no presente simples, mesmo quando falamos de agora.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I'm liking this book.*",
+          "correct": false,
+          "feedback": "Quase: é a forma do português. Com *like*, o mais geral é o presente simples."
+        },
+        {
+          "id": "b",
+          "label": "*I like this book.*",
+          "correct": true,
+          "feedback": "Muito bem: presente simples, mesmo para agora."
+        },
+        {
+          "id": "c",
+          "label": "*I'm liking of this book.*",
+          "correct": false,
+          "feedback": "Ainda não: nem *-ing* nem *of* com *like*."
+        },
+        {
+          "id": "d",
+          "label": "*I like of this book.*",
+          "correct": false,
+          "feedback": "Quase: o tempo está bom, mas o “de” não passa: *I like this book*."
+        }
+      ]
+    },
+    {
+      "id": "ip-meu-dia-profissao",
+      "type": "choice",
+      "prompt": "Em uma festa, você quer saber a **profissão** de alguém. O que pergunta?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A profissão é um hábito, não algo deste momento.",
+        "A pergunta tem dois *do*: um que avisa e um que quer dizer “fazer”."
+      ],
+      "solution": "***What do you do?*** O primeiro *do* faz a pergunta; o segundo quer dizer “fazer”. *What are you doing?* pergunta o que a pessoa está fazendo agora.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*What are you doing?*",
+          "correct": false,
+          "feedback": "Quase: assim você pergunta o que a pessoa está fazendo neste momento."
+        },
+        {
+          "id": "b",
+          "label": "*What you do?*",
+          "correct": false,
+          "feedback": "Quase: falta o *do* que faz a pergunta: *What **do** you do?*"
+        },
+        {
+          "id": "c",
+          "label": "*What do you make?*",
+          "correct": false,
+          "feedback": "Quase: *make* é criar ou fabricar. Para a profissão, use *do*."
+        },
+        {
+          "id": "d",
+          "label": "*What do you do?*",
+          "correct": true,
+          "feedback": "Exatamente: dois *do*, cada um com o seu papel."
+        }
+      ]
+    }
+  ]
+}
