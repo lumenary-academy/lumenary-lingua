@@ -1,0 +1,456 @@
+{
+  "lesson": "mozhno-i-nuzhno",
+  "exercises": [
+    {
+      "id": "ar-mozhno-i-nuzhno-bez-to",
+      "type": "choice",
+      "prompt": "Гульнара умеет печь хлеб. Какая фраза построена правильно?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "После модального глагола нет *to*.",
+        "У *can* не бывает окончания *-s*, даже с *Gulnara*."
+      ],
+      "solution": "***Gulnara can bake bread.*** У модального глагола нет *-s*, а следующий глагол стоит без *to*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Gulnara cans bake bread.*",
+          "correct": false,
+          "feedback": "Почти: порядок верный, но у *can* нет *-s*."
+        },
+        {
+          "id": "b",
+          "label": "*Gulnara can to bake bread.*",
+          "correct": false,
+          "feedback": "Почти: уберите *to* после *can*."
+        },
+        {
+          "id": "c",
+          "label": "*Gulnara can bake bread.*",
+          "correct": true,
+          "feedback": "Верно: *can* без *-s* и глагол без *to*."
+        }
+      ]
+    },
+    {
+      "id": "ar-mozhno-i-nuzhno-sest",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Спросите разрешения, начиная с *Can*: **Можно здесь сесть?** (сесть здесь — *sit here*; речь о вас)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "По-английски нужно сказать, кто сядет.",
+        "Порядок: *Can*, потом *I*, потом глагол без *to*."
+      ],
+      "solution": "***Can I sit here?*** По-русски подлежащего нет, по-английски оно обязательно: *I*.",
+      "answers": [
+        "Can I sit here",
+        "Can I sit here, please",
+        "Can I sit here please",
+        "Can I please sit here",
+        "Can we sit here"
+      ],
+      "feedback": [
+        {
+          "match": "Can sit here",
+          "message": "Почти: не хватает подлежащего: *Can **I** sit here?*"
+        },
+        {
+          "match": "Can I to sit here",
+          "message": "Почти: после *can* нет *to*."
+        },
+        {
+          "match": "Can I sit down here",
+          "message": "Почти: так тоже говорят, но в задании *sit here*."
+        }
+      ]
+    },
+    {
+      "id": "ar-mozhno-i-nuzhno-ne-nuzhno",
+      "type": "choice",
+      "prompt": "Вход в сад бесплатный. Что скажет сторож Олегу?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Сторож ничего не запрещает.",
+        "«Не обязательно» — это отрицание от *have to*."
+      ],
+      "solution": "***You don't have to pay.*** Платить не нужно, но это не запрещено. *You mustn't pay* запрещало бы платить.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*You don't have to pay.*",
+          "correct": true,
+          "feedback": "Верно: платить не обязательно."
+        },
+        {
+          "id": "b",
+          "label": "*You mustn't pay.*",
+          "correct": false,
+          "feedback": "Пока нет: это «платить запрещено»."
+        },
+        {
+          "id": "c",
+          "label": "*You can't pay.*",
+          "correct": false,
+          "feedback": "Пока нет: это «вы не можете заплатить»."
+        },
+        {
+          "id": "d",
+          "label": "*You haven't pay.*",
+          "correct": false,
+          "feedback": "Почти: отрицание от *have to* строится с *don't*, и *to* остаётся."
+        }
+      ]
+    },
+    {
+      "id": "ar-mozhno-i-nuzhno-need",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с глаголом *need*: **Марку нужны новые ботинки.** (новые ботинки — *new shoes*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Тот, кому нужно, по-английски — подлежащее.",
+        "С *Mark* у обычного глагола появляется *-s*."
+      ],
+      "solution": "***Mark needs new shoes.*** Русский дательный «Марку» становится подлежащим, а *need* здесь обычный глагол, поэтому *-s*.",
+      "answers": [
+        "Mark needs new shoes",
+        "Mark needs some new shoes",
+        "Mark needs a new pair of shoes",
+        "Mark needs a pair of new shoes"
+      ],
+      "feedback": [
+        {
+          "match": "Mark need new shoes",
+          "message": "Почти: с *Mark* нужно *-s*: *needs*."
+        },
+        {
+          "match": "Mark needs the new shoes",
+          "message": "Почти: ботинки ещё не определённые, поэтому без *the*."
+        },
+        {
+          "match": "To Mark needs new shoes",
+          "message": "Почти: «Марку» — просто *Mark*, без предлога."
+        }
+      ]
+    },
+    {
+      "id": "ar-mozhno-i-nuzhno-vyyti",
+      "type": "choice",
+      "prompt": "Лифт стоит между этажами. Нина звонит мастеру: **Отсюда нельзя выйти!** Что она скажет?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Никто не запрещает Нине выходить.",
+        "Это невозможность, а не запрет."
+      ],
+      "solution": "***I can't get out!*** Русское «нельзя выйти» здесь значит «невозможно», это *can't*. *Mustn't* — только запрет.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I mustn't get out!*",
+          "correct": false,
+          "feedback": "Пока нет: это «мне запрещено выходить»."
+        },
+        {
+          "id": "b",
+          "label": "*I don't have to get out!*",
+          "correct": false,
+          "feedback": "Пока нет: это «мне не обязательно выходить»."
+        },
+        {
+          "id": "c",
+          "label": "*I shouldn't get out!*",
+          "correct": false,
+          "feedback": "Пока нет: это «мне не стоит выходить»."
+        },
+        {
+          "id": "d",
+          "label": "*I can't get out!*",
+          "correct": true,
+          "feedback": "Отлично: это невозможно, значит *can't*."
+        }
+      ]
+    },
+    {
+      "id": "ar-mozhno-i-nuzhno-prishlos",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте два слова: *The lift was out of order, so we ___ take the stairs.* (Лифт не работал, и нам **пришлось** идти по лестнице.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "У *must* нет прошедшего времени.",
+        "Возьмите *have to* и поставьте *have* в прошедшее."
+      ],
+      "solution": "***had to***: *we had to take the stairs.* «Пришлось» — это прошедшее от *have to*.",
+      "answers": [
+        "had to"
+      ],
+      "feedback": [
+        {
+          "match": "must",
+          "message": "Пока нет: у *must* нет прошедшего. Нужны два слова."
+        },
+        {
+          "match": "have to",
+          "message": "Почти: речь о прошлом, поставьте *have* в прошедшее время."
+        },
+        {
+          "match": "had",
+          "message": "Почти: не хватает *to*."
+        }
+      ]
+    },
+    {
+      "id": "ar-mozhno-i-nuzhno-smogli",
+      "type": "choice",
+      "prompt": "*It was dark, but Denis ___ find the path.* (Было темно, но Денис **сумел** найти тропинку.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Это один случай: человек постарался, и у него получилось.",
+        "*Could* говорит об умении вообще."
+      ],
+      "solution": "***managed to.*** Один раз получилось — *managed to* или *was able to*. *Could* для одного удачного случая не подходит.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*could*",
+          "correct": false,
+          "feedback": "Почти: *could* — про умение вообще, а здесь один удачный случай."
+        },
+        {
+          "id": "b",
+          "label": "*managed to*",
+          "correct": true,
+          "feedback": "Верно: было трудно, но получилось."
+        },
+        {
+          "id": "c",
+          "label": "*can*",
+          "correct": false,
+          "feedback": "Пока нет: рассказ о прошлом."
+        },
+        {
+          "id": "d",
+          "label": "*was allowed to*",
+          "correct": false,
+          "feedback": "Пока нет: это «ему разрешили»."
+        }
+      ]
+    },
+    {
+      "id": "ar-mozhno-i-nuzhno-vrach",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Дайте совет с *should*: **Вам стоит сходить к врачу.** (*see a doctor*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Подлежащее — *you*.",
+        "После *should* глагол без *to*."
+      ],
+      "solution": "***You should see a doctor.*** «Вам стоит» — *you should*, и сразу глагол.",
+      "answers": [
+        "You should see a doctor",
+        "You should see the doctor",
+        "You should go to see a doctor",
+        "You should go and see a doctor",
+        "You should go see a doctor"
+      ],
+      "feedback": [
+        {
+          "match": "You should to see a doctor",
+          "message": "Почти: после *should* нет *to*."
+        },
+        {
+          "match": "You should see doctor",
+          "message": "Почти: *doctor* — исчисляемое слово, нужен артикль."
+        },
+        {
+          "match": "To you should see a doctor",
+          "message": "Почти: «вам» здесь просто *you*."
+        }
+      ]
+    },
+    {
+      "id": "ar-mozhno-i-nuzhno-mind",
+      "type": "choice",
+      "prompt": "Сосед по купе спрашивает: *Do you mind if I switch off the light?* Вы **не против**. Что ответить?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Вопрос значит: «Вы будете против?»",
+        "Не против — значит *No*."
+      ],
+      "solution": "***No, not at all.*** *Do you mind* спрашивает, будете ли вы против. Согласие — это *No*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Yes, I mind.*",
+          "correct": false,
+          "feedback": "Пока нет: это «да, я против»."
+        },
+        {
+          "id": "b",
+          "label": "*Yes, you can't.*",
+          "correct": false,
+          "feedback": "Пока нет: *you can't* — «нельзя»."
+        },
+        {
+          "id": "c",
+          "label": "*No, not at all.*",
+          "correct": true,
+          "feedback": "Отлично: «нет, нисколько не против»."
+        }
+      ]
+    },
+    {
+      "id": "ar-mozhno-i-nuzhno-sneg",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с *might*, начиная с *It*: **Сегодня вечером может пойти снег.** (идти о снеге — *snow*, сегодня вечером — *tonight*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Это «возможно», поэтому *might*.",
+        "*Snow* здесь глагол, и *to* перед ним нет."
+      ],
+      "solution": "***It might snow tonight.*** Возможность в будущем — *might* или *may*, а глагол без *to* и без *will*.",
+      "answers": [
+        "It might snow tonight",
+        "It might snow this evening"
+      ],
+      "feedback": [
+        {
+          "match": "It can snow tonight",
+          "message": "Почти: *can* — о том, что бывает вообще. О сегодняшнем вечере говорят с *might*."
+        },
+        {
+          "match": "It may snow tonight",
+          "message": "Почти: так тоже верно, но задание просит *might*."
+        },
+        {
+          "match": "It might to snow tonight",
+          "message": "Почти: после *might* нет *to*."
+        },
+        {
+          "match": "It might be snow tonight",
+          "message": "Почти: *snow* здесь сам глагол, *be* не нужно."
+        }
+      ]
+    },
+    {
+      "id": "ar-mozhno-i-nuzhno-dolg",
+      "type": "choice",
+      "prompt": "Ольга заплатила за обед Лейлы. Как Лейла скажет: **Я должна тебе восемь евро**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Это не обязанность и не план, а деньги.",
+        "Для долга есть отдельный глагол из трёх букв."
+      ],
+      "solution": "***I owe you eight euros.*** Денежный долг — *owe*. *Must* и *have to* требуют после себя другого глагола.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I must you eight euros.*",
+          "correct": false,
+          "feedback": "Пока нет: после *must* нужен глагол, а денежный долг — это *owe*."
+        },
+        {
+          "id": "b",
+          "label": "*I owe you eight euros.*",
+          "correct": true,
+          "feedback": "Отлично: *owe* — «быть должным»."
+        },
+        {
+          "id": "c",
+          "label": "*I should you eight euros.*",
+          "correct": false,
+          "feedback": "Пока нет: *should* — совет, и после него нужен глагол."
+        },
+        {
+          "id": "d",
+          "label": "*I'm supposed to you eight euros.*",
+          "correct": false,
+          "feedback": "Пока нет: *be supposed to* — о плане или правиле."
+        }
+      ]
+    },
+    {
+      "id": "ar-mozhno-i-nuzhno-smogu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, начиная с *I'll*: **Завтра я смогу прийти.** (прийти — *come*, «завтра» поставьте в конец)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Will* и *can* рядом не стоят.",
+        "Замените *can* на *be able to*."
+      ],
+      "solution": "***I'll be able to come tomorrow.*** У *can* нет будущего времени, его заменяет *be able to*.",
+      "answers": [
+        "I'll be able to come tomorrow",
+        "I will be able to come tomorrow"
+      ],
+      "feedback": [
+        {
+          "match": "I'll can come tomorrow",
+          "message": "Почти: два модальных глагола рядом не стоят. Возьмите *be able to*."
+        },
+        {
+          "match": "I'll able to come tomorrow",
+          "message": "Почти: не хватает *be*: *I'll **be** able to*."
+        },
+        {
+          "match": "I'll be able come tomorrow",
+          "message": "Почти: не хватает *to*: *able **to** come*."
+        }
+      ]
+    },
+    {
+      "id": "ar-mozhno-i-nuzhno-prosba",
+      "type": "choice",
+      "prompt": "Вы просите незнакомого человека в поезде помочь с чемоданом. Какая фраза звучит вежливее всего?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Слово *please* само по себе не делает приказ просьбой.",
+        "Просьбу превращают в вопрос."
+      ],
+      "solution": "***Excuse me, could you help me with my suitcase, please?*** Вопрос с *could* оставляет человеку выбор, поэтому он вежливее приказа с *please*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Excuse me, could you help me with my suitcase, please?*",
+          "correct": true,
+          "feedback": "Отлично: обращение, вопрос и *please*."
+        },
+        {
+          "id": "b",
+          "label": "*Help me with my suitcase, please.*",
+          "correct": false,
+          "feedback": "Почти: *please* есть, но это всё ещё приказ."
+        },
+        {
+          "id": "c",
+          "label": "*You must help me with my suitcase, please.*",
+          "correct": false,
+          "feedback": "Пока нет: *you must* — «вы обязаны»."
+        },
+        {
+          "id": "d",
+          "label": "*I need that you help me with my suitcase.*",
+          "correct": false,
+          "feedback": "Пока нет: так по-английски не строят, и просьба звучит как требование."
+        }
+      ]
+    }
+  ]
+}
