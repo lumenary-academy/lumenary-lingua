@@ -1,0 +1,352 @@
+{
+  "lesson": "racines-et-schemes",
+  "exercises": [
+    {
+      "id": "af-racines-bibliotheque",
+      "type": "choice",
+      "prompt": "Quelle est la racine de مَكْتَبَة (*maktaba*, bibliothèque) ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ôtez d’abord ة et le *ma-* des noms de lieu.",
+        "C’est aussi la racine de كِتَاب (*kitāb*)."
+      ],
+      "options": [
+        { "id": "a", "label": "م ك ت (*m-k-t*)", "correct": false, "feedback": "Pas encore : le *m-* vient du schème *mafʿala*, le lieu." },
+        { "id": "b", "label": "ك ت ب (*k-t-b*)", "correct": true, "feedback": "Oui : le lieu où l’on trouve ce qui est écrit." },
+        { "id": "c", "label": "ت ب ة (*t-b-t*)", "correct": false, "feedback": "Pas encore : ة est une terminaison, pas une lettre de la racine." }
+      ],
+      "solution": "**ك ت ب** (*k-t-b*), « écrire ». Le *ma-* et le ة appartiennent au schème *mafʿala*."
+    },
+    {
+      "id": "af-racines-fail",
+      "type": "choice",
+      "prompt": "La racine خ ر ج (*kh-r-j*) veut dire « sortir ». Que veut dire, selon son schème, خَارِج (*khārij*) ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Reconnaissez le moule : première lettre, *ā*, deuxième lettre, *i*, troisième lettre.",
+        "C’est *fāʿil*."
+      ],
+      "options": [
+        { "id": "a", "label": "le lieu par où l’on sort", "correct": false, "feedback": "Pas encore : le lieu commence par *ma-* : مَخْرَج (*makhraj*), la sortie." },
+        { "id": "b", "label": "ce qu’on a fait sortir", "correct": false, "feedback": "Pas encore : ce qui subit l’action suit *mafʿūl*." },
+        { "id": "c", "label": "celui qui sort", "correct": true, "feedback": "Oui : *fāʿil*, celui qui fait." }
+      ],
+      "solution": "**خَارِج** (*khārij*), « qui sort », sur le schème *fāʿil*. Le lieu, lui, est مَخْرَج (*makhraj*)."
+    },
+    {
+      "id": "af-racines-boulanger",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Formez le nom de métier « boulanger » : racine خ ب ز (*kh-b-z*), schème فَعَّال (*faʿʿāl*).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La deuxième lettre est doublée (chadda), puis vient un *ā* long.",
+        "*kh* + *a* + *bb* + *ā* + *z*."
+      ],
+      "answers": [
+        "خَبَّاز",
+        "خباز",
+        "خَبَّازٌ",
+        "الْخَبَّازُ",
+        "الخباز",
+        "khabbāz",
+        "khabbaz",
+        "khabbaaz"
+      ],
+      "feedback": [
+        { "match": "خَابِز", "message": "Presque : c’est le schème *fāʿil*. Ici, on demande *faʿʿāl* : خَبَّاز." },
+        { "match": "خابز", "message": "Presque : c’est le schème *fāʿil*. Ici, on demande *faʿʿāl* : خَبَّاز." },
+        { "match": "khabāz", "message": "Presque : la lettre du milieu est doublée : *khabbāz*." },
+        { "match": "khabaz", "message": "Presque : la lettre du milieu est doublée : *khabbāz*." },
+        { "match": "khabaaz", "message": "Presque : la lettre du milieu est doublée : *khabbāz*." },
+        { "match": "مَخْبَز", "message": "مَخْبَز (*makhbaz*) est le lieu, la boulangerie. Le métier : خَبَّاز." },
+        { "match": "مخبز", "message": "مَخْبَز (*makhbaz*) est le lieu, la boulangerie. Le métier : خَبَّاز." }
+      ],
+      "solution": "**خَبَّاز** (*khabbāz*). La lettre doublée dit que l’on fait la chose encore et encore."
+    },
+    {
+      "id": "af-racines-cuisine",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Formez le nom de lieu « cuisine » : racine ط ب خ (*ṭ-b-kh*), schème مَفْعَل (*mafʿal*).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Un nom de lieu commence par *ma-*.",
+        "Après *ma-*, les deux premières lettres se suivent sans voyelle : *maṭb-*."
+      ],
+      "answers": [
+        "مَطْبَخ",
+        "مطبخ",
+        "مَطْبَخٌ",
+        "الْمَطْبَخُ",
+        "المطبخ",
+        "maṭbakh",
+        "matbakh"
+      ],
+      "feedback": [
+        { "match": "طَبَّاخ", "message": "طَبَّاخ (*ṭabbākh*) est le cuisinier. Le lieu commence par *ma-* : مَطْبَخ." },
+        { "match": "طباخ", "message": "طَبَّاخ (*ṭabbākh*) est le cuisinier. Le lieu commence par *ma-* : مَطْبَخ." },
+        { "match": "مَطْبُوخ", "message": "مَطْبُوخ (*maṭbūkh*) veut dire « cuit ». Le lieu n’a pas de voyelle longue : مَطْبَخ." },
+        { "match": "مطبوخ", "message": "مَطْبُوخ (*maṭbūkh*) veut dire « cuit ». Le lieu n’a pas de voyelle longue : مَطْبَخ." },
+        { "match": "مَطْبَخَة", "message": "Presque : ici, le lieu suit *mafʿal*, sans ة : مَطْبَخ." },
+        { "match": "مطبخة", "message": "Presque : ici, le lieu suit *mafʿal*, sans ة : مَطْبَخ." }
+      ],
+      "solution": "**مَطْبَخ** (*maṭbakh*), comme مَلْعَب (*malʿab*, stade) et مَطْعَم (*maṭʿam*, restaurant)."
+    },
+    {
+      "id": "af-racines-cle",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Formez le nom d’outil « clé » : racine ف ت ح (*f-t-ḥ*, ouvrir), schème مِفْعَال (*mifʿāl*).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Un nom d’outil commence par *mi-*, un nom de lieu par *ma-*.",
+        "La voyelle longue *ā* vient avant la dernière lettre."
+      ],
+      "answers": [
+        "مِفْتَاح",
+        "مفتاح",
+        "مِفْتَاحٌ",
+        "الْمِفْتَاحُ",
+        "المفتاح",
+        "miftāḥ",
+        "miftah",
+        "miftaah"
+      ],
+      "feedback": [
+        { "match": "مَفْتُوح", "message": "مَفْتُوح (*maftūḥ*) veut dire « ouvert ». L’outil suit *mifʿāl* : مِفْتَاح." },
+        { "match": "مفتوح", "message": "مَفْتُوح (*maftūḥ*) veut dire « ouvert ». L’outil suit *mifʿāl* : مِفْتَاح." },
+        { "match": "maftāḥ", "message": "Presque : pour un outil, la première voyelle est *i* : *miftāḥ*." },
+        { "match": "maftah", "message": "Presque : pour un outil, la première voyelle est *i* : *miftāḥ*." },
+        { "match": "maftaah", "message": "Presque : pour un outil, la première voyelle est *i* : *miftāḥ*." },
+        { "match": "فَتَّاح", "message": "Presque : c’est le schème *faʿʿāl*. L’outil commence par *mi-* : مِفْتَاح." },
+        { "match": "فتاح", "message": "Presque : c’est le schème *faʿʿāl*. L’outil commence par *mi-* : مِفْتَاح." }
+      ],
+      "solution": "**مِفْتَاح** (*miftāḥ*), ce qui sert à ouvrir. De même مِنْشَار (*minshār*), ce qui sert à scier."
+    },
+    {
+      "id": "af-racines-boisson",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "« Ce qui est bu » : formez « boisson » avec la racine ش ر ب (*sh-r-b*) et le schème مَفْعُول (*mafʿūl*).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Ma-* au début, *ū* long avant la dernière lettre.",
+        "Comme مَكْتُوب (*maktūb*, écrit)."
+      ],
+      "answers": [
+        "مَشْرُوب",
+        "مشروب",
+        "مَشْرُوبٌ",
+        "الْمَشْرُوبُ",
+        "المشروب",
+        "mashrūb",
+        "mashrub",
+        "mashruub",
+        "machroub"
+      ],
+      "feedback": [
+        { "match": "شَارِب", "message": "شَارِب (*shārib*) est celui qui boit. Ce qui est bu : مَشْرُوب." },
+        { "match": "شارب", "message": "شَارِب (*shārib*) est celui qui boit. Ce qui est bu : مَشْرُوب." },
+        { "match": "شَرَاب", "message": "شَرَاب (*sharāb*) veut bien dire « boisson », mais il suit un autre schème. Avec *mafʿūl* : مَشْرُوب." },
+        { "match": "شراب", "message": "شَرَاب (*sharāb*) veut bien dire « boisson », mais il suit un autre schème. Avec *mafʿūl* : مَشْرُوب." },
+        { "match": "مَشْرَب", "message": "مَشْرَب (*mashrab*) est le lieu où l’on boit. Avec *mafʿūl* : مَشْرُوب." },
+        { "match": "مشرب", "message": "مَشْرَب (*mashrab*) est le lieu où l’on boit. Avec *mafʿūl* : مَشْرُوب." }
+      ],
+      "solution": "**مَشْرُوب** (*mashrūb*). Le participe passif désigne ce qui subit l’action."
+    },
+    {
+      "id": "af-racines-cle-porte",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez, en commençant par le verbe : « La clé ouvre la porte. » (ouvrir : فَتَحَ · يَفْتَحُ, *fataḥa · yaftaḥu* ; la clé : الْمِفْتَاحُ, *al-miftāḥu* ; la porte : الْبَابَ, *al-bāba*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Le présent de « il ouvre » est *yaftaḥu*.",
+        "Verbe, puis sujet, puis complément."
+      ],
+      "answers": [
+        "يَفْتَحُ الْمِفْتَاحُ الْبَابَ",
+        "يفتح المفتاح الباب",
+        "yaftaḥu l-miftāḥu l-bāb",
+        "yaftaḥu l miftāḥu l bāb",
+        "yaftaḥu lmiftāḥu lbāb",
+        "yaftahu l-miftahu l-bab",
+        "yaftahu l miftahu l bab",
+        "yaftahu lmiftahu lbab",
+        "yaftahu l-miftaahu l-baab",
+        "yaftahu l miftaahu l baab",
+        "yaftahu lmiftaahu lbaab",
+        "yaftahou l-miftahou l-bab",
+        "yaftahou l miftahou l bab",
+        "yaftahou lmiftahou lbab",
+        "yaftahou l-miftaahou l-baab",
+        "yaftahou l miftaahou l baab",
+        "yaftahou lmiftaahou lbaab",
+        "yaftaḥu l-miftāḥu l-bāba",
+        "yaftaḥu l miftāḥu l bāba",
+        "yaftaḥu lmiftāḥu lbāba",
+        "yaftahu l-miftahu l-baba",
+        "yaftahu l miftahu l baba",
+        "yaftahu lmiftahu lbaba",
+        "yaftahu l-miftaahu l-baaba",
+        "yaftahu l miftaahu l baaba",
+        "yaftahu lmiftaahu lbaaba",
+        "yaftahou l-miftahou l-baba",
+        "yaftahou l miftahou l baba",
+        "yaftahou lmiftahou lbaba",
+        "yaftahou l-miftaahou l-baaba",
+        "yaftahou l miftaahou l baaba",
+        "yaftahou lmiftaahou lbaaba",
+        "yaftaḥu al-miftāḥu al-bāb",
+        "yaftaḥu al miftāḥu al bāb",
+        "yaftaḥu almiftāḥu albāb",
+        "yaftahu al-miftahu al-bab",
+        "yaftahu al miftahu al bab",
+        "yaftahu almiftahu albab",
+        "yaftahu al-miftaahu al-baab",
+        "yaftahu al miftaahu al baab",
+        "yaftahu almiftaahu albaab",
+        "yaftahou al-miftahou al-bab",
+        "yaftahou al miftahou al bab",
+        "yaftahou almiftahou albab",
+        "yaftahou al-miftaahou al-baab",
+        "yaftahou al miftaahou al baab",
+        "yaftahou almiftaahou albaab",
+        "yaftaḥu al-miftāḥ al-bāb",
+        "yaftaḥu al miftāḥ al bāb",
+        "yaftaḥu almiftāḥ albāb",
+        "yaftahu al-miftah al-bab",
+        "yaftahu al miftah al bab",
+        "yaftahu almiftah albab",
+        "yaftahu al-miftaah al-baab",
+        "yaftahu al miftaah al baab",
+        "yaftahu almiftaah albaab",
+        "yaftahou al-miftah al-bab",
+        "yaftahou al miftah al bab",
+        "yaftahou almiftah albab",
+        "yaftahou al-miftaah al-baab",
+        "yaftahou al miftaah al baab",
+        "yaftahou almiftaah albaab"
+      ],
+      "feedback": [
+        { "match": "الْمِفْتَاحُ يَفْتَحُ الْبَابَ", "message": "Cette phrase est juste, mais ici le verbe doit venir d’abord : يَفْتَحُ الْمِفْتَاحُ الْبَابَ." },
+        { "match": "المفتاح يفتح الباب", "message": "Cette phrase est juste, mais ici le verbe doit venir d’abord : يَفْتَحُ الْمِفْتَاحُ الْبَابَ." },
+        { "match": "تَفْتَحُ الْمِفْتَاحُ الْبَابَ", "message": "Presque : *miftāḥ* est masculin (« clé » est féminin en français !) : يَفْتَحُ." },
+        { "match": "تفتح المفتاح الباب", "message": "Presque : *miftāḥ* est masculin (« clé » est féminin en français !) : يَفْتَحُ." },
+        { "match": "فَتَحَ الْمِفْتَاحُ الْبَابَ", "message": "Presque : فَتَحَ veut dire « il a ouvert ». Au présent : يَفْتَحُ." },
+        { "match": "فتح المفتاح الباب", "message": "Presque : فَتَحَ veut dire « il a ouvert ». Au présent : يَفْتَحُ." }
+      ],
+      "solution": "**يَفْتَحُ الْمِفْتَاحُ الْبَابَ.** (*Yaftaḥu l-miftāḥu l-bāb.*) Trois mots, et deux fois la racine *f-t-ḥ*."
+    },
+    {
+      "id": "af-racines-darrasa",
+      "type": "choice",
+      "prompt": "دَرَسَ (*darasa*) veut dire « il a étudié ». Que veut dire دَرَّسَ (*darrasa*) ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La chadda ajoute souvent « faire ».",
+        "Faire étudier quelqu’un, c’est…"
+      ],
+      "options": [
+        { "id": "a", "label": "il a enseigné", "correct": true, "feedback": "Oui : faire étudier, c’est enseigner." },
+        { "id": "b", "label": "il a beaucoup étudié", "correct": false, "feedback": "Pas encore : ici la chadda veut dire « faire faire »." },
+        { "id": "c", "label": "il n’a pas étudié", "correct": false, "feedback": "Pas encore : la chadda ne nie rien ; la négation est un mot à part." }
+      ],
+      "solution": "**Il a enseigné.** D’où مُدَرِّس (*mudarris*), celui qui enseigne."
+    },
+    {
+      "id": "af-racines-dictionnaire",
+      "type": "choice",
+      "prompt": "Dans un dictionnaire classé par racines, où chercher مَفْهُوم (*mafhūm*) ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ôtez le *m-* et la voyelle longue.",
+        "Il doit rester trois consonnes."
+      ],
+      "options": [
+        { "id": "a", "label": "à م ف ه (*m-f-h*)", "correct": false, "feedback": "Pas encore : le *m-* appartient au schème *mafʿūl*." },
+        { "id": "b", "label": "à ه و م (*h-w-m*)", "correct": false, "feedback": "Pas encore : le و note ici la voyelle longue *ū* du schème." },
+        { "id": "c", "label": "à ف ه م (*f-h-m*)", "correct": true, "feedback": "Oui : la racine de فَهِمَ (*fahima*), comprendre." }
+      ],
+      "solution": "À **ف ه م** (*f-h-m*). *Mafhūm* est le participe passif : « compris »."
+    },
+    {
+      "id": "af-racines-sirop",
+      "type": "choice",
+      "prompt": "Quel mot français vient de la racine *sh-r-b*, « boire » ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Cherchez trois consonnes proches de *sh*, *r*, *b*.",
+        "Cela se boit, avec de l’eau."
+      ],
+      "options": [
+        { "id": "a", "label": "magasin", "correct": false, "feedback": "Pas encore : *magasin* vient de *kh-z-n*, entreposer." },
+        { "id": "b", "label": "sirop", "correct": true, "feedback": "Oui : de شَرَاب (*sharāb*), boisson." },
+        { "id": "c", "label": "toubib", "correct": false, "feedback": "Pas encore : *toubib* vient de طَبِيب (*ṭabīb*), racine *ṭ-b-b*." }
+      ],
+      "solution": "**Sirop**, de شَرَاب (*sharāb*). Le *sh* est devenu *s*, et le *b* final *p*."
+    },
+    {
+      "id": "af-racines-alim",
+      "type": "choice",
+      "prompt": "Sans voyelles brèves, عالم peut se lire de deux façons. Lesquelles ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "La voyelle de la deuxième lettre de la racine change tout.",
+        "L’un suit *fāʿil*, celui qui fait."
+      ],
+      "options": [
+        { "id": "a", "label": "*ʿālim*, savant, ou *ʿālam*, monde", "correct": true, "feedback": "Oui : une seule voyelle brève les sépare ; la phrase tranche." },
+        { "id": "b", "label": "*ʿilm*, science, ou *ʿālim*, savant", "correct": false, "feedback": "Pas encore : *ʿilm* s’écrit sans alif, علم." },
+        { "id": "c", "label": "*ʿālim*, savant, ou *muʿallim*, enseignant", "correct": false, "feedback": "Pas encore : *muʿallim* commence par un م : معلم." }
+      ],
+      "solution": "**عَالِم** (*ʿālim*, savant, schème *fāʿil*) ou **عَالَم** (*ʿālam*, monde). C’est la phrase qui décide."
+    },
+    {
+      "id": "af-racines-schema-lampe",
+      "type": "choice",
+      "prompt": "Sur quel schème est fait مِصْبَاح (*miṣbāḥ*, lampe) ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Remplacez les lettres de la racine, *ṣ-b-ḥ*, par *f-ʿ-l*.",
+        "*mi-* + deux lettres + *ā* + la dernière."
+      ],
+      "options": [
+        { "id": "a", "label": "مَفْعَل (*mafʿal*)", "correct": false, "feedback": "Pas encore : *mafʿal* commence par *ma-* et n’a pas de voyelle longue." },
+        { "id": "b", "label": "فَعَّال (*faʿʿāl*)", "correct": false, "feedback": "Pas encore : *faʿʿāl* n’a pas de *m-*, et il double sa lettre du milieu." },
+        { "id": "c", "label": "مِفْعَال (*mifʿāl*)", "correct": true, "feedback": "Oui : le schème des outils, comme مِفْتَاح (*miftāḥ*)." }
+      ],
+      "solution": "**مِفْعَال** (*mifʿāl*), le schème des outils."
+    },
+    {
+      "id": "af-racines-haddad",
+      "type": "choice",
+      "prompt": "« Fer » se dit حَدِيد (*ḥadīd*). Que veut dire le nom de famille *Haddad*, حَدَّاد (*ḥaddād*) ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La lettre du milieu est doublée et suivie d’un *ā* long.",
+        "C’est le schème des métiers."
+      ],
+      "options": [
+        { "id": "a", "label": "forge, le lieu où l’on travaille le fer", "correct": false, "feedback": "Pas encore : un lieu commencerait par *ma-*." },
+        { "id": "b", "label": "forgeron", "correct": true, "feedback": "Oui : *faʿʿāl*, celui dont c’est le métier." },
+        { "id": "c", "label": "ferré, couvert de fer", "correct": false, "feedback": "Pas encore : ce qui subit l’action suit *mafʿūl*." }
+      ],
+      "solution": "**Forgeron.** Comme *Najjar* (menuisier) et *Khayat* (tailleur), c’est un nom de métier sur *faʿʿāl*."
+    }
+  ]
+}

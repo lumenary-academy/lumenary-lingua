@@ -1,0 +1,295 @@
+{
+  "lesson": "traduire-sans-calquer",
+  "exercises": [
+    {
+      "id": "af-traduire-role",
+      "type": "choice",
+      "prompt": "Que dire de لعب دورًا, « jouer un rôle » ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "L’expression vient d’une traduction mot à mot.",
+        "On la lit aujourd’hui partout, à côté de أدّى دورًا."
+      ],
+      "options": [
+        { "id": "a", "label": "C’est une faute, à ne jamais écrire.", "correct": false, "feedback": "Pas encore : née d’un calque, l’expression est devenue de l’arabe ordinaire." },
+        { "id": "b", "label": "C’est une tournure classique, que le français a empruntée.", "correct": false, "feedback": "Pas encore : c’est l’arabe moderne qui a suivi les langues d’Europe." },
+        { "id": "c", "label": "C’est un calque adopté ; أدّى دورًا est une autre possibilité.", "correct": true, "feedback": "Oui : les deux se lisent chaque jour." }
+      ],
+      "solution": "**Un calque adopté.** Certains rédacteurs préfèrent أدّى دورًا ou أسهم في, mais لعب دورًا ne choque plus personne."
+    },
+    {
+      "id": "af-traduire-ingenieur",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez sans كـ : « Il travaille comme ingénieur. » (travailler : عمل ; ingénieur : مهندس)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Deux mots suffisent.",
+        "Le métier se met à l’accusatif."
+      ],
+      "answers": [
+        "يَعْمَلُ مُهَنْدِسًا",
+        "يعمل مهندسا",
+        "هُوَ يَعْمَلُ مُهَنْدِسًا",
+        "هو يعمل مهندسا"
+      ],
+      "feedback": [
+        { "match": "يعمل كمهندس", "message": "On le lit souvent, mais c’est un calque discuté : كـ veut dire « semblable à ». Ici : يعمل مهندسًا." },
+        { "match": "يعمل مهندس", "message": "Presque : le métier est à l’accusatif, avec un alif : مهندسًا." }
+      ],
+      "solution": "**يعمل مهندسًا.** L’accusatif dit déjà « en qualité de ». كمهندس peut se comprendre « à la manière d’un ingénieur »."
+    },
+    {
+      "id": "af-traduire-comite",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Remettez à la voix active : كُتب التقرير من طرف اللجنة. (« Le rapport a été écrit par la commission. »)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Qui a écrit ? Ce mot devient le sujet.",
+        "اللجنة est féminin : le verbe aussi."
+      ],
+      "answers": [
+        "كَتَبَتِ اللَّجْنَةُ التَّقْرِيرَ",
+        "كتبت اللجنة التقرير",
+        "اللَّجْنَةُ كَتَبَتِ التَّقْرِيرَ",
+        "اللجنة كتبت التقرير"
+      ],
+      "feedback": [
+        { "match": "كتب اللجنة التقرير", "message": "Presque : اللجنة est féminin : كتبت." },
+        { "match": "كتبت التقرير من طرف اللجنة", "message": "Presque : à l’actif, اللجنة est le sujet ; من طرف disparaît." },
+        { "match": "كتب التقرير من قبل اللجنة", "message": "C’est encore un passif, avec l’autre mot pour « par ». Faites de اللجنة le sujet." },
+        { "match": "كتبت اللجنه التقرير", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "اللجنه كتبت التقرير", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**كتبت اللجنةُ التقريرَ.** Quand on sait qui agit, l’arabe préfère souvent l’actif. من طرف est courant au Maghreb, من قِبَل ailleurs."
+    },
+    {
+      "id": "af-traduire-il-y-a",
+      "type": "choice",
+      "prompt": "« Je l’ai rencontrée il y a trois jours. » Quelle traduction convient ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Il y a » parle ici du temps.",
+        "Cherchez « avant trois jours »."
+      ],
+      "options": [
+        { "id": "a", "label": "قابلتها هناك ثلاثة أيام.", "correct": false, "feedback": "Pas encore : هناك veut dire « là-bas » ou « il existe »." },
+        { "id": "b", "label": "قابلتها قبل ثلاثة أيام.", "correct": true, "feedback": "Oui : قبل + durée = « il y a »." },
+        { "id": "c", "label": "قابلتها يوجد ثلاثة أيام.", "correct": false, "feedback": "Pas encore : يوجد dit l’existence, pas le temps écoulé." },
+        { "id": "d", "label": "قابلتها بعد ثلاثة أيام.", "correct": false, "feedback": "Pas encore : بعد veut dire « après »." }
+      ],
+      "solution": "**قابلتها قبل ثلاثة أيام.** « Il y a » d’existence : هناك, ثمّة, ou le lieu en tête ; « il y a » de temps : قبل."
+    },
+    {
+      "id": "af-traduire-sifr",
+      "type": "choice",
+      "prompt": "Le mot صفر a donné au français « chiffre ». Que veut-il dire en arabe ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le français a tiré deux mots de صفر : l’un d’eux garde le sens arabe.",
+        "C’est le chiffre qui ne compte rien."
+      ],
+      "options": [
+        { "id": "a", "label": "zéro", "correct": true, "feedback": "Oui : *zéro* et *chiffre* viennent tous deux de صفر." },
+        { "id": "b", "label": "chiffre", "correct": false, "feedback": "Pas encore : « chiffre » se dit رقم." },
+        { "id": "c", "label": "code secret", "correct": false, "feedback": "Pas encore : un code est une شفرة, mot revenu, lui, par les langues d’Europe." }
+      ],
+      "solution": "**Zéro.** « Chiffre » se dit رقم. Le français a deux mots pour un seul : *zéro* et *chiffre*."
+    },
+    {
+      "id": "af-traduire-souriant",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez en deux ou trois mots : « Elle entra en souriant. » (entrer : دخل ; souriant : مبتسم)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le gérondif devient un accusatif d’état.",
+        "Le participe s’accorde avec « elle »."
+      ],
+      "answers": [
+        "دَخَلَتْ مُبْتَسِمَةً",
+        "دخلت مبتسمة",
+        "دَخَلَتْ وَهِيَ تَبْتَسِمُ",
+        "دخلت وهي تبتسم",
+        "دَخَلَتْ وَهِيَ مُبْتَسِمَةٌ",
+        "دخلت وهي مبتسمة",
+        "دَخَلَتْ تَبْتَسِمُ",
+        "دخلت تبتسم"
+      ],
+      "feedback": [
+        { "match": "دخلت مبتسما", "message": "Presque : l’état s’accorde avec la personne : مبتسمةً." },
+        { "match": "دخلت بالابتسام", "message": "Presque : بـ + masdar exprime le moyen. Ici, c’est un état : مبتسمةً." },
+        { "match": "دخلت في مبتسمة", "message": "Presque : le « en » du gérondif ne se traduit pas : دخلت مبتسمةً." },
+        { "match": "دخلت مبتسمه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "دخلت وهى تبتسم", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" },
+        { "match": "دخلت وهي مبتسمه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "دخلت وهى مبتسمة", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**دخلت مبتسمةً**, ou دخلت وهي تبتسم. Le « en » disparaît ; l’accusatif suffit."
+    },
+    {
+      "id": "af-traduire-on-frappe",
+      "type": "choice",
+      "prompt": "« On frappe à la porte. » Quelle phrase est la plus naturelle ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’arabe n’a pas de pronom « on ».",
+        "Qui frappe ? On ne le sait pas : pensez au passif."
+      ],
+      "options": [
+        { "id": "a", "label": "نحن نطرق الباب.", "correct": false, "feedback": "Pas encore : cela dit « nous frappons à la porte »." },
+        { "id": "b", "label": "واحد يطرق في الباب.", "correct": false, "feedback": "Presque : on entend cela à l’oral ; mais طرق prend son complément sans préposition." },
+        { "id": "c", "label": "المرء يطرق الباب.", "correct": false, "feedback": "Pas encore : المرء est le « on » des vérités générales." },
+        { "id": "d", "label": "الباب يُطرق.", "correct": true, "feedback": "Oui : l’auteur est inconnu, le passif convient." }
+      ],
+      "solution": "**الباب يُطرق.** Selon le sens, « on » devient un passif, المرء, الناس, « ils » ou « nous »."
+    },
+    {
+      "id": "af-traduire-cest-salma",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « C’est Salma qui a écrit la lettre. » (سلمى ; écrire : كتب ; lettre : رسالة)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Un pronom, puis une relative.",
+        "« Elle est celle qui… » : هي التي."
+      ],
+      "answers": [
+        "سَلْمَى هِيَ الَّتِي كَتَبَتِ الرِّسَالَةَ",
+        "سلمى هي التي كتبت الرسالة",
+        "إِنَّ سَلْمَى هِيَ الَّتِي كَتَبَتِ الرِّسَالَةَ",
+        "إن سلمى هي التي كتبت الرسالة",
+        "الَّتِي كَتَبَتِ الرِّسَالَةَ هِيَ سَلْمَى",
+        "التي كتبت الرسالة هي سلمى",
+        "مَنْ كَتَبَ الرِّسَالَةَ هِيَ سَلْمَى",
+        "من كتب الرسالة هي سلمى"
+      ],
+      "feedback": [
+        { "match": "سلمى كتبت الرسالة", "message": "C’est « Salma a écrit la lettre ». Pour « c’est … qui » : سلمى هي التي كتبت الرسالة." },
+        { "match": "هي سلمى التي كتبت الرسالة", "message": "Presque : le « c' » ne se traduit pas en tête. Commencez par سلمى : سلمى هي التي…" },
+        { "match": "سلمى هو الذي كتب الرسالة", "message": "Presque : tout s’accorde avec Salma : هي التي كتبت." },
+        { "match": "سلمى هي التي كتبت الرساله", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "سلمي هي التي كتبت الرسالة", "message": "Presque : à la fin de ce mot, la lettre est ى (*alif maqṣūra*, sans points), qui se dit *ā*. ي, avec deux points dessous, est *yāʾ*." },
+        { "match": "سلمى هى التى كتبت الرسالة", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" },
+        { "match": "إن سلمى هي التي كتبت الرساله", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "إن سلمي هي التي كتبت الرسالة", "message": "Presque : à la fin de ce mot, la lettre est ى (*alif maqṣūra*, sans points), qui se dit *ā*. ي, avec deux points dessous, est *yāʾ*." },
+        { "match": "إن سلمى هى التى كتبت الرسالة", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" },
+        { "match": "التي كتبت الرساله هي سلمى", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "التي كتبت الرسالة هي سلمي", "message": "Presque : à la fin de ce mot, la lettre est ى (*alif maqṣūra*, sans points), qui se dit *ā*. ي, avec deux points dessous, est *yāʾ*." },
+        { "match": "التى كتبت الرسالة هى سلمى", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" },
+        { "match": "من كتب الرساله هي سلمى", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "من كتب الرسالة هي سلمي", "message": "Presque : à la fin de ce mot, la lettre est ى (*alif maqṣūra*, sans points), qui se dit *ā*. ي, avec deux points dessous, est *yāʾ*." },
+        { "match": "من كتب الرسالة هى سلمى", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**سلمى هي التي كتبت الرسالةَ.** Le nom d’abord, puis le pronom et la relative."
+    },
+    {
+      "id": "af-traduire-main",
+      "type": "choice",
+      "prompt": "« Il leva la main. » Quelle traduction est naturelle ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "À qui est cette main ?",
+        "Pour le corps, l’arabe met le possessif là où le français met l’article."
+      ],
+      "options": [
+        { "id": "a", "label": "رفع اليد.", "correct": false, "feedback": "Presque : c’est le calque de l’article français. Ici, l’arabe dit « sa main »." },
+        { "id": "b", "label": "رفع له اليد.", "correct": false, "feedback": "Pas encore : on calque « il lui leva la main », un autre sens." },
+        { "id": "c", "label": "رفع يده.", "correct": true, "feedback": "Oui : « il leva sa main »." },
+        { "id": "d", "label": "رفع يدًا له.", "correct": false, "feedback": "Pas encore : « il leva une main à lui » est étrange." }
+      ],
+      "solution": "**رفع يده.** Dans l’autre sens, غسلت وجهها se traduit « elle s’est lavé le visage », sans possessif."
+    },
+    {
+      "id": "af-traduire-attendre",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez avec جعل : « Il m’a fait attendre. » (attendre : انتظر)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le pronom « me » s’attache à جعل : جعلني.",
+        "Le second verbe est à l’inaccompli, à la première personne."
+      ],
+      "answers": [
+        "جَعَلَنِي أَنْتَظِرُ",
+        "جعلني أنتظر",
+        "هُوَ جَعَلَنِي أَنْتَظِرُ",
+        "هو جعلني أنتظر",
+        "لَقَدْ جَعَلَنِي أَنْتَظِرُ",
+        "لقد جعلني أنتظر"
+      ],
+      "feedback": [
+        { "match": "جعلني ينتظر", "message": "Presque : c’est moi qui attends : أنتظر." },
+        { "match": "جعلني أن أنتظر", "message": "Presque : pas de أن après جعل : جعلني أنتظر." },
+        { "match": "فعلني أنتظر", "message": "Presque : « faire » devant un infinitif se traduit par جعل, pas par فعل." },
+        { "match": "جعلنى أنتظر", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" },
+        { "match": "هو جعلنى أنتظر", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" },
+        { "match": "لقد جعلنى أنتظر", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**جعلني أنتظرُ.** جعل + inaccompli, sans أن. Beaucoup de verbes ont mieux encore : أضحك (faire rire), أدخل (faire entrer)."
+    },
+    {
+      "id": "af-traduire-manques",
+      "type": "choice",
+      "prompt": "Comment dire « tu me manques » à une amie, en arabe standard ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La personne qui ressent le manque est le sujet.",
+        "Le verbe est اشتاق إلى."
+      ],
+      "options": [
+        { "id": "a", "label": "أنتِ تنقصينني.", "correct": false, "feedback": "Pas encore : ce verbe dit qu’il manque une pièce ou un élément." },
+        { "id": "b", "label": "أشتاق إليكِ.", "correct": true, "feedback": "Oui : « je languis de toi »." },
+        { "id": "c", "label": "تشتاقين إليّ.", "correct": false, "feedback": "Presque : c’est l’inverse, « je te manque »." },
+        { "id": "d", "label": "أفتقر إليكِ.", "correct": false, "feedback": "Pas encore : « je suis dépourvu de toi » : le verbe est celui de la pauvreté." }
+      ],
+      "solution": "**أشتاق إليكِ.** L’arabe standard met « je » en sujet. En Égypte, وحشتني garde l’ordre du français : « tu m’as manqué »."
+    },
+    {
+      "id": "af-traduire-vers-francais",
+      "type": "choice",
+      "prompt": "Quelle est la meilleure traduction, dans un article, de : ومن الجدير بالذكر أنّ المتحف يستقبل ألف زائر كل يوم. ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Une formule arabe peut n’avoir besoin d’aucun mot en français.",
+        "ومن الجدير بالذكر أنّ introduit seulement un fait."
+      ],
+      "options": [
+        { "id": "a", "label": "Et il est digne de mention que le musée accueille mille visiteurs chaque jour.", "correct": false, "feedback": "Presque : c’est exact mot à mot, mais la formule arabe ne demande rien en français." },
+        { "id": "b", "label": "Le musée accueille mille visiteurs par jour.", "correct": true, "feedback": "Oui : le fait, et rien d’autre. Le و et la formule étaient de la ponctuation." },
+        { "id": "c", "label": "Et de la valeur du souvenir, le musée reçoit mille visiteurs chaque jour.", "correct": false, "feedback": "Pas encore : جدير بالذكر veut dire « qui mérite d’être mentionné »." }
+      ],
+      "solution": "**Le musée accueille mille visiteurs par jour.** و en tête et من الجدير بالذكر أنّ tiennent lieu de transition ; le français s’en passe."
+    },
+    {
+      "id": "af-traduire-recouper",
+      "type": "choice",
+      "prompt": "Un texte français dit : « Le pont est fermé. Les travaux dureront un mois. Les bus passeront par la vieille ville. » Quelle version se lit comme de l’arabe ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "L’arabe enchaîne plutôt qu’il ne découpe.",
+        "Cherchez la phrase avec و et فـ, sans répéter le pont."
+      ],
+      "options": [
+        { "id": "a", "label": "أُغلق الجسر شهرًا لإجراء أشغال، فستمرّ الحافلات بالمدينة القديمة.", "correct": true, "feedback": "Oui : une phrase, la durée à l’accusatif, la conséquence avec فـ." },
+        { "id": "b", "label": "الجسر هو مغلق. الأشغال هي ستدوم شهرًا. الحافلات هي ستمرّ بالمدينة القديمة.", "correct": false, "feedback": "Pas encore : trois phrases coupées à la française, et des pronoms qui n’ont rien à y faire." },
+        { "id": "c", "label": "هناك يوجد جسر مغلق، وهناك أشغال، وهناك حافلات في المدينة القديمة.", "correct": false, "feedback": "Pas encore : on perd la durée et le lien entre la fermeture et les bus." }
+      ],
+      "solution": "**أُغلق الجسر شهرًا لإجراء أشغال، فستمرّ الحافلات بالمدينة القديمة.** Trois phrases françaises deviennent une phrase arabe, et فـ porte la conséquence."
+    }
+  ]
+}

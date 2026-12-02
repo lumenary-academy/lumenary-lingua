@@ -1,0 +1,438 @@
+{
+  "lesson": "compter-et-acheter",
+  "exercises": [
+    {
+      "id": "af-compter-trois-livres",
+      "type": "choice",
+      "prompt": "Comment dire « trois livres » ? (un livre : كِتَاب, *kitāb*, masculin ; des livres : كُتُب, *kutub*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "De trois à dix, l’accord marche à l’envers.",
+        "*Kitāb* est masculin : le nombre prend ة."
+      ],
+      "options": [
+        { "id": "a", "label": "ثَلَاثُ كُتُبٍ (*thalāthu kutub*)", "correct": false, "feedback": "Pas encore : sans ة, le nombre va avec un nom féminin." },
+        { "id": "b", "label": "ثَلَاثَةُ كُتُبٍ (*thalāthatu kutub*)", "correct": true, "feedback": "Oui : nom masculin, nombre avec ة." },
+        { "id": "c", "label": "ثَلَاثَةُ كِتَابٍ (*thalāthatu kitāb*)", "correct": false, "feedback": "Pas encore : de trois à dix, le nom est au pluriel." }
+      ],
+      "solution": "**ثَلَاثَةُ كُتُبٍ** (*thalāthatu kutub*). C’est le singulier, كِتَاب, qui décide du genre."
+    },
+    {
+      "id": "af-compter-quatre-voitures",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « quatre voitures ». (quatre : أَرْبَعَة, *arbaʿa* ; une voiture : سَيَّارَة, *sayyāra* ; des voitures : سَيَّارَات, *sayyārāt*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Sayyāra* est féminin.",
+        "Avec un nom féminin, le nombre perd son ة."
+      ],
+      "answers": [
+        "أَرْبَعُ سَيَّارَاتٍ",
+        "أربع سيارات",
+        "arbaʿu sayyārāt",
+        "arba'u sayyarat",
+        "arbau sayyarat",
+        "arba'u sayyaaraat",
+        "arbau sayyaaraat",
+        "arba'ou sayyarat",
+        "arbaou sayyarat",
+        "arba'ou sayyaaraat",
+        "arbaou sayyaaraat",
+        "arbaʿu sayyārātin",
+        "arba'u sayyaratin",
+        "arbau sayyaratin",
+        "arba'u sayyaaraatin",
+        "arbau sayyaaraatin",
+        "arba'ou sayyaratin",
+        "arbaou sayyaratin",
+        "arba'ou sayyaaraatin",
+        "arbaou sayyaaraatin",
+        "arbaʿ sayyārāt",
+        "arba' sayyarat",
+        "arba sayyarat",
+        "arba' sayyaaraat",
+        "arba sayyaaraat"
+      ],
+      "feedback": [
+        { "match": "أَرْبَعَةُ سَيَّارَاتٍ", "message": "Presque : *sayyāra* est féminin, donc le nombre perd son ة : أَرْبَعُ." },
+        { "match": "أربعة سيارات", "message": "Presque : *sayyāra* est féminin, donc le nombre perd son ة : أَرْبَعُ." },
+        { "match": "أَرْبَعُ سَيَّارَةٍ", "message": "Presque : de trois à dix, le nom est au pluriel : سَيَّارَاتٍ." },
+        { "match": "أربع سيارة", "message": "Presque : de trois à dix, le nom est au pluriel : سَيَّارَاتٍ." },
+        { "match": "سَيَّارَاتٌ أَرْبَعٌ", "message": "Cet ordre existe dans des textes soignés ; l’ordre ordinaire met le nombre d’abord : أَرْبَعُ سَيَّارَاتٍ." },
+        { "match": "سيارات أربع", "message": "Cet ordre existe dans des textes soignés ; l’ordre ordinaire met le nombre d’abord : أَرْبَعُ سَيَّارَاتٍ." }
+      ],
+      "solution": "**أَرْبَعُ سَيَّارَاتٍ** (*arbaʿu sayyārāt*). Avec un masculin : أَرْبَعَةُ رِجَالٍ (*arbaʿatu rijāl*)."
+    },
+    {
+      "id": "af-compter-cinq-dinars",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez en lettres : « cinq dinars ». (cinq : خَمْسَة, *khamsa* ; un dinar : دِينَار, *dīnār*, masculin ; des dinars : دَنَانِير, *danānīr*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Dīnār* est masculin : gardez le ة du nombre.",
+        "Le nom se met au pluriel."
+      ],
+      "answers": [
+        "خَمْسَةُ دَنَانِيرَ",
+        "خمسة دنانير",
+        "khamsatu danānīr",
+        "khamsatu dananir",
+        "khamsatu danaaniir",
+        "khamsatou dananir",
+        "khamsatou danaaniir",
+        "khamsatu danānīra",
+        "khamsatu dananira",
+        "khamsatu danaaniira",
+        "khamsatou dananira",
+        "khamsatou danaaniira",
+        "khamsat danānīr",
+        "khamsat dananir",
+        "khamsat danaaniir"
+      ],
+      "feedback": [
+        { "match": "خَمْسُ دَنَانِيرَ", "message": "Presque : *dīnār* est masculin, donc le nombre garde son ة : خَمْسَةُ." },
+        { "match": "خمس دنانير", "message": "Presque : *dīnār* est masculin, donc le nombre garde son ة : خَمْسَةُ." },
+        { "match": "خَمْسَةُ دِينَارٍ", "message": "Presque : de trois à dix, le nom est au pluriel : دَنَانِيرَ." },
+        { "match": "خمسة دينار", "message": "Presque : de trois à dix, le nom est au pluriel : دَنَانِيرَ." },
+        { "match": "khamsa danānīr", "message": "Presque : devant le nom, le ة s’entend *t* : *khamsatu danānīr*." },
+        { "match": "khamsa dananir", "message": "Presque : devant le nom, le ة s’entend *t* : *khamsatu danānīr*." },
+        { "match": "khamsa danaaniir", "message": "Presque : devant le nom, le ة s’entend *t* : *khamsatu danānīr*." },
+        { "match": "خمسه دنانير", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**خَمْسَةُ دَنَانِيرَ** (*khamsatu danānīr*)."
+    },
+    {
+      "id": "af-compter-vingt-etudiants",
+      "type": "choice",
+      "prompt": "Complétez : عِشْرُونَ ___ (vingt étudiants).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "À partir de onze, le nom change de nombre.",
+        "Singulier, avec la terminaison *-an*."
+      ],
+      "options": [
+        { "id": "a", "label": "طُلَّابًا (*ṭullāban*)", "correct": false, "feedback": "Pas encore : c’est un pluriel." },
+        { "id": "b", "label": "طُلَّابٍ (*ṭullābin*)", "correct": false, "feedback": "Pas encore : le pluriel au génitif vient après trois à dix." },
+        { "id": "c", "label": "طَالِبًا (*ṭāliban*)", "correct": true, "feedback": "Oui : singulier en *-an* après onze à quatre-vingt-dix-neuf." }
+      ],
+      "solution": "**عِشْرُونَ طَالِبًا** (*ʿishrūna ṭāliban*). En français, le nom reste au pluriel ; en arabe, il revient au singulier."
+    },
+    {
+      "id": "af-compter-combien-ceci",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Montrez un objet et demandez : « Combien coûte ceci ? », en deux mots. (ceci : هٰذَا, *hādhā*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "L’arabe dit « à combien ceci ? ».",
+        "« À combien » : *bi-kam*."
+      ],
+      "answers": [
+        "بِكَمْ هٰذَا",
+        "بكم هذا",
+        "bi-kam hādhā",
+        "bi kam hādhā",
+        "bikam hādhā",
+        "bi-kam hadha",
+        "bi kam hadha",
+        "bikam hadha",
+        "bi-kam haadhaa",
+        "bi kam haadhaa",
+        "bikam haadhaa"
+      ],
+      "feedback": [
+        { "match": "كَمْ هٰذَا", "message": "Presque : pour un prix, ajoutez *bi-* : بِكَمْ هٰذَا؟" },
+        { "match": "كم هذا", "message": "Presque : pour un prix, ajoutez *bi-* : بِكَمْ هٰذَا؟" },
+        { "match": "هٰذَا بِكَمْ", "message": "Cet ordre s’entend à l’oral. En arabe standard, la question vient d’abord : بِكَمْ هٰذَا؟" },
+        { "match": "هذا بكم", "message": "Cet ordre s’entend à l’oral. En arabe standard, la question vient d’abord : بِكَمْ هٰذَا؟" }
+      ],
+      "solution": "**بِكَمْ هٰذَا؟** (*Bi-kam hādhā?*) La réponse reprend *bi-* : بِخَمْسَةِ دَنَانِيرَ (*bi-khamsati danānīr*)."
+    },
+    {
+      "id": "af-compter-septante",
+      "type": "choice",
+      "prompt": "Que veut dire سَبْعُونَ (*sabʿūn*) ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Reconnaissez سَبْعَة (*sabʿa*), sept.",
+        "L’arabe compte comme à Bruxelles ou à Genève."
+      ],
+      "options": [
+        { "id": "a", "label": "soixante-dix, septante", "correct": true, "feedback": "Oui : sept et la terminaison des dizaines." },
+        { "id": "b", "label": "dix-sept", "correct": false, "feedback": "Pas encore : dix-sept est *sabʿata ʿashar*." },
+        { "id": "c", "label": "soixante", "correct": false, "feedback": "Pas encore : soixante est *sittūn*." }
+      ],
+      "solution": "**Soixante-dix**, ou septante. De même *tisʿūn*, quatre-vingt-dix ou nonante."
+    },
+    {
+      "id": "af-compter-vingt-cinq",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez en lettres : « vingt-cinq dinars ». (cinq : خَمْسَة, *khamsa* ; vingt : عِشْرُونَ, *ʿishrūna* ; un dinar : دِينَار, *dīnār*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Dites « cinq et vingt ».",
+        "Le nom : au singulier, en *-an*."
+      ],
+      "answers": [
+        "خَمْسَةٌ وَعِشْرُونَ دِينَارًا",
+        "خمسة وعشرون دينارا",
+        "khamsatun wa-ʿishrūna dīnāran",
+        "khamsatun wa ʿishrūna dīnāran",
+        "khamsatun waʿishrūna dīnāran",
+        "khamsatun wa-'ishruna dinaran",
+        "khamsatun wa 'ishruna dinaran",
+        "khamsatun wa'ishruna dinaran",
+        "khamsatun wa-ishruna dinaran",
+        "khamsatun wa ishruna dinaran",
+        "khamsatun waishruna dinaran",
+        "khamsatun wa-'ishruuna diinaaran",
+        "khamsatun wa 'ishruuna diinaaran",
+        "khamsatun wa'ishruuna diinaaran",
+        "khamsatun wa-ishruuna diinaaran",
+        "khamsatun wa ishruuna diinaaran",
+        "khamsatun waishruuna diinaaran",
+        "khamsatoun wa-'ichrouna dinaran",
+        "khamsatoun wa 'ichrouna dinaran",
+        "khamsatoun wa'ichrouna dinaran",
+        "khamsatoun wa-ichrouna dinaran",
+        "khamsatoun wa ichrouna dinaran",
+        "khamsatoun waichrouna dinaran",
+        "khamsatoun wa-'ichrouna diinaaran",
+        "khamsatoun wa 'ichrouna diinaaran",
+        "khamsatoun wa'ichrouna diinaaran",
+        "khamsatoun wa-ichrouna diinaaran",
+        "khamsatoun wa ichrouna diinaaran",
+        "khamsatoun waichrouna diinaaran",
+        "khamsa wa-ʿishrūna dīnāran",
+        "khamsa wa ʿishrūna dīnāran",
+        "khamsa waʿishrūna dīnāran",
+        "khamsa wa-'ishruna dinaran",
+        "khamsa wa 'ishruna dinaran",
+        "khamsa wa'ishruna dinaran",
+        "khamsa wa-ishruna dinaran",
+        "khamsa wa ishruna dinaran",
+        "khamsa waishruna dinaran",
+        "khamsa wa-'ishruuna diinaaran",
+        "khamsa wa 'ishruuna diinaaran",
+        "khamsa wa'ishruuna diinaaran",
+        "khamsa wa-ishruuna diinaaran",
+        "khamsa wa ishruuna diinaaran",
+        "khamsa waishruuna diinaaran",
+        "khamsa wa-'ichrouna dinaran",
+        "khamsa wa 'ichrouna dinaran",
+        "khamsa wa'ichrouna dinaran",
+        "khamsa wa-ichrouna dinaran",
+        "khamsa wa ichrouna dinaran",
+        "khamsa waichrouna dinaran",
+        "khamsa wa-'ichrouna diinaaran",
+        "khamsa wa 'ichrouna diinaaran",
+        "khamsa wa'ichrouna diinaaran",
+        "khamsa wa-ichrouna diinaaran",
+        "khamsa wa ichrouna diinaaran",
+        "khamsa waichrouna diinaaran",
+        "khamsatun wa-ʿishrūn dīnāran",
+        "khamsatun wa ʿishrūn dīnāran",
+        "khamsatun waʿishrūn dīnāran",
+        "khamsatun wa-'ishrun dinaran",
+        "khamsatun wa 'ishrun dinaran",
+        "khamsatun wa'ishrun dinaran",
+        "khamsatun wa-ishrun dinaran",
+        "khamsatun wa ishrun dinaran",
+        "khamsatun waishrun dinaran",
+        "khamsatun wa-'ishruun diinaaran",
+        "khamsatun wa 'ishruun diinaaran",
+        "khamsatun wa'ishruun diinaaran",
+        "khamsatun wa-ishruun diinaaran",
+        "khamsatun wa ishruun diinaaran",
+        "khamsatun waishruun diinaaran",
+        "khamsatoun wa-'ichroun dinaran",
+        "khamsatoun wa 'ichroun dinaran",
+        "khamsatoun wa'ichroun dinaran",
+        "khamsatoun wa-ichroun dinaran",
+        "khamsatoun wa ichroun dinaran",
+        "khamsatoun waichroun dinaran",
+        "khamsatoun wa-'ichroun diinaaran",
+        "khamsatoun wa 'ichroun diinaaran",
+        "khamsatoun wa'ichroun diinaaran",
+        "khamsatoun wa-ichroun diinaaran",
+        "khamsatoun wa ichroun diinaaran",
+        "khamsatoun waichroun diinaaran"
+      ],
+      "feedback": [
+        { "match": "عِشْرُونَ وَخَمْسَةٌ دِينَارًا", "message": "Presque : l’unité vient d’abord : خَمْسَةٌ وَعِشْرُونَ." },
+        { "match": "عشرون وخمسة دينارا", "message": "Presque : l’unité vient d’abord : خَمْسَةٌ وَعِشْرُونَ." },
+        { "match": "خَمْسَةٌ وَعِشْرُونَ دَنَانِيرَ", "message": "Presque : après vingt-cinq, le nom est au singulier : دِينَارًا." },
+        { "match": "خمسة وعشرون دنانير", "message": "Presque : après vingt-cinq, le nom est au singulier : دِينَارًا." },
+        { "match": "خَمْسٌ وَعِشْرُونَ دِينَارًا", "message": "Presque : *dīnār* est masculin, donc l’unité garde son ة : خَمْسَةٌ." },
+        { "match": "خمس وعشرون دينارا", "message": "Presque : *dīnār* est masculin, donc l’unité garde son ة : خَمْسَةٌ." },
+        { "match": "خمسه وعشرون دينارا", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**خَمْسَةٌ وَعِشْرُونَ دِينَارًا** (*khamsatun wa-ʿishrūna dīnāran*), mot à mot « cinq et vingt dinar »."
+    },
+    {
+      "id": "af-compter-deux-dirhams",
+      "type": "choice",
+      "prompt": "Comment dire « deux dirhams » ? (un dirham : دِرْهَم, *dirham*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Pour deux, l’arabe a une forme spéciale.",
+        "C’est le duel : *-āni*."
+      ],
+      "options": [
+        { "id": "a", "label": "اِثْنَانِ دَرَاهِم (*ithnāni darāhim*)", "correct": false, "feedback": "Pas encore : c’est un calque ; « deux » est dans la terminaison." },
+        { "id": "b", "label": "دِرْهَمَانِ (*dirhamāni*)", "correct": true, "feedback": "Oui : le duel suffit." },
+        { "id": "c", "label": "دَرَاهِم (*darāhim*)", "correct": false, "feedback": "Pas encore : c’est le pluriel, trois ou plus." }
+      ],
+      "solution": "**دِرْهَمَانِ** (*dirhamāni*). Après *bi-* : بِدِرْهَمَيْنِ (*bi-dirhamayn*), à deux dirhams."
+    },
+    {
+      "id": "af-compter-oranges-dattes",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « Les oranges sont moins chères que les dattes. » (les oranges : الْبُرْتُقَالُ, *al-burtuqālu* ; bon marché : رَخِيص, *rakhīṣ* ; les dattes, après « que » : التَّمْرِ, *at-tamri*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Moins cher » : *rakhīṣ* sur le moule *afʿal*.",
+        "« Que » : *min*, qui devient *mina* devant l’article."
+      ],
+      "answers": [
+        "الْبُرْتُقَالُ أَرْخَصُ مِنَ التَّمْرِ",
+        "البرتقال أرخص من التمر",
+        "al-burtuqālu arkhaṣu mina t-tamr",
+        "al burtuqālu arkhaṣu mina t tamr",
+        "alburtuqālu arkhaṣu mina ttamr",
+        "al-burtuqalu arkhasu mina t-tamr",
+        "al burtuqalu arkhasu mina t tamr",
+        "alburtuqalu arkhasu mina ttamr",
+        "al-burtuqaalu arkhasu mina t-tamr",
+        "al burtuqaalu arkhasu mina t tamr",
+        "alburtuqaalu arkhasu mina ttamr",
+        "al-bourtouqalou arkhasou mina t-tamr",
+        "al bourtouqalou arkhasou mina t tamr",
+        "albourtouqalou arkhasou mina ttamr",
+        "al-bourtouqaalou arkhasou mina t-tamr",
+        "al bourtouqaalou arkhasou mina t tamr",
+        "albourtouqaalou arkhasou mina ttamr",
+        "al-burtuqālu arkhaṣu mina t-tamri",
+        "al burtuqālu arkhaṣu mina t tamri",
+        "alburtuqālu arkhaṣu mina ttamri",
+        "al-burtuqalu arkhasu mina t-tamri",
+        "al burtuqalu arkhasu mina t tamri",
+        "alburtuqalu arkhasu mina ttamri",
+        "al-burtuqaalu arkhasu mina t-tamri",
+        "al burtuqaalu arkhasu mina t tamri",
+        "alburtuqaalu arkhasu mina ttamri",
+        "al-bourtouqalou arkhasou mina t-tamri",
+        "al bourtouqalou arkhasou mina t tamri",
+        "albourtouqalou arkhasou mina ttamri",
+        "al-bourtouqaalou arkhasou mina t-tamri",
+        "al bourtouqaalou arkhasou mina t tamri",
+        "albourtouqaalou arkhasou mina ttamri",
+        "al-burtuqāl arkhaṣ min at-tamr",
+        "al burtuqāl arkhaṣ min at tamr",
+        "alburtuqāl arkhaṣ min attamr",
+        "al-burtuqal arkhas min at-tamr",
+        "al burtuqal arkhas min at tamr",
+        "alburtuqal arkhas min attamr",
+        "al-burtuqaal arkhas min at-tamr",
+        "al burtuqaal arkhas min at tamr",
+        "alburtuqaal arkhas min attamr",
+        "al-bourtouqal arkhas min at-tamr",
+        "al bourtouqal arkhas min at tamr",
+        "albourtouqal arkhas min attamr",
+        "al-bourtouqaal arkhas min at-tamr",
+        "al bourtouqaal arkhas min at tamr",
+        "albourtouqaal arkhas min attamr"
+      ],
+      "feedback": [
+        { "match": "الْبُرْتُقَالُ رَخِيصٌ مِنَ التَّمْرِ", "message": "Presque : il faut le comparatif : أَرْخَصُ." },
+        { "match": "البرتقال رخيص من التمر", "message": "Presque : il faut le comparatif : أَرْخَصُ." },
+        { "match": "الْبُرْتُقَالُ أَكْثَرُ رَخِيصٌ مِنَ التَّمْرِ", "message": "Presque : c’est le calque de « plus ». Un seul mot suffit : أَرْخَصُ." },
+        { "match": "البرتقال أكثر رخيص من التمر", "message": "Presque : c’est le calque de « plus ». Un seul mot suffit : أَرْخَصُ." },
+        { "match": "الْبُرْتُقَالُ أَغْلَى مِنَ التَّمْرِ", "message": "Presque : أَغْلَى veut dire « plus cher ». « Moins cher » : أَرْخَصُ." },
+        { "match": "البرتقال أغلى من التمر", "message": "Presque : أَغْلَى veut dire « plus cher ». « Moins cher » : أَرْخَصُ." }
+      ],
+      "solution": "**الْبُرْتُقَالُ أَرْخَصُ مِنَ التَّمْرِ.** (*Al-burtuqālu arkhaṣu mina t-tamr.*)"
+    },
+    {
+      "id": "af-compter-plus-grande",
+      "type": "choice",
+      "prompt": "Complétez : هٰذِهِ السَّيَّارَةُ ___ مِنْ تِلْكَ. (Cette voiture-ci est plus grande que celle-là.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le moule du comparatif est *afʿal*.",
+        "Suivi de *min*, il ne s’accorde pas."
+      ],
+      "options": [
+        { "id": "a", "label": "أَكْبَرُ (*akbaru*)", "correct": true, "feedback": "Oui : la même forme pour le masculin et le féminin." },
+        { "id": "b", "label": "أَكْثَرُ كَبِيرَةٌ (*aktharu kabīra*)", "correct": false, "feedback": "Pas encore : c’est le calque de « plus grande ». Un seul mot suffit." },
+        { "id": "c", "label": "أَكْبَرَةٌ (*akbara*)", "correct": false, "feedback": "Pas encore : le comparatif ne prend pas de ة." }
+      ],
+      "solution": "**أَكْبَرُ** (*akbaru*). Suivi de مِنْ, le comparatif ne change jamais."
+    },
+    {
+      "id": "af-compter-kam",
+      "type": "choice",
+      "prompt": "Complétez : كَمْ ___ عِنْدَكَ؟ (Combien de livres as-tu ?)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Après *kam*, le nom est comme après onze.",
+        "Singulier, en *-an*."
+      ],
+      "options": [
+        { "id": "a", "label": "كُتُبٍ (*kutubin*)", "correct": false, "feedback": "Pas encore : c’est un pluriel." },
+        { "id": "b", "label": "كِتَابٌ (*kitābun*)", "correct": false, "feedback": "Presque : le singulier est juste, mais la terminaison est *-an*." },
+        { "id": "c", "label": "كِتَابًا (*kitāban*)", "correct": true, "feedback": "Oui : singulier en *-an*." }
+      ],
+      "solution": "**كَمْ كِتَابًا عِنْدَكَ؟** (*Kam kitāban ʿindaka?*)"
+    },
+    {
+      "id": "af-compter-mille-francs",
+      "type": "choice",
+      "prompt": "À Dakar, un tissu coûte mille francs. Comment écrire « mille francs » ? (un franc : فَرَنْك, *farank*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Mille » se dit *alf*.",
+        "Après cent et mille, le nom est au singulier, au génitif."
+      ],
+      "options": [
+        { "id": "a", "label": "أَلْفُ فَرَنْكَاتٍ (*alfu farankāt*)", "correct": false, "feedback": "Pas encore : après « mille », le nom est au singulier." },
+        { "id": "b", "label": "مِئَةُ فَرَنْكٍ (*miʾatu farank*)", "correct": false, "feedback": "Pas encore : *miʾa* veut dire « cent »." },
+        { "id": "c", "label": "أَلْفُ فَرَنْكٍ (*alfu farank*)", "correct": true, "feedback": "Oui : singulier au génitif." }
+      ],
+      "solution": "**أَلْفُ فَرَنْكٍ** (*alfu farank*). De même مِئَةُ فَرَنْكٍ (*miʾatu farank*), cent francs."
+    },
+    {
+      "id": "af-compter-meilleures-dattes",
+      "type": "choice",
+      "prompt": "Que veut dire هُوَ أَحْسَنُ تَمْرٍ فِي السُّوقِ (*huwa aḥsanu tamrin fī s-sūq*) ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le moule *afʿal* est suivi d’un nom, sans *min*.",
+        "Sans *min*, devant un nom, c’est « le plus… »."
+      ],
+      "options": [
+        { "id": "a", "label": "Elles sont meilleures que les dattes du marché.", "correct": false, "feedback": "Pas encore : pour « meilleures que », il faudrait *min*." },
+        { "id": "b", "label": "Ce sont les meilleures dattes du marché.", "correct": true, "feedback": "Oui : *aḥsanu* + nom indéfini : « le meilleur… »." },
+        { "id": "c", "label": "Les dattes du marché sont bonnes.", "correct": false, "feedback": "Pas encore : *aḥsanu* est plus fort que « bon »." }
+      ],
+      "solution": "**Ce sont les meilleures dattes du marché.** *Tamr* est un singulier masculin en arabe, d’où هُوَ."
+    }
+  ]
+}

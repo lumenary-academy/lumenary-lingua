@@ -1,0 +1,429 @@
+{
+  "lesson": "chemins-et-projets",
+  "exercises": [
+    {
+      "id": "af-chemins-va-femme",
+      "type": "choice",
+      "prompt": "Vous indiquez le chemin à une femme. Comment lui dire « Allez tout droit » ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Elle est seule : il faut la forme pour une femme.",
+        "L’impératif à une femme finit par *-ī*."
+      ],
+      "options": [
+        { "id": "a", "label": "اِذْهَبْ مُبَاشَرَةً. (*Idhhab mubāsharatan.*)", "correct": false, "feedback": "Pas encore : c’est la forme pour un homme." },
+        { "id": "b", "label": "اِذْهَبُوا مُبَاشَرَةً. (*Idhhabū mubāsharatan.*)", "correct": false, "feedback": "Pas encore : c’est la forme pour un groupe. Le « vous » de politesse n’existe pas ici." },
+        { "id": "c", "label": "اِذْهَبِي مُبَاشَرَةً. (*Idhhabī mubāsharatan.*)", "correct": true, "feedback": "Oui : *-ī* pour une femme." }
+      ],
+      "solution": "**اِذْهَبِي مُبَاشَرَةً.** (*Idhhabī mubāsharatan.*) À une seule personne, même inconnue, on garde le singulier."
+    },
+    {
+      "id": "af-chemins-assieds-toi",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Dites à une femme, en un mot : « Assieds-toi ! » (s’asseoir : جَلَسَ · يَجْلِسُ, *jalasa · yajlisu*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ôtez *ta-* et ajoutez la voyelle d’appui *i*.",
+        "À une femme, le verbe finit par *-ī*."
+      ],
+      "answers": [
+        "اِجْلِسِي",
+        "اجلسي",
+        "ijlisī",
+        "ijlisi",
+        "ijlisii"
+      ],
+      "feedback": [
+        { "match": "اِجْلِسْ", "message": "Presque : c’est la forme pour un homme. À une femme : اِجْلِسِي." },
+        { "match": "اجلس", "message": "Presque : c’est la forme pour un homme. À une femme : اِجْلِسِي." },
+        { "match": "اُجْلُسِي", "message": "Presque : le présent est *yajlisu*, avec *i* : la voyelle d’appui est donc *i* aussi." },
+        { "match": "تَجْلِسِينَ", "message": "Presque : c’est le présent, « tu t’assois ». L’impératif perd *ta-* et *-na* : اِجْلِسِي." },
+        { "match": "تجلسين", "message": "Presque : c’est le présent, « tu t’assois ». L’impératif perd *ta-* et *-na* : اِجْلِسِي." },
+        { "match": "اجلسى", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**اِجْلِسِي** (*ijlisī*). À un homme : اِجْلِسْ (*ijlis*). À un groupe : اِجْلِسُوا (*ijlisū*)."
+    },
+    {
+      "id": "af-chemins-ouvre-pas",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Dites à un homme : « N’ouvre pas la porte ! » (ouvrir : فَتَحَ · يَفْتَحُ, *fataḥa · yaftaḥu* ; la porte : الْبَابَ, *al-bāba*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Lā* et l’apocopé : *lā taftaḥ*.",
+        "Devant l’article, le soukoun final devient un *i*."
+      ],
+      "answers": [
+        "لَا تَفْتَحِ الْبَابَ",
+        "لا تفتح الباب",
+        "lā taftaḥi l-bāb",
+        "lā taftaḥi l bāb",
+        "lā taftaḥi lbāb",
+        "la taftahi l-bab",
+        "la taftahi l bab",
+        "la taftahi lbab",
+        "laa taftahi l-baab",
+        "laa taftahi l baab",
+        "laa taftahi lbaab",
+        "lā taftaḥi l-bāba",
+        "lā taftaḥi l bāba",
+        "lā taftaḥi lbāba",
+        "la taftahi l-baba",
+        "la taftahi l baba",
+        "la taftahi lbaba",
+        "laa taftahi l-baaba",
+        "laa taftahi l baaba",
+        "laa taftahi lbaaba",
+        "lā taftaḥ al-bāb",
+        "lā taftaḥ al bāb",
+        "lā taftaḥ albāb",
+        "la taftah al-bab",
+        "la taftah al bab",
+        "la taftah albab",
+        "laa taftah al-baab",
+        "laa taftah al baab",
+        "laa taftah albaab"
+      ],
+      "feedback": [
+        { "match": "لَا تَفْتَحُ الْبَابَ", "message": "Presque : avec *-u*, c’est « tu n’ouvres pas la porte ». Pour interdire : لَا تَفْتَحِ." },
+        { "match": "لَا اِفْتَحِ الْبَابَ", "message": "Presque : après لَا, on garde le *ta-* du présent : لَا تَفْتَحِ." },
+        { "match": "لا افتح الباب", "message": "Presque : après لَا, on garde le *ta-* du présent : لَا تَفْتَحِ." },
+        { "match": "لَا تَفْتَحِي الْبَابَ", "message": "Presque : *-ī* s’adresse à une femme. À un homme : لَا تَفْتَحِ." },
+        { "match": "لا تفتحي الباب", "message": "Presque : *-ī* s’adresse à une femme. À un homme : لَا تَفْتَحِ." }
+      ],
+      "solution": "**لَا تَفْتَحِ الْبَابَ!** (*Lā taftaḥi l-bāb!*) L’apocopé *taftaḥ* prend un *i* de liaison devant l’article."
+    },
+    {
+      "id": "af-chemins-ecris",
+      "type": "choice",
+      "prompt": "Quel est l’impératif de كَتَبَ · يَكْتُبُ (*kataba · yaktubu*, écrire), à un homme ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Regardez la voyelle du présent : *yaktubu*.",
+        "Si le présent a un *u*, la voyelle d’appui est *u*."
+      ],
+      "options": [
+        { "id": "a", "label": "اُكْتُبْ (*uktub*)", "correct": true, "feedback": "Oui : *u* au présent, *u* comme voyelle d’appui." },
+        { "id": "b", "label": "اِكْتُبْ (*iktub*)", "correct": false, "feedback": "Presque : le présent a un *u*, donc la voyelle d’appui est *u*." },
+        { "id": "c", "label": "تَكْتُبْ (*taktub*)", "correct": false, "feedback": "Pas encore : l’impératif perd le *ta-* du présent." }
+      ],
+      "solution": "**اُكْتُبْ** (*uktub*). Avec *i* ou *a* au présent, la voyelle d’appui est *i* : اِجْلِسْ (*ijlis*), اِذْهَبْ (*idhhab*)."
+    },
+    {
+      "id": "af-chemins-irai-demain",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez, en finissant par « demain » : « J’irai au musée demain. » (aller : ذَهَبَ · يَذْهَبُ, *dhahaba · yadhhabu* ; au musée : إِلَى الْمَتْحَفِ, *ilā l-matḥafi* ; demain : غَدًا, *ghadan*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le futur : collez *sa-* au présent.",
+        "« Je vais » : *adhhabu*."
+      ],
+      "answers": [
+        "سَأَذْهَبُ إِلَى الْمَتْحَفِ غَدًا",
+        "سأذهب إلى المتحف غدا",
+        "سَوْفَ أَذْهَبُ إِلَى الْمَتْحَفِ غَدًا",
+        "سوف أذهب إلى المتحف غدا",
+        "غَدًا سَأَذْهَبُ إِلَى الْمَتْحَفِ",
+        "غدا سأذهب إلى المتحف",
+        "sa-adhhabu ilā l-matḥafi ghadan",
+        "sa adhhabu ilā l matḥafi ghadan",
+        "saadhhabu ilā lmatḥafi ghadan",
+        "sa-adhhabu ila l-mathafi ghadan",
+        "sa adhhabu ila l mathafi ghadan",
+        "saadhhabu ila lmathafi ghadan",
+        "sa-adhhabu ilaa l-mathafi ghadan",
+        "sa adhhabu ilaa l mathafi ghadan",
+        "saadhhabu ilaa lmathafi ghadan",
+        "sa-adhhabou ila l-mathafi ghadan",
+        "sa adhhabou ila l mathafi ghadan",
+        "saadhhabou ila lmathafi ghadan",
+        "sa-adhhabou ilaa l-mathafi ghadan",
+        "sa adhhabou ilaa l mathafi ghadan",
+        "saadhhabou ilaa lmathafi ghadan",
+        "sa-adhhabu ilā al-matḥaf ghadan",
+        "sa adhhabu ilā al matḥaf ghadan",
+        "saadhhabu ilā almatḥaf ghadan",
+        "sa-adhhabu ila al-mathaf ghadan",
+        "sa adhhabu ila al mathaf ghadan",
+        "saadhhabu ila almathaf ghadan",
+        "sa-adhhabu ilaa al-mathaf ghadan",
+        "sa adhhabu ilaa al mathaf ghadan",
+        "saadhhabu ilaa almathaf ghadan",
+        "sa-adhhabou ila al-mathaf ghadan",
+        "sa adhhabou ila al mathaf ghadan",
+        "saadhhabou ila almathaf ghadan",
+        "sa-adhhabou ilaa al-mathaf ghadan",
+        "sa adhhabou ilaa al mathaf ghadan",
+        "saadhhabou ilaa almathaf ghadan",
+        "sawfa adhhabu ilā l-matḥafi ghadan",
+        "sawfa adhhabu ilā l matḥafi ghadan",
+        "sawfa adhhabu ilā lmatḥafi ghadan",
+        "sawfa adhhabu ila l-mathafi ghadan",
+        "sawfa adhhabu ila l mathafi ghadan",
+        "sawfa adhhabu ila lmathafi ghadan",
+        "sawfa adhhabu ilaa l-mathafi ghadan",
+        "sawfa adhhabu ilaa l mathafi ghadan",
+        "sawfa adhhabu ilaa lmathafi ghadan",
+        "sawfa adhhabou ila l-mathafi ghadan",
+        "sawfa adhhabou ila l mathafi ghadan",
+        "sawfa adhhabou ila lmathafi ghadan",
+        "sawfa adhhabou ilaa l-mathafi ghadan",
+        "sawfa adhhabou ilaa l mathafi ghadan",
+        "sawfa adhhabou ilaa lmathafi ghadan"
+      ],
+      "feedback": [
+        { "match": "أَذْهَبُ إِلَى الْمَتْحَفِ غَدًا", "message": "On le comprend, mais pour marquer le futur, ajoutez *sa-* : سَأَذْهَبُ." },
+        { "match": "أذهب إلى المتحف غدا", "message": "On le comprend, mais pour marquer le futur, ajoutez *sa-* : سَأَذْهَبُ." },
+        { "match": "سَ أَذْهَبُ إِلَى الْمَتْحَفِ غَدًا", "message": "Presque : *sa-* est collé au verbe, en un seul mot : سَأَذْهَبُ." },
+        { "match": "س أذهب إلى المتحف غدا", "message": "Presque : *sa-* est collé au verbe, en un seul mot : سَأَذْهَبُ." },
+        { "match": "سَنَذْهَبُ إِلَى الْمَتْحَفِ غَدًا", "message": "Presque : c’est « nous irons ». « J’irai » : سَأَذْهَبُ." },
+        { "match": "سنذهب إلى المتحف غدا", "message": "Presque : c’est « nous irons ». « J’irai » : سَأَذْهَبُ." },
+        { "match": "سأذهب إلي المتحف غدا", "message": "Presque : à la fin de ce mot, la lettre est ى (*alif maqṣūra*, sans points), qui se dit *ā*. ي, avec deux points dessous, est *yāʾ*." },
+        { "match": "سوف أذهب إلي المتحف غدا", "message": "Presque : à la fin de ce mot, la lettre est ى (*alif maqṣūra*, sans points), qui se dit *ā*. ي, avec deux points dessous, est *yāʾ*." },
+        { "match": "غدا سأذهب إلي المتحف", "message": "Presque : à la fin de ce mot, la lettre est ى (*alif maqṣūra*, sans points), qui se dit *ā*. ي, avec deux points dessous, est *yāʾ*." }
+      ],
+      "solution": "**سَأَذْهَبُ إِلَى الْمَتْحَفِ غَدًا.** (*Sa-adhhabu ilā l-matḥafi ghadan.*) La même phrase traduit « je vais aller au musée demain »."
+    },
+    {
+      "id": "af-chemins-irai-pas",
+      "type": "choice",
+      "prompt": "Comment dire « Je n’irai pas » ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le futur a sa propre négation.",
+        "*Lan*, suivi du subjonctif."
+      ],
+      "options": [
+        { "id": "a", "label": "لَا سَأَذْهَبُ. (*Lā sa-adhhab.*)", "correct": false, "feedback": "Pas encore : *lā* et *sa-* ne vont pas ensemble." },
+        { "id": "b", "label": "لَمْ أَذْهَبْ. (*Lam adhhab.*)", "correct": false, "feedback": "Pas encore : *lam* nie le passé : « je ne suis pas allé »." },
+        { "id": "c", "label": "لَنْ أَذْهَبَ. (*Lan adhhab.*)", "correct": true, "feedback": "Oui : *lan* et le subjonctif en *-a*." }
+      ],
+      "solution": "**لَنْ أَذْهَبَ.** *Lā* nie le présent, *lam* le passé, *lan* le futur."
+    },
+    {
+      "id": "af-chemins-veux-etudier",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « Je veux étudier. » (je veux : أُرِيدُ, *urīdu* ; étudier : دَرَسَ · يَدْرُسُ, *darasa · yadrusu*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’arabe dit « je veux que j’étudie ».",
+        "« Que » : *an*, suivi du subjonctif en *-a*."
+      ],
+      "answers": [
+        "أُرِيدُ أَنْ أَدْرُسَ",
+        "أريد أن أدرس",
+        "أَنَا أُرِيدُ أَنْ أَدْرُسَ",
+        "أنا أريد أن أدرس",
+        "urīdu an adrus",
+        "uridu an adrus",
+        "uriidu an adrus",
+        "ouridou an adrous",
+        "ouriidou an adrous",
+        "urīdu an adrusa",
+        "uridu an adrusa",
+        "uriidu an adrusa",
+        "ouridou an adrousa",
+        "ouriidou an adrousa"
+      ],
+      "feedback": [
+        { "match": "أُرِيدُ أَدْرُسُ", "message": "Presque : il manque أَنْ (*an*, « que ») entre les deux verbes." },
+        { "match": "أريد أدرس", "message": "Presque : il manque أَنْ (*an*, « que ») entre les deux verbes." },
+        { "match": "أُرِيدُ أَنْ يَدْرُسَ", "message": "Presque : c’est « je veux qu’il étudie ». « Que j’étudie » : أَدْرُسَ." },
+        { "match": "أريد أن يدرس", "message": "Presque : c’est « je veux qu’il étudie ». « Que j’étudie » : أَدْرُسَ." },
+        { "match": "أُرِيدُ دَرَسَ", "message": "Presque : دَرَسَ veut dire « il a étudié ». Dites « que j’étudie » : أَنْ أَدْرُسَ." },
+        { "match": "أريد درس", "message": "Presque : دَرَسَ veut dire « il a étudié ». Dites « que j’étudie » : أَنْ أَدْرُسَ." }
+      ],
+      "solution": "**أُرِيدُ أَنْ أَدْرُسَ.** (*Urīdu an adrus.*) Pas d’infinitif en arabe : *an* et le subjonctif le remplacent."
+    },
+    {
+      "id": "af-chemins-il-faut",
+      "type": "choice",
+      "prompt": "Que veut dire يَجِبُ أَنْ نَذْهَبَ (*yajibu an nadhhab*) ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Yajibu an* ressemble beaucoup à une tournure française.",
+        "*Na-* marque « nous »."
+      ],
+      "options": [
+        { "id": "a", "label": "Nous voulons partir.", "correct": false, "feedback": "Pas encore : « nous voulons » est *nurīdu*." },
+        { "id": "b", "label": "Il faut que nous partions.", "correct": true, "feedback": "Oui : mot pour mot, « il faut que »." },
+        { "id": "c", "label": "Nous pouvons partir.", "correct": false, "feedback": "Pas encore : « on peut » est *yumkinu an*." }
+      ],
+      "solution": "**Il faut que nous partions**, ou « nous devons partir ». *Yajibu* ne change pas ; le second verbe dit la personne."
+    },
+    {
+      "id": "af-chemins-hotel-gare",
+      "type": "choice",
+      "prompt": "الْفُنْدُقُ مُقَابِلَ الْمَحَطَّةِ (*al-funduqu muqābila l-maḥaṭṭa*). Où est l’hôtel ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "مُقَابِلَ (*muqābila*) est une préposition de lieu.",
+        "Imaginez deux bâtiments qui se regardent."
+      ],
+      "options": [
+        { "id": "a", "label": "en face de la gare", "correct": true, "feedback": "Oui : *muqābila*, en face de." },
+        { "id": "b", "label": "derrière la gare", "correct": false, "feedback": "Pas encore : « derrière » est *khalfa*." },
+        { "id": "c", "label": "à côté de la gare", "correct": false, "feedback": "Pas encore : « à côté de » est *bi-jānibi*." }
+      ],
+      "solution": "**En face de la gare.** Pas de verbe : c’est une phrase nominale."
+    },
+    {
+      "id": "af-chemins-ou-pharmacie",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Demandez : « Où est la pharmacie ? » (où : أَيْنَ, *ayna* ; pharmacie : صَيْدَلِيَّة, *ṣaydaliyya*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Deux mots suffisent ; n’oubliez pas l’article.",
+        "ص est une lettre solaire : *aṣ-ṣaydaliyya*."
+      ],
+      "answers": [
+        "أَيْنَ الصَّيْدَلِيَّةُ",
+        "أين الصيدلية",
+        "ayna ṣ-ṣaydaliyya",
+        "ayna ṣ ṣaydaliyya",
+        "ayna ṣṣaydaliyya",
+        "ayna s-saydaliyya",
+        "ayna s saydaliyya",
+        "ayna ssaydaliyya",
+        "ayna aṣ-ṣaydaliyya",
+        "ayna aṣ ṣaydaliyya",
+        "ayna aṣṣaydaliyya",
+        "ayna as-saydaliyya",
+        "ayna as saydaliyya",
+        "ayna assaydaliyya"
+      ],
+      "feedback": [
+        { "match": "أَيْنَ صَيْدَلِيَّةٌ", "message": "Presque : « la pharmacie » demande l’article : الصَّيْدَلِيَّةُ." },
+        { "match": "أين صيدلية", "message": "Presque : « la pharmacie » demande l’article : الصَّيْدَلِيَّةُ." },
+        { "match": "ayna al-ṣaydaliyya", "message": "Presque : ص est solaire, le *l* de l’article ne s’entend pas : *ayna ṣ-ṣaydaliyya*." },
+        { "match": "ayna al ṣaydaliyya", "message": "Presque : ص est solaire, le *l* de l’article ne s’entend pas : *ayna ṣ-ṣaydaliyya*." },
+        { "match": "ayna alṣaydaliyya", "message": "Presque : ص est solaire, le *l* de l’article ne s’entend pas : *ayna ṣ-ṣaydaliyya*." },
+        { "match": "ayna al-saydaliyya", "message": "Presque : ص est solaire, le *l* de l’article ne s’entend pas : *ayna ṣ-ṣaydaliyya*." },
+        { "match": "ayna al saydaliyya", "message": "Presque : ص est solaire, le *l* de l’article ne s’entend pas : *ayna ṣ-ṣaydaliyya*." },
+        { "match": "ayna alsaydaliyya", "message": "Presque : ص est solaire, le *l* de l’article ne s’entend pas : *ayna ṣ-ṣaydaliyya*." },
+        { "match": "هَلْ الصَّيْدَلِيَّةُ", "message": "Presque : هَلْ veut dire « est-ce que ». « Où » : أَيْنَ." },
+        { "match": "هل الصيدلية", "message": "Presque : هَلْ veut dire « est-ce que ». « Où » : أَيْنَ." },
+        { "match": "أين الصيدليه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**أَيْنَ الصَّيْدَلِيَّةُ؟** (*Ayna ṣ-ṣaydaliyya?*)"
+    },
+    {
+      "id": "af-chemins-calque",
+      "type": "choice",
+      "prompt": "« Je vais visiter le musée. » Quelle est la bonne traduction ? (visiter : زَارَ · يَزُورُ, *zāra · yazūru*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ici, « je vais » n’est pas un déplacement : c’est un futur.",
+        "Le futur : *sa-* + présent."
+      ],
+      "options": [
+        { "id": "a", "label": "أَذْهَبُ أَزُورُ الْمَتْحَفَ. (*Adhhabu azūru l-matḥaf.*)", "correct": false, "feedback": "Pas encore : c’est le calque du futur proche français." },
+        { "id": "b", "label": "سَأَزُورُ الْمَتْحَفَ. (*Sa-azūru l-matḥaf.*)", "correct": true, "feedback": "Oui : *sa-* traduit aussi le futur proche." },
+        { "id": "c", "label": "لَنْ أَزُورَ الْمَتْحَفَ. (*Lan azūra l-matḥaf.*)", "correct": false, "feedback": "Pas encore : *lan* nie le futur : « je ne visiterai pas »." }
+      ],
+      "solution": "**سَأَزُورُ الْمَتْحَفَ.** (*Sa-azūru l-matḥaf.*) « Je visiterai » et « je vais visiter » se disent de la même façon."
+    },
+    {
+      "id": "af-chemins-prenez",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Dites à un groupe d’amis : « Prenez le train ! » (prends, à un homme : خُذْ, *khudh* ; le train : الْقِطَارَ, *al-qiṭāra*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "À un groupe, l’impératif finit par *-ū*.",
+        "On écrit un alif muet après ce *-ū*."
+      ],
+      "answers": [
+        "خُذُوا الْقِطَارَ",
+        "خذوا القطار",
+        "khudhū l-qiṭār",
+        "khudhū l qiṭār",
+        "khudhū lqiṭār",
+        "khudhu l-qitar",
+        "khudhu l qitar",
+        "khudhu lqitar",
+        "khudhuu l-qitaar",
+        "khudhuu l qitaar",
+        "khudhuu lqitaar",
+        "khoudhou l-qitar",
+        "khoudhou l qitar",
+        "khoudhou lqitar",
+        "khoudhou l-qitaar",
+        "khoudhou l qitaar",
+        "khoudhou lqitaar",
+        "khudhū l-qiṭāra",
+        "khudhū l qiṭāra",
+        "khudhū lqiṭāra",
+        "khudhu l-qitara",
+        "khudhu l qitara",
+        "khudhu lqitara",
+        "khudhuu l-qitaara",
+        "khudhuu l qitaara",
+        "khudhuu lqitaara",
+        "khoudhou l-qitara",
+        "khoudhou l qitara",
+        "khoudhou lqitara",
+        "khoudhou l-qitaara",
+        "khoudhou l qitaara",
+        "khoudhou lqitaara",
+        "khudhū al-qiṭār",
+        "khudhū al qiṭār",
+        "khudhū alqiṭār",
+        "khudhu al-qitar",
+        "khudhu al qitar",
+        "khudhu alqitar",
+        "khudhuu al-qitaar",
+        "khudhuu al qitaar",
+        "khudhuu alqitaar",
+        "khoudhou al-qitar",
+        "khoudhou al qitar",
+        "khoudhou alqitar",
+        "khoudhou al-qitaar",
+        "khoudhou al qitaar",
+        "khoudhou alqitaar"
+      ],
+      "feedback": [
+        { "match": "خُذِ الْقِطَارَ", "message": "Presque : c’est la forme pour un homme seul. À un groupe : خُذُوا." },
+        { "match": "خذ القطار", "message": "Presque : c’est la forme pour un homme seul. À un groupe : خُذُوا." },
+        { "match": "تَأْخُذُونَ الْقِطَارَ", "message": "Presque : c’est le présent, « vous prenez le train ». L’ordre : خُذُوا." },
+        { "match": "تأخذون القطار", "message": "Presque : c’est le présent, « vous prenez le train ». L’ordre : خُذُوا." },
+        { "match": "خُذُو الْقِطَارَ", "message": "Presque : on écrit un alif muet après *-ū* : خُذُوا." },
+        { "match": "خذو القطار", "message": "Presque : on écrit un alif muet après *-ū* : خُذُوا." }
+      ],
+      "solution": "**خُذُوا الْقِطَارَ!** (*Khudhū l-qiṭār!*) خُذْ n’a pas de voyelle d’appui."
+    },
+    {
+      "id": "af-chemins-itineraire",
+      "type": "choice",
+      "prompt": "اِذْهَبْ مُبَاشَرَةً، ثُمَّ خُذِ الشَّارِعَ الثَّانِيَ عَلَى الْيَسَارِ (*Idhhab mubāsharatan, thumma khudhi sh-shāriʿa th-thāniya ʿalā l-yasār*). Que faut-il faire ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Mubāsharatan* n’est pas « à droite ».",
+        "*Al-yasār* est la gauche ; *ath-thānī*, le deuxième."
+      ],
+      "options": [
+        { "id": "a", "label": "Aller à droite, puis prendre la deuxième rue à gauche.", "correct": false, "feedback": "Pas encore : « à droite » serait *ʿalā l-yamīn*." },
+        { "id": "b", "label": "Aller tout droit, puis prendre la deuxième rue à droite.", "correct": false, "feedback": "Pas encore : *al-yasār* est la gauche." },
+        { "id": "c", "label": "Aller tout droit, puis prendre la deuxième rue à gauche.", "correct": true, "feedback": "Oui : tout droit, puis la deuxième à gauche." }
+      ],
+      "solution": "**Aller tout droit, puis prendre la deuxième rue à gauche.**"
+    }
+  ]
+}
