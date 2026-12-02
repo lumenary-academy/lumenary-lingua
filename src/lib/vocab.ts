@@ -86,13 +86,14 @@ export function courseVocab(coursePath: string): VocabLevel[] {
   const c = courses.getCourse(coursePath, "lingua");
   if (!c) return [];
   const learn = c.course.learn ?? "";
+  const locale = c.course.locale;
   const unified = unifiedCourse(coursePath);
 
   // for each meaning, every way to write a word that has it
   const accepted = new Map<string, Map<string, string>>();
   for (const { id, words } of unified.levels)
     for (const w of words) {
-      const forms = [...entries(w).flatMap((e) => acceptedForms(e, learn, id)), ...(w.y ?? []).flatMap((y) => acceptedForms({ word: y, meaning: w.m, lang: learn }, learn, id))];
+      const forms = [...entries(w).flatMap((e) => acceptedForms(e, learn, id, locale)), ...(w.y ?? []).flatMap((y) => acceptedForms({ word: y, meaning: w.m, lang: learn }, learn, id, locale))];
       for (const k of new Set([w.m, ...w.glosses].map(meaningKey))) {
         const all = accepted.get(k) ?? new Map<string, string>();
         for (const f of forms) if (!all.has(answerKey(f))) all.set(answerKey(f), f);

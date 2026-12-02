@@ -1,0 +1,339 @@
+{
+  "lesson": "une-phrase-sans-etre",
+  "exercises": [
+    {
+      "id": "af-phrase-je-suis-etudiant",
+      "type": "choice",
+      "prompt": "Comment un homme dit-il « Je suis étudiant » ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Il n’y a pas de verbe « être » au présent.",
+        "Deux mots suffisent."
+      ],
+      "options": [
+        { "id": "a", "label": "أَنَا طَالِبٌ. (*Ana ṭālib.*)", "correct": true, "feedback": "Oui : « moi étudiant », sans verbe ni article." },
+        { "id": "b", "label": "أَنَا الطَّالِبُ. (*Ana ṭ-ṭālib.*)", "correct": false, "feedback": "Pas encore : avec l’article, cela veut dire « je suis l’étudiant »." },
+        { "id": "c", "label": "أَنَا طَالِبَةٌ. (*Ana ṭāliba.*)", "correct": false, "feedback": "Pas encore : avec ة, c’est une femme qui parle." }
+      ],
+      "solution": "**أَنَا طَالِبٌ.** Pas de verbe « être », pas d’article « un »."
+    },
+    {
+      "id": "af-phrase-maison-grande",
+      "type": "choice",
+      "prompt": "Que veut dire الْبَيْتُ كَبِيرٌ (*al-baytu kabīr*) ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le nom a l’article. L’adjectif l’a-t-il ?",
+        "Sans article sur l’adjectif, il y a un « est » caché."
+      ],
+      "options": [
+        { "id": "a", "label": "la grande maison", "correct": false, "feedback": "Pas encore : il faudrait l’article aussi sur l’adjectif, الْبَيْتُ الْكَبِيرُ." },
+        { "id": "b", "label": "La maison est grande.", "correct": true, "feedback": "Oui : nom avec article, adjectif sans article, donc une phrase." },
+        { "id": "c", "label": "une grande maison", "correct": false, "feedback": "Pas encore : le nom porte l’article *al-*." }
+      ],
+      "solution": "**La maison est grande.** « La grande maison » : الْبَيْتُ الْكَبِيرُ. « Une grande maison » : بَيْتٌ كَبِيرٌ."
+    },
+    {
+      "id": "af-phrase-grande-ville",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « la grande ville » (ville : مَدِينَة, *madīna* ; grand : كَبِير, *kabīr*).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’adjectif suit le nom et s’accorde au féminin.",
+        "Le nom a l’article, donc l’adjectif aussi."
+      ],
+      "answers": [
+        "الْمَدِينَةُ الْكَبِيرَةُ",
+        "المدينة الكبيرة",
+        "al-madīnatu l-kabīra",
+        "al madīnatu l kabīra",
+        "almadīnatu lkabīra",
+        "al-madinatu l-kabira",
+        "al madinatu l kabira",
+        "almadinatu lkabira",
+        "al-madiinatu l-kabiira",
+        "al madiinatu l kabiira",
+        "almadiinatu lkabiira",
+        "al-madinatou l-kabira",
+        "al madinatou l kabira",
+        "almadinatou lkabira",
+        "al-madiinatou l-kabiira",
+        "al madiinatou l kabiira",
+        "almadiinatou lkabiira",
+        "al-madīna l-kabīra",
+        "al madīna l kabīra",
+        "almadīna lkabīra",
+        "al-madina l-kabira",
+        "al madina l kabira",
+        "almadina lkabira",
+        "al-madiina l-kabiira",
+        "al madiina l kabiira",
+        "almadiina lkabiira",
+        "al-madīna al-kabīra",
+        "al madīna al kabīra",
+        "almadīna alkabīra",
+        "al-madina al-kabira",
+        "al madina al kabira",
+        "almadina alkabira",
+        "al-madiina al-kabiira",
+        "al madiina al kabiira",
+        "almadiina alkabiira"
+      ],
+      "feedback": [
+        { "match": "الْمَدِينَةُ كَبِيرَةٌ", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "المدينة كبيرة", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "al-madīnatu kabīra", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "al madīnatu kabīra", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "almadīnatu kabīra", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "al-madinatu kabira", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "al madinatu kabira", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "almadinatu kabira", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "al-madiinatu kabiira", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "al madiinatu kabiira", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "almadiinatu kabiira", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "al-madinatou kabira", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "al madinatou kabira", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "almadinatou kabira", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "al-madiinatou kabiira", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "al madiinatou kabiira", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "almadiinatou kabiira", "message": "Presque : sans article sur l’adjectif, c’est une phrase : « La ville est grande »." },
+        { "match": "الْمَدِينَةُ الْكَبِيرُ", "message": "Presque : مَدِينَة est féminin, l’adjectif prend ة." },
+        { "match": "المدينة الكبير", "message": "Presque : مَدِينَة est féminin, l’adjectif prend ة." },
+        { "match": "الْكَبِيرَةُ الْمَدِينَةُ", "message": "Presque : l’adjectif arabe se place toujours après le nom." },
+        { "match": "الكبيرة المدينة", "message": "Presque : l’adjectif arabe se place toujours après le nom." },
+        { "match": "المدينه الكبيره", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**الْمَدِينَةُ الْكَبِيرَةُ** (*al-madīnatu l-kabīra*). Deux accords : le féminin ة et l’article."
+    },
+    {
+      "id": "af-phrase-voiture-neuve",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « La voiture est neuve. » (voiture : سَيَّارَة, *sayyāra* ; neuf : جَدِيد, *jadīd*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le nom prend l’article, l’adjectif non.",
+        "Accordez l’adjectif au féminin."
+      ],
+      "answers": [
+        "السَّيَّارَةُ جَدِيدَةٌ",
+        "السيارة جديدة",
+        "as-sayyāratu jadīda",
+        "as sayyāratu jadīda",
+        "assayyāratu jadīda",
+        "as-sayyaratu jadida",
+        "as sayyaratu jadida",
+        "assayyaratu jadida",
+        "as-sayyaaratu jadiida",
+        "as sayyaaratu jadiida",
+        "assayyaaratu jadiida",
+        "as-sayyaratou jadida",
+        "as sayyaratou jadida",
+        "assayyaratou jadida",
+        "as-sayyaaratou jadiida",
+        "as sayyaaratou jadiida",
+        "assayyaaratou jadiida",
+        "as-sayyāra jadīda",
+        "as sayyāra jadīda",
+        "assayyāra jadīda",
+        "as-sayyara jadida",
+        "as sayyara jadida",
+        "assayyara jadida",
+        "as-sayyaara jadiida",
+        "as sayyaara jadiida",
+        "assayyaara jadiida"
+      ],
+      "feedback": [
+        { "match": "السَّيَّارَةُ الْجَدِيدَةُ", "message": "Presque : avec l’article sur l’adjectif, c’est « la voiture neuve », sans « est »." },
+        { "match": "السيارة الجديدة", "message": "Presque : avec l’article sur l’adjectif, c’est « la voiture neuve », sans « est »." },
+        { "match": "السَّيَّارَةُ جَدِيدٌ", "message": "Presque : سَيَّارَة est féminin : جَدِيدَة." },
+        { "match": "السيارة جديد", "message": "Presque : سَيَّارَة est féminin : جَدِيدَة." },
+        { "match": "السياره جديده", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**السَّيَّارَةُ جَدِيدَةٌ.** (*As-sayyāratu jadīda.*) س est solaire, d’où *as-*."
+    },
+    {
+      "id": "af-phrase-huwa-hiya",
+      "type": "choice",
+      "prompt": "« Où est la voiture ? » En arabe, « Elle est ici » se dit…",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "سَيَّارَة est féminin.",
+        "« Elle » se dit هِيَ."
+      ],
+      "options": [
+        { "id": "a", "label": "هُوَ هُنَا. (*Huwa hunā.*)", "correct": false, "feedback": "Pas encore : *huwa* reprend un nom masculin." },
+        { "id": "b", "label": "هِيَ هُنَا. (*Hiya hunā.*)", "correct": true, "feedback": "Oui : *sayyāra* est féminin, donc *hiya*." },
+        { "id": "c", "label": "هِيَ هُنَاكَ. (*Hiya hunāk.*)", "correct": false, "feedback": "Pas encore : *hunāka* veut dire « là-bas »." }
+      ],
+      "solution": "**هِيَ هُنَا.** Comme en français, une chose est « il » ou « elle » selon le genre de son nom."
+    },
+    {
+      "id": "af-phrase-nom-femme",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Demandez son nom à une femme.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Mot à mot : « quoi ton nom ? »",
+        "La terminaison est *-ki* pour une femme."
+      ],
+      "answers": [
+        "مَا اسْمُكِ",
+        "ما اسمك",
+        "mā smuki",
+        "ma smuki",
+        "maa smuki",
+        "ma smouki",
+        "maa smouki",
+        "mā ismuki",
+        "ma ismuki",
+        "maa ismuki",
+        "ma ismouki",
+        "maa ismouki"
+      ],
+      "feedback": [
+        { "match": "mā smuka", "message": "Presque : *-ka* s’adresse à un homme. À une femme : *mā smuki*." },
+        { "match": "ma smuka", "message": "Presque : *-ka* s’adresse à un homme. À une femme : *mā smuki*." },
+        { "match": "maa smuka", "message": "Presque : *-ka* s’adresse à un homme. À une femme : *mā smuki*." },
+        { "match": "ma smouka", "message": "Presque : *-ka* s’adresse à un homme. À une femme : *mā smuki*." },
+        { "match": "maa smouka", "message": "Presque : *-ka* s’adresse à un homme. À une femme : *mā smuki*." },
+        { "match": "مَنْ أَنْتِ", "message": "Cela veut dire « qui es-tu ? », un peu brusque. Le nom se demande avec مَا اسْمُكِ؟" },
+        { "match": "من أنت", "message": "Cela veut dire « qui es-tu ? », un peu brusque. Le nom se demande avec مَا اسْمُكِ؟" }
+      ],
+      "solution": "**مَا اسْمُكِ؟** (*Mā smuki?*). À un homme : مَا اسْمُكَ؟ (*Mā smuka?*)."
+    },
+    {
+      "id": "af-phrase-senegalaise",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Awa dit : « Je suis sénégalaise. » (sénégalais : سِنِغَالِيّ, *sinighālī*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Au féminin, *-ī* devient *-iyya*.",
+        "Pas de verbe."
+      ],
+      "answers": [
+        "أَنَا سِنِغَالِيَّةٌ",
+        "أنا سنغالية",
+        "أَنَا سِنِغَالِيَّة",
+        "ana sinighāliyya",
+        "ana sinighaliyya",
+        "ana sinighaaliyya"
+      ],
+      "feedback": [
+        { "match": "أَنَا سِنِغَالِيٌّ", "message": "Presque : c’est ce que dirait un homme. Au féminin : سِنِغَالِيَّة." },
+        { "match": "أنا سنغالي", "message": "Presque : c’est ce que dirait un homme. Au féminin : سِنِغَالِيَّة." },
+        { "match": "ana sinighālī", "message": "Presque : c’est ce que dirait un homme. Au féminin : *sinighāliyya*." },
+        { "match": "ana sinighali", "message": "Presque : c’est ce que dirait un homme. Au féminin : *sinighāliyya*." },
+        { "match": "ana sinighaalii", "message": "Presque : c’est ce que dirait un homme. Au féminin : *sinighāliyya*." },
+        { "match": "أنا سنغاليه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**أَنَا سِنِغَالِيَّةٌ.** (*Ana sinighāliyya.*) Nisba : *-ī* au masculin, *-iyya* au féminin."
+    },
+    {
+      "id": "af-phrase-pas-medecin",
+      "type": "choice",
+      "prompt": "Comment un homme dit-il « Je ne suis pas médecin » ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Je ne suis pas » se dit en un mot.",
+        "C’est une forme de لَيْسَ."
+      ],
+      "options": [
+        { "id": "a", "label": "لَا أَنَا طَبِيبٌ. (*Lā ana ṭabīb.*)", "correct": false, "feedback": "Pas encore : لَا veut dire « non ». Pour nier « être », on emploie لَيْسَ." },
+        { "id": "b", "label": "لَسْتُ طَبِيبًا. (*Lastu ṭabīban.*)", "correct": true, "feedback": "Oui : *lastu*, « je ne suis pas », et l’attribut prend *-an*." },
+        { "id": "c", "label": "لَيْسَ طَبِيبًا. (*Laysa ṭabīban.*)", "correct": false, "feedback": "Pas encore : *laysa* veut dire « il n’est pas »." }
+      ],
+      "solution": "**لَسْتُ طَبِيبًا.** لَيْسَ se conjugue : *lastu*, *lasta*, *lasti*, *laysa*, *laysat*."
+    },
+    {
+      "id": "af-phrase-ou-bibliotheque",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Demandez : « Où est la bibliothèque ? » (bibliothèque : مَكْتَبَة, *maktaba*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Où » se dit أَيْنَ (*ayna*).",
+        "N’oubliez pas l’article ; م est lunaire."
+      ],
+      "answers": [
+        "أَيْنَ الْمَكْتَبَةُ",
+        "أين المكتبة",
+        "ayna l-maktaba",
+        "ayna l maktaba",
+        "ayna lmaktaba",
+        "ayna al-maktaba",
+        "ayna al maktaba",
+        "ayna almaktaba"
+      ],
+      "feedback": [
+        { "match": "أَيْنَ مَكْتَبَةٌ", "message": "Presque : « la bibliothèque » demande l’article : الْمَكْتَبَةُ." },
+        { "match": "أين مكتبة", "message": "Presque : « la bibliothèque » demande l’article : الْمَكْتَبَةُ." },
+        { "match": "أين المكتبه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**أَيْنَ الْمَكْتَبَةُ؟** (*Ayna l-maktaba?*) Là encore, pas de mot pour « est »."
+    },
+    {
+      "id": "af-phrase-hadha-hadhihi",
+      "type": "choice",
+      "prompt": "Complétez : ___ مَدْرَسَةٌ جَدِيدَةٌ. (C’est une nouvelle école.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "مَدْرَسَة est-il masculin ou féminin ?",
+        "Le mot finit par ة."
+      ],
+      "options": [
+        { "id": "a", "label": "هٰذَا", "correct": false, "feedback": "Pas encore : هٰذَا accompagne un nom masculin." },
+        { "id": "b", "label": "هٰذِهِ", "correct": true, "feedback": "Oui : *madrasa* est féminin." },
+        { "id": "c", "label": "ذٰلِكَ", "correct": false, "feedback": "Pas encore : ذٰلِكَ est masculin et veut dire « cela, ce… -là »." }
+      ],
+      "solution": "**هٰذِهِ مَدْرَسَةٌ جَدِيدَةٌ.** (*Hādhihi madrasatun jadīda.*)"
+    },
+    {
+      "id": "af-phrase-ordre",
+      "type": "choice",
+      "prompt": "Laquelle de ces expressions veut dire « un petit livre » ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "L’adjectif se place après le nom.",
+        "« Un » ne se dit pas."
+      ],
+      "options": [
+        { "id": "a", "label": "صَغِيرٌ كِتَابٌ", "correct": false, "feedback": "Pas encore : l’adjectif suit le nom, même « petit »." },
+        { "id": "b", "label": "كِتَابٌ صَغِيرٌ", "correct": true, "feedback": "Oui : *kitābun ṣaghīr*." },
+        { "id": "c", "label": "الْكِتَابُ الصَّغِيرُ", "correct": false, "feedback": "Pas encore : avec l’article, c’est « le petit livre »." }
+      ],
+      "solution": "**كِتَابٌ صَغِيرٌ** (*kitābun ṣaghīr*). En français, « petit » passe devant ; en arabe, jamais."
+    },
+    {
+      "id": "af-phrase-groupe",
+      "type": "choice",
+      "prompt": "Vous parlez à Awa et à Nour, deux femmes. Quel pronom employez-vous pour « vous » ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Il y a un « vous » pour les groupes d’hommes ou mixtes, et un autre.",
+        "Pour deux personnes exactement, l’arabe a même une troisième forme, le duel, que vous verrez plus tard."
+      ],
+      "options": [
+        { "id": "a", "label": "أَنْتِ (*anti*)", "correct": false, "feedback": "Pas encore : *anti* s’adresse à une seule femme." },
+        { "id": "b", "label": "أَنْتُمْ (*antum*)", "correct": false, "feedback": "Pas encore : *antum* s’adresse à des hommes ou à un groupe mixte." },
+        { "id": "c", "label": "أَنْتُنَّ (*antunna*), ou le duel que vous verrez plus tard", "correct": true, "feedback": "Oui : *antunna* pour des femmes ; pour deux exactement, l’arabe soigné préfère le duel *antumā*." }
+      ],
+      "solution": "**أَنْتُنَّ** (*antunna*) s’adresse à plusieurs femmes. Pour deux personnes exactement, l’arabe a le duel أَنْتُمَا (*antumā*), présenté en A2."
+    }
+  ]
+}

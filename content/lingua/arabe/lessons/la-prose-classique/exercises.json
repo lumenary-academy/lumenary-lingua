@@ -1,0 +1,254 @@
+{
+  "lesson": "la-prose-classique",
+  "exercises": [
+    {
+      "id": "af-prose-ordre",
+      "type": "choice",
+      "prompt": "Dans quel ordre ces quatre auteurs ont-ils vécu ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Al-Jahiz meurt en 868 ou 869.",
+        "Ibn Khaldoun est le dernier."
+      ],
+      "options": [
+        { "id": "a", "label": "Ibn Khaldoun, al-Jahiz, al-Hariri, Ibn al-Muqaffaʿ", "correct": false, "feedback": "Pas encore : Ibn Khaldoun, mort en 1406, est le plus récent." },
+        { "id": "b", "label": "Ibn al-Muqaffaʿ, al-Jahiz, al-Hariri, Ibn Khaldoun", "correct": true, "feedback": "Oui : huitième, neuvième, douzième et quatorzième siècles." },
+        { "id": "c", "label": "al-Jahiz, Ibn al-Muqaffaʿ, Ibn Khaldoun, al-Hariri", "correct": false, "feedback": "Pas encore : Ibn al-Muqaffaʿ écrit un siècle avant al-Jahiz." }
+      ],
+      "solution": "**Ibn al-Muqaffaʿ** (mort vers 756), **al-Jahiz** (868 ou 869), **al-Hariri** (1122), **Ibn Khaldoun** (1406)."
+    },
+    {
+      "id": "af-prose-lamma",
+      "type": "choice",
+      "prompt": "خرجنا ولمّا تطلعِ الشمس. Que veut dire لمّا ici ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Regardez le verbe : تطلعْ est à l’apocopé.",
+        "La kasra n’est là que pour la liaison."
+      ],
+      "options": [
+        { "id": "a", "label": "lorsque", "correct": false, "feedback": "Pas encore : ce sens demande un accompli, لمّا طلعت الشمس." },
+        { "id": "b", "label": "parce que", "correct": false, "feedback": "Pas encore : لمّا ne dit pas la cause ici." },
+        { "id": "c", "label": "pas encore", "correct": true, "feedback": "Oui : لمّا + apocopé. « Nous sortîmes alors que le soleil n’était pas encore levé. »" }
+      ],
+      "solution": "**Pas encore.** لمّا + accompli : « lorsque » ; لمّا + apocopé : « pas encore »."
+    },
+    {
+      "id": "af-prose-aube",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez avec لمّا : « Lorsque l’aube parut, nous partîmes. » (paraître : طلع ; aube : الفجر ; partir : رحل)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Deux accomplis, l’un après l’autre.",
+        "« Nous partîmes » : رحلنا."
+      ],
+      "answers": [
+        "لَمَّا طَلَعَ الْفَجْرُ رَحَلْنَا",
+        "لما طلع الفجر رحلنا",
+        "رَحَلْنَا لَمَّا طَلَعَ الْفَجْرُ",
+        "رحلنا لما طلع الفجر",
+        "وَلَمَّا طَلَعَ الْفَجْرُ رَحَلْنَا",
+        "ولما طلع الفجر رحلنا"
+      ],
+      "feedback": [
+        { "match": "لما يطلع الفجر رحلنا", "message": "Presque : avec un inaccompli, لمّا veut dire « pas encore ». Mettez l’accompli : طلع." },
+        { "match": "عندما طلع الفجر رحلنا", "message": "C’est juste, en arabe d’aujourd’hui. Le récit classique demandé ici préfère لمّا." }
+      ],
+      "solution": "**لمّا طلع الفجرُ رحلنا.** Le tour ordinaire pour ouvrir une nouvelle étape du récit."
+    },
+    {
+      "id": "af-prose-vocaliser-rubb",
+      "type": "choice",
+      "prompt": "Vocalisez رب كنز dans la phrase du vieillard : رب كنز في كتاب لا يراه إلا من قرأ.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Il s’agit du mot pour « maint ».",
+        "Le nom qui suit est indéfini et au génitif."
+      ],
+      "options": [
+        { "id": "a", "label": "رَبُّ كَنْزٍ", "correct": false, "feedback": "Presque : رَبّ veut dire « maître, seigneur ». « Maint » se dit رُبَّ." },
+        { "id": "b", "label": "رُبَّ كَنْزٌ", "correct": false, "feedback": "Presque : après رُبَّ, le nom est au génitif." },
+        { "id": "c", "label": "رُبَّ كَنْزًا", "correct": false, "feedback": "Presque : après رُبَّ, le nom est au génitif, pas à l’accusatif." },
+        { "id": "d", "label": "رُبَّ كَنْزٍ", "correct": true, "feedback": "Oui : « il est maint trésor dans un livre… »." }
+      ],
+      "solution": "**رُبَّ كَنْزٍ.** رُبَّ + nom indéfini au génitif. Les voyelles le distinguent de رَبّ, « seigneur »."
+    },
+    {
+      "id": "af-prose-genereux",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Exclamez-vous avec ما أفعله : « Que cet homme est généreux ! » (généreux : كريم ; cet homme : هذا الرجل)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "De كريم, formez أكرم.",
+        "La chose admirée suit, à l’accusatif."
+      ],
+      "answers": [
+        "مَا أَكْرَمَ هٰذَا الرَّجُلَ",
+        "ما أكرم هذا الرجل",
+        "مَا أَكْرَمَ هَذَا الرَّجُلَ"
+      ],
+      "feedback": [
+        { "match": "ما كريم هذا الرجل", "message": "Presque : il faut le schème أفعل : ما أكرم." },
+        { "match": "كم هذا الرجل كريم", "message": "C’est compréhensible, mais la tournure demandée est ما أفعله : ما أكرم هذا الرجل." },
+        { "match": "هذا الرجل ما أكرمه", "message": "On le dit, avec un pronom. Ici, placez l’exclamation en tête : ما أكرم هذا الرجل." }
+      ],
+      "solution": "**ما أكرمَ هذا الرجلَ!** Le verbe d’admiration finit en fatha, et ce qu’on admire est à l’accusatif."
+    },
+    {
+      "id": "af-prose-kam",
+      "type": "choice",
+      "prompt": "Vous lisez, vocalisé par l’éditeur : كم ليلةٍ سهرتُ! Que comprenez-vous ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le nom est au génitif.",
+        "La question aurait un accusatif : كم ليلةً."
+      ],
+      "options": [
+        { "id": "a", "label": "Que de nuits j’ai veillé !", "correct": true, "feedback": "Oui : كم + génitif, l’exclamation." },
+        { "id": "b", "label": "Combien de nuits ai-je veillé ?", "correct": false, "feedback": "Pas encore : la question serait كم ليلةً." },
+        { "id": "c", "label": "Une nuit, j’ai veillé.", "correct": false, "feedback": "Pas encore : كم dit toujours une quantité." }
+      ],
+      "solution": "**Que de nuits j’ai veillé !** Génitif : exclamation. Accusatif : question."
+    },
+    {
+      "id": "af-prose-lampe",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez avec بينا … إذ : « Comme je lisais, voilà que la lampe s’éteignit. » (moi : أنا ; lire : قرأ ; s’éteindre : انطفأ ; lampe : السراج)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "La scène est à l’inaccompli, la surprise à l’accompli.",
+        "بينا أنا أقرأ إذ…"
+      ],
+      "answers": [
+        "بَيْنَا أَنَا أَقْرَأُ إِذِ انْطَفَأَ السِّرَاجُ",
+        "بينا أنا أقرأ إذ انطفأ السراج",
+        "بَيْنَمَا أَنَا أَقْرَأُ إِذِ انْطَفَأَ السِّرَاجُ",
+        "بينما أنا أقرأ إذ انطفأ السراج"
+      ],
+      "feedback": [
+        { "match": "بينا أنا قرأت إذ انطفأ السراج", "message": "Presque : la scène dure, elle est à l’inaccompli : أقرأ." },
+        { "match": "بينا أنا أقرأ إذا انطفأ السراج", "message": "Presque : la surprise s’annonce ici avec إذ, sans alif final." },
+        { "match": "بينا أنا أقرأ انطفأ السراج", "message": "Presque : il manque إذ, notre « voilà que »." }
+      ],
+      "solution": "**بينا أنا أقرأ إذِ انطفأ السراجُ.** بينما convient aussi. إذ prend une kasra de liaison devant انطفأ."
+    },
+    {
+      "id": "af-prose-fa-idha",
+      "type": "choice",
+      "prompt": "Comment traduire au mieux : فتحتُ الباب فإذا رجلٌ واقف. ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "إذا ne dit pas ici la condition.",
+        "رجلٌ est au nominatif : c’est un sujet qui surgit."
+      ],
+      "options": [
+        { "id": "a", "label": "J’ouvris la porte si un homme se tenait là.", "correct": false, "feedback": "Pas encore : la condition serait suivie d’un verbe." },
+        { "id": "b", "label": "J’ouvrais la porte quand un homme se tenait debout.", "correct": false, "feedback": "Presque : il y a bien une rencontre, mais la surprise manque." },
+        { "id": "c", "label": "J’ouvris la porte, et voici qu’un homme se tenait là.", "correct": true, "feedback": "Oui : فإذا + nominatif annonce ce qu’on découvre d’un coup." }
+      ],
+      "solution": "**J’ouvris la porte, et voici qu’un homme se tenait là.** Après فإذا de surprise vient un nom, au nominatif."
+    },
+    {
+      "id": "af-prose-rubb-question",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez avec رُبَّ : « Mainte question vaut mieux qu’une réponse. » (question : سؤال ; mieux : خير ; réponse : جواب)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Le nom qui suit رُبَّ est indéfini.",
+        "« Mieux que » : خير من."
+      ],
+      "answers": [
+        "رُبَّ سُؤَالٍ خَيْرٌ مِنْ جَوَابٍ",
+        "رب سؤال خير من جواب"
+      ],
+      "feedback": [
+        { "match": "رب السؤال خير من جواب", "message": "Presque : رُبَّ demande un nom indéfini : سؤالٍ." },
+        { "match": "رب سؤال أحسن من جواب", "message": "C’est juste aussi ; le mot demandé était خير." },
+        { "match": "رب أسئلة خير من جواب", "message": "Presque : رُبَّ se construit d’ordinaire avec un singulier, comme notre « maint »." }
+      ],
+      "solution": "**رُبَّ سؤالٍ خيرٌ من جوابٍ.** Le singulier au génitif, puis l’attribut au nominatif."
+    },
+    {
+      "id": "af-prose-sayyara",
+      "type": "choice",
+      "prompt": "Dans un récit classique, une سيّارة s’arrête près d’un puits. Qu’est-ce qui s’arrête ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le mot vient de سار, « cheminer ».",
+        "Il n’y avait pas de moteur."
+      ],
+      "options": [
+        { "id": "a", "label": "une voiture", "correct": false, "feedback": "Pas encore : c’est le sens d’aujourd’hui, donné à un mot ancien." },
+        { "id": "b", "label": "une caravane", "correct": true, "feedback": "Oui : « celle qui chemine », un groupe de voyageurs." },
+        { "id": "c", "label": "une planète", "correct": false, "feedback": "Presque : les anciens appelaient bien les planètes « les errantes », mais elles ne boivent pas." }
+      ],
+      "solution": "**Une caravane.** Le mot a changé de métier, comme قطار (file de chameaux, puis train) et جريدة (branche de palmier, puis journal)."
+    },
+    {
+      "id": "af-prose-vocaliser-passif",
+      "type": "choice",
+      "prompt": "يحمل ما لا يباع : « il porte ce qui ne se vend pas ». Comment vocaliser le dernier verbe ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "« Ce qui ne se vend pas » : c’est un passif.",
+        "L’inaccompli passif commence par une damma."
+      ],
+      "options": [
+        { "id": "a", "label": "يُبَاعُ", "correct": true, "feedback": "Oui : le passif de يبيع." },
+        { "id": "b", "label": "يَبَاعُ", "correct": false, "feedback": "Presque : il manque la damma du passif sur le préfixe." },
+        { "id": "c", "label": "يُبِيعُ", "correct": false, "feedback": "Pas encore : on lirait « il met en vente ». Le passif a une fatha, et son alif : يُبَاعُ." }
+      ],
+      "solution": "**يُبَاعُ.** Dans la même phrase, يُشْتَرَى est aussi un passif : « il se réjouit de ce qui ne s’achète pas »."
+    },
+    {
+      "id": "af-prose-lisan",
+      "type": "choice",
+      "prompt": "Vous cherchez كتب dans une édition traditionnelle du لسان العرب. Sous quelle lettre commencer ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ce dictionnaire suit un ordre hérité de la rime.",
+        "Regardez la fin de la racine."
+      ],
+      "options": [
+        { "id": "a", "label": "ك, la première lettre", "correct": false, "feedback": "Presque : c’est l’ordre des dictionnaires modernes, et de Kazimirski." },
+        { "id": "b", "label": "ت, la lettre du milieu", "correct": false, "feedback": "Pas encore : aucun dictionnaire courant ne suit cet ordre." },
+        { "id": "c", "label": "ق, comme قرأ", "correct": false, "feedback": "Pas encore : les racines ne sont pas rangées par sens." },
+        { "id": "d", "label": "ب, la dernière lettre", "correct": true, "feedback": "Oui : d’abord la dernière lettre, puis la première." }
+      ],
+      "solution": "**ب.** Le لسان العرب range les racines d’après leur dernière lettre. Des éditions modernes les ont remises dans l’ordre habituel."
+    },
+    {
+      "id": "af-prose-sujet",
+      "type": "choice",
+      "prompt": "كُلْ يا أخي… فمدّ الضيف يده، فقال: على مهلك! Dans la scène de l’avare, qui dit على مهلك (« doucement ! ») ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Le sujet change sans qu’on le nomme.",
+        "Qui a intérêt à ralentir le repas ?"
+      ],
+      "options": [
+        { "id": "a", "label": "l’invité, qui vient d’être nommé", "correct": false, "feedback": "Presque : la grammaire le permettrait, mais l’invité tend la main pour manger. Le sens décide." },
+        { "id": "b", "label": "un voisin", "correct": false, "feedback": "Pas encore : il n’y a que deux personnages." },
+        { "id": "c", "label": "le maître de maison", "correct": true, "feedback": "Oui : le sujet de فقال se trouve par le sens ; le français ajoute « dit l’autre »." }
+      ],
+      "solution": "**Le maître de maison.** Le récit classique change de sujet sans le dire ; le lecteur suit les intentions."
+    }
+  ]
+}

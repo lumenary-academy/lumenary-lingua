@@ -1,0 +1,441 @@
+{
+  "lesson": "duel-et-pluriels",
+  "exercises": [
+    {
+      "id": "af-duel-deux-voitures",
+      "type": "choice",
+      "prompt": "Comment dire « deux voitures » ? (une voiture : سَيَّارَة, *sayyāra*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "« Deux » ne se dit pas : c’est une terminaison.",
+        "Le ة redevient un vrai ت devant *-āni*."
+      ],
+      "options": [
+        { "id": "a", "label": "سَيَّارَات (*sayyārāt*)", "correct": false, "feedback": "Pas encore : c’est le pluriel, à partir de trois." },
+        { "id": "b", "label": "سَيَّارَتَانِ (*sayyāratāni*)", "correct": true, "feedback": "Oui : ة devient ت, puis *-āni*." },
+        { "id": "c", "label": "اِثْنَان سَيَّارَة (*ithnān sayyāra*)", "correct": false, "feedback": "Pas encore : c’est du mot à mot. La terminaison du duel suffit." }
+      ],
+      "solution": "**سَيَّارَتَانِ** (*sayyāratāni*). En fin de phrase : *sayyāratān*."
+    },
+    {
+      "id": "af-duel-deux-stylos",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez en un mot « deux stylos », comme sujet d’une phrase. (un stylo : قَلَم, *qalam*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Partez du singulier, pas du pluriel.",
+        "Ajoutez *-āni*."
+      ],
+      "answers": [
+        "قَلَمَانِ",
+        "قلمان",
+        "qalamāni",
+        "qalamani",
+        "qalamaani",
+        "qalamān",
+        "qalaman",
+        "qalamaan"
+      ],
+      "feedback": [
+        { "match": "أَقْلَام", "message": "Presque : *aqlām* veut dire « des stylos », trois ou plus. Deux : قَلَمَانِ." },
+        { "match": "أقلام", "message": "Presque : *aqlām* veut dire « des stylos », trois ou plus. Deux : قَلَمَانِ." },
+        { "match": "قَلَمَيْنِ", "message": "Presque : *-ayni* sert après une préposition ou comme complément. Comme sujet : قَلَمَانِ." },
+        { "match": "قلمين", "message": "Presque : *-ayni* sert après une préposition ou comme complément. Comme sujet : قَلَمَانِ." },
+        { "match": "أَقْلَامَانِ", "message": "Presque : le duel se forme sur le singulier : قَلَمَانِ." },
+        { "match": "أقلامان", "message": "Presque : le duel se forme sur le singulier : قَلَمَانِ." }
+      ],
+      "solution": "**قَلَمَانِ** (*qalamāni*). Après une préposition ou comme complément : قَلَمَيْنِ (*qalamayni*)."
+    },
+    {
+      "id": "af-duel-dans-deux-maisons",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « dans deux maisons ». (dans : فِي, *fī* ; une maison : بَيْت, *bayt*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Après une préposition, *-āni* change.",
+        "La terminaison est *-ayni*, *-ayn* en fin de phrase."
+      ],
+      "answers": [
+        "فِي بَيْتَيْنِ",
+        "في بيتين",
+        "fī baytayn",
+        "fi baytayn",
+        "fii baytayn",
+        "fī baytayni",
+        "fi baytayni",
+        "fii baytayni"
+      ],
+      "feedback": [
+        { "match": "فِي بَيْتَانِ", "message": "Presque : après فِي, *-āni* devient *-ayni* : فِي بَيْتَيْنِ." },
+        { "match": "في بيتان", "message": "Presque : après فِي, *-āni* devient *-ayni* : فِي بَيْتَيْنِ." },
+        { "match": "فِي بُيُوت", "message": "Presque : c’est « dans des maisons » (trois ou plus). Deux : فِي بَيْتَيْنِ." },
+        { "match": "في بيوت", "message": "Presque : c’est « dans des maisons » (trois ou plus). Deux : فِي بَيْتَيْنِ." },
+        { "match": "fī baytān", "message": "Presque : après *fī*, *-ān* devient *-ayn* : *fī baytayn*." },
+        { "match": "fi baytan", "message": "Presque : après *fī*, *-ān* devient *-ayn* : *fī baytayn*." },
+        { "match": "fii baytaan", "message": "Presque : après *fī*, *-ān* devient *-ayn* : *fī baytayn*." },
+        { "match": "فى بيتين", "message": "Presque : à la fin de ce mot, la lettre est ي (*yāʾ*), avec ses deux points. ى, sans points, est *alif maqṣūra*, qui se dit *ā*. (En Égypte, on imprime souvent ى sans points pour les deux ; ce cours les distingue.)" }
+      ],
+      "solution": "**فِي بَيْتَيْنِ** (*fī baytayn*)."
+    },
+    {
+      "id": "af-duel-pluriel-bayt",
+      "type": "choice",
+      "prompt": "Quel est le pluriel de بَيْت (*bayt*, maison) ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "C’est un pluriel interne.",
+        "Même schème que دُرُوس (*durūs*, leçons)."
+      ],
+      "options": [
+        { "id": "a", "label": "بَيْتَات (*baytāt*)", "correct": false, "feedback": "Pas encore : *-āt* ne s’ajoute pas à n’importe quel nom." },
+        { "id": "b", "label": "بَيْتُون (*baytūn*)", "correct": false, "feedback": "Pas encore : *-ūna* est pour des personnes." },
+        { "id": "c", "label": "بُيُوت (*buyūt*)", "correct": true, "feedback": "Oui : schème *fuʿūl*." }
+      ],
+      "solution": "**بُيُوت** (*buyūt*), sur *fuʿūl*, comme دُرُوس (*durūs*)."
+    },
+    {
+      "id": "af-duel-bureaux",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez le pluriel de مَكْتَب (*maktab*, bureau). Il suit le schème *mafāʿil*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Comme مَدْرَسَة (*madrasa*), مَدَارِس (*madāris*).",
+        "*Ma-*, *k*, *ā*, *t*, *i*, *b*."
+      ],
+      "answers": [
+        "مَكَاتِب",
+        "مكاتب",
+        "مَكَاتِبُ",
+        "makātib",
+        "makatib",
+        "makaatib"
+      ],
+      "feedback": [
+        { "match": "مَكْتَبَات", "message": "مَكْتَبَات (*maktabāt*) est le pluriel de مَكْتَبَة, bibliothèque. Les bureaux : مَكَاتِب." },
+        { "match": "مكتبات", "message": "مَكْتَبَات (*maktabāt*) est le pluriel de مَكْتَبَة, bibliothèque. Les bureaux : مَكَاتِب." },
+        { "match": "كُتُب", "message": "كُتُب (*kutub*) veut dire « livres ». Les bureaux : مَكَاتِب." },
+        { "match": "كتب", "message": "كُتُب (*kutub*) veut dire « livres ». Les bureaux : مَكَاتِب." },
+        { "match": "مَكْتَبَانِ", "message": "C’est le duel, « deux bureaux ». Le pluriel : مَكَاتِب." },
+        { "match": "مكتبان", "message": "C’est le duel, « deux bureaux ». Le pluriel : مَكَاتِب." }
+      ],
+      "solution": "**مَكَاتِب** (*makātib*). Les lieux en *ma-* prennent presque tous *mafāʿil*."
+    },
+    {
+      "id": "af-duel-livres-neufs",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « Les livres sont neufs. » (les livres : الْكُتُبُ, *al-kutubu* ; neuf : جَدِيد, *jadīd*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ce ne sont pas des personnes.",
+        "L’adjectif se met au féminin singulier."
+      ],
+      "answers": [
+        "الْكُتُبُ جَدِيدَةٌ",
+        "الكتب جديدة",
+        "al-kutubu jadīda",
+        "al kutubu jadīda",
+        "alkutubu jadīda",
+        "al-kutubu jadida",
+        "al kutubu jadida",
+        "alkutubu jadida",
+        "al-kutubu jadiida",
+        "al kutubu jadiida",
+        "alkutubu jadiida",
+        "al-koutoubou jadida",
+        "al koutoubou jadida",
+        "alkoutoubou jadida",
+        "al-koutoubou jadiida",
+        "al koutoubou jadiida",
+        "alkoutoubou jadiida",
+        "al-kutubu jadīdatun",
+        "al kutubu jadīdatun",
+        "alkutubu jadīdatun",
+        "al-kutubu jadidatun",
+        "al kutubu jadidatun",
+        "alkutubu jadidatun",
+        "al-kutubu jadiidatun",
+        "al kutubu jadiidatun",
+        "alkutubu jadiidatun",
+        "al-koutoubou jadidatoun",
+        "al koutoubou jadidatoun",
+        "alkoutoubou jadidatoun",
+        "al-koutoubou jadiidatoun",
+        "al koutoubou jadiidatoun",
+        "alkoutoubou jadiidatoun",
+        "al-kutub jadīda",
+        "al kutub jadīda",
+        "alkutub jadīda",
+        "al-kutub jadida",
+        "al kutub jadida",
+        "alkutub jadida",
+        "al-kutub jadiida",
+        "al kutub jadiida",
+        "alkutub jadiida",
+        "al-koutoub jadida",
+        "al koutoub jadida",
+        "alkoutoub jadida",
+        "al-koutoub jadiida",
+        "al koutoub jadiida",
+        "alkoutoub jadiida"
+      ],
+      "feedback": [
+        { "match": "الْكُتُبُ جَدِيدٌ", "message": "Presque : des choses au pluriel s’accordent au féminin singulier : جَدِيدَةٌ." },
+        { "match": "الكتب جديد", "message": "Presque : des choses au pluriel s’accordent au féminin singulier : جَدِيدَةٌ." },
+        { "match": "الْكُتُبُ جَدِيدُونَ", "message": "Presque : *-ūna* est pour des personnes. Des choses : جَدِيدَةٌ." },
+        { "match": "الكتب جديدون", "message": "Presque : *-ūna* est pour des personnes. Des choses : جَدِيدَةٌ." },
+        { "match": "الْكُتُبُ الْجَدِيدَةُ", "message": "Presque : avec l’article sur l’adjectif, c’est « les livres neufs », sans « sont »." },
+        { "match": "الكتب الجديدة", "message": "Presque : avec l’article sur l’adjectif, c’est « les livres neufs », sans « sont »." },
+        { "match": "الكتب جديده", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**الْكُتُبُ جَدِيدَةٌ.** (*Al-kutubu jadīda.*) Comme « une pile de livres » : *elle* est neuve."
+    },
+    {
+      "id": "af-duel-ingenieurs",
+      "type": "choice",
+      "prompt": "Complétez : الْمُهَنْدِسُونَ ___. (Les ingénieurs sont occupés.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "S’agit-il de personnes ou de choses ?",
+        "Des personnes : l’adjectif prend le pluriel."
+      ],
+      "options": [
+        { "id": "a", "label": "مَشْغُولُونَ (*mashghūlūn*)", "correct": true, "feedback": "Oui : des personnes, donc un adjectif au pluriel." },
+        { "id": "b", "label": "مَشْغُولَةٌ (*mashghūla*)", "correct": false, "feedback": "Pas encore : le féminin singulier est pour des choses." },
+        { "id": "c", "label": "مَشْغُولَانِ (*mashghūlān*)", "correct": false, "feedback": "Pas encore : c’est un duel ; il faudrait deux ingénieurs." }
+      ],
+      "solution": "**الْمُهَنْدِسُونَ مَشْغُولُونَ.** Les personnes s’accordent au pluriel."
+    },
+    {
+      "id": "af-duel-elles-voitures",
+      "type": "choice",
+      "prompt": "« Où sont les voitures ? Elles sont ici. » Par quel pronom reprendre « les voitures » ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Les voitures ne sont pas des personnes.",
+        "Elles comptent comme un féminin singulier."
+      ],
+      "options": [
+        { "id": "a", "label": "هُنَّ (*hunna*)", "correct": false, "feedback": "Pas encore : *hunna* désigne des femmes." },
+        { "id": "b", "label": "هُمْ (*hum*)", "correct": false, "feedback": "Pas encore : *hum* désigne des hommes ou un groupe mixte." },
+        { "id": "c", "label": "هِيَ (*hiya*)", "correct": true, "feedback": "Oui : des choses au pluriel se reprennent par « elle »." }
+      ],
+      "solution": "**هِيَ هُنَا.** (*Hiya hunā.*) Mot à mot « elle est ici » : des choses au pluriel valent un féminin singulier."
+    },
+    {
+      "id": "af-duel-ce-sont-etudiants",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « Ce sont des étudiants. » (ces gens-ci : هٰؤُلَاءِ, *hāʾulāʾi* ; un étudiant : طَالِب, *ṭālib*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Pas de verbe « être ».",
+        "Le pluriel de طَالِب suit *fuʿʿāl*."
+      ],
+      "answers": [
+        "هٰؤُلَاءِ طُلَّابٌ",
+        "هؤلاء طلاب",
+        "هٰؤُلَاءِ طَلَبَةٌ",
+        "هؤلاء طلبة",
+        "hāʾulāʾi ṭullāb",
+        "ha'ula'i tullab",
+        "haulai tullab",
+        "haa'ulaa'i tullaab",
+        "haaulaai tullaab",
+        "ha'oula'i toullab",
+        "haoulai toullab",
+        "haa'oulaa'i toullaab",
+        "haaoulaai toullaab",
+        "hāʾulāʾi ṭullābun",
+        "ha'ula'i tullabun",
+        "haulai tullabun",
+        "haa'ulaa'i tullaabun",
+        "haaulaai tullaabun",
+        "ha'oula'i toullaboun",
+        "haoulai toullaboun",
+        "haa'oulaa'i toullaaboun",
+        "haaoulaai toullaaboun"
+      ],
+      "feedback": [
+        { "match": "هٰذِهِ طُلَّابٌ", "message": "Presque : هٰذِهِ va avec des choses au pluriel. Des personnes : هٰؤُلَاءِ." },
+        { "match": "هذه طلاب", "message": "Presque : هٰذِهِ va avec des choses au pluriel. Des personnes : هٰؤُلَاءِ." },
+        { "match": "هٰؤُلَاءِ طَالِبُونَ", "message": "Presque : طَالِب, au sens d’« étudiant », a un pluriel interne : طُلَّاب." },
+        { "match": "هؤلاء طالبون", "message": "Presque : طَالِب, au sens d’« étudiant », a un pluriel interne : طُلَّاب." },
+        { "match": "هٰؤُلَاءِ الطُّلَّابُ", "message": "Presque : avec l’article, c’est « ces étudiants », sans verbe." },
+        { "match": "هؤلاء الطلاب", "message": "Presque : avec l’article, c’est « ces étudiants », sans verbe." },
+        { "match": "هؤلاء طلبه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**هٰؤُلَاءِ طُلَّابٌ.** (*Hāʾulāʾi ṭullāb.*)"
+    },
+    {
+      "id": "af-duel-ces-maisons",
+      "type": "choice",
+      "prompt": "Comment dire « ces maisons » ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "« Ces » n’est pas le même mot pour des gens et pour des choses.",
+        "Des choses au pluriel : le démonstratif féminin singulier."
+      ],
+      "options": [
+        { "id": "a", "label": "هٰؤُلَاءِ الْبُيُوتُ (*hāʾulāʾi l-buyūt*)", "correct": false, "feedback": "Pas encore : هٰؤُلَاءِ désigne des personnes." },
+        { "id": "b", "label": "هٰذِهِ الْبُيُوتُ (*hādhihi l-buyūt*)", "correct": true, "feedback": "Oui : le féminin singulier pour des choses au pluriel." },
+        { "id": "c", "label": "هٰذَا الْبُيُوتُ (*hādhā l-buyūt*)", "correct": false, "feedback": "Pas encore : *bayt* est masculin, mais au pluriel il s’accorde au féminin singulier." }
+      ],
+      "solution": "**هٰذِهِ الْبُيُوتُ** (*hādhihi l-buyūt*), alors que « cette maison » est هٰذَا الْبَيْتُ (*hādhā l-bayt*)."
+    },
+    {
+      "id": "af-duel-nour-et-awa",
+      "type": "choice",
+      "prompt": "Nour et Awa, deux femmes, écrivent. Comment dire « Elles écrivent », au duel ?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Cherchez le pronom du duel.",
+        "Pour deux femmes, le verbe commence par *ta-*, comme « elle »."
+      ],
+      "options": [
+        { "id": "a", "label": "هُمَا تَكْتُبَانِ (*humā taktubāni*)", "correct": true, "feedback": "Oui : *ta-* pour le féminin, *-āni* pour deux." },
+        { "id": "b", "label": "هُمَا يَكْتُبَانِ (*humā yaktubāni*)", "correct": false, "feedback": "Pas encore : avec *ya-*, ce sont deux hommes, ou un homme et une femme." },
+        { "id": "c", "label": "هُنَّ يَكْتُبْنَ (*hunna yaktubna*)", "correct": false, "feedback": "Pas encore : c’est le pluriel, pour trois femmes ou plus." }
+      ],
+      "solution": "**هُمَا تَكْتُبَانِ** (*humā taktubāni*). À l’oral, les arabes parlés emploient simplement le pluriel."
+    },
+    {
+      "id": "af-duel-rues-longues",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Traduisez : « Les rues sont longues. » (les rues : الشَّوَارِعُ, *ash-shawāriʿu* ; long : طَوِيل, *ṭawīl*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Pas de verbe « être » ; l’adjectif n’a pas d’article.",
+        "Des choses au pluriel : féminin singulier."
+      ],
+      "answers": [
+        "الشَّوَارِعُ طَوِيلَةٌ",
+        "الشوارع طويلة",
+        "ash-shawāriʿu ṭawīla",
+        "ash shawāriʿu ṭawīla",
+        "ashshawāriʿu ṭawīla",
+        "ash-shawari'u tawila",
+        "ash shawari'u tawila",
+        "ashshawari'u tawila",
+        "ash-shawariu tawila",
+        "ash shawariu tawila",
+        "ashshawariu tawila",
+        "ash-shawaari'u tawiila",
+        "ash shawaari'u tawiila",
+        "ashshawaari'u tawiila",
+        "ash-shawaariu tawiila",
+        "ash shawaariu tawiila",
+        "ashshawaariu tawiila",
+        "ach-chawari'ou tawila",
+        "ach chawari'ou tawila",
+        "achchawari'ou tawila",
+        "ach-chawariou tawila",
+        "ach chawariou tawila",
+        "achchawariou tawila",
+        "ach-chawaari'ou tawiila",
+        "ach chawaari'ou tawiila",
+        "achchawaari'ou tawiila",
+        "ach-chawaariou tawiila",
+        "ach chawaariou tawiila",
+        "achchawaariou tawiila",
+        "ash-shawāriʿu ṭawīlatun",
+        "ash shawāriʿu ṭawīlatun",
+        "ashshawāriʿu ṭawīlatun",
+        "ash-shawari'u tawilatun",
+        "ash shawari'u tawilatun",
+        "ashshawari'u tawilatun",
+        "ash-shawariu tawilatun",
+        "ash shawariu tawilatun",
+        "ashshawariu tawilatun",
+        "ash-shawaari'u tawiilatun",
+        "ash shawaari'u tawiilatun",
+        "ashshawaari'u tawiilatun",
+        "ash-shawaariu tawiilatun",
+        "ash shawaariu tawiilatun",
+        "ashshawaariu tawiilatun",
+        "ach-chawari'ou tawilatoun",
+        "ach chawari'ou tawilatoun",
+        "achchawari'ou tawilatoun",
+        "ach-chawariou tawilatoun",
+        "ach chawariou tawilatoun",
+        "achchawariou tawilatoun",
+        "ach-chawaari'ou tawiilatoun",
+        "ach chawaari'ou tawiilatoun",
+        "achchawaari'ou tawiilatoun",
+        "ach-chawaariou tawiilatoun",
+        "ach chawaariou tawiilatoun",
+        "achchawaariou tawiilatoun",
+        "ash-shawāriʿ ṭawīla",
+        "ash shawāriʿ ṭawīla",
+        "ashshawāriʿ ṭawīla",
+        "ash-shawari' tawila",
+        "ash shawari' tawila",
+        "ashshawari' tawila",
+        "ash-shawari tawila",
+        "ash shawari tawila",
+        "ashshawari tawila",
+        "ash-shawaari' tawiila",
+        "ash shawaari' tawiila",
+        "ashshawaari' tawiila",
+        "ash-shawaari tawiila",
+        "ash shawaari tawiila",
+        "ashshawaari tawiila",
+        "ach-chawari' tawila",
+        "ach chawari' tawila",
+        "achchawari' tawila",
+        "ach-chawari tawila",
+        "ach chawari tawila",
+        "achchawari tawila",
+        "ach-chawaari' tawiila",
+        "ach chawaari' tawiila",
+        "achchawaari' tawiila",
+        "ach-chawaari tawiila",
+        "ach chawaari tawiila",
+        "achchawaari tawiila"
+      ],
+      "feedback": [
+        { "match": "الشَّوَارِعُ طَوِيلٌ", "message": "Presque : *shāriʿ* est masculin, mais son pluriel s’accorde au féminin singulier : طَوِيلَةٌ." },
+        { "match": "الشوارع طويل", "message": "Presque : *shāriʿ* est masculin, mais son pluriel s’accorde au féminin singulier : طَوِيلَةٌ." },
+        { "match": "الشَّوَارِعُ طَوِيلَاتٌ", "message": "Presque : on s’en tient au féminin **singulier** : طَوِيلَةٌ." },
+        { "match": "الشوارع طويلات", "message": "Presque : on s’en tient au féminin **singulier** : طَوِيلَةٌ." },
+        { "match": "الشَّارِعُ طَوِيلٌ", "message": "C’est « La rue est longue ». Au pluriel : الشَّوَارِعُ طَوِيلَةٌ." },
+        { "match": "الشارع طويل", "message": "C’est « La rue est longue ». Au pluriel : الشَّوَارِعُ طَوِيلَةٌ." },
+        { "match": "الشوارع طويله", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**الشَّوَارِعُ طَوِيلَةٌ.** (*Ash-shawāriʿu ṭawīla.*) ش est solaire, d’où *ash-*."
+    },
+    {
+      "id": "af-duel-verbe-tete",
+      "type": "choice",
+      "prompt": "Complétez : ___ الْوَلَدَانِ. (Les deux garçons sont sortis.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Le verbe est-il avant ou après le sujet ?",
+        "En tête de phrase, il reste au singulier, même devant un duel."
+      ],
+      "options": [
+        { "id": "a", "label": "خَرَجُوا (*kharajū*)", "correct": false, "feedback": "Pas encore : c’est « ils sont sortis », au pluriel, et le verbe est en tête." },
+        { "id": "b", "label": "خَرَجَا (*kharajā*)", "correct": false, "feedback": "Pas encore : le duel du verbe vient après le sujet : الْوَلَدَانِ خَرَجَا." },
+        { "id": "c", "label": "خَرَجَ (*kharaja*)", "correct": true, "feedback": "Oui : verbe en tête, donc au singulier." }
+      ],
+      "solution": "**خَرَجَ الْوَلَدَانِ.** (*Kharaja l-waladān.*) Après le sujet : الْوَلَدَانِ خَرَجَا."
+    }
+  ]
+}

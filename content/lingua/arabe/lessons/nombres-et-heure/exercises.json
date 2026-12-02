@@ -1,0 +1,338 @@
+{
+  "lesson": "nombres-et-heure",
+  "exercises": [
+    {
+      "id": "af-chiffres-cinq",
+      "type": "choice",
+      "prompt": "Quel nombre est ٥ ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ce n’est pas zéro.",
+        "Zéro est un simple point."
+      ],
+      "options": [
+        { "id": "a", "label": "0", "correct": false, "feedback": "Pas encore : zéro est un point, ٠." },
+        { "id": "b", "label": "5", "correct": true, "feedback": "Oui : ٥ est cinq." },
+        { "id": "c", "label": "6", "correct": false, "feedback": "Pas encore : six s’écrit ٦." }
+      ],
+      "solution": "**5.** ٠ est zéro, ٥ cinq, ٦ six : ce sont les trois pièges."
+    },
+    {
+      "id": "af-chiffres-annee",
+      "type": "choice",
+      "prompt": "Quelle année lit-on dans ١٩٦٢ ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Un nombre se lit de gauche à droite.",
+        "٦ est six, ٢ est deux."
+      ],
+      "options": [
+        { "id": "a", "label": "2691", "correct": false, "feedback": "Pas encore : on lit un nombre de gauche à droite, même en arabe." },
+        { "id": "b", "label": "1972", "correct": false, "feedback": "Pas encore : ٦ ressemble à un 7, mais c’est six." },
+        { "id": "c", "label": "1962", "correct": true, "feedback": "Oui : ١ ٩ ٦ ٢, de gauche à droite." }
+      ],
+      "solution": "**1962.** Les chiffres se lisent de gauche à droite, et ٦ est six."
+    },
+    {
+      "id": "af-chiffres-trois",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez en lettres le nombre ٣ (trois).",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le mot commence par ث (*th*).",
+        "*thal…*"
+      ],
+      "answers": [
+        "ثَلَاثَة",
+        "ثلاثة",
+        "ثَلَاثَةٌ",
+        "thalātha",
+        "thalatha",
+        "thalaatha"
+      ],
+      "feedback": [
+        { "match": "تَلَاتَة", "message": "C’est la forme de plusieurs arabes parlés (*talāta*). Dans l’arabe standard, on écrit ث : ثَلَاثَة." },
+        { "match": "تلاتة", "message": "C’est la forme de plusieurs arabes parlés (*talāta*). Dans l’arabe standard, on écrit ث : ثَلَاثَة." },
+        { "match": "talāta", "message": "C’est la forme de plusieurs arabes parlés. Dans l’arabe standard : *thalātha*." },
+        { "match": "talata", "message": "C’est la forme de plusieurs arabes parlés. Dans l’arabe standard : *thalātha*." },
+        { "match": "talaata", "message": "C’est la forme de plusieurs arabes parlés. Dans l’arabe standard : *thalātha*." },
+        { "match": "ثلاثه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**ثَلَاثَة** (*thalātha*), avec deux ث."
+    },
+    {
+      "id": "af-chiffres-quinze",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez en lettres « quinze ».",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Mot à mot « cinq dix ».",
+        "خَمْسَة prend une fatha finale, puis عَشَرَ."
+      ],
+      "answers": [
+        "خَمْسَةَ عَشَرَ",
+        "خمسة عشر",
+        "khamsata ʿashar",
+        "khamsata 'ashar",
+        "khamsata ashar",
+        "khamsata 'achar",
+        "khamsata achar",
+        "khamsata ʿashara",
+        "khamsata 'ashara",
+        "khamsata ashara",
+        "khamsata 'achara",
+        "khamsata achara"
+      ],
+      "feedback": [
+        { "match": "عَشَرَ خَمْسَةَ", "message": "Presque : l’unité vient d’abord, puis la dizaine." },
+        { "match": "عشر خمسة", "message": "Presque : l’unité vient d’abord, puis la dizaine." },
+        { "match": "خَمْسَة وَعَشَرَة", "message": "Presque : de onze à dix-neuf, il n’y a pas de « et »." },
+        { "match": "خمسة وعشرة", "message": "Presque : de onze à dix-neuf, il n’y a pas de « et »." },
+        { "match": "خمسه عشر", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**خَمْسَةَ عَشَرَ** (*khamsata ʿashar*), « cinq dix », sans « et »."
+    },
+    {
+      "id": "af-chiffres-vingt-cinq",
+      "type": "choice",
+      "prompt": "Comment dit-on 25 ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’unité vient en premier.",
+        "Il y a « et » entre les deux."
+      ],
+      "options": [
+        { "id": "a", "label": "عِشْرُونَ وَخَمْسَةٌ (*ʿishrūna wa-khamsa*)", "correct": false, "feedback": "Pas encore : c’est l’ordre du français. En arabe, l’unité vient d’abord." },
+        { "id": "b", "label": "خَمْسَةٌ وَعِشْرُونَ (*khamsatun wa-ʿishrūn*)", "correct": true, "feedback": "Oui : « cinq et vingt »." },
+        { "id": "c", "label": "خَمْسَةَ عَشَرَ (*khamsata ʿashar*)", "correct": false, "feedback": "Pas encore : c’est 15." }
+      ],
+      "solution": "**خَمْسَةٌ وَعِشْرُونَ**, « cinq et vingt »."
+    },
+    {
+      "id": "af-chiffres-jour-cinq",
+      "type": "choice",
+      "prompt": "Quel jour porte le nombre « cinq » ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "La semaine se compte à partir du dimanche.",
+        "Cinq se dit *khamsa*."
+      ],
+      "options": [
+        { "id": "a", "label": "vendredi", "correct": false, "feedback": "Pas encore : vendredi est الْجُمُعَة, le rassemblement." },
+        { "id": "b", "label": "mercredi", "correct": false, "feedback": "Pas encore : mercredi, الْأَرْبِعَاء, porte le nombre quatre." },
+        { "id": "c", "label": "jeudi", "correct": true, "feedback": "Oui : الْخَمِيس, de *khamsa*. On compte à partir du dimanche." }
+      ],
+      "solution": "**Jeudi**, يَوْمُ الْخَمِيسِ. Dimanche est le jour un, donc jeudi le jour cinq."
+    },
+    {
+      "id": "af-chiffres-demain",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Écrivez « demain ».",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Le mot commence par غ (*gh*).",
+        "Il finit par le tanwin *-an*."
+      ],
+      "answers": [
+        "غَدًا",
+        "غدا",
+        "ghadan"
+      ],
+      "feedback": [
+        { "match": "أَمْسِ", "message": "Pas encore : أَمْسِ veut dire « hier »." },
+        { "match": "أمس", "message": "Pas encore : أَمْسِ veut dire « hier »." }
+      ],
+      "solution": "**غَدًا** (*ghadan*). Hier : أَمْسِ (*amsi*)."
+    },
+    {
+      "id": "af-chiffres-quelle-heure",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Demandez : « Quelle heure est-il ? »",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Mot à mot « combien l’heure ? ».",
+        "Devant l’article, كَمْ devient كَمِ."
+      ],
+      "answers": [
+        "كَمِ السَّاعَةُ",
+        "كم الساعة",
+        "كَمْ السَّاعَةُ",
+        "كَمِ السَّاعَةُ الْآنَ",
+        "كم الساعة الآن",
+        "kami s-sāʿa",
+        "kami s sāʿa",
+        "kami ssāʿa",
+        "kami s-sa'a",
+        "kami s sa'a",
+        "kami ssa'a",
+        "kami s-saa",
+        "kami s saa",
+        "kami ssaa",
+        "kami s-saa'a",
+        "kami s saa'a",
+        "kami ssaa'a",
+        "kami s-saaa",
+        "kami s saaa",
+        "kami ssaaa",
+        "kam as-sāʿa",
+        "kam as sāʿa",
+        "kam assāʿa",
+        "kam as-sa'a",
+        "kam as sa'a",
+        "kam assa'a",
+        "kam as-saa",
+        "kam as saa",
+        "kam assaa",
+        "kam as-saa'a",
+        "kam as saa'a",
+        "kam assaa'a",
+        "kam as-saaa",
+        "kam as saaa",
+        "kam assaaa"
+      ],
+      "feedback": [
+        { "match": "مَا السَّاعَةُ", "message": "Presque : l’heure se demande avec كَمْ, « combien »." },
+        { "match": "ما الساعة", "message": "Presque : l’heure se demande avec كَمْ, « combien »." },
+        { "match": "كم الساعه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "كم الساعه الآن", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**كَمِ السَّاعَةُ؟** (*Kami s-sāʿa?*)"
+    },
+    {
+      "id": "af-chiffres-sept-demie",
+      "type": "choice",
+      "prompt": "السَّاعَةُ السَّابِعَةُ وَالنِّصْفُ : quelle heure est-il ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "السَّابِعَة vient de سَبْعَة.",
+        "نِصْف veut dire « moitié »."
+      ],
+      "options": [
+        { "id": "a", "label": "7 h 30", "correct": true, "feedback": "Oui : sept heures et demie." },
+        { "id": "b", "label": "7 h 15", "correct": false, "feedback": "Pas encore : « et quart » se dit وَالرُّبْعُ." },
+        { "id": "c", "label": "9 h 30", "correct": false, "feedback": "Pas encore : neuf se dit التَّاسِعَة, avec ت." },
+        { "id": "d", "label": "6 h 45", "correct": false, "feedback": "Pas encore : « moins le quart » se dit إِلَّا رُبْعًا." }
+      ],
+      "solution": "**7 h 30.** سَابِعَة est « septième », et نِصْف « moitié »."
+    },
+    {
+      "id": "af-chiffres-trois-heures",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Complétez : السَّاعَةُ ___ (Il est trois heures).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’heure s’emploie comme un rang : « la troisième ».",
+        "Le modèle est *fāʿila*, avec l’article."
+      ],
+      "answers": [
+        "الثَّالِثَةُ",
+        "الثالثة",
+        "السَّاعَةُ الثَّالِثَةُ",
+        "الساعة الثالثة",
+        "ath-thālitha",
+        "ath thālitha",
+        "aththālitha",
+        "ath-thalitha",
+        "ath thalitha",
+        "aththalitha",
+        "ath-thaalitha",
+        "ath thaalitha",
+        "aththaalitha",
+        "as-sāʿatu th-thālitha",
+        "as sāʿatu th thālitha",
+        "assāʿatu ththālitha",
+        "as-sa'atu th-thalitha",
+        "as sa'atu th thalitha",
+        "assa'atu ththalitha",
+        "as-saatu th-thalitha",
+        "as saatu th thalitha",
+        "assaatu ththalitha",
+        "as-saa'atu th-thaalitha",
+        "as saa'atu th thaalitha",
+        "assaa'atu ththaalitha",
+        "as-saaatu th-thaalitha",
+        "as saaatu th thaalitha",
+        "assaaatu ththaalitha",
+        "as-sa'atou th-thalitha",
+        "as sa'atou th thalitha",
+        "assa'atou ththalitha",
+        "as-saatou th-thalitha",
+        "as saatou th thalitha",
+        "assaatou ththalitha",
+        "as-saa'atou th-thaalitha",
+        "as saa'atou th thaalitha",
+        "assaa'atou ththaalitha",
+        "as-saaatou th-thaalitha",
+        "as saaatou th thaalitha",
+        "assaaatou ththaalitha",
+        "th-thālitha",
+        "th thālitha",
+        "ththālitha",
+        "th-thalitha",
+        "th thalitha",
+        "ththalitha",
+        "th-thaalitha",
+        "th thaalitha",
+        "ththaalitha"
+      ],
+      "feedback": [
+        { "match": "ثَلَاثَة", "message": "On le dit dans la conversation. L’arabe écrit emploie « la troisième » : الثَّالِثَة." },
+        { "match": "ثلاثة", "message": "On le dit dans la conversation. L’arabe écrit emploie « la troisième » : الثَّالِثَة." },
+        { "match": "الثَّلَاثَة", "message": "Presque : on emploie le rang, « la troisième » : الثَّالِثَة." },
+        { "match": "الثلاثة", "message": "Presque : on emploie le rang, « la troisième » : الثَّالِثَة." },
+        { "match": "الثالثه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." },
+        { "match": "الساعه الثالثه", "message": "Presque : le mot finit par ة (*tāʾ marbūṭa*, le « t lié »), avec ses deux points. ه est la lettre *hāʾ*." }
+      ],
+      "solution": "**الثَّالِثَةُ** : السَّاعَةُ الثَّالِثَةُ (*as-sāʿatu th-thālitha*)."
+    },
+    {
+      "id": "af-chiffres-age",
+      "type": "choice",
+      "prompt": "Comment dit-on « J’ai trente ans » ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’arabe ne dit pas « avoir » un âge.",
+        "« Mon âge » se dit عُمْرِي."
+      ],
+      "options": [
+        { "id": "a", "label": "عِنْدِي ثَلَاثُونَ سَنَةً.", "correct": false, "feedback": "Pas encore : c’est le calque de « j’ai ». L’âge se dit avec عُمْرِي." },
+        { "id": "b", "label": "عُمْرِي ثَلَاثُونَ سَنَةً.", "correct": true, "feedback": "Oui : « mon âge (est) trente ans »." },
+        { "id": "c", "label": "أَنَا ثَلَاثُونَ سَنَةً.", "correct": false, "feedback": "Pas encore : on dit « mon âge », عُمْرِي." }
+      ],
+      "solution": "**عُمْرِي ثَلَاثُونَ سَنَةً.** (*ʿUmrī thalāthūna sana.*)"
+    },
+    {
+      "id": "af-chiffres-series",
+      "type": "choice",
+      "prompt": "Au Maroc, en Algérie et en Tunisie, quels chiffres voit-on d’habitude ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Pensez aux prix affichés à Tunis.",
+        "Ce sont les mêmes qu’en français."
+      ],
+      "options": [
+        { "id": "a", "label": "٠ ١ ٢ ٣", "correct": false, "feedback": "Pas encore : on les voit surtout plus à l’est, de l’Égypte au Golfe." },
+        { "id": "b", "label": "0 1 2 3", "correct": true, "feedback": "Oui : au Maghreb, on emploie les mêmes chiffres qu’en français." },
+        { "id": "c", "label": "Des chiffres romains", "correct": false, "feedback": "Pas encore : ils ne servent pas à compter dans la vie courante." }
+      ],
+      "solution": "**0 1 2 3.** Les deux séries sont en usage dans le monde arabe ; il est utile de lire les deux."
+    }
+  ]
+}
