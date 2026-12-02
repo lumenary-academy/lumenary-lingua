@@ -1,0 +1,461 @@
+{
+  "lesson": "esli-i-kogda",
+  "exercises": [
+    {
+      "id": "ar-esli-i-kogda-sneg",
+      "type": "choice",
+      "prompt": "**Если завтра выпадет снег, мы слепим снеговика.** Какая фраза построена правильно?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Будущее стоит только в главной части.",
+        "После *if* — настоящее, и у *it* есть *-s*."
+      ],
+      "solution": "***If it snows tomorrow, we'll make a snowman.*** После *if* настоящее *snows*, а *will* — в главной части.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*If it will snow tomorrow, we'll make a snowman.*",
+          "correct": false,
+          "feedback": "Почти: так подсказывает русское «выпадет», но после *if* нет *will*."
+        },
+        {
+          "id": "b",
+          "label": "*If it snows tomorrow, we made a snowman.*",
+          "correct": false,
+          "feedback": "Пока нет: первая половина верная, но *made* — прошедшее, а речь о будущем."
+        },
+        {
+          "id": "c",
+          "label": "*If it would snow tomorrow, we'll make a snowman.*",
+          "correct": false,
+          "feedback": "Пока нет: после *if* нет и *would*."
+        },
+        {
+          "id": "d",
+          "label": "*If it snows tomorrow, we'll make a snowman.*",
+          "correct": true,
+          "feedback": "Верно: настоящее после *if*, *will* в главной части."
+        }
+      ]
+    },
+    {
+      "id": "ar-esli-i-kogda-pozvonit",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте глагол *ask* в нужной форме (одно слово): *If Olga ___ , I'll show her the photos.* (Если Ольга **попросит**, я покажу ей фотографии.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "После *if* о будущем говорят в настоящем.",
+        "Ольга — это *she*, нужно окончание."
+      ],
+      "solution": "***asks***: после *if* стоит настоящее, а с *Olga* глагол получает *-s*.",
+      "answers": [
+        "asks"
+      ],
+      "feedback": [
+        {
+          "match": "will ask",
+          "message": "Почти: после *if* нет *will*. Нужно одно слово."
+        },
+        {
+          "match": "ask",
+          "message": "Почти: время верное, но с *Olga* нужно *-s*."
+        },
+        {
+          "match": "asked",
+          "message": "Почти: в главной части *I'll*, значит, условие настоящее: *asks*."
+        }
+      ]
+    },
+    {
+      "id": "ar-esli-i-kogda-zakat",
+      "type": "choice",
+      "prompt": "*Bring a jacket. ___ the sun goes down, it'll get cold.* (Солнце сядет точно.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Сядет ли солнце — это вопрос?",
+        "То, что точно случится, вводит *when*."
+      ],
+      "solution": "***When***: солнце сядет обязательно. *If* значило бы «если вдруг сядет».",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Whether*",
+          "correct": false,
+          "feedback": "Пока нет: это «ли»."
+        },
+        {
+          "id": "b",
+          "label": "*When*",
+          "correct": true,
+          "feedback": "Верно: это точно случится."
+        },
+        {
+          "id": "c",
+          "label": "*If*",
+          "correct": false,
+          "feedback": "Почти: *if* — «если», а солнце сядет точно."
+        },
+        {
+          "id": "d",
+          "label": "*Unless*",
+          "correct": false,
+          "feedback": "Пока нет: это «если не»."
+        }
+      ]
+    },
+    {
+      "id": "ar-esli-i-kogda-blizhe",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте глагол *live* (одно слово): *If they ___ nearer, we'd see them more often.* (Если бы они **жили** ближе, мы бы виделись чаще.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Это воображаемое условие: *we'd* — это *we would*.",
+        "После *if* — *past simple*."
+      ],
+      "solution": "***lived***: воображаемое условие стоит в *past simple*, хотя речь о настоящем.",
+      "answers": [
+        "lived"
+      ],
+      "feedback": [
+        {
+          "match": "would live",
+          "message": "Почти: «бы» есть в обеих русских половинах, но *would* после *if* нет."
+        },
+        {
+          "match": "live",
+          "message": "Почти: в главной части *we'd*, значит, после *if* нужно прошедшее."
+        },
+        {
+          "match": "will live",
+          "message": "Пока нет: после *if* нет *will*, а речь о воображаемом."
+        }
+      ]
+    },
+    {
+      "id": "ar-esli-i-kogda-velosiped",
+      "type": "choice",
+      "prompt": "**Если бы у Максима был велосипед, он ездил бы на работу на нём.** Что выбрать?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Где по-английски стоит *would*: после *if* или в главной части?",
+        "После *if* — прошедшее от *have*."
+      ],
+      "solution": "***If Maxim had a bike, he would ride it to work.*** После *if* — *had*, *would* только в главной части.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*If Maxim had a bike, he would ride it to work.*",
+          "correct": true,
+          "feedback": "Отлично: *had* после *if*, *would* в главной части."
+        },
+        {
+          "id": "b",
+          "label": "*If Maxim would have a bike, he would ride it to work.*",
+          "correct": false,
+          "feedback": "Почти: второе «бы» лишнее. После *if* — *had*."
+        },
+        {
+          "id": "c",
+          "label": "*If Maxim has a bike, he would ride it to work.*",
+          "correct": false,
+          "feedback": "Почти: в главной части *would*, значит, после *if* нужно прошедшее."
+        },
+        {
+          "id": "d",
+          "label": "*If Maxim had a bike, he will ride it to work.*",
+          "correct": false,
+          "feedback": "Почти: к воображаемому *had* нужно *would*."
+        }
+      ]
+    },
+    {
+      "id": "ar-esli-i-kogda-na-vashem-meste",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте четыре слова: *___ , I'd take the earlier train.* (**На вашем месте** лучше поехать более ранним поездом.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Дословно: «если бы я был вами».",
+        "После *I* здесь стоит *were*."
+      ],
+      "solution": "***If I were you***: постоянная форма совета. В разговоре слышно и *If I was you*.",
+      "answers": [
+        "If I were you",
+        "If I was you"
+      ],
+      "feedback": [
+        {
+          "match": "On your place",
+          "message": "Почти: так дословно по-русски. По-английски: *If I…*"
+        },
+        {
+          "match": "If I would be you",
+          "message": "Почти: после *if* нет *would*."
+        },
+        {
+          "match": "If I am you",
+          "message": "Почти: это воображаемое, нужна форма *were*."
+        },
+        {
+          "match": "In your place",
+          "message": "Почти: так тоже можно понять, но задание просит четыре слова с *if*."
+        }
+      ]
+    },
+    {
+      "id": "ar-esli-i-kogda-unless",
+      "type": "choice",
+      "prompt": "*The choir will sing in the park ___ .* (Хор будет петь в парке, **если не** пойдёт дождь.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Unless* уже содержит «не».",
+        "Второе отрицание не нужно, и *will* тоже."
+      ],
+      "solution": "***unless it rains.*** *Unless* — это «если не», поэтому глагол стоит без отрицания и в настоящем.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*unless it doesn't rain*",
+          "correct": false,
+          "feedback": "Почти: «не» уже внутри *unless*."
+        },
+        {
+          "id": "b",
+          "label": "*unless it will rain*",
+          "correct": false,
+          "feedback": "Почти: после *unless*, как после *if*, нет *will*."
+        },
+        {
+          "id": "c",
+          "label": "*unless it rains*",
+          "correct": true,
+          "feedback": "Верно: одно «не», и настоящее время."
+        },
+        {
+          "id": "d",
+          "label": "*in case it rains*",
+          "correct": false,
+          "feedback": "Пока нет: это «на случай дождя»."
+        }
+      ]
+    },
+    {
+      "id": "ar-esli-i-kogda-na-sluchay",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте два слова: *Take a sandwich ___ you get hungry.* (Возьмите бутерброд **на случай, если** проголодаетесь.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Бутерброд берут заранее, на всякий случай.",
+        "*Case* — «случай»."
+      ],
+      "solution": "***in case***: берём заранее, хотя есть ещё не хочется. С *if* вышло бы «возьмите тогда, когда проголодаетесь».",
+      "answers": [
+        "in case",
+        "just in case"
+      ],
+      "feedback": [
+        {
+          "match": "in case if",
+          "message": "Почти: «если» уже внутри *in case*."
+        },
+        {
+          "match": "if",
+          "message": "Почти: с *if* бутерброд возьмут, только когда проголодаются. Нужны два слова."
+        },
+        {
+          "match": "on case",
+          "message": "Почти: второе слово верное, а предлог — *in*."
+        }
+      ]
+    },
+    {
+      "id": "ar-esli-i-kogda-li",
+      "type": "choice",
+      "prompt": "**Лейла не знает, приедет ли сестра.** Как это сказать?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Ли» — это *if* или *whether*, в начале своей части.",
+        "Это скрытый вопрос, поэтому *will* можно, а порядок слов обычный."
+      ],
+      "solution": "***Leyla doesn't know if her sister will come.*** «Ли» — *if*, порядок прямой, и *will* остаётся: это не условие.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Leyla doesn't know, will her sister come.*",
+          "correct": false,
+          "feedback": "Почти: не хватает *if*, и порядок слов вопросительный."
+        },
+        {
+          "id": "b",
+          "label": "*Leyla doesn't know if her sister will come.*",
+          "correct": true,
+          "feedback": "Отлично: *if* как «ли» и прямой порядок."
+        },
+        {
+          "id": "c",
+          "label": "*Leyla doesn't know if will her sister come.*",
+          "correct": false,
+          "feedback": "Почти: после *if* сначала подлежащее: *her sister will*."
+        },
+        {
+          "id": "d",
+          "label": "*Leyla doesn't know unless her sister comes.*",
+          "correct": false,
+          "feedback": "Пока нет: *unless* — «если не»."
+        }
+      ]
+    },
+    {
+      "id": "ar-esli-i-kogda-kafe",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, начиная с *Ask them whether*: **Спросите их, открыто ли кафе.** (кафе — *the café*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "После *whether* порядок слов обычный.",
+        "Сначала подлежащее, потом *is*."
+      ],
+      "solution": "***Ask them whether the café is open.*** В скрытом вопросе подлежащее стоит перед *is*.",
+      "answers": [
+        "Ask them whether the café is open",
+        "Ask them whether the cafe is open",
+        "Ask them whether the café's open",
+        "Ask them whether the cafe's open"
+      ],
+      "feedback": [
+        {
+          "match": "Ask them whether is the cafe open",
+          "message": "Почти: после *whether* порядок обычный: *the café is*."
+        },
+        {
+          "match": "Ask them whether is the café open",
+          "message": "Почти: после *whether* порядок обычный: *the café is*."
+        },
+        {
+          "match": "Ask them whether the cafe open",
+          "message": "Почти: не хватает *is*."
+        }
+      ]
+    },
+    {
+      "id": "ar-esli-i-kogda-poka-ne",
+      "type": "choice",
+      "prompt": "*We'll stand here ___ they open the door.* (Постоим здесь, **пока не** откроют дверь.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Это условие или время?",
+        "«До тех пор, пока не» — одно слово, и «не» в нём уже есть."
+      ],
+      "solution": "***until***: речь о времени, «до тех пор». *Unless* — условие, «если не».",
+      "options": [
+        {
+          "id": "a",
+          "label": "*until*",
+          "correct": true,
+          "feedback": "Верно: «до тех пор, пока не»."
+        },
+        {
+          "id": "b",
+          "label": "*unless*",
+          "correct": false,
+          "feedback": "Почти: *unless* — условие, «если не», а здесь время."
+        },
+        {
+          "id": "c",
+          "label": "*while*",
+          "correct": false,
+          "feedback": "Пока нет: *while* — «пока», в то же самое время."
+        }
+      ]
+    },
+    {
+      "id": "ar-esli-i-kogda-otvet",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с глаголами *know* и *tell*, начиная с *If Nina*: **Если бы Нина знала ответ, она бы сказала нам.** (ответ — *the answer*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "После *if* — *past simple* от *know*.",
+        "В главной части *would* и *tell us*."
+      ],
+      "solution": "***If Nina knew the answer, she would tell us.*** После *if* — *knew*, в главной части — *would tell*.",
+      "answers": [
+        "If Nina knew the answer, she would tell us",
+        "If Nina knew the answer she would tell us",
+        "If Nina knew the answer, she'd tell us",
+        "If Nina knew the answer she'd tell us"
+      ],
+      "feedback": [
+        {
+          "match": "If Nina would know the answer, she would tell us",
+          "message": "Почти: после *if* нет *would*: *If Nina knew*."
+        },
+        {
+          "match": "If Nina knew the answer, she will tell us",
+          "message": "Почти: к воображаемому *knew* нужно *would*."
+        },
+        {
+          "match": "If Nina knows the answer, she will tell us",
+          "message": "Почти: это «если знает, скажет». А здесь «если бы»."
+        },
+        {
+          "match": "If Nina knew the answer, she would tell to us",
+          "message": "Почти: после *tell* нет *to*: *tell us*."
+        }
+      ]
+    },
+    {
+      "id": "ar-esli-i-kogda-dom",
+      "type": "choice",
+      "prompt": "Что значит фраза *We'd buy the house if it had a garden*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*We'd* — это *we would*, а *had* здесь не прошлое.",
+        "Так говорят о том, чего на самом деле нет."
+      ],
+      "solution": "**Сада у дома нет, поэтому дом не покупаем.** *Would* и *past simple* говорят о том, чего сейчас нет.",
+      "options": [
+        {
+          "id": "a",
+          "label": "У дома был сад, и мы его купили.",
+          "correct": false,
+          "feedback": "Пока нет: *had* здесь не о прошлом, а о воображаемом."
+        },
+        {
+          "id": "b",
+          "label": "Мы купим дом, когда появится сад: это решено.",
+          "correct": false,
+          "feedback": "Почти: для решённого дела сказали бы *We'll buy… when…*"
+        },
+        {
+          "id": "c",
+          "label": "Мы купили бы дом, но сада у него нет.",
+          "correct": true,
+          "feedback": "Отлично: воображаемое условие о настоящем."
+        },
+        {
+          "id": "d",
+          "label": "Мы не знаем, есть ли у дома сад.",
+          "correct": false,
+          "feedback": "Пока нет: «есть ли» — это *if it has*, и оно стоит после *don't know*."
+        }
+      ]
+    }
+  ]
+}
