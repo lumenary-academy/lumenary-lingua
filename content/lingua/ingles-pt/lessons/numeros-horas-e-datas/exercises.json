@@ -1,0 +1,484 @@
+{
+  "lesson": "numeros-horas-e-datas",
+  "exercises": [
+    {
+      "id": "ip-numeros-horas-e-datas-vinte-e-um",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Escreva em inglês, por extenso, o número **21**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Vinte é *twenty*, um é *one*.",
+        "Sem “e” no meio: um hífen basta."
+      ],
+      "solution": "***twenty-one***. O “e” de “vinte e um” não existe em inglês. Entre a dezena e a unidade se escreve um hífen.",
+      "answers": [
+        "twenty-one",
+        "twenty one"
+      ],
+      "feedback": [
+        {
+          "match": "twenty and one",
+          "message": "Quase: tire o *and*. O “e” do português não passa para o inglês: *twenty-one*."
+        },
+        {
+          "match": "twentyone",
+          "message": "Quase: ponha um hífen entre as duas partes: *twenty-one*."
+        },
+        {
+          "match": "twelve-one",
+          "message": "Quase: *twelve* é doze. Vinte é *twenty*: *twenty-one*."
+        },
+        {
+          "match": "twenty-first",
+          "message": "Quase: *twenty-first* é o ordinal, “vigésimo primeiro”. O número é *twenty-one*."
+        }
+      ]
+    },
+    {
+      "id": "ip-numeros-horas-e-datas-quinta",
+      "type": "choice",
+      "prompt": "Que dia é **quinta-feira** em inglês?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Os dias ingleses não são números.",
+        "O nome começa com *th*, mas não é um ordinal."
+      ],
+      "solution": "***Thursday***. A semana é *Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday*. *Fifth* é “quinto”, um ordinal, e *Tuesday* é terça-feira.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Tuesday*",
+          "correct": false,
+          "feedback": "Quase: *Tuesday* é terça-feira. Os dois nomes se parecem, mas o *th* faz a diferença."
+        },
+        {
+          "id": "b",
+          "label": "*Fifth*",
+          "correct": false,
+          "feedback": "Ainda não: *fifth* é “quinto”. O inglês não numera os dias da semana."
+        },
+        {
+          "id": "c",
+          "label": "*Friday*",
+          "correct": false,
+          "feedback": "Ainda não: *Friday* é sexta-feira."
+        },
+        {
+          "id": "d",
+          "label": "*Thursday*",
+          "correct": true,
+          "feedback": "Isso mesmo: *Thursday*, com *th*."
+        }
+      ]
+    },
+    {
+      "id": "ip-numeros-horas-e-datas-tres-horas",
+      "type": "text",
+      "lang": "en",
+      "prompt": "São 3h00 em ponto. Traduza, com o número por extenso: **São três horas.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "As horas do relógio começam sempre com *It's*.",
+        "Na hora exata, acrescente *o'clock*."
+      ],
+      "solution": "***It's three o'clock.*** O verbo fica no singular, com *it*: *It's one o'clock*, *It's three o'clock*. *Three hours* são três horas de duração.",
+      "answers": [
+        "It's three o'clock",
+        "It is three o'clock",
+        "It's 3 o'clock",
+        "It is 3 o'clock",
+        "It's three",
+        "It is three"
+      ],
+      "feedback": [
+        {
+          "match": "They are three hours",
+          "message": "Ainda não: é “são três horas” palavra por palavra. No relógio: *It's three o'clock*."
+        },
+        {
+          "match": "Are three hours",
+          "message": "Ainda não: falta o sujeito, e *hours* é duração. Diga *It's three o'clock*."
+        },
+        {
+          "match": "It's three hours",
+          "message": "Quase: *hours* é duração. Para o relógio, diga *o'clock*: *It's three o'clock*."
+        },
+        {
+          "match": "They are three o'clock",
+          "message": "Quase: o verbo fica no singular, com *it*: ***It's** three o'clock*."
+        }
+      ]
+    },
+    {
+      "id": "ip-numeros-horas-e-datas-trinta",
+      "type": "choice",
+      "prompt": "Ao telefone, alguém diz um número com a força **no começo** e o fim bem curto: “**THIR**-ty”. Que número é?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Os números em *-teen* têm força no fim.",
+        "Os números em *-ty* são dezenas: 20, 30, 40…"
+      ],
+      "solution": "**30**, *thirty*, com a força no começo. Treze é *thirteen*, com a força no fim e um “i” longo: *thir-TEEN*. Três é *three*, e terceiro é *third*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "30",
+          "correct": true,
+          "feedback": "Muito bem: *THIR-ty* é trinta."
+        },
+        {
+          "id": "b",
+          "label": "13",
+          "correct": false,
+          "feedback": "Quase: treze é *thir-TEEN*, com a força no fim e o “i” longo."
+        },
+        {
+          "id": "c",
+          "label": "3",
+          "correct": false,
+          "feedback": "Ainda não: três é *three*, uma sílaba só."
+        },
+        {
+          "id": "d",
+          "label": "33",
+          "correct": false,
+          "feedback": "Ainda não: trinta e três é *thirty-three*, com *three* no fim."
+        }
+      ]
+    },
+    {
+      "id": "ip-numeros-horas-e-datas-duzentos",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza, com o número por extenso: **duzentos alunos**. (aluno: *student*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Duzentos é “dois cem”, sem plural.",
+        "O plural fica só em *students*."
+      ],
+      "solution": "***two hundred students***. Depois de um número, *hundred* não leva *s*. O plural fica no substantivo: *two hundred students*, *five thousand people*.",
+      "answers": [
+        "two hundred students",
+        "two hundred pupils"
+      ],
+      "feedback": [
+        {
+          "match": "two hundreds students",
+          "message": "Quase: depois de um número, *hundred* não leva *s*: *two hundred students*."
+        },
+        {
+          "match": "two hundred student",
+          "message": "Quase: *student* vai para o plural: *two hundred students*."
+        },
+        {
+          "match": "two hundred of students",
+          "message": "Quase: não há “de” aqui: *two hundred students*."
+        },
+        {
+          "match": "two hundreds of students",
+          "message": "Quase: sem *s* em *hundred* e sem *of*: *two hundred students*."
+        }
+      ]
+    },
+    {
+      "id": "ip-numeros-horas-e-datas-ponto",
+      "type": "choice",
+      "prompt": "Em um texto em inglês, você lê que uma vila tem ***1,500*** habitantes. Quantas pessoas moram lá?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Em inglês, a vírgula e o ponto trocam de lugar.",
+        "A vírgula inglesa separa os milhares."
+      ],
+      "solution": "**Mil e quinhentas.** Em inglês a vírgula separa os milhares, e o ponto marca os decimais: *1,500* é o nosso 1.500, e *1.5* é o nosso 1,5.",
+      "options": [
+        {
+          "id": "a",
+          "label": "uma e meia",
+          "correct": false,
+          "feedback": "Ainda não: em português a vírgula marcaria os decimais, mas em inglês é o ponto que faz isso."
+        },
+        {
+          "id": "b",
+          "label": "mil e quinhentas",
+          "correct": true,
+          "feedback": "Exatamente: a vírgula inglesa separa os milhares."
+        },
+        {
+          "id": "c",
+          "label": "quinze",
+          "correct": false,
+          "feedback": "Ainda não: conte os algarismos depois da vírgula: são três, portanto milhares."
+        }
+      ]
+    },
+    {
+      "id": "ip-numeros-horas-e-datas-segunda",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Quando é a aula? Responda em duas palavras: **Na segunda-feira.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Para um dia, a palavra é *at*, *on* ou *in*?",
+        "Use *on*, sem artigo."
+      ],
+      "solution": "***On Monday.*** Um dia ou uma data pede *on*, e não há artigo: “**na** segunda” é *on Monday*. Para o mês se usa *in* (*in March*), e para a hora, *at* (*at seven*).",
+      "answers": [
+        "On Monday"
+      ],
+      "feedback": [
+        {
+          "match": "In Monday",
+          "message": "Quase: *in* é para meses e anos. Um dia pede *on*: *On Monday*."
+        },
+        {
+          "match": "On the Monday",
+          "message": "Quase: aqui o dia vem sem artigo: *On Monday*."
+        },
+        {
+          "match": "In the Monday",
+          "message": "Quase: um dia pede *on*, sem artigo: *On Monday*."
+        },
+        {
+          "match": "At Monday",
+          "message": "Quase: *at* é para as horas. Um dia pede *on*: *On Monday*."
+        }
+      ]
+    },
+    {
+      "id": "ip-numeros-horas-e-datas-quanto",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Na feira, você aponta para uma manga. Pergunte, com *it*: **Quanto é?** (ou: **Quanto custa?**)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Para preços, “quanto” é *How much*.",
+        "Na pergunta com *be*, o verbo vem antes do sujeito: *is it*."
+      ],
+      "solution": "***How much is it?*** Para perguntar por várias coisas: *How much are they?* Também se diz *How much does it cost?*, com o *does* que você verá na lição “Meu dia”.",
+      "answers": [
+        "How much is it",
+        "How much is it please",
+        "How much is it, please",
+        "How much does it cost",
+        "How much does it cost, please",
+        "How much does it cost please"
+      ],
+      "feedback": [
+        {
+          "match": "How much it is",
+          "message": "Quase: na pergunta, o verbo vem antes: *How much **is it**?*"
+        },
+        {
+          "match": "How much is",
+          "message": "Quase: falta o sujeito: *How much is **it**?*"
+        },
+        {
+          "match": "How much costs",
+          "message": "Quase: é “quanto custa” palavra por palavra. Diga *How much is it?*"
+        },
+        {
+          "match": "How many is it",
+          "message": "Quase: *how many* conta coisas, como “quantos”. Para preço, use *how much*."
+        }
+      ]
+    },
+    {
+      "id": "ip-numeros-horas-e-datas-sete-e-meia",
+      "type": "text",
+      "lang": "en",
+      "prompt": "A que horas é o jantar? Responda com a hora por extenso: **Às sete e meia.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Para a hora, “às” é *at*.",
+        "“Sete e meia” pode ser *half past seven* ou *seven thirty*."
+      ],
+      "solution": "***At half past seven.*** Também *At seven thirty*. Em conversa britânica e irlandesa, *at half seven* quer dizer a mesma coisa. *O'clock* só se usa na hora exata.",
+      "answers": [
+        "At half past seven",
+        "At seven thirty",
+        "At seven-thirty",
+        "At half seven",
+        "Half past seven",
+        "Seven thirty",
+        "At 7:30",
+        "At 7.30",
+        "At half past seven in the evening",
+        "At seven thirty in the evening"
+      ],
+      "feedback": [
+        {
+          "match": "At seven and half",
+          "message": "Quase: é “sete e meia” palavra por palavra. Diga *At half past seven* ou *At seven thirty*."
+        },
+        {
+          "match": "At seven and a half",
+          "message": "Quase: no relógio não se diz assim. Use *At half past seven* ou *At seven thirty*."
+        },
+        {
+          "match": "At seven thirty o'clock",
+          "message": "Quase: *o'clock* só vale na hora exata: *At seven thirty*."
+        },
+        {
+          "match": "In half past seven",
+          "message": "Quase: para as horas, a palavra é *at*: *At half past seven*."
+        }
+      ]
+    },
+    {
+      "id": "ip-numeros-horas-e-datas-data",
+      "type": "choice",
+      "prompt": "Um convite escrito nos **Estados Unidos** diz *04/07/2026*. Que dia é a festa, segundo o costume americano?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Nos Estados Unidos, o primeiro número é o mês.",
+        "Qual é o quarto mês?"
+      ],
+      "solution": "**7 de abril.** Nos Estados Unidos se escreve o mês antes do dia: *April 7*. No Reino Unido, em Portugal, no Brasil ou em Moçambique, os mesmos números seriam 4 de julho. Por isso, escreva o mês por extenso.",
+      "options": [
+        {
+          "id": "a",
+          "label": "4 de julho",
+          "correct": false,
+          "feedback": "Quase: seria assim em português e no uso britânico. Nos Estados Unidos, o mês vem primeiro."
+        },
+        {
+          "id": "b",
+          "label": "14 de julho",
+          "correct": false,
+          "feedback": "Ainda não: os dois números são 4 e 7. Qual é o mês?"
+        },
+        {
+          "id": "c",
+          "label": "7 de abril",
+          "correct": true,
+          "feedback": "Muito bem: mês 4, dia 7."
+        }
+      ]
+    },
+    {
+      "id": "ip-numeros-horas-e-datas-milhoes",
+      "type": "choice",
+      "prompt": "Como se diz **dois milhões de pessoas**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Million*, depois de um número, tem plural?",
+        "E o “de”, existe em inglês aqui?"
+      ],
+      "solution": "***two million people***. Sem *s* em *million* e sem *of*. O mesmo vale para *hundred* e *thousand*. (Sem número exato, o inglês diz *millions of people*, “milhões de pessoas”.)",
+      "options": [
+        {
+          "id": "a",
+          "label": "*two millions of people*",
+          "correct": false,
+          "feedback": "Quase: é a forma do português. Depois de um número, nem *s* nem *of*."
+        },
+        {
+          "id": "b",
+          "label": "*two million people*",
+          "correct": true,
+          "feedback": "Isso mesmo: direto, sem *s* e sem *of*."
+        },
+        {
+          "id": "c",
+          "label": "*two million of people*",
+          "correct": false,
+          "feedback": "Quase: só falta tirar o *of*: *two million people*."
+        },
+        {
+          "id": "d",
+          "label": "*two millions people*",
+          "correct": false,
+          "feedback": "Quase: só falta tirar o *s*: *two million people*."
+        }
+      ]
+    },
+    {
+      "id": "ip-numeros-horas-e-datas-telefone",
+      "type": "choice",
+      "prompt": "Um amigo de Londres dita o telefone: *oh, seven, double six, oh, one*. O que você anota?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Oh* é o nome da letra O e também de um algarismo.",
+        "*Double six* são dois algarismos iguais."
+      ],
+      "solution": "**076601.** *Oh* é o zero, e *double six* é 66. Nos Estados Unidos, muita gente diria *zero, seven, six, six, zero, one*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "07261",
+          "correct": false,
+          "feedback": "Ainda não: *double six* não é “2, 6”, e sim 6 e 6."
+        },
+        {
+          "id": "b",
+          "label": "07661",
+          "correct": false,
+          "feedback": "Quase: falta um *oh*, o zero, entre o 6 e o 1."
+        },
+        {
+          "id": "c",
+          "label": "071201",
+          "correct": false,
+          "feedback": "Ainda não: *double six* não é doze; são dois seis."
+        },
+        {
+          "id": "d",
+          "label": "076601",
+          "correct": true,
+          "feedback": "Muito bem: *oh* é zero e *double six* é 66."
+        }
+      ]
+    },
+    {
+      "id": "ip-numeros-horas-e-datas-quando",
+      "type": "choice",
+      "prompt": "Complete: *The English test is ___ July, ___ a Friday, ___ nine o'clock.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Mês, dia, hora: do maior para o menor.",
+        "O mês pede *in*; a hora pede *at*."
+      ],
+      "solution": "***in** July, **on** a Friday, **at** nine o'clock*. Mês, ano e estação: *in*. Dia e data: *on*. Hora: *at*. Em português, “em” e “a” cobrem tudo isso; em inglês, é preciso escolher.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*in*, *on*, *at*",
+          "correct": true,
+          "feedback": "Exatamente: do maior para o menor, *in*, *on*, *at*."
+        },
+        {
+          "id": "b",
+          "label": "*in*, *in*, *at*",
+          "correct": false,
+          "feedback": "Quase: o mês e a hora estão bons, mas um dia pede *on*."
+        },
+        {
+          "id": "c",
+          "label": "*on*, *in*, *at*",
+          "correct": false,
+          "feedback": "Quase: troque os dois primeiros: o mês pede *in*, e o dia, *on*."
+        },
+        {
+          "id": "d",
+          "label": "*in*, *on*, *in*",
+          "correct": false,
+          "feedback": "Quase: os dois primeiros estão bons, mas a hora pede *at*."
+        }
+      ]
+    }
+  ]
+}

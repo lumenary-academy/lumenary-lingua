@@ -1,0 +1,497 @@
+{
+  "lesson": "a-voz-passiva",
+  "exercises": [
+    {
+      "id": "ip-a-voz-passiva-spoken",
+      "type": "choice",
+      "prompt": "Na porta de uma loja em Lisboa, o dono quer dizer **Aqui se fala inglês**. Qual é a frase?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "O inglês não tem esse “se”: use a passiva.",
+        "*Be* + particípio passado."
+      ],
+      "solution": "***English is spoken here.*** *Is* + particípio de *speak*. Nas placas, muitas vezes só *English spoken*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*English is speaking here.*",
+          "correct": false,
+          "feedback": "Ainda não: com *-ing*, quem fala seria o próprio inglês. A passiva pede o particípio: *spoken*."
+        },
+        {
+          "id": "b",
+          "label": "*Here speaks English.*",
+          "correct": false,
+          "feedback": "Ainda não: falta um sujeito. Use a passiva: *English is spoken here*."
+        },
+        {
+          "id": "c",
+          "label": "*English speaks itself here.*",
+          "correct": false,
+          "feedback": "Ainda não: o “se” de “fala-se” não é *itself*. Use a passiva."
+        },
+        {
+          "id": "d",
+          "label": "*English is spoken here.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Is spoken*: é falado, fala-se."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-voz-passiva-bridge",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *build*; escreva o ano em algarismos): **A ponte foi construída em 1990.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Foi” = *was*.",
+        "O particípio de *build* é *built*."
+      ],
+      "solution": "***The bridge was built in 1990.*** *Was* + particípio. O particípio não tem feminino nem plural.",
+      "answers": [
+        "The bridge was built in 1990",
+        "The bridge got built in 1990",
+        "In 1990 the bridge was built",
+        "In 1990, the bridge was built"
+      ],
+      "feedback": [
+        {
+          "match": "The bridge was build in 1990",
+          "message": "Quase: o particípio de *build* é *built*, com *t*."
+        },
+        {
+          "match": "The bridge was builded in 1990",
+          "message": "Quase: *build* é irregular: *built*."
+        },
+        {
+          "match": "The bridge has been built in 1990",
+          "message": "Quase: com uma data precisa, usa-se o passado simples: *was built*."
+        },
+        {
+          "match": "The bridge built in 1990",
+          "message": "Quase: falta o *be*: *was built*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-voz-passiva-being-built",
+      "type": "choice",
+      "prompt": "Como se diz **Estão construindo / a construir um hospital novo** (a obra está em curso)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Obra em curso: presente em *-ing* na passiva.",
+        "*Is being* + particípio."
+      ],
+      "solution": "***A new hospital is being built.*** “Está sendo construído / a ser construído” = *is being built*. Também se diz *They're building a new hospital*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*A new hospital is building.*",
+          "correct": false,
+          "feedback": "Ainda não: assim o hospital estaria construindo alguma coisa. Falta o *being* da passiva."
+        },
+        {
+          "id": "b",
+          "label": "*A new hospital is being built.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Is being* + particípio."
+        },
+        {
+          "id": "c",
+          "label": "*Are building a new hospital.*",
+          "correct": false,
+          "feedback": "Quase: em inglês o verbo precisa de sujeito: *They're building…*, ou a passiva."
+        },
+        {
+          "id": "d",
+          "label": "*A new hospital is built.*",
+          "correct": false,
+          "feedback": "Quase: isso descreve um hábito ou um resultado. Para uma obra em curso: *is being built*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-voz-passiva-bike",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês, começando por *My bike*: **Roubaram a minha bicicleta.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Não se sabe quem foi: use a passiva.",
+        "O particípio de *steal* é *stolen*."
+      ],
+      "solution": "***My bike was stolen.*** O plural sem sujeito do português (“roubaram”) vira passiva. *My bike has been stolen* dá a notícia como recente.",
+      "answers": [
+        "My bike was stolen",
+        "My bike has been stolen",
+        "My bike's been stolen",
+        "My bike got stolen"
+      ],
+      "feedback": [
+        {
+          "match": "My bike was stole",
+          "message": "Quase: o particípio de *steal* é *stolen*."
+        },
+        {
+          "match": "My bike stolen",
+          "message": "Quase: falta o *be*: *was stolen*."
+        },
+        {
+          "match": "My bike was robbed",
+          "message": "Quase: *rob* se usa para pessoas e bancos. Para a coisa levada, *steal*: *was stolen*."
+        },
+        {
+          "match": "My bike stole",
+          "message": "Ainda não: assim a bicicleta seria a ladra! Use a passiva: *was stolen*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-voz-passiva-was-given",
+      "type": "choice",
+      "prompt": "Como se diz com naturalidade **Me deram um livro / Deram-me um livro**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Em inglês, a pessoa que recebe pode ser o sujeito.",
+        "“Eu fui dado” não existe em português, mas em inglês sim."
+      ],
+      "solution": "***I was given a book.*** Com *give*, *offer*, *show*, *tell*…, a pessoa vira sujeito da passiva.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*It was given me a book.*",
+          "correct": false,
+          "feedback": "Ainda não: esse *it* sobra. Comece pela pessoa: *I was given…*"
+        },
+        {
+          "id": "b",
+          "label": "*Gave me a book.*",
+          "correct": false,
+          "feedback": "Quase: o verbo inglês precisa de sujeito. Use a passiva: *I was given…*"
+        },
+        {
+          "id": "c",
+          "label": "*I was given a book.*",
+          "correct": true,
+          "feedback": "Isso mesmo! A pessoa é o sujeito."
+        },
+        {
+          "id": "d",
+          "label": "*I gave a book.*",
+          "correct": false,
+          "feedback": "Ainda não: isso é “eu dei um livro”."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-voz-passiva-hair",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Você foi ao salão. Diga em inglês (use *have* ou *get*): **Cortei o cabelo ontem.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ordem: *have* + coisa + particípio.",
+        "O particípio de *cut* é *cut*."
+      ],
+      "solution": "***I had my hair cut yesterday.*** *I cut my hair* diria que você mesmo cortou. Com *get*, mais informal: *I got my hair cut*.",
+      "answers": [
+        "I had my hair cut yesterday",
+        "I got my hair cut yesterday",
+        "Yesterday I had my hair cut",
+        "Yesterday I got my hair cut",
+        "Yesterday, I had my hair cut",
+        "Yesterday, I got my hair cut",
+        "I had a haircut yesterday",
+        "I got a haircut yesterday",
+        "Yesterday I had a haircut",
+        "Yesterday I got a haircut",
+        "Yesterday, I had a haircut",
+        "Yesterday, I got a haircut"
+      ],
+      "feedback": [
+        {
+          "match": "I cut my hair yesterday",
+          "message": "Quase: assim você mesmo cortou, com a tesoura na mão. No salão: *I had my hair cut*."
+        },
+        {
+          "match": "I had cut my hair yesterday",
+          "message": "Quase: cuidado com a ordem. *I had cut* é “eu tinha cortado”. Diga *I had my hair cut*."
+        },
+        {
+          "match": "I had my hair cutted yesterday",
+          "message": "Quase: *cut* não muda: *cut, cut, cut*."
+        },
+        {
+          "match": "I had my hairs cut yesterday",
+          "message": "Quase: o cabelo todo é *hair*, sem *-s*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-voz-passiva-how-say",
+      "type": "choice",
+      "prompt": "Como você pergunta **Como se diz “obrigado” em inglês**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Esse “se” vale para qualquer pessoa.",
+        "Para “qualquer um”, o inglês diz *you*."
+      ],
+      "solution": "***How do you say “obrigado” in English?*** O “se” de “como se diz” é o *you* geral. Na mesma família: *How do you spell it?* (“como se escreve?”).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*How do you say “obrigado” in English?*",
+          "correct": true,
+          "feedback": "Isso mesmo! *You* = qualquer pessoa."
+        },
+        {
+          "id": "b",
+          "label": "*How it says “obrigado” in English?*",
+          "correct": false,
+          "feedback": "Ainda não: *it* não traduz esse “se”, e falta o *do* da pergunta."
+        },
+        {
+          "id": "c",
+          "label": "*How says “obrigado” in English?*",
+          "correct": false,
+          "feedback": "Ainda não: falta o sujeito. Esse “se” é *you*."
+        },
+        {
+          "id": "d",
+          "label": "*How does say itself “obrigado” in English?*",
+          "correct": false,
+          "feedback": "Ainda não: *itself* não traduz o “se” de “como se diz”."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-voz-passiva-you-never-know",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (três palavras): **Nunca se sabe.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Vale para qualquer pessoa: qual é o pronome?",
+        "*Never* vem antes do verbo."
+      ],
+      "solution": "***You never know.*** É uma expressão pronta. *One never knows* é muito formal.",
+      "answers": [
+        "You never know",
+        "One never knows"
+      ],
+      "feedback": [
+        {
+          "match": "Never is known",
+          "message": "Ainda não: aqui o “se” é o *you* geral: *You never know*."
+        },
+        {
+          "match": "You know never",
+          "message": "Quase: *never* vem antes do verbo: *You never know*."
+        },
+        {
+          "match": "Never you know",
+          "message": "Quase: *never* vem depois do sujeito: *You never know*."
+        },
+        {
+          "match": "Nobody never knows",
+          "message": "Ainda não: em inglês, duas negações não se somam. Diga *You never know*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-voz-passiva-said-to-be",
+      "type": "choice",
+      "prompt": "Num jornal: *The village is said to be very old.* O que quer dizer?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ninguém assume a afirmação.",
+        "*Is said to be* é a passiva das notícias."
+      ],
+      "solution": "“**Diz-se que** a aldeia é muito antiga.” *Is said to* + verbo conta uma opinião sem citar a fonte. É o mesmo que *It is said that the village is very old*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "A aldeia disse que é muito antiga.",
+          "correct": false,
+          "feedback": "Ainda não: a aldeia não fala! A frase é passiva: diz-se isso **dela**."
+        },
+        {
+          "id": "b",
+          "label": "Mandaram a aldeia ser muito antiga.",
+          "correct": false,
+          "feedback": "Ainda não: *is told to* daria uma ordem; *is said to be* conta o que se diz."
+        },
+        {
+          "id": "c",
+          "label": "Está provado que a aldeia é muito antiga.",
+          "correct": false,
+          "feedback": "Quase: *is said* só conta o que se diz, sem provar nada."
+        },
+        {
+          "id": "d",
+          "label": "Diz-se que a aldeia é muito antiga.",
+          "correct": true,
+          "feedback": "Isso mesmo! *Is said to be* = diz-se que é."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-voz-passiva-told-to-wait",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês, começando por *I* (use *tell* na passiva): **Me disseram para esperar.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A pessoa é o sujeito: *I was…*",
+        "O particípio de *tell* é *told*; depois, *to* + verbo."
+      ],
+      "solution": "***I was told to wait.*** *Tell* aceita a pessoa como sujeito da passiva. “Para esperar” é só *to wait*.",
+      "answers": [
+        "I was told to wait",
+        "I've been told to wait",
+        "I have been told to wait",
+        "I got told to wait"
+      ],
+      "feedback": [
+        {
+          "match": "I was said to wait",
+          "message": "Quase: com a pessoa como sujeito, o verbo é *tell*: *I was told to wait*."
+        },
+        {
+          "match": "I was told for wait",
+          "message": "Quase: “para” + verbo é *to*: *to wait*."
+        },
+        {
+          "match": "I was told wait",
+          "message": "Quase: falta o *to*: *I was told to wait*."
+        },
+        {
+          "match": "I told to wait",
+          "message": "Quase: falta o *was* da passiva: *I was told*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-voz-passiva-by",
+      "type": "choice",
+      "prompt": "Complete: *This house was built ___ my grandfather.* (**pelo** meu avô: foi ele que construiu)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "É quem fez a ação.",
+        "“Por”, para quem fez, é *by*."
+      ],
+      "solution": "***by***: quem faz a ação, na passiva, leva *by*. *For my grandfather* diria que a casa foi feita **para** ele.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*for*",
+          "correct": false,
+          "feedback": "Quase: *for* diria que a casa foi construída **para** ele."
+        },
+        {
+          "id": "b",
+          "label": "*by*",
+          "correct": true,
+          "feedback": "Isso mesmo! *By*: por, pelo."
+        },
+        {
+          "id": "c",
+          "label": "*of*",
+          "correct": false,
+          "feedback": "Ainda não: *of* indica a matéria: *made of wood*."
+        },
+        {
+          "id": "d",
+          "label": "*from*",
+          "correct": false,
+          "feedback": "Ainda não: *from* indica de onde algo vem. Quem fez leva *by*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-voz-passiva-sells-well",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês (use *sell* e *well*): **Este livro se vende bem.** (ou: **Este livro vende-se bem.**)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Sell* pode ficar na voz ativa, sem pronome.",
+        "Não esqueça o *-s*."
+      ],
+      "solution": "***This book sells well.*** Alguns verbos (*sell*, *open*, *wash*…) dispensam o “se”: voz ativa, sem *itself*.",
+      "answers": [
+        "This book sells well",
+        "This book is selling well"
+      ],
+      "feedback": [
+        {
+          "match": "This book sells itself well",
+          "message": "Quase: sem pronome: *This book sells well*."
+        },
+        {
+          "match": "This book is sold well",
+          "message": "Quase: aqui o inglês prefere a voz ativa: *This book sells well*."
+        },
+        {
+          "match": "This book sell well",
+          "message": "Quase: falta o *-s*: *sells*."
+        },
+        {
+          "match": "This book sells good",
+          "message": "Quase: depois do verbo, o advérbio: *well*."
+        }
+      ]
+    },
+    {
+      "id": "ip-a-voz-passiva-published",
+      "type": "choice",
+      "prompt": "Complete: *The results ___ on Monday.* (serão publicados)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Futuro + passiva: três palavras.",
+        "Depois de *will*, *be* fica na base."
+      ],
+      "solution": "***will be published***: *will* + *be* + particípio. O mesmo com qualquer modal: *must be signed*, *can be opened*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*will published*",
+          "correct": false,
+          "feedback": "Quase: falta o *be* da passiva: *will be published*."
+        },
+        {
+          "id": "b",
+          "label": "*will be publish*",
+          "correct": false,
+          "feedback": "Quase: depois de *be*, o particípio: *published*."
+        },
+        {
+          "id": "c",
+          "label": "*will be published*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Will* + *be* + particípio."
+        },
+        {
+          "id": "d",
+          "label": "*will publish*",
+          "correct": false,
+          "feedback": "Ainda não: assim os resultados é que publicariam alguma coisa."
+        }
+      ]
+    }
+  ]
+}

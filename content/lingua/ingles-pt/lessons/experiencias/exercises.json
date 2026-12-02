@@ -1,0 +1,511 @@
+{
+  "lesson": "experiencias",
+  "exercises": [
+    {
+      "id": "ip-experiencias-last-week",
+      "type": "choice",
+      "prompt": "Traduza: **Comprei este livro na semana passada.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "O momento está dito e já acabou?",
+        "Com data, o passado simples."
+      ],
+      "solution": "***I bought this book last week.*** *Last week* é um momento fechado, então o passado simples. Sem data, *I've bought this book* seria possível.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I have bought this book last week.*",
+          "correct": false,
+          "feedback": "Quase: *last week* é um momento que já acabou, e pede o passado simples: *I bought*."
+        },
+        {
+          "id": "b",
+          "label": "*I bought this book last week.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Momento fechado, passado simples."
+        },
+        {
+          "id": "c",
+          "label": "*I buyed this book last week.*",
+          "correct": false,
+          "feedback": "Quase: o tempo está certo, mas *buy* é irregular: *bought*."
+        },
+        {
+          "id": "d",
+          "label": "*I have buy this book last week.*",
+          "correct": false,
+          "feedback": "Ainda não: depois de *have* viria o particípio *bought*, e com *last week* usa-se o passado simples."
+        }
+      ]
+    },
+    {
+      "id": "ip-experiencias-already-seen",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **Já vi esse filme.** (use *already*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ninguém diz quando: *have* + particípio.",
+        "*Already* fica entre *have* e *seen*."
+      ],
+      "solution": "***I've already seen that film.*** Sem data, *present perfect*. Na América do Norte diz-se *movie*, e ouve-se também *I already saw that movie*.",
+      "answers": [
+        "I've already seen that film",
+        "I have already seen that film",
+        "I've already seen this film",
+        "I have already seen this film",
+        "I've already seen that movie",
+        "I have already seen that movie",
+        "I've already seen this movie",
+        "I have already seen this movie",
+        "I've seen that film already",
+        "I have seen that film already",
+        "I've seen that movie already",
+        "I have seen that movie already",
+        "I've seen this film already",
+        "I've seen this movie already",
+        "I already saw that movie",
+        "I already saw this movie",
+        "I already saw that film",
+        "I already saw this film"
+      ],
+      "feedback": [
+        {
+          "match": "I have already saw that film",
+          "message": "Quase: depois de *have* vem o particípio, *seen*."
+        },
+        {
+          "match": "Already I have seen that film",
+          "message": "Quase: *already* fica entre *have* e *seen*: *I've already seen that film*."
+        },
+        {
+          "match": "I already seen that film",
+          "message": "Quase: falta o *have*: *I've already seen that film*."
+        },
+        {
+          "match": "I've already see that film",
+          "message": "Quase: depois de *have* vem o particípio: *seen*."
+        }
+      ]
+    },
+    {
+      "id": "ip-experiencias-since-for",
+      "type": "choice",
+      "prompt": "Complete: *I've worked here ___ March.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*March* é uma duração ou um ponto de partida?",
+        "O ponto de partida pede a palavra para “desde”."
+      ],
+      "solution": "***since***: março é o ponto de partida. Com uma duração, seria *for*: *for nine months*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*for*",
+          "correct": false,
+          "feedback": "Quase: *for* vai com uma duração, como *for nine months*. *March* é um ponto de partida."
+        },
+        {
+          "id": "b",
+          "label": "*ago*",
+          "correct": false,
+          "feedback": "Ainda não: *ago* vem depois do tempo e conta algo que já terminou."
+        },
+        {
+          "id": "c",
+          "label": "*since*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Since* + ponto de partida."
+        },
+        {
+          "id": "d",
+          "label": "*from*",
+          "correct": false,
+          "feedback": "Quase: *from* diz onde algo começa (*from March to June*), mas para o que continua até agora usa-se *since*."
+        }
+      ]
+    },
+    {
+      "id": "ip-experiencias-three-years",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **Moro aqui há três anos.** (use *live*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Você ainda mora aqui: a ponte chega até agora.",
+        "“Há três anos” é uma duração: *for*."
+      ],
+      "solution": "***I've lived here for three years.*** Também *I've been living here for three years*. O português usa o presente, o inglês usa *have*; e a duração vai com *for*.",
+      "answers": [
+        "I've lived here for three years",
+        "I have lived here for three years",
+        "I've been living here for three years",
+        "I have been living here for three years",
+        "I've lived here for 3 years",
+        "I have lived here for 3 years",
+        "I've been living here for 3 years",
+        "I have been living here for 3 years",
+        "I've lived here three years",
+        "I have lived here three years"
+      ],
+      "feedback": [
+        {
+          "match": "I live here for three years",
+          "message": "Quase: o presente português engana. Se continua até agora, *I've lived*."
+        },
+        {
+          "match": "I live here since three years",
+          "message": "Quase: são dois ajustes. *I've lived* em vez de *I live*, e *for* antes de uma duração."
+        },
+        {
+          "match": "I've lived here since three years",
+          "message": "Quase: o verbo está perfeito. Antes de uma duração, *for* em vez de *since*."
+        },
+        {
+          "match": "I lived here three years ago",
+          "message": "Quase: isto é “Morei aqui há três anos”, e já acabou. Se você ainda mora: *I've lived here for three years*."
+        }
+      ]
+    },
+    {
+      "id": "ip-experiencias-been-gone",
+      "type": "choice",
+      "prompt": "O Rui não está em casa: está em Goa agora, e volta no domingo. Complete: *Rui isn't here. He's ___ to Goa.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ele já voltou ou ainda está lá?",
+        "*Been* é ir e voltar."
+      ],
+      "solution": "***gone***: ele foi e ainda está lá. *He's been to Goa* diria que ele já foi e voltou.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*gone*",
+          "correct": true,
+          "feedback": "Isso mesmo! Ele foi e ainda não voltou."
+        },
+        {
+          "id": "b",
+          "label": "*been*",
+          "correct": false,
+          "feedback": "Quase: *been to* diz que ele já foi e já voltou."
+        },
+        {
+          "id": "c",
+          "label": "*went*",
+          "correct": false,
+          "feedback": "Quase: aqui *'s* é *has*, e depois de *has* vem o particípio, *gone*."
+        }
+      ]
+    },
+    {
+      "id": "ip-experiencias-ever-india",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Pergunte em inglês: **Você já foi à Índia?** (alguma vez na vida; use *ever*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Have you ever* + particípio.",
+        "Ir e voltar, como experiência: *been to*."
+      ],
+      "solution": "***Have you ever been to India?*** Para uma experiência de vida, “já” é *ever*, e “ir” é *been to*. O país não leva artigo.",
+      "answers": [
+        "Have you ever been to India",
+        "Have you ever been in India",
+        "Have you ever visited India",
+        "Have you ever travelled to India",
+        "Have you ever traveled to India"
+      ],
+      "feedback": [
+        {
+          "match": "Have you ever gone to India",
+          "message": "Quase: para a experiência de ir e voltar, o mais natural é *been to*."
+        },
+        {
+          "match": "Have you already been to India",
+          "message": "Quase: *already* pergunta se algo esperado já aconteceu. Para “alguma vez”, *ever*."
+        },
+        {
+          "match": "Have you ever been to the India",
+          "message": "Quase: só falta tirar o artigo do país: *India*."
+        },
+        {
+          "match": "Do you have ever been to India",
+          "message": "Quase: aqui *have* faz a pergunta sozinho: *Have you ever been…?*"
+        }
+      ]
+    },
+    {
+      "id": "ip-experiencias-yet",
+      "type": "choice",
+      "prompt": "Complete: *I haven't finished my homework ___.* (= Ainda não terminei os deveres.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Ainda não”: a negação já está em *haven't*.",
+        "A palavra que falta gosta do fim da frase."
+      ],
+      "solution": "***yet***: “ainda não” é *not … yet*, com *yet* no fim. *Still* também é “ainda”, mas fica antes: *I still haven't finished*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*already*",
+          "correct": false,
+          "feedback": "Ainda não: *already* é “já”. “Ainda não” é *not … yet*."
+        },
+        {
+          "id": "b",
+          "label": "*still*",
+          "correct": false,
+          "feedback": "Quase: *still* é “ainda”, mas viria antes de *haven't*. No fim da frase, *yet*."
+        },
+        {
+          "id": "c",
+          "label": "*never*",
+          "correct": false,
+          "feedback": "Ainda não: *never* é “nunca”, e já seria uma segunda negação."
+        },
+        {
+          "id": "d",
+          "label": "*yet*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Not … yet*, com *yet* no fim."
+        }
+      ]
+    },
+    {
+      "id": "ip-experiencias-just-arrived",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **Acabei de chegar.** (use *just* e *arrive*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Acabar de” não se traduz palavra por palavra.",
+        "*have just* + particípio."
+      ],
+      "solution": "***I've just arrived.*** “Acabar de” + verbo é *have just* + particípio. Nos Estados Unidos ouve-se também *I just arrived*.",
+      "answers": [
+        "I've just arrived",
+        "I have just arrived",
+        "I just arrived",
+        "I've only just arrived",
+        "I have only just arrived"
+      ],
+      "feedback": [
+        {
+          "match": "I finished to arrive",
+          "message": "Ainda não: é “acabei de” palavra por palavra. Diga *I've just arrived*."
+        },
+        {
+          "match": "I've just arrive",
+          "message": "Quase: depois de *have* vem o particípio: *arrived*."
+        },
+        {
+          "match": "I'm just arrived",
+          "message": "Quase: o auxiliar é *have*, não *be*: *I've just arrived*."
+        },
+        {
+          "match": "I just arrive",
+          "message": "Quase: falta o passado: *I've just arrived*."
+        }
+      ]
+    },
+    {
+      "id": "ip-experiencias-when-did",
+      "type": "choice",
+      "prompt": "Complete: *When ___ in Canada?* (= Quando você chegou ao Canadá?)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*When* pede uma data.",
+        "Com data, passado simples, com *did*."
+      ],
+      "solution": "***did you arrive***: uma pergunta com *when* quer uma data, e a data pede o passado simples.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*have you arrived*",
+          "correct": false,
+          "feedback": "Quase: *when* pede uma data, e com data não se usa o *present perfect*."
+        },
+        {
+          "id": "b",
+          "label": "*did you arrived*",
+          "correct": false,
+          "feedback": "Quase: *did* já é passado, então o verbo fica *arrive*."
+        },
+        {
+          "id": "c",
+          "label": "*did you arrive*",
+          "correct": true,
+          "feedback": "Isso mesmo! *When* com o passado simples."
+        },
+        {
+          "id": "d",
+          "label": "*you arrived*",
+          "correct": false,
+          "feedback": "Quase: a pergunta precisa de *did*: *When did you arrive…?*"
+        }
+      ]
+    },
+    {
+      "id": "ip-experiencias-how-long",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Pergunte em inglês: **Há quanto tempo você estuda inglês?** (comece por *How long*; use *study*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "A pessoa ainda estuda: é preciso *have*.",
+        "Uma atividade que continua: *have you been* + *-ing*."
+      ],
+      "solution": "***How long have you been studying English?*** Também *How long have you studied English?* O estudo continua, então *have*; a forma em *-ing* é a mais natural para uma atividade.",
+      "answers": [
+        "How long have you been studying English",
+        "How long have you studied English",
+        "How long have you been studying English for"
+      ],
+      "feedback": [
+        {
+          "match": "How long do you study English",
+          "message": "Quase: assim, parece uma pergunta sobre o costume. Se começou no passado e continua: *How long have you been studying English?*"
+        },
+        {
+          "match": "How long are you studying English",
+          "message": "Quase: o presente português engana. Use *have you been studying*."
+        },
+        {
+          "match": "How long you have been studying English",
+          "message": "Quase: na pergunta, *have* vem antes de *you*."
+        },
+        {
+          "match": "How long did you study English",
+          "message": "Quase: isto pergunta por um estudo que já terminou. Se continua: *have you been studying*."
+        }
+      ]
+    },
+    {
+      "id": "ip-experiencias-tenho-feito",
+      "type": "choice",
+      "prompt": "Traduza: **Tenho trabalhado muito.** (= ultimamente, dia após dia)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O nosso composto fala do que se repete ou continua nos últimos tempos.",
+        "A forma inglesa para isso leva *been* e *-ing*."
+      ],
+      "solution": "***I've been working a lot.*** “Tenho trabalhado” é o que continua ultimamente: *have been* + *-ing*. *I worked a lot* é “trabalhei muito”, e já acabou.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I worked a lot.*",
+          "correct": false,
+          "feedback": "Quase: isto é “Trabalhei muito”, uma coisa terminada. A frase diz que continua."
+        },
+        {
+          "id": "b",
+          "label": "*I've been working a lot.*",
+          "correct": true,
+          "feedback": "Isso mesmo! “Tenho feito” é *I've been doing*."
+        },
+        {
+          "id": "c",
+          "label": "*I have work a lot.*",
+          "correct": false,
+          "feedback": "Ainda não: depois de *have* nunca vem a forma básica. Aqui, *I've been working*."
+        },
+        {
+          "id": "d",
+          "label": "*I'm having worked a lot.*",
+          "correct": false,
+          "feedback": "Ainda não: o auxiliar *have* não vai em *-ing*. É *been working*."
+        }
+      ]
+    },
+    {
+      "id": "ip-experiencias-first-time",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Traduza para o inglês: **É a primeira vez que vejo neve.** (comece por *It's the first time*; use *see*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O “que” pode ficar de fora em inglês.",
+        "Depois de *the first time*, a experiência vai com *have*: *I've seen*."
+      ],
+      "solution": "***It's the first time I've seen snow.*** O português usa o presente (“vejo”), o inglês usa *have* + particípio: é a primeira vez em toda a sua vida até agora.",
+      "answers": [
+        "It's the first time I've seen snow",
+        "It is the first time I've seen snow",
+        "It's the first time I have seen snow",
+        "It is the first time I have seen snow",
+        "It's the first time that I've seen snow",
+        "It's the first time that I have seen snow",
+        "It is the first time that I've seen snow",
+        "It is the first time that I have seen snow",
+        "It's the first time I've ever seen snow",
+        "It's the first time I have ever seen snow",
+        "This is the first time I've seen snow",
+        "This is the first time I have seen snow",
+        "This is the first time I've ever seen snow"
+      ],
+      "feedback": [
+        {
+          "match": "It's the first time I see snow",
+          "message": "Quase: depois de *the first time*, o inglês usa *have*: *I've seen snow*."
+        },
+        {
+          "match": "It's the first time that I see snow",
+          "message": "Quase: troque o presente por *have* + particípio: *I've seen snow*."
+        },
+        {
+          "match": "It's the first time I saw snow",
+          "message": "Quase: com *It's* (agora), a experiência vai com *have*: *I've seen snow*."
+        },
+        {
+          "match": "It's the first time I've seen the snow",
+          "message": "Quase: neve em geral não leva artigo: *snow*."
+        }
+      ]
+    },
+    {
+      "id": "ip-experiencias-irish-after",
+      "type": "choice",
+      "prompt": "Em Galway, na Irlanda, você oferece almoço a uma amiga. Ela responde: *Thanks, but I'm after eating.* O que ela quer dizer?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Na Irlanda, esta construção fala de algo muito recente.",
+        "Em Londres, ela diria *I've just eaten*."
+      ],
+      "solution": "**“Acabei de comer.”** No inglês da Irlanda, *be after* + *-ing* diz o que se acabou de fazer. Na Grã-Bretanha seria *I've just eaten*; nos Estados Unidos, muitas vezes, *I just ate*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "“Acabei de comer.”",
+          "correct": true,
+          "feedback": "Isso mesmo! É o “acabar de” à irlandesa."
+        },
+        {
+          "id": "b",
+          "label": "“Quero comer mais tarde.”",
+          "correct": false,
+          "feedback": "Quase: *after* faz pensar no que vem depois, mas aqui ela já comeu."
+        },
+        {
+          "id": "c",
+          "label": "“Estou procurando / à procura de comida.”",
+          "correct": false,
+          "feedback": "Quase: *be after something* pode ser “estar à procura de algo”. Mas com um verbo em *-ing*, na Irlanda, é “acabar de”."
+        }
+      ]
+    }
+  ]
+}
