@@ -1,0 +1,431 @@
+{
+  "lesson": "kto-vy",
+  "exercises": [
+    {
+      "id": "ar-kto-vy-olga-vrach",
+      "type": "choice",
+      "prompt": "Как сказать по-английски: **Ольга врач**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "По-русски два слова. Чего не хватает для английской фразы?",
+        "Нужны глагол и маленькое слово перед профессией."
+      ],
+      "solution": "***Olga is a doctor.*** По-русски нет ни глагола, ни артикля, а по-английски нужны оба: *is* и *a*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Olga doctor.*",
+          "correct": false,
+          "feedback": "Пока нет: нет ни глагола, ни артикля."
+        },
+        {
+          "id": "b",
+          "label": "*Olga is doctor.*",
+          "correct": false,
+          "feedback": "Почти: глагол есть, но перед профессией нужен артикль."
+        },
+        {
+          "id": "c",
+          "label": "*Olga is a doctor.*",
+          "correct": true,
+          "feedback": "Верно: и глагол, и артикль на месте."
+        },
+        {
+          "id": "d",
+          "label": "*Olga a doctor.*",
+          "correct": false,
+          "feedback": "Почти: артикль есть, но пропал глагол *is*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kto-vy-mne-tridtsat",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, число напишите словом или цифрами: **Мне тридцать лет.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "По-английски человек не получает годы, а сам «есть» столько-то.",
+        "Начните с *I'm…*. Число тридцать — *thirty*."
+      ],
+      "solution": "***I'm thirty.*** Или полностью: *I'm thirty years old*. Слова *have* и *me* здесь не нужны.",
+      "answers": [
+        "I'm thirty",
+        "I am thirty",
+        "I'm 30",
+        "I am 30",
+        "I'm thirty years old",
+        "I am thirty years old",
+        "I'm 30 years old",
+        "I am 30 years old"
+      ],
+      "feedback": [
+        {
+          "match": "I have thirty years",
+          "message": "Почти: возраст в английском — с глаголом *be*: *I'm thirty*."
+        },
+        {
+          "match": "I'm thirty years",
+          "message": "Почти: либо только число, либо число и *years old*."
+        },
+        {
+          "match": "Me thirty years",
+          "message": "Пока нет: нужны подлежащее *I* и глагол: *I'm thirty*."
+        },
+        {
+          "match": "I thirty",
+          "message": "Почти: не хватает глагола: *I**'m** thirty*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kto-vy-kniga-ona",
+      "type": "choice",
+      "prompt": "*Where is the book?* Ответьте: **Она на столе.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Книга — вещь, а у вещей в английском нет рода.",
+        "Какое местоимение говорят обо всех вещах?"
+      ],
+      "solution": "***It's on the table.*** Книга по-русски «она», а по-английски любая вещь — *it*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*She's on the table.*",
+          "correct": false,
+          "feedback": "Пока нет: *she* — о женщине. На столе лежала бы она сама!"
+        },
+        {
+          "id": "b",
+          "label": "*It's on the table.*",
+          "correct": true,
+          "feedback": "Верно: вещь — это *it*."
+        },
+        {
+          "id": "c",
+          "label": "*Is on the table.*",
+          "correct": false,
+          "feedback": "Почти: глагол есть, но нет подлежащего."
+        }
+      ]
+    },
+    {
+      "id": "ar-kto-vy-ne-gotova",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите со словом *ready*: **Она не готова.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Not* стоит после глагола *is*.",
+        "Начните с *She…*"
+      ],
+      "solution": "***She isn't ready.*** Годятся и *She's not ready*, и полное *She is not ready*.",
+      "answers": [
+        "She isn't ready",
+        "She's not ready",
+        "She is not ready"
+      ],
+      "feedback": [
+        {
+          "match": "She not ready",
+          "message": "Почти: пропал глагол: *She **is** not ready*."
+        },
+        {
+          "match": "She no ready",
+          "message": "Почти: нужен глагол, а после него *not*: *She **is not** ready*."
+        },
+        {
+          "match": "She doesn't ready",
+          "message": "Почти: *ready* — не глагол. Здесь нужно *isn't*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kto-vy-an-hour",
+      "type": "choice",
+      "prompt": "Перед каким словом ставят **an**, а не *a*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Прочитайте слова вслух: решает первый **звук**.",
+        "В одном из слов первая буква молчит."
+      ],
+      "solution": "***an hour***. Буква *h* молчит, и слово начинается с гласного звука. В *university* первый звук — «й», в *house* слышно *h*, в *nurse* — *n*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*university*",
+          "correct": false,
+          "feedback": "Почти: буква гласная, но звук — «й». Говорят *a university*."
+        },
+        {
+          "id": "b",
+          "label": "*house*",
+          "correct": false,
+          "feedback": "Пока нет: здесь *h* слышно, поэтому *a house*."
+        },
+        {
+          "id": "c",
+          "label": "*nurse*",
+          "correct": false,
+          "feedback": "Пока нет: слово начинается с согласного звука: *a nurse*."
+        },
+        {
+          "id": "d",
+          "label": "*hour*",
+          "correct": true,
+          "feedback": "Отлично: *h* молчит, первый звук гласный."
+        }
+      ]
+    },
+    {
+      "id": "ar-kto-vy-vy-zanyaty",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Спросите одного человека, слово *busy*: **Вы заняты?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Какой глагол идёт с *you*?",
+        "В вопросе глагол стоит первым."
+      ],
+      "solution": "***Are you busy?*** В утверждении *You are busy*, а в вопросе *are* выходит вперёд.",
+      "answers": [
+        "Are you busy"
+      ],
+      "feedback": [
+        {
+          "match": "You are busy",
+          "message": "Почти: слова те, но в вопросе глагол стоит первым."
+        },
+        {
+          "match": "You busy",
+          "message": "Почти: нужен глагол, и он стоит в начале: ***Are** you busy?*"
+        },
+        {
+          "match": "Is you busy",
+          "message": "Почти: с *you* всегда *are*, даже если человек один."
+        },
+        {
+          "match": "Do you busy",
+          "message": "Почти: *busy* — не глагол. Вопрос начинается с *Are*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kto-vy-korotkiy-otvet",
+      "type": "choice",
+      "prompt": "Коллега спрашивает: *Are you tired?* Вы не устали. Как ответить коротко и вежливо?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Вас спросили *Are you…*. О ком ваш ответ?",
+        "В коротком ответе — местоимение *I* и глагол к нему."
+      ],
+      "solution": "***No, I'm not.*** Спрашивают *you*, а вы отвечаете о себе: *I*. С *I* идёт *am*, и отрицание — *I'm not*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*No, I'm not.*",
+          "correct": true,
+          "feedback": "Верно: коротко и вежливо."
+        },
+        {
+          "id": "b",
+          "label": "*No, I not.*",
+          "correct": false,
+          "feedback": "Почти: пропал глагол *am*."
+        },
+        {
+          "id": "c",
+          "label": "*No, you aren't.*",
+          "correct": false,
+          "feedback": "Пока нет: так вы скажете о коллеге, а не о себе."
+        },
+        {
+          "id": "d",
+          "label": "*No, I amn't.*",
+          "correct": false,
+          "feedback": "Почти: в большинстве стран говорят *I'm not*. (*Amn't* можно услышать в Ирландии и Шотландии.)"
+        }
+      ]
+    },
+    {
+      "id": "ar-kto-vy-mne-zharko",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вам самим жарко. Скажите со словом *hot*: **Мне жарко.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Речь о вас, а не о погоде: подлежащее — «я».",
+        "Начните с *I'm*."
+      ],
+      "solution": "***I'm hot.*** *It's hot* — это про погоду или про чай, а *to me* здесь не говорят.",
+      "answers": [
+        "I'm hot",
+        "I am hot",
+        "I'm very hot",
+        "I am very hot",
+        "I'm so hot",
+        "I am so hot"
+      ],
+      "feedback": [
+        {
+          "match": "It's hot",
+          "message": "Почти: это «жарко» о погоде. О себе — с *I'm*."
+        },
+        {
+          "match": "To me is hot",
+          "message": "Пока нет: так складывается по-русски. По-английски человек — подлежащее: *I'm hot*."
+        },
+        {
+          "match": "I hot",
+          "message": "Почти: не хватает глагола *am*."
+        },
+        {
+          "match": "Me hot",
+          "message": "Почти: нужны *I* и глагол: *I'm hot*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kto-vy-govoryu-po-gruzinski",
+      "type": "choice",
+      "prompt": "Давид из Тбилиси говорит: **Я говорю по-грузински.** Какая фраза написана как надо?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«По-» в слове «по-грузински» не переводят отдельным словом.",
+        "Посмотрите на первую букву языка."
+      ],
+      "solution": "***I speak Georgian.*** Язык пишут с большой буквы, а между *speak* и языком ничего не ставят.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I speak georgian.*",
+          "correct": false,
+          "feedback": "Почти: слова на месте, но язык пишут с большой буквы."
+        },
+        {
+          "id": "b",
+          "label": "*I speak Georgian.*",
+          "correct": true,
+          "feedback": "Верно: большая буква и никакого предлога."
+        },
+        {
+          "id": "c",
+          "label": "*I speak on Georgian.*",
+          "correct": false,
+          "feedback": "Пока нет: после *speak* перед языком предлога нет."
+        },
+        {
+          "id": "d",
+          "label": "*I speak Georgian language.*",
+          "correct": false,
+          "feedback": "Почти: слово *language* лишнее. Достаточно *Georgian*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kto-vy-my-s-leyloy",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, начав с имени *Leila*: **Мы с Лейлой инженеры.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Мы с Лейлой» — это «Лейла и я».",
+        "Вас двое: глагол *are*, а у профессии окончание *-s* и нет артикля."
+      ],
+      "solution": "***Leila and I are engineers.*** Двое — значит *are*. Во множественном числе артикля *an* нет.",
+      "answers": [
+        "Leila and I are engineers"
+      ],
+      "feedback": [
+        {
+          "match": "We with Leila are engineers",
+          "message": "Почти: «мы с Лейлой» по-английски — «Лейла и я»: *Leila and I*."
+        },
+        {
+          "match": "Leila and I engineers",
+          "message": "Почти: не хватает глагола *are*."
+        },
+        {
+          "match": "Leila and I are an engineers",
+          "message": "Почти: во множественном числе *an* не нужен."
+        },
+        {
+          "match": "Leila and me are engineers",
+          "message": "Почти: так говорят в разговоре, но на письме подлежащее — *I*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kto-vy-anketa",
+      "type": "choice",
+      "prompt": "В анкете для поездки есть строка *Nationality*. О чём обычно спрашивают?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Слово похоже на русское, но значит не совсем то же.",
+        "Подумайте, что написано в паспорте."
+      ],
+      "solution": "**О гражданстве.** В анкетах *nationality* — это страна вашего гражданства, а не «национальность» в русском смысле.",
+      "options": [
+        {
+          "id": "a",
+          "label": "О родном языке",
+          "correct": false,
+          "feedback": "Пока нет: о языке спросили бы *first language*."
+        },
+        {
+          "id": "b",
+          "label": "О городе, где вы родились",
+          "correct": false,
+          "feedback": "Пока нет: это *place of birth*."
+        },
+        {
+          "id": "c",
+          "label": "О гражданстве",
+          "correct": true,
+          "feedback": "Да: в анкетах это страна вашего гражданства."
+        }
+      ]
+    },
+    {
+      "id": "ar-kto-vy-eto-moi-klyuchi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Покажите на ключи рядом с собой и скажите, начав с *These*: **Это мои ключи.** (Ключи — *keys*, мои — *my*.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Русское «это» не меняется, а английское слово и глагол — меняются.",
+        "Ключей несколько: нужна форма глагола для «они»."
+      ],
+      "solution": "***These are my keys.*** Об одном ключе: *This is my key*. О нескольких меняются и указательное слово, и глагол.",
+      "answers": [
+        "These are my keys"
+      ],
+      "feedback": [
+        {
+          "match": "This is my keys",
+          "message": "Почти: ключей несколько, поэтому *These are*."
+        },
+        {
+          "match": "These is my keys",
+          "message": "Почти: первое слово то, а глагол для нескольких — *are*."
+        },
+        {
+          "match": "These my keys",
+          "message": "Почти: не хватает глагола *are*."
+        }
+      ]
+    }
+  ]
+}
