@@ -1,14 +1,13 @@
 /**
- * The Arabic course's typed answers (scripts/ar-answers.mjs): every answer in Arabic is accepted with or
+ * The Arabic courses' typed answers (scripts/ar-answers.mjs): every answer in Arabic is accepted with or
  * without its vowel marks, the transliteration is accepted at A1 and A2 only, with or without its dots
  * and lines, and the files hold the expanded lists.
  */
 import { describe, expect, it } from "vitest";
 import { checkText, matchesText } from "@lumenary/core/exercises";
-import { ALIF_MAQSURA_HINT, TAA_MARBUTA_HINT, expandAnswers, expandFeedback, expandFile, isArabic, variantsOf } from "../scripts/ar-answers.mjs";
+import { ALIF_MAQSURA_HINT, COURSES, FRENCH_HINTS, TAA_MARBUTA_HINT, expandAnswers, expandFeedback, expandFile, isArabic, variantsOf } from "../scripts/ar-answers.mjs";
 import { dirs, exists, json, read } from "./helpers";
 
-const COURSE = "content/lingua/arabic";
 const ARABIC = /\p{Script=Arabic}/u;
 const LATIN = /\p{Script=Latin}/u;
 
@@ -44,7 +43,24 @@ describe("Arabic answer variants", () => {
   });
 });
 
-describe("the Arabic course's typed answers", () => {
+describe("in the course taught in French", () => {
+  it("the transliteration may also be typed with the French spellings ch and ou", () => {
+    expect(expandAnswers(["shukran"], "fr")).toEqual(expect.arrayContaining(["shukran", "choukran"]));
+    expect(expandAnswers(["kullu shuhūr"], "fr")).toEqual(expect.arrayContaining(["kullu shuhuur", "koullou chouhour"]));
+    expect(expandAnswers(["shukran"])).not.toContain("choukran");
+  });
+  it("the hints are in French", () => {
+    const feedback = expandFeedback([], expandAnswers(["مَدْرَسَة"], "fr"), "fr");
+    expect(feedback.find((f) => matchesText("مدرسه", f.match))?.message).toBe(FRENCH_HINTS.taa);
+  });
+  it("the expansion is idempotent", () => {
+    const once = expandAnswers(["هٰذِهِ مَدْرَسَةٌ", "shuʾūn", "ash-shamsu ṭāliʿa", "Ūmā"], "fr");
+    expect(expandAnswers(once, "fr")).toEqual(once);
+  });
+});
+
+describe.each(Object.entries(COURSES))("the typed answers of %s", (id, locale) => {
+  const COURSE = `content/lingua/${id}`;
   if (!exists(`${COURSE}/course.json`)) return;
   const course = json<{ levels: { short: string; lessons: string[] }[] }>(`${COURSE}/course.json`);
   const levelOf = new Map(course.levels.flatMap((l) => l.lessons.map((s) => [s, l.short] as const)));
@@ -60,7 +76,7 @@ describe("the Arabic course's typed answers", () => {
         if (!transliterated) expect(ex.answers!.filter((a) => LATIN.test(a)), `${ex.id}: no transliteration after A2`).toEqual([]);
         for (const a of ex.answers!.filter((x) => ARABIC.test(x))) expect(checkText(a.replace(/[ً-ْٰ]/g, ""), ex.answers!), `${ex.id}: ${a} without its marks`).toBe("right");
       }
-      expect(expandFile(parsed), "run node scripts/ar-answers.mjs").toEqual(parsed);
+      expect(expandFile(parsed, locale), "run node scripts/ar-answers.mjs").toEqual(parsed);
     });
   }
 });

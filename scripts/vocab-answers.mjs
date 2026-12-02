@@ -9,7 +9,7 @@
  *   kanji and kana for each kanji word, and its romaji where the lesson gives it.
  * - Russian (scripts/ru-answers.mjs): without stress marks, ё as е; at A1, the course's transliteration.
  * - Arabic (scripts/ar-answers.mjs): with or without the harakat; the transliteration where the lesson
- *   gives it, as an ASCII keyboard types it.
+ *   gives it, as an ASCII keyboard types it (and, taught in French, as French spells it: choukran).
  * - Hindi (scripts/hi-answers.mjs): the spellings standard Hindi accepts; the romanisation where the
  *   lesson gives it.
  *
@@ -87,8 +87,8 @@ export function bracketed(word, reading) {
   return null;
 }
 
-/** Every way to type one word of a course whose language is `learn`, at `level` (a1 … c2). */
-export function acceptedForms(word, learn, level) {
+/** Every way to type one word of a course whose language is `learn`, at `level` (a1 … c2); `locale` is the language it is taught in. */
+export function acceptedForms(word, learn, level, locale = "en") {
   const lang = primary(learn);
   const forms = looseForms(word.word);
   let out;
@@ -97,7 +97,7 @@ export function acceptedForms(word, learn, level) {
     const b = bracketed(word.word, word.reading);
     out = [...forms.flatMap(jaVariants), ...(b ? jaVariants(b) : word.reading ? jaVariants(word.reading) : []), ...(word.roman ? looseForms(word.roman).flatMap(jaVariants) : [])];
   } else if (lang === "ru") out = forms.flatMap((f) => ruVariants(f, { a1: level === "a1" }));
-  else if (lang === "ar") out = [...forms.flatMap(arVariants), ...(word.roman ? looseForms(word.roman).flatMap(arVariants) : [])];
+  else if (lang === "ar") out = [...forms, ...(word.roman ? looseForms(word.roman) : [])].flatMap((f) => arVariants(f, locale));
   else if (lang === "hi") out = [...forms.flatMap(hiVariants), ...(word.roman ? looseForms(word.roman).flatMap(hiVariants) : [])];
   else out = forms;
   return unique([word.word, ...out]);
