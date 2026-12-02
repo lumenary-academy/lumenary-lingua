@@ -1,0 +1,411 @@
+{
+  "lesson": "iskusstvo-rechi",
+  "exercises": [
+    {
+      "id": "ar-iskusstvo-rechi-vnimanie",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Закончите выступление, одна фраза: **Спасибо за внимание.** Используйте *attention*.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Чьё внимание?",
+        "Перед *attention* нужно слово «ваше»."
+      ],
+      "solution": "***Thank you for your attention.*** Без *your* фраза звучит оборванной.",
+      "answers": [
+        "Thank you for your attention",
+        "Thanks for your attention",
+        "Thank you very much for your attention"
+      ],
+      "feedback": [
+        {
+          "match": "Thank you for attention",
+          "message": "Почти: скажите, чьё внимание: *for **your** attention*."
+        },
+        {
+          "match": "Thank you for the attention",
+          "message": "Почти: естественнее *your attention*."
+        },
+        {
+          "match": "Thanks for attention",
+          "message": "Почти: не хватает *your*."
+        }
+      ]
+    },
+    {
+      "id": "ar-iskusstvo-rechi-nachalo",
+      "type": "choice",
+      "prompt": "Какое начало лучше подойдёт к речи перед соседями?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Начните с дела и с приветствия.",
+        "Титулы и отчёты здесь лишние."
+      ],
+      "solution": "***Good evening, everyone. Ten years ago I stood outside this door.*** Приветствие и сразу живая картина.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Deeply respected colleagues! Allow me to begin my report.*",
+          "correct": false,
+          "feedback": "Пока нет: это русское начало английскими словами."
+        },
+        {
+          "id": "b",
+          "label": "*Good evening, everyone. Ten years ago I stood outside this door.*",
+          "correct": true,
+          "feedback": "Верно: коротко, и слушатель уже видит сцену."
+        },
+        {
+          "id": "c",
+          "label": "*Sorry for my bad English.*",
+          "correct": false,
+          "feedback": "Почти: хочется извиниться, но первое слово лучше отдать главному."
+        },
+        {
+          "id": "d",
+          "label": "*I want to tell you about what I will tell you about.*",
+          "correct": false,
+          "feedback": "Пока нет: время идёт, а мысли ещё нет."
+        }
+      ]
+    },
+    {
+      "id": "ar-iskusstvo-rechi-anafora",
+      "type": "choice",
+      "prompt": "Какой приём здесь: *We cooked for them. We prayed for them. We waited for them.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Посмотрите на первые слова фраз.",
+        "Они одинаковые."
+      ],
+      "solution": "**Анафора.** Несколько фраз подряд начинаются одинаково.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Анафора: одинаковое начало",
+          "correct": true,
+          "feedback": "Верно: три раза *We…*"
+        },
+        {
+          "id": "b",
+          "label": "Хиазм: перестановка слов",
+          "correct": false,
+          "feedback": "Пока нет: слова местами не меняются."
+        },
+        {
+          "id": "c",
+          "label": "Антитеза: противоположные мысли",
+          "correct": false,
+          "feedback": "Пока нет: мысли здесь идут в одну сторону."
+        }
+      ]
+    },
+    {
+      "id": "ar-iskusstvo-rechi-itog",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Двумя словами: **подводя итог** (*to …*).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Глагол — «суммировать».",
+        "*to sum …*"
+      ],
+      "solution": "***to sum up.*** Можно и *in conclusion*, оно официальнее.",
+      "answers": [
+        "to sum up",
+        "sum up",
+        "summing up"
+      ],
+      "feedback": [
+        {
+          "match": "to sum",
+          "message": "Почти: не хватает частицы *up*."
+        },
+        {
+          "match": "in the end",
+          "message": "Почти: *in the end* — «в итоге» событий, а не речи."
+        },
+        {
+          "match": "to sum it",
+          "message": "Почти: нужна частица *up*."
+        }
+      ]
+    },
+    {
+      "id": "ar-iskusstvo-rechi-ethos",
+      "type": "choice",
+      "prompt": "Врач говорит: *I've worked in this hospital for thirty years.* На что она опирается?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Почему слушатель должен поверить именно ей?",
+        "Это не цифра и не слёзы."
+      ],
+      "solution": "**На доверие, *ethos*.** Она говорит, почему ей можно верить.",
+      "options": [
+        {
+          "id": "a",
+          "label": "На чувство, *pathos*",
+          "correct": false,
+          "feedback": "Пока нет: чувств она пока не касается."
+        },
+        {
+          "id": "b",
+          "label": "На довод, *logos*",
+          "correct": false,
+          "feedback": "Почти: число есть, но оно говорит о ней самой."
+        },
+        {
+          "id": "c",
+          "label": "На доверие, *ethos*",
+          "correct": true,
+          "feedback": "Верно: тридцать лет опыта."
+        },
+        {
+          "id": "d",
+          "label": "На шутку",
+          "correct": false,
+          "feedback": "Пока нет: шутки здесь нет."
+        }
+      ]
+    },
+    {
+      "id": "ar-iskusstvo-rechi-tri",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Дополните правило трёх одним словом: *We came, we sang, we ___.* (Мы остались.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Прошедшее время.",
+        "*stay* → …"
+      ],
+      "solution": "***stayed.*** Три глагола в *past simple*, и последний самый важный.",
+      "answers": [
+        "stayed"
+      ],
+      "feedback": [
+        {
+          "match": "stay",
+          "message": "Почти: нужно прошедшее: *stayed*."
+        },
+        {
+          "match": "remained",
+          "message": "Почти: смысл тот, но возьмите глагол *stay*."
+        },
+        {
+          "match": "were stayed",
+          "message": "Пока нет: *were* здесь лишнее."
+        }
+      ]
+    },
+    {
+      "id": "ar-iskusstvo-rechi-khiazm",
+      "type": "choice",
+      "prompt": "В какой фразе есть перестановка (хиазм)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ищите слова, которые поменялись местами.",
+        "Первая половина AB, вторая BA."
+      ],
+      "solution": "***Don't make time for what matters; let what matters make your time.*** Слова обмениваются местами.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*We laughed, we cried, we learned.*",
+          "correct": false,
+          "feedback": "Почти: это правило трёх."
+        },
+        {
+          "id": "b",
+          "label": "*It was cold, but we were warm.*",
+          "correct": false,
+          "feedback": "Почти: это контраст, слова местами не меняются."
+        },
+        {
+          "id": "c",
+          "label": "*Every day we sing. Every day we listen.*",
+          "correct": false,
+          "feedback": "Пока нет: это повтор в начале."
+        },
+        {
+          "id": "d",
+          "label": "*Don't make time for what matters; let what matters make your time.*",
+          "correct": true,
+          "feedback": "Отлично: *time* и *what matters* поменялись местами."
+        }
+      ]
+    },
+    {
+      "id": "ar-iskusstvo-rechi-ne-znayu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вам задали вопрос, ответа вы не знаете. Начните с *I don't know, but*, глагол *find*: **…но я выясню.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Обещание прямо сейчас: *I'll*.",
+        "«Выяснить» — *find* и частица."
+      ],
+      "solution": "***I don't know, but I'll find out.*** Честно, вежливо и с обещанием.",
+      "answers": [
+        "I don't know, but I'll find out",
+        "I don't know but I'll find out",
+        "I don't know, but I will find out",
+        "I don't know but I will find out",
+        "I'll find out",
+        "I don't know, but I'll find that out"
+      ],
+      "feedback": [
+        {
+          "match": "I don't know, but I'll find",
+          "message": "Почти: без *out* это «найду». Нужна частица."
+        },
+        {
+          "match": "I don't know, but I find out",
+          "message": "Почти: обещание — с *will*: *I'll find out*."
+        },
+        {
+          "match": "I don't know, but I'll know",
+          "message": "Почти: «выяснить» — *find out*."
+        }
+      ]
+    },
+    {
+      "id": "ar-iskusstvo-rechi-pauza",
+      "type": "choice",
+      "prompt": "Где пауза сильнее всего: *And then nobody left*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Тишина готовит слушателя к неожиданному.",
+        "Пауза стоит перед главным словом."
+      ],
+      "solution": "**Перед *nobody*.** Слушатель ждёт, и неожиданное слово звучит ярче.",
+      "options": [
+        {
+          "id": "a",
+          "label": "После *left*",
+          "correct": false,
+          "feedback": "Почти: пауза в конце нужна, но неожиданность уже прошла."
+        },
+        {
+          "id": "b",
+          "label": "Перед *nobody*",
+          "correct": true,
+          "feedback": "Верно: сначала тишина, потом главное."
+        },
+        {
+          "id": "c",
+          "label": "Между *And* и *then*",
+          "correct": false,
+          "feedback": "Пока нет: слушатель ещё ничего не ждёт."
+        },
+        {
+          "id": "d",
+          "label": "Паузы не нужны",
+          "correct": false,
+          "feedback": "Пока нет: без паузы неожиданность теряется."
+        }
+      ]
+    },
+    {
+      "id": "ar-iskusstvo-rechi-doklad",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Одним словом из четырёх букв: устный доклад на конференции, *to give a …*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Это не *report*.",
+        "Слово похоже на глагол «разговаривать»."
+      ],
+      "solution": "***talk.*** *To give a talk* — выступить с докладом. *Report* — письменный отчёт.",
+      "answers": [
+        "talk",
+        "a talk",
+        "to give a talk"
+      ],
+      "feedback": [
+        {
+          "match": "speech",
+          "message": "Почти: *speech* — речь вообще, и букв больше."
+        },
+        {
+          "match": "report",
+          "message": "Пока нет: *report* — письменный отчёт."
+        }
+      ]
+    },
+    {
+      "id": "ar-iskusstvo-rechi-konets",
+      "type": "choice",
+      "prompt": "Как лучше закончить речь о том, что хору нужны новые голоса?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Конец должен звать к делу.",
+        "Скажите когда и где."
+      ],
+      "solution": "***Next Thursday at seven, the door is open. Come and sing.*** Слушатель знает, что делать.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*That's all.*",
+          "correct": false,
+          "feedback": "Почти: коротко, но мысль потерялась."
+        },
+        {
+          "id": "b",
+          "label": "*In general, this was about singing.*",
+          "correct": false,
+          "feedback": "Пока нет: это пересказ, а не призыв."
+        },
+        {
+          "id": "c",
+          "label": "*Next Thursday at seven, the door is open. Come and sing.*",
+          "correct": true,
+          "feedback": "Отлично: время, место и приглашение."
+        },
+        {
+          "id": "d",
+          "label": "*I could say much more, but there's no time.*",
+          "correct": false,
+          "feedback": "Пока нет: последняя мысль — о вас, а не о хоре."
+        }
+      ]
+    },
+    {
+      "id": "ar-iskusstvo-rechi-kontrast",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Закончите контраст Веры одним словом: *I didn't understand a word. I understood ___.* («Всё».)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Противоположность «ни слова».",
+        "Одно слово, начинается на *e*."
+      ],
+      "solution": "***everything.*** *A word* и *everything* спорят друг с другом, а глагол тот же.",
+      "answers": [
+        "everything",
+        "everything there was"
+      ],
+      "feedback": [
+        {
+          "match": "all",
+          "message": "Почти: после глагола «всё» обычно *everything*."
+        },
+        {
+          "match": "every",
+          "message": "Почти: *every* не стоит одно. Добавьте *-thing*."
+        }
+      ]
+    }
+  ]
+}
