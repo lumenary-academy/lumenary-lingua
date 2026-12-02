@@ -1,0 +1,466 @@
+{
+  "lesson": "gaya-dan-register",
+  "exercises": [
+    {
+      "id": "bi-gaya-dan-register-pembuka",
+      "type": "choice",
+      "prompt": "Anda menulis email pertama kepada Profesor Amina Yusuf, yang belum Anda kenal. Pembuka mana yang paling cocok?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Siapa pembacanya, dan sudah seberapa dekat?",
+        "Cari yang resmi, tetapi tidak berlebihan."
+      ],
+      "solution": "***Dear Professor Yusuf, I am writing to ask about…*** Gelar dengan nama belakang, lalu maksudnya langsung disebut.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Hiya Amina! Quick question:*",
+          "correct": false,
+          "feedback": "Belum tepat: itu untuk teman, padahal Anda belum mengenalnya."
+        },
+        {
+          "id": "b",
+          "label": "*Dear Professor Yusuf, I am writing to ask about your summer course.*",
+          "correct": true,
+          "feedback": "Tepat! Resmi, jelas, dan tidak kaku."
+        },
+        {
+          "id": "c",
+          "label": "*Amina, tell me about your summer course.*",
+          "correct": false,
+          "feedback": "Belum tepat: nama depan ditambah perintah terdengar kasar di sini."
+        },
+        {
+          "id": "d",
+          "label": "*Most honoured and highly esteemed Professor, I humbly beseech you…*",
+          "correct": false,
+          "feedback": "Hampir: memang resmi, tetapi berlebihan sampai terdengar seperti lelucon."
+        }
+      ]
+    },
+    {
+      "id": "bi-gaya-dan-register-paling-santai",
+      "type": "choice",
+      "prompt": "Mana yang **paling santai** di antara empat pesan ini?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Perhatikan subjek yang hilang.",
+        "Perhatikan kependekan dan kata kerjanya."
+      ],
+      "solution": "***Running late, see you at ten!*** Subjek dan *am* dibuang, kalimatnya pendek, dan ada seruan akrab.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I shall arrive at approximately ten o'clock.*",
+          "correct": false,
+          "feedback": "Belum tepat: *shall* dan *approximately* termasuk register resmi."
+        },
+        {
+          "id": "b",
+          "label": "*I'm afraid I'll be late. I should be there at ten.*",
+          "correct": false,
+          "feedback": "Hampir: ini netral dan sopan; ada yang lebih santai."
+        },
+        {
+          "id": "c",
+          "label": "*Please note that the delegate will arrive at ten.*",
+          "correct": false,
+          "feedback": "Belum tepat: ini gaya pengumuman resmi."
+        },
+        {
+          "id": "d",
+          "label": "*Running late, see you at ten!*",
+          "correct": true,
+          "feedback": "Betul! Tanpa subjek, pendek, dan akrab."
+        }
+      ]
+    },
+    {
+      "id": "bi-gaya-dan-register-kata-harian",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Kepada sahabat, *Where did you purchase those shoes?* terlalu kaku. Ganti *purchase* dengan verba sehari-hari: *Where did you ___ those shoes?* (satu kata)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Artinya tetap “membeli”.",
+        "Tiga huruf."
+      ],
+      "solution": "***buy*** (atau *get*): *Where did you buy those shoes?* Pasangan resminya adalah *purchase*.",
+      "answers": [
+        "buy",
+        "get"
+      ],
+      "feedback": [
+        {
+          "match": "bought",
+          "message": "Hampir: sesudah *did* pakailah bentuk dasar."
+        },
+        {
+          "match": "got",
+          "message": "Hampir: sesudah *did* pakailah bentuk dasar."
+        },
+        {
+          "match": "obtain",
+          "message": "Belum tepat: kata itu pun resmi."
+        },
+        {
+          "match": "acquire",
+          "message": "Belum tepat: kata itu pun resmi."
+        }
+      ]
+    },
+    {
+      "id": "bi-gaya-dan-register-keputusan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Ubah ke gaya nominal: *They decided on Monday.* → *The ___ was made on Monday.* (satu kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Nomina dari *decide*.",
+        "Berakhir dengan *-sion*."
+      ],
+      "solution": "***decision***: *The decision was made on Monday.* *Decide* menjadi *decision*, seperti “memutuskan” menjadi “keputusan”.",
+      "answers": [
+        "decision"
+      ],
+      "feedback": [
+        {
+          "match": "decide",
+          "message": "Hampir: sesudah *the* di sini diperlukan nomina."
+        },
+        {
+          "match": "deciding",
+          "message": "Hampir: sesudah *the* di sini diperlukan nomina."
+        },
+        {
+          "match": "decided",
+          "message": "Hampir: sesudah *the* di sini diperlukan nomina."
+        },
+        {
+          "match": "desicion",
+          "message": "Hampir: ejaannya *decision*."
+        },
+        {
+          "match": "decition",
+          "message": "Hampir: ejaannya *decision*."
+        },
+        {
+          "match": "descision",
+          "message": "Hampir: ejaannya *decision*."
+        }
+      ]
+    },
+    {
+      "id": "bi-gaya-dan-register-verbal",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Ubah ke gaya verbal: *The committee carried out a review of the budget.* → *The committee ___ the budget.* (satu kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Tindakannya tersembunyi dalam sebuah nomina.",
+        "*review* bisa menjadi verba; perhatikan kalanya."
+      ],
+      "solution": "***reviewed***: *The committee reviewed the budget.* Tindakannya pindah dari nomina ke verba, dan kalimatnya menjadi lebih ringan.",
+      "answers": [
+        "reviewed"
+      ],
+      "feedback": [
+        {
+          "match": "review",
+          "message": "Hampir: *carried out* adalah bentuk lampau."
+        },
+        {
+          "match": "reviews",
+          "message": "Hampir: *carried out* adalah bentuk lampau."
+        },
+        {
+          "match": "did a review of",
+          "message": "Hampir: itu masih gaya nominal; satu verba sudah cukup."
+        },
+        {
+          "match": "made a review of",
+          "message": "Hampir: itu masih gaya nominal; satu verba sudah cukup."
+        },
+        {
+          "match": "made review",
+          "message": "Hampir: itu masih gaya nominal; satu verba sudah cukup."
+        }
+      ]
+    },
+    {
+      "id": "bi-gaya-dan-register-inquire",
+      "type": "choice",
+      "prompt": "Anda menanyakan jadwal kursus lewat surat resmi. Kalimat mana yang tata bahasanya benar?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Boleh tidak *inquire* langsung diikuti orangnya?",
+        "Preposisinya *about*."
+      ],
+      "solution": "***I am writing to inquire about the timetable.*** *Inquire* diikuti *about*, sedangkan *ask* boleh langsung diikuti orang.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I am writing to inquire about the timetable.*",
+          "correct": true,
+          "feedback": "Tepat! *inquire about* + hal yang ditanyakan."
+        },
+        {
+          "id": "b",
+          "label": "*I am writing to inquire you the timetable.*",
+          "correct": false,
+          "feedback": "Belum tepat: *inquire* tidak langsung diikuti orang."
+        },
+        {
+          "id": "c",
+          "label": "*I am writing to inquire you about the timetable.*",
+          "correct": false,
+          "feedback": "Hampir: *about* sudah ada, tetapi *you* harus hilang."
+        }
+      ]
+    },
+    {
+      "id": "bi-gaya-dan-register-karena",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Buat menjadi jelas: *Due to the fact that the road was flooded, we turned back.* → *___ the road was flooded, we turned back.* (satu kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Lima kata bisa diganti satu kata.",
+        "“Karena”."
+      ],
+      "solution": "***Because*** (atau *Since*, *As*). *Due to the fact that* hampir selalu bisa dipendekkan.",
+      "answers": [
+        "because",
+        "since",
+        "as"
+      ],
+      "feedback": [
+        {
+          "match": "owing",
+          "message": "Hampir: sesudah *owing to* atau *due to* datang nomina, bukan klausa."
+        },
+        {
+          "match": "due",
+          "message": "Hampir: sesudah *owing to* atau *due to* datang nomina, bukan klausa."
+        },
+        {
+          "match": "owing to",
+          "message": "Hampir: sesudah *owing to* atau *due to* datang nomina, bukan klausa."
+        },
+        {
+          "match": "due to",
+          "message": "Hampir: sesudah *owing to* atau *due to* datang nomina, bukan klausa."
+        },
+        {
+          "match": "so",
+          "message": "Belum tepat: *so* memperkenalkan akibat, bukan sebab."
+        }
+      ]
+    },
+    {
+      "id": "bi-gaya-dan-register-terlalu-sopan",
+      "type": "choice",
+      "prompt": "Bayu dan Ucok sudah lama berteman serumah. Bayu menulis: *Would you be so good as to return my charger at your earliest convenience?* Bagaimana kemungkinan besar kesannya?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Bandingkan register dengan hubungan mereka.",
+        "Apa yang Anda rasakan kalau sahabat tiba-tiba sangat resmi?"
+      ],
+      "solution": "**Menyindir atau sedang kesal.** Register yang jauh lebih resmi daripada hubungannya menciptakan jarak.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Hangat dan akrab.",
+          "correct": false,
+          "feedback": "Belum tepat: kalimat akrab biasanya pendek."
+        },
+        {
+          "id": "b",
+          "label": "Netral, seperti biasa.",
+          "correct": false,
+          "feedback": "Hampir: kata-katanya sopan, tetapi di antara sahabat tidak biasa."
+        },
+        {
+          "id": "c",
+          "label": "Menyindir, atau sedikit kesal.",
+          "correct": true,
+          "feedback": "Bagus! Jarak yang mendadak terasa sebagai sindiran."
+        },
+        {
+          "id": "d",
+          "label": "Tidak bisa dipahami.",
+          "correct": false,
+          "feedback": "Belum tepat: maksudnya jelas; yang aneh adalah registernya."
+        }
+      ]
+    },
+    {
+      "id": "bi-gaya-dan-register-pelunak",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Perhalus permintaan yang merepotkan: *I was ___ if you could look after our cat this weekend.* (satu kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Bentuk *-ing* yang sering dipakai untuk memperhalus permintaan.",
+        "Dari *wonder*."
+      ],
+      "solution": "***wondering***: *I was wondering if you could…* Bentuk lampau dan *-ing* bersama-sama menciptakan jarak yang halus.",
+      "answers": [
+        "wondering"
+      ],
+      "feedback": [
+        {
+          "match": "wandering",
+          "message": "Hampir: *wandering* berarti “mengembara”. Yang dimaksud *wondering*."
+        },
+        {
+          "match": "wonder",
+          "message": "Hampir: sesudah *was* di sini diperlukan bentuk *-ing*."
+        },
+        {
+          "match": "wondered",
+          "message": "Hampir: sesudah *was* di sini diperlukan bentuk *-ing*."
+        },
+        {
+          "match": "asking",
+          "message": "Hampir: dengan *if you could*, ungkapan yang lazim adalah *I was wondering*."
+        },
+        {
+          "match": "hoping",
+          "message": "Hampir: dengan *if you could*, ungkapan yang lazim adalah *I was wondering*."
+        }
+      ]
+    },
+    {
+      "id": "bi-gaya-dan-register-postpone",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Ganti *put off* dengan satu verba resmi: *The ceremony has been put off until June.* → *The ceremony has been ___ until June.* (mulai dengan huruf *p*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Verba ini dari bahasa Latin, dengan awalan yang berarti “sesudah”.",
+        "*post-* + …"
+      ],
+      "solution": "***postponed***: *The ceremony has been postponed until June.* *Put off* lebih santai; *postpone* lebih resmi.",
+      "answers": [
+        "postponed"
+      ],
+      "feedback": [
+        {
+          "match": "postpone",
+          "message": "Hampir: sesudah *has been* diperlukan bentuk ketiga."
+        },
+        {
+          "match": "postponing",
+          "message": "Hampir: sesudah *has been* diperlukan bentuk ketiga."
+        },
+        {
+          "match": "posponed",
+          "message": "Hampir: ejaannya *postponed*."
+        },
+        {
+          "match": "postphoned",
+          "message": "Hampir: ejaannya *postponed*."
+        },
+        {
+          "match": "postpond",
+          "message": "Hampir: ejaannya *postponed*."
+        },
+        {
+          "match": "post-poned",
+          "message": "Hampir: ejaannya *postponed*."
+        },
+        {
+          "match": "prolonged",
+          "message": "Belum tepat: *prolonged* berarti “diperpanjang”."
+        }
+      ]
+    },
+    {
+      "id": "bi-gaya-dan-register-sumbang",
+      "type": "choice",
+      "prompt": "Dalam surat resmi ini, kalimat mana yang **sumbang** registernya? *Dear Ms Lee, (1) Thank you for your letter of 3 May. (2) We have looked carefully at your request. (3) Anyway, no worries, we'll sort it. (4) We will write to you again by the end of the month.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Baca keras-keras: mana yang terdengar seperti pesan kepada teman?",
+        "Perhatikan kata pembuka dan kependekannya."
+      ],
+      "solution": "**Kalimat 3.** *Anyway*, *no worries*, dan *sort it* termasuk santai. Versi yang cocok: *We will resolve the matter as soon as possible.* Kalimat 2 memakai kata sehari-hari, tetapi tetap cocok dalam surat resmi yang jelas.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kalimat 1",
+          "correct": false,
+          "feedback": "Belum tepat: ini pembuka surat yang netral sampai resmi."
+        },
+        {
+          "id": "b",
+          "label": "Kalimat 2",
+          "correct": false,
+          "feedback": "Hampir: kata-katanya sederhana, tetapi tetap pantas. Jelas tidak sama dengan santai."
+        },
+        {
+          "id": "c",
+          "label": "Kalimat 3",
+          "correct": true,
+          "feedback": "Benar sekali! Tiga ungkapan santai dalam satu kalimat."
+        },
+        {
+          "id": "d",
+          "label": "Kalimat 4",
+          "correct": false,
+          "feedback": "Belum tepat: kalimat ini netral dan cocok."
+        }
+      ]
+    },
+    {
+      "id": "bi-gaya-dan-register-need-help",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Petugas bertanya: *Do you require assistance?* Ucapkan maksud yang sama kepada teman dengan kata sehari-hari: *Do you ___ ___?* (dua kata)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Ganti kedua kata resminya.",
+        "*require* → …, *assistance* → …"
+      ],
+      "solution": "***need help***: *Do you need help?* *Require* dan *assistance* adalah pasangan resmi dari *need* dan *help*.",
+      "answers": [
+        "need help"
+      ],
+      "feedback": [
+        {
+          "match": "need assistance",
+          "message": "Hampir: satu kata masih resmi."
+        },
+        {
+          "match": "require help",
+          "message": "Hampir: satu kata masih resmi."
+        },
+        {
+          "match": "want help",
+          "message": "Hampir: *require* berarti “memerlukan”, jadi *need*."
+        },
+        {
+          "match": "need a help",
+          "message": "Hampir: *help* di sini tidak memakai *a* atau *-s*."
+        },
+        {
+          "match": "need helps",
+          "message": "Hampir: *help* di sini tidak memakai *a* atau *-s*."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "lesson": "penekanan-dan-inversi",
+  "exercises": [
+    {
+      "id": "bi-penekanan-dan-inversi-membalas-kok",
+      "type": "choice",
+      "prompt": "Nenek berkata Anda belum mencuci piring. “Aku **sudah** mencucinya, **kok**!” Pilih yang paling cocok.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Kok” di sini membantah dengan halus.",
+        "Cari kalimat dengan *do* penegas bentuk lampau."
+      ],
+      "solution": "***I did wash them!*** *Did* yang ditekan membawa nada “kok”. Sesudahnya, bentuk dasar *wash*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I did washed them!*",
+          "correct": false,
+          "feedback": "Hampir: sesudah *did*, verba kembali ke bentuk dasar."
+        },
+        {
+          "id": "b",
+          "label": "*I washed them, how come!*",
+          "correct": false,
+          "feedback": "Belum tepat: “kok” di sini bukan pertanyaan “kok bisa”."
+        },
+        {
+          "id": "c",
+          "label": "*I did wash them!*",
+          "correct": true,
+          "feedback": "Tepat! *Did* membantah dengan halus."
+        },
+        {
+          "id": "d",
+          "label": "*I am washed them!*",
+          "correct": false,
+          "feedback": "Belum tepat: *am* tidak dipakai di sini."
+        }
+      ]
+    },
+    {
+      "id": "bi-penekanan-dan-inversi-what-cleft",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi: “**Yang** saya inginkan ketenangan.” *___ I want is peace and quiet.* (satu kata)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Yang” untuk benda atau hal, bukan orang.",
+        "Kata ini juga berarti “apa”."
+      ],
+      "solution": "***What***: *What I want is peace and quiet.* *What* di sini sama dengan “hal yang”.",
+      "answers": [
+        "What"
+      ],
+      "feedback": [
+        {
+          "match": "That",
+          "message": "Hampir: “yang” tanpa nomina di depannya menjadi *what*."
+        },
+        {
+          "match": "Which",
+          "message": "Hampir: “yang” tanpa nomina di depannya menjadi *what*."
+        },
+        {
+          "match": "All",
+          "message": "Hampir: *All I want* berarti “yang saya inginkan **hanya**”."
+        },
+        {
+          "match": "Who",
+          "message": "Belum tepat: *who* untuk orang."
+        }
+      ]
+    },
+    {
+      "id": "bi-penekanan-dan-inversi-justru-itu",
+      "type": "choice",
+      "prompt": "“**Justru itu** alasan saya datang.” Terjemahan mana yang tepat?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Justru” di sini berarti “persis itu, bukan yang lain”.",
+        "Cari kata yang berarti “persis”."
+      ],
+      "solution": "***That's exactly why I came.*** “Justru itu” menyorot alasannya, dan *exactly* melakukan hal yang sama.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*That's even why I came.*",
+          "correct": false,
+          "feedback": "Belum tepat: *even* berarti “bahkan”."
+        },
+        {
+          "id": "b",
+          "label": "*That's exactly why I came.*",
+          "correct": true,
+          "feedback": "Betul! *Exactly* menyorot alasannya."
+        },
+        {
+          "id": "c",
+          "label": "*On the contrary, I came.*",
+          "correct": false,
+          "feedback": "Hampir: *on the contrary* membantah sesuatu; di sini tidak ada bantahan."
+        },
+        {
+          "id": "d",
+          "label": "*Just that I came.*",
+          "correct": false,
+          "feedback": "Belum tepat: susunan ini tidak lengkap."
+        }
+      ]
+    },
+    {
+      "id": "bi-penekanan-dan-inversi-never-tasted",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Mulailah dengan *Never*: *I have never tasted such good soup.* → *Never ___ such good soup.* (tiga kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Sesudah *never* di depan, susunannya seperti pertanyaan.",
+        "Verba bantunya *have*; subjeknya *I*."
+      ],
+      "solution": "***have I tasted***: *Never have I tasted such good soup.*",
+      "answers": [
+        "have I tasted"
+      ],
+      "feedback": [
+        {
+          "match": "I have tasted",
+          "message": "Hampir: sesudah *Never* di depan, balik subjek dan verba bantunya."
+        },
+        {
+          "match": "I tasted",
+          "message": "Hampir: sesudah *Never* di depan, balik subjek dan verba bantunya."
+        },
+        {
+          "match": "did I taste",
+          "message": "Hampir: kalimat asalnya memakai *have tasted*, jadi verba bantunya *have*."
+        },
+        {
+          "match": "do I taste",
+          "message": "Hampir: kalimat asalnya memakai *have tasted*, jadi verba bantunya *have*."
+        },
+        {
+          "match": "have I taste",
+          "message": "Hampir: sesudah *have*, pakailah bentuk ketiga *tasted*."
+        }
+      ]
+    },
+    {
+      "id": "bi-penekanan-dan-inversi-rarely-complain",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“Jarang sekali ia (perempuan) mengeluh.” *Rarely ___ complain.* (dua kata; waktu sekarang)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Di sini belum ada verba bantu. Pinjamlah satu.",
+        "Untuk *she*: *does*."
+      ],
+      "solution": "***does she***: *Rarely does she complain.* *Does* dipinjam supaya bisa dibalik dengan subjek.",
+      "answers": [
+        "does she"
+      ],
+      "feedback": [
+        {
+          "match": "she does",
+          "message": "Hampir: verba bantu dahulu, dan untuk *she* bentuknya *does*."
+        },
+        {
+          "match": "do she",
+          "message": "Hampir: verba bantu dahulu, dan untuk *she* bentuknya *does*."
+        },
+        {
+          "match": "is she",
+          "message": "Belum tepat: sesudahnya ada *complain*, bentuk dasar, jadi pakailah *does*."
+        },
+        {
+          "match": "has she",
+          "message": "Belum tepat: sesudahnya ada *complain*, bentuk dasar, jadi pakailah *does*."
+        },
+        {
+          "match": "did she",
+          "message": "Hampir: *did* untuk waktu lampau."
+        }
+      ]
+    },
+    {
+      "id": "bi-penekanan-dan-inversi-not-only",
+      "type": "choice",
+      "prompt": "Lengkapi: *Not only ___ the report, but she also translated it.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Bagian pertama dengan *Not only* perlu inversi.",
+        "*did* + subjek + bentuk dasar."
+      ],
+      "solution": "***did she write***. *Not only* di depan menuntut susunan pertanyaan, dan sesudah *did* verbanya bentuk dasar.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*she wrote*",
+          "correct": false,
+          "feedback": "Hampir: sesudah *Not only* di depan, susunannya dibalik."
+        },
+        {
+          "id": "b",
+          "label": "*did she wrote*",
+          "correct": false,
+          "feedback": "Hampir: sesudah *did*, pakailah *write*."
+        },
+        {
+          "id": "c",
+          "label": "*wrote she*",
+          "correct": false,
+          "feedback": "Belum tepat: verba utama tidak dibalik begitu saja; pinjamlah *did*."
+        },
+        {
+          "id": "d",
+          "label": "*did she write*",
+          "correct": true,
+          "feedback": "Bagus! Susunannya seperti pertanyaan."
+        }
+      ]
+    },
+    {
+      "id": "bi-penekanan-dan-inversi-butetlah",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“**Butetlah** yang menemukan dompet itu kemarin.” *It ___ who found the wallet yesterday.* (dua kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Kejadiannya kemarin, jadi bentuk lampau.",
+        "*was* + nama orangnya."
+      ],
+      "solution": "***was Butet***: *It was Butet who found the wallet yesterday.*",
+      "answers": [
+        "was Butet"
+      ],
+      "feedback": [
+        {
+          "match": "is Butet",
+          "message": "Hampir: kejadiannya kemarin, jadi *was*."
+        },
+        {
+          "match": "Butet was",
+          "message": "Hampir: urutannya *It was* + nama."
+        },
+        {
+          "match": "Butet is",
+          "message": "Hampir: urutannya *It was* + nama."
+        },
+        {
+          "match": "were Butet",
+          "message": "Belum tepat: sesudah *It*, pakailah *was*."
+        },
+        {
+          "match": "did Butet",
+          "message": "Belum tepat: sesudah *It*, pakailah *was*."
+        }
+      ]
+    },
+    {
+      "id": "bi-penekanan-dan-inversi-no-sooner",
+      "type": "choice",
+      "prompt": "Lengkapi: *No sooner had the meeting ended ___ everyone went to lunch.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Sooner* adalah bentuk perbandingan.",
+        "Kata yang biasa mengikuti perbandingan."
+      ],
+      "solution": "***than***. *No sooner* mengandung perbandingan, jadi pasangannya *than*. Pasangan *hardly* ialah *when*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*when*",
+          "correct": false,
+          "feedback": "Hampir: *when* berpasangan dengan *hardly*."
+        },
+        {
+          "id": "b",
+          "label": "*than*",
+          "correct": true,
+          "feedback": "Tepat! *No sooner … than*."
+        },
+        {
+          "id": "c",
+          "label": "*that*",
+          "correct": false,
+          "feedback": "Belum tepat: *that* berpasangan dengan *so* atau *such*."
+        },
+        {
+          "id": "d",
+          "label": "*then*",
+          "correct": false,
+          "feedback": "Hampir: bunyinya mirip, tetapi *then* berarti “lalu”."
+        }
+      ]
+    },
+    {
+      "id": "bi-penekanan-dan-inversi-had-i-known",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tanpa *if*: “Seandainya saya tahu, saya pasti membantu.” *___ I known, I would have helped.* (satu kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*If I had known* tanpa *if*.",
+        "Verba bantunya pindah ke depan."
+      ],
+      "solution": "***Had***: *Had I known, I would have helped.* *If* hilang, *had* pindah ke depan.",
+      "answers": [
+        "Had"
+      ],
+      "feedback": [
+        {
+          "match": "If",
+          "message": "Hampir: *if* memerlukan *had* sesudah subjek, dan di sini diminta tanpa *if*."
+        },
+        {
+          "match": "Have",
+          "message": "Hampir: untuk pengandaian lampau, pakailah *had*."
+        },
+        {
+          "match": "Has",
+          "message": "Hampir: untuk pengandaian lampau, pakailah *had*."
+        },
+        {
+          "match": "Did",
+          "message": "Belum tepat: sesudahnya ada *known*, bentuk ketiga, jadi *had*."
+        },
+        {
+          "match": "Were",
+          "message": "Belum tepat: sesudahnya ada *known*, bentuk ketiga, jadi *had*."
+        },
+        {
+          "match": "Should",
+          "message": "Belum tepat: sesudahnya ada *known*, bentuk ketiga, jadi *had*."
+        }
+      ]
+    },
+    {
+      "id": "bi-penekanan-dan-inversi-only-after",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“Baru setelah ia pergi, saya **melihat** pesannya.” *Only after he left ___ see his message.* (dua kata)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Yang dibalik klausa utama, bukan *he left*.",
+        "Bentuk lampau: pinjamlah *did*."
+      ],
+      "solution": "***did I***: *Only after he left did I see his message.* Klausa *he left* tetap biasa.",
+      "answers": [
+        "did I"
+      ],
+      "feedback": [
+        {
+          "match": "I did",
+          "message": "Hampir: verba bantu mendahului subjek."
+        },
+        {
+          "match": "I do",
+          "message": "Hampir: verba bantu mendahului subjek."
+        },
+        {
+          "match": "do I",
+          "message": "Hampir: kejadiannya lampau dan sesudahnya ada *see*, jadi *did*."
+        },
+        {
+          "match": "have I",
+          "message": "Hampir: kejadiannya lampau dan sesudahnya ada *see*, jadi *did*."
+        },
+        {
+          "match": "had I",
+          "message": "Hampir: kejadiannya lampau dan sesudahnya ada *see*, jadi *did*."
+        },
+        {
+          "match": "I can",
+          "message": "Hampir: kalimatnya berkata “melihat”, bukan “dapat melihat”."
+        },
+        {
+          "match": "I could",
+          "message": "Hampir: kalimatnya berkata “melihat”, bukan “dapat melihat”."
+        },
+        {
+          "match": "could I",
+          "message": "Hampir: kalimatnya berkata “melihat”, bukan “dapat melihat”."
+        }
+      ]
+    },
+    {
+      "id": "bi-penekanan-dan-inversi-should-you",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Buat lebih resmi, tanpa *if*: *If you have any questions, please contact us.* → *___ you have any questions, please contact us.* (satu kata)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Ada tiga kata pengganti *if*: *had*, *were*, dan satu lagi.",
+        "Dipakai untuk kemungkinan pada masa depan, sering dalam surat."
+      ],
+      "solution": "***Should***: *Should you have any questions, please contact us.* Inilah “Apabila ada pertanyaan…” yang sopan.",
+      "answers": [
+        "Should"
+      ],
+      "feedback": [
+        {
+          "match": "Had",
+          "message": "Hampir: itu untuk pengandaian yang tidak nyata. Untuk kemungkinan nyata: *should*."
+        },
+        {
+          "match": "Were",
+          "message": "Hampir: itu untuk pengandaian yang tidak nyata. Untuk kemungkinan nyata: *should*."
+        },
+        {
+          "match": "Would",
+          "message": "Belum tepat: kata ini tidak menggantikan *if* di sini."
+        },
+        {
+          "match": "Will",
+          "message": "Belum tepat: kata ini tidak menggantikan *if* di sini."
+        },
+        {
+          "match": "Do",
+          "message": "Belum tepat: kata ini tidak menggantikan *if* di sini."
+        },
+        {
+          "match": "When",
+          "message": "Hampir: artinya mendekati, tetapi yang diminta verba bantu di depan subjek."
+        },
+        {
+          "match": "In case",
+          "message": "Hampir: artinya mendekati, tetapi yang diminta verba bantu di depan subjek."
+        }
+      ]
+    },
+    {
+      "id": "bi-penekanan-dan-inversi-obrolan-santai",
+      "type": "choice",
+      "prompt": "Di sebuah warung di Padang, Tom berkata: *You don't like spicy food, do you?* Anda **memang suka**. Jawaban mana yang paling wajar dalam obrolan santai?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Tata bahasanya harus benar, dan nadanya harus santai.",
+        "Cukup satu *do* yang ditekan."
+      ],
+      "solution": "***Oh, I do!*** *Do* yang ditekan membantah dengan ramah. Inversi terlalu khidmat untuk obrolan di warung.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Oh, I do!*",
+          "correct": true,
+          "feedback": "Bagus! Pendek, hangat, dan wajar."
+        },
+        {
+          "id": "b",
+          "label": "*Under no circumstances do I dislike it.*",
+          "correct": false,
+          "feedback": "Hampir: susunannya benar, tetapi terlalu khidmat untuk obrolan santai."
+        },
+        {
+          "id": "c",
+          "label": "*I do am like it!*",
+          "correct": false,
+          "feedback": "Belum tepat: *do* tidak bertemu *am*."
+        },
+        {
+          "id": "d",
+          "label": "*Indeed like I it!*",
+          "correct": false,
+          "feedback": "Belum tepat: verba utama tidak dibalik begini."
+        }
+      ]
+    },
+    {
+      "id": "bi-penekanan-dan-inversi-pilih-benar",
+      "type": "choice",
+      "prompt": "Kalimat mana yang **benar**? Pilih semua yang benar.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Apakah pembukanya bagian dari subjek, atau keterangan?",
+        "Sesudah keterangan dengan *only*, perlu inversi."
+      ],
+      "solution": "***Only Nyoman had the key*** dan ***Only then did we notice the map*** benar. Pada yang pertama, *only Nyoman* adalah subjek, jadi tidak dibalik.",
+      "multiple": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "*Only Nyoman had the key.*",
+          "correct": true,
+          "feedback": "Betul! *Only Nyoman* adalah subjek."
+        },
+        {
+          "id": "b",
+          "label": "*Only then we noticed the map.*",
+          "correct": false,
+          "feedback": "Hampir: sesudah *only then*, balik: *did we notice*."
+        },
+        {
+          "id": "c",
+          "label": "*Only then did we notice the map.*",
+          "correct": true,
+          "feedback": "Betul! Keterangan dengan *only* menuntut inversi."
+        },
+        {
+          "id": "d",
+          "label": "*It was the map that we noticed it.*",
+          "correct": false,
+          "feedback": "Hampir: *it* di akhir harus hilang."
+        }
+      ]
+    }
+  ]
+}
