@@ -1,0 +1,417 @@
+{
+  "lesson": "artikli-a-an-the",
+  "exercises": [
+    {
+      "id": "ar-artikli-a-an-the-pervyy-raz",
+      "type": "choice",
+      "prompt": "Вы начинаете рассказ, и слушатель ничего о нём не знает: *Yesterday I saw ___ strange bird in the park.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Слушатель уже знает, какая это птица?",
+        "Птица одна, её можно посчитать, и она для слушателя новая."
+      ],
+      "solution": "***a***: *I saw a strange bird.* Птица появляется впервые, она одна из многих. Во втором предложении она станет *the bird*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*the*",
+          "correct": false,
+          "feedback": "Пока нет: *the* значит «вы знаете, какая именно», а о птице ещё не говорили."
+        },
+        {
+          "id": "b",
+          "label": "*a*",
+          "correct": true,
+          "feedback": "Верно: предмет новый, один, исчисляемый."
+        },
+        {
+          "id": "c",
+          "label": "ничего",
+          "correct": false,
+          "feedback": "Пока нет: исчисляемое слово в единственном числе не бывает без слова-указателя."
+        },
+        {
+          "id": "d",
+          "label": "*an*",
+          "correct": false,
+          "feedback": "Почти: нужен тот же артикль, но перед *strange* звук согласный."
+        }
+      ]
+    },
+    {
+      "id": "ar-artikli-a-an-the-inzhener",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите: **Моя сестра — инженер.** (Начните с *My sister is*.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Профессия — «одна из многих».",
+        "*Engineer* начинается с гласного звука."
+      ],
+      "solution": "***My sister is an engineer.*** С профессией нужен артикль, а перед гласным звуком /e/ — *an*.",
+      "answers": [
+        "My sister is an engineer",
+        "My sister's an engineer"
+      ],
+      "feedback": [
+        {
+          "match": "My sister is engineer",
+          "message": "Почти: с профессией нужен артикль: *My sister is **an** engineer*."
+        },
+        {
+          "match": "My sister is a engineer",
+          "message": "Почти: перед гласным звуком *a* превращается в *an*."
+        },
+        {
+          "match": "My sister is the engineer",
+          "message": "Почти: *the engineer* — «тот самый инженер». О профессии говорят с *an*."
+        }
+      ]
+    },
+    {
+      "id": "ar-artikli-a-an-the-zvuk-a-an",
+      "type": "choice",
+      "prompt": "В каком ряду все артикли выбраны по звуку правильно?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Прочитайте слова вслух: важен звук, а не буква.",
+        "*University* начинается со звука «ю», а *h* в *hour* не читают."
+      ],
+      "solution": "***an hour, a university, an orange.*** *Hour* начинается с гласного звука, *university* — со звука /j/, *orange* — с гласного.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*a hour, an university, an orange*",
+          "correct": false,
+          "feedback": "Пока нет: смотрите на звук, а не на букву."
+        },
+        {
+          "id": "b",
+          "label": "*an hour, an university, a orange*",
+          "correct": false,
+          "feedback": "Почти: *an hour* верно, а два других проверьте вслух."
+        },
+        {
+          "id": "c",
+          "label": "*a hour, a university, an orange*",
+          "correct": false,
+          "feedback": "Почти: в *hour* буква *h* не читается, значит, слово начинается с гласного."
+        },
+        {
+          "id": "d",
+          "label": "*an hour, a university, an orange*",
+          "correct": true,
+          "feedback": "Отлично: вы слушали звук."
+        }
+      ]
+    },
+    {
+      "id": "ar-artikli-a-an-the-muzyka",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, используя глагол *like*: **Моя мама любит музыку.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Какую именно музыку? Музыку вообще.",
+        "Когда речь вообще о том, что не считают, артикля нет."
+      ],
+      "solution": "***My mum likes music.*** Речь о музыке вообще, поэтому артикля нет. В США скажут *my mom*.",
+      "answers": [
+        "My mum likes music",
+        "My mom likes music",
+        "My mother likes music",
+        "My mam likes music"
+      ],
+      "feedback": [
+        {
+          "match": "My mum likes the music",
+          "message": "Почти: *the music* — это музыка, которая звучит сейчас или о которой шла речь. Музыка вообще — без артикля."
+        },
+        {
+          "match": "My mom likes the music",
+          "message": "Почти: *the music* — это определённая музыка. Музыка вообще — без артикля."
+        },
+        {
+          "match": "My mother likes the music",
+          "message": "Почти: *the music* — это определённая музыка. Музыка вообще — без артикля."
+        },
+        {
+          "match": "My mum like music",
+          "message": "Почти: после *my mum* глагол с *-s*: *likes*."
+        }
+      ]
+    },
+    {
+      "id": "ar-artikli-a-an-the-zhenshchina-voshla",
+      "type": "choice",
+      "prompt": "Какой перевод лучше передаёт фразу «**Женщина вошла в комнату**», если о ней уже говорили?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Известное в русской фразе стоит в начале.",
+        "Слушатель уже знает, о какой женщине речь."
+      ],
+      "solution": "***The woman came into the room.*** Русский порядок слов говорит, что женщина уже известна, а по-английски это говорит *the*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The woman came into the room.*",
+          "correct": true,
+          "feedback": "Верно: известное по-английски получает *the*."
+        },
+        {
+          "id": "b",
+          "label": "*A woman came into the room.*",
+          "correct": false,
+          "feedback": "Пока нет: это «В комнату вошла женщина», она новая."
+        },
+        {
+          "id": "c",
+          "label": "*Woman came into the room.*",
+          "correct": false,
+          "feedback": "Пока нет: исчисляемое слово в единственном числе не оставляют без артикля."
+        },
+        {
+          "id": "d",
+          "label": "*Came into the room the woman.*",
+          "correct": false,
+          "feedback": "Пока нет: по-английски подлежащее стоит перед глаголом, новое и старое различают артиклями."
+        }
+      ]
+    },
+    {
+      "id": "ar-artikli-a-an-the-luchshiy",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте одно слово: *This is ___ best soup in the city.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Лучший суп в городе — один или их много?",
+        "С превосходной степенью нужен артикль «тот самый»."
+      ],
+      "solution": "***the***: *the best soup*. Превосходная степень выделяет один предмет, поэтому с ней *the*.",
+      "answers": [
+        "the"
+      ],
+      "feedback": [
+        {
+          "match": "a",
+          "message": "Почти: лучший — один, слушатель понимает, какой. Нужен *the*."
+        },
+        {
+          "match": "an",
+          "message": "Почти: *best* начинается с согласного, но главное — лучший один. Нужен *the*."
+        }
+      ]
+    },
+    {
+      "id": "ar-artikli-a-an-the-shkola",
+      "type": "choice",
+      "prompt": "Отец говорит: *Yesterday I went to ___ to talk to my daughter's teacher.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Отец пришёл учиться или пришёл в здание?",
+        "Без артикля *go to school* значит «учиться»."
+      ],
+      "solution": "***the school***. Отец не ученик, он пришёл в определённую школу как в место.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*school*",
+          "correct": false,
+          "feedback": "Пока нет: *go to school* без артикля — «ходить в школу, учиться»."
+        },
+        {
+          "id": "b",
+          "label": "*a school*",
+          "correct": false,
+          "feedback": "Почти: это была бы «какая-то школа», а школа дочери известна."
+        },
+        {
+          "id": "c",
+          "label": "*the school*",
+          "correct": true,
+          "feedback": "Верно: он пришёл в здание, и понятно, в какое."
+        }
+      ]
+    },
+    {
+      "id": "ar-artikli-a-an-the-ved-sovet",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите: **Можете дать мне совет?** Начните с *Can you give me* и используйте *some*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Слово *advice* по-английски не считают.",
+        "Перед неисчисляемым словом нет *an*, но может быть *some*."
+      ],
+      "solution": "***Can you give me some advice?*** *Advice* не считают, поэтому *an advice* не говорят. Один совет — *a piece of advice*.",
+      "answers": [
+        "Can you give me some advice",
+        "Can you give me some advice, please",
+        "Can you give me some advice please"
+      ],
+      "feedback": [
+        {
+          "match": "Can you give me an advice",
+          "message": "Почти: *advice* не считают, поэтому без *an*: *some advice*."
+        },
+        {
+          "match": "Can you give me some advices",
+          "message": "Почти: у *advice* нет множественного числа."
+        },
+        {
+          "match": "Can you give me advice",
+          "message": "Почти: так можно сказать, но задание просит *some*."
+        }
+      ]
+    },
+    {
+      "id": "ar-artikli-a-an-the-strany",
+      "type": "choice",
+      "prompt": "В какой фразе все названия написаны как принято?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "С *the* идут названия во множественном числе и с обычным словом внутри.",
+        "Реки получают *the*, а города и большинство стран — нет."
+      ],
+      "solution": "***I flew from Georgia to the United States.*** *Georgia* — без артикля, *the United States* — с *the*, потому что внутри слово *states*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I flew from the Georgia to the United States.*",
+          "correct": false,
+          "feedback": "Почти: страна Грузия — просто *Georgia*."
+        },
+        {
+          "id": "b",
+          "label": "*I flew from Georgia to the United States.*",
+          "correct": true,
+          "feedback": "Отлично: обычная страна без *the*, а *States* — с *the*."
+        },
+        {
+          "id": "c",
+          "label": "*I flew from Georgia to United States.*",
+          "correct": false,
+          "feedback": "Почти: внутри слово *states*, поэтому нужно *the*."
+        },
+        {
+          "id": "d",
+          "label": "*I flew from the Georgia to United States.*",
+          "correct": false,
+          "feedback": "Пока нет: артикль здесь нужен не той стране."
+        }
+      ]
+    },
+    {
+      "id": "ar-artikli-a-an-the-raz-v-nedelyu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Как сказать одним выражением: **три раза в неделю**? (Три слова.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Первое слово — *three*, второе — «раза».",
+        "Русское «в» здесь переводит артикль: за каждую неделю."
+      ],
+      "solution": "***three times a week.*** *A* значит «за каждую». С предлогом *in* так не говорят.",
+      "answers": [
+        "three times a week",
+        "3 times a week",
+        "three times per week",
+        "3 times per week"
+      ],
+      "feedback": [
+        {
+          "match": "three times in a week",
+          "message": "Почти: предлог не нужен: *three times **a** week*."
+        },
+        {
+          "match": "three times in week",
+          "message": "Почти: «в неделю» здесь — просто *a week*."
+        },
+        {
+          "match": "three times the week",
+          "message": "Почти: «за каждую неделю» — с *a*: *a week*."
+        }
+      ]
+    },
+    {
+      "id": "ar-artikli-a-an-the-vtoroe-upominanie",
+      "type": "choice",
+      "prompt": "*We stayed at a hotel and ate at a café. ___ was clean, but ___ was closed on Sunday.* Что вставить?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Гостиница и кафе уже названы.",
+        "Второй раз оба предмета известны."
+      ],
+      "solution": "***The hotel… the café.*** Оба слова уже ввели с *a*, теперь слушатель знает, о чём речь.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*A hotel… a café*",
+          "correct": false,
+          "feedback": "Пока нет: так получится, что речь о какой-то другой гостинице и другом кафе."
+        },
+        {
+          "id": "b",
+          "label": "*Hotel… café*",
+          "correct": false,
+          "feedback": "Пока нет: исчисляемые слова в единственном числе нельзя оставить без артикля."
+        },
+        {
+          "id": "c",
+          "label": "*The hotel… a café*",
+          "correct": false,
+          "feedback": "Почти: кафе тоже уже известно."
+        },
+        {
+          "id": "d",
+          "label": "*The hotel… the café*",
+          "correct": true,
+          "feedback": "Отлично: второе упоминание — с *the*."
+        }
+      ]
+    },
+    {
+      "id": "ar-artikli-a-an-the-zhizn",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите: **Жизнь коротка.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Речь о жизни вообще или о жизни одного человека?",
+        "Отвлечённое слово «вообще» — без артикля, а глагол *is* нужен."
+      ],
+      "solution": "***Life is short.*** Жизнь вообще — без артикля. *The life* было бы «та самая жизнь», например *the life of a sailor*.",
+      "answers": [
+        "Life is short",
+        "Life's short"
+      ],
+      "feedback": [
+        {
+          "match": "The life is short",
+          "message": "Почти: жизнь вообще — без артикля: *Life is short*."
+        },
+        {
+          "match": "Life short",
+          "message": "Почти: не хватает глагола: *Life **is** short*."
+        },
+        {
+          "match": "A life is short",
+          "message": "Почти: речь о жизни вообще, поэтому без артикля."
+        }
+      ]
+    }
+  ]
+}
