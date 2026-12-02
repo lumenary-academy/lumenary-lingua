@@ -1,0 +1,644 @@
+{
+  "lesson": "angka-jam-dan-tanggal",
+  "exercises": [
+    {
+      "id": "bi-angka-jam-dan-tanggal-setengah-lima",
+      "type": "choice",
+      "prompt": "Bus berangkat pukul **setengah lima**. Bagaimana dalam bahasa Inggris?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Tulis dulu dengan angka: pukul 04 lewat berapa?",
+        "*Half past* melihat ke jam yang **sudah lewat**."
+      ],
+      "solution": "***half past four.*** “Setengah lima” adalah 04.30: setengah jam **sesudah** pukul empat. *Four thirty* juga benar.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*half past five*",
+          "correct": false,
+          "feedback": "Belum tepat: itu 05.30, yaitu “setengah enam”."
+        },
+        {
+          "id": "b",
+          "label": "*half to five*",
+          "correct": false,
+          "feedback": "Hampir: waktunya memang 04.30, tetapi bahasa Inggris tidak memakai *half to*."
+        },
+        {
+          "id": "c",
+          "label": "*half past four*",
+          "correct": true,
+          "feedback": "Tepat! 04.30 adalah setengah jam lewat dari pukul empat."
+        },
+        {
+          "id": "d",
+          "label": "*a quarter to five*",
+          "correct": false,
+          "feedback": "Belum tepat: itu 04.45."
+        }
+      ]
+    },
+    {
+      "id": "bi-angka-jam-dan-tanggal-dua-juta",
+      "type": "choice",
+      "prompt": "Harga sebuah ponsel Rp2.500.000. Bagaimana menyebut angkanya dalam bahasa Inggris?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Juta” adalah *million*, “ribu” adalah *thousand*.",
+        "Sesudah angka, *million* dan *thousand* tidak mendapat *-s*."
+      ],
+      "solution": "***two million five hundred thousand.*** Juta = *million*, ribu = *thousand*, dan keduanya tanpa *-s*. *Two and a half million* juga benar.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*two million five hundred thousand*",
+          "correct": true,
+          "feedback": "Betul! Juta, ratus, ribu, semuanya tanpa *-s*."
+        },
+        {
+          "id": "b",
+          "label": "*two billion five hundred*",
+          "correct": false,
+          "feedback": "Belum tepat: *billion* adalah miliar."
+        },
+        {
+          "id": "c",
+          "label": "*two millions five hundreds thousands*",
+          "correct": false,
+          "feedback": "Hampir: sesudah angka, kata-kata ini tidak mendapat *-s*."
+        },
+        {
+          "id": "d",
+          "label": "*twenty-five hundred*",
+          "correct": false,
+          "feedback": "Belum tepat: itu 2.500, seribu kali lebih kecil."
+        }
+      ]
+    },
+    {
+      "id": "bi-angka-jam-dan-tanggal-sesudah-senin",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Hari apa yang datang sesudah *Monday*? (satu kata)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Dalam bahasa Indonesia: Selasa.",
+        "Diawali *Tu-*."
+      ],
+      "solution": "***Tuesday.*** Jangan tertukar dengan *Thursday* (Kamis), yang diawali *th*.",
+      "answers": [
+        "Tuesday",
+        "It's Tuesday",
+        "It is Tuesday"
+      ],
+      "feedback": [
+        {
+          "match": "Thursday",
+          "message": "Belum tepat: *Thursday* adalah hari Kamis."
+        },
+        {
+          "match": "Tusday",
+          "message": "Hampir: ejaannya *Tuesday*, dengan *ue*."
+        },
+        {
+          "match": "Teusday",
+          "message": "Hampir: ejaannya *Tuesday*, dengan *ue*."
+        },
+        {
+          "match": "Tuesdai",
+          "message": "Hampir: ejaannya *Tuesday*, dengan *ue*."
+        },
+        {
+          "match": "Thuesday",
+          "message": "Hampir: ejaannya *Tuesday*, dengan *ue*."
+        },
+        {
+          "match": "Selasa",
+          "message": "Hampir: itu bahasa Indonesia. Dalam bahasa Inggris: *Tuesday*."
+        }
+      ]
+    },
+    {
+      "id": "bi-angka-jam-dan-tanggal-empat-puluh",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tulis dengan huruf: **40**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Puluh” menjadi *-ty*.",
+        "Ejaannya sedikit berbeda dari *four*."
+      ],
+      "solution": "***forty.*** *Four* dan *fourteen* memakai *u*, tetapi *forty* tidak.",
+      "answers": [
+        "forty"
+      ],
+      "feedback": [
+        {
+          "match": "fourty",
+          "message": "Hampir: *forty* ditulis tanpa *u*."
+        },
+        {
+          "match": "fourteen",
+          "message": "Belum tepat: *-teen* adalah “belas”. 14 = *fourteen*, 40 = *forty*."
+        },
+        {
+          "match": "forteen",
+          "message": "Belum tepat: *-teen* adalah “belas”. 14 = *fourteen*, 40 = *forty*."
+        },
+        {
+          "match": "four ten",
+          "message": "Hampir: “puluh” menjadi *-ty*, dalam satu kata."
+        },
+        {
+          "match": "four tens",
+          "message": "Hampir: “puluh” menjadi *-ty*, dalam satu kata."
+        },
+        {
+          "match": "fourtee",
+          "message": "Hampir: “puluh” menjadi *-ty*, dalam satu kata."
+        }
+      ]
+    },
+    {
+      "id": "bi-angka-jam-dan-tanggal-hari-sabtu",
+      "type": "choice",
+      "prompt": "Lengkapi: *The party is ___ Saturday.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Saturday* adalah jam, hari, atau bulan?",
+        "Ingat corong: besar, satu hari, satu titik."
+      ],
+      "solution": "***on.*** Untuk hari dan tanggal dipakai *on*. Kata “hari” pada “hari Sabtu” tidak diterjemahkan.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*at*",
+          "correct": false,
+          "feedback": "Belum tepat: *at* dipakai untuk jam, misalnya *at nine o'clock*."
+        },
+        {
+          "id": "b",
+          "label": "*on*",
+          "correct": true,
+          "feedback": "Bagus! Hari dan tanggal memakai *on*."
+        },
+        {
+          "id": "c",
+          "label": "*in*",
+          "correct": false,
+          "feedback": "Belum tepat: *in* dipakai untuk bulan, tahun, dan bagian hari."
+        },
+        {
+          "id": "d",
+          "label": "*in the day of*",
+          "correct": false,
+          "feedback": "Belum tepat: kata “hari” tidak perlu diterjemahkan."
+        }
+      ]
+    },
+    {
+      "id": "bi-angka-jam-dan-tanggal-rapat-sembilan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Rapatnya pukul sembilan.** (mulailah dengan *The meeting is*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Pukul” di sini memerlukan kata depan.",
+        "Untuk satu titik waktu: *at*."
+      ],
+      "solution": "***The meeting is at nine o'clock.*** *At nine* saja juga benar. Dalam bahasa Inggris, kata depan *at* wajib ada.",
+      "answers": [
+        "The meeting is at nine o'clock",
+        "The meeting is at nine",
+        "The meeting is at 9 o'clock",
+        "The meeting is at 9",
+        "The meeting's at nine o'clock",
+        "The meeting's at nine",
+        "The meeting is at nine oclock",
+        "The meeting is at 9:00",
+        "The meeting is at 9.00"
+      ],
+      "feedback": [
+        {
+          "match": "The meeting is nine o'clock",
+          "message": "Hampir: tambahkan *at* di depan jam."
+        },
+        {
+          "match": "The meeting is nine",
+          "message": "Hampir: tambahkan *at* di depan jam."
+        },
+        {
+          "match": "The meeting is 9 o'clock",
+          "message": "Hampir: tambahkan *at* di depan jam."
+        },
+        {
+          "match": "The meeting is at nine hours",
+          "message": "Belum tepat: *nine hours* berarti lamanya sembilan jam."
+        },
+        {
+          "match": "The meeting is nine hours",
+          "message": "Belum tepat: *nine hours* berarti lamanya sembilan jam."
+        },
+        {
+          "match": "The meeting is in nine hours",
+          "message": "Belum tepat: *nine hours* berarti lamanya sembilan jam."
+        },
+        {
+          "match": "The meeting is on nine o'clock",
+          "message": "Hampir: untuk jam, pakailah *at*."
+        },
+        {
+          "match": "The meeting is in nine o'clock",
+          "message": "Hampir: untuk jam, pakailah *at*."
+        },
+        {
+          "match": "The meeting is on nine",
+          "message": "Hampir: untuk jam, pakailah *at*."
+        },
+        {
+          "match": "The meeting is at o'clock nine",
+          "message": "Hampir: angkanya di depan: *nine o'clock*."
+        },
+        {
+          "match": "The meeting is at clock nine",
+          "message": "Hampir: angkanya di depan: *nine o'clock*."
+        },
+        {
+          "match": "The meeting is at hour nine",
+          "message": "Hampir: angkanya di depan: *nine o'clock*."
+        }
+      ]
+    },
+    {
+      "id": "bi-angka-jam-dan-tanggal-dua-jam",
+      "type": "choice",
+      "prompt": "“Penerbangannya dua jam.” Lengkapi: *The flight is two ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Apakah ini titik waktu atau lamanya?",
+        "“Jam” yang berarti 60 menit."
+      ],
+      "solution": "***hours.*** Di sini “jam” berarti lamanya waktu. *O'clock* dipakai untuk titik waktu, *clock* untuk jam dinding, dan *watch* untuk jam tangan.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*o'clock*",
+          "correct": false,
+          "feedback": "Belum tepat: *two o'clock* adalah titik waktu, yaitu pukul dua."
+        },
+        {
+          "id": "b",
+          "label": "*clocks*",
+          "correct": false,
+          "feedback": "Belum tepat: *two clocks* berarti dua jam dinding."
+        },
+        {
+          "id": "c",
+          "label": "*watches*",
+          "correct": false,
+          "feedback": "Belum tepat: *two watches* berarti dua jam tangan."
+        },
+        {
+          "id": "d",
+          "label": "*hours*",
+          "correct": true,
+          "feedback": "Benar sekali! Lamanya dua jam."
+        }
+      ]
+    },
+    {
+      "id": "bi-angka-jam-dan-tanggal-tiga-juni",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tanggal 3 Juni. Lengkapi dengan satu kata: *the ___ of June*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Tanggal memakai bilangan urutan.",
+        "“Ketiga” termasuk tiga bilangan pertama yang tidak beraturan."
+      ],
+      "solution": "***third***: *the third of June*, atau dalam bahasa Inggris Amerika *June third*. “Ketiga” tidak memakai pola *-th* di akhir.",
+      "answers": [
+        "third",
+        "3rd"
+      ],
+      "feedback": [
+        {
+          "match": "three",
+          "message": "Hampir: untuk tanggal dipakai bilangan urutan, “ketiga”."
+        },
+        {
+          "match": "3",
+          "message": "Hampir: untuk tanggal dipakai bilangan urutan, “ketiga”."
+        },
+        {
+          "match": "threeth",
+          "message": "Hampir: “ketiga” tidak beraturan: *third*."
+        },
+        {
+          "match": "thirth",
+          "message": "Hampir: “ketiga” tidak beraturan: *third*."
+        },
+        {
+          "match": "3th",
+          "message": "Hampir: “ketiga” tidak beraturan: *third*."
+        },
+        {
+          "match": "tird",
+          "message": "Hampir: “ketiga” tidak beraturan: *third*."
+        },
+        {
+          "match": "thirteenth",
+          "message": "Belum tepat: itu bilangan lain. “Ketiga” adalah *third*."
+        },
+        {
+          "match": "thirtieth",
+          "message": "Belum tepat: itu bilangan lain. “Ketiga” adalah *third*."
+        },
+        {
+          "match": "thirty",
+          "message": "Belum tepat: itu bilangan lain. “Ketiga” adalah *third*."
+        }
+      ]
+    },
+    {
+      "id": "bi-angka-jam-dan-tanggal-lusa",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Apa bahasa Inggrisnya **lusa**? (empat kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Secara harfiah: “hari sesudah besok”.",
+        "Mulailah dengan *the day*."
+      ],
+      "solution": "***the day after tomorrow.*** Bahasa Inggris tidak punya satu kata sehari-hari untuk “lusa”.",
+      "answers": [
+        "the day after tomorrow"
+      ],
+      "feedback": [
+        {
+          "match": "day after tomorrow",
+          "message": "Hampir: lengkapi dengan *the* di depan."
+        },
+        {
+          "match": "tomorrow after tomorrow",
+          "message": "Hampir: pakailah kata *day*: *the day after tomorrow*."
+        },
+        {
+          "match": "after tomorrow",
+          "message": "Hampir: pakailah kata *day*: *the day after tomorrow*."
+        },
+        {
+          "match": "the tomorrow after",
+          "message": "Hampir: pakailah kata *day*: *the day after tomorrow*."
+        },
+        {
+          "match": "the day after tommorow",
+          "message": "Hampir: ejaannya *tomorrow*, satu *m* dan dua *r*."
+        },
+        {
+          "match": "the day after tommorrow",
+          "message": "Hampir: ejaannya *tomorrow*, satu *m* dan dua *r*."
+        },
+        {
+          "match": "the day after tomorow",
+          "message": "Hampir: ejaannya *tomorrow*, satu *m* dan dua *r*."
+        },
+        {
+          "match": "the day before yesterday",
+          "message": "Belum tepat: “sesudah” adalah *after*."
+        },
+        {
+          "match": "the day before tomorrow",
+          "message": "Belum tepat: “sesudah” adalah *after*."
+        }
+      ]
+    },
+    {
+      "id": "bi-angka-jam-dan-tanggal-harga-tas",
+      "type": "choice",
+      "prompt": "Sebuah tas berharga Rp75.000. Pembeli dari Ghana bertanya *How much is it?* Jawaban mana yang tepat?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“Puluh” menjadi *-ty*, bukan *-teen*.",
+        "*Thousand* harus disebut, dan tanpa *-s*."
+      ],
+      "solution": "***It's seventy-five thousand rupiah.*** *Seventy* adalah tujuh puluh, *thousand* tanpa *-s*, dan *rupiah* tidak berubah.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*It's seventy-five rupiah.*",
+          "correct": false,
+          "feedback": "Belum tepat: kata *thousand* hilang, sehingga harganya menjadi 75 rupiah!"
+        },
+        {
+          "id": "b",
+          "label": "*It's seventy-five thousand rupiah.*",
+          "correct": true,
+          "feedback": "Tepat! Lengkap dan jelas."
+        },
+        {
+          "id": "c",
+          "label": "*It's seventeen-five thousand rupiah.*",
+          "correct": false,
+          "feedback": "Belum tepat: *seventeen* adalah tujuh belas."
+        },
+        {
+          "id": "d",
+          "label": "*It's seventy-five thousands rupiahs.*",
+          "correct": false,
+          "feedback": "Hampir: *thousand* tanpa *-s* sesudah angka, dan *rupiah* biasanya juga tanpa *-s*."
+        }
+      ]
+    },
+    {
+      "id": "bi-angka-jam-dan-tanggal-kurang-seperempat",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Jam dinding menunjukkan **10.45 pagi**. Tulis pukul berapa sekarang, dengan huruf. (mulailah dengan *It's*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Cara mudah: sebut jam, lalu menit.",
+        "Atau: seperempat jam **sebelum** pukul sebelas, dengan *to*."
+      ],
+      "solution": "***It's a quarter to eleven*** atau ***It's ten forty-five.*** “Kurang” menjadi *to*, dan jam yang disebut adalah jam **berikutnya**, sama seperti dalam bahasa Indonesia.",
+      "answers": [
+        "It's a quarter to eleven",
+        "It is a quarter to eleven",
+        "It's quarter to eleven",
+        "It is quarter to eleven",
+        "It's ten forty-five",
+        "It is ten forty-five",
+        "It's ten forty five",
+        "It is ten forty five",
+        "It's a quarter till eleven",
+        "It is a quarter till eleven",
+        "It's a quarter of eleven",
+        "It is a quarter of eleven",
+        "It's fifteen to eleven",
+        "It is fifteen to eleven",
+        "It's fifteen minutes to eleven",
+        "It is fifteen minutes to eleven",
+        "It's ten forty-five am",
+        "It is ten forty-five am",
+        "It's ten forty-five in the morning",
+        "It is ten forty-five in the morning",
+        "It's a quarter to eleven in the morning",
+        "It is a quarter to eleven in the morning",
+        "It's 10:45",
+        "It is 10:45",
+        "It's 10.45",
+        "It is 10.45",
+        "It's a quarter to 11",
+        "It is a quarter to 11"
+      ],
+      "feedback": [
+        {
+          "match": "It's a quarter to ten",
+          "message": "Belum tepat: itu 09.45. *To* menunjuk ke jam berikutnya: *eleven*."
+        },
+        {
+          "match": "It's quarter to ten",
+          "message": "Belum tepat: itu 09.45. *To* menunjuk ke jam berikutnya: *eleven*."
+        },
+        {
+          "match": "It's a quarter past ten",
+          "message": "Belum tepat: itu 10.15. “Kurang” adalah *to*."
+        },
+        {
+          "match": "It's quarter past ten",
+          "message": "Belum tepat: itu 10.15. “Kurang” adalah *to*."
+        },
+        {
+          "match": "It's eleven less a quarter",
+          "message": "Hampir: urutannya dibalik: *a quarter to eleven*."
+        },
+        {
+          "match": "It's eleven minus a quarter",
+          "message": "Hampir: urutannya dibalik: *a quarter to eleven*."
+        },
+        {
+          "match": "It's eleven less quarter",
+          "message": "Hampir: urutannya dibalik: *a quarter to eleven*."
+        },
+        {
+          "match": "It's a quarter past eleven",
+          "message": "Belum tepat: jamnya belum sampai sebelas."
+        },
+        {
+          "match": "It's eleven forty-five",
+          "message": "Belum tepat: jamnya belum sampai sebelas."
+        }
+      ]
+    },
+    {
+      "id": "bi-angka-jam-dan-tanggal-harga-buku",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Berapa harga buku ini?** (mulailah dengan *How much*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Kata “harga” tidak perlu diterjemahkan.",
+        "“Buku ini” berbalik: *this book*."
+      ],
+      "solution": "***How much is this book?*** *How much is…?* sudah berarti “berapa harga…?” *How much does this book cost?* juga benar.",
+      "answers": [
+        "How much is this book",
+        "How much does this book cost",
+        "How much is this book please",
+        "How much is this book, please"
+      ],
+      "feedback": [
+        {
+          "match": "How much this book",
+          "message": "Hampir: kata kerja *is* masih kurang."
+        },
+        {
+          "match": "How much price this book",
+          "message": "Hampir: kata kerja *is* masih kurang."
+        },
+        {
+          "match": "How much the price this book",
+          "message": "Hampir: kata kerja *is* masih kurang."
+        },
+        {
+          "match": "How much is book this",
+          "message": "Hampir: “buku ini” menjadi *this book*."
+        },
+        {
+          "match": "How much is the book this",
+          "message": "Hampir: “buku ini” menjadi *this book*."
+        },
+        {
+          "match": "How much is the price of this book",
+          "message": "Hampir: *How much is…?* sudah berarti “berapa harga…?”, jadi *price* tidak diperlukan."
+        },
+        {
+          "match": "How much price is this book",
+          "message": "Hampir: *How much is…?* sudah berarti “berapa harga…?”, jadi *price* tidak diperlukan."
+        },
+        {
+          "match": "How much is price this book",
+          "message": "Hampir: *How much is…?* sudah berarti “berapa harga…?”, jadi *price* tidak diperlukan."
+        },
+        {
+          "match": "How many is this book",
+          "message": "Belum tepat: *How many* menanyakan jumlah, bukan harga."
+        },
+        {
+          "match": "How many this book",
+          "message": "Belum tepat: *How many* menanyakan jumlah, bukan harga."
+        }
+      ]
+    },
+    {
+      "id": "bi-angka-jam-dan-tanggal-tadi-malam",
+      "type": "choice",
+      "prompt": "Anda bercerita tentang **tadi malam**. Ungkapan mana yang tepat?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Malam yang mana: yang sudah lewat atau yang akan datang?",
+        "Bahasa Inggris memakai kata yang berarti “yang lalu”."
+      ],
+      "solution": "***last night.*** *Tonight* adalah malam ini atau nanti malam. *Yesterday night* jarang dipakai; ungkapan yang lazim *last night*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*last night*",
+          "correct": true,
+          "feedback": "Ya! Malam yang baru lewat."
+        },
+        {
+          "id": "b",
+          "label": "*tonight*",
+          "correct": false,
+          "feedback": "Belum tepat: *tonight* adalah malam ini atau nanti malam."
+        },
+        {
+          "id": "c",
+          "label": "*this night*",
+          "correct": false,
+          "feedback": "Belum tepat: untuk malam yang sudah lewat, pakailah *last*."
+        },
+        {
+          "id": "d",
+          "label": "*next night*",
+          "correct": false,
+          "feedback": "Belum tepat: *next* berarti “berikutnya”."
+        }
+      ]
+    }
+  ]
+}
