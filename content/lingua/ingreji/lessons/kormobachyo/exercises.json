@@ -1,0 +1,258 @@
+{
+  "lesson": "kormobachyo",
+  "exercises": [
+    {
+      "id": "ib-kormo-chosen-captain",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*choose*-এর ঠিক রূপ লিখুন (= তৃষাকে অধিনায়ক বাছা হয়েছে): *Trisha has been ______ captain.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*be*-র পরে ক্রিয়ার তৃতীয় রূপ, V3।",
+        "*choose, chose, …* তৃতীয়টি *-en* দিয়ে শেষ।"
+      ],
+      "solution": "**chosen**: *Trisha has been chosen captain.* কর্মবাচ্য = *be* + V3: *choose, chose, chosen*। বাংলার “তৃষা**কে**” ইংরেজিতে কর্তা।",
+      "answers": ["chosen", "Trisha has been chosen captain"],
+      "feedback": [
+        { "match": "chose", "message": "প্রায়: *chose* দ্বিতীয় রূপ। *been*-এর পরে V3: *chosen*।" },
+        { "match": "choose", "message": "প্রায়: *been*-এর পরে মূল রূপ নয়, V3।" },
+        { "match": "choosed", "message": "প্রায়: ক্রিয়াটি অনিয়মিত: *choose, chose, chosen*।" },
+        { "match": "choosen", "message": "প্রায়: বানানে একটি *o*: *chosen*।" },
+        { "match": "choosing", "message": "এখনো না: *been choosing* মানে তৃষা নিজে বেছে চলেছে। এখানে তাকে বাছা হয়েছে।" }
+      ]
+    },
+    {
+      "id": "ib-kormo-jonmo-silchar",
+      "type": "choice",
+      "prompt": "**আমার জন্ম শিলচরে।** ঠিক ইংরেজি কোনটি?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "জন্ম হয়ে গেছে: কোন কাল?",
+        "*born* একা ক্রিয়া নয়, সামনে *be*-র অতীত রূপ চাই।"
+      ],
+      "solution": "**I was born in Silchar.** *born* V3, তার আগে *was*। জন্ম অতীতের ঘটনা, তাই *am* নয়।",
+      "options": [
+        { "id": "a", "label": "I born in Silchar.", "correct": false, "feedback": "প্রায়: *born* একা বসে না, সামনে *was* চাই।" },
+        { "id": "b", "label": "I am born in Silchar.", "correct": false, "feedback": "প্রায়: জন্ম তো হয়ে গেছে, তাই *was*।" },
+        { "id": "c", "label": "I had born in Silchar.", "correct": false, "feedback": "এখনো না: *had* নয়, *was* + *born*।" },
+        { "id": "d", "label": "I was born in Silchar.", "correct": true, "feedback": "একদম ঠিক! *was* + V3।" }
+      ]
+    },
+    {
+      "id": "ib-kormo-rasta-hochchhe",
+      "type": "choice",
+      "prompt": "**আমাদের রাস্তাটা সারানো হচ্ছে।** (কাজ এখনো চলছে) ঠিক ইংরেজি কোনটি?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“হচ্ছে” দেখে *be*-র কাল বাছুন।",
+        "*is being* + V3: কাজ চলছে।"
+      ],
+      "solution": "**Our road is being repaired.** “হচ্ছে” = *is being*। *has been repaired* মানে সারানো হয়ে গেছে; *is repairing* বললে রাস্তা নিজেই কিছু একটা সারাচ্ছে!",
+      "options": [
+        { "id": "a", "label": "Our road is repairing.", "correct": false, "feedback": "এখনো না: রাস্তা নিজে তো সারাচ্ছে না। *is being repaired*।" },
+        { "id": "b", "label": "Our road is being repaired.", "correct": true, "feedback": "ঠিক! কাজ চলছে, আর কে করছে তা বড় কথা নয়।" },
+        { "id": "c", "label": "Our road has been repaired.", "correct": false, "feedback": "প্রায়: এটি “সারানো হয়েছে”, কাজ শেষ।" },
+        { "id": "d", "label": "Our road was repaired.", "correct": false, "feedback": "প্রায়: এটি “সারানো হয়েছিল”। কাজ তো এখনো চলছে।" }
+      ]
+    },
+    {
+      "id": "ib-kormo-chhata-niyechhe",
+      "type": "text",
+      "lang": "en",
+      "prompt": "কর্মবাচ্যে লিখুন, *by* ছাড়া, *My umbrella* দিয়ে শুরু করে: *Someone took my umbrella.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "কাল past simple-ই থাকবে; *be*-র অতীত রূপ কী?",
+        "*take, took, …* V3 কোনটি?"
+      ],
+      "solution": "**My umbrella was taken.** *took* → *was taken*। *by someone* কিছু নতুন জানায় না, তাই বাদ।",
+      "answers": ["My umbrella was taken", "My umbrella got taken"],
+      "feedback": [
+        { "match": "My umbrella was took", "message": "প্রায়: *was*-এর পরে V3: *take, took, taken*।" },
+        { "match": "My umbrella was taken by someone", "message": "প্রায়: ব্যাকরণ ঠিক, তবে *by someone* বাদ দিতে বলা হয়েছে; কিছু জানায় না।" },
+        { "match": "My umbrella has been taken", "message": "প্রায়: ঠিক বাক্য, তবে *took* past simple, তাই *was taken*।" },
+        { "match": "My umbrella is taken", "message": "প্রায়: কাল বদলে গেছে। *took* অতীত, তাই *was*।" },
+        { "match": "My umbrella taken", "message": "প্রায়: *was* বাদ পড়েছে।" }
+      ]
+    },
+    {
+      "id": "ib-kormo-bansher-toiri",
+      "type": "choice",
+      "prompt": "ফাঁকা জায়গায় কী বসবে? (= এই ঝুড়িটা বাঁশের তৈরি।) *This basket is made ______ bamboo.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ঝুড়ি দেখে কি বাঁশ চেনা যায়, না রূপ বদলে গেছে?",
+        "উপাদান চেনা গেলে যে শব্দটি, সেটি *-র* বা *-এর* মতো।"
+      ],
+      "solution": "**of**: *made of bamboo*। উপাদান চেনা যায়, তাই *of*। রূপ বদলে গেলে *from* (*Paper is made from bamboo*), মানুষের আগে *by*, যন্ত্রের আগে *with*।",
+      "options": [
+        { "id": "a", "label": "of", "correct": true, "feedback": "চমৎকার! বাঁশ চেনা যায়: *made of*।" },
+        { "id": "b", "label": "by", "correct": false, "feedback": "এখনো না: *by* যে বানিয়েছে তার আগে: *made by my aunt*।" },
+        { "id": "c", "label": "from", "correct": false, "feedback": "প্রায়: *from* তখন, যখন উপাদানের রূপ বদলে যায়, যেমন বাঁশ থেকে কাগজ।" },
+        { "id": "d", "label": "in", "correct": false, "feedback": "এখনো না: *made in* জায়গার নাম চায়: *made in Tripura*।" }
+      ]
+    },
+    {
+      "id": "ib-kormo-cheyar-dewa",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*give* দিয়ে দুটি শব্দে পূরণ করুন (= আমাকে জানালার পাশে একটা আসন দেওয়া হলো): *I ______ a seat by the window.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“আমাকে … দেওয়া হলো”: আসন আমি দিইনি, পেয়েছি।",
+        "*was* + *give*-এর V3।"
+      ],
+      "solution": "**was given**: *I was given a seat by the window.* বাংলার “আমাকে” ইংরেজিতে কর্তা *I*। *I gave a seat* বললে উল্টো হতো: “আমি দিলাম”।",
+      "answers": ["was given", "I was given a seat by the window", "got given"],
+      "feedback": [
+        { "match": "gave", "message": "এখনো না: *I gave* মানে “আমি দিলাম”। এখানে আমি পেয়েছি: *was given*।" },
+        { "match": "was gave", "message": "প্রায়: *was*-এর পরে V3: *give, gave, given*।" },
+        { "match": "am given", "message": "প্রায়: “দেওয়া হলো” অতীত, তাই *was*।" },
+        { "match": "were given", "message": "প্রায়: *I*-এর সঙ্গে *was*।" },
+        { "match": "have given", "message": "এখনো না: *I have given* মানে “আমি দিয়েছি”।" }
+      ]
+    },
+    {
+      "id": "ib-kormo-chul-kata-salon",
+      "type": "choice",
+      "prompt": "আপনি সেলুনে গিয়েছিলেন। বন্ধুকে কোনটি বলবেন? (= চুল কেটেছি।)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "কাঁচি কার হাতে ছিল?",
+        "অন্যকে দিয়ে করালে: *have* + জিনিস + V3।"
+      ],
+      "solution": "**I've had my hair cut.** অন্যকে দিয়ে করানো = *have* + জিনিস + V3। *I've cut my hair* মানে নিজে কেটেছেন। *I've had cut my hair*-এ ক্রম ভুল: জিনিস আগে, V3 পরে।",
+      "options": [
+        { "id": "a", "label": "I've cut my hair.", "correct": false, "feedback": "প্রায়: বাংলায় এভাবেই বলি, কিন্তু ইংরেজিতে এর মানে, নিজের হাতে কেটেছেন।" },
+        { "id": "b", "label": "I've had cut my hair.", "correct": false, "feedback": "প্রায়: ছাঁচ ঠিক, ক্রম বদলান: জিনিস আগে, V3 পরে।" },
+        { "id": "c", "label": "I've had my hair cut.", "correct": true, "feedback": "বাহ! *have* + *my hair* + *cut*।" },
+        { "id": "d", "label": "My hair has cut.", "correct": false, "feedback": "এখনো না: চুল নিজে কাটে না! *has been cut* হলে ব্যাকরণ ঠিক হতো।" }
+      ]
+    },
+    {
+      "id": "ib-kormo-sharee-dhowano",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*the curtains* আর *wash* দিয়ে তিনটি শব্দে পূরণ করুন (= আমরা পর্দাগুলো ধোয়াচ্ছি, লন্ড্রিতে): *We're having ______.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "ধোয়ার কাজ লন্ড্রির। ক্রমটি মনে করুন: জিনিস, না V3 আগে?",
+        "*the curtains* + *wash*-এর V3।"
+      ],
+      "solution": "**the curtains washed**: *We're having the curtains washed.* *have* + জিনিস + V3। *washed* এক সিলেবল, শেষে /t/।",
+      "answers": ["the curtains washed", "We're having the curtains washed", "We are having the curtains washed"],
+      "feedback": [
+        { "match": "washed the curtains", "message": "প্রায়: ক্রম বদলান। জিনিস আগে: *the curtains washed*।" },
+        { "match": "the curtains wash", "message": "প্রায়: এখানে V3 চাই: *washed*।" },
+        { "match": "the curtains washing", "message": "প্রায়: *-ing* নয়, V3: *washed*।" },
+        { "match": "the curtains to wash", "message": "প্রায়: *to* নয়, V3: *washed*।" },
+        { "match": "curtains washed", "message": "প্রায়: তিনটি শব্দ, সামনে *the*।" }
+      ]
+    },
+    {
+      "id": "ib-kormo-khaowa-hoyechhe",
+      "type": "choice",
+      "prompt": "এক বয়স্ক প্রতিবেশীকে জিজ্ঞেস করবেন: **খাওয়া হয়েছে?** ইংরেজিতে কোনটি?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "বাংলায় “আপনি / তুমি” এড়াতে এভাবে বলা। ইংরেজিতে কি এড়ানো দরকার?",
+        "*you* সবার জন্য এক; ক্রিয়াটি present perfect।"
+      ],
+      "solution": "**Have you eaten?** বাংলার এই ভাববাচ্য ইংরেজিতে passive হয় না। *you* সবার জন্য এক, তাই সোজা জিজ্ঞেস করা যায়। *Have you been eaten?* মানে আপনাকে কেউ খেয়ে ফেলেছে কি না!",
+      "options": [
+        { "id": "a", "label": "Have you eaten?", "correct": true, "feedback": "ঠিক! সোজা প্রশ্ন, *you* দিয়ে।" },
+        { "id": "b", "label": "Has the eating been done?", "correct": false, "feedback": "প্রায়: শব্দে শব্দে অনুবাদ। ইংরেজিতে সোজা *you* দিয়ে জিজ্ঞেস করা হয়।" },
+        { "id": "c", "label": "Have you been eaten?", "correct": false, "feedback": "এখনো না: এর মানে “আপনাকে কি খেয়ে ফেলা হয়েছে?” বাঘের পেট থেকে কেউ উত্তর দেয় না!" },
+        { "id": "d", "label": "Is it eaten?", "correct": false, "feedback": "এখনো না: এখানে *it* কিছুই বোঝায় না। প্রশ্নটি মানুষকে নিয়ে।" }
+      ]
+    },
+    {
+      "id": "ib-kormo-form-bhorte",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*sign* দিয়ে পূরণ করুন (= চিঠিটায় অধ্যক্ষের সই লাগবে): *The letter must ______ by the principal.* (দুটি শব্দ)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*must*-এর পরে ক্রিয়ার মূল রূপ; কর্মবাচ্যে সেটি কী?",
+        "*be* + *sign*-এর V3।"
+      ],
+      "solution": "**be signed**: *The letter must be signed by the principal.* মোডাল + *be* + V3। এখানে *by* লাগে, কারণ কার সই সেটিই খবর।",
+      "answers": ["be signed", "The letter must be signed by the principal"],
+      "feedback": [
+        { "match": "sign", "message": "প্রায়: চিঠি নিজে সই করে না। *be* + V3।" },
+        { "match": "be sign", "message": "প্রায়: *be*-র পরে V3: *signed*।" },
+        { "match": "is signed", "message": "প্রায়: *must*-এর পরে মূল রূপ *be*, *is* নয়।" },
+        { "match": "to be signed", "message": "প্রায়: *must*-এর পরে *to* বসে না।" },
+        { "match": "been signed", "message": "প্রায়: *must*-এর পরে মূল রূপ: *be signed*।" }
+      ]
+    },
+    {
+      "id": "ib-kormo-accident-shudhro",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ভুলটি শুধরে পুরো বাক্য লিখুন: *The meeting was started at ten, but nothing was happened.* (= সভা দশটায় শুরু হলো, কিন্তু কিছুই ঘটল না।) *The meeting started* দিয়ে শুরু করুন।",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*happen* কি কর্ম নেয়? “কাউকে ঘটা” যায় কি?",
+        "*was* বাদ দিয়ে past simple-ই রাখুন।"
+      ],
+      "solution": "**The meeting started at ten, but nothing happened.** *happen* কর্ম নেয় না, তাই passive হয় না। *start*-ও এখানে নিজে থেকেই চলে: “শুরু হলো” = *started*।",
+      "answers": ["The meeting started at ten, but nothing happened", "The meeting started at ten but nothing happened", "The meeting started at 10, but nothing happened", "The meeting started at 10 but nothing happened"],
+      "feedback": [
+        { "match": "The meeting started at ten, but nothing was happened", "message": "প্রায়: অর্ধেক ঠিক। *happen*-এর আগে *was* বসে না।" },
+        { "match": "The meeting started at ten, but nothing was happening", "message": "প্রায়: ঠিক বাক্য, তবে অর্থ “কিছুই ঘটছিল না”। এখানে *happened*।" },
+        { "match": "The meeting started at ten, but nothing has happened", "message": "প্রায়: গল্পটি অতীতে, তাই past simple: *happened*।" },
+        { "match": "The meeting started at ten, but nothing had happened", "message": "প্রায়: *had* বললে দশটার আগের কথা হয়ে যায়। *happened*।" },
+        { "match": "The meeting started at ten, but anything happened", "message": "প্রায়: “কিছুই না” = *nothing*।" }
+      ]
+    },
+    {
+      "id": "ib-kormo-dighi-shona-jay",
+      "type": "choice",
+      "prompt": "খবরের কাগজের জন্য, আনুষ্ঠানিক ঢঙে: **শোনা যায়, দিঘিটা দুশো বছরের পুরোনো।**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "কে বলেন, তা জানা নেই; লোকে বলে।",
+        "*It is …that* ছাঁচে একটি V3।"
+      ],
+      "solution": "**It is said that the pond is two hundred years old.** “শোনা যায়, বলা হয়” = *It is said that*। *It can be heard* মানে কানে শব্দ আসে; *It hears* বা *It is hearing* হলে দিঘিটাই শুনছে।",
+      "options": [
+        { "id": "a", "label": "It can be heard that the pond is two hundred years old.", "correct": false, "feedback": "প্রায়: শব্দে শব্দে অনুবাদ। এর মানে কানে শব্দ শোনা যায়।" },
+        { "id": "b", "label": "It hears that the pond is two hundred years old.", "correct": false, "feedback": "এখনো না: এতে *it* নিজে শোনে।" },
+        { "id": "c", "label": "It is said that the pond is two hundred years old.", "correct": true, "feedback": "ঠিক! লোকমুখের কথা: *It is said that*।" },
+        { "id": "d", "label": "It is saying that the pond is two hundred years old.", "correct": false, "feedback": "প্রায়: *is saying* মানে কেউ বলছে। কর্মবাচ্যে V3: *is said*।" }
+      ]
+    },
+    {
+      "id": "ib-kormo-shob-thik",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "**সব কটি** ঠিক বাক্য বেছে নিন।",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "প্রতিটিতে জিজ্ঞেস করুন: কাজটা কে করছে, আর ক্রিয়াটি কর্ম নেয় কি না।",
+        "মানুষ = *by*, যন্ত্র = *with*। *get* + V3 ঘরোয়া কথায় ঠিক।"
+      ],
+      "solution": "***We got stuck in the rain* আর *I got my brother to fix the tap*** ঠিক। *was arrived* হয় না, কারণ *arrive* কর্ম নেয় না। ছুরি যন্ত্র, তাই *cut with a knife*।",
+      "options": [
+        { "id": "a", "label": "The train was arrived late.", "correct": false, "feedback": "প্রায়: *arrive* কর্ম নেয় না: *The train arrived late*।" },
+        { "id": "b", "label": "We got stuck in the rain.", "correct": true, "feedback": "ঠিক! *get* + V3, হঠাৎ অবস্থা বদল।" },
+        { "id": "c", "label": "The cake was cut by a knife.", "correct": false, "feedback": "প্রায়: ছুরি যন্ত্র, তাই *with a knife*।" },
+        { "id": "d", "label": "I got my brother to fix the tap.", "correct": true, "feedback": "ঠিক! *get* + মানুষ + *to*: ভাইকে দিয়ে সারালাম।" }
+      ]
+    }
+  ]
+}

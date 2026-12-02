@@ -1,0 +1,256 @@
+{
+  "lesson": "a-an-the-bangla",
+  "exercises": [
+    {
+      "id": "ib-article-chhobi-tinte",
+      "type": "choice",
+      "prompt": "**ছবি তিনটে কোথায়?** ঠিক ইংরেজি কোনটি? (তুলনা করুন: “তিনটে ছবি এঁকেছি।”)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "সংখ্যা বিশেষ্যের পরে এলে বাংলায় কী বোঝায়: যেকোনো তিনটে, না সেই তিনটে?",
+        "“সেই” বোঝালে *the*; সংখ্যার পরে বিশেষ্য বহুবচন।"
+      ],
+      "solution": "**Where are the three pictures?** “ছবি তিনটে” মানে সেই তিনটে, যেগুলো দুজনেই চিনি, তাই *the*। “তিনটে ছবি” হলে শুধু *three pictures*।",
+      "options": [
+        { "id": "a", "label": "Where are the three pictures?", "correct": true, "feedback": "একদম ঠিক! সংখ্যা পরে, কাজেই সেই তিনটে: *the three*।" },
+        { "id": "b", "label": "Where are three pictures?", "correct": false, "feedback": "প্রায়: এটি “তিনটে ছবি” (যেকোনো)। চেনা তিনটে হলে *the* চাই।" },
+        { "id": "c", "label": "Where are the three picture?", "correct": false, "feedback": "প্রায়: *the* ঠিক, কিন্তু *three*-র পরে বহুবচন *pictures*।" }
+      ]
+    },
+    {
+      "id": "ib-article-jor-hoyechhe",
+      "type": "text",
+      "lang": "en",
+      "prompt": "একটি শব্দ লিখুন (= আমার সর্দি হয়েছে): *I have ______ cold.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "সর্দি এখানে *a fever*, *a headache*-এর দলে।",
+        "*cold* ব্যঞ্জনধ্বনি দিয়ে শুরু।"
+      ],
+      "solution": "**a**: *I have a cold.* জ্বর, সর্দি, কাশি, মাথাব্যথার আগে *a*: *a fever, a cold, a cough, a headache*। আর্টিকেল ছাড়া *I have cold* বললে বাক্য পূর্ণ হয় না; *I'm cold* মানে “আমার শীত করছে”।",
+      "answers": ["a", "I have a cold", "I've a cold"],
+      "feedback": [
+        { "match": "the", "message": "প্রায়: *the cold* মানে “ঠান্ডা আবহাওয়াটা”। সর্দির জন্য *a*।" },
+        { "match": "an", "message": "প্রায়: *cold* শুরু হয় /k/ দিয়ে, তাই *a*।" },
+        { "match": "one", "message": "প্রায়: বাংলার “একটা” থেকে *one* আসে, কিন্তু এখানে গোনা হচ্ছে না। *a* বলুন।" },
+        { "match": "some", "message": "এখনো না: *a cold* একটি গণনাযোগ্য শব্দ, একবচন।" }
+      ]
+    },
+    {
+      "id": "ib-article-an-shobdo",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "**সব কটি** শব্দ বেছে নিন, যার আগে *an* বসে।",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "বানান নয়, প্রথম ধ্বনিটি মুখে বলে শুনুন।",
+        "*uniform* শুরু হয় “ইউ” (/j/) দিয়ে, *one-way* “ওয়” (/w/) দিয়ে। ওগুলো ব্যঞ্জনধ্বনি।"
+      ],
+      "solution": "***umbrella*, *MBA degree* আর *X-ray***। *MBA* পড়ি “এম-বি-এ”, *X* পড়ি “এক্স”; দুটোই শুরু /e/ দিয়ে। *uniform* শুরু হয় /j/ দিয়ে, *one-way ticket* /w/ দিয়ে, তাই *a*।",
+      "options": [
+        { "id": "a", "label": "umbrella", "correct": true, "feedback": "ঠিক! শুরুতে /ʌ/, স্বরধ্বনি: *an umbrella*।" },
+        { "id": "b", "label": "uniform", "correct": false, "feedback": "এখনো না: “ইউনিফর্ম”-এর শুরুতে /j/, তাই *a uniform*।" },
+        { "id": "c", "label": "MBA degree", "correct": true, "feedback": "ঠিক! “এম” শুরু হয় স্বরধ্বনি দিয়ে: *an MBA degree*।" },
+        { "id": "d", "label": "one-way ticket", "correct": false, "feedback": "এখনো না: *one* শুরু হয় /w/ দিয়ে, তাই *a one-way ticket*।" },
+        { "id": "e", "label": "X-ray", "correct": true, "feedback": "ঠিক! “এক্স”-এর শুরুতে /e/, স্বরধ্বনি: *an X-ray*।" }
+      ]
+    },
+    {
+      "id": "ib-article-shomoyta-dami",
+      "type": "choice",
+      "prompt": "**সময়টা খুব দামি।** (সাধারণভাবে সময়ের কথা) সবচেয়ে স্বাভাবিক ইংরেজি কোনটি?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "-টা দেখে *the* বসানোর আগে ভাবুন: কোনো বিশেষ সময়, না সব সময়ের কথা?",
+        "*time* অগণনাযোগ্য, আর কথাটি সাধারণ।"
+      ],
+      "solution": "**Time is precious.** সাধারণ ভাবের অগণনাযোগ্য বিশেষ্যের আগে কিছু বসে না। বাংলার -টা এখানে কথার টান; *the time* বললে বিশেষ কোনো সময় বোঝাবে।",
+      "options": [
+        { "id": "a", "label": "The time is precious.", "correct": false, "feedback": "প্রায়: -টা এখানে ভুল পথে নিয়েছে। সাধারণ কথায় *the* নয়।" },
+        { "id": "b", "label": "A time is precious.", "correct": false, "feedback": "এখনো না: এই অর্থে *time* অগণনাযোগ্য, *a* বসে না।" },
+        { "id": "c", "label": "Time is precious.", "correct": true, "feedback": "ঠিক! সাধারণ কথা, কিছু লাগে না।" },
+        { "id": "d", "label": "Times are precious.", "correct": false, "feedback": "এখনো না: *times* মানে “যুগ” বা “বার”। এখানে অগণনাযোগ্য *time*।" }
+      ]
+    },
+    {
+      "id": "ib-article-nam-jate-nei",
+      "type": "choice",
+      "prompt": "কোন নামটির আগে *the* বসে **না**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "নদী, বন আর পর্বতমালার কথা মনে করুন।",
+        "একটি পাহাড় আর পর্বতমালার নিয়ম আলাদা।"
+      ],
+      "solution": "**Kanchenjunga**: একটি পাহাড়ের নামের আগে কিছু বসে না। নদী (*the Teesta*), বন-অঞ্চল (*the Sundarbans*) আর পর্বতমালার (*the Himalayas*) আগে *the*।",
+      "options": [
+        { "id": "a", "label": "Teesta", "correct": false, "feedback": "এখনো না: নদীর আগে *the*: *the Teesta*।" },
+        { "id": "b", "label": "Himalayas", "correct": false, "feedback": "এখনো না: পর্বতমালার আগে *the*: *the Himalayas*।" },
+        { "id": "c", "label": "Sundarbans", "correct": false, "feedback": "এখনো না: বলা হয় *the Sundarbans*।" },
+        { "id": "d", "label": "Kanchenjunga", "correct": true, "feedback": "ঠিক! একটি পাহাড়, কিছু লাগে না।" }
+      ]
+    },
+    {
+      "id": "ib-article-dine-tinbar",
+      "type": "text",
+      "lang": "en",
+      "prompt": "দুটি শব্দ লিখুন (= এই ওষুধ **দিনে** তিনবার খাবেন): *Take this medicine three times ______.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“প্রতি দিনে” বোঝাতে ইংরেজিতে একটি ছোট আর্টিকেলই যথেষ্ট।",
+        "*once a week*, *eighty taka a kilo*-র ছাঁচটি নিন।"
+      ],
+      "solution": "**a day**: *three times a day*। “প্রতি” বোঝাতে *a*, আর কথাটি বাক্যের শেষে। *per day*-ও ঠিক, একটু বেশি আনুষ্ঠানিক। ওষুধ ইংরেজিতে *take*, *eat* নয়।",
+      "answers": ["a day", "per day", "each day", "every day", "Take this medicine three times a day", "Take this medicine three times per day"],
+      "feedback": [
+        { "match": "in a day", "message": "প্রায়: “দিন**ে**”-র -এ থেকে *in* আসে। এখানে শুধু *a day*।" },
+        { "match": "in day", "message": "প্রায়: *in* লাগে না, *a* লাগে: *a day*।" },
+        { "match": "the day", "message": "প্রায়: “প্রতি” বোঝাতে *a*, *the* নয়।" },
+        { "match": "one day", "message": "প্রায়: *one day* মানে “একদিন”। “দিনে” হলো *a day*।" },
+        { "match": "day", "message": "প্রায়: সামনে একটি ছোট শব্দ বাকি।" }
+      ]
+    },
+    {
+      "id": "ib-article-eki-bari",
+      "type": "text",
+      "lang": "en",
+      "prompt": "দুটি শব্দ লিখুন (= তানভীর আর শুভ **একই** অফিসে কাজ করে): *Tanvir and Shubho work in ______ office.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“একই” মানে *one* নয়।",
+        "শব্দটি *s* দিয়ে শুরু, আর তার আগে সব সময় একটি আর্টিকেল থাকে।"
+      ],
+      "solution": "**the same**: *Tanvir and Shubho work in the same office.* “একই” = *the same*; *same*-এর আগে *the* বাদ যায় না।",
+      "answers": ["the same", "Tanvir and Shubho work in the same office"],
+      "feedback": [
+        { "match": "same", "message": "প্রায়: *same*-এর আগে *the* চাই: *the same office*।" },
+        { "match": "a same", "message": "প্রায়: *same*-এর আগে *a* নয়, সব সময় *the*।" },
+        { "match": "one", "message": "প্রায়: “এক” নয়, “এক**ই**” বলতে হবে: *the same*।" },
+        { "match": "the one", "message": "এখনো না: “একই” বোঝাতে *same* শব্দটি লাগে।" },
+        { "match": "one same", "message": "এখনো না: “একই”-র জন্য শুধু *the same*।" }
+      ]
+    },
+    {
+      "id": "ib-article-tiffin-dite",
+      "type": "choice",
+      "prompt": "ছেলে টিফিন ফেলে গেছে। শর্মিলা সেটি দিতে গেলেন। ফাঁকা জায়গায় কী বসবে? *Sharmila went to ______ to give her son his lunch box.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "শর্মিলা কি পড়তে গেলেন?",
+        "দালানটির কথা হলে আর্টিকেল লাগে, আর কোন স্কুল তা আমরা জানি।"
+      ],
+      "solution": "**the school**: *Sharmila went to the school…* তিনি পড়তে যাননি, গেছেন সেই দালানটিতে। *went to school* বললে মনে হবে, তিনি ছাত্রী।",
+      "options": [
+        { "id": "a", "label": "school", "correct": false, "feedback": "প্রায়: আর্টিকেল ছাড়া *go to school* মানে পড়তে যাওয়া।" },
+        { "id": "b", "label": "the school", "correct": true, "feedback": "চমৎকার! পড়তে নয়, ছেলের সেই স্কুলটিতে।" },
+        { "id": "c", "label": "a school", "correct": false, "feedback": "প্রায়: *a school* মানে যেকোনো একটা স্কুল। এটি ছেলের স্কুল, চেনা।" },
+        { "id": "d", "label": "the schools", "correct": false, "feedback": "এখনো না: স্কুল তো একটাই।" }
+      ]
+    },
+    {
+      "id": "ib-article-kukur-dekhlam",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ইংরেজিতে লিখুন, দুই বাক্যেই *dog* শব্দটি রেখে (*see*, *sleep*): **আমি একটা কুকুর দেখলাম। কুকুরটা ঘুমোচ্ছিল।**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "প্রথমবার “একটা”, দ্বিতীয়বার “-টা”।",
+        "“ঘুমোচ্ছিল” = *was* + *-ing*।"
+      ],
+      "solution": "**I saw a dog. The dog was sleeping.** প্রথমবার *a* (একটা), দ্বিতীয়বার *the* (-টা)। এখানে বাংলার নির্দেশক ঠিক পথই দেখায়।",
+      "answers": ["I saw a dog. The dog was sleeping", "I saw a dog, the dog was sleeping", "I saw a dog and the dog was sleeping", "I saw a dog, and the dog was sleeping", "I saw a dog; the dog was sleeping", "I saw a dog The dog was sleeping", "I saw a dog. The dog was asleep"],
+      "feedback": [
+        { "match": "I saw a dog. Dog was sleeping", "message": "প্রায়: দ্বিতীয়বার *The* বাকি: “কুকুর**টা**”।" },
+        { "match": "I saw one dog. The dog was sleeping", "message": "প্রায়: এখানে গোনা হচ্ছে না, তাই *one* নয়, *a*।" },
+        { "match": "I saw a dog. A dog was sleeping", "message": "প্রায়: দ্বিতীয়বার কুকুরটি চেনা, তাই *The*। *A dog* বললে মনে হবে আরেকটা।" },
+        { "match": "I saw the dog. The dog was sleeping", "message": "প্রায়: প্রথমবার শ্রোতা চেনেন না, তাই *a dog*।" },
+        { "match": "I saw a dog. The dog sleeping", "message": "প্রায়: *was* বাদ পড়েছে: *was sleeping*।" }
+      ]
+    },
+    {
+      "id": "ib-article-koyek-minute",
+      "type": "text",
+      "lang": "en",
+      "prompt": "দুটি শব্দ লিখুন, একটি আর্টিকেল ও *few* (= দাঁড়ান, **কয়েক** মিনিট লাগবে): *Please wait. It'll take ______ minutes.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“কয়েক” ভালো খবর: কিছু মিনিট। “খুব কম, যথেষ্ট নয়” নয়।",
+        "*few*-এর আগে যে ছোট্ট শব্দটি গ্লাস আধা ভরা করে দেয়।"
+      ],
+      "solution": "**a few**: *It'll take a few minutes.* *a few* = কয়েকটা। একা *few* মানে “খুবই কম”, যেন আফসোস করছেন।",
+      "answers": ["a few", "It'll take a few minutes", "It will take a few minutes", "Please wait. It'll take a few minutes", "Please wait. It will take a few minutes"],
+      "feedback": [
+        { "match": "few", "message": "প্রায়: একা *few* মানে “খুব কম”। “কয়েক” বোঝাতে আগে *a*।" },
+        { "match": "the few", "message": "প্রায়: *the few* মানে “সেই অল্প কজন”। এখানে *a few*।" },
+        { "match": "a little", "message": "প্রায়: *minutes* গোনা যায়, তাই *few*; *little* অগণনাযোগ্যের জন্য।" },
+        { "match": "some few", "message": "প্রায়: *some* লাগবে না, শুধু *a few*।" }
+      ]
+    },
+    {
+      "id": "ib-article-beshirbhag-manush",
+      "type": "text",
+      "lang": "en",
+      "prompt": "বাক্যটিতে দুটি *the* বেশি আছে। সেগুলো বাদ দিয়ে পুরো বাক্যটি লিখুন: *The most people in our village love the football.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“বেশির ভাগ” আর “সবচেয়ে বেশি” এক নয়।",
+        "খেলার নামের আগে কি আর্টিকেল বসে?"
+      ],
+      "solution": "**Most people in our village love football.** “বেশির ভাগ” = *most*, *the* ছাড়া; *the most* মানে “সবচেয়ে বেশি”। আর খেলার নামের আগে কিছু নয়।",
+      "answers": ["Most people in our village love football"],
+      "feedback": [
+        { "match": "The most people in our village love football", "message": "প্রায়: *football* ঠিক করেছেন। “বেশির ভাগ মানুষ” হলো *most people*, *the* ছাড়া।" },
+        { "match": "Most people in our village love the football", "message": "প্রায়: *most* ঠিক করেছেন। খেলার নামের আগেও *the* নয়।" },
+        { "match": "Most of people in our village love football", "message": "প্রায়: *of* লাগবে না: *most people*।" },
+        { "match": "Most people in village love football", "message": "প্রায়: *our* থেকে যাবে; *village* একা বসে না।" }
+      ]
+    },
+    {
+      "id": "ib-article-shobkota-thik",
+      "type": "choice",
+      "multiple": true,
+      "prompt": "**সব কটি** ঠিক বাক্য বেছে নিন।",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "প্রতিটি বিশেষ্যের পাশে চার প্রশ্ন করুন, আর *my*, *this* থাকলে আর্টিকেল বাদ।",
+        "*advice* গোনা যায় কি? একমাত্র, প্রথম, শেষ-এর আগে কী বসে?"
+      ],
+      "solution": "**She's the only doctor in the village** আর **My uncle works in the UAE** ঠিক। *advice* অগণনাযোগ্য, তাই *some advice* বা *a piece of advice*। *This the bag*-এ ক্রিয়া আর আর্টিকেল গুলিয়ে গেছে: *This bag is heavy*।",
+      "options": [
+        { "id": "a", "label": "Can you give me an advice?", "correct": false, "feedback": "প্রায়: *advice* অগণনাযোগ্য, তাই *some advice* বা *a piece of advice*।" },
+        { "id": "b", "label": "She's the only doctor in the village.", "correct": true, "feedback": "ঠিক! “একমাত্র” = *the only*, আর সেই চেনা গ্রাম *the village*।" },
+        { "id": "c", "label": "This the bag is heavy.", "correct": false, "feedback": "প্রায়: “এই ব্যাগটা”-তে দুটি চিহ্ন, ইংরেজিতে শুধু *this bag*।" },
+        { "id": "d", "label": "My uncle works in the UAE.", "correct": true, "feedback": "ঠিক! *Emirates* থাকায় *the UAE*, আর *my*-র আগে কিছু নয়।" }
+      ]
+    },
+    {
+      "id": "ib-article-few-mane",
+      "type": "choice",
+      "prompt": "মারিয়া নতুন শহরে এসে লিখল: *Few people here speak Bengali.* তার মনের ভাব কী?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*a* আছে কি নেই, সেটিই আসল কথা।",
+        "*a* না থাকলে গ্লাস আধা খালি।"
+      ],
+      "solution": "**বাংলা বলার মানুষ খুব কম, তার একটু খারাপ লাগছে।** একা *few* মানে “খুবই কম”। *A few people here speak Bengali* হলে খবরটি ভালো হতো: কয়েকজন তো আছেন!",
+      "options": [
+        { "id": "a", "label": "কয়েকজন বাংলা বলেন, তাই সে খুশি।", "correct": false, "feedback": "এখনো না: তার জন্য *A few people* লাগত।" },
+        { "id": "b", "label": "কেউই বাংলা বলে না।", "correct": false, "feedback": "প্রায়: “কেউই না” হলো *nobody*। *few* মানে খুব কম, শূন্য নয়।" },
+        { "id": "c", "label": "প্রায় সবাই বাংলা বলে।", "correct": false, "feedback": "এখনো না: *few* ঠিক উল্টো কথা বলে।" },
+        { "id": "d", "label": "বাংলা বলার মানুষ খুব কম, তার মন একটু খারাপ।", "correct": true, "feedback": "বাহ! একা *few*-তে কমের আফসোস।" }
+      ]
+    }
+  ]
+}
