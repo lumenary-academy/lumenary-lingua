@@ -1,0 +1,438 @@
+{
+  "lesson": "lozhnye-druzya",
+  "exercises": [
+    {
+      "id": "ar-lozhnye-druzya-zhurnal",
+      "type": "choice",
+      "prompt": "*Denis reads a ___ about trains every month.* (Денис каждый месяц читает **журнал** о поездах.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Слово похоже на русское, но это не «лавка».",
+        "Магазин — *shop*. А то, что читают?"
+      ],
+      "solution": "***magazine***: *a magazine about trains*. *Magazine* — журнал, а магазин — *shop* или *store*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*journal shop*",
+          "correct": false,
+          "feedback": "Пока нет: *shop* — это магазин, а читают не его."
+        },
+        {
+          "id": "b",
+          "label": "*magazine*",
+          "correct": true,
+          "feedback": "Верно: *magazine* — журнал."
+        },
+        {
+          "id": "c",
+          "label": "*list*",
+          "correct": false,
+          "feedback": "Пока нет: *list* — «список»."
+        },
+        {
+          "id": "d",
+          "label": "*fabric*",
+          "correct": false,
+          "feedback": "Пока нет: *fabric* — «ткань»."
+        }
+      ]
+    },
+    {
+      "id": "ar-lozhnye-druzya-akkuratnyy",
+      "type": "text",
+      "lang": "en",
+      "prompt": "У Олега на столе всегда порядок. Вставьте одно слово из урока: *Oleg's desk is always very ___.* (Стол у Олега всегда очень **аккуратный**.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Accurate* — «точный», оно не подойдёт.",
+        "Одно слово начинается на *n*, другое — на *t*."
+      ],
+      "solution": "***neat*** или ***tidy***. *Accurate* — «точный, без ошибок», о порядке так не говорят.",
+      "answers": [
+        "neat",
+        "tidy"
+      ],
+      "feedback": [
+        {
+          "match": "accurate",
+          "message": "Почти: *accurate* — «точный». О порядке — *neat* или *tidy*."
+        },
+        {
+          "match": "clean",
+          "message": "Почти: *clean* — «чистый». Нужно слово «аккуратный»."
+        },
+        {
+          "match": "exact",
+          "message": "Пока нет: *exact* — «точный»."
+        }
+      ]
+    },
+    {
+      "id": "ar-lozhnye-druzya-sochuvstvie",
+      "type": "choice",
+      "prompt": "*My boss was very sympathetic when my son was in hospital.* Что это значит?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Сын заболел. Что важно в такой момент от начальника?",
+        "Слово похоже на «симпатичный», но значит другое."
+      ],
+      "solution": "**Начальник отнёсся ко мне с сочувствием.** *Sympathetic* — чуткий, сочувствующий. «Симпатичный» — *nice, cute, good-looking*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Начальник мне очень нравился.",
+          "correct": false,
+          "feedback": "Пока нет: это было бы *I really liked my boss*."
+        },
+        {
+          "id": "b",
+          "label": "Начальник был очень симпатичный.",
+          "correct": false,
+          "feedback": "Почти: так подсказывает русское слово, но смысл другой."
+        },
+        {
+          "id": "c",
+          "label": "Начальник отнёсся ко мне с сочувствием.",
+          "correct": true,
+          "feedback": "Верно: *sympathetic* — сочувствующий."
+        }
+      ]
+    },
+    {
+      "id": "ar-lozhnye-druzya-familiya",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите вопрос, начиная с *What's*: **Как ваша фамилия?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Family* — это «семья».",
+        "Подойдёт *surname*, *last name* или *family name*."
+      ],
+      "solution": "***What's your surname?*** В США чаще *What's your last name?* Понятно и *family name*. Просто *family* — «семья».",
+      "answers": [
+        "What's your surname",
+        "What is your surname",
+        "What's your last name",
+        "What is your last name",
+        "What's your family name",
+        "What is your family name",
+        "What's your surname, please",
+        "What's your last name, please",
+        "What's your family name, please"
+      ],
+      "feedback": [
+        {
+          "match": "What's your family",
+          "message": "Почти: *family* — «семья». Добавьте *name* или возьмите *surname*."
+        },
+        {
+          "match": "What is your family",
+          "message": "Почти: *family* — «семья». Добавьте *name* или возьмите *surname*."
+        },
+        {
+          "match": "What's your name",
+          "message": "Почти: это вопрос об имени. Нужна именно фамилия."
+        },
+        {
+          "match": "How is your surname",
+          "message": "Почти: русское «как» здесь — *what*."
+        }
+      ]
+    },
+    {
+      "id": "ar-lozhnye-druzya-retsept",
+      "type": "choice",
+      "prompt": "В аптеке вас просят: *Can I see your ___, please?* Нужен рецепт на лекарство.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Русский «рецепт» — это два разных английских слова, а третье похожее — вообще чек.",
+        "То, что выписывает врач, начинается на *pre-*."
+      ],
+      "solution": "***prescription***. *Recipe* — рецепт блюда, *receipt* — чек из магазина.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*prescription*",
+          "correct": true,
+          "feedback": "Отлично: рецепт от врача."
+        },
+        {
+          "id": "b",
+          "label": "*recipe*",
+          "correct": false,
+          "feedback": "Почти: *recipe* — рецепт блюда."
+        },
+        {
+          "id": "c",
+          "label": "*receipt*",
+          "correct": false,
+          "feedback": "Почти: *receipt* — чек."
+        },
+        {
+          "id": "d",
+          "label": "*description*",
+          "correct": false,
+          "feedback": "Пока нет: *description* — «описание»."
+        }
+      ]
+    },
+    {
+      "id": "ar-lozhnye-druzya-pretend",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с глаголом *pretend*, в *past simple*: **Дети притворились, что спят.** (*The children… to be asleep*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Глагол правильный: прибавьте *-ed*.",
+        "После *pretend* стоит *to be*."
+      ],
+      "solution": "***The children pretended to be asleep.*** *Pretend* — «притворяться», после него *to* с глаголом.",
+      "answers": [
+        "The children pretended to be asleep",
+        "The kids pretended to be asleep",
+        "Children pretended to be asleep",
+        "The children pretended to be sleeping",
+        "The children pretended they were asleep",
+        "The children pretended that they were asleep"
+      ],
+      "feedback": [
+        {
+          "match": "The children pretend to be asleep",
+          "message": "Почти: нужно прошедшее время: *pretended*."
+        },
+        {
+          "match": "The children pretended be asleep",
+          "message": "Почти: после *pretend* нужно *to*: *to be asleep*."
+        },
+        {
+          "match": "The children pretended to sleep",
+          "message": "Почти: так тоже говорят, но задание просит *to be asleep*."
+        },
+        {
+          "match": "The children pretended being asleep",
+          "message": "Почти: после *pretend* не *-ing*, а *to be*."
+        }
+      ]
+    },
+    {
+      "id": "ar-lozhnye-druzya-aktualnyy",
+      "type": "choice",
+      "prompt": "Как сказать: **Эта тема сегодня очень актуальна**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Actual* — «фактический, действительный».",
+        "Нужно слово, которое значит «важный для сегодняшнего дня»."
+      ],
+      "solution": "***This topic is very relevant today.*** Можно и *topical*. *Actual* и *actually* говорят о том, как дело обстоит на самом деле.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*This topic is very actual today.*",
+          "correct": false,
+          "feedback": "Почти: *actual* — «фактический», так о теме не говорят."
+        },
+        {
+          "id": "b",
+          "label": "*This topic is actually today.*",
+          "correct": false,
+          "feedback": "Пока нет: *actually* — «на самом деле, вообще-то»."
+        },
+        {
+          "id": "c",
+          "label": "*This topic is very accurate today.*",
+          "correct": false,
+          "feedback": "Пока нет: *accurate* — «точный»."
+        },
+        {
+          "id": "d",
+          "label": "*This topic is very relevant today.*",
+          "correct": true,
+          "feedback": "Верно: *relevant* — «актуальный, значимый сейчас»."
+        }
+      ]
+    },
+    {
+      "id": "ar-lozhnye-druzya-fabrika",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с глаголом *work*, в *present simple*: **Моя тётя работает на фабрике.** (Начните с *My aunt*.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Fabric* — «ткань», нужно другое слово.",
+        "Предлог — *in* или *at*, и не забудьте артикль."
+      ],
+      "solution": "***My aunt works in a factory.*** Фабрика — *factory*. *My aunt works in a fabric* значило бы, что она сидит внутри ткани.",
+      "answers": [
+        "My aunt works in a factory",
+        "My aunt works at a factory",
+        "My aunt works in the factory",
+        "My aunt works at the factory"
+      ],
+      "feedback": [
+        {
+          "match": "My aunt works in a fabric",
+          "message": "Почти: *fabric* — «ткань». Фабрика — *factory*."
+        },
+        {
+          "match": "My aunt works at a fabric",
+          "message": "Почти: *fabric* — «ткань». Фабрика — *factory*."
+        },
+        {
+          "match": "My aunt works on a factory",
+          "message": "Почти: «на фабрике» — *in* или *at a factory*."
+        },
+        {
+          "match": "My aunt works in factory",
+          "message": "Почти: нужен артикль: *in **a** factory*."
+        }
+      ]
+    },
+    {
+      "id": "ar-lozhnye-druzya-argument",
+      "type": "choice",
+      "prompt": "*Mum and Dad had an argument about the car.* Что произошло?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Have an argument* — что делают вдвоём?",
+        "Это друг наполовину: иногда «довод», а с *have* другое."
+      ],
+      "solution": "**Родители поспорили из-за машины.** *Have an argument* — поспорить, поссориться. «Довод» — тоже *argument*, но по смыслу здесь не подходит.",
+      "options": [
+        {
+          "id": "a",
+          "label": "У родителей был веский довод насчёт машины.",
+          "correct": false,
+          "feedback": "Почти: *argument* бывает и «довод», но *have an argument* — другое."
+        },
+        {
+          "id": "b",
+          "label": "Родители поспорили из-за машины.",
+          "correct": true,
+          "feedback": "Верно: *have an argument* — поспорить."
+        },
+        {
+          "id": "c",
+          "label": "Родители договорились о машине.",
+          "correct": false,
+          "feedback": "Пока нет: «договориться» — *agree*."
+        }
+      ]
+    },
+    {
+      "id": "ar-lozhnye-druzya-proveryaet",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Контролёр ходит по вагону. Вставьте один глагол в нужной форме: *A man in uniform ___ our tickets every morning.* (Мужчина в форме каждое утро **контролирует** наши билеты.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Control* — «управлять». А билеты проверяют.",
+        "Подлежащее — *a man*, значит, нужно *-s*."
+      ],
+      "solution": "***checks***: *A man in uniform checks our tickets*. «Контролировать» в смысле «проверять» — *check*.",
+      "answers": [
+        "checks",
+        "inspects"
+      ],
+      "feedback": [
+        {
+          "match": "controls",
+          "message": "Почти: *control* — «управлять». Проверять — *check*."
+        },
+        {
+          "match": "check",
+          "message": "Почти: после *a man* нужен глагол с *-s*."
+        },
+        {
+          "match": "control",
+          "message": "Пока нет: *control* — «управлять». Проверять — *check*, и с *-s*."
+        }
+      ]
+    },
+    {
+      "id": "ar-lozhnye-druzya-para",
+      "type": "choice",
+      "prompt": "В какой фразе ложный друг **сбивает с толку**: говорящий явно хотел сказать другое?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Представьте картинку: что буквально сказано?",
+        "Одно слово здесь значит «труп»."
+      ],
+      "solution": "***Our hotel room is in the second corpse.*** *Corpse* — труп. Корпус гостиницы — *building*: *in the second building*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Our hotel room is in the second corpse.*",
+          "correct": true,
+          "feedback": "Отлично: нужно *building*, а не «труп»."
+        },
+        {
+          "id": "b",
+          "label": "*The dress is made of dark blue velvet.*",
+          "correct": false,
+          "feedback": "Пока нет: платье из синего бархата, всё на месте."
+        },
+        {
+          "id": "c",
+          "label": "*She wrote a long novel about her village.*",
+          "correct": false,
+          "feedback": "Пока нет: длинный роман о деревне, всё на месте."
+        },
+        {
+          "id": "d",
+          "label": "*The last decade was good for our family.*",
+          "correct": false,
+          "feedback": "Пока нет: последние десять лет, всё на месте."
+        }
+      ]
+    },
+    {
+      "id": "ar-lozhnye-druzya-ponyala",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с глаголом *realise* или *realize*, в *past simple*: **Лейла поняла, что автобус ушёл.** Закончите фразу: *Leyla … the bus had gone.* (Напишите пропущенные слово или два.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«Вдруг поняла» — правильный глагол, прибавьте *-d*.",
+        "Слово *that* можно поставить, а можно и пропустить."
+      ],
+      "solution": "***realised (that)***: *Leyla realised that the bus had gone*. *Realise* — осознать. В США пишут *realized*. «Реализовать план» — *carry out a plan*.",
+      "answers": [
+        "realised",
+        "realized",
+        "realised that",
+        "realized that"
+      ],
+      "feedback": [
+        {
+          "match": "realise that",
+          "message": "Почти: нужно прошедшее время, прибавьте *-d*."
+        },
+        {
+          "match": "realize that",
+          "message": "Почти: нужно прошедшее время, прибавьте *-d*."
+        },
+        {
+          "match": "understood that",
+          "message": "Почти: смысл близкий, но задание просит *realise*."
+        },
+        {
+          "match": "has realised that",
+          "message": "Почти: задание просит *past simple*, без *has*."
+        }
+      ]
+    }
+  ]
+}
