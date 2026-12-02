@@ -1,0 +1,487 @@
+{
+  "lesson": "numeros-e-datas",
+  "exercises": [
+    {
+      "id": "ep-numeros-e-datas-quinta",
+      "type": "choice",
+      "prompt": "A sua consulta é na **quinta-feira**. Que dia você procura no calendário em espanhol?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Quinta” conta a partir do domingo. Se a semana começar na segunda-feira, que lugar ela ocupa?",
+        "Conte: *lunes, martes, miércoles…*"
+      ],
+      "solution": "***jueves***. O português conta os dias a partir do domingo, por isso a quinta-feira é o quarto dia da semana que começa no *lunes*. Ajuda lembrar: *jueves* vem de Júpiter.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*viernes*",
+          "correct": false,
+          "feedback": "Quase: *viernes* é o quinto dia a contar do *lunes*, mas em português ele é a sexta-feira."
+        },
+        {
+          "id": "b",
+          "label": "*jueves*",
+          "correct": true,
+          "feedback": "Isso mesmo! A quinta-feira é *jueves*."
+        },
+        {
+          "id": "c",
+          "label": "*miércoles*",
+          "correct": false,
+          "feedback": "Ainda não: *miércoles* é a quarta-feira. O dia seguinte é *jueves*."
+        },
+        {
+          "id": "d",
+          "label": "*martes*",
+          "correct": false,
+          "feedback": "Ainda não: *martes* é a terça-feira."
+        }
+      ]
+    },
+    {
+      "id": "ep-numeros-e-datas-na-segunda",
+      "type": "choice",
+      "prompt": "Traduza: **Na segunda-feira tenho aula.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Na segunda” tem uma preposição escondida (em + a). O espanhol a usa com os dias?",
+        "Só o artigo masculino e o nome do dia."
+      ],
+      "solution": "***El lunes tengo clase.*** Com os dias da semana, o espanhol usa só o artigo, sem *en*. No plural, *los lunes* quer dizer “às segundas”, “toda segunda”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*En el lunes tengo clase.*",
+          "correct": false,
+          "feedback": "Quase: o dia está certo. Só sobra o *en*: com os dias, basta o artigo."
+        },
+        {
+          "id": "b",
+          "label": "*La segunda tengo clase.*",
+          "correct": false,
+          "feedback": "Ainda não: *segunda* não é um dia em espanhol. A segunda-feira é *el lunes*."
+        },
+        {
+          "id": "c",
+          "label": "*Los lunes tengo clase.*",
+          "correct": false,
+          "feedback": "Quase: *los lunes* quer dizer “toda segunda”. Aqui é uma só."
+        },
+        {
+          "id": "d",
+          "label": "*El lunes tengo clase.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Artigo, dia e mais nada."
+        }
+      ]
+    },
+    {
+      "id": "ep-numeros-e-datas-veintiuna",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Escreva em espanhol, com o número em letras: **vinte e uma pessoas**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "De 16 a 29, o número se escreve numa palavra só.",
+        "*Personas* é feminino, e *uno* concorda."
+      ],
+      "solution": "***veintiuna personas***. Uma palavra só, e o *uno* final fica no feminino. Com um nome masculino seria *veintiún*: *veintiún libros*.",
+      "answers": [
+        "veintiuna personas"
+      ],
+      "feedback": [
+        {
+          "match": "veintiún personas",
+          "message": "Quase: *veintiún* vai com nomes masculinos. *Personas* é feminino: *veintiuna*."
+        },
+        {
+          "match": "veintiuno personas",
+          "message": "Quase: antes de um nome feminino, *uno* vira *una*: *veintiuna personas*."
+        },
+        {
+          "match": "veinte y una personas",
+          "message": "Quase: de 21 a 29, hoje se escreve uma palavra só: *veintiuna*."
+        },
+        {
+          "match": "vintiuna personas",
+          "message": "Quase: “vinte” é *veinte* em espanhol, com *ei*: *veintiuna*."
+        }
+      ]
+    },
+    {
+      "id": "ep-numeros-e-datas-234",
+      "type": "choice",
+      "prompt": "Como se lê **234** em espanhol?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O português tem dois “e”: “duzentos e trinta e quatro”. O espanhol tem só um *y*.",
+        "O *y* fica entre a dezena e a unidade."
+      ],
+      "solution": "***doscientos treinta y cuatro***. O *y* só une a dezena (*treinta*) e a unidade (*cuatro*). Depois da centena não há nada.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*doscientos treinta y cuatro*",
+          "correct": true,
+          "feedback": "Isso mesmo! Um só *y*, entre a dezena e a unidade."
+        },
+        {
+          "id": "b",
+          "label": "*doscientos y treinta y cuatro*",
+          "correct": false,
+          "feedback": "Quase: sobra o primeiro *y*. Depois da centena, o espanhol não põe nada."
+        },
+        {
+          "id": "c",
+          "label": "*doscientos y treinta cuatro*",
+          "correct": false,
+          "feedback": "Quase: há um só *y*, mas em outro lugar: entre *treinta* e *cuatro*."
+        },
+        {
+          "id": "d",
+          "label": "*doscientos treinta cuatro*",
+          "correct": false,
+          "feedback": "Quase: entre a dezena e a unidade, o *y* é necessário: *treinta y cuatro*."
+        }
+      ]
+    },
+    {
+      "id": "ep-numeros-e-datas-dos-y-media",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Diga em espanhol que horas são, em letras: **São duas e meia.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Antes do número vai o artigo, porque se pensa em *horas*, que é feminino.",
+        "*Dos* não tem feminino."
+      ],
+      "solution": "***Son las dos y media.*** O artigo *las* é obrigatório. O número não muda: *dos*. E a meia hora é *y media*, como em português.",
+      "answers": [
+        "Son las dos y media",
+        "Son las dos y treinta",
+        "Son las dos y media de la tarde",
+        "Son las dos y media de la mañana",
+        "Son las dos y media de la madrugada"
+      ],
+      "feedback": [
+        {
+          "match": "Son dos y media",
+          "message": "Quase: falta o artigo antes da hora: *Son las dos y media*."
+        },
+        {
+          "match": "Son las duas y media",
+          "message": "Quase: *dos* não tem feminino: *Son las dos y media*."
+        },
+        {
+          "match": "Es las dos y media",
+          "message": "Quase: só com *la una* se diz *es*. Com *las dos*, *son*."
+        },
+        {
+          "match": "Son las dos e media",
+          "message": "Quase: o “e” do português é *y*: *Son las dos y media*."
+        }
+      ]
+    },
+    {
+      "id": "ep-numeros-e-datas-a-la-una",
+      "type": "choice",
+      "prompt": "Complete: *La reunión es ___.* (= à uma)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“À” junta duas palavras em português: a preposição e o artigo. Em espanhol elas ficam separadas.",
+        "Só há uma hora no singular."
+      ],
+      "solution": "***a la una***: preposição *a* e artigo *la*, separados. Todas as outras horas vão no plural: *a las dos*, *a las ocho*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*a las una*",
+          "correct": false,
+          "feedback": "Quase: uma hora é singular, então *la*: *a la una*."
+        },
+        {
+          "id": "b",
+          "label": "*en la una*",
+          "correct": false,
+          "feedback": "Quase: o artigo está certo. Para a hora marcada, a preposição é *a*, como em português."
+        },
+        {
+          "id": "c",
+          "label": "*a la una*",
+          "correct": true,
+          "feedback": "Isso mesmo! *A* + *la*, em palavras separadas."
+        },
+        {
+          "id": "d",
+          "label": "*a una*",
+          "correct": false,
+          "feedback": "Quase: falta o artigo da hora: *a la una*."
+        }
+      ]
+    },
+    {
+      "id": "ep-numeros-e-datas-manana",
+      "type": "choice",
+      "prompt": "Uma amiga de Sevilha escreve: *Nos vemos mañana por la mañana.* Quando vocês se veem?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A palavra *mañana* aparece duas vezes, com dois sentidos. Qual delas tem artigo?",
+        "Sem artigo, é “amanhã”. Com artigo, é “a manhã”."
+      ],
+      "solution": "**Amanhã de manhã.** A primeira *mañana*, sem artigo, é “amanhã”. A segunda, com *la*, é “a manhã”. Na América se ouve também *mañana en la mañana*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Amanhã de manhã",
+          "correct": true,
+          "feedback": "Isso mesmo! Primeiro “amanhã”, depois “a manhã”."
+        },
+        {
+          "id": "b",
+          "label": "Todas as manhãs",
+          "correct": false,
+          "feedback": "Ainda não: isso seria *todas las mañanas*. Aqui a primeira *mañana* é “amanhã”."
+        },
+        {
+          "id": "c",
+          "label": "Depois de amanhã",
+          "correct": false,
+          "feedback": "Ainda não: “depois de amanhã” é *pasado mañana*."
+        }
+      ]
+    },
+    {
+      "id": "ep-numeros-e-datas-treinta-y-un",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Diga a sua idade em espanhol, em letras: **Tenho trinta e um anos.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Tenho” é *tengo*. A partir de 31, o número se escreve em três palavras.",
+        "Antes de um nome masculino, *uno* perde o *o* final."
+      ],
+      "solution": "***Tengo treinta y un años.*** *Uno* vira *un* antes de *años*. E *años* leva sempre *ñ*. A ortografia atual também aceita o número numa palavra só, *treintaiún*, mas três palavras é o mais comum.",
+      "answers": [
+        "Tengo treinta y un años",
+        "Yo tengo treinta y un años",
+        "Tengo treintaiún años",
+        "Yo tengo treintaiún años"
+      ],
+      "feedback": [
+        {
+          "match": "Tengo treinta y uno años",
+          "message": "Quase: antes de *años*, *uno* perde o *o*: *treinta y un años*."
+        },
+        {
+          "match": "Tengo treinta e un años",
+          "message": "Quase: o “e” do português é *y*: *treinta y un*."
+        },
+        {
+          "match": "Tengo trinta y un años",
+          "message": "Quase: “trinta” é *treinta*, com *ei*."
+        },
+        {
+          "match": "Tenho treinta y un años",
+          "message": "Quase: “tenho” é *tengo*, com *g*."
+        }
+      ]
+    },
+    {
+      "id": "ep-numeros-e-datas-cuestan",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Pergunte em espanhol, com o verbo *costar*: **Quanto custam os livros?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Custa” ganha um ditongo em espanhol: *cuesta*. E no plural?",
+        "*Cuánto* não muda: ele pergunta pelo preço, não pelos livros."
+      ],
+      "solution": "***¿Cuánto cuestan los libros?*** O verbo concorda com *los libros*, como em português, e tem o ditongo *ue*. *Cuánto* fica no singular.",
+      "answers": [
+        "¿Cuánto cuestan los libros?",
+        "¿Los libros cuánto cuestan?",
+        "¿Los libros, cuánto cuestan?",
+        "Los libros, ¿cuánto cuestan?",
+        "Los libros ¿cuánto cuestan?"
+      ],
+      "feedback": [
+        {
+          "match": "¿Cuánto cuesta los libros?",
+          "message": "Quase: *los libros* é plural: *cuestan*."
+        },
+        {
+          "match": "¿Cuánto costan los libros?",
+          "message": "Quase: falta abrir o ditongo: *cuestan*."
+        },
+        {
+          "match": "¿Cuántos cuestan los libros?",
+          "message": "Quase: *cuánto* pergunta pelo preço e fica no singular."
+        },
+        {
+          "match": "¿Quánto cuestan los libros?",
+          "message": "Quase: quando o *u* se ouve, escreve-se *cu*: *cuánto*."
+        },
+        {
+          "match": "¿Cuánto valen los libros?",
+          "message": "É bom espanhol! Mas o exercício pede o verbo *costar*: *¿Cuánto cuestan los libros?*"
+        }
+      ]
+    },
+    {
+      "id": "ep-numeros-e-datas-lunes-a-viernes",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza: **Trabalho de segunda a sexta.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Os dias têm nome próprio em espanhol: o primeiro vem da Lua, o outro de Vênus / Vénus.",
+        "Nesta expressão, como em português, não é preciso artigo."
+      ],
+      "solution": "***Trabajo de lunes a viernes.*** “Segunda” é *lunes*, e “sexta” é *viernes*. A estrutura *de … a …* é a mesma do português.",
+      "answers": [
+        "Trabajo de lunes a viernes",
+        "Yo trabajo de lunes a viernes",
+        "Trabajo del lunes al viernes",
+        "Yo trabajo del lunes al viernes"
+      ],
+      "feedback": [
+        {
+          "match": "Trabajo de segunda a sexta",
+          "message": "Ainda não: em espanhol, os dias têm nome próprio: *de lunes a viernes*."
+        },
+        {
+          "match": "Trabajo de lunes a jueves",
+          "message": "Quase: *jueves* é a quinta-feira. A sexta-feira é *viernes*."
+        },
+        {
+          "match": "Trabalho de lunes a viernes",
+          "message": "Quase: os dias estão perfeitos. “Trabalho” é *trabajo*, com *j*."
+        },
+        {
+          "match": "Trabajo de lunes para viernes",
+          "message": "Quase: a ligação é com *a*: *de lunes a viernes*."
+        }
+      ]
+    },
+    {
+      "id": "ep-numeros-e-datas-dos-semanas",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Escreva em espanhol, com os números em letras: **duas semanas e dezesseis / dezasseis dias**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Dos* tem uma forma só. E “dia” leva acento em espanhol.",
+        "16 se escreve numa palavra, com a força na última sílaba e terminada em *s*."
+      ],
+      "solution": "***dos semanas y dieciséis días***. *Dos* não tem feminino. *Dieciséis* termina em *s* com a força no fim, e por isso leva acento. Em *días*, o *í* forte se separa do *a*.",
+      "answers": [
+        "dos semanas y dieciséis días"
+      ],
+      "feedback": [
+        {
+          "match": "duas semanas y dieciséis días",
+          "message": "Quase: em espanhol, “dois” e “duas” são a mesma palavra, *dos*."
+        },
+        {
+          "match": "dos semanas e dieciséis días",
+          "message": "Quase: “e” é *y* em espanhol."
+        },
+        {
+          "match": "dos semanas y diez y seis días",
+          "message": "Quase: hoje se escreve numa palavra só: *dieciséis*."
+        },
+        {
+          "match": "dos semanas y dezeséis días",
+          "message": "Quase: o 16 começa como *diez*, com *ie*, e se escreve com *c*: *dieciséis*."
+        }
+      ]
+    },
+    {
+      "id": "ep-numeros-e-datas-quinientas",
+      "type": "choice",
+      "prompt": "Complete: *El libro tiene ___ páginas.* (500)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O 500 é irregular nas duas línguas. Pense em “quinhentos”.",
+        "As centenas concordam com o nome, e *página* é feminino."
+      ],
+      "solution": "***quinientas***: o 500 é irregular, como “quinhentos”, e concorda com *páginas*. As outras duas centenas que enganam são *setecientos* e *novecientos*, sem ditongo no começo.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*cincocientas*",
+          "correct": false,
+          "feedback": "Ainda não: o 500 é irregular, como em português: *quinientas*."
+        },
+        {
+          "id": "b",
+          "label": "*quinientos*",
+          "correct": false,
+          "feedback": "Quase: o número está certo, mas *páginas* é feminino: *quinientas*."
+        },
+        {
+          "id": "c",
+          "label": "*quinhentas*",
+          "correct": false,
+          "feedback": "Quase: é a forma portuguesa. Em espanhol se escreve *ni*, e não “nh”: *quinientas*."
+        },
+        {
+          "id": "d",
+          "label": "*quinientas*",
+          "correct": true,
+          "feedback": "Isso mesmo! Irregular e no feminino."
+        }
+      ]
+    },
+    {
+      "id": "ep-numeros-e-datas-cumpleanos",
+      "type": "choice",
+      "prompt": "Traduza: **O meu aniversário é no dia 2 de junho.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O aniversário de uma pessoa tem um nome próprio em espanhol, com *-s* mesmo no singular.",
+        "“No dia 2” é só o artigo e o número."
+      ],
+      "solution": "***Mi cumpleaños es el 2 de junio.*** *Cumpleaños* leva *-s* também no singular. A data vem só com *el*. E cuidado com *junio* e *julio*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Mi cumpleaños es en el 2 de junio.*",
+          "correct": false,
+          "feedback": "Quase: só sobra o *en*. A data vem só com o artigo: *el 2 de junio*."
+        },
+        {
+          "id": "b",
+          "label": "*Mi cumpleaños es el 2 de junio.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Cumpleaños* com *-s*, e *el* sem preposição."
+        },
+        {
+          "id": "c",
+          "label": "*Mi cumpleaño es el 2 de junio.*",
+          "correct": false,
+          "feedback": "Quase: a palavra tem *-s* mesmo quando é um só: *el cumpleaños*."
+        },
+        {
+          "id": "d",
+          "label": "*Mi cumpleaños es el 2 de julio.*",
+          "correct": false,
+          "feedback": "Quase: a frase está bem montada, mas *julio* é “julho”. “Junho” é *junio*."
+        }
+      ]
+    }
+  ]
+}
