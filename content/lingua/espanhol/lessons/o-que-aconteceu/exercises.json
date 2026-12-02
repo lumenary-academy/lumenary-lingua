@@ -1,0 +1,496 @@
+{
+  "lesson": "o-que-aconteceu",
+  "exercises": [
+    {
+      "id": "ep-o-que-aconteceu-hablo",
+      "type": "choice",
+      "prompt": "Complete: *Anoche mi tía ___ con la profesora.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Quem fala é a tia, e foi ontem à noite.",
+        "A diferença entre “eu falo” e “ela falou” está na força da voz."
+      ],
+      "solution": "*Anoche mi tía* ***habló*** *con la profesora.* A forma de *él, ella, usted* tem a força no fim, e o acento mostra isso. Sem ele, *hablo* é “eu falo”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*hablo*",
+          "correct": false,
+          "feedback": "Quase: sem acento, é “eu falo”, no presente. Falta marcar o fim."
+        },
+        {
+          "id": "b",
+          "label": "*hablé*",
+          "correct": false,
+          "feedback": "Ainda não: *hablé* é “eu falei”. Aqui quem falou foi a tia."
+        },
+        {
+          "id": "c",
+          "label": "*habló*",
+          "correct": true,
+          "feedback": "Isso mesmo! A força no *-ó* diz “ela falou”."
+        },
+        {
+          "id": "d",
+          "label": "*hablou*",
+          "correct": false,
+          "feedback": "Quase: “-ou” é do português. Em espanhol, o fim é um *-ó* sozinho."
+        }
+      ]
+    },
+    {
+      "id": "ep-o-que-aconteceu-comimos",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Ontem comemos peixe.** (comece por *Ayer* e use *comer*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Em português, “comemos” serve para hoje e para ontem. Em espanhol, não.",
+        "Os verbos em -er têm um *i* no passado. E o peixe, no prato, não é *pez*."
+      ],
+      "solution": "***Ayer comimos pescado.*** *Comemos* é o presente; *comimos*, o passado. O peixe que se come é *el pescado*; o peixe na água é *el pez*.",
+      "answers": [
+        "Ayer comimos pescado",
+        "Ayer nosotros comimos pescado",
+        "Ayer nosotras comimos pescado",
+        "Ayer, comimos pescado"
+      ],
+      "feedback": [
+        {
+          "match": "Ayer comemos pescado",
+          "message": "Quase: *comemos* é o presente. No passado, o *e* vira *i*: *comimos*."
+        },
+        {
+          "match": "Ayer comimos pez",
+          "message": "Quase: o verbo está certo. No prato, porém, o peixe se chama *pescado*."
+        },
+        {
+          "match": "Ayer comimos peixe",
+          "message": "Quase: o verbo está certo. “Peixe”, no prato, é *pescado*."
+        },
+        {
+          "match": "Ayer comemos pez",
+          "message": "Ainda não: o passado é *comimos*, e o peixe no prato é *pescado*."
+        }
+      ]
+    },
+    {
+      "id": "ep-o-que-aconteceu-hizo",
+      "type": "choice",
+      "prompt": "Traduza: **Quem fez o bolo?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Quién* pede a forma de *él, ella*.",
+        "A última letra separa *yo* de *él*. E o som tem de ser conservado antes de *o*."
+      ],
+      "solution": "***¿Quién hizo el pastel?*** *Hice* é “fiz”, *hizo* é “fez”. O *c* vira *z* para guardar o som antes de *o*. Conforme o país, o bolo é também *la torta* ou *la tarta*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*¿Quién hice el pastel?*",
+          "correct": false,
+          "feedback": "Quase: *hice* é “fiz”. Para “fez”, mude a última letra."
+        },
+        {
+          "id": "b",
+          "label": "*¿Quién hizo el pastel?*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Hice* (fiz), *hizo* (fez)."
+        },
+        {
+          "id": "c",
+          "label": "*¿Quién fez el pastel?*",
+          "correct": false,
+          "feedback": "Ainda não: “fez” é português. O *f-* de muitos verbos nossos é *h-* em espanhol: *hizo*."
+        },
+        {
+          "id": "d",
+          "label": "*¿Quién hició el pastel?*",
+          "correct": false,
+          "feedback": "Quase: *-ió* é dos verbos regulares. *Hacer* tem forma própria, com a força no começo: *hizo*."
+        }
+      ]
+    },
+    {
+      "id": "ep-o-que-aconteceu-dijeron",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Eles disseram a verdade.** (use *decir*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A raiz de *decir* no passado é *dij-*.",
+        "Depois de *j*, a terminação perde o *i*."
+      ],
+      "solution": "***Dijeron la verdad.*** Depois de *j*, *-ieron* vira *-eron*: *dijeron, trajeron, condujeron*. O sujeito *ellos* pode ficar ou sair.",
+      "answers": [
+        "Dijeron la verdad",
+        "Ellos dijeron la verdad"
+      ],
+      "feedback": [
+        {
+          "match": "Ellos dijieron la verdad",
+          "message": "Quase: depois do *j*, o *i* cai: *dijeron*."
+        },
+        {
+          "match": "Dijieron la verdad",
+          "message": "Quase: depois do *j*, o *i* cai: *dijeron*."
+        },
+        {
+          "match": "Ellos dijeran la verdad",
+          "message": "Quase: “disseram” termina em “-am”, mas em espanhol o fim é *-on*: *dijeron*."
+        },
+        {
+          "match": "Ellos decieron la verdad",
+          "message": "Ainda não: *decir* muda por dentro. A raiz do passado é *dij-*: *dijeron*."
+        }
+      ]
+    },
+    {
+      "id": "ep-o-que-aconteceu-pidio",
+      "type": "choice",
+      "prompt": "Complete: *El abuelo ___ una sopa, comió y ___ la siesta.* (pedir; dormir)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "São verbos em -ir, na terceira pessoa. A vogal da raiz se fecha.",
+        "*e → i*, *o → u*. E sem ditongo."
+      ],
+      "solution": "*El abuelo* ***pidió*** *una sopa, comió y* ***durmió*** *la siesta.* Na terceira pessoa, os verbos em -ir como *pedir* e *dormir* fecham a vogal: *pidió, pidieron; durmió, durmieron*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*pedió* … *dormió*",
+          "correct": false,
+          "feedback": "Quase: a terminação está certa, mas a vogal da raiz se fecha na terceira pessoa."
+        },
+        {
+          "id": "b",
+          "label": "*pide* … *duerme*",
+          "correct": false,
+          "feedback": "Ainda não: são formas do presente, e *comió* mostra que a história é passada."
+        },
+        {
+          "id": "c",
+          "label": "*pediu* … *dormiu*",
+          "correct": false,
+          "feedback": "Ainda não: “-iu” é do português. Em espanhol, *-ió*, e a vogal da raiz muda."
+        },
+        {
+          "id": "d",
+          "label": "*pidió* … *durmió*",
+          "correct": true,
+          "feedback": "Isso mesmo! *e → i* e *o → u*, só na terceira pessoa."
+        }
+      ]
+    },
+    {
+      "id": "ep-o-que-aconteceu-llegue",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Cheguei à estação às oito.** (use *llegar*; hora por extenso)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O truque de escrita é o mesmo de “cheguei”: um *u* mudo.",
+        "*Llegar* + *a* + lugar; *a las* + hora."
+      ],
+      "solution": "***Llegué a la estación a las ocho.*** O *u* mudo guarda o som do *g*, o *-é* leva acento, e nada se junta: *a la*, *a las*.",
+      "answers": [
+        "Llegué a la estación a las ocho",
+        "Yo llegué a la estación a las ocho",
+        "A las ocho llegué a la estación",
+        "Llegué a las ocho a la estación"
+      ],
+      "feedback": [
+        {
+          "match": "Llegé a la estación a las ocho",
+          "message": "Quase: sem o *u*, o *g* soaria como um *j*. Escreve-se *llegué*."
+        },
+        {
+          "match": "Llegué en la estación a las ocho",
+          "message": "Quase: depois de *llegar*, o lugar vem com *a*: *llegué a la estación*."
+        },
+        {
+          "match": "Lleguei a la estación a las ocho",
+          "message": "Quase: “-ei” é do português. Em espanhol, só *-é*: *llegué*."
+        },
+        {
+          "match": "Chegué a la estación a las ocho",
+          "message": "Quase: muitas palavras com “ch-” em português têm *ll-* em espanhol: “chegar” é *llegar*, “chave” é *llave*."
+        }
+      ]
+    },
+    {
+      "id": "ep-o-que-aconteceu-hace",
+      "type": "choice",
+      "prompt": "Traduza: **Conheci o Tomás há três anos.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Tomás é uma pessoa: o que vem antes?",
+        "“Há três anos” ou “faz três anos”: qual das duas ajuda mais?"
+      ],
+      "solution": "***Conocí a Tomás hace tres años.*** A pessoa leva *a*, e o tempo que passou se diz com *hace*, do verbo *hacer*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Conocí a Tomás hace tres años.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *A* diante da pessoa, e *hace* para o tempo que passou."
+        },
+        {
+          "id": "b",
+          "label": "*Conocí a Tomás hay tres años.*",
+          "correct": false,
+          "feedback": "Quase: *hay* é “há” no sentido de existir. Para o tempo, é *hace*."
+        },
+        {
+          "id": "c",
+          "label": "*Conocí el Tomás hace tres años.*",
+          "correct": false,
+          "feedback": "Quase: *hace* está certo. Diante de uma pessoa, porém, vem *a*, e não o artigo: *a Tomás*."
+        },
+        {
+          "id": "d",
+          "label": "*Conocí Tomás en tres años.*",
+          "correct": false,
+          "feedback": "Ainda não: falta o *a* diante da pessoa, e “há três anos” é *hace tres años*."
+        }
+      ]
+    },
+    {
+      "id": "ep-o-que-aconteceu-anoche",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Vi o Pedro ontem à noite.** (diga “ontem à noite” numa só palavra)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Em espanhol, o que vem antes de “Pedro” não é um artigo.",
+        "“Ontem à noite” começa por *a* e contém *noche*."
+      ],
+      "solution": "***Vi a Pedro anoche.*** O *a* é a preposição que vem diante de pessoas, com homens e com mulheres. *Vi* não leva acento.",
+      "answers": [
+        "Vi a Pedro anoche",
+        "Anoche vi a Pedro",
+        "Yo vi a Pedro anoche",
+        "Anoche yo vi a Pedro",
+        "Yo anoche vi a Pedro",
+        "Anoche, vi a Pedro"
+      ],
+      "feedback": [
+        {
+          "match": "Vi Pedro anoche",
+          "message": "Quase: diante de uma pessoa vem *a*: *Vi a Pedro*."
+        },
+        {
+          "match": "Vi el Pedro anoche",
+          "message": "Quase: o “o” de “vi o Pedro” é artigo. Em espanhol, vem a preposição *a*: *Vi a Pedro*."
+        },
+        {
+          "match": "Vi al Pedro anoche",
+          "message": "Quase: *al* esconde um artigo (a + el), e em geral o nome da pessoa vem sem ele: *Vi a Pedro*."
+        },
+        {
+          "match": "Vi a Pedro ayer a la noche",
+          "message": "Entende-se, e há países onde se fala assim. Aqui se pede uma só palavra: *anoche*."
+        }
+      ]
+    },
+    {
+      "id": "ep-o-que-aconteceu-hubo",
+      "type": "choice",
+      "prompt": "Traduza: **Ontem houve dois acidentes.** (ou: “Ontem teve dois acidentes.”)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "É o passado de *hay*.",
+        "*Hay* tem singular e plural, ou uma forma só?"
+      ],
+      "solution": "***Ayer hubo dos accidentes.*** *Hubo* é o passado de *hay* e, como ele, tem uma forma só, mesmo com um plural depois.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Ayer tuvo dos accidentes.*",
+          "correct": false,
+          "feedback": "Quase: *tuvo* precisa de um dono (“ele teve”). Para “houve”, use *hubo*."
+        },
+        {
+          "id": "b",
+          "label": "*Ayer hay dos accidentes.*",
+          "correct": false,
+          "feedback": "Ainda não: *hay* é o presente. O passado é outra forma do mesmo verbo."
+        },
+        {
+          "id": "c",
+          "label": "*Ayer hubo dos accidentes.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Uma forma só, para um ou para muitos."
+        },
+        {
+          "id": "d",
+          "label": "*Ayer houve dos accidentes.*",
+          "correct": false,
+          "feedback": "Quase: a ideia é essa, mas a forma espanhola é *hubo*."
+        }
+      ]
+    },
+    {
+      "id": "ep-o-que-aconteceu-lo-vi",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Alguém pergunta: *¿Viste a Rubén?* Responda em espanhol: **Sim, eu o vi ontem.** / **Sim, vi-o ontem.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O pronome é *lo*. Onde ele fica em espanhol?",
+        "Antes do verbo, separado: *Sí, … … ayer.*"
+      ],
+      "solution": "***Sí, lo vi ayer.*** O pronome vem antes do verbo e separado, em todos os países. Na Espanha também se ouve *le vi*, quando se trata de um homem.",
+      "answers": [
+        "Sí, lo vi ayer",
+        "Sí lo vi ayer",
+        "Lo vi ayer",
+        "Sí, yo lo vi ayer",
+        "Sí, ayer lo vi",
+        "Sí, lo vi",
+        "Sí, le vi ayer",
+        "Sí le vi ayer",
+        "Le vi ayer"
+      ],
+      "feedback": [
+        {
+          "match": "Sí, vi lo ayer",
+          "message": "Quase: o pronome é esse, mas vem antes do verbo: *lo vi*."
+        },
+        {
+          "match": "Sí, vilo ayer",
+          "message": "Quase: com o verbo conjugado, o pronome não se pega ao fim: *lo vi*."
+        },
+        {
+          "match": "Sí, vi él ayer",
+          "message": "Quase: no lugar de “vi ele”, o espanhol diz *lo vi*."
+        },
+        {
+          "match": "Sí, o vi ayer",
+          "message": "Quase: o lugar está certo; o pronome espanhol é *lo*."
+        }
+      ]
+    },
+    {
+      "id": "ep-o-que-aconteceu-ano-pasado",
+      "type": "choice",
+      "prompt": "Traduza: **No ano passado fomos a Cochabamba.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Que preposição leva *el año pasado*?",
+        "“Fomos” tem um *i* em espanhol, e o destino vem com *a*."
+      ],
+      "solution": "***El año pasado fuimos a Cochabamba.*** *El año pasado* e *la semana pasada* vêm sem preposição. “Fomos” é *fuimos*, e o destino leva *a*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*No año pasado fuimos a Cochabamba.*",
+          "correct": false,
+          "feedback": "Quase: o verbo está certo, mas *no* em espanhol é “não”. Basta *El año pasado*."
+        },
+        {
+          "id": "b",
+          "label": "*El año pasado fomos a Cochabamba.*",
+          "correct": false,
+          "feedback": "Quase: o começo está certo. “Fomos” é *fuimos*."
+        },
+        {
+          "id": "c",
+          "label": "*El año pasado fuimos en Cochabamba.*",
+          "correct": false,
+          "feedback": "Quase: com *ir*, o destino vem com *a*, mesmo onde o português fala “fomos em”."
+        },
+        {
+          "id": "d",
+          "label": "*El año pasado fuimos a Cochabamba.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Sem preposição no tempo, com *a* no lugar."
+        }
+      ]
+    },
+    {
+      "id": "ep-o-que-aconteceu-trajo",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Ela trouxe as chaves.** (use *traer*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“Eu trouxe” e “ela trouxe” são iguais em português. Em espanhol, a última letra separa as duas.",
+        "A raiz é *traj-*. E “chave” começa por *ll-*."
+      ],
+      "solution": "***Trajo las llaves.*** *Traje* é “eu trouxe”; *trajo*, “ela trouxe”. Nenhuma das duas leva acento. “Chaves” é *llaves*.",
+      "answers": [
+        "Trajo las llaves",
+        "Ella trajo las llaves"
+      ],
+      "feedback": [
+        {
+          "match": "Ella traje las llaves",
+          "message": "Quase: *traje* é “eu trouxe”. Com *ella*, termina em *-o*: *trajo*."
+        },
+        {
+          "match": "Ella trajo las chaves",
+          "message": "Quase: o verbo está certo. “Chaves” é *llaves*."
+        },
+        {
+          "match": "Ella trayó las llaves",
+          "message": "Quase: *traer* não segue *leer*. A raiz do passado é *traj-*: *trajo*."
+        },
+        {
+          "match": "Ella llevó las llaves",
+          "message": "Quase: *llevó* é “levou”. “Trouxe” vem de *traer*: *trajo*."
+        }
+      ]
+    },
+    {
+      "id": "ep-o-que-aconteceu-historia",
+      "type": "choice",
+      "prompt": "Em qual destas histórias todos os verbos estão na forma certa?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Confira, em cada frase, quem faz cada ação.",
+        "*Tuve* e *pude* são de *yo*; *puso* e *trajo* são de *él, ella*. Veja também *e → i* e os acentos."
+      ],
+      "solution": "***Ayer tuve un problema: no pude abrir la puerta, y mi vecina me trajo una llave.*** *Tuve* e *pude* são de *yo*; *trajo*, de *ella*. Nenhuma delas leva acento.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Ayer tuvo un problema: yo no pudo abrir la puerta, y mi vecina me traje una llave.*",
+          "correct": false,
+          "feedback": "Quase: as letras finais estão trocadas. *-e* é de *yo*; *-o*, de *ella*."
+        },
+        {
+          "id": "b",
+          "label": "*Ayer tuve un problema: no pude abrir la puerta, y mi vecina me trajo una llave.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *-e* para *yo*, *-o* para *ella*, sem acento."
+        },
+        {
+          "id": "c",
+          "label": "*Ayer tive un problema: no pude abrir la puerta, y mi vecina me trouxe una llave.*",
+          "correct": false,
+          "feedback": "Ainda não: “tive” e “trouxe” são português. Em espanhol, *tuve* e *trajo*."
+        },
+        {
+          "id": "d",
+          "label": "*Ayer tuve un problema: no podí abrir la puerta, y mi vecina me trajó una llave.*",
+          "correct": false,
+          "feedback": "Quase: *poder* muda por dentro (*pude*), e *trajo* tem a força no começo, sem acento."
+        }
+      ]
+    }
+  ]
+}
