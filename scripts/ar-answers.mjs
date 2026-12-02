@@ -67,8 +67,8 @@ const french = (s) =>
   s
     .replace(/sh/g, "ch")
     .replace(/Sh/g, "Ch")
-    .replace(/(?<!o)u+/g, "ou")
-    .replace(/(?<!O)Uu*/g, "Ou");
+    .replace(/Uu*/g, "Ou")
+    .replace(/(?<![oO])u+/g, "ou");
 
 /** A transliteration: as written, then as an ASCII keyboard types it. */
 function latinVariants(answer, locale) {
