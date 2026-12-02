@@ -1,0 +1,459 @@
+{
+  "lesson": "vremya-i-vid",
+  "exercises": [
+    {
+      "id": "ar-vremya-i-vid-sdaval",
+      "type": "choice",
+      "prompt": "**Вера вчера сдавала экзамен по физике. Результат будет в среду.** Как сказать первую фразу?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Сдала Вера или нет, ещё не известно.",
+        "*Pass* — уже «сдать». Нужен другой глагол."
+      ],
+      "solution": "***Vera took a physics exam yesterday.*** «Сдавать» — *take*, «сдать» — *pass*. Попытку и успех называют разные глаголы.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Vera passed a physics exam yesterday.*",
+          "correct": false,
+          "feedback": "Почти: *passed* — «сдала», а результата ещё нет."
+        },
+        {
+          "id": "b",
+          "label": "*Vera was passing a physics exam yesterday.*",
+          "correct": false,
+          "feedback": "Пока нет: *pass* значит успех, форма на *-ing* попыткой его не делает."
+        },
+        {
+          "id": "c",
+          "label": "*Vera gave a physics exam yesterday.*",
+          "correct": false,
+          "feedback": "Почти: так обычно говорят о том, кто проводит экзамен. «Сдавать» — *take*."
+        },
+        {
+          "id": "d",
+          "label": "*Vera took a physics exam yesterday.*",
+          "correct": true,
+          "feedback": "Верно: *take an exam* — «сдавать»."
+        }
+      ]
+    },
+    {
+      "id": "ar-vremya-i-vid-dochital",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с глаголами *finish* и *paint*, в *past simple*: **Они докрасили забор.** (*the fence*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Приставка «до-» — это глагол *finish*.",
+        "После *finish* — форма на *-ing*."
+      ],
+      "solution": "***They finished painting the fence.*** «До-» передаёт *finish*, а после него *-ing*.",
+      "answers": [
+        "They finished painting the fence"
+      ],
+      "feedback": [
+        {
+          "match": "They finished to paint the fence",
+          "message": "Почти: после *finish* не *to*, а форма на *-ing*."
+        },
+        {
+          "match": "They finished paint the fence",
+          "message": "Почти: второму глаголу нужно *-ing*."
+        },
+        {
+          "match": "They painted the fence",
+          "message": "Почти: так потерялось «до-». Нужен *finish*."
+        },
+        {
+          "match": "They have finished painting the fence",
+          "message": "Почти: задание просит *past simple*."
+        }
+      ]
+    },
+    {
+      "id": "ar-vremya-i-vid-fakt",
+      "type": "choice",
+      "prompt": "**Вы вчера поливали цветы?** (Хочу знать, полили их или нет.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Речь о факте, а не о картине в какой-то миг.",
+        "*Yesterday* — время названо."
+      ],
+      "solution": "***Did you water the flowers yesterday?*** Несовершенный вид здесь называет факт, поэтому *past simple*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Were you watering the flowers yesterday?*",
+          "correct": false,
+          "feedback": "Почти: это вопрос о том, чем вы были заняты. А нужен факт."
+        },
+        {
+          "id": "b",
+          "label": "*Did you water the flowers yesterday?*",
+          "correct": true,
+          "feedback": "Верно: вопрос о факте — *past simple*."
+        },
+        {
+          "id": "c",
+          "label": "*Have you watered the flowers yesterday?*",
+          "correct": false,
+          "feedback": "Почти: с *yesterday* форма с *have* не дружит."
+        },
+        {
+          "id": "d",
+          "label": "*Had you been watering the flowers yesterday?*",
+          "correct": false,
+          "feedback": "Пока нет: эта форма нужна, когда есть второе прошедшее событие."
+        }
+      ]
+    },
+    {
+      "id": "ar-vremya-i-vid-k-vtorniku",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте глагол *write* (три слова): *By Tuesday Marina ___ the whole report.* (К вторнику Марина **напишет** весь отчёт.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Срок назван: *by Tuesday*. Оглянемся из вторника назад.",
+        "*Will have* и третья форма глагола."
+      ],
+      "solution": "***will have written***: «сделает к сроку» — *future perfect*.",
+      "answers": [
+        "will have written"
+      ],
+      "feedback": [
+        {
+          "match": "will write",
+          "message": "Почти: слов два, и пропал взгляд назад из вторника. Нужно *will have…*"
+        },
+        {
+          "match": "will have wrote",
+          "message": "Почти: нужна третья форма: *write — wrote — written*."
+        },
+        {
+          "match": "will be writing",
+          "message": "Почти: это «будет писать» в тот момент. А отчёт к вторнику готов."
+        },
+        {
+          "match": "has been written",
+          "message": "Пока нет: это пассив в настоящем. Нужно будущее, *will have…*"
+        }
+      ]
+    },
+    {
+      "id": "ar-vremya-i-vid-prihodila",
+      "type": "choice",
+      "prompt": "Соседка говорит: **Пока вас не было, приходил почтальон.** (Пришёл и ушёл.) Что выбрать?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Почтальона уже нет.",
+        "*Has come* значило бы «пришёл и сейчас здесь»."
+      ],
+      "solution": "***The postman came by while you were out.*** Действие туда и обратно — *came by*. *The postman has come* сказало бы, что он у двери.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The postman came by while you were out.*",
+          "correct": true,
+          "feedback": "Отлично: зашёл и ушёл."
+        },
+        {
+          "id": "b",
+          "label": "*The postman has come while you were out.*",
+          "correct": false,
+          "feedback": "Почти: *has come* — он здесь сейчас, да и момент в прошлом назван."
+        },
+        {
+          "id": "c",
+          "label": "*The postman was coming by while you were out.*",
+          "correct": false,
+          "feedback": "Почти: вышло «был в пути», но не сказано, что пришёл."
+        }
+      ]
+    },
+    {
+      "id": "ar-vremya-i-vid-let",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте глагол *work* (четыре слова): *Next June David ___ here for ten years.* (В июне **будет** десять лет, **как** Давид здесь **работает**.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Самая длинная форма: *will have been…*",
+        "Процесс: в конце *-ing*."
+      ],
+      "solution": "***will have been working***: в будущем июне оглянемся назад (*will have*), а работа всё идёт (*been working*).",
+      "answers": [
+        "will have been working"
+      ],
+      "feedback": [
+        {
+          "match": "will be working",
+          "message": "Почти: не хватает взгляда назад, *have been*."
+        },
+        {
+          "match": "will have worked",
+          "message": "Почти: так тоже говорят, но слов три. Нужны четыре."
+        },
+        {
+          "match": "has been working",
+          "message": "Почти: это о настоящем. Речь о будущем июне."
+        }
+      ]
+    },
+    {
+      "id": "ar-vremya-i-vid-vechno",
+      "type": "choice",
+      "prompt": "*Maxim is always leaving his cup on my desk.* Что чувствует тот, кто это говорит?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Сравните с *Maxim always leaves his cup on my desk*.",
+        "*Always* вместе с *-ing* — это русское «вечно»."
+      ],
+      "solution": "**Досаду.** *Always* с формой на *-ing* — «вечно он оставляет». Без чувства было бы *always leaves*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ничего: это просто расписание.",
+          "correct": false,
+          "feedback": "Почти: для спокойного факта хватило бы *always leaves*."
+        },
+        {
+          "id": "b",
+          "label": "Радость: чашка появилась впервые.",
+          "correct": false,
+          "feedback": "Пока нет: *always* говорит о частом действии."
+        },
+        {
+          "id": "c",
+          "label": "Досаду: вечно он оставляет свою чашку.",
+          "correct": true,
+          "feedback": "Верно: «вечно» с лёгкой досадой."
+        }
+      ]
+    },
+    {
+      "id": "ar-vremya-i-vid-skolko",
+      "type": "choice",
+      "prompt": "*Look at your hands! ___ the car?* (Руки в машинном масле: видно, чем вы были заняты.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Важен не результат, а след недавнего занятия.",
+        "Занятие с *have* и *-ing*."
+      ],
+      "solution": "***Have you been repairing***: виден след процесса. *Have you repaired* спрашивало бы, готова ли машина.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Have you been repairing*",
+          "correct": true,
+          "feedback": "Отлично: след процесса — *have been* и *-ing*."
+        },
+        {
+          "id": "b",
+          "label": "*Had you repaired*",
+          "correct": false,
+          "feedback": "Пока нет: второго события в прошлом здесь нет."
+        },
+        {
+          "id": "c",
+          "label": "*Do you repair*",
+          "correct": false,
+          "feedback": "Пока нет: это вопрос о привычке или работе."
+        },
+        {
+          "id": "d",
+          "label": "*Will you have repaired*",
+          "correct": false,
+          "feedback": "Пока нет: это о будущем сроке."
+        }
+      ]
+    },
+    {
+      "id": "ar-vremya-i-vid-zavtra",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, начиная с *This time tomorrow*, с *we'll* и глаголом *swim*: **Завтра в это время мы будем плавать в озере.** (*in the lake*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Мы окажемся внутри действия: нужна форма на *-ing*.",
+        "*Swim — swimming*: буква *m* удваивается."
+      ],
+      "solution": "***This time tomorrow we'll be swimming in the lake.*** В определённый миг будущего — *will be* и *-ing*.",
+      "answers": [
+        "This time tomorrow we'll be swimming in the lake",
+        "This time tomorrow we will be swimming in the lake",
+        "This time tomorrow, we'll be swimming in the lake",
+        "This time tomorrow, we will be swimming in the lake"
+      ],
+      "feedback": [
+        {
+          "match": "This time tomorrow we'll swim in the lake",
+          "message": "Почти: нужна картина в этот миг: *we'll be…-ing*."
+        },
+        {
+          "match": "This time tomorrow we'll be swiming in the lake",
+          "message": "Почти: в *swimming* две *m*."
+        },
+        {
+          "match": "This time tomorrow we'll swimming in the lake",
+          "message": "Почти: потерялось *be*."
+        }
+      ]
+    },
+    {
+      "id": "ar-vremya-i-vid-byvalo",
+      "type": "choice",
+      "prompt": "Где *would* («бывало») **не подходит**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Would* годится для повторяющихся действий.",
+        "Найдите не действие, а состояние."
+      ],
+      "solution": "***When I was small, we would have a dog.*** Иметь собаку — состояние, поэтому нужно *used to have*. Остальное — повторявшиеся действия.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Every Sunday Grandpa would make pancakes.*",
+          "correct": false,
+          "feedback": "Пока нет: здесь *would* на месте: действие повторялось. Ищите состояние."
+        },
+        {
+          "id": "b",
+          "label": "*When I was small, we would have a dog.*",
+          "correct": true,
+          "feedback": "Верно: собака была всё время, это состояние. Нужно *used to have*."
+        },
+        {
+          "id": "c",
+          "label": "*After school they would run to the river.*",
+          "correct": false,
+          "feedback": "Пока нет: здесь *would* на месте: бегали каждый день. Ищите состояние."
+        },
+        {
+          "id": "d",
+          "label": "*On rainy days she would tell us stories.*",
+          "correct": false,
+          "feedback": "Пока нет: здесь *would* на месте: рассказывала не раз. Ищите состояние."
+        }
+      ]
+    },
+    {
+      "id": "ar-vremya-i-vid-chut-ne",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте одно слово (не *almost*): *Rustam slipped and ___ fell into the river.* (…и **чуть не** упал в реку.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Слово похоже на *near*.",
+        "Отрицания здесь нет, хотя по-русски есть «не»."
+      ],
+      "solution": "***nearly***: «чуть не упал» — *nearly fell*. Он не упал, но отрицания в английской фразе нет.",
+      "answers": [
+        "nearly"
+      ],
+      "feedback": [
+        {
+          "match": "near",
+          "message": "Почти: нужно наречие на *-ly*."
+        },
+        {
+          "match": "almost",
+          "message": "Почти: слово верное, но задание просит другое."
+        },
+        {
+          "match": "nearly not",
+          "message": "Почти: «не» по-английски исчезает."
+        },
+        {
+          "match": "hardly",
+          "message": "Пока нет: *hardly fell* — «едва упал». Нужно «почти»."
+        }
+      ]
+    },
+    {
+      "id": "ar-vremya-i-vid-smeyalis",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с глаголом *keep*, в *past simple*: **Дети продолжали смеяться.** (*the children*, *laugh*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Keep — kept*.",
+        "После *keep* — форма на *-ing*."
+      ],
+      "solution": "***The children kept laughing.*** «Продолжать» — *keep*, и дальше *-ing*. Можно и *kept on laughing*.",
+      "answers": [
+        "The children kept laughing",
+        "The children kept on laughing"
+      ],
+      "feedback": [
+        {
+          "match": "The children kept to laugh",
+          "message": "Почти: после *keep* не *to*, а *-ing*."
+        },
+        {
+          "match": "The children keeped laughing",
+          "message": "Почти: глагол неправильный: *keep — kept*."
+        },
+        {
+          "match": "The children kept laugh",
+          "message": "Почти: второму глаголу нужно *-ing*."
+        },
+        {
+          "match": "Children kept laughing",
+          "message": "Почти: речь об определённых детях, нужен *the*."
+        }
+      ]
+    },
+    {
+      "id": "ar-vremya-i-vid-grubit",
+      "type": "choice",
+      "prompt": "Спокойный малыш сегодня вдруг **упрямится**. Что скажет мама?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Это не характер, а поведение прямо сейчас.",
+        "У *be* тоже бывает форма на *-ing*."
+      ],
+      "solution": "***He's being stubborn today.*** *He's stubborn* — такой характер, *he's being stubborn* — так ведёт себя сейчас.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*He's stubborn.*",
+          "correct": false,
+          "feedback": "Почти: это о характере, а он спокойный."
+        },
+        {
+          "id": "b",
+          "label": "*He's been stubborn since birth.*",
+          "correct": false,
+          "feedback": "Пока нет: «с рождения» — снова о характере."
+        },
+        {
+          "id": "c",
+          "label": "*He stubborns today.*",
+          "correct": false,
+          "feedback": "Пока нет: *stubborn* — прилагательное, окончания *-s* у него не бывает."
+        },
+        {
+          "id": "d",
+          "label": "*He's being stubborn today.*",
+          "correct": true,
+          "feedback": "Отлично: поведение сейчас — *is being*."
+        }
+      ]
+    }
+  ]
+}
