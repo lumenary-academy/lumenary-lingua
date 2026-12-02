@@ -1,0 +1,502 @@
+{
+  "lesson": "discurso-indireto",
+  "exercises": [
+    {
+      "id": "ep-discurso-indireto-dijo-que",
+      "type": "choice",
+      "prompt": "Traduza: **A Rosa falou que está doente. / A Rosa disse que está doente.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Depois vem *que* e uma frase inteira.",
+        "*Hablar* nunca é seguido de *que*."
+      ],
+      "solution": "***Rosa dijo que está enferma.*** Para contar o que alguém disse, o verbo é *decir*. *Hablar* fica para *hablar con*, *hablar de*, *hablar español*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Rosa habló que está enferma.*",
+          "correct": false,
+          "feedback": "Quase: é o “falou que” do Brasil. Em espanhol, com *que*, o verbo é *decir*."
+        },
+        {
+          "id": "b",
+          "label": "*Rosa charló que está enferma.*",
+          "correct": false,
+          "feedback": "Ainda não: *charlar* é “conversar”."
+        },
+        {
+          "id": "c",
+          "label": "*Rosa dijo que está enferma.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Decir que*. Como ela ainda está doente, *está* pode ficar no presente."
+        },
+        {
+          "id": "d",
+          "label": "*Rosa falló que está enferma.*",
+          "correct": false,
+          "feedback": "Ainda não: *fallar* parece “falar”, mas quer dizer “falhar”."
+        }
+      ]
+    },
+    {
+      "id": "ep-discurso-indireto-estaba",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Elena diz: *Estoy cansada.* Conte no passado: *Elena dijo que ___ cansada.* (escreva só o verbo)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Dijo* está no passado: o presente dá um passo atrás.",
+        "Imperfeito de *estar*, com *b*."
+      ],
+      "solution": "*Elena dijo que* ***estaba*** *cansada.* O presente *estoy* passa ao imperfeito *estaba*.",
+      "answers": [
+        "estaba",
+        "ella estaba",
+        "Elena dijo que estaba cansada",
+        "Elena dijo que ella estaba cansada"
+      ],
+      "feedback": [
+        {
+          "match": "estava",
+          "message": "Quase: é o tempo certo, com a letra do português. Em espanhol, *estaba*, com *b*."
+        },
+        {
+          "match": "estuvo",
+          "message": "Quase: *estuvo* conta um fato que começou e acabou. Para *estoy*, o passo atrás é *estaba*."
+        },
+        {
+          "match": "está",
+          "message": "Quase: *está* serve se ela ainda está cansada agora. Para um relato no passado, *estaba*."
+        }
+      ]
+    },
+    {
+      "id": "ep-discurso-indireto-volveria",
+      "type": "choice",
+      "prompt": "Em março, em Lima, Sonia disse: *Mañana volveré aquí.* Você conta isso meses depois, em Maputo.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Volveré* é futuro. No passado, o futuro passa ao condicional.",
+        "*Mañana* e *aquí* já não servem: é outro dia e outro lugar."
+      ],
+      "solution": "***Sonia dijo que al día siguiente volvería allí.*** *Volveré → volvería, mañana → al día siguiente, aquí → allí*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Sonia dijo que mañana volverá aquí.*",
+          "correct": false,
+          "feedback": "Ainda não: assim parece que ela volta amanhã a Maputo."
+        },
+        {
+          "id": "b",
+          "label": "*Sonia dijo que al día siguiente volvería allí.*",
+          "correct": true,
+          "feedback": "Isso mesmo! O verbo, o dia e o lugar mudaram."
+        },
+        {
+          "id": "c",
+          "label": "*Sonia dijo que en el día siguiente volvería allí.*",
+          "correct": false,
+          "feedback": "Quase: o verbo e o lugar estão certos. Mas “no dia seguinte” é *al día siguiente*."
+        },
+        {
+          "id": "d",
+          "label": "*Sonia dijo que al día siguiente volviera allí.*",
+          "correct": false,
+          "feedback": "Quase: com *volviera*, ela pede que alguém volte. Aqui ela só informa."
+        }
+      ]
+    },
+    {
+      "id": "ep-discurso-indireto-si-hambre",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Perguntou-me se eu tinha fome. / Me perguntou se eu estava com fome.** (comece com *Me preguntó* e use *tener*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O “se” da pergunta não é *se*.",
+        "Imperfeito de *tener*, com acento."
+      ],
+      "solution": "***Me preguntó si tenía hambre.*** O “se” da pergunta é *si*, e *¿Tienes hambre?* passa a *tenía hambre*.",
+      "answers": [
+        "Me preguntó si tenía hambre",
+        "Me preguntó si yo tenía hambre",
+        "Me preguntó si tenía yo hambre",
+        "Me preguntó que si tenía hambre",
+        "Me preguntó que si yo tenía hambre",
+        "Me preguntó él si tenía hambre",
+        "Me preguntó ella si tenía hambre"
+      ],
+      "feedback": [
+        {
+          "match": "Me preguntó se tenía hambre",
+          "message": "Quase: o “se” da pergunta é *si*. *Se* é o de *se levanta*."
+        },
+        {
+          "match": "Me preguntó si tenía fome",
+          "message": "Quase: só falta a palavra *hambre*."
+        },
+        {
+          "match": "Me preguntó si estaba con hambre",
+          "message": "Quase: a pergunta está bem contada. Para a fome, o espanhol usa *tener*: *tenía hambre*."
+        },
+        {
+          "match": "Me preguntó si tengo hambre",
+          "message": "Quase: *tengo* serve se a pergunta é de agora mesmo. Para “tinha”, *tenía*."
+        }
+      ]
+    },
+    {
+      "id": "ep-discurso-indireto-que-vengas",
+      "type": "choice",
+      "prompt": "*Mi abuela dice que vengas el domingo.* O que a avó quer?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Vengas* é subjuntivo.",
+        "*Decir que* tem duas caras: com o indicativo informa, com o subjuntivo pede."
+      ],
+      "solution": "Ela **pede** que você venha: “diz para vires / para você vir no domingo”. Para informar, seria *dice que vienes el domingo*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ela convida: “Diz para vires / para você vir no domingo”.",
+          "correct": true,
+          "feedback": "Isso mesmo! *Decir que* + subjuntivo é um pedido."
+        },
+        {
+          "id": "b",
+          "label": "Ela informa: “Diz que vens / que você vem no domingo”.",
+          "correct": false,
+          "feedback": "Quase: isso seria *dice que vienes*, no indicativo."
+        },
+        {
+          "id": "c",
+          "label": "Ela duvida: “Talvez venhas / você venha no domingo”.",
+          "correct": false,
+          "feedback": "Ainda não: para duvidar, *duda que vengas*."
+        },
+        {
+          "id": "d",
+          "label": "Ela pergunta se vens / se você vem no domingo.",
+          "correct": false,
+          "feedback": "Ainda não: uma pergunta contada leva *si*: *pregunta si vienes*."
+        }
+      ]
+    },
+    {
+      "id": "ep-discurso-indireto-comprara",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **O meu pai pediu para eu comprar pão. / O meu pai pediu-me para comprar pão.** (comece com *Mi padre me pidió*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Duas pessoas: ele pede, eu compro. Não entra *para*.",
+        "*Pidió que* + o subjuntivo do passado de *comprar*."
+      ],
+      "solution": "***Mi padre me pidió que comprara pan.*** Também *que comprase*. O pedido contado leva *que* + subjuntivo, e *para* não entra.",
+      "answers": [
+        "Mi padre me pidió que comprara pan",
+        "Mi padre me pidió que comprase pan",
+        "Mi padre me pidió que yo comprara pan",
+        "Mi padre me pidió que yo comprase pan",
+        "Mi padre me pidió que comprara el pan",
+        "Mi padre me pidió que comprase el pan",
+        "Mi papá me pidió que comprara pan",
+        "Mi papá me pidió que comprase pan",
+        "que comprara pan",
+        "que comprase pan"
+      ],
+      "feedback": [
+        {
+          "match": "Mi padre me pidió para comprar pan",
+          "message": "Quase: entende-se. Com duas pessoas, o espanhol usa *que* + subjuntivo: *que comprara pan*."
+        },
+        {
+          "match": "Mi padre me pidió para yo comprar pan",
+          "message": "Quase: “para eu comprar” não passa. Diga *que comprara pan*."
+        },
+        {
+          "match": "Mi padre me pidió que compre pan",
+          "message": "Quase: depois de *pidió*, o normal é o subjuntivo do passado: *comprara*. Em alguns países ouve-se também *compre*."
+        },
+        {
+          "match": "Mi padre me pidió que compraba pan",
+          "message": "Quase: *compraba* é indicativo, e aqui há um pedido: *comprara*."
+        }
+      ]
+    },
+    {
+      "id": "ep-discurso-indireto-que-queria",
+      "type": "choice",
+      "prompt": "Traduza: **Perguntaram-me o que eu queria. / Me perguntaram o que eu queria.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A pergunta era *¿Qué quieres?*",
+        "A palavra da pergunta guarda o acento."
+      ],
+      "solution": "***Me preguntaron qué quería.*** *Qué* guarda o acento, mesmo sem ¿?. Também se diz *lo que quería*, com *que* sem acento.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Me preguntaron lo qué quería.*",
+          "correct": false,
+          "feedback": "Quase: ou *qué* com acento, ou *lo que* sem acento. As duas coisas juntas, não."
+        },
+        {
+          "id": "b",
+          "label": "*Me preguntaron el que quería.*",
+          "correct": false,
+          "feedback": "Ainda não: *el que* seria “aquele que”. Para a pergunta, *qué*."
+        },
+        {
+          "id": "c",
+          "label": "*Me preguntaron que quería.*",
+          "correct": false,
+          "feedback": "Quase: só falta o acento de *qué*."
+        },
+        {
+          "id": "d",
+          "label": "*Me preguntaron qué quería.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Qué*, com acento e com força na voz."
+        }
+      ]
+    },
+    {
+      "id": "ep-discurso-indireto-esperara",
+      "type": "text",
+      "lang": "es",
+      "prompt": "O médico disse: *Espere aquí.* Conte: **O médico disse-me para esperar ali. / O médico disse para eu esperar ali.** Complete: *El médico me dijo que ___ allí.* (escreva só o verbo)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "É um pedido, e não uma informação.",
+        "Subjuntivo do passado de *esperar*."
+      ],
+      "solution": "*El médico me dijo que* ***esperara*** *allí.* Também *esperase*. Com *esperaba*, o médico informaria que alguém estava à espera.",
+      "answers": [
+        "esperara",
+        "esperase",
+        "yo esperara",
+        "yo esperase",
+        "El médico me dijo que esperara allí",
+        "El médico me dijo que esperase allí"
+      ],
+      "feedback": [
+        {
+          "match": "esperaba",
+          "message": "Quase: só falta uma letra. *Esperaba* informa; para o pedido, *esperara*."
+        },
+        {
+          "match": "espere",
+          "message": "Quase: é o subjuntivo, mas o do presente. Depois de *dijo*, o normal é *esperara*."
+        },
+        {
+          "match": "esperasse",
+          "message": "Quase: é o “esperasse” do português. Em espanhol, com um *s* só, *esperase*, ou *esperara*."
+        },
+        {
+          "match": "esperar",
+          "message": "Quase: depois de *que*, o infinitivo não serve. Diga *esperara*."
+        }
+      ]
+    },
+    {
+      "id": "ep-discurso-indireto-cuando-llegara",
+      "type": "choice",
+      "prompt": "Nico disse: *Cuando llegue, te llamaré.* Conte no passado.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Em português: “disse que, quando chegasse, me ligaria”.",
+        "*Llegue* é subjuntivo do presente. Dá um passo atrás, e continua subjuntivo."
+      ],
+      "solution": "***Nico dijo que, cuando llegara, me llamaría.*** *Llegue → llegara* e *llamaré → llamaría*. Também *cuando llegase*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Nico dijo que, cuando llegara, me llamaría.*",
+          "correct": true,
+          "feedback": "Isso mesmo! É o “quando chegasse” do português."
+        },
+        {
+          "id": "b",
+          "label": "*Nico dijo que, cuando llegaría, me llamaría.*",
+          "correct": false,
+          "feedback": "Quase: depois de *cuando*, o condicional não serve aqui. Diga *llegara*."
+        },
+        {
+          "id": "c",
+          "label": "*Nico dijo que, cuando llegaba, me llamaría.*",
+          "correct": false,
+          "feedback": "Quase: *cuando llegaba* fala de um costume. Ele ainda não tinha chegado: *llegara*."
+        },
+        {
+          "id": "d",
+          "label": "*Nico dijo que, cuando llegar, me llamaría.*",
+          "correct": false,
+          "feedback": "Ainda não: “chegar” é o futuro do subjuntivo do português. Em espanhol, *llegara*."
+        }
+      ]
+    },
+    {
+      "id": "ep-discurso-indireto-donde-vivia",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Uma vizinha perguntou: *¿Dónde vive Ana?* Conte, começando com *Me preguntó*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A palavra da pergunta guarda o acento.",
+        "*Vive* passa ao imperfeito, e o verbo fica antes de *Ana*."
+      ],
+      "solution": "***Me preguntó dónde vivía Ana.*** *Dónde* guarda o acento, o verbo recua para *vivía* e fica antes do nome.",
+      "answers": [
+        "Me preguntó dónde vivía Ana",
+        "Me preguntó que dónde vivía Ana",
+        "Me preguntó dónde Ana vivía",
+        "Me preguntó dónde vive Ana",
+        "Me preguntó que dónde vive Ana",
+        "Me preguntó en dónde vivía Ana"
+      ],
+      "feedback": [
+        {
+          "match": "Me preguntó donde vivía Ana",
+          "message": "Quase: *dónde* guarda o acento da pergunta."
+        },
+        {
+          "match": "Me preguntó adónde vivía Ana",
+          "message": "Quase: *adónde* é para o movimento, como “aonde”. Aqui é *dónde*."
+        },
+        {
+          "match": "Me preguntó dónde vivió Ana",
+          "message": "Quase: *vivió* conta um tempo que acabou. Para *vive*, o passo atrás é *vivía*."
+        }
+      ]
+    },
+    {
+      "id": "ep-discurso-indireto-fuera-llevara",
+      "type": "choice",
+      "prompt": "Berta, em Quito, disse ao telefone: *Ven a mi casa y trae a tus hijos.* De volta a Coimbra, você conta:",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Venir* e *traer* apontam para onde está quem fala. Agora quem fala é você, longe de Quito.",
+        "É um pedido: subjuntivo do passado."
+      ],
+      "solution": "***Berta me dijo que fuera a su casa y que llevara a mis hijos.*** Contado de outro lugar, *venir* vira *ir* e *traer* vira *llevar*. E o pedido leva o subjuntivo.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Berta me dijo que iba a su casa y que llevaba a mis hijos.*",
+          "correct": false,
+          "feedback": "Quase: *ir* e *llevar* estão certos. Mas *iba* e *llevaba* informam, e Berta pediu."
+        },
+        {
+          "id": "b",
+          "label": "*Berta me dijo que viniera a su casa y que trajera a mis hijos.*",
+          "correct": false,
+          "feedback": "Quase: o modo está certo. Mas, em Coimbra, você já não está onde Berta estava: *fuera* e *llevara*."
+        },
+        {
+          "id": "c",
+          "label": "*Berta me dijo para ir a su casa y llevar a mis hijos.*",
+          "correct": false,
+          "feedback": "Quase: é o “disse para eu ir”. Em espanhol, *que fuera*."
+        },
+        {
+          "id": "d",
+          "label": "*Berta me dijo que fuera a su casa y que llevara a mis hijos.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Mudaram o verbo, o modo e os possessivos."
+        }
+      ]
+    },
+    {
+      "id": "ep-discurso-indireto-habia-comido",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Ela disse que já tinha comido.** (use *decir* e *comer*, com *ya* logo depois de *que*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Não é *habló*.",
+        "“Tinha comido” leva *haber*, e não *tener*."
+      ],
+      "solution": "***Dijo que ya había comido.*** O verbo que conta é *decir*, e “tinha comido” é *había comido*, com *haber*.",
+      "answers": [
+        "Dijo que ya había comido",
+        "Ella dijo que ya había comido",
+        "Dijo ella que ya había comido",
+        "Dijo que ella ya había comido",
+        "Dijo que ya ella había comido",
+        "Ella dijo que ella ya había comido",
+        "Ha dicho que ya había comido",
+        "Ella ha dicho que ya había comido"
+      ],
+      "feedback": [
+        {
+          "match": "Dijo que ya tenía comido",
+          "message": "Quase: o auxiliar é *haber*: *había comido*."
+        },
+        {
+          "match": "Habló que ya había comido",
+          "message": "Quase: *había comido* está certo. Com *que*, o verbo que conta é *decir*: *dijo*."
+        },
+        {
+          "match": "Ella habló que ya había comido",
+          "message": "Quase: *había comido* está certo. Com *que*, o verbo que conta é *decir*: *dijo*."
+        },
+        {
+          "match": "Dijo que ya comiera",
+          "message": "Quase: *comiera* parece o “comera” dos livros, mas hoje faz outro trabalho. Diga *había comido*."
+        }
+      ]
+    },
+    {
+      "id": "ep-discurso-indireto-si-podia",
+      "type": "choice",
+      "prompt": "Marcos disse: *Si puedo, iré.* Qual frase conta exatamente isso?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O português diria “se pudesse, iria”.",
+        "*Puedo* é indicativo. Ao recuar, continua no indicativo."
+      ],
+      "solution": "***Marcos dijo que, si podía, iría.*** O português usa “pudesse”, mas o espanhol recua de *puedo* para *podía*. *Si pudiera* vem de uma hipótese: *Si pudiera, iría*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Marcos dijo que, si puede, iría.*",
+          "correct": false,
+          "feedback": "Quase: *iría* recuou, e *puede* ficou no presente. Falta recuar também: *podía*."
+        },
+        {
+          "id": "b",
+          "label": "*Marcos dijo que, si podría, iría.*",
+          "correct": false,
+          "feedback": "Ainda não: depois deste *si*, o condicional não serve."
+        },
+        {
+          "id": "c",
+          "label": "*Marcos dijo que, si podía, iría.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Si puedo* passa a *si podía*."
+        },
+        {
+          "id": "d",
+          "label": "*Marcos dijo que, si poder, iría.*",
+          "correct": false,
+          "feedback": "Ainda não: depois de *si*, o espanhol precisa de uma forma com pessoa: *podía*."
+        }
+      ]
+    }
+  ]
+}
