@@ -1,0 +1,444 @@
+{
+  "lesson": "semya-i-opisaniya",
+  "exercises": [
+    {
+      "id": "ar-semya-i-opisaniya-u-denisa",
+      "type": "choice",
+      "prompt": "Как сказать по-английски: **У Дениса есть сестра**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "По-английски главное слово — Денис, а не сестра.",
+        "Денис — это *he*. Какая форма *have* идёт с *he*?"
+      ],
+      "solution": "***Denis has a sister.*** Предлога «у» нет: Денис стоит первым, а *have* с *he, she, it* превращается в *has*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*At Denis is a sister.*",
+          "correct": false,
+          "feedback": "Пока нет: это русское «у Дениса» слово в слово."
+        },
+        {
+          "id": "b",
+          "label": "*Denis have a sister.*",
+          "correct": false,
+          "feedback": "Почти: порядок тот, но с *he* нужна другая форма."
+        },
+        {
+          "id": "c",
+          "label": "*Denis is a sister.*",
+          "correct": false,
+          "feedback": "Пока нет: получилось «Денис — сестра»."
+        },
+        {
+          "id": "d",
+          "label": "*Denis has a sister.*",
+          "correct": true,
+          "feedback": "Верно: хозяин впереди, и с ним *has*."
+        }
+      ]
+    },
+    {
+      "id": "ar-semya-i-opisaniya-dva-cheloveka",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Напишите двумя словами: **две женщины**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "У слова *woman* во множественном числе нет *-s*.",
+        "Меняется одна буква, как в *man — men*."
+      ],
+      "solution": "***two women.*** Пишем *e* вместо *a*, а звучит /ˈwɪmɪn/.",
+      "answers": [
+        "two women",
+        "2 women"
+      ],
+      "feedback": [
+        {
+          "match": "two woman",
+          "message": "Почти: *woman* — одна. Поменяйте одну букву."
+        },
+        {
+          "match": "two womans",
+          "message": "Почти: *-s* здесь не бывает. Форма как *man — men*."
+        },
+        {
+          "match": "two womens",
+          "message": "Почти: *women* — уже множественное число, *-s* лишнее."
+        }
+      ]
+    },
+    {
+      "id": "ar-semya-i-opisaniya-dom-niny",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите двумя словами, дом — *house*, Нина — *Nina*: **дом Нины**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Сначала хозяйка, потом дом.",
+        "К имени добавьте апостроф и *s*."
+      ],
+      "solution": "***Nina's house.*** По-русски хозяин после вещи, по-английски — перед ней, с *'s*.",
+      "answers": [
+        "Nina's house"
+      ],
+      "feedback": [
+        {
+          "match": "house Nina",
+          "message": "Пока нет: без падежей хозяин должен стоять впереди и с *'s*."
+        },
+        {
+          "match": "Ninas house",
+          "message": "Почти: не хватает апострофа: *Nina**'**s*."
+        },
+        {
+          "match": "Nina house",
+          "message": "Почти: к имени нужно добавить *'s*."
+        },
+        {
+          "match": "the house of Nina",
+          "message": "Почти: понять можно, но о человеке естественно сказать с *'s*."
+        }
+      ]
+    },
+    {
+      "id": "ar-semya-i-opisaniya-parents",
+      "type": "choice",
+      "prompt": "Соседка говорит: *My parents are here.* Кто приехал?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Слово не про всю родню.",
+        "Родственники по-английски — *relatives*."
+      ],
+      "solution": "**Её мама и папа.** *Parents* — только родители. О родне сказали бы *My relatives are here*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Её мама и папа",
+          "correct": true,
+          "feedback": "Верно: *parents* — это родители."
+        },
+        {
+          "id": "b",
+          "label": "Её родственники",
+          "correct": false,
+          "feedback": "Пока нет: родственники — *relatives*."
+        },
+        {
+          "id": "c",
+          "label": "Её бабушка и дедушка",
+          "correct": false,
+          "feedback": "Почти: бабушка и дедушка — *grandparents*."
+        },
+        {
+          "id": "d",
+          "label": "Её крёстные",
+          "correct": false,
+          "feedback": "Пока нет: крёстные — *godparents*."
+        }
+      ]
+    },
+    {
+      "id": "ar-semya-i-opisaniya-svoy",
+      "type": "choice",
+      "prompt": "**Рустам любит свою бабушку.** Что нужно: *Rustam loves ___ grandmother*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Отдельного слова «свой» в английском нет.",
+        "Чья бабушка? Рустам — *he* или *she*?"
+      ],
+      "solution": "***his***. «Свой» значит «того, кто в начале». Это Рустам, *he*, поэтому *his*, хотя бабушка — женщина.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*her*",
+          "correct": false,
+          "feedback": "Почти: бабушка — женщина, но смотрим на хозяина. А это Рустам."
+        },
+        {
+          "id": "b",
+          "label": "*its*",
+          "correct": false,
+          "feedback": "Пока нет: *its* — о вещи или животном."
+        },
+        {
+          "id": "c",
+          "label": "*his*",
+          "correct": true,
+          "feedback": "Да: хозяин — Рустам."
+        },
+        {
+          "id": "d",
+          "label": "*own*",
+          "correct": false,
+          "feedback": "Почти: *own* значит «собственный», но перед ним нужно ещё *his*."
+        }
+      ]
+    },
+    {
+      "id": "ar-semya-i-opisaniya-ee-volosy",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, начав с *Her*: **Её волосы тёмные.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "По-русски «волосы» — они, а по-английски — одно слово в единственном числе.",
+        "Глагол должен быть *is*."
+      ],
+      "solution": "***Her hair is dark.*** *Hair* — единственное число, поэтому *is* и без *-s*.",
+      "answers": [
+        "Her hair is dark",
+        "Her hair's dark"
+      ],
+      "feedback": [
+        {
+          "match": "Her hairs are dark",
+          "message": "Почти: волосы в английском — *hair*, единственное число: *is*."
+        },
+        {
+          "match": "Her hair are dark",
+          "message": "Почти: *hair* — единственное число, значит, *is*."
+        },
+        {
+          "match": "Her hair dark",
+          "message": "Почти: не хватает глагола."
+        },
+        {
+          "match": "Her hear is dark",
+          "message": "Почти: *hear* — «слышать». Волосы — *hair*."
+        }
+      ]
+    },
+    {
+      "id": "ar-semya-i-opisaniya-te-tufli",
+      "type": "choice",
+      "prompt": "Вы в магазине в Сингапуре и показываете продавцу на туфли **на дальней полке**. Что сказать?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Туфли близко или далеко? Одна или несколько?",
+        "Для далёкого и многих — слово, которое рифмуется с *nose*."
+      ],
+      "solution": "***those shoes***. Далеко и много — *those*. Близко и много было бы *these*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*this shoes*",
+          "correct": false,
+          "feedback": "Пока нет: *this* — об одном и близком."
+        },
+        {
+          "id": "b",
+          "label": "*those shoes*",
+          "correct": true,
+          "feedback": "Верно: далеко и несколько."
+        },
+        {
+          "id": "c",
+          "label": "*that shoes*",
+          "correct": false,
+          "feedback": "Почти: далеко — верно, но *that* говорят об одном."
+        },
+        {
+          "id": "d",
+          "label": "*these shoes*",
+          "correct": false,
+          "feedback": "Почти: несколько — верно, но *these* — о близком."
+        }
+      ]
+    },
+    {
+      "id": "ar-semya-i-opisaniya-net-mashiny",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите одной фразой, машина — *car*: **У нас нет машины.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Начните с *We*.",
+        "Можно с *don't have*, можно с *haven't got*. Перед *car* нужно маленькое слово."
+      ],
+      "solution": "***We don't have a car.*** Или *We haven't got a car*. Обе фразы хороши; вторая чаще звучит в Великобритании.",
+      "answers": [
+        "We don't have a car",
+        "We do not have a car",
+        "We haven't got a car",
+        "We have not got a car",
+        "We've not got a car",
+        "We've got no car",
+        "We have got no car",
+        "We have no car"
+      ],
+      "feedback": [
+        {
+          "match": "We don't have car",
+          "message": "Почти: перед *car* нужен артикль: ***a** car*."
+        },
+        {
+          "match": "We haven't a car",
+          "message": "Почти: так говорят редко. Добавьте *got* или возьмите *don't have*."
+        },
+        {
+          "match": "At us no car",
+          "message": "Пока нет: «у нас» — это подлежащее *we* и глагол *have*."
+        },
+        {
+          "match": "We not have a car",
+          "message": "Почти: перед *have* нужно *don't*."
+        }
+      ]
+    },
+    {
+      "id": "ar-semya-i-opisaniya-svetlye-volosy",
+      "type": "choice",
+      "prompt": "Какая фраза правильно описывает внешность: **У моих сестёр большие карие глаза**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Получает ли прилагательное *-s*?",
+        "Где стоит прилагательное: до или после слова *eyes*? И какая форма *have* идёт с *sisters*?"
+      ],
+      "solution": "***My sisters have big brown eyes.*** Сёстры — это *they*, поэтому *have*. Прилагательные стоят перед *eyes* и не меняются.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*My sisters have big brown eyes.*",
+          "correct": true,
+          "feedback": "Отлично: и форма *have*, и прилагательные на месте."
+        },
+        {
+          "id": "b",
+          "label": "*My sisters have bigs browns eyes.*",
+          "correct": false,
+          "feedback": "Почти: прилагательные не получают *-s*."
+        },
+        {
+          "id": "c",
+          "label": "*My sisters has big brown eyes.*",
+          "correct": false,
+          "feedback": "Почти: *has* — с *he, she, it*. Сёстры — *they*."
+        },
+        {
+          "id": "d",
+          "label": "*My sisters have eyes big brown.*",
+          "correct": false,
+          "feedback": "Почти: прилагательные стоят перед словом *eyes*."
+        }
+      ]
+    },
+    {
+      "id": "ar-semya-i-opisaniya-ikh-deti",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, начав с *Their*: **Их дети высокие.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Дети — слово с особой формой, без *-s* в конце.",
+        "Детей несколько: какая форма *be* нужна?"
+      ],
+      "solution": "***Their children are tall.*** *Children* — уже множественное число, а *tall* не меняется.",
+      "answers": [
+        "Their children are tall",
+        "Their kids are tall"
+      ],
+      "feedback": [
+        {
+          "match": "Their childs are tall",
+          "message": "Почти: дети — *children*."
+        },
+        {
+          "match": "Their childrens are tall",
+          "message": "Почти: *children* — уже множественное число, *-s* лишнее."
+        },
+        {
+          "match": "They're children are tall",
+          "message": "Почти: звучит так же, но *they're* — это *they are*. «Их» — *their*."
+        },
+        {
+          "match": "Their children is tall",
+          "message": "Почти: детей несколько, нужно *are*."
+        }
+      ]
+    },
+    {
+      "id": "ar-semya-i-opisaniya-dom-roditeley",
+      "type": "choice",
+      "prompt": "**Дом моих родителей** — как это написать?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Хозяева — *my parents*. На какую букву кончается это слово?",
+        "После *-s* множественного числа второе *s* не пишут."
+      ],
+      "solution": "***my parents' house.*** Родителей двое, слово уже кончается на *-s*, поэтому добавляют только апостроф.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*my parent's house*",
+          "correct": false,
+          "feedback": "Почти: так получится дом одного из родителей."
+        },
+        {
+          "id": "b",
+          "label": "*house my parents*",
+          "correct": false,
+          "feedback": "Пока нет: хозяева стоят впереди и с апострофом."
+        },
+        {
+          "id": "c",
+          "label": "*my parents' house*",
+          "correct": true,
+          "feedback": "Отлично: апостроф после *-s*."
+        },
+        {
+          "id": "d",
+          "label": "*my parents house*",
+          "correct": false,
+          "feedback": "Почти: звучит так же, но на письме нужен апостроф."
+        }
+      ]
+    },
+    {
+      "id": "ar-semya-i-opisaniya-on-s-docheryu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "По-русски не сказано, чья дочь, а по-английски нужно сказать. Переведите, начав с *He's*: **Он здесь с дочерью.** (Здесь — *here*, дочь — *daughter*.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Дочь — его. Какое слово идёт с *he*?",
+        "После *here* — *with*, потом «его», потом «дочь»."
+      ],
+      "solution": "***He's here with his daughter.*** По-русски «с дочерью», а по-английски обязательно слышно, с чьей: *his*.",
+      "answers": [
+        "He's here with his daughter",
+        "He is here with his daughter"
+      ],
+      "feedback": [
+        {
+          "match": "He's here with daughter",
+          "message": "Почти: скажите, с чьей: *with **his** daughter*."
+        },
+        {
+          "match": "He's here with her daughter",
+          "message": "Почти: *her daughter* — дочь какой-то женщины. Хозяин здесь он."
+        },
+        {
+          "match": "He's here with the daughter",
+          "message": "Почти: о семье говорят со словом «чей»: *his*."
+        },
+        {
+          "match": "He's with his daughter here",
+          "message": "Почти: понятно, но естественнее поставить *here* сразу после *He's*."
+        }
+      ]
+    }
+  ]
+}
