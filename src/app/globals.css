@@ -9,6 +9,21 @@
 @source not "../../mobile";
 
 /*
+ * The small uppercase labels (.eyebrow, and the tracking-* utilities) are spaced out for Latin capitals.
+ * Letter-spacing breaks the scripts whose letters connect: Devanagari and Bengali hang theirs from one
+ * headline and build conjuncts, and Arabic joins its letters. Chinese and Japanese have no capitals and
+ * are spaced already. So in Hindi, Bengali, Arabic, Chinese and Japanese the labels keep their natural
+ * spacing and case. (@lumenary/core does this for Bengali alone; Cyrillic, which has capitals, keeps
+ * the tracking, as Latin does.) The core also draws headings a little tighter, for Latin; those scripts
+ * keep their natural spacing there too. The rule is outside any layer, so it wins over the core's
+ * components and Tailwind's utilities.
+ */
+:is(.eyebrow, [class*="tracking-"], h1, h2, h3, h4):is(:lang(hi), :lang(bn), :lang(ar), :lang(zh), :lang(ja)) {
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+/*
  * English inside Arabic (a course taught in a right-to-left language). A phrase marked with its
  * language (<Say lang="en">) and the answer box of an English exercise are left-to-right islands,
  * so "How are you?" keeps its question mark at its end instead of jumping to its start; emphasised

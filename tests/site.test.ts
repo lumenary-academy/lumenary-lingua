@@ -1,5 +1,7 @@
 /** The site's routes: each course at /<teaching locale>/<id>/, the front, courses, about and privacy pages in every locale, and the sitemap. */
 import { describe, expect, it } from "vitest";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { LOCALES, negotiateLocale } from "@lumenary/core/i18n";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -135,5 +137,18 @@ describe("the course pages", () => {
       expect(html, locale).toContain(t("blocks.reflectionNoteLesson"));
       expect(html, locale).not.toContain(t("blocks.reflectionNote"));
     }
+  });
+});
+
+describe("the stylesheet", () => {
+  // Letter-spacing pulls apart Devanagari's and Bengali's headline and conjuncts and Arabic's joined
+  // letters, and Chinese and Japanese have no capitals: their small uppercase labels keep their natural
+  // spacing and case, and so do headings (src/app/globals.css), outside any layer so the core's .eyebrow cannot win.
+  it("gives the uppercase labels and headings natural spacing in the scripts that letter-spacing breaks", () => {
+    const css = readFileSync(join(import.meta.dirname, "../src/app/globals.css"), "utf8");
+    const rule = css.match(/^:is\(\.eyebrow, \[class\*="tracking-"\], h1, h2, h3, h4\):is\(([^)]*\)(?:, :lang\([^)]*\))*)\) \{\n  letter-spacing: normal;\n  text-transform: none;\n\}/m);
+    expect(rule, "the rule in globals.css").not.toBeNull();
+    for (const lang of ["hi", "bn", "ar", "zh", "ja"]) expect(rule![1], lang).toContain(`:lang(${lang})`);
+    expect(css.slice(0, rule!.index), "outside any @layer").not.toMatch(/@layer[^;]*\{/);
   });
 });
