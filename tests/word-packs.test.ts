@@ -17,7 +17,7 @@ import { read } from "./helpers";
 describe("the apps", () => {
   it("carry no set files, but the pack list, the lesson words and every page", () => {
     expect(forApps("vocabulary/spanish/words/a1-001.json")).toBe(false);
-    expect(forApps("vocabulary/spanish/words/c2-036.html")).toBe(false);
+    expect(forApps("vocabulary/spanish/words/c2-036/index.html")).toBe(false);
     expect(forApps("vocabulary/spanish/words")).toBe(false);
     expect(forApps("vocabulary/spanish/names-places/places-001.json")).toBe(false);
     expect(forApps("vocabulary/packs.json")).toBe(true);

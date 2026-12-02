@@ -11,6 +11,7 @@ import { NP_LISTS, allNpSets, npIndex, npSetFile } from "@/lib/names-places";
 import { wordsWritten } from "@/lib/achievements";
 import { NAME_PLACE, vocabKey, writeAnswers } from "@/lib/vocab-round";
 import { GET } from "@/app/vocabulary/[course]/names-places/[file]/route";
+import { GET as listPage, generateStaticParams as listPages } from "@/app/vocabulary/[course]/names-places/[file]/[page]/route";
 import { ROOT, read } from "./helpers";
 
 const ids = courseIds();
@@ -70,7 +71,8 @@ describe("the files", () => {
     expect(allNpSets().length).toBeGreaterThan(36);
     const res = await GET(new Request("http://x"), { params: Promise.resolve({ course: "spanish", file: "places-001.json" }) });
     expect(((await res.json()) as { words: unknown[] }).words.length).toBe(100);
-    const html = await (await GET(new Request("http://x"), { params: Promise.resolve({ course: "spanish", file: "names-001.html" }) })).text();
+    const html = await (await listPage(new Request("http://x"), { params: Promise.resolve({ course: "spanish", file: "names-001", page: "index.html" }) })).text();
+    expect(listPages().length).toBe(allNpSets().length);
     expect(html).toContain("<table>");
   });
   it("pass scripts/names-places.py --check, and are credited: Wikidata (CC0), Unicode CLDR, Wiktionary and wordfreq (CC BY-SA 4.0)", () => {

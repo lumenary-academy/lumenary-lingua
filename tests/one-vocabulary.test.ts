@@ -17,6 +17,7 @@ import { ACHIEVEMENTS, levelOfRecord, type VocabTotals } from "@/lib/achievement
 import { GET as catalogue } from "@/app/achievements.json/route";
 import { GET as lessonsRoute, generateStaticParams as lessonFiles } from "@/app/vocabulary/[course]/[file]/route";
 import { GET as setRoute, generateStaticParams as setParams } from "@/app/vocabulary/[course]/words/[file]/route";
+import { GET as setPage, generateStaticParams as setPages } from "@/app/vocabulary/[course]/words/[file]/[page]/route";
 import { allSets, courseVocab, hasPack, lessonCount, lessonWordsFile, setFile, vocabIndex, vocabSummary } from "@/lib/vocab";
 import type { StoreWithVocab } from "@/lib/vocab-progress";
 import { meaningKey, readChoices, seeded, vocabKey, wordsOfLesson, writeAnswers, type LessonWordsFile, type LevelWord, type VocabRecords, type VocabSetFile } from "@/lib/vocab-round";
@@ -213,7 +214,10 @@ describe("Read's other meanings", () => {
 
 describe("the files the browser loads", () => {
   it("are one JSON file and one HTML table per set of every course, and one file of lesson words per course", () => {
-    expect(setParams().length).toBe(allSets().length * 2);
+    expect(setParams().length).toBe(allSets().length);
+    // a page of its own, never an address ending in .html, which the website's host answers with 404
+    expect(setPages().length).toBe(allSets().length);
+    for (const { file, page } of setPages()) expect([file, page]).toEqual([expect.stringMatching(/^[a-c][12]-\d{3}$/), "index.html"]);
     expect(lessonFiles()).toEqual(expect.arrayContaining([{ course: "spanish", file: "lessons.json" }]));
     expect(lessonFiles().length).toBe(ids.length);
   });
@@ -221,12 +225,16 @@ describe("the files the browser loads", () => {
     const get = (course: string, file: string) => setRoute(new Request("http://x"), { params: Promise.resolve({ course, file }) });
     const file = (await (await get("spanish", "a1-001.json")).json()) as VocabSetFile;
     expect([file.level, file.set, file.words.length]).toEqual(["a1", 1, 100]);
-    const html = await (await get("spanish", "a1-001.html")).text();
+    const list = (course: string, set: string) => setPage(new Request("http://x"), { params: Promise.resolve({ course, file: set, page: "index.html" }) });
+    const html = await (await list("spanish", "a1-001")).text();
     expect(html).toContain("<table>");
     for (const w of file.words.slice(0, 5)) expect(html).toContain(w.w);
     expect(html).toMatch(/wordfreq/);
-    expect(await (await get("yingyu", "a1-001.html")).text()).not.toMatch(/wordfreq/);
+    expect(await (await list("yingyu", "a1-001")).text()).not.toMatch(/wordfreq/);
     expect((await get("spanish", "places-001.json")).status).toBe(404);
+    const page = fs.readFileSync(`${ROOT}/src/app/[locale]/[course]/vocabulary/page.tsx`, "utf8");
+    expect(page).toContain("/words/${setName(l.id, n)}/`");
+    expect(page).toContain("/names-places/${npSetName(id, n)}/`");
   });
   it("are small: no set over 45 kB, no course's lesson words over 260 kB", () => {
     for (const { course, level, n } of allSets()) expect(JSON.stringify(setFile(course, level, n)).length, `${course} ${level} ${n}`).toBeLessThan(45_000);

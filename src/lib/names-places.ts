@@ -10,7 +10,7 @@ import type { LevelWord } from "@/lib/vocab-round";
  * mountains) and people's names (given names and surnames), in sets of 100 (content/names-places/<course>/,
  * written by scripts/names-places.py from Unicode CLDR, Wikidata and Wiktionary, ranked with wordfreq).
  * The browser loads one set, /vocabulary/<course>/names-places/<list>-<set>.json; without JavaScript each
- * set is a plain table, …/<list>-<set>.html. In the apps they are word packs, like the core words.
+ * set is a plain table, …/<list>-<set>/. In the apps they are word packs, like the core words.
  */
 
 export const NP_ROOT = path.join(process.cwd(), "content/names-places");

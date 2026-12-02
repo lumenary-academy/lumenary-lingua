@@ -55,7 +55,8 @@ src/app/[locale]/page.tsx         /<locale>/ : the front page, in every locale: 
 src/app/[locale]/courses/         /<locale>/courses/ : every course, under the language it teaches, and the planned pairs, with filters by the language learned and the language it is taught in, and a matrix view
 src/app/[locale]/[course]/        /<locale>/<course>/ and …/<slug>/ : a course and its lessons, only in the course's teaching locale
 src/app/[locale]/[course]/vocabulary/  /<locale>/<course>/vocabulary/ : the course's vocabulary practice (?lesson=<slug>: one lesson's words)
-src/app/vocabulary/               /vocabulary/<course>/words/<level>-<set>.json and .html : one set of words, with the answers Write accepts;
+src/app/vocabulary/               /vocabulary/<course>/words/<level>-<set>.json : one set of words, with the answers Write accepts;
+                                  /vocabulary/<course>/words/<level>-<set>/ : the same words as a plain table;
                                   /vocabulary/<course>/lessons.json : the words the course's lessons teach
 src/app/[locale]/about/           /<locale>/about/ : what Lingua is, the pairs matrix, and why languages are listed by number of speakers
 src/app/[locale]/privacy/         /<locale>/privacy/ : the privacy page, content/pages/privacy/en.mdx in English in every locale (date and contact in src/lib/privacy.ts)

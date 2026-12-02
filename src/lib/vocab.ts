@@ -19,7 +19,7 @@ import { PACKS_ORIGIN, type Pack, type PackManifest } from "@/lib/word-packs";
  * The browser loads one set at a time, /vocabulary/<course>/words/<level>-<set>.json
  * (src/app/vocabulary/[course]/words/[file]/route.ts), and for a lesson's own round the course's lesson
  * words, /vocabulary/<course>/lessons.json, which the apps carry. Without JavaScript each set is a plain table,
- * /vocabulary/<course>/words/<level>-<set>.html.
+ * /vocabulary/<course>/words/<level>-<set>/ (src/lib/word-list-page.ts).
  */
 
 /** A lesson needs this many words for its own round (Read shows a word and three other meanings). */

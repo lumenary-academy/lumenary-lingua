@@ -105,12 +105,12 @@ export default async function VocabularyPage({ params }: Params) {
     ...(missing.length && covered.length ? { notShipped: t("vocab.core.notShipped", { levels: missing.join(", ") }) } : {}),
     ...(covered.length ? { credit: t("vocab.core.credit") } : {}),
   };
-  const tables = Object.fromEntries(index.levels.map((l) => [l.id, <SetTable key={l.id} level={l} link={(n) => `/vocabulary/${c.path}/words/${setName(l.id, n)}.html`} labels={setLabels} />]));
+  const tables = Object.fromEntries(index.levels.map((l) => [l.id, <SetTable key={l.id} level={l} link={(n) => `/vocabulary/${c.path}/words/${setName(l.id, n)}/`} labels={setLabels} />]));
   const npi = npIndex(c.path);
   const np: NamesPlacesInfo = {
     lists: NP_LISTS.filter((id) => npi?.lists[id]?.count).map((id) => ({ id, title: t(`vocab.np.${id}`), note: t(`vocab.np.${id}Note`, { language: learnName }), count: npi!.lists[id].count, sets: npi!.lists[id].sets })),
     ...(npi?.coverage ? { coverage: t("vocab.np.coverage", { core: pct(npi.coverage.core), with: pct(npi.coverage.withNamesPlaces) }) } : {}),
-    tables: Object.fromEntries(NP_LISTS.filter((id) => npi?.lists[id]?.count).map((id) => [id, <SetTable key={id} level={npi!.lists[id]} link={(n) => `/vocabulary/${c.path}/names-places/${npSetName(id, n)}.html`} labels={setLabels} />])),
+    tables: Object.fromEntries(NP_LISTS.filter((id) => npi?.lists[id]?.count).map((id) => [id, <SetTable key={id} level={npi!.lists[id]} link={(n) => `/vocabulary/${c.path}/names-places/${npSetName(id, n)}/`} labels={setLabels} />])),
   };
   return (
     <i18n.Messages locale={locale} ns={["vocab", "lingua.say", "exercise", "common"]}>
