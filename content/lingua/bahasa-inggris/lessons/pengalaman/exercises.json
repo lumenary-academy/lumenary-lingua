@@ -57,7 +57,7 @@
         "“Belum” bukan sekadar “tidak”.",
         "*Yet* muncul dalam kalimat negatif."
       ],
-      "solution": "***Not yet.*** “Belum” mengandung harapan bahwa nanti akan selesai. Itulah *not yet*.",
+      "solution": "***Not yet.*** “Belum” biasanya mengandung harapan bahwa nanti akan selesai. Itulah *not yet*.",
       "options": [
         {
           "id": "a",
@@ -124,45 +124,45 @@
       ]
     },
     {
-      "id": "bi-pengalaman-kunci",
+      "id": "bi-pengalaman-kacamata",
       "type": "choice",
-      "prompt": "Andi menemukan bahwa kuncinya hilang **sekarang**; ia tidak menyebut kapan hilangnya. Apa katanya?",
+      "prompt": "Kacamata Andi patah dan **sekarang** ia tidak bisa membaca. Ia tidak menyebut kapan itu terjadi. Apa katanya?",
       "difficulty": "core",
       "mode": "H",
       "hints": [
         "Waktunya disebut atau tidak?",
         "Akibatnya terasa sekarang."
       ],
-      "solution": "***Oh no, I've lost my keys!*** Tidak ada waktu, dan akibatnya terasa sekarang, jadi *present perfect*. *Lost* adalah bentuk ketiga *lose*.",
+      "solution": "***Oh no, I've broken my glasses!*** Tidak ada waktu, dan akibatnya terasa sekarang, jadi *present perfect*. *Broken* adalah bentuk ketiga *break*.",
       "options": [
         {
           "id": "a",
-          "label": "*Oh no, I've lose my keys!*",
+          "label": "*Oh no, I've break my glasses!*",
           "correct": false,
-          "feedback": "Hampir: sesudah *have* dipakai bentuk ketiga, *lost*."
+          "feedback": "Hampir: sesudah *have* dipakai bentuk ketiga, *broken*."
         },
         {
           "id": "b",
-          "label": "*Oh no, I'm losing my keys!*",
+          "label": "*Oh no, I'm breaking my glasses!*",
           "correct": false,
-          "feedback": "Belum tepat: ini berarti kuncinya sedang dalam proses hilang."
+          "feedback": "Belum tepat: ini berarti Andi sedang mematahkannya sekarang."
         },
         {
           "id": "c",
-          "label": "*Oh no, I lose my keys!*",
+          "label": "*Oh no, I break my glasses!*",
           "correct": false,
           "feedback": "Belum tepat: bentuk kini biasa menyatakan kebiasaan."
         },
         {
           "id": "d",
-          "label": "*Oh no, I've lost my keys!*",
+          "label": "*Oh no, I've broken my glasses!*",
           "correct": true,
           "feedback": "Bagus! Akibatnya terasa sekarang."
         }
       ]
     },
     {
-      "id": "bi-pengalaman-pernah-nasi",
+      "id": "bi-pengalaman-pernah-durian",
       "type": "text",
       "lang": "en",
       "prompt": "Terjemahkan: **Pernahkah Anda makan durian?** (mulailah dengan *Have*; *durian* tanpa kata sandang)",
@@ -260,7 +260,7 @@
       "id": "bi-pengalaman-belum-menelepon",
       "type": "text",
       "lang": "en",
-      "prompt": "Terjemahkan dengan *yet*: **Grace (perempuan) belum menelepon.** (mulailah dengan *Grace*; kata kerjanya *call*)",
+      "prompt": "Terjemahkan dengan *yet*: **Grace belum menelepon.** (mulailah dengan *Grace*; kata kerjanya *call*)",
       "difficulty": "core",
       "mode": "H",
       "hints": [
@@ -388,8 +388,8 @@
       "answers": [
         "have lived for",
         "have lived, for",
-        "have lived … for",
-        "have lived ... for"
+        "have lived ... for",
+        "'ve lived for"
       ],
       "feedback": [
         {
@@ -459,38 +459,38 @@
       ]
     },
     {
-      "id": "bi-pengalaman-sudah-siap",
+      "id": "bi-pengalaman-sudah-capek",
       "type": "choice",
-      "prompt": "“**Sudah siap?**” Ibu bertanya kepada anak-anaknya di depan pintu. Apa kalimat Inggrisnya?",
+      "prompt": "Dewi berlari pagi bersama temannya dan bertanya, “**Sudah capek?**” Apa kalimat Inggrisnya?",
       "difficulty": "stretch",
       "mode": "H",
       "hints": [
-        "*Ready* itu kata kerja atau kata sifat?",
+        "*Tired* itu kata kerja atau kata sifat?",
         "“Sudah” tidak selalu menjadi *have*."
       ],
-      "solution": "***Are you ready?*** *Ready* adalah kata sifat, jadi dipakai *be*. “Sudah” cukup terdengar dari pertanyaannya.",
+      "solution": "***Are you tired?*** *Tired* adalah kata sifat, jadi dipakai *be*. “Sudah” boleh tidak diterjemahkan; *Are you tired yet?* juga benar.",
       "options": [
         {
           "id": "a",
-          "label": "*Have you already?*",
+          "label": "*Have you tired?*",
           "correct": false,
-          "feedback": "Belum tepat: *already* berarti “sudah”, tetapi kata “siap” belum ada."
+          "feedback": "Hampir: *tired* sudah benar, tetapi kata sifat memerlukan *are*, bukan *have*."
         },
         {
           "id": "b",
-          "label": "*Have you ready?*",
+          "label": "*Do you already tired?*",
           "correct": false,
-          "feedback": "Hampir: *ready* sudah benar, tetapi kata sifat memerlukan *are*, bukan *have*."
+          "feedback": "Belum tepat: *tired* kata sifat, jadi *do* tidak dipakai."
         },
         {
           "id": "c",
-          "label": "*Do you already ready?*",
+          "label": "*Did you tired?*",
           "correct": false,
-          "feedback": "Belum tepat: *ready* kata sifat, jadi *do* tidak dipakai."
+          "feedback": "Belum tepat: *did* memerlukan kata kerja, sedangkan *tired* kata sifat."
         },
         {
           "id": "d",
-          "label": "*Are you ready?*",
+          "label": "*Are you tired?*",
           "correct": true,
           "feedback": "Benar sekali! Kata sifat memakai *be*."
         }

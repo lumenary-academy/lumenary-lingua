@@ -1,0 +1,454 @@
+{
+  "lesson": "bercerita",
+  "exercises": [
+    {
+      "id": "bi-bercerita-kereta-berangkat",
+      "type": "choice",
+      "prompt": "“Ketika kami tiba, keretanya **sudah berangkat**.” *When we arrived, the train ___.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Mana yang terjadi lebih dahulu?",
+        "*had* + bentuk ketiga dari *leave*."
+      ],
+      "solution": "***had left***. Kereta berangkat sebelum kami tiba, jadi *had* + bentuk ketiga.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*had left*",
+          "correct": true,
+          "feedback": "Tepat! Berangkat lebih dahulu."
+        },
+        {
+          "id": "b",
+          "label": "*left*",
+          "correct": false,
+          "feedback": "Hampir: itu berarti kereta berangkat sesudah atau tepat saat kami tiba."
+        },
+        {
+          "id": "c",
+          "label": "*was leaving*",
+          "correct": false,
+          "feedback": "Hampir: itu berarti kereta sedang akan berangkat."
+        },
+        {
+          "id": "d",
+          "label": "*has left*",
+          "correct": false,
+          "feedback": "Hampir: *has left* dilihat dari sekarang. Di sini masa lampau."
+        }
+      ]
+    },
+    {
+      "id": "bi-bercerita-sedang-tidur",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi (*sleep*): *The baby ___ when the phone rang.* (“sedang tidur”, dua kata)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Latar memakai *was* + *-ing*.",
+        "Subjeknya satu."
+      ],
+      "solution": "***was sleeping***. Tidur adalah latar; *rang* adalah kejadian.",
+      "answers": [
+        "was sleeping"
+      ],
+      "feedback": [
+        {
+          "match": "slept",
+          "message": "Hampir: untuk latar “sedang”, pakailah *was* + *-ing*."
+        },
+        {
+          "match": "sleep",
+          "message": "Hampir: untuk latar “sedang”, pakailah *was* + *-ing*."
+        },
+        {
+          "match": "is sleeping",
+          "message": "Hampir: ceritanya di masa lampau, jadi *was*."
+        },
+        {
+          "match": "were sleeping",
+          "message": "Hampir: subjeknya satu, dan verbanya memakai *-ing*."
+        },
+        {
+          "match": "was sleep",
+          "message": "Hampir: subjeknya satu, dan verbanya memakai *-ing*."
+        }
+      ]
+    },
+    {
+      "id": "bi-bercerita-sesudah-itu",
+      "type": "choice",
+      "prompt": "“**Sesudah itu**, kami pulang.” Pilih pembuka yang tepat.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*After* tidak bisa berdiri sendiri.",
+        "Tambahkan *that*."
+      ],
+      "solution": "***After that***. *After* harus diikuti sesuatu: *after that*, *after dinner*, *after we ate*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*After,*",
+          "correct": false,
+          "feedback": "Hampir: *after* memerlukan pelengkap."
+        },
+        {
+          "id": "b",
+          "label": "*Until that,*",
+          "correct": false,
+          "feedback": "Belum tepat: *until* berarti sampai."
+        },
+        {
+          "id": "c",
+          "label": "*After that,*",
+          "correct": true,
+          "feedback": "Betul! *After that* = sesudah itu."
+        },
+        {
+          "id": "d",
+          "label": "*In the end,*",
+          "correct": false,
+          "feedback": "Hampir: *in the end* berarti akhirnya."
+        }
+      ]
+    },
+    {
+      "id": "bi-bercerita-kunci-hilang",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi (*lose*): *I couldn't open the door because I ___ my key.* (kehilangan terjadi lebih dahulu; dua kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Kita melompat ke belakang.",
+        "*lose, lost, …*"
+      ],
+      "solution": "***had lost***. Kehilangan kunci terjadi sebelum saya mencoba membuka pintu.",
+      "answers": [
+        "had lost",
+        "I had lost",
+        "I'd lost",
+        "'d lost"
+      ],
+      "feedback": [
+        {
+          "match": "have lost",
+          "message": "Hampir: dilihat dari masa lampau, *have* menjadi *had*."
+        },
+        {
+          "match": "lost",
+          "message": "Hampir: bisa dipahami, tetapi di sini diminta bentuk dua kata untuk “sebelumnya”."
+        },
+        {
+          "match": "had lose",
+          "message": "Hampir: bentuk ketiganya *lost*."
+        },
+        {
+          "match": "had losed",
+          "message": "Hampir: bentuk ketiganya *lost*."
+        }
+      ]
+    },
+    {
+      "id": "bi-bercerita-belum-makan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Waktu itu saya belum makan.** (*I hadn't …*, dua kata lagi)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Belum” = *not … yet*.",
+        "Bentuk ketiga *eat*."
+      ],
+      "solution": "***eaten yet***: *I hadn't eaten yet.* *Yet* di akhir.",
+      "answers": [
+        "eaten yet",
+        "I hadn't eaten yet",
+        "I had not eaten yet"
+      ],
+      "feedback": [
+        {
+          "match": "ate yet",
+          "message": "Hampir: sesudah *hadn't* dipakai bentuk ketiga, *eaten*."
+        },
+        {
+          "match": "eat yet",
+          "message": "Hampir: sesudah *hadn't* dipakai bentuk ketiga, *eaten*."
+        },
+        {
+          "match": "yet eaten",
+          "message": "Hampir: “belum” memakai *yet*, di akhir."
+        },
+        {
+          "match": "already eaten",
+          "message": "Hampir: “belum” memakai *yet*, di akhir."
+        },
+        {
+          "match": "eaten",
+          "message": "Hampir: tambahkan *yet* untuk “belum”."
+        }
+      ]
+    },
+    {
+      "id": "bi-bercerita-begitu",
+      "type": "choice",
+      "prompt": "“**Begitu** lampu menyala, perahu-perahu itu berbelok.” Pilih kata sambungnya.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Segera setelah.”",
+        "Tiga kata."
+      ],
+      "solution": "***As soon as*** *the light shone, the boats turned.* “Begitu” yang berarti segera setelah adalah *as soon as*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Until*",
+          "correct": false,
+          "feedback": "Belum tepat: *until* berarti sampai."
+        },
+        {
+          "id": "b",
+          "label": "*Meanwhile*",
+          "correct": false,
+          "feedback": "Belum tepat: *meanwhile* berarti sementara itu, dan tidak menyambung dua klausa seperti ini."
+        },
+        {
+          "id": "c",
+          "label": "*So that*",
+          "correct": false,
+          "feedback": "Belum tepat: *so that* berarti supaya."
+        },
+        {
+          "id": "d",
+          "label": "*As soon as*",
+          "correct": true,
+          "feedback": "Tepat! Segera setelah."
+        }
+      ]
+    },
+    {
+      "id": "bi-bercerita-by-the-time",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi (*finish*): *By the time the rain stopped, we ___ the work.* (dua kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*By the time* sering diikuti “sudah” di masa lampau.",
+        "*had* + bentuk ketiga."
+      ],
+      "solution": "***had finished***. Pada saat hujan berhenti, pekerjaannya sudah selesai.",
+      "answers": [
+        "had finished",
+        "'d finished",
+        "we had finished",
+        "we'd finished"
+      ],
+      "feedback": [
+        {
+          "match": "finished",
+          "message": "Hampir: *by the time* di masa lampau meminta *had* + bentuk ketiga."
+        },
+        {
+          "match": "have finished",
+          "message": "Hampir: *by the time* di masa lampau meminta *had* + bentuk ketiga."
+        },
+        {
+          "match": "had finish",
+          "message": "Hampir: sesudah *had* dipakai bentuk ketiga: *finished*."
+        },
+        {
+          "match": "were finishing",
+          "message": "Hampir: itu berarti masih berlangsung. Yang diminta “sudah selesai”."
+        }
+      ]
+    },
+    {
+      "id": "bi-bercerita-mereka-makan",
+      "type": "choice",
+      "prompt": "Anda datang dan masih kebagian tempat duduk di meja makan. Kalimat mana yang cocok?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Mereka di tengah makan.",
+        "Latar: *were* + *-ing*."
+      ],
+      "solution": "***When I arrived, they were eating.*** Makan sedang berlangsung saat Anda datang.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*When I arrived, they were eating.*",
+          "correct": true,
+          "feedback": "Bagus! Sedang makan."
+        },
+        {
+          "id": "b",
+          "label": "*When I arrived, they had eaten.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu berarti mereka sudah selesai makan."
+        },
+        {
+          "id": "c",
+          "label": "*When I was arriving, they had been ate.*",
+          "correct": false,
+          "feedback": "Belum tepat: bentuk ini tidak ada dalam bahasa Inggris."
+        }
+      ]
+    },
+    {
+      "id": "bi-bercerita-dongeng-pembuka",
+      "type": "choice",
+      "prompt": "Anda mau menceritakan bahwa dompet Anda hilang minggu lalu. Pembuka mana yang **tidak** cocok?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Satu pembuka hanya untuk dongeng.",
+        "Dongeng: putri, naga, pulau rekaan."
+      ],
+      "solution": "***Once upon a time*** hanya dipakai untuk dongeng. Untuk cerita sendiri: *You won't believe what happened*, *The other day*, *Last week*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*You won't believe what happened.*",
+          "correct": false,
+          "feedback": "Belum tepat: ini justru cocok untuk cerita sendiri."
+        },
+        {
+          "id": "b",
+          "label": "*The other day…*",
+          "correct": false,
+          "feedback": "Belum tepat: ini cocok, artinya “tempo hari”."
+        },
+        {
+          "id": "c",
+          "label": "*Once upon a time…*",
+          "correct": true,
+          "feedback": "Benar sekali! Ungkapan ini khusus dongeng."
+        },
+        {
+          "id": "d",
+          "label": "*Last week…*",
+          "correct": false,
+          "feedback": "Belum tepat: ini cocok dan jelas waktunya."
+        }
+      ]
+    },
+    {
+      "id": "bi-bercerita-tunggu-sampai",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Saya akan menunggu sampai kamu datang.** (*I'll wait …*, tiga kata lagi)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Sesudah *until* tidak dipakai *will*.",
+        "*until* + pelaku + kala kini."
+      ],
+      "solution": "***until you come***: *I'll wait until you come.* Sesudah *until*, masa depan memakai kala kini.",
+      "answers": [
+        "until you come",
+        "till you come",
+        "until you arrive",
+        "until you get here"
+      ],
+      "feedback": [
+        {
+          "match": "until you will come",
+          "message": "Hampir: sesudah *until* tidak dipakai *will*."
+        },
+        {
+          "match": "till you will come",
+          "message": "Hampir: sesudah *until* tidak dipakai *will*."
+        },
+        {
+          "match": "until you came",
+          "message": "Hampir: pakailah kala kini: *come*."
+        },
+        {
+          "match": "until you coming",
+          "message": "Hampir: pakailah kala kini: *come*."
+        },
+        {
+          "match": "as far as you come",
+          "message": "Belum tepat: *as far as* untuk tempat atau jarak."
+        }
+      ]
+    },
+    {
+      "id": "bi-bercerita-ternyata",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi: “Ternyata kuncinya ada di saku saya.” *It turned ___ that the key was in my pocket.* (satu kata)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*turn* + sebuah kata kecil.",
+        "*in* atau *out*?"
+      ],
+      "solution": "***out***: *It turned out that…* berarti “ternyata”.",
+      "answers": [
+        "out"
+      ],
+      "feedback": [
+        {
+          "match": "in",
+          "message": "Hampir: “ternyata” adalah *turn out*."
+        },
+        {
+          "match": "up",
+          "message": "Hampir: “ternyata” adalah *turn out*."
+        },
+        {
+          "match": "off",
+          "message": "Hampir: “ternyata” adalah *turn out*."
+        },
+        {
+          "match": "to be",
+          "message": "Hampir: *turned out to be* diikuti nomina atau kata sifat. Di sini ada *that*."
+        }
+      ]
+    },
+    {
+      "id": "bi-bercerita-akhir-cerita",
+      "type": "choice",
+      "prompt": "Lengkapi: *We looked for hours, and ___ we found the dog under the bed.* (“akhirnya”)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Sesudah banyak usaha.",
+        "*In* atau *at*?"
+      ],
+      "solution": "***in the end***. *In the end* berarti “akhirnya”. *At the end* diikuti *of* dan berarti “di bagian akhir”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*at the end*",
+          "correct": false,
+          "feedback": "Hampir: *at the end* berarti di bagian akhir, misalnya *at the end of the film*."
+        },
+        {
+          "id": "b",
+          "label": "*in the end*",
+          "correct": true,
+          "feedback": "Tepat! Akhirnya, sesudah banyak usaha."
+        },
+        {
+          "id": "c",
+          "label": "*on the end*",
+          "correct": false,
+          "feedback": "Belum tepat: *on the end* berarti di ujung sebuah benda."
+        },
+        {
+          "id": "d",
+          "label": "*to the end*",
+          "correct": false,
+          "feedback": "Belum tepat: *to the end* berarti sampai habis."
+        }
+      ]
+    }
+  ]
+}
