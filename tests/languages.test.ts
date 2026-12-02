@@ -75,7 +75,8 @@ describe("the world's most spoken languages", () => {
     }
     const status = (tag: string) => worldLanguages(all, "en").find((l) => l.tag === tag)!;
     expect(status("en")).toMatchObject({ learn: "available", via: "available" });
-    expect(status("bn")).toMatchObject({ learn: "pending", via: "coming" });
+    expect(status("bn")).toMatchObject({ learn: "pending", via: "available" });
+    expect(status("ru")).toMatchObject({ learn: "available", via: "coming" });
     expect(status("sw")).toMatchObject({ learn: "pending", via: "available" });
     expect(status("de")).toMatchObject({ learn: "available", via: "pending" });
     expect(status("ur")).toMatchObject({ learn: "pending", via: "pending" });

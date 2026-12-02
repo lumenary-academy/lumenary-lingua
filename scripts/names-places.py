@@ -12,6 +12,7 @@ rule from open data (no AI, no hand-written lists). See content/names-places/ATT
   Ranking    wordfreq 3.1.1 (CC BY-SA 4.0): how often a name occurs in the language.
 
   python3 scripts/names-places.py --fetch     download CLDR and query Wikidata into the cache, record checksums
+  python3 scripts/names-places.py --fetch-labels bn   add one more language's labels to the cache and the record
   python3 scripts/names-places.py             build every course (needs the cache, wordfreq, core-words caches)
   python3 scripts/names-places.py --check     check the committed files (no network, no wordfreq)
 """
@@ -44,6 +45,8 @@ WIKIDATA = "https://query.wikidata.org/sparql"
 SET_SIZE = 100
 GLOSS_SHIP = 0.95
 LABEL_LANGS = ["en", "es", "fr", "de", "pt", "ru", "ar", "hi", "zh-hans", "zh", "ja", "sw"]
+# Labels fetched after the rest, each language in a file of its own, so the first files stay as recorded (--fetch-labels).
+LATER_LABELS = ["bn"]
 CLDR_LOCALE = {"zh": "zh-Hans"}
 
 QUERIES = {
@@ -75,6 +78,7 @@ FRAMES = {
     "ar": {"capital": "{name}: عاصمة {country}", "city": "{name}: مدينة في {country}", "region": "{name}: منطقة في {country}", "river": "{name}: نهر", "mountain": "{name}: جبل أو سلسلة جبال", "woman": "اسم امرأة", "man": "اسم رجل", "unisex": "اسم رجل أو امرأة", "surname": "اسم عائلة", "equiv": "{gloss} (≈ {name})", "from": "{gloss}، من {name}"},
     "hi": {"capital": "{name}: {country} की राजधानी", "city": "{name}: {country} का शहर", "region": "{name}: {country} का क्षेत्र", "river": "{name}: नदी", "mountain": "{name}: पर्वत या पर्वतमाला", "woman": "स्त्री का नाम", "man": "पुरुष का नाम", "unisex": "पुरुष या स्त्री का नाम", "surname": "उपनाम (कुलनाम)", "equiv": "{gloss} (≈ {name})", "from": "{gloss}, {name} से"},
     "zh": {"capital": "{name}：{country}首都", "city": "{name}：{country}城市", "region": "{name}：{country}地区", "river": "{name}：河流", "mountain": "{name}：山或山脉", "woman": "女子名", "man": "男子名", "unisex": "男女通用名", "surname": "姓氏", "equiv": "{gloss}（≈ {name}）", "from": "{gloss}，源自 {name}"},
+    "bn": {"capital": "{name}: রাজধানী ({country})", "city": "{name}: শহর ({country})", "region": "{name}: অঞ্চল ({country})", "river": "{name}: নদী", "mountain": "{name}: পর্বত বা পর্বতমালা", "woman": "মহিলার নাম", "man": "পুরুষের নাম", "unisex": "পুরুষ বা মহিলার নাম", "surname": "পদবি", "equiv": "{gloss} (≈ {name})", "from": "{gloss}, {name} থেকে"},
     "sw": {"capital": "{name}: mji mkuu wa {country}", "city": "{name}: mji wa {country}", "region": "{name}: eneo la {country}", "river": "{name}: mto", "mountain": "{name}: mlima au safu ya milima", "woman": "jina la mwanamke", "man": "jina la mwanamume", "unisex": "jina la mwanamume au mwanamke", "surname": "jina la ukoo", "equiv": "{gloss} (≈ {name})", "from": "{gloss}, kutoka {name}"},
 }
 
@@ -123,6 +127,24 @@ def fetch():
     rec["wikidata"]["labels"] = {"items": len(labels), "sha256": sha256(p)}
     rec["retrieved"] = "Wikidata Query Service; the cached results are what the build reads"
     OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "sources.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    for lang in LATER_LABELS:
+        fetch_labels(lang)
+
+
+def fetch_labels(lang: str):
+    """One more language's labels, for the items already recorded; nothing else is fetched again."""
+    rec = cw.read_json(OUT / "sources.json")
+    ids = sorted(json.loads((CACHE / "wikidata" / "labels.json").read_text(encoding="utf-8")))
+    labels: dict[str, str] = {}
+    for i in range(0, len(ids), 400):
+        values = " ".join(f"wd:{x}" for x in ids[i : i + 400])
+        res = sparql(f'SELECT ?item ?l WHERE {{ VALUES ?item {{ {values} }} ?item rdfs:label ?l . FILTER(LANG(?l) = "{lang}") }}')
+        for b in res["results"]["bindings"]:
+            labels[b["item"]["value"].rsplit("/", 1)[1]] = b["l"]["value"]
+    p = CACHE / "wikidata" / f"labels-{lang}.json"
+    p.write_text(json.dumps(labels, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+    rec["wikidata"][f"labels-{lang}"] = {"items": len(labels), "sha256": sha256(p)}
     (OUT / "sources.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
@@ -199,6 +221,9 @@ def label(labels, qid, lang):
 def build():
     check_sources()
     labels = json.loads((CACHE / "wikidata" / "labels.json").read_text(encoding="utf-8"))
+    for lang in LATER_LABELS:
+        for q, l in json.loads((CACHE / "wikidata" / f"labels-{lang}.json").read_text(encoding="utf-8")).items():
+            labels[q][lang] = l
     wd = {n: json.loads((CACHE / "wikidata" / f"{n}.json").read_text(encoding="utf-8")) for n in QUERIES}
     info = cldr_json("cldr-core", "supplemental/territoryInfo.json")["supplemental"]["territoryInfo"]
     countries = {c: float(v.get("_population", 0)) for c, v in info.items() if re.fullmatch(r"[A-Z]{2}", c) and c not in ("ZZ", "EU", "EZ", "UN", "QO") and float(v.get("_population", 0)) >= 100_000}
@@ -383,6 +408,7 @@ def check() -> list[str]:
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--fetch", action="store_true")
+    ap.add_argument("--fetch-labels", metavar="LANG", choices=LATER_LABELS)
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
     if a.check:
@@ -392,6 +418,9 @@ def main():
         sys.exit(1 if errs else 0)
     if a.fetch:
         fetch()
+        return
+    if a.fetch_labels:
+        fetch_labels(a.fetch_labels)
         return
     for c, idx in build().items():
         g = " ".join(f"{k}:{v['glossed']:.0%}{'' if v['shipped'] else ' (not shipped)'}" for k, v in idx["groups"].items())
