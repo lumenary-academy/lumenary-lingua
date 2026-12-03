@@ -417,6 +417,67 @@
         }
       ],
       "solution": "Diminutives vary by region, and so do the words they made: Swiss *das **Gipfeli***, Austrian and Bavarian *das Kipferl*, and *das Hörnchen* or *das Croissant* in Germany. All diminutives are neuter: *-li, -erl, -chen, -lein, -le*."
+    },
+    {
+      "id": "den-cw-abend-plus-mahl",
+      "type": "text",
+      "lang": "de",
+      "prompt": "Build the compound: *der Abend* (evening) + *das Mahl* (meal). It is the usual word in Protestant churches for the Lord's Supper. Write it with its article.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The last part decides the gender.",
+        "*Das Mahl* is neuter, and there is no linking element."
+      ],
+      "answers": [
+        "das Abendmahl",
+        "Abendmahl"
+      ],
+      "feedback": [
+        {
+          "match": "der Abendmahl",
+          "message": "Almost: the last part, *das Mahl*, decides the gender."
+        }
+      ],
+      "solution": "**das Abendmahl**: *Abend* + *Mahl*, with the gender of *das Mahl*. Protestant churches usually say *das Abendmahl*; Catholics usually say *die Eucharistie* or *die Kommunion*; Orthodox Christians receive it in *die Göttliche Liturgie*."
+    },
+    {
+      "id": "den-cw-firmung-konfirmation",
+      "type": "choice",
+      "prompt": "Two invitations use two words: *die Firmung* and *die Konfirmation*. What is the difference?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "English uses one word, *confirmation*, for both.",
+        "One belongs to the Catholic Church, the other to Protestant churches."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "*Die Firmung* is said in the Catholic Church, *die Konfirmation* in Protestant churches.",
+          "correct": true,
+          "feedback": "Yes. Both are *confirmation* in English; German has a word for each."
+        },
+        {
+          "id": "b",
+          "label": "*Die Konfirmation* is the party, *die Firmung* the ceremony.",
+          "correct": false,
+          "feedback": "Not yet: both name the ceremony. The difference is which church uses the word."
+        },
+        {
+          "id": "c",
+          "label": "They are regional: *Firmung* in the south, *Konfirmation* in the north.",
+          "correct": false,
+          "feedback": "Not yet: the words go by church, not by region. A Catholic in Hamburg says *Firmung* too."
+        },
+        {
+          "id": "d",
+          "label": "They mean the same and either can be used anywhere.",
+          "correct": false,
+          "feedback": "Almost: both are *confirmation* in English, but each church has its own German word."
+        }
+      ],
+      "solution": "*Die Firmung* is the Catholic word, *die Konfirmation* the Protestant one. German gives many church words side by side like this: *Eucharistie* and *Abendmahl*, *Priester* and *Pfarrer*. None is more correct than the other; each belongs to a church."
     }
   ]
 }

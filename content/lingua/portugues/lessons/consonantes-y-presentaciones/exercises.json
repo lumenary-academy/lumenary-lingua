@@ -252,6 +252,28 @@
         { "match": "xave", "message": "Casi: suena igual, pero esta palabra se escribe con ch: *chave*." },
         { "match": "chabe", "message": "Casi: en portugués la b y la v son sonidos distintos; aquí va v: *chave*." }
       ]
+    },
+    {
+      "id": "ptes-consonantes-neto-por-telefono",
+      "type": "text",
+      "lang": "pt-BR",
+      "prompt": "Por teléfono, desde Recife, alguien deletrea su apellido: *N de navio, é, T de tatu, ó*. Escribe el apellido.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Toma una sola letra de cada parte.",
+        "*É* y *ó* son los nombres de las vocales E y O."
+      ],
+      "answers": [
+        "Neto"
+      ],
+      "feedback": [
+        {
+          "match": "Nieto",
+          "message": "Casi: eso es español. Escribe solo las letras que has oído: N, E, T, O."
+        }
+      ],
+      "solution": "**Neto**: N (*navio*), E, T (*tatu*, el armadillo), O. *Neto* es un apellido corriente y también la palabra «nieto»."
     }
   ]
 }
