@@ -283,6 +283,24 @@
       "solution": "**かいぎは三時からの予定です。** 予定 means it is scheduled. つもり states a person's intention (国に帰るつもりです), and 〜(よ)うとおもっています a plan you are still turning over (旅行しようとおもっています)."
     },
     {
+      "id": "ja-plan-phone-no",
+      "type": "choice",
+      "prompt": "A friend reads out 090-1234-5678. What does she say for each hyphen?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is a little particle you know well.",
+        "It joins nouns: わたしの本."
+      ],
+      "options": [
+        { "id": "a", "label": "の *no*", "correct": true, "feedback": "Yes: zero kyū zero **no**, ichi ni san yon **no** …" },
+        { "id": "b", "label": "と *to*", "correct": false, "feedback": "Not yet: と joins things in a list." },
+        { "id": "c", "label": "は *wa*", "correct": false, "feedback": "Not yet: は marks the topic." },
+        { "id": "d", "label": "nothing at all", "correct": false, "feedback": "Not quite: a pause alone is understood, but の is what people usually say." }
+      ],
+      "solution": "**の.** 090-1234-5678 is ゼロきゅうゼロの、いちにさんよんの、ごろくななはち. Addresses do the same: 4-3-2 is often read よんのさんのに."
+    },
+    {
       "id": "ja-plan-thinking-of",
       "type": "text",
       "lang": "ja",

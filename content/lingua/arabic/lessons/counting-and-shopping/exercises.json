@@ -258,6 +258,32 @@
       "solution": "**خَمْسُ سَاعَاتٍ** (*khamsu sāʿāt*). سَاعَة is feminine, so five takes the plain form خَمْس, and the noun is plural. Compare خَمْسَةُ أَيَّامٍ (*khamsatu ayyām*), five days: يَوْم is masculine."
     },
     {
+      "id": "ae-counting-address",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Ask a man: **What's your address?** Type Arabic script (vowel marks optional) or transliteration.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Address is عُنْوَان *ʿunwān*.",
+        "Add *-ka* for \"your\", after *-u*."
+      ],
+      "answers": [
+        "مَا عُنْوَانُكَ",
+        "ما عنوانك",
+        "mā ʿunwānuka",
+        "ma 'unwanuka",
+        "ma unwanuka",
+        "maa 'unwaanuka",
+        "maa unwaanuka",
+        "ma ʿunwanuka"
+      ],
+      "feedback": [
+        { "match": "ما رقمك", "message": "Almost: رقم *raqm* is a number. Address is عنوان." }
+      ],
+      "solution": "**مَا عُنْوَانُكَ؟** *Mā ʿunwānuka?* To a woman, *ʿunwānuki*. مَا works for \"what\" before a noun, as in مَا اسْمُكَ؟"
+    },
+    {
       "id": "ae-counting-translate-brothers",
       "type": "text",
       "lang": "en",

@@ -328,6 +328,24 @@
       "solution": "**क्या आपको हिंदी आती है?** *Kyā āpko hindī ātī hai?* The answer might be: जी हाँ, थोड़ी-थोड़ी आती है। Yes, a little."
     },
     {
+      "id": "hn-dat-allergy",
+      "type": "choice",
+      "prompt": "Which sentence means **I'm allergic to milk**? (दूध *dūdh*, milk)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Hindi says \"to me, from milk, there is an allergy\".",
+        "The person is in the dative, मुझे; the thing takes से."
+      ],
+      "options": [
+        { "id": "a", "label": "मुझे दूध से एलर्जी है। *Mujhe dūdh se elarjī hai.*", "correct": true, "feedback": "Yes: मुझे + thing + से + एलर्जी है." },
+        { "id": "b", "label": "मैं दूध से एलर्जी है। *Maĩ dūdh se elarjī hai.*", "correct": false, "feedback": "Not yet: the person is in the dative: मुझे." },
+        { "id": "c", "label": "मुझे दूध को एलर्जी है। *Mujhe dūdh ko elarjī hai.*", "correct": false, "feedback": "Not yet: what you react to takes से." },
+        { "id": "d", "label": "मुझे दूध चाहिए। *Mujhe dūdh chāhie.*", "correct": false, "feedback": "Not yet: that is \"I need milk\"." }
+      ],
+      "solution": "**मुझे दूध से एलर्जी है।** *Mujhe dūdh se elarjī hai.* Illness and feelings \"come to\" a person in Hindi: मुझे बुख़ार है, मुझे ठंड लग रही है."
+    },
+    {
       "id": "hn-dat-filmen-lagti",
       "type": "text",
       "lang": "hi",

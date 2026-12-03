@@ -297,6 +297,24 @@
       "solution": "**चलिए** *chalie*: मीटर से चलिए। The आप form of चलना. To ask whether a driver will take you at all: भैया, स्टेशन चलेंगे?"
     },
     {
+      "id": "hn-req-date",
+      "type": "choice",
+      "prompt": "A form from Delhi says 05/12/2026. Which day is it?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "India writes the day first.",
+        "So the second number is the month."
+      ],
+      "options": [
+        { "id": "a", "label": "पाँच दिसंबर, 5 December", "correct": true, "feedback": "Yes: day, month, year." },
+        { "id": "b", "label": "बारह मई, 12 May", "correct": false, "feedback": "Not yet: that would be month first, as in the United States." },
+        { "id": "c", "label": "पाँच मई, 5 May", "correct": false, "feedback": "Not yet: the month is the second number, 12." },
+        { "id": "d", "label": "बारह दिसंबर, 12 December", "correct": false, "feedback": "Not yet: the day is the first number, 05." }
+      ],
+      "solution": "**पाँच दिसंबर** *pā̃ch disambar*, 5 December. India writes day, month, year, with / or -."
+    },
+    {
       "id": "hn-req-mujhse",
       "type": "text",
       "lang": "hi",

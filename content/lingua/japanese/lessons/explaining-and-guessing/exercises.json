@@ -416,6 +416,24 @@
       "solution": "**どこに行くんですか。** 〜んですか asks about something you have noticed, with interest. The plain form goes before it. Among friends: どこ行くの？"
     },
     {
+      "id": "ja-explain-akeome",
+      "type": "choice",
+      "prompt": "On 1 January a friend writes あけおめ！ What is it short for?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "It is a New Year greeting.",
+        "The two halves are the beginnings of two words."
+      ],
+      "options": [
+        { "id": "a", "label": "あけましておめでとう", "correct": true, "feedback": "Yes: あけ(まして) + おめ(でとう)." },
+        { "id": "b", "label": "開けてください", "correct": false, "feedback": "Not yet: that is \"please open it\"." },
+        { "id": "c", "label": "お誕生日おめでとう", "correct": false, "feedback": "Not yet: that is a birthday wish." },
+        { "id": "d", "label": "明けの雨", "correct": false, "feedback": "Not yet: that would be rain at dawn." }
+      ],
+      "solution": "**あけましておめでとう.** Friends also add ことよろ, for 今年もよろしく. To a teacher, write あけましておめでとうございます in full."
+    },
+    {
       "id": "ja-guess-genkisou",
       "type": "choice",
       "prompt": "You meet a friend you haven't seen for months, and she looks well. What do you say?",
