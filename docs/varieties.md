@@ -189,7 +189,7 @@ In the order of Lingua's languages by speakers. Each starts with a verdict: how 
 <!-- varieties:es -->
 | Variety | CLDR | Countries | Population | Format | Taught in | Size | Lessons mentioning it now |
 |---|---|---|---:|---|---|---|---:|
-| Mexican Spanish | `es` | MX | 108.5 M | add-on unit | en (planned pt) | 6 lessons in each course | 29/36 |
+| Mexican Spanish | `es` | MX | 108.5 M | add-on unit | en (planned pt) | 6 lessons in each course | 28/36 |
 | Andean Spanish | `es` | CO, EC, PE, BO | 95.0 M | add-on unit | en (planned pt) | 6 lessons in each course | 28/36 |
 | Rioplatense Spanish (Buenos Aires/CABA, Montevideo) and Paraguayan | `es` | AR, UY, PY | 55.0 M | add-on unit | en (planned pt) | 6 lessons in each course | 19/36 |
 | Caribbean Spanish | `es` | CU, DO, PR, VE, PA | 50.7 M | add-on unit | en (planned pt) | 6 lessons in each course | 9/36 |
