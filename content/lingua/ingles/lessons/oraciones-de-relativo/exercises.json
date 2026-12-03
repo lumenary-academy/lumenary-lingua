@@ -361,6 +361,66 @@
         "Lo natural: sin pronombre, con la preposición al final."
       ],
       "solution": "**the person I spoke to** (o *the person I talked to*, o *with*).\n\nEn inglés natural, la preposición va al final y el pronombre se omite. La versión formal, *the person to whom I spoke*, es correcta pero suena rígida en una conversación. Lo que no se puede decir es *with who* ni *with that*."
+    },
+    {
+      "id": "iglesia-villancico",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Completa con una o dos palabras: *A ______ is a song that people sing at Christmas.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "En español es un villancico.",
+        "Tiene cinco letras; puedes poner *Christmas* delante."
+      ],
+      "solution": "**carol** (o *Christmas carol*) → *A carol is a song that people sing at Christmas.* Fíjate en la oración de relativo: *a song **that** people sing*.",
+      "answers": [
+        "carol",
+        "Christmas carol",
+        "A carol is a song that people sing at Christmas"
+      ],
+      "feedback": [
+        {
+          "match": "hymn",
+          "message": "Cerca: *hymn* es cualquier himno de iglesia. El de Navidad es *carol*."
+        },
+        {
+          "match": "villancico",
+          "message": "Casi: esa es la palabra española. En inglés es *carol*."
+        }
+      ]
+    },
+    {
+      "id": "iglesia-pastor-ovejas",
+      "type": "choice",
+      "prompt": "¿Cómo se dice en inglés «el pastor que cuida las ovejas»?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "En inglés hay dos palabras para los dos sentidos de «pastor».",
+        "Una de ellas contiene *sheep* casi entera."
+      ],
+      "solution": "***The shepherd who looks after the sheep*.** *Shepherd* es el pastor de ovejas; *pastor* es quien dirige una iglesia.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*the shepherd who looks after the sheep*",
+          "correct": true,
+          "feedback": "¡Sí! *Shepherd* viene de *sheep* + *herd*."
+        },
+        {
+          "id": "b",
+          "label": "*the pastor who looks after the sheep*",
+          "correct": false,
+          "feedback": "Todavía no: *pastor* se usa para quien dirige una iglesia. Con ovejas, *shepherd*."
+        },
+        {
+          "id": "c",
+          "label": "*the priest who looks after the sheep*",
+          "correct": false,
+          "feedback": "Todavía no: *priest* es un sacerdote. Con ovejas, *shepherd*."
+        }
+      ]
     }
   ]
 }

@@ -91,6 +91,8 @@ describe.each(LINGUA_LOCALES)("the picker in %s", (locale) => {
     // …and the picker opens on a language other than the reader's own that is taught in theirs.
     const first = languages.find((l) => l.value === initial)!;
     expect(initial).not.toBe(here);
+    // A reader of English starts on Spanish: the owner's choice. The menus keep their order.
+    if (here === "en") expect(initial).toBe("es");
     expect(defaultChoice(first, here).via).toBe(here);
     const taughtHere = all.filter((c) => baseLanguage(c.course.locale) === here && baseLanguage(c.course.learn!) !== here);
     if (taughtHere.length > 0) expect(taughtHere.map((c) => href(locale, c.path))).toContain(defaultChoice(first, here).course?.href);

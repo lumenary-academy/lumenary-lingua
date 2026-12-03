@@ -241,6 +241,73 @@
         { "id": "b", "label": "*what*", "correct": false, "feedback": "ليس بعد: *what* لا تعود على شيء سابق. قل *which*." },
         { "id": "c", "label": "*that*", "correct": false, "feedback": "ليس بعد: بعد الفاصلة لا يأتي *that*." }
       ]
+    },
+    {
+      "id": "ij-tarnima-kanisa",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ترجم هذه العبارة: **ترنيمة يرنّمها الناس في الكنيسة** (ابدأ بـ *a hymn*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«ها» في «يرنّمها» ضمير عائد: لا مكان له في الإنجليزية.",
+        "a hymn + that + people + sing + …"
+      ],
+      "solution": "**a hymn that people sing in church**. ويصح حذف *that*: *a hymn people sing in church*، ويصح *which*. ولا يُنطق حرف *n* في آخر *hymn*.",
+      "answers": [
+        "a hymn that people sing in church",
+        "a hymn people sing in church",
+        "a hymn which people sing in church",
+        "a hymn that people sing in the church",
+        "a hymn people sing in the church",
+        "a hymn which people sing in the church"
+      ],
+      "feedback": [
+        {
+          "match": "a hymn that people sing it in church",
+          "message": "قريب: *it* تقابل «ها» في «يرنّمها». احذفها."
+        },
+        {
+          "match": "a him that people sing in church",
+          "message": "قريب: النطق واحد، لكن الترنيمة تُكتب *hymn*."
+        },
+        {
+          "match": "a hymn who people sing in church",
+          "message": "قريب: الترنيمة ليست إنسانًا: *that* أو *which*."
+        }
+      ]
+    },
+    {
+      "id": "ij-raei-al-ghanam",
+      "type": "choice",
+      "prompt": "كيف نقول: **الراعي الذي أضاع خروفًا**؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "هذا راعي غنم، لا راعي كنيسة.",
+        "إحدى الكلمات تشبه *sheep*."
+      ],
+      "solution": "***the shepherd who lost a sheep***. راعي الغنم *a shepherd*، وراعي الكنيسة *a pastor*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*the pastor who lost a sheep*",
+          "correct": false,
+          "feedback": "ليس بعد: *pastor* راعي كنيسة. راعي الغنم *shepherd*."
+        },
+        {
+          "id": "b",
+          "label": "*the shepherd who lost a sheep*",
+          "correct": true,
+          "feedback": "أحسنت! *shepherd* راعي الغنم."
+        },
+        {
+          "id": "c",
+          "label": "*the shepherd which lost a sheep*",
+          "correct": false,
+          "feedback": "قريب: الكلمة صحيحة، لكن الراعي إنسان، فقل *who*."
+        }
+      ]
     }
   ]
 }

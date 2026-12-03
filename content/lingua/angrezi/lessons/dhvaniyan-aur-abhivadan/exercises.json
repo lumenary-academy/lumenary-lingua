@@ -236,6 +236,39 @@
         { "match": "No matter", "message": "अभी नहीं: यह “कोई बात नहीं” का शब्दशः अनुवाद है, पर धन्यवाद के जवाब में अंग्रेज़ी में ऐसा नहीं कहते। *You're welcome* कहिए।" },
         { "match": "Welcome", "message": "लगभग: भारत में अकेला *Welcome* भी सुनाई देता है, पर पूरा वाक्यांश *You're welcome* है।" }
       ]
+    },
+    {
+      "id": "ag-romeo-alfa-victor",
+      "type": "text",
+      "lang": "en",
+      "prompt": "फ़ोन पर कोई अपने नाम की स्पेलिंग बताता है: *Romeo, Alfa, Victor, India*. उसका नाम क्या है? (अंग्रेज़ी अक्षरों में लिखिए)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "हर शब्द का पहला अक्षर लीजिए।",
+        "R, A, …"
+      ],
+      "solution": "**Ravi**: **R**omeo, **A**lfa, **V**ictor, **I**ndia. हर शब्द अपने पहले अक्षर की जगह आता है।",
+      "answers": [
+        "Ravi",
+        "R A V I",
+        "R, A, V, I",
+        "R-A-V-I"
+      ],
+      "feedback": [
+        {
+          "match": "रवि",
+          "message": "लगभग: नाम सही है, अब अंग्रेज़ी अक्षरों में लिखिए।"
+        },
+        {
+          "match": "Rawi",
+          "message": "लगभग: *Victor* V से शुरू होता है, W से नहीं।"
+        },
+        {
+          "match": "Romeo Alfa Victor India",
+          "message": "लगभग: ये अक्षर बताने वाले शब्द हैं। हर शब्द का सिर्फ़ पहला अक्षर लिखिए।"
+        }
+      ]
     }
   ]
 }

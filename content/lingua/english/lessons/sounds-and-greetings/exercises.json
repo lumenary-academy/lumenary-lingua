@@ -217,6 +217,31 @@
         { "match": "lina.park@mail com", "message": "Almost: *dot com* is *.com*: *lina.park@mail.com*." },
         { "match": "linapark@mail.com", "message": "Almost: she said *dot* between *lina* and *park*: *lina.park@mail.com*." }
       ]
+    },
+    {
+      "id": "spell-tango-oscar-mike",
+      "type": "text",
+      "lang": "en",
+      "prompt": "On the phone, a man spells his name: *Tango, Oscar, Mike*. What is his name?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Take the first letter of each word.",
+        "T, O, …"
+      ],
+      "solution": "**Tom**: **T**ango, **O**scar, **M**ike. Each word stands for its first letter.",
+      "answers": [
+        "Tom",
+        "T O M",
+        "T, O, M",
+        "T-O-M"
+      ],
+      "feedback": [
+        {
+          "match": "Tango Oscar Mike",
+          "message": "Almost: those are the words for the letters. Write only the first letter of each word."
+        }
+      ]
     }
   ]
 }
