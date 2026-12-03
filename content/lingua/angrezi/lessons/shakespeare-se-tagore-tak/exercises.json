@@ -241,6 +241,38 @@
         { "id": "c", "label": "यह बांग्ला *Gitanjali* की हर कविता का पंक्ति-दर-पंक्ति, छंद वाला अनुवाद है।", "correct": false, "feedback": "अभी नहीं: अंग्रेज़ी *Gitanjali* गद्य में है, और उसकी कविताएँ कई बांग्ला संग्रहों से चुनी गई हैं।" },
         { "id": "d", "label": "Tagore को नोबेल पुरस्कार मिलने के बाद यह अंग्रेज़ी में छपी।", "correct": false, "feedback": "अभी नहीं: अंग्रेज़ी *Gitanjali* 1912 में छपी, और नोबेल पुरस्कार 1913 में मिला।" }
       ]
+    },
+    {
+      "id": "ag-be-light-made",
+      "type": "choice",
+      "prompt": "*And God said: Be light made. And light was made.* (Genesis 1:3, Douay-Rheims)। किस बात से पता चलता है कि यह अनुवाद लैटिन के पीछे चलता है?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Let there be light: and there was light.* से तुलना कीजिए।",
+        "लैटिन में *fiat lux* है; *fiat* यानी “बनाया जाए”।"
+      ],
+      "solution": "**क्रिया *make***. *fiat* “बनाना” का कर्मवाच्य है, और अनुवादकों ने उसे रखा। Tyndale और 1611 के अनुवादक इब्रानी से काम कर रहे थे: *let there be light*।",
+      "options": [
+        {
+          "id": "a",
+          "label": "क्रिया *make*, जैसे *fiat lux* में",
+          "correct": true,
+          "feedback": "बिल्कुल सही! *fiat* यानी “बनाया जाए”।"
+        },
+        {
+          "id": "b",
+          "label": "शब्द *light*",
+          "correct": false,
+          "feedback": "अभी नहीं: *light* चारों अनुवादों में है। क्रिया देखिए।"
+        },
+        {
+          "id": "c",
+          "label": "शुरू का *And*",
+          "correct": false,
+          "feedback": "अभी नहीं: 1611 की बाइबल, जो इब्रानी से है, वह भी *And* से शुरू होती है। क्रिया देखिए।"
+        }
+      ]
     }
   ]
 }

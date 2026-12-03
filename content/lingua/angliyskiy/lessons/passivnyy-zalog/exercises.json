@@ -462,6 +462,74 @@
           "feedback": "Почти: деятеля вводит *by*, а *with* — инструмент или «вместе с»."
         }
       ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-kreshchenie",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте глагол *baptise* (два слова): *My niece ___ last Sunday.* (Мою племянницу **крестили** в прошлое воскресенье.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Племянницу крестили другие: нужен пассив.",
+        "Прошедшее, единственное число: *was* и третья форма."
+      ],
+      "solution": "***was baptised*** (в США пишут *baptized*): *My niece was baptised last Sunday.*",
+      "answers": [
+        "was baptised",
+        "was baptized",
+        "My niece was baptised last Sunday",
+        "My niece was baptized last Sunday"
+      ],
+      "feedback": [
+        {
+          "match": "baptised",
+          "message": "Почти: так выходит, что крестила племянница. Нужны два слова."
+        },
+        {
+          "match": "baptized",
+          "message": "Почти: так выходит, что крестила племянница. Нужны два слова."
+        },
+        {
+          "match": "were baptised",
+          "message": "Почти: *niece* — единственное число, нужно *was*."
+        },
+        {
+          "match": "is baptised",
+          "message": "Почти: это было в прошлое воскресенье, нужно *was*."
+        }
+      ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-prazdnik-kreshchenie",
+      "type": "choice",
+      "prompt": "«На Крещение, 19 января, было холодно». Какое слово нужно: *On ______, 19 January, it was cold*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Речь о празднике, а не об обряде."
+      ],
+      "solution": "***Epiphany*** (или *Theophany*). Так называется праздник, а *baptism* — обряд.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Epiphany*",
+          "correct": true,
+          "feedback": "Верно! Праздник — *Epiphany* или *Theophany*."
+        },
+        {
+          "id": "b",
+          "label": "*Baptism*",
+          "correct": false,
+          "feedback": "Пока нет: *baptism* — это обряд крещения. Праздник называется *Epiphany*."
+        },
+        {
+          "id": "c",
+          "label": "*Lent*",
+          "correct": false,
+          "feedback": "Пока нет: *Lent* — Великий пост."
+        }
+      ]
     }
   ]
 }

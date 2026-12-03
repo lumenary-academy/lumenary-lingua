@@ -507,6 +507,68 @@
           "feedback": "Isso mesmo! Preposição + *which*."
         }
       ]
+    },
+    {
+      "id": "ip-oracoes-relativas-lent",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete com uma palavra (= a Quaresma): *______ is the time before Easter when many Christians fast.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "São quatro letras, com maiúscula.",
+        "Não confunda com *lend* (emprestar)."
+      ],
+      "solution": "***Lent***: *Lent is the time before Easter when many Christians fast.* Repare em *the time **when***: para tempo, *when*.",
+      "answers": [
+        "Lent",
+        "Lent is the time before Easter when many Christians fast"
+      ],
+      "feedback": [
+        {
+          "match": "lend",
+          "message": "Quase: *lend* é emprestar. A Quaresma é *Lent*, com t."
+        },
+        {
+          "match": "Advent",
+          "message": "Quase: *Advent* vem antes do Natal. Antes da Páscoa é *Lent*."
+        },
+        {
+          "match": "Quaresma",
+          "message": "Quase: essa é a palavra portuguesa. Em inglês, *Lent*."
+        }
+      ]
+    },
+    {
+      "id": "ip-oracoes-relativas-father-priest",
+      "type": "choice",
+      "prompt": "“O padre que celebrou o casamento é meu tio.” Qual é a tradução?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Father* só significa “padre” quando vem como tratamento, antes do nome."
+      ],
+      "solution": "***The priest who led the wedding is my uncle.*** *Father* é pai; como “padre”, só no tratamento: *Father Thomas*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The priest who led the wedding is my uncle.*",
+          "correct": true,
+          "feedback": "Isso! “O padre” é *the priest*."
+        },
+        {
+          "id": "b",
+          "label": "*The father who led the wedding is my uncle.*",
+          "correct": false,
+          "feedback": "Ainda não: *the father* é “o pai”. “O padre” é *the priest*."
+        },
+        {
+          "id": "c",
+          "label": "*The godfather who led the wedding is my uncle.*",
+          "correct": false,
+          "feedback": "Ainda não: *the godfather* é “o padrinho”."
+        }
+      ]
     }
   ]
 }

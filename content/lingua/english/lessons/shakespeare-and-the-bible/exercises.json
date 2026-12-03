@@ -213,6 +213,38 @@
         { "id": "c", "label": "A caesura", "correct": false, "feedback": "Not yet: a caesura is a pause in the middle of a line, like the one after *to be*." },
         { "id": "d", "label": "A couplet", "correct": false, "feedback": "Not yet: a couplet is a pair of rhyming lines, like the end of a sonnet." }
       ]
+    },
+    {
+      "id": "bible-light-be-made",
+      "type": "choice",
+      "prompt": "*And God said: Be light made. And light was made.* (Genesis 1:3). Which clue tells you that this wording, from the Douay-Rheims Bible, follows the Latin?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Compare it with *Let there be light: and there was light.*",
+        "The Latin is *fiat lux*. What does *fiat* mean?"
+      ],
+      "solution": "**The verb *make*.** Latin *fiat lux* means *let light be made*, and the translators kept the verb. Tyndale and the King James translators, who worked from the Hebrew, have *let there be light*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "The verb *make*, as in Latin *fiat lux*",
+          "correct": true,
+          "feedback": "Yes! *Fiat* is *let it be made*."
+        },
+        {
+          "id": "b",
+          "label": "The word *light*",
+          "correct": false,
+          "feedback": "Not yet: every one of the four translations has the word *light*. Look at the verb."
+        },
+        {
+          "id": "c",
+          "label": "The word *And* at the start",
+          "correct": false,
+          "feedback": "Not yet: the King James Version, which follows the Hebrew, begins with *And* too. Look at the verb."
+        }
+      ]
     }
   ]
 }
