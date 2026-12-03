@@ -1,0 +1,505 @@
+{
+  "lesson": "humor-e-jogos-de-palavras",
+  "exercises": [
+    {
+      "id": "ep-humor-e-jogos-de-palavras-hizo-gracia",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Achei graça à / na tua resposta.** (no passado, *hizo*; use *gracia* e *tu respuesta*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Em espanhol, a resposta é o sujeito: é ela que “faz graça”.",
+        "A construção é a de *gustar*: *me* + verbo."
+      ],
+      "solution": "***Me hizo gracia tu respuesta.*** O sujeito é *tu respuesta*; a pessoa que ri vai no *me*. Também *Tu respuesta me hizo gracia*.",
+      "answers": [
+        "Me hizo gracia tu respuesta",
+        "Tu respuesta me hizo gracia",
+        "A mí me hizo gracia tu respuesta",
+        "A mí tu respuesta me hizo gracia",
+        "Me hizo mucha gracia tu respuesta",
+        "Tu respuesta me hizo mucha gracia",
+        "Me hizo gracia la respuesta tuya"
+      ],
+      "feedback": [
+        {
+          "match": "Encontré gracia en tu respuesta",
+          "message": "Quase: entende-se, mas o espanhol vira a frase: *Me hizo gracia tu respuesta*."
+        },
+        {
+          "match": "Hallé gracia en tu respuesta",
+          "message": "Quase: *hallar gracia* soa a texto antigo. Diga *Me hizo gracia tu respuesta*."
+        },
+        {
+          "match": "Hice gracia de tu respuesta",
+          "message": "Ainda não: quem “faz graça” é a resposta: *Me hizo gracia tu respuesta*."
+        },
+        {
+          "match": "Me hizo gracia de tu respuesta",
+          "message": "Quase: sem *de*, porque a resposta é o sujeito: *Me hizo gracia tu respuesta*."
+        }
+      ]
+    },
+    {
+      "id": "ep-humor-e-jogos-de-palavras-mesmo-som",
+      "type": "choice",
+      "prompt": "Qual destes pares soa igual **em toda parte**, seja qual for o país?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Casa* e *caza* dependem do *seseo*.",
+        "Duas letras que o português separa e o espanhol não: *b* e *v*."
+      ],
+      "solution": "***Tuvo, tubo.*** *B* e *v* são o mesmo som em espanhol. *Casa/caza* só soam igual com *seseo*, e *halla/haya*, onde *ll* e *y* se juntam.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*casa, caza*",
+          "correct": false,
+          "feedback": "Quase: soam igual na América, mas não em boa parte da Espanha."
+        },
+        {
+          "id": "b",
+          "label": "*halla, haya*",
+          "correct": false,
+          "feedback": "Quase: soam igual para a maioria. No Paraguai, por exemplo, ainda se separam."
+        },
+        {
+          "id": "c",
+          "label": "*tuvo, tubo*",
+          "correct": true,
+          "feedback": "Isso mesmo! *V* e *b* são gêmeos em espanhol."
+        },
+        {
+          "id": "d",
+          "label": "*pero, perro*",
+          "correct": false,
+          "feedback": "Ainda não: o *r* de um toque e o *rr* vibrado nunca se confundem."
+        }
+      ]
+    },
+    {
+      "id": "ep-humor-e-jogos-de-palavras-en-broma",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Eu disse isso de brincadeira. / Disse-o a brincar.** (*decir* no passado, *dije*; “isso” = *lo*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Brincar* em espanhol é pular. “De brincadeira” usa a palavra *broma*.",
+        "A preposição é *en*, e o *lo* vem antes do verbo."
+      ],
+      "solution": "***Lo dije en broma.*** *En broma* é o contrário de *en serio*. O *lo* vem antes do verbo, mesmo no começo da frase.",
+      "answers": [
+        "Lo dije en broma",
+        "Yo lo dije en broma",
+        "Lo dije yo en broma",
+        "En broma lo dije",
+        "Lo dije bromeando",
+        "Yo lo dije bromeando",
+        "Lo dije de broma",
+        "Yo lo dije de broma",
+        "Lo dije por broma",
+        "Eso lo dije en broma",
+        "Eso lo dije de broma",
+        "Eso lo dije bromeando"
+      ],
+      "feedback": [
+        {
+          "match": "Lo dije brincando",
+          "message": "Quase: *brincando* é “pulando / a saltar”. Diga *Lo dije en broma*."
+        },
+        {
+          "match": "Lo dije jugando",
+          "message": "Quase: *jugar* é com jogos e crianças. Aqui, *en broma*."
+        },
+        {
+          "match": "Díjelo en broma",
+          "message": "Quase: essa ordem soa antiga. Hoje o pronome vem antes: *Lo dije en broma*."
+        },
+        {
+          "match": "Dije en broma",
+          "message": "Quase: falta o “isso”: *Lo dije en broma*."
+        }
+      ]
+    },
+    {
+      "id": "ep-humor-e-jogos-de-palavras-cola",
+      "type": "choice",
+      "prompt": "No zoológico: *—Perdone, ¿dónde está la cola? —Depende del animal.* Onde está a graça?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Quem pergunta quer comprar uma entrada / um bilhete.",
+        "*Cola* tem, entre outros, dois sentidos: um de pessoas, outro de animais."
+      ],
+      "solution": "Uma pessoa pergunta pela **fila**; a outra responde sobre a **cauda**. *Cola* é as duas coisas, e em português são duas palavras.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Cola* é “fila” para quem pergunta e “cauda” para quem responde.",
+          "correct": true,
+          "feedback": "Isso mesmo! Cada um ouviu o seu sentido."
+        },
+        {
+          "id": "b",
+          "label": "*Cola* é “cola de colar”, e os animais não precisam dela.",
+          "correct": false,
+          "feedback": "Quase: esse sentido existe, mas aqui não dá piada nenhuma. Pense em gente à espera."
+        },
+        {
+          "id": "c",
+          "label": "*Cola* soa igual a outra palavra, escrita com *k*.",
+          "correct": false,
+          "feedback": "Ainda não: é uma palavra só, com vários sentidos."
+        },
+        {
+          "id": "d",
+          "label": "*Cola* é “escola”, e os animais não estudam.",
+          "correct": false,
+          "feedback": "Ainda não: escola é *escuela*. Pense no fim do corpo de um animal."
+        }
+      ]
+    },
+    {
+      "id": "ep-humor-e-jogos-de-palavras-botaban",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Complete com a forma certa de *votar* ou *botar*, no imperfeito: *Los niños ___ la pelota en el patio.* (uma palavra)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "As duas soam igual; só uma fala de bolas.",
+        "Imperfeito dos verbos em *-ar*, com *ellos*: *-aban*, com *b*."
+      ],
+      "solution": "*Los niños* ***botaban*** *la pelota.* Com *b* no começo, fazer saltar; com *v*, eleger. A terminação do imperfeito leva sempre *b*.",
+      "answers": [
+        "botaban",
+        "Los niños botaban la pelota en el patio",
+        "ellos botaban"
+      ],
+      "feedback": [
+        {
+          "match": "votaban",
+          "message": "Quase: soa igual, mas com *v* as crianças estariam numa eleição: *botaban*."
+        },
+        {
+          "match": "botavan",
+          "message": "Quase: o verbo está certo. O imperfeito escreve-se com *b*: *botaban*."
+        },
+        {
+          "match": "votavan",
+          "message": "Quase: aqui são dois *b*: *botaban*."
+        },
+        {
+          "match": "botaron",
+          "message": "Quase: o verbo é esse. Aqui pedimos o imperfeito: *botaban*."
+        }
+      ]
+    },
+    {
+      "id": "ep-humor-e-jogos-de-palavras-menudo",
+      "type": "choice",
+      "prompt": "Em Salamanca, uma amiga abre a porta, vê a cozinha inundada e diz: *¡Menuda sorpresa!* O que quer dizer?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Menudo* é “miúdo”, mas a cozinha está cheia de água.",
+        "Um adjetivo no começo, sem artigo: é sinal de ironia."
+      ],
+      "solution": "“**Que bela surpresa!**”, isto é, grande e má. Na ironia, *menudo* quer dizer o contrário de “miúdo”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Que surpresa pequenina!",
+          "correct": false,
+          "feedback": "Quase: é o sentido da palavra fora da ironia. Antes do nome, numa exclamação, cresce."
+        },
+        {
+          "id": "b",
+          "label": "Que surpresa frequente!",
+          "correct": false,
+          "feedback": "Quase: “frequentemente” é *a menudo*, com *a*."
+        },
+        {
+          "id": "c",
+          "label": "Não me surpreende nada.",
+          "correct": false,
+          "feedback": "Ainda não: ela está mesmo surpreendida, e não gostou."
+        },
+        {
+          "id": "d",
+          "label": "Que bela surpresa! (grande e má)",
+          "correct": true,
+          "feedback": "Isso mesmo! O adjetivo diz “miúda”, e a pessoa pensa “enorme”."
+        }
+      ]
+    },
+    {
+      "id": "ep-humor-e-jogos-de-palavras-que-le-dijo",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Escreva a pergunta da piada: **O que disse o “h” à onda?** (com a fórmula *¿Qué le dijo…?*; o nome da letra por extenso)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Os nomes das letras são femininos.",
+        "“Onda” é *ola*; a pessoa a quem se fala leva *a*."
+      ],
+      "solution": "***¿Qué le dijo la hache a la ola?*** A fórmula leva sempre *le*, e a letra chama-se *la hache*. Resposta: *Conmigo delante, saludas*.",
+      "answers": [
+        "¿Qué le dijo la hache a la ola?",
+        "¿Qué le dijo la hache a una ola?",
+        "¿Qué le dijo una hache a una ola?",
+        "¿Qué le dijo a la ola la hache?"
+      ],
+      "feedback": [
+        {
+          "match": "¿Qué dijo la hache a la ola?",
+          "message": "Quase: entende-se, mas a fórmula leva *le*: *¿Qué le dijo la hache a la ola?*"
+        },
+        {
+          "match": "¿Qué le dijo el hache a la ola?",
+          "message": "Quase: a letra é feminina e guarda o artigo feminino: *la hache*."
+        },
+        {
+          "match": "¿Qué le dijo la hache a la onda?",
+          "message": "Quase: as ondas do mar são *olas*, e sem *ola* não há piada."
+        },
+        {
+          "match": "¿Qué le dijo la hache a la hola?",
+          "message": "Quase: com *h* já é a saudação. A onda é *ola*."
+        }
+      ]
+    },
+    {
+      "id": "ep-humor-e-jogos-de-palavras-botones",
+      "type": "choice",
+      "prompt": "*—Esta tarde voy a coser los botones. —¿Con sal o sin sal?* Por que a piada funciona em Bogotá e não em Valladolid?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Pense nos dois verbos: um usa agulha, o outro usa panela.",
+        "Compare o som de *s* e de *z/c* nas duas cidades."
+      ],
+      "solution": "Em Bogotá há *seseo*: *coser* (costurar) e *cocer* (cozer) soam igual. Em Valladolid, o *c* de *cocer* tem outro som, e ninguém os confunde.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Porque em Valladolid não se usa a palavra *botones*.",
+          "correct": false,
+          "feedback": "Ainda não: *botones* é de toda parte. Olhe para o verbo."
+        },
+        {
+          "id": "b",
+          "label": "Porque em Bogotá *coser* e *cocer* soam igual.",
+          "correct": true,
+          "feedback": "Isso mesmo! Com *seseo*, a agulha e a panela confundem-se."
+        },
+        {
+          "id": "c",
+          "label": "Porque em Bogotá *coser* se escreve com *c*.",
+          "correct": false,
+          "feedback": "Quase: a escrita é a mesma em toda parte. Muda o som."
+        },
+        {
+          "id": "d",
+          "label": "Porque em Valladolid *sal* tem outro sentido.",
+          "correct": false,
+          "feedback": "Ainda não: o sal é o mesmo. A confusão está em *coser*."
+        }
+      ]
+    },
+    {
+      "id": "ep-humor-e-jogos-de-palavras-pico",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Adivinha: *El pájaro lo abre para cantar y la montaña lo esconde entre las nubes. ¿Qué es?* (uma palavra, com ou sem artigo)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Em português são duas palavras, uma para a ave e outra para a montanha, que só se distinguem pela primeira letra.",
+        "Está na tabela “Uma palavra, duas portas”."
+      ],
+      "solution": "***El pico***: o **bico** da ave e o **pico** da montanha. Em português, só o segundo se diz assim.",
+      "answers": [
+        "el pico",
+        "pico",
+        "un pico",
+        "su pico",
+        "es el pico",
+        "es un pico"
+      ],
+      "feedback": [
+        {
+          "match": "el bico",
+          "message": "Quase: a ideia é essa. Em espanhol, o bico é *el pico*, e assim serve também à montanha."
+        },
+        {
+          "match": "la boca",
+          "message": "Ainda não: a montanha não tem *boca*. Pense em *el pico*."
+        },
+        {
+          "match": "la cima",
+          "message": "Quase: serve à montanha, mas não ao pássaro."
+        }
+      ]
+    },
+    {
+      "id": "ep-humor-e-jogos-de-palavras-gato",
+      "type": "choice",
+      "prompt": "*Le pedí un gato a la vecina. Me prestó a Bigotes, que no levanta un coche.* Qual versão portuguesa **salva a piada**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Gato* é o animal e a ferramenta que levanta o carro.",
+        "Em português, essa ferramenta também tem nome de animal."
+      ],
+      "solution": "“Pedi um **macaco** à vizinha…” A ferramenta, em português, é “macaco”. Troca-se o bicho e guarda-se o jogo: é a segunda saída de quem traduz.",
+      "options": [
+        {
+          "id": "a",
+          "label": "“Pedi um gato à vizinha. Ela me emprestou / emprestou-me o Bigodes, que não levanta um carro.”",
+          "correct": false,
+          "feedback": "Quase: é fiel às palavras, mas em português ninguém levanta carros com um gato."
+        },
+        {
+          "id": "b",
+          "label": "“Pedi à vizinha uma ferramenta, que em espanhol tem nome de gato.”",
+          "correct": false,
+          "feedback": "Quase: explica bem, e a piada morre na explicação."
+        },
+        {
+          "id": "c",
+          "label": "“Pedi um macaco à vizinha. Ela pediu desculpa: só tem um gato.”",
+          "correct": true,
+          "feedback": "Isso mesmo! Outro bicho, o mesmo riso."
+        },
+        {
+          "id": "d",
+          "label": "“Pedi um carro à vizinha. Ela tem um gato.”",
+          "correct": false,
+          "feedback": "Ainda não: aqui já não há duplo sentido nenhum."
+        }
+      ]
+    },
+    {
+      "id": "ep-humor-e-jogos-de-palavras-bonita-hora",
+      "type": "text",
+      "lang": "es",
+      "prompt": "São onze da noite, e o seu irmão devia ter vindo às oito. Traduza a ironia: **Linda / Bonita hora para chegar!** (comece com *Bonita*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O adjetivo vem no começo, sem artigo.",
+        "*Hora de* + infinitivo."
+      ],
+      "solution": "***¡Bonita hora de llegar!*** O elogio é uma queixa. A marca é o adjetivo na frente, sem artigo. Também se ouve *¡Bonitas horas de llegar!*",
+      "answers": [
+        "¡Bonita hora de llegar!",
+        "¡Bonita hora para llegar!",
+        "¡Bonitas horas de llegar!",
+        "¡Bonitas horas para llegar!",
+        "¡Bonita hora de venir!",
+        "¡Bonitas horas de venir!",
+        "¡Bonita hora de llegar a casa!",
+        "¡Bonita hora para venir!"
+      ],
+      "feedback": [
+        {
+          "match": "¡Bonita hora para chegar!",
+          "message": "Quase: o verbo é *llegar*: *¡Bonita hora de llegar!*"
+        },
+        {
+          "match": "¡Una bonita hora de llegar!",
+          "message": "Quase: nesta ironia não há artigo: *¡Bonita hora de llegar!*"
+        },
+        {
+          "match": "¡Bonita hora llegar!",
+          "message": "Quase: falta a preposição: *hora de llegar*."
+        },
+        {
+          "match": "¡Bonita hora de llegada!",
+          "message": "Quase: aqui é o infinitivo: *de llegar*."
+        }
+      ]
+    },
+    {
+      "id": "ep-humor-e-jogos-de-palavras-anecdota",
+      "type": "choice",
+      "prompt": "Uma amiga de Coimbra escreve: *En la cena, mi padre contó tres anécdotas y nos morimos de risa.* Ela queria dizer “anedotas”, piadas inventadas. Qual correção você faz?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Em espanhol, *anécdota* é um caso curioso que aconteceu.",
+        "A história inventada para rir tem outro nome, masculino."
+      ],
+      "solution": "*Contó tres* ***chistes***. *Anécdota* é um caso verdadeiro e curioso. *Cena* e *morirse de risa* estão bem.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*contó tres piadas*",
+          "correct": false,
+          "feedback": "Quase: “piada” serve no Brasil e em Portugal, mas não em espanhol."
+        },
+        {
+          "id": "b",
+          "label": "*contó tres bromas*",
+          "correct": false,
+          "feedback": "Quase: uma *broma* faz-se a alguém ou diz-se a brincar. A piada que se conta é *un chiste*."
+        },
+        {
+          "id": "c",
+          "label": "*contó tres adivinanzas*",
+          "correct": false,
+          "feedback": "Ainda não: *adivinanza* é a adivinha, que pede resposta."
+        },
+        {
+          "id": "d",
+          "label": "*contó tres chistes*",
+          "correct": true,
+          "feedback": "Isso mesmo! E quem escuta pode dizer: *¿Te sabes el del caracol?*"
+        }
+      ]
+    },
+    {
+      "id": "ep-humor-e-jogos-de-palavras-papa",
+      "type": "choice",
+      "prompt": "*—¿Qué le dijo la tilde a la papa? —Conmigo serías de la familia.* O que é preciso saber para rir?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*La tilde* é o acento escrito.",
+        "Ponha o acento no último *a* de *papa* e leia de novo."
+      ],
+      "solution": "*Papa* (a batata, em grande parte da América) com acento vira ***papá***. *La tilde* é, aqui, o acento agudo, e não o nosso “til”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Que *papa*, com o acento, é *papá*.",
+          "correct": true,
+          "feedback": "Isso mesmo! Um acento, e a batata senta-se à mesa com a família."
+        },
+        {
+          "id": "b",
+          "label": "Que *papa*, com til, é uma pessoa da igreja.",
+          "correct": false,
+          "feedback": "Quase: *el papa* da igreja escreve-se sem sinal nenhum, e *tilde* aqui é o acento agudo."
+        },
+        {
+          "id": "c",
+          "label": "Que *tilde* também é um nome de mulher.",
+          "correct": false,
+          "feedback": "Ainda não: aqui *la tilde* é o acento escrito."
+        },
+        {
+          "id": "d",
+          "label": "Que as batatas são da mesma família que os tomates.",
+          "correct": false,
+          "feedback": "Boa botânica! Mas a piada está na escrita: *papa*, *papá*."
+        }
+      ]
+    }
+  ]
+}
