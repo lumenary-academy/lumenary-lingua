@@ -439,6 +439,37 @@
           "feedback": "Pas encore : un numéro de téléphone n’est pas un nombre qu’on lit en entier. On dit *double five, one two*."
         }
       ]
+    },
+    {
+      "id": "an-nombres-heures-et-dates-code-postal",
+      "type": "choice",
+      "prompt": "Sur une enveloppe pour Boston, aux États-Unis, où se met le code postal ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "En France il précède la ville. En anglais, c’est l’inverse."
+      ],
+      "solution": "**Après la ville et l’État** : *Springfield VA 22162*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "avant la ville",
+          "correct": false,
+          "feedback": "Pas encore : c’est l’usage français. Aux États-Unis, il vient après la ville et l’État."
+        },
+        {
+          "id": "b",
+          "label": "après la ville et l’État",
+          "correct": true,
+          "feedback": "Exactement ! *Springfield VA 22162*."
+        },
+        {
+          "id": "c",
+          "label": "avant le nom de la personne",
+          "correct": false,
+          "feedback": "Pas encore : la première ligne porte le nom de la personne."
+        }
+      ]
     }
   ]
 }

@@ -472,6 +472,38 @@
           "message": "Quase: troque a ordem. Primeiro o ingrediente: *vegetable soup*."
         }
       ]
+    },
+    {
+      "id": "ip-comer-e-se-orientar-ambulancia",
+      "type": "choice",
+      "prompt": "Em Londres, você liga para a emergência: sua amiga caiu e não consegue se levantar. Perguntam: *Which service do you need?* O que você responde?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ela precisa de atendimento médico.",
+        "O serviço, e depois *please*."
+      ],
+      "solution": "***Ambulance, please.*** Depois diga onde está e o que aconteceu.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Ambulance, please.*",
+          "correct": true,
+          "feedback": "Isso! E depois, onde você está."
+        },
+        {
+          "id": "b",
+          "label": "*Fire brigade, please.*",
+          "correct": false,
+          "feedback": "Ainda não: *fire brigade* são os bombeiros."
+        },
+        {
+          "id": "c",
+          "label": "*A recipe, please.*",
+          "correct": false,
+          "feedback": "Ainda não: *recipe* é receita de cozinha."
+        }
+      ]
     }
   ]
 }

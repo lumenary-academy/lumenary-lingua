@@ -243,6 +243,38 @@
         { "id": "c", "label": "I don't think you should buy it.", "correct": true, "feedback": "Correcta: el inglés prefiere negar *think*." },
         { "id": "d", "label": "He musts to leave.", "correct": false, "feedback": "Todavía no: sin -s y sin *to*: *He must leave*." }
       ]
+    },
+    {
+      "id": "emergencia-servicio",
+      "type": "choice",
+      "prompt": "Llamas al número de emergencias en Londres porque tu amiga se ha caído y no puede levantarse. Te preguntan: *Which service do you need?* ¿Qué contestas?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Tu amiga necesita atención médica.",
+        "Di el servicio y *please*."
+      ],
+      "solution": "**Ambulance, please.** Después, di dónde estás y qué ha pasado.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Ambulance, please.*",
+          "correct": true,
+          "feedback": "¡Sí! Y luego, dónde estás."
+        },
+        {
+          "id": "b",
+          "label": "*Fire brigade, please.*",
+          "correct": false,
+          "feedback": "Todavía no: *fire brigade* son los bomberos."
+        },
+        {
+          "id": "c",
+          "label": "*I'm constipated.*",
+          "correct": false,
+          "feedback": "Todavía no: significa «estoy estreñido». Aquí hace falta una ambulancia."
+        }
+      ]
     }
   ]
 }

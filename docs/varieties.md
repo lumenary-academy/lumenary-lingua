@@ -125,18 +125,18 @@ In the order of Lingua's languages by speakers. Each starts with a verdict: how 
 <!-- varieties:en -->
 | Variety | CLDR | Countries | Population | Format | Taught in | Size | Lessons mentioning it now |
 |---|---|---|---:|---|---|---|---:|
-| US English | `en` | US | 328.3 M | already taught |  |  | 34/36 |
+| US English | `en` | US | 328.3 M | already taught |  |  | 35/36 |
 | Indian English | `en` | IN | 267.7 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 24/36 |
 | Pakistani English | `en` | PK | 126.2 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 1/36 |
 | Nigerian English | `en` | NG | 125.5 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 20/36 |
 | Philippine English | `en` | PH | 75.7 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 3/36 |
 | British English | `en` | GB | 67.1 M | already taught |  |  | 35/36 |
-| East African English (Kenyan, Ugandan, Tanzanian) | `en` | KE, UG, TZ | 59.5 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 14/36 |
+| East African English (Kenyan, Ugandan, Tanzanian) | `en` | KE, UG, TZ | 59.5 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 15/36 |
 | Nigerian Pidgin (Naijá) | `pcm` | all | 49.7 M | full course | en | 36 lessons (A1–C2) | 3/36 |
-| Canadian English | `en` | CA | 33.8 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 19/36 |
-| Australian and New Zealand English | `en` | AU, NZ | 30.8 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 26/36 |
-| South African English | `en` | ZA | 18.7 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 11/36 |
-| Singapore and Malaysian English | `en` | SG, MY | 12.1 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 7/36 |
+| Canadian English | `en` | CA | 33.8 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 20/36 |
+| Australian and New Zealand English | `en` | AU, NZ | 30.8 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 27/36 |
+| South African English | `en` | ZA | 18.7 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 12/36 |
+| Singapore and Malaysian English | `en` | SG, MY | 12.1 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 8/36 |
 | Krio (Sierra Leone) | `kri` | all | 8.7 M | full course | en | 24 lessons (A1–B2) | 0/36 |
 | Ghanaian English | `en` | GH | 7.3 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 10/36 |
 | Caribbean English | `en` | JM, TT, BB, BS, GY, BZ, AG, DM, GD, KN, LC, VC | 6.4 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 6/36 |

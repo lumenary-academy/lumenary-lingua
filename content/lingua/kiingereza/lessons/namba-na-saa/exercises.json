@@ -427,6 +427,38 @@
           "feedback": "Bado: *Sunday* ni Jumapili."
         }
       ]
+    },
+    {
+      "id": "ki-namba-na-saa-anwani",
+      "type": "choice",
+      "prompt": "Unaandikia rafiki wa Uskoti. Namba ya posta ya huko inaitwaje kwa Kiingereza?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Uskoti iko Uingereza (United Kingdom).",
+        "*ZIP code* ni jina la Marekani."
+      ],
+      "solution": "***postcode***: ina herufi na tarakimu, nayo huandikwa mstari wa mwisho.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*ZIP code*",
+          "correct": false,
+          "feedback": "Bado kidogo: *ZIP code* ni jina la Marekani."
+        },
+        {
+          "id": "b",
+          "label": "*postcode*",
+          "correct": true,
+          "feedback": "Sahihi! Uingereza husema *postcode*."
+        },
+        {
+          "id": "c",
+          "label": "*PIN code*",
+          "correct": false,
+          "feedback": "Bado kidogo: kwa anwani, *PIN code* ni jina la India."
+        }
+      ]
     }
   ]
 }

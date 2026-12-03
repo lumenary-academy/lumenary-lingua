@@ -221,6 +221,38 @@
         { "match": "mustnt", "message": "Almost: don't forget the apostrophe: *mustn't*." },
         { "match": "don't must", "message": "Not yet: modal verbs don't use *do*. Say *mustn't*." }
       ]
+    },
+    {
+      "id": "help-which-service",
+      "type": "choice",
+      "prompt": "You call the emergency number in London because your friend has fallen and can't stand up. A voice asks: *Which service do you need?* What do you say?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Your friend needs medical help.",
+        "Say the service, then *please*."
+      ],
+      "solution": "**Ambulance, please.** The ambulance service helps people who are ill or hurt. Then say where you are.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ambulance, please.",
+          "correct": true,
+          "feedback": "Yes! Then say where you are and what happened."
+        },
+        {
+          "id": "b",
+          "label": "Fire brigade, please.",
+          "correct": false,
+          "feedback": "Not yet: the fire brigade puts out fires. Your friend is hurt."
+        },
+        {
+          "id": "c",
+          "label": "I'm fine, thanks.",
+          "correct": false,
+          "feedback": "Not yet: that is an answer to *How are you?* Say which service you need."
+        }
+      ]
     }
   ]
 }
