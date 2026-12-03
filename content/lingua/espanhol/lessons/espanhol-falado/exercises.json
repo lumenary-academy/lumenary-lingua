@@ -1,0 +1,487 @@
+{
+  "lesson": "espanhol-falado",
+  "exercises": [
+    {
+      "id": "ep-espanhol-falado-cafecito",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Ofereça, com *tú* e o verbo *querer*: **Queres / Você quer um cafezinho?**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Querer* tem ditongo na segunda pessoa.",
+        "*Café* termina em vogal forte: o diminutivo faz-se com *-cito*."
+      ],
+      "solution": "***¿Quieres un cafecito?*** Depois de vogal forte, *-cito*: *café, cafecito*. Com *vos*: *¿Querés un cafecito?* Na Espanha se ouve também *cafelito*.",
+      "answers": [
+        "¿Quieres un cafecito?",
+        "¿Tú quieres un cafecito?",
+        "¿Quieres tú un cafecito?",
+        "¿Querés un cafecito?",
+        "¿Vos querés un cafecito?",
+        "¿Quieres un cafelito?",
+        "¿Quieres un cafetito?",
+        "¿Quieres tomar un cafecito?",
+        "¿Querés tomar un cafecito?"
+      ],
+      "feedback": [
+        {
+          "match": "¿Quieres un cafecinho?",
+          "message": "Quase: o final é *-ito*: *cafecito*."
+        },
+        {
+          "match": "¿Quieres un cafezito?",
+          "message": "Quase: antes de *i*, escreve-se *c*: *cafecito*."
+        },
+        {
+          "match": "¿Quieres un cafito?",
+          "message": "Quase: depois de vogal forte, o final é *-cito*: *cafecito*."
+        },
+        {
+          "match": "¿Queres un cafecito?",
+          "message": "Quase: só falta o ditongo: *quieres*. (Com *vos*, seria *querés*, com acento.)"
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-falado-pois-e",
+      "type": "choice",
+      "prompt": "Uma amiga diz *¡Qué calor hace hoy!* Você quer responder **Pois é**. O que soa natural?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Pois é” concorda com o que se ouviu.",
+        "Em espanhol é preciso um *sí*."
+      ],
+      "solution": "***Pues sí.*** Também serve *Así es*. *Pues* sozinho não concorda: é o *sí* que o faz.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Pues es.*",
+          "correct": false,
+          "feedback": "Quase: é a tradução palavra por palavra. Em espanhol se diz *Pues sí*."
+        },
+        {
+          "id": "b",
+          "label": "*Pues no.*",
+          "correct": false,
+          "feedback": "Ainda não: *Pues no* discorda com clareza."
+        },
+        {
+          "id": "c",
+          "label": "*Pues sí.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Pues sí* é o “pois é” do espanhol."
+        },
+        {
+          "id": "d",
+          "label": "*Pues nada.*",
+          "correct": false,
+          "feedback": "Ainda não: *Pues nada* fecha a conversa, antes de *hasta mañana*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-falado-donde",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Pergunte, com *tú* e o verbo *vivir*: **Onde é que moras? / Onde é que você mora?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O “é que” da pergunta cai.",
+        "A palavra de pergunta leva acento."
+      ],
+      "solution": "***¿Dónde vives?*** O “é que” das perguntas cai. Com *vos*: *¿Dónde vivís?*",
+      "answers": [
+        "¿Dónde vives?",
+        "¿Dónde vives tú?",
+        "¿Tú dónde vives?",
+        "¿En dónde vives?",
+        "¿Dónde vivís?",
+        "¿Dónde vivís vos?",
+        "¿Vos dónde vivís?"
+      ],
+      "feedback": [
+        {
+          "match": "¿Dónde es que vives?",
+          "message": "Quase: ouve-se em alguns países, mas o mais comum é a pergunta direta: *¿Dónde vives?*"
+        },
+        {
+          "match": "¿Dónde es que vives tú?",
+          "message": "Quase: só falta tirar o *es que*: *¿Dónde vives tú?*"
+        },
+        {
+          "match": "¿Dónde moras?",
+          "message": "Quase: *morar* quase não se usa na conversa. Use *vivir*: *vives*."
+        },
+        {
+          "match": "¿Adónde vives?",
+          "message": "Quase: *adónde* é para onde se vai. Para onde se mora: *dónde*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-falado-te-importa",
+      "type": "choice",
+      "prompt": "No ônibus / autocarro, alguém pergunta: *¿Te importa si me siento aquí?* Você quer dizer que pode, com gosto. O que responde?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A pergunta é se incomoda.",
+        "Para dizer que pode, é preciso negar que incomode."
+      ],
+      "solution": "***No, para nada.*** *¿Te importa si…?* pergunta se incomoda. Quem deixa responde *No*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Sí, me importa.*",
+          "correct": false,
+          "feedback": "Ainda não: assim você diz que incomoda."
+        },
+        {
+          "id": "b",
+          "label": "*Pues no puede ser.*",
+          "correct": false,
+          "feedback": "Ainda não: é uma recusa."
+        },
+        {
+          "id": "c",
+          "label": "*Sí.*",
+          "correct": false,
+          "feedback": "Quase: a boa vontade está certa, mas este *sí* diz “sim, incomoda”."
+        },
+        {
+          "id": "d",
+          "label": "*No, para nada.*",
+          "correct": true,
+          "feedback": "Isso mesmo! “Não incomoda nada.”"
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-falado-es-que",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Dê uma razão, com o par de “é que”: *No fui a la fiesta, ___ tenía fiebre.* (duas palavras)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Aqui o “é que” passa, porque explica.",
+        "É o verbo *ser* no presente, e *que*."
+      ],
+      "solution": "*No fui a la fiesta,* ***es que*** *tenía fiebre.* *Es que* dá uma razão. Nas perguntas, não aparece.",
+      "answers": [
+        "es que",
+        "No fui a la fiesta, es que tenía fiebre",
+        "No fui a la fiesta es que tenía fiebre"
+      ],
+      "feedback": [
+        {
+          "match": "é que",
+          "message": "Quase: só falta a forma espanhola do verbo: *es que*."
+        },
+        {
+          "match": "pues que",
+          "message": "Quase: para dar uma razão, *es que*."
+        },
+        {
+          "match": "era que",
+          "message": "Quase: mesmo no passado, a fórmula fica no presente: *es que tenía fiebre*."
+        },
+        {
+          "match": "porque",
+          "message": "Quase: *porque* também explica, mas é uma palavra só. Pediam-se duas: *es que*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-falado-pois-nao",
+      "type": "choice",
+      "prompt": "Um cliente pede: *¿Me trae otra cuchara, por favor?* Você quer dizer um gentil **Pois não!**, como no Brasil. O que diz?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O “pois não” do Brasil é um sim.",
+        "Em espanhol, é preciso aceitar com *sí* ou com *gusto*."
+      ],
+      "solution": "***¡Claro que sí!*** Ou *Con mucho gusto*. *Pues no* seria uma recusa.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*¡Claro que sí!*",
+          "correct": true,
+          "feedback": "Isso mesmo! Um sim claro e gentil."
+        },
+        {
+          "id": "b",
+          "label": "*¡Pues no!*",
+          "correct": false,
+          "feedback": "Ainda não: o cliente ficaria sem colher, e surpreso."
+        },
+        {
+          "id": "c",
+          "label": "*¡Qué va!*",
+          "correct": false,
+          "feedback": "Ainda não: *qué va* nega com força: “nada disso”."
+        },
+        {
+          "id": "d",
+          "label": "*¡Qué más da!*",
+          "correct": false,
+          "feedback": "Ainda não: é “tanto faz”, e soaria pouco amável."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-falado-poquito",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Complete com o diminutivo de *poco*, para **Falo um pouquinho de espanhol**: *Hablo un ___ de español.* (uma palavra)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O final é *-ito*.",
+        "Para o som de *poco* ficar, o *c* passa a *qu*."
+      ],
+      "solution": "*Hablo un* ***poquito*** *de español.* O som fica e a letra muda: *poco, poquito*.",
+      "answers": [
+        "poquito",
+        "poquitito",
+        "poquitín",
+        "poquitico",
+        "poquillo",
+        "Hablo un poquito de español"
+      ],
+      "feedback": [
+        {
+          "match": "pocito",
+          "message": "Quase: assim o som muda (e seria um poço pequeno). Escreva *poquito*."
+        },
+        {
+          "match": "poquinho",
+          "message": "Quase: o começo está certo. O final é *-ito*: *poquito*."
+        },
+        {
+          "match": "pouquito",
+          "message": "Quase: só há um *o* no começo: *poquito*, de *poco*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-falado-portazo",
+      "type": "choice",
+      "prompt": "Que aconteceu, se alguém conta *Se fue dando un portazo*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O final *-azo* nem sempre aumenta.",
+        "*Un codazo* é um golpe com o *codo*. E *un portazo*?"
+      ],
+      "solution": "*Un portazo* é **uma porta batida com força**. *-azo* pode aumentar (*golazo*) ou dar o nome de um golpe (*codazo, portazo*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "Comprou uma porta enorme antes de ir embora.",
+          "correct": false,
+          "feedback": "Quase: *-azo* às vezes aumenta, mas aqui é um golpe."
+        },
+        {
+          "id": "b",
+          "label": "Foi embora e bateu a porta com força.",
+          "correct": true,
+          "feedback": "Isso mesmo! É o golpe da porta."
+        },
+        {
+          "id": "c",
+          "label": "Foi embora sem fazer barulho.",
+          "correct": false,
+          "feedback": "Ainda não: é quase o contrário."
+        },
+        {
+          "id": "d",
+          "label": "Esqueceu a porta aberta.",
+          "correct": false,
+          "feedback": "Ainda não: a porta ficou bem fechada, e com barulho."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-falado-que-dia",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Que dia tão bonito!** (comece com *¡Qué*; use *bonito* ou *lindo*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Qué* leva acento, e *día* também.",
+        "“Tão” é *tan*. Pode usar também *más*."
+      ],
+      "solution": "***¡Qué día tan bonito!*** Ou *¡Qué día más bonito!* Entre o nome e o adjetivo, *tan* ou *más*.",
+      "answers": [
+        "¡Qué día tan bonito!",
+        "¡Qué día más bonito!",
+        "¡Qué día tan lindo!",
+        "¡Qué día más lindo!",
+        "¡Qué bonito día!",
+        "¡Qué lindo día!"
+      ],
+      "feedback": [
+        {
+          "match": "¡Qué día bonito!",
+          "message": "Quase: para o “tão”, falta *tan* ou *más* antes do adjetivo."
+        },
+        {
+          "match": "¡Qué día tanto bonito!",
+          "message": "Quase: antes de um adjetivo, *tanto* fica *tan*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-falado-de-parte",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Atenda o telefone e pergunte **Da parte de quem? / Quem fala?** (quatro palavras, com *parte*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Duas vezes a preposição *de*, sem contrair.",
+        "*Quién* leva acento, porque pergunta."
+      ],
+      "solution": "***¿De parte de quién?*** É a pergunta habitual de quem atende e vai passar o telefone a outra pessoa.",
+      "answers": [
+        "¿De parte de quién?",
+        "¿De parte de quién, por favor?",
+        "¿De parte de quién es?"
+      ],
+      "feedback": [
+        {
+          "match": "¿De la parte de quién?",
+          "message": "Quase: só falta tirar o artigo: *de parte de*."
+        },
+        {
+          "match": "¿Da parte de quién?",
+          "message": "Quase: “da” não existe em espanhol. Aqui basta *de*."
+        },
+        {
+          "match": "¿De parte de quem?",
+          "message": "Quase: “quem” é *quién*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-falado-total",
+      "type": "choice",
+      "prompt": "Em *Perdimos el tren, llovía… Total, que nos quedamos en casa*, o que faz a palavra *total*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Não fala de uma soma de dinheiro.",
+        "Vem antes da conclusão da história."
+      ],
+      "solution": "***Total*** **fecha a história** e anuncia o resultado: “resumindo”, “no fim das contas”. Muitas vezes vem com *que*: *Total, que…*",
+      "options": [
+        {
+          "id": "a",
+          "label": "Corrige o que foi dito antes.",
+          "correct": false,
+          "feedback": "Ainda não: para corrigir, há *digo* ou *bueno*."
+        },
+        {
+          "id": "b",
+          "label": "Chama a atenção de quem ouve.",
+          "correct": false,
+          "feedback": "Ainda não: para chamar, há *oye* ou *mira*."
+        },
+        {
+          "id": "c",
+          "label": "Pede que o outro concorde.",
+          "correct": false,
+          "feedback": "Ainda não: para isso há *¿no?* e *¿verdad?*"
+        },
+        {
+          "id": "d",
+          "label": "Resume e anuncia o fim da história.",
+          "correct": true,
+          "feedback": "Isso mesmo! “Resumindo, ficamos em casa.”"
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-falado-bueno",
+      "type": "choice",
+      "prompt": "Você liga para alguém e ouve *¿Bueno?* De que país é, provavelmente, quem atendeu?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Nesse país também se diz *órale*.",
+        "Na Espanha seria *¿Diga?*; na Argentina, *¿Hola?*"
+      ],
+      "solution": "*¿Bueno?* é o “alô / está?” do **México**. Na Espanha se diz *¿Diga?*; na Colômbia, no Peru e no Chile, *¿Aló?*; na Argentina e no Uruguai, *¿Hola?*",
+      "options": [
+        {
+          "id": "a",
+          "label": "Do Chile",
+          "correct": false,
+          "feedback": "Ainda não: no Chile se ouve *¿Aló?*"
+        },
+        {
+          "id": "b",
+          "label": "Do México",
+          "correct": true,
+          "feedback": "Isso mesmo! *¿Bueno?* é mexicano."
+        },
+        {
+          "id": "c",
+          "label": "Da Espanha",
+          "correct": false,
+          "feedback": "Ainda não: na Espanha se ouve *¿Diga?* ou *¿Dígame?*"
+        },
+        {
+          "id": "d",
+          "label": "Do Uruguai",
+          "correct": false,
+          "feedback": "Ainda não: no Uruguai se ouve *¿Hola?*"
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-falado-ironia",
+      "type": "choice",
+      "prompt": "Chove, o carro não pega, e agora toca o alarme. Um amigo suspira. Qual frase soa natural e irônica?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Em português seria “Só faltava essa!”",
+        "Começa com *lo que*, “o que”."
+      ],
+      "solution": "***¡Lo que faltaba!*** É o “só faltava essa!”. *Lo que* é o neutro “o que”, e o verbo fica no imperfeito.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*¡Solo faltaba esa!*",
+          "correct": false,
+          "feedback": "Quase: entende-se, mas o *esa* vem do português. A fórmula é *¡Lo que faltaba!*"
+        },
+        {
+          "id": "b",
+          "label": "*¡Lo que falta hace!*",
+          "correct": false,
+          "feedback": "Ainda não: *hacer falta* é “ser preciso”, e aqui não faz sentido."
+        },
+        {
+          "id": "c",
+          "label": "*¡Lo que faltaba!*",
+          "correct": true,
+          "feedback": "Isso mesmo! Diz-se com um suspiro."
+        },
+        {
+          "id": "d",
+          "label": "*¡El que faltaba!*",
+          "correct": false,
+          "feedback": "Quase: *el que faltaba* seria uma pessoa que faltava. Para a situação, o neutro *lo*."
+        }
+      ]
+    }
+  ]
+}
