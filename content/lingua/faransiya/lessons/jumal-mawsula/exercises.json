@@ -411,6 +411,62 @@
           "feedback": "ليس بعد: الفطور في بلجيكا *le déjeuner*. أما *le dîner* فوجبة الظهر."
         }
       ]
+    },
+    {
+      "id": "fa-jumal-mawsula-messe-culte",
+      "type": "choice",
+      "prompt": "جيران ثلاثة يقول كلٌّ منهم إلى أين يذهب يوم الأحد: كلير *à la messe*، وصامويل *au culte*، وإيرين *à la Divine Liturgie*. ماذا تخبرنا الكلمات؟",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "كلها عبادة يوم الأحد، والكلمة تختلف باختلاف الكنيسة.",
+        "*la messe* كلمة الكاثوليك، و*le culte* كلمة الكنائس التي يقودها *un pasteur*."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "كلير تذهب إلى عبادة كاثوليكية، وصامويل إلى عبادة بروتستانتية، وإيرين إلى عبادة أرثوذكسية أو أرمنية.",
+          "correct": true,
+          "feedback": "أحسنت! ثلاث كلمات لعبادة الأحد، وكلٌّ منها الكلمة العادية في كنيستها."
+        },
+        {
+          "id": "b",
+          "label": "كلير بروتستانتية وصامويل كاثوليكي.",
+          "correct": false,
+          "feedback": "قريب، لكن بالعكس: *la messe* كلمة الكاثوليك، و*le culte* كلمة البروتستانت."
+        },
+        {
+          "id": "c",
+          "label": "الثلاثة يذهبون إلى المكان نفسه.",
+          "correct": false,
+          "feedback": "ليس بعد: الكلمات تختلف باختلاف الكنيسة."
+        }
+      ],
+      "solution": "*la messe* كلمة الكاثوليك، و*le culte* كلمة البروتستانت، و*la Divine Liturgie* تقال في الكنائس الأرثوذكسية، وعند الأرمن والكاثوليك الشرقيين أيضًا."
+    },
+    {
+      "id": "fa-jumal-mawsula-marraine",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أيّ كلمة تصفها هذه الجملة؟ *C'est une femme qui accompagne un enfant au baptême.* اكتبها مع أداتها *une*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "هي مؤنث *un parrain*.",
+        "تنتهي بـ*-aine*."
+      ],
+      "answers": [
+        "une marraine",
+        "marraine",
+        "la marraine"
+      ],
+      "feedback": [
+        {
+          "match": "un parrain",
+          "message": "قريب: *un parrain* هو الرجل. الجملة عن امرأة."
+        }
+      ],
+      "solution": "**une marraine**: العرّابة، وهي مؤنث *un parrain*. والجملة الموصولة *qui accompagne un enfant au baptême* تصفها كما تعلّمت في هذا الدرس."
     }
   ]
 }
