@@ -415,6 +415,37 @@
           "message": "Почти: *hours* — о длительности. Время на часах — просто *three* или *three o'clock*."
         }
       ]
+    },
+    {
+      "id": "ar-chisla-vremya-i-daty-adres",
+      "type": "choice",
+      "prompt": "Как написать по-английски «Милл-лейн, дом 12»?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Номер дома стоит перед улицей."
+      ],
+      "solution": "***12 Mill Lane***: сначала номер, потом улица, и без запятой.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Mill Lane, 12*",
+          "correct": false,
+          "feedback": "Пока нет: так по-русски. По-английски номер стоит впереди."
+        },
+        {
+          "id": "b",
+          "label": "*12 Mill Lane*",
+          "correct": true,
+          "feedback": "Верно! Номер, потом улица."
+        },
+        {
+          "id": "c",
+          "label": "*House 12, Mill Lane*",
+          "correct": false,
+          "feedback": "Почти: слово *house* не нужно, просто *12 Mill Lane*."
+        }
+      ]
     }
   ]
 }

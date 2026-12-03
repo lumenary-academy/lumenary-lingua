@@ -237,6 +237,38 @@
         { "id": "d", "label": "Can you lend me your umbrella?", "correct": true, "feedback": "ঠিক! অন্যজন ধার দেবেন, তাই *lend*।" },
         { "id": "e", "label": "My head is doing pain.", "correct": false, "feedback": "প্রায়: “মাথা ব্যথা করছে” → *I have a headache*।" }
       ]
+    },
+    {
+      "id": "ib-niyom-ambulance",
+      "type": "choice",
+      "prompt": "লন্ডনে আপনার বন্ধু পড়ে গেছেন, উঠতে পারছেন না। জরুরি নম্বরে ফোন করলে জিজ্ঞেস করল: *Which service do you need?* কী বলবেন?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "বন্ধুর চিকিৎসা দরকার।",
+        "সেবার নাম, তারপর *please*।"
+      ],
+      "solution": "**Ambulance, please.** তারপর বলুন কোথায় আছেন, কী হয়েছে।",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Fire brigade, please.*",
+          "correct": false,
+          "feedback": "এখনো না: *fire brigade* হলো দমকল।"
+        },
+        {
+          "id": "b",
+          "label": "*Ambulance, please.*",
+          "correct": true,
+          "feedback": "একদম ঠিক! এবার জায়গাটা বলুন।"
+        },
+        {
+          "id": "c",
+          "label": "*I'm fine, thanks.*",
+          "correct": false,
+          "feedback": "এখনো না: এটা *How are you?*-এর উত্তর। কোন সেবা চান, বলুন।"
+        }
+      ]
     }
   ]
 }

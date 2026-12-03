@@ -226,6 +226,33 @@
         { "match": "Is late", "message": "Casi: falta el sujeto. En las frases impersonales se usa *it*: *It is late*." },
         { "match": "Its late", "message": "Casi: la contracción de *it is* lleva apóstrofo: *It's late*." }
       ]
+    },
+    {
+      "id": "como-te-llamo-call",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Completa con una palabra (= ¿Cómo te llamo?): *What should I ______ you?*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "El mismo verbo está en *Everyone ______s me Nacho*."
+      ],
+      "solution": "**call** → *What should I call you?* Para preguntar cómo quiere que le llames.",
+      "answers": [
+        "call",
+        "What should I call you",
+        "What should I call you?"
+      ],
+      "feedback": [
+        {
+          "match": "name",
+          "message": "Casi: *name* es «nombre». El verbo aquí es *call*."
+        },
+        {
+          "match": "say",
+          "message": "Casi: *say* es «decir». A una persona se la llama: *call*."
+        }
+      ]
     }
   ]
 }

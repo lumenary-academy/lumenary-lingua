@@ -213,6 +213,38 @@
         { "id": "b", "label": "two sevens", "correct": false, "feedback": "Not yet: in a phone number, people say *double seven* (or *seven seven*), not *two sevens*." },
         { "id": "c", "label": "seven double", "correct": false, "feedback": "Not yet: *double* comes first: *double seven*." }
       ]
+    },
+    {
+      "id": "code-in-british-address",
+      "type": "choice",
+      "prompt": "You write to a friend in Scotland. What is the code at the end of the address called there?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Scotland is in the United Kingdom.",
+        "*ZIP code* is the American name."
+      ],
+      "solution": "**postcode.** In the United Kingdom, it has letters and numbers and goes on the last line.",
+      "options": [
+        {
+          "id": "a",
+          "label": "postcode",
+          "correct": true,
+          "feedback": "Yes! In the United Kingdom it is a *postcode*."
+        },
+        {
+          "id": "b",
+          "label": "ZIP code",
+          "correct": false,
+          "feedback": "Not yet: *ZIP code* is the American name."
+        },
+        {
+          "id": "c",
+          "label": "PIN code",
+          "correct": false,
+          "feedback": "Not yet: for an address, *PIN code* is the name in India."
+        }
+      ]
     }
   ]
 }

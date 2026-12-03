@@ -525,6 +525,38 @@
           "feedback": "Belum tepat: dalam kalimat positif, pakailah *some*."
         }
       ]
+    },
+    {
+      "id": "bi-makanan-dan-arah-ambulans",
+      "type": "choice",
+      "prompt": "Di London, teman Anda jatuh dan tidak bisa berdiri. Anda menelepon nomor darurat dan ditanya: *Which service do you need?* Apa jawaban Anda?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Teman Anda perlu pertolongan medis.",
+        "Sebutkan layanannya, lalu *please*."
+      ],
+      "solution": "***Ambulance, please.*** Lalu sebutkan tempat Anda dan apa yang terjadi.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Ambulance, please.*",
+          "correct": true,
+          "feedback": "Tepat! Lalu sebutkan tempat Anda."
+        },
+        {
+          "id": "b",
+          "label": "*Fire brigade, please.*",
+          "correct": false,
+          "feedback": "Belum tepat: *fire brigade* adalah pemadam kebakaran."
+        },
+        {
+          "id": "c",
+          "label": "*A recipe, please.*",
+          "correct": false,
+          "feedback": "Belum tepat: *recipe* adalah resep masakan."
+        }
+      ]
     }
   ]
 }

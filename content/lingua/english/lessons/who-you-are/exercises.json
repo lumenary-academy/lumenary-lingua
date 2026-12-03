@@ -218,6 +218,34 @@
         { "match": "Were", "message": "Almost: the question word has an *h*: *where*." },
         { "match": "Who", "message": "Not yet: *who* asks about a person. For a place, use *where*." }
       ]
+    },
+    {
+      "id": "what-should-i-call-you-verb",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete the question with one word: **What should I ______ you?** — *Please, use Sam. My full name is Samuel.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "You are asking which name to use.",
+        "The same verb is in *Everyone ______s me Sam*."
+      ],
+      "solution": "**call** → *What should I call you?* It is a polite way to ask which name a person likes.",
+      "answers": [
+        "call",
+        "What should I call you",
+        "What should I call you?"
+      ],
+      "feedback": [
+        {
+          "match": "name",
+          "message": "Almost: *name* is the word for Sam or Ana. The verb in this question is *call*."
+        },
+        {
+          "match": "say",
+          "message": "Almost: we *say* a word, but we *call* a person by a name."
+        }
+      ]
     }
   ]
 }
