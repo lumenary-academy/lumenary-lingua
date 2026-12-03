@@ -296,6 +296,23 @@
         { "match": "My hands", "message": "Almost: мой looks like \"my\", but here it is the imperative of мыть (to wash): Wash your hands!" }
       ],
       "solution": "**Wash your hands!** The imperative of мыть (мо́ют) is мой, which looks and sounds exactly like the word for \"my\". The context makes it clear."
+    },
+    {
+      "id": "ru-commands-bracket-smile",
+      "type": "choice",
+      "prompt": "A friend writes: *Приходи́ в семь)))* What do the brackets mean?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "They are not punctuation.",
+        "Think of a smile without eyes."
+      ],
+      "options": [
+        { "id": "a", "label": "She is smiling.", "correct": true, "feedback": "Yes: closing brackets are smiles, and three are a broad one." },
+        { "id": "b", "label": "She is angry.", "correct": false, "feedback": "Not yet: closing brackets are friendly." },
+        { "id": "c", "label": "She forgot to open a bracket.", "correct": false, "feedback": "Not yet: in Russian messages a closing bracket stands alone as a smile." }
+      ],
+      "solution": "Closing brackets are **smiles**, without the colon of *:)*. The more of them, the bigger the smile."
     }
   ]
 }

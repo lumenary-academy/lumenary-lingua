@@ -293,6 +293,29 @@
         { "id": "e", "label": "Я ску́чно.", "correct": false, "feedback": "Not yet: a feeling takes the dative: Мне ску́чно." }
       ],
       "solution": "**Мне нра́вится Москва́. Ба́бушке во́семьдесят лет. Нам бы́ло ве́село.** In all three, the person is in the dative. Я нра́вится and Я ску́чно put the person in the nominative, which Russian doesn't do here."
+    },
+    {
+      "id": "ru-dative-need-a-doctor",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "You feel very ill in a hotel in Almaty. Tell the receptionist: **I need a doctor.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*I* is in the dative: *мне*.",
+        "*Врач* is masculine: *ну́жен*."
+      ],
+      "answers": [
+        "мне нужен врач",
+        "мне нужен доктор",
+        "мне нужен врач, пожалуйста",
+        "мне нужен врач пожалуйста"
+      ],
+      "feedback": [
+        { "match": "мне нужно врач", "message": "Almost: *врач* is masculine, so *ну́жен*." },
+        { "match": "я нужен врач", "message": "Almost: the person is in the dative: *мне*." }
+      ],
+      "solution": "**Мне ну́жен врач.** The person is in the dative, and *ну́жен* agrees with *врач*. In a real emergency, call the local number."
     }
   ]
 }

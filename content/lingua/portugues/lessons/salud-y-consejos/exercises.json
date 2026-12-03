@@ -295,6 +295,31 @@
         { "id": "d", "label": "receita / remédio", "correct": false, "feedback": "Todavía no: *receita* es la receta y *remédio*, el medicamento, en los dos países." },
         { "id": "e", "label": "band-aid / pomada", "correct": false, "feedback": "Todavía no: *band-aid* es la tirita (en Portugal, *penso rápido*) y *pomada*, la pomada, igual en los dos países." }
       ]
+    },
+    {
+      "id": "ptes-salud-chame-ambulancia",
+      "type": "text",
+      "lang": "pt-BR",
+      "prompt": "Alguien se ha desmayado en la calle. Pide a una persona que pasa, con cortesía: **¡Llame a una ambulancia!**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "El verbo es *chamar*, que no lleva *a* aquí.",
+        "Imperativo de usted: *chame*."
+      ],
+      "answers": [
+        "Chame uma ambulância",
+        "Chame uma ambulância, por favor",
+        "Chame uma ambulância por favor",
+        "Por favor, chame uma ambulância"
+      ],
+      "feedback": [
+        {
+          "match": "Chame a uma ambulância",
+          "message": "Casi: en portugués no lleva *a*: *Chame uma ambulância!*"
+        }
+      ],
+      "solution": "**Chame uma ambulância!** Sin la *a* del español. En una emergencia de verdad, llama al número del lugar: 112 en Portugal, 192 en Brasil."
     }
   ]
 }
