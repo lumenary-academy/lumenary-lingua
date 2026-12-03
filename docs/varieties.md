@@ -189,14 +189,14 @@ In the order of Lingua's languages by speakers. Each starts with a verdict: how 
 <!-- varieties:es -->
 | Variety | CLDR | Countries | Population | Format | Taught in | Size | Lessons mentioning it now |
 |---|---|---|---:|---|---|---|---:|
-| Mexican Spanish | `es` | MX | 108.5 M | add-on unit | en (planned pt) | 6 lessons in each course | 28/36 |
+| Mexican Spanish | `es` | MX | 108.5 M | add-on unit | en (planned pt) | 6 lessons in each course | 29/36 |
 | Andean Spanish | `es` | CO, EC, PE, BO | 95.0 M | add-on unit | en (planned pt) | 6 lessons in each course | 28/36 |
-| Rioplatense Spanish (Buenos Aires/CABA, Montevideo) and Paraguayan | `es` | AR, UY, PY | 55.0 M | add-on unit | en (planned pt) | 6 lessons in each course | 18/36 |
+| Rioplatense Spanish (Buenos Aires/CABA, Montevideo) and Paraguayan | `es` | AR, UY, PY | 55.0 M | add-on unit | en (planned pt) | 6 lessons in each course | 19/36 |
 | Caribbean Spanish | `es` | CU, DO, PR, VE, PA | 50.7 M | add-on unit | en (planned pt) | 6 lessons in each course | 9/36 |
 | Peninsular Spanish (and Canarian) | `es` | ES, IC | 48.9 M | already taught |  |  | 36/36 |
 | Central American Spanish | `es` | GT, HN, SV, NI, CR | 40.8 M | add-on unit | en (planned pt) | 6 lessons in each course | 16/36 |
 | US Spanish | `es` | US | 32.8 M | add-on unit | en (planned pt) | 6 lessons in each course | 5/36 |
-| Chilean Spanish | `es` | CL | 18.3 M | add-on unit | en (planned pt) | 6 lessons in each course | 16/36 |
+| Chilean Spanish | `es` | CL | 18.3 M | add-on unit | en (planned pt) | 6 lessons in each course | 18/36 |
 | Equatoguinean Spanish | `es` | GQ | 1.6 M | add-on unit | en (planned pt) | 6 lessons in each course | 3/36 |
 <!-- /varieties:es -->
 
@@ -235,13 +235,13 @@ In the order of Lingua's languages by speakers. Each starts with a verdict: how 
 |---|---|---|---:|---|---|---|---:|
 | French of France | `fr` | FR | 66.3 M | already taught |  |  | the course's standard |
 | Congolese French (DRC, Congo) | `fr` | CD, CG | 62.6 M | add-on unit | en, ar | 6 lessons in each course | 12/36 |
-| Maghreb French | `fr` | DZ, MA, TN | 35.4 M | add-on unit | en, ar | 6 lessons in each course | 4/36 |
+| Maghreb French | `fr` | DZ, MA, TN | 35.4 M | add-on unit | en, ar | 6 lessons in each course | 5/36 |
 | Sahel and coastal West African French | `fr` | ML, BF, GN, BJ, TG, NE | 25.4 M | add-on unit | en, ar | 6 lessons in each course | 10/36 |
 | Cameroonian French | `fr` | CM | 21.1 M | add-on unit | en, ar | 6 lessons in each course | 9/36 |
 | Québec and Canadian French | `fr` | CA | 11.3 M | add-on unit | en, ar | 6 lessons in each course | 35/36 |
 | Ivorian French (incl. Nouchi) | `fr` | CI | 10.2 M | add-on unit | en, ar | 6 lessons in each course | 14/36 |
 | Haitian Creole | `ht` | all | 9.5 M | full course | fr, en | 36 lessons (A1–C2) | 3/36 |
-| Belgian and Swiss French | `fr` | BE, CH, LU | 8.6 M | already taught |  |  | 28/36 |
+| Belgian and Swiss French | `fr` | BE, CH, LU | 8.6 M | already taught |  |  | 29/36 |
 | Senegalese French | `fr` | SN | 4.9 M | add-on unit | en, ar | 6 lessons in each course | 23/36 |
 <!-- /varieties:fr -->
 
@@ -267,9 +267,9 @@ In the order of Lingua's languages by speakers. Each starts with a verdict: how 
 | Variety | CLDR | Countries | Population | Format | Taught in | Size | Lessons mentioning it now |
 |---|---|---|---:|---|---|---|---:|
 | Brazilian Portuguese | `pt` | BR | 200.2 M | already taught |  |  | 36/36 |
-| Angolan Portuguese | `pt` | AO | 24.9 M | add-on unit | en, es | 6 lessons in each course | 19/36 |
+| Angolan Portuguese | `pt` | AO | 24.9 M | add-on unit | en, es | 6 lessons in each course | 20/36 |
 | European Portuguese | `pt` | PT | 9.8 M | already taught |  |  | 36/36 |
-| Mozambican Portuguese | `pt` | MZ | 9.0 M | add-on unit | en, es | 6 lessons in each course | 18/36 |
+| Mozambican Portuguese | `pt` | MZ | 9.0 M | add-on unit | en, es | 6 lessons in each course | 19/36 |
 | Portuguese of Guinea-Bissau, Cape Verde, São Tomé and Príncipe and Timor-Leste | `pt` | GW, CV, ST, TL | 3.7 M | add-on unit | en, es | 6 lessons in each course | 13/36 |
 | Cape Verdean Creole (Kriolu) | `kea` | all | 0.6 M | full course | pt, en | 24 lessons (A1–B2) | 5/36 |
 <!-- /varieties:pt -->
