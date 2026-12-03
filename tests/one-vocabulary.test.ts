@@ -234,7 +234,8 @@ describe("the files the browser loads", () => {
     expect((await get("spanish", "places-001.json")).status).toBe(404);
     const page = fs.readFileSync(`${ROOT}/src/app/[locale]/[course]/vocabulary/page.tsx`, "utf8");
     expect(page).toContain("/words/${setName(l.id, n)}/`");
-    expect(page).toContain("/names-places/${npSetName(id, n)}/`");
+    expect(page).toContain('/names-places/${npSetName("places", n)}/`');
+    expect(page).toContain("/names-places/${npSetName(id, 1)}/`");
   });
   it("are small: no set over 45 kB, no course's lesson words over 260 kB", () => {
     for (const { course, level, n } of allSets()) expect(JSON.stringify(setFile(course, level, n)).length, `${course} ${level} ${n}`).toBeLessThan(45_000);
