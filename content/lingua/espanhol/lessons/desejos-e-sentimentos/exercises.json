@@ -502,6 +502,65 @@
           "feedback": "Ainda não: *esteja* é português, e *dea* não existe. São *esté* e *dé*."
         }
       ]
+    },
+    {
+      "id": "ep-desejos-e-sentimentos-misa-o-culto",
+      "type": "choice",
+      "prompt": "Três vizinhos dizem para onde vão no domingo: Rosa, *a misa*; Abel, *al culto*; Irina, *a la Divina Liturgia*. O que as palavras contam?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "As três são celebrações de domingo. A palavra muda com a igreja.",
+        "*Misa* e *culto* são amigas fiéis: pense no português."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Rosa vai a uma celebração católica, Abel a uma protestante ou evangélica, e Irina a uma ortodoxa ou de outra igreja oriental.",
+          "correct": true,
+          "feedback": "Isso mesmo! Três palavras para a celebração de domingo, cada uma a palavra normal da sua igreja."
+        },
+        {
+          "id": "b",
+          "label": "Rosa é evangélica e Abel é católico.",
+          "correct": false,
+          "feedback": "Quase: é o contrário. *La misa* é dos católicos, e *el culto*, dos protestantes e evangélicos."
+        },
+        {
+          "id": "c",
+          "label": "Os três vão ao mesmo lugar.",
+          "correct": false,
+          "feedback": "Ainda não: as palavras mudam com a igreja."
+        }
+      ],
+      "solution": "*La misa* é dos católicos, *el culto* dos protestantes e evangélicos, e *la Divina Liturgia* diz-se entre os ortodoxos, os coptas e os católicos orientais. São parecidas com as do português."
+    },
+    {
+      "id": "ep-desejos-e-sentimentos-madrina",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Numa festa de batizado, apresentam a madrinha do bebê / bebé. Escreva em espanhol: **a madrinha**.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O *nh* do português corresponde aqui a um *n* simples.",
+        "O masculino é *el padrino*."
+      ],
+      "answers": [
+        "la madrina",
+        "madrina"
+      ],
+      "feedback": [
+        {
+          "match": "la madriña",
+          "message": "Quase: *madrina* escreve-se com *n*. Nem todo *nh* do português é *ñ* em espanhol."
+        },
+        {
+          "match": "la madrinha",
+          "message": "Quase: o *nh* é do português. Em espanhol, *madrina*."
+        }
+      ],
+      "solution": "**la madrina**. *Padrino* e *madrina*, sem *nh* e sem *ñ*. A festa é *el bautizo*, o “batizado”."
     }
   ]
 }
