@@ -309,6 +309,46 @@
       "solution": "**اِجْلِسْ مِنْ فَضْلِكَ** (*ijlis min faḍlika*). A host might simply say تَفَضَّلْ (*tafaḍḍal*), \"please, go ahead\", with a gesture to the chair."
     },
     {
+      "id": "ae-future-arabizi-mar7aba",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "A friend's message begins *mar7aba*. Type the word in Arabic script.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The digit 7 stands for ح.",
+        "It is the greeting *marḥaban*, without its ending. The last letter is an alif."
+      ],
+      "answers": [
+        "مرحبا",
+        "مَرْحَبًا",
+        "مرحبًا"
+      ],
+      "feedback": [
+        { "match": "مرهبا", "message": "Almost: 7 stands for ح, not for ه." },
+        { "match": "مرحبة", "message": "Almost: the word ends in an alif: مرحبا." }
+      ],
+      "solution": "**مرحبا.** 7 is ح, because it looks like the hook of the letter. The written standard has مَرْحَبًا *marḥaban*; in speech the *-n* is dropped, and messages follow speech."
+    },
+    {
+      "id": "ae-future-arabizi-nine",
+      "type": "choice",
+      "prompt": "A message from Casablanca says *f l9ahwa* (in the café). Which letter is **9** here?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The café, and coffee, is *qahwa* in the standard.",
+        "In Cairo the same letter is often typed 2, because it is said as a hamza there."
+      ],
+      "options": [
+        { "id": "a", "label": "ق", "correct": true, "feedback": "Yes: 9ahwa is قَهْوَة. In North Africa, 9 is ق." },
+        { "id": "b", "label": "ص", "correct": false, "feedback": "Not here. In many other places 9 is ص, as in *9aba7* (صباح, morning), but not in this word." },
+        { "id": "c", "label": "ح", "correct": false, "feedback": "Not yet: ح is 7." },
+        { "id": "d", "label": "غ", "correct": false, "feedback": "Not yet: غ is usually *gh* or *3'*." }
+      ],
+      "solution": "**ق.** In Morocco, Algeria and Tunisia, 9 is usually ق. Elsewhere it is often ص. There is no official spelling, so the rest of the word decides."
+    },
+    {
       "id": "ae-future-translate-wont-forget",
       "type": "text",
       "lang": "en",

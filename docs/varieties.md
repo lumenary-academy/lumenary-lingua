@@ -214,15 +214,15 @@ In the order of Lingua's languages by speakers. Each starts with a verdict: how 
 | Variety | CLDR | Countries | Population | Format | Taught in | Size | Lessons mentioning it now |
 |---|---|---|---:|---|---|---|---:|
 | Modern Standard Arabic | `ar` | all | 378.8 M | already taught |  |  | the course's standard |
-| Egyptian Arabic | `arz` | all | 71.2 M | full course | en | 36 lessons (A1–C2) | 23/36 |
+| Egyptian Arabic | `arz` | all | 71.2 M | full course | en | 36 lessons (A1–C2) | 24/36 |
 | Gulf / Peninsular Arabic | `ar` | SA, AE, KW, QA, BH, OM | 54.3 M | full course | en | 24 lessons (A1–B2) | 18/36 |
 | Levantine Arabic | `apc` | all | 43.7 M | full course | en, fr | 36 lessons (A1–C2) | 27/36 |
-| Algerian Arabic (Darja) | `arq` | all | 39.0 M | full course | fr, en | 24 lessons (A1–B2), sharing a Maghrebi core with Moroccan | 9/36 |
+| Algerian Arabic (Darja) | `arq` | all | 39.0 M | full course | fr, en | 24 lessons (A1–B2), sharing a Maghrebi core with Moroccan | 10/36 |
 | Moroccan Arabic (Darija) | `ary` | all | 32.5 M | full course | fr, en | 24 lessons (A1–B2) | 18/36 |
 | Sudanese Arabic | `apd` | all | 30.8 M | full course | en | 24 lessons (A1–B2) | 3/36 |
 | Iraqi Arabic | `ar` | IQ | 28.6 M | full course | en | 24 lessons (A1–B2) | 15/36 |
-| Yemeni Arabic | `ar` | YE | 23.8 M | full course | en | 24 lessons (A1–B2) | 2/36 |
-| Tunisian Arabic | `aeb` | all | 10.8 M | full course | fr, en | 24 lessons (A1–B2) | 9/36 |
+| Yemeni Arabic | `ar` | YE | 23.8 M | full course | en | 24 lessons (A1–B2) | 3/36 |
+| Tunisian Arabic | `aeb` | all | 10.8 M | full course | fr, en | 24 lessons (A1–B2) | 10/36 |
 | Hassaniya Arabic | `mey`, `mey_Latn` | all | 9.3 M | full course | fr, ar | 24 lessons (A1–B2) | 1/36 |
 <!-- /varieties:ar -->
 
@@ -330,6 +330,6 @@ In the order of Lingua's languages by speakers. Each starts with a verdict: how 
 | Variety | CLDR | Countries | Population | Format | Taught in | Size | Lessons mentioning it now |
 |---|---|---|---:|---|---|---|---:|
 | Standard Japanese (hyōjungo) | `ja` | all | 117.6 M | already taught |  |  | the course's standard |
-| Okinawan and the Ryukyuan languages | `ryu` | all | 0.9 M | full course | ja, en | 24 lessons (A1–B2) | 8/36 |
+| Okinawan and the Ryukyuan languages | `ryu` | all | 0.9 M | full course | ja, en | 24 lessons (A1–B2) | 9/36 |
 | Kansai Japanese (Osaka, Kyoto, Kobe) | none | sub-national | no CLDR figure | add-on unit | en | 6 lessons in each course | 13/36 |
 <!-- /varieties:ja -->
