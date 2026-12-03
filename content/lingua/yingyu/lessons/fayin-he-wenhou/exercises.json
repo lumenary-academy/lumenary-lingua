@@ -237,6 +237,35 @@
         { "id": "c", "label": "/ɡʊd/", "correct": true, "feedback": "对！短元音，词尾辅音清清楚楚，读完就停。" },
         { "id": "d", "label": "/ɡuːd/，元音拖长", "correct": false, "feedback": "还差一点：*good* 是短元音 /ʊ/；长元音 /uː/ 是 *food* 里的那个音。" }
       ]
+    },
+    {
+      "id": "yy-lima-india-november",
+      "type": "text",
+      "lang": "en",
+      "prompt": "电话里有人这样拼自己的姓：*Lima, India, November*。这个姓是什么？（写拼音，不标声调）",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "取每个词的第一个字母。",
+        "L, I, …"
+      ],
+      "solution": "**Lin**：**L**ima、**I**ndia、**N**ovember，每个词代表它的第一个字母。",
+      "answers": [
+        "Lin",
+        "L I N",
+        "L, I, N",
+        "L-I-N"
+      ],
+      "feedback": [
+        {
+          "match": "Lim",
+          "message": "差不多了：最后一个词是 *November*，代表 N，不是 M。"
+        },
+        {
+          "match": "Lima India November",
+          "message": "差不多了：这些是代表字母的词，只写每个词的第一个字母。"
+        }
+      ]
     }
   ]
 }

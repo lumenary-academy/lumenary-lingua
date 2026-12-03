@@ -465,6 +465,72 @@
           "message": "差不多了：“出生”是被动形式 *was born*：*the city where I was born*。"
         }
       ]
+    },
+    {
+      "id": "yy-hymn-people-sing",
+      "type": "text",
+      "lang": "en",
+      "prompt": "译成英语（只译这个短语）：**人们在教堂里唱的一首赞美诗**（开头用 *a hymn*）",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "中心词 *a hymn* 放在最前面。",
+        "后面接从句：people + sing + in church。"
+      ],
+      "solution": "**a hymn that people sing in church** 关系词是宾语，可以省略：*a hymn people sing in church*；也可以用 *which*。*hymn* 词尾的 n 不发音。",
+      "answers": [
+        "a hymn that people sing in church",
+        "a hymn people sing in church",
+        "a hymn which people sing in church",
+        "a hymn that people sing in a church",
+        "a hymn people sing in a church",
+        "a hymn which people sing in a church"
+      ],
+      "feedback": [
+        {
+          "match": "a hymn that people sing it in church",
+          "message": "差不多了：*that* 已经取代了 *it*，去掉 *it*。"
+        },
+        {
+          "match": "people sing in church a hymn",
+          "message": "还差一点：中心词放最前面：*a hymn that people sing in church*。"
+        },
+        {
+          "match": "a him that people sing in church",
+          "message": "差不多了：听起来一样，但赞美诗写作 *hymn*。"
+        }
+      ]
+    },
+    {
+      "id": "yy-priest-pastor",
+      "type": "choice",
+      "prompt": "安娜的教会是新教教会，她叫带领礼拜的人 *our pastor*。马可是天主教徒，他一般怎么说“神父”？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "看看上面的表：哪个词在天主教、东正教和圣公会里都用？"
+      ],
+      "solution": "**priest**。天主教、东正教、东方正统教会和圣公会都用 *priest*。当面称呼天主教神父，一般说 *Father* 加名字。",
+      "options": [
+        {
+          "id": "a",
+          "label": "*priest*",
+          "correct": true,
+          "feedback": "对！神父是 *priest*。"
+        },
+        {
+          "id": "b",
+          "label": "*monk*",
+          "correct": false,
+          "feedback": "还差一点：*monk* 是修士，住在修会团体里。"
+        },
+        {
+          "id": "c",
+          "label": "*godfather*",
+          "correct": false,
+          "feedback": "还差一点：*godfather* 是教父，在孩子受洗时许下承诺的人。"
+        }
+      ]
     }
   ]
 }
