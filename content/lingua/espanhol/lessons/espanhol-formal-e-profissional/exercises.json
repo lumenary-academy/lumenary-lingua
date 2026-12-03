@@ -1,0 +1,501 @@
+{
+  "lesson": "espanhol-formal-e-profissional",
+  "exercises": [
+    {
+      "id": "ep-espanhol-formal-e-profissional-saudacao",
+      "type": "choice",
+      "prompt": "Como se abre uma carta formal a **Julia Paz Rojas**, que você não conhece?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Depois da saudação, o espanhol não põe vírgula.",
+        "Dos dois sobrenomes / apelidos, o principal é o primeiro."
+      ],
+      "solution": "***Estimada señora Paz:*** Dois-pontos depois da saudação, e o primeiro dos dois *apellidos*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Prezada señora Paz:*",
+          "correct": false,
+          "feedback": "Quase: a pontuação está certa. “Prezada” é *Estimada*."
+        },
+        {
+          "id": "b",
+          "label": "*Estimada señora Paz:*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Estimada*, o primeiro *apellido* e dois-pontos."
+        },
+        {
+          "id": "c",
+          "label": "*Estimada señora Rojas,*",
+          "correct": false,
+          "feedback": "Quase: *Estimada* está certo. Mas o principal é o primeiro, *Paz*, e vêm dois-pontos."
+        },
+        {
+          "id": "d",
+          "label": "*Querida señora Paz:*",
+          "correct": false,
+          "feedback": "Quase: *querida* é para quem você quer bem. Aqui, *Estimada*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-formal-e-profissional-atentamente",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Escreva a despedida espanhola de uma só palavra que corresponde a **Atenciosamente**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Parece a palavra portuguesa, mas é mais curta.",
+        "Vem do adjetivo *atento*."
+      ],
+      "solution": "***Atentamente***, seguida de vírgula e, na linha de baixo, do nome. *Cordialmente* também serve, sobretudo na América.",
+      "answers": [
+        "Atentamente",
+        "Atentamente,",
+        "Cordialmente",
+        "Cordialmente,"
+      ],
+      "feedback": [
+        {
+          "match": "Atenciosamente",
+          "message": "Quase: em espanhol é mais curta: *Atentamente*."
+        },
+        {
+          "match": "Atenciosamiente",
+          "message": "Quase: o adjetivo é *atento*, sem ditongo: *Atentamente*."
+        },
+        {
+          "match": "Atentamiente",
+          "message": "Quase: sem ditongo: *-mente* é igual nas duas línguas."
+        },
+        {
+          "match": "Atentadamente",
+          "message": "Quase: do adjetivo *atenta* + *-mente*: *Atentamente*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-formal-e-profissional-usted",
+      "type": "choice",
+      "prompt": "Qual mensagem mantém ***usted*** do começo ao fim?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Procure *te, tu, contigo*: com *usted*, nenhum cabe.",
+        "Com *usted*: *le, lo, la, su, con usted*."
+      ],
+      "solution": "***Le escribo porque quisiera reunirme con usted y entregarle su contrato.*** *Le, con usted, -le, su*: tudo na terceira pessoa.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Te escribo porque quisiera reunirme con usted y entregarle su contrato.*",
+          "correct": false,
+          "feedback": "Quase: só o *te* do começo é de *tú*. Com *usted*, *Le escribo*."
+        },
+        {
+          "id": "b",
+          "label": "*Le escribo porque quisiera reunirme contigo y entregarle su contrato.*",
+          "correct": false,
+          "feedback": "Quase: *contigo* é de *tú*. Com *usted*, *con usted*."
+        },
+        {
+          "id": "c",
+          "label": "*Le escribo porque quisiera reunirme con usted y entregarte tu contrato.*",
+          "correct": false,
+          "feedback": "Quase: o começo está certo. No fim, *entregarle su contrato*."
+        },
+        {
+          "id": "d",
+          "label": "*Le escribo porque quisiera reunirme con usted y entregarle su contrato.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Nenhum *te* nem *tu* no caminho."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-formal-e-profissional-enviara",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Complete com *enviar* (**usted**), para **Agradeceria que me enviasse o contrato**: *Le agradecería que me ___ el contrato.* (uma palavra)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Depois de um condicional, o subjuntivo vai para o passado.",
+        "De *enviaron*, tire *-ron* e ponha *-ra*."
+      ],
+      "solution": "*Le agradecería que me* ***enviara*** *el contrato.* Também *enviase*. O condicional chama o imperfeito do subjuntivo.",
+      "answers": [
+        "enviara",
+        "enviase",
+        "usted enviara",
+        "Le agradecería que me enviara el contrato",
+        "Le agradecería que me enviase el contrato"
+      ],
+      "feedback": [
+        {
+          "match": "enviasse",
+          "message": "Quase: em espanhol, um *s* só, *enviase*, ou a forma mais comum, *enviara*."
+        },
+        {
+          "match": "envíe",
+          "message": "Quase: *envíe* serve depois de *Le ruego que*. Com *agradecería*, *enviara*."
+        },
+        {
+          "match": "enviaría",
+          "message": "Quase: depois de *que* vem o subjuntivo: *enviara*."
+        },
+        {
+          "match": "enviará",
+          "message": "Quase: com o acento, é futuro. O subjuntivo é *enviara*, com a força no *a* do meio."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-formal-e-profissional-presupuesto",
+      "type": "choice",
+      "prompt": "Uma empresa de Santiago responde: *Mañana le enviaremos el presupuesto.* O que vai chegar?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "É um falso amigo: não é “pressuposto”.",
+        "Traz preços, antes de começar a obra."
+      ],
+      "solution": "O **orçamento**. *El presupuesto* diz quanto vai custar. “Pressuposto” é *el supuesto*, e a fatura é *la factura*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "o orçamento",
+          "correct": true,
+          "feedback": "Isso mesmo! *El presupuesto* é o orçamento."
+        },
+        {
+          "id": "b",
+          "label": "o pressuposto",
+          "correct": false,
+          "feedback": "Quase: parece, mas “pressuposto” é *el supuesto*."
+        },
+        {
+          "id": "c",
+          "label": "a fatura",
+          "correct": false,
+          "feedback": "Ainda não: a fatura vem depois, e é *la factura*."
+        },
+        {
+          "id": "d",
+          "label": "o relatório",
+          "correct": false,
+          "feedback": "Ainda não: o relatório é *el informe*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-formal-e-profissional-a-la-espera",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Fico à espera da sua resposta.** (a *usted*; comece com *Quedo*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Não há “à” em espanhol: são duas palavrinhas.",
+        "“Da sua”: *de su*, sem artigo."
+      ],
+      "solution": "***Quedo a la espera de su respuesta.*** *A la*, sem contração, e *de su*, sem artigo antes do possessivo.",
+      "answers": [
+        "Quedo a la espera de su respuesta",
+        "Quedo en espera de su respuesta",
+        "Quedo a la espera de la respuesta de usted",
+        "Me quedo a la espera de su respuesta",
+        "Quedo a la espera de una respuesta suya"
+      ],
+      "feedback": [
+        {
+          "match": "Quedo a la espera de su retorno",
+          "message": "Quase: *retorno* é um regresso. Para a resposta, *respuesta*."
+        },
+        {
+          "match": "Quedo a la espera de la su respuesta",
+          "message": "Quase: antes de *su* não há artigo: *de su respuesta*."
+        },
+        {
+          "match": "Quedo a la espera de tu respuesta",
+          "message": "Quase: a *usted*, o possessivo é *su*."
+        },
+        {
+          "match": "Quedo a espera de su respuesta",
+          "message": "Quase: falta o artigo: *a la espera*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-formal-e-profissional-billon",
+      "type": "choice",
+      "prompt": "O relatório brasileiro diz **2 bilhões de reais** (em Portugal, 2 mil milhões). Como se escreve em espanhol?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Un billón* é muito mais: um milhão de milhões.",
+        "O espanhol conta como Portugal: mil milhões."
+      ],
+      "solution": "***Dos mil millones de reales.*** *Un billón* é o “bilião” de Portugal e o “trilhão” do Brasil.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*dos billones de reales*",
+          "correct": false,
+          "feedback": "Quase: *dos billones* são dois “trilhões” brasileiros, mil vezes mais."
+        },
+        {
+          "id": "b",
+          "label": "*dos millones de reales*",
+          "correct": false,
+          "feedback": "Ainda não: são mil vezes menos."
+        },
+        {
+          "id": "c",
+          "label": "*dos mil millones de reales*",
+          "correct": true,
+          "feedback": "Isso mesmo! “Bilhão” é *mil millones*."
+        },
+        {
+          "id": "d",
+          "label": "*dos mil billones de reales*",
+          "correct": false,
+          "feedback": "Ainda não: esse número é um milhão de vezes maior."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-formal-e-profissional-le-envio",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Passe de *tú* para *usted*: *Te lo envío con tu contrato.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Te* vira *le*, mas *le* diante de *lo* muda.",
+        "*Le lo* não existe: *se lo*."
+      ],
+      "solution": "***Se lo envío con su contrato.*** *Le* vira *se* antes de *lo*, e *tu* vira *su*.",
+      "answers": [
+        "Se lo envío con su contrato",
+        "Yo se lo envío con su contrato",
+        "Se lo envío a usted con su contrato",
+        "Se lo envío con el contrato de usted"
+      ],
+      "feedback": [
+        {
+          "match": "Le lo envío con su contrato",
+          "message": "Quase: *le* diante de *lo* vira *se*: *Se lo envío*."
+        },
+        {
+          "match": "Se lo envío con tu contrato",
+          "message": "Quase: o começo está certo. Com *usted*, *su contrato*."
+        },
+        {
+          "match": "Le envío con su contrato",
+          "message": "Quase: falta o *lo*, aquilo que se envia: *Se lo envío*."
+        },
+        {
+          "match": "Se lo envío con el su contrato",
+          "message": "Quase: antes de *su* não há artigo."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-formal-e-profissional-maiusculas",
+      "type": "choice",
+      "prompt": "Qual frase usa as **maiúsculas** como pede o espanhol?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Dias, meses, línguas e povos vão com minúscula.",
+        "*Usted* por extenso também."
+      ],
+      "solution": "***El lunes 4 de mayo, la profesora chilena lo recibirá a usted en español.*** Só a primeira palavra da frase leva maiúscula.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*El lunes 4 de mayo, la profesora chilena lo recibirá a usted en español.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Dia, mês, povo, *usted* e língua com minúscula."
+        },
+        {
+          "id": "b",
+          "label": "*El Lunes 4 de Mayo, la profesora chilena lo recibirá a usted en español.*",
+          "correct": false,
+          "feedback": "Quase: o dia e o mês vão com minúscula: *lunes, mayo*."
+        },
+        {
+          "id": "c",
+          "label": "*El lunes 4 de mayo, la profesora Chilena lo recibirá a usted en Español.*",
+          "correct": false,
+          "feedback": "Quase: povos e línguas vão com minúscula: *chilena, español*."
+        },
+        {
+          "id": "d",
+          "label": "*El lunes 4 de mayo, la profesora chilena lo recibirá a Usted en español.*",
+          "correct": false,
+          "feedback": "Quase: só a abreviatura *Ud.* leva maiúscula. Por extenso, *usted*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-formal-e-profissional-se-analizaron",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Analisaram-se doze cartas.** (comece com *Se*; pretérito)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O *se* vem antes do verbo.",
+        "O verbo concorda com as cartas: plural."
+      ],
+      "solution": "***Se analizaron doce cartas.*** O pronome vem antes do verbo conjugado, e o verbo concorda com *cartas*.",
+      "answers": [
+        "Se analizaron doce cartas",
+        "Se analizaron 12 cartas"
+      ],
+      "feedback": [
+        {
+          "match": "Analizáronse doce cartas",
+          "message": "Quase: o pronome vem antes: *Se analizaron*. A outra ordem soa antiga."
+        },
+        {
+          "match": "Se analizó doce cartas",
+          "message": "Quase: o verbo concorda com as cartas: *Se analizaron*."
+        },
+        {
+          "match": "Se analisaron doce cartas",
+          "message": "Quase: em espanhol, *analizar* leva *z*."
+        },
+        {
+          "match": "Se analizaran doce cartas",
+          "message": "Quase: *analizaran* é “analisassem”. O pretérito é *analizaron*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-formal-e-profissional-entrevisto",
+      "type": "choice",
+      "prompt": "Complete o resumo de um estudo: *___ a treinta maestras jubiladas.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "São pessoas, e há um *a* diante delas.",
+        "Com *se* + verbo + *a* + pessoa, o verbo não vai ao plural."
+      ],
+      "solution": "***Se entrevistó a*** *treinta maestras jubiladas.* Com o *a* de pessoa, as professoras não são o sujeito: o verbo fica no singular.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Se entrevistaron*",
+          "correct": false,
+          "feedback": "Quase: o plural serve para coisas, *se analizaron cartas*. Com *a* + pessoa, singular."
+        },
+        {
+          "id": "b",
+          "label": "*Se entrevistó*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Se entrevistó a* + pessoas, no singular."
+        },
+        {
+          "id": "c",
+          "label": "*Entrevistáronse*",
+          "correct": false,
+          "feedback": "Ainda não: o *se* vem antes, e o verbo fica no singular."
+        },
+        {
+          "id": "d",
+          "label": "*Fueron entrevistadas*",
+          "correct": false,
+          "feedback": "Quase: a passiva é boa, mas sem o *a*: *Fueron entrevistadas treinta maestras*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-formal-e-profissional-adjunto",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Segue em anexo o meu currículo.** (a *usted*, com o verbo *adjuntar* na primeira pessoa)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Em espanhol, quem escreve é o sujeito: “eu anexo”.",
+        "*Adjunto*, com ou sem *le*. Antes de *mi*, nenhum artigo."
+      ],
+      "solution": "***Le adjunto mi currículum.*** Ou *Adjunto mi hoja de vida*. O espanhol põe quem escreve como sujeito e cala o artigo antes de *mi*.",
+      "answers": [
+        "Le adjunto mi currículum",
+        "Adjunto mi currículum",
+        "Le adjunto mi hoja de vida",
+        "Adjunto mi hoja de vida",
+        "Le adjunto mi currículo",
+        "Adjunto mi currículo",
+        "Le adjunto mi CV",
+        "Adjunto mi CV",
+        "Le adjunto mi currículum vitae",
+        "Adjunto mi currículum vitae",
+        "Le adjunto mi curriculum vitae",
+        "Adjunto mi curriculum vitae"
+      ],
+      "feedback": [
+        {
+          "match": "Sigue en anexo mi currículum",
+          "message": "Quase: entende-se, mas o espanhol diz *Le adjunto mi currículum*."
+        },
+        {
+          "match": "Le adjunto el mi currículum",
+          "message": "Quase: antes de *mi* não há artigo."
+        },
+        {
+          "match": "Te adjunto mi currículum",
+          "message": "Quase: a *usted*, o pronome é *le*."
+        },
+        {
+          "match": "Le anexo mi currículum",
+          "message": "Quase: *anexar* se usa em alguns países da América. Aqui pedimos *adjuntar*: *Le adjunto*."
+        }
+      ]
+    },
+    {
+      "id": "ep-espanhol-formal-e-profissional-reenviar",
+      "type": "choice",
+      "prompt": "Um colega precisa do e-mail que você recebeu. Como diz que vai **encaminhar / reencaminhar** a mensagem?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Enviar de novo, a outra pessoa.",
+        "*Encaminar* existe, mas é “orientar, pôr no caminho”."
+      ],
+      "solution": "***Ahora te reenvío el mensaje.*** *Reenviar* é passar adiante um e-mail. Para um pedido a outro serviço, *remitir*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Ahora te encamino el mensaje.*",
+          "correct": false,
+          "feedback": "Quase: *encaminar* é “orientar”. Para um e-mail, *reenviar*."
+        },
+        {
+          "id": "b",
+          "label": "*Ahora te disponibilizo el mensaje.*",
+          "correct": false,
+          "feedback": "Ainda não: para “disponibilizar”, *poner a disposición*. Aqui, *reenviar*."
+        },
+        {
+          "id": "c",
+          "label": "*Ahora te aplazo el mensaje.*",
+          "correct": false,
+          "feedback": "Ainda não: *aplazar* é “adiar”."
+        },
+        {
+          "id": "d",
+          "label": "*Ahora te reenvío el mensaje.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Reenviar*, com o acento de *reenvío*."
+        }
+      ]
+    }
+  ]
+}

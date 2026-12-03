@@ -1,0 +1,477 @@
+{
+  "lesson": "meu-dia",
+  "exercises": [
+    {
+      "id": "ep-meu-dia-la-gente",
+      "type": "choice",
+      "prompt": "Você fala da sua família: **A gente almoça à uma.** (= Nós almoçamos à uma.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Em espanhol, *la gente* inclui quem fala?",
+        "Use o verbo com *nosotros*. A vogal se abre nessa pessoa?"
+      ],
+      "solution": "***Almorzamos a la una.*** *La gente* são “as pessoas, os outros”. Para “a gente”, usa-se o verbo com *nosotros*, que não abre a vogal: *almuerzo*, mas *almorzamos*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*La gente almuerza a la una.*",
+          "correct": false,
+          "feedback": "Ainda não: a frase é boa, mas quer dizer “As pessoas almoçam à uma”. Você não está incluído."
+        },
+        {
+          "id": "b",
+          "label": "*Almorzamos a la una.*",
+          "correct": true,
+          "feedback": "Isso mesmo! O verbo com *nosotros* diz tudo."
+        },
+        {
+          "id": "c",
+          "label": "*Almuerzamos a la una.*",
+          "correct": false,
+          "feedback": "Quase: a pessoa está certa, mas com *nosotros* a vogal não se abre: *almorzamos*."
+        },
+        {
+          "id": "d",
+          "label": "*A gente almuerza a la una.*",
+          "correct": false,
+          "feedback": "Ainda não: “a gente” com o sentido de “nós” não existe em espanhol."
+        }
+      ]
+    },
+    {
+      "id": "ep-meu-dia-quiero",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Quero dormir.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "O *e* de *querer* recebe a força da voz em “yo”.",
+        "*e → ie*."
+      ],
+      "solution": "***Quiero dormir.*** O *e* forte vira *ie*: *quiero, quieres, quiere, quieren*, mas *queremos*.",
+      "answers": [
+        "Quiero dormir",
+        "Yo quiero dormir"
+      ],
+      "feedback": [
+        {
+          "match": "Quero dormir",
+          "message": "Quase: é a forma portuguesa. Em espanhol, a vogal se abre: *Quiero dormir*."
+        },
+        {
+          "match": "Querio dormir",
+          "message": "Quase: o ditongo fica na raiz, não no fim: *quiero*."
+        },
+        {
+          "match": "Quiero duermir",
+          "message": "Quase: *quiero* está certo, mas o infinitivo é *dormir*: ali a força está no *-ir*."
+        }
+      ]
+    },
+    {
+      "id": "ep-meu-dia-podemos",
+      "type": "choice",
+      "prompt": "Complete: *Lucía puede venir, pero nosotros no ___.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Onde está a força da voz em “nós podemos”?",
+        "Sem a força na raiz, o *o* não vira *ue*."
+      ],
+      "solution": "***podemos***: a força está em *-de-*, por isso o *o* fica como está. O ditongo aparece em *puedo, puedes, puede, pueden*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*puedemos*",
+          "correct": false,
+          "feedback": "Quase: você pensou no ditongo, o que é bom sinal. Mas com *nosotros* a vogal não se abre."
+        },
+        {
+          "id": "b",
+          "label": "*pudemos*",
+          "correct": false,
+          "feedback": "Ainda não: parece o passado, que em espanhol será *pudimos*. Aqui é o presente."
+        },
+        {
+          "id": "c",
+          "label": "*pueden*",
+          "correct": false,
+          "feedback": "Ainda não: *pueden* é de *ellos* e *ustedes*."
+        },
+        {
+          "id": "d",
+          "label": "*podemos*",
+          "correct": true,
+          "feedback": "Isso mesmo! Igual ao português: *podemos*."
+        }
+      ]
+    },
+    {
+      "id": "ep-meu-dia-no-puede",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Ela não pode sair hoje.** (use *salir*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O *o* de *poder* recebe a força da voz.",
+        "*Ella no* + *poder* + *salir* + *hoy*."
+      ],
+      "solution": "***Ella no puede salir hoy.*** “Pode”, com *o* aberto, corresponde a *puede*. *Hoy* também pode vir no começo, e *ella* pode faltar.",
+      "answers": [
+        "Ella no puede salir hoy",
+        "No puede salir hoy",
+        "Hoy no puede salir",
+        "Hoy ella no puede salir",
+        "Ella hoy no puede salir",
+        "Hoy no puede salir ella"
+      ],
+      "feedback": [
+        {
+          "match": "Ella no pode salir hoy",
+          "message": "Quase: a vogal se abre em ditongo: *puede*."
+        },
+        {
+          "match": "Ella no puede sair hoy",
+          "message": "Quase: “sair” é *salir*, com *l*."
+        },
+        {
+          "match": "Ela no puede salir hoy",
+          "message": "Quase: “ela” é *ella*, com *ll*."
+        },
+        {
+          "match": "Ella no puede salir hoje",
+          "message": "Quase: “hoje” é *hoy*."
+        }
+      ]
+    },
+    {
+      "id": "ep-meu-dia-me-levanto",
+      "type": "choice",
+      "prompt": "Traduza: **Levanto-me às seis.** / **Eu me levanto às seis.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Onde fica o pronome em espanhol, até no começo da frase?",
+        "*Levanto* sozinho quer dizer “levanto (uma coisa)”."
+      ],
+      "solution": "***Me levanto a las seis.*** Com um verbo conjugado, o pronome vem sempre antes, mesmo no começo da frase, e não pode faltar.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Me levanto a las seis.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Pronome antes do verbo, em todos os países."
+        },
+        {
+          "id": "b",
+          "label": "*Levántome a las seis.*",
+          "correct": false,
+          "feedback": "Quase: é a ordem de “levanto-me”. Em espanhol, o pronome vem antes: *me levanto*."
+        },
+        {
+          "id": "c",
+          "label": "*Levanto a las seis.*",
+          "correct": false,
+          "feedback": "Ainda não: sem pronome, falta dizer o que você levanta."
+        },
+        {
+          "id": "d",
+          "label": "*Me levanto en las seis.*",
+          "correct": false,
+          "feedback": "Quase: o verbo está perfeito. A hora vem com *a*: *a las seis*."
+        }
+      ]
+    },
+    {
+      "id": "ep-meu-dia-me-despierto",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Acordo às sete.** (use *despertarse*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O verbo termina em *-se*: com *yo*, o pronome é *me*, e vem antes.",
+        "*despertar*: *e → ie*."
+      ],
+      "solution": "***Me despierto a las siete.*** O pronome antes do verbo e o ditongo na raiz: *me despierto, te despiertas, se despierta*, mas *nos despertamos*.",
+      "answers": [
+        "Me despierto a las siete",
+        "Yo me despierto a las siete",
+        "A las siete me despierto",
+        "Me despierto a las 7"
+      ],
+      "feedback": [
+        {
+          "match": "Me desperto a las siete",
+          "message": "Quase: a vogal se abre: *me despierto*."
+        },
+        {
+          "match": "Despierto a las siete",
+          "message": "Também se diz, mas aqui se pede *despertarse*, com o pronome: *Me despierto*."
+        },
+        {
+          "match": "Acuerdo a las siete",
+          "message": "Ainda não: *acordar* em espanhol é “combinar”. Use *despertarse*: *Me despierto…*"
+        },
+        {
+          "match": "Me acuerdo a las siete",
+          "message": "Ainda não: *me acuerdo* é “lembro-me / me lembro”. Para “acordo”: *Me despierto…*"
+        }
+      ]
+    },
+    {
+      "id": "ep-meu-dia-estoy-trabajando",
+      "type": "choice",
+      "prompt": "Ao telefone: **Agora não posso, estou trabalhando / estou a trabalhar.** Como se diz a segunda parte?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Das duas formas portuguesas, o espanhol só tem uma.",
+        "*Estar* + *-ando*."
+      ],
+      "solution": "***Estoy trabajando.*** O espanhol usa *estar* + *-ando / -iendo*. *Estar a* + infinitivo, a forma mais comum em Portugal, não se usa em espanhol.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Estoy a trabajar.*",
+          "correct": false,
+          "feedback": "Ainda não: “estou a trabalhar” não passa palavra por palavra. Use a forma em *-ando*."
+        },
+        {
+          "id": "b",
+          "label": "*Soy trabajando.*",
+          "correct": false,
+          "feedback": "Quase: *trabajando* está certo, mas o verbo é *estar*."
+        },
+        {
+          "id": "c",
+          "label": "*Estoy trabajando.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Estoy* + *-ando*."
+        }
+      ]
+    },
+    {
+      "id": "ep-meu-dia-tampoco",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Um amigo diz: *No tomo café.* Responda em espanhol: **Eu também não.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Uma só palavra vale por “também não”.",
+        "*Yo* + essa palavra, que começa por *tam-*."
+      ],
+      "solution": "***Yo tampoco.*** *También* concorda com uma afirmação; *tampoco*, com uma negação. O *no* já está dentro dela.",
+      "answers": [
+        "Yo tampoco",
+        "Tampoco yo",
+        "Tampoco",
+        "Ni yo",
+        "Yo tampoco tomo café",
+        "Yo tampoco tomo"
+      ],
+      "feedback": [
+        {
+          "match": "Yo también no",
+          "message": "Quase: “também não” é uma palavra só em espanhol: *tampoco*."
+        },
+        {
+          "match": "Yo también",
+          "message": "Ainda não: *yo también* concorda com uma afirmação. Aqui a frase é negativa: *Yo tampoco*."
+        },
+        {
+          "match": "Yo tan poco",
+          "message": "Quase: escreve-se numa palavra só: *tampoco*. *Tan poco* é “tão pouco”."
+        },
+        {
+          "match": "Yo no también",
+          "message": "Quase: “também não” é *tampoco*: *Yo tampoco*."
+        }
+      ]
+    },
+    {
+      "id": "ep-meu-dia-pide",
+      "type": "choice",
+      "prompt": "Complete com *pedir*: *Mi hermano siempre ___ sopa; nosotros ___ arroz.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Pedir* é do grupo *e → i*.",
+        "Em qual das duas pessoas a força da voz está na raiz?"
+      ],
+      "solution": "***pide … pedimos***: o *e* forte vira *i* (*pido, pides, pide, piden*). Com *nosotros*, a força vai para *-di-*, e o *e* volta.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*pede* … *pedimos*",
+          "correct": false,
+          "feedback": "Quase: *pedimos* está certo. Mas “ele pede” é *pide*."
+        },
+        {
+          "id": "b",
+          "label": "*pide* … *pidimos*",
+          "correct": false,
+          "feedback": "Quase: *pide* está certo. Com *nosotros*, o *e* fica: *pedimos*."
+        },
+        {
+          "id": "c",
+          "label": "*piede* … *pedimos*",
+          "correct": false,
+          "feedback": "Ainda não: este verbo não abre em *ie*. O *e* vira *i*."
+        },
+        {
+          "id": "d",
+          "label": "*pide* … *pedimos*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Pide*, mas *pedimos*."
+        }
+      ]
+    },
+    {
+      "id": "ep-meu-dia-hago",
+      "type": "choice",
+      "prompt": "Complete: *¿Qué haces por la tarde? — ___ la tarea y salgo con mi perro.* (*la tarea*: o dever de casa / os trabalhos de casa)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Quem responde é “eu”.",
+        "Com *yo*, *hacer* tem um *g*, como *salgo* e *pongo*."
+      ],
+      "solution": "***Hago*** *la tarea*. *Hacer* tem *g* só em *yo*: *hago, haces, hace, hacemos*. O mesmo em *salgo, pongo, tengo, vengo, traigo*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Hace*",
+          "correct": false,
+          "feedback": "Ainda não: *hace* é “ele faz, ela faz”. Aqui fala “eu”."
+        },
+        {
+          "id": "b",
+          "label": "*Hago*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Hago*, com *g*."
+        },
+        {
+          "id": "c",
+          "label": "*Hazo*",
+          "correct": false,
+          "feedback": "Quase: “faço” dá essa ideia, mas a forma tem *g*: *hago*."
+        },
+        {
+          "id": "d",
+          "label": "*Hajo*",
+          "correct": false,
+          "feedback": "Quase: é um *g*, como em *salgo*: *hago*. Com *j*, o som seria outro."
+        }
+      ]
+    },
+    {
+      "id": "ep-meu-dia-conozco",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Conheço a tua prima.** (fale com *tú*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Com *yo*, *conocer* ganha um *z*: *cono…co*.",
+        "A prima é uma pessoa: que palavrinha vem antes? E o possessivo leva artigo?"
+      ],
+      "solution": "***Conozco a tu prima.*** *Conozco* tem *zc* só em *yo* (*conoces, conoce…*). O *a* não é artigo: é a preposição que vem antes de pessoas.",
+      "answers": [
+        "Conozco a tu prima",
+        "Yo conozco a tu prima"
+      ],
+      "feedback": [
+        {
+          "match": "Conozco tu prima",
+          "message": "Quase: diante de uma pessoa, falta o *a*: *Conozco a tu prima*."
+        },
+        {
+          "match": "Conozco a la tu prima",
+          "message": "Quase: o possessivo não leva artigo: *Conozco a tu prima*."
+        },
+        {
+          "match": "Conosco a tu prima",
+          "message": "Quase: escreve-se com *z*: *conozco*."
+        },
+        {
+          "match": "Conoco a tu prima",
+          "message": "Quase: falta um *z*: *conozco*."
+        }
+      ]
+    },
+    {
+      "id": "ep-meu-dia-llego-a-casa",
+      "type": "choice",
+      "prompt": "Traduza: **Chego em casa tarde.** / **Chego a casa tarde.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Llegar* é um movimento: qual preposição vem depois?",
+        "Das duas maneiras portuguesas, o espanhol acompanha a segunda."
+      ],
+      "solution": "***Llego a casa tarde.*** Depois de *ir* e de *llegar*, o lugar vem com *a*. *En casa* é para quem já está: *Estoy en casa*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Llego a casa tarde.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Llegar a*, e *a casa* sem artigo."
+        },
+        {
+          "id": "b",
+          "label": "*Llego en casa tarde.*",
+          "correct": false,
+          "feedback": "Quase: “chegar em” é comum na fala do Brasil, mas o espanhol diz *llegar a*."
+        },
+        {
+          "id": "c",
+          "label": "*Llego na casa tarde.*",
+          "correct": false,
+          "feedback": "Ainda não: “na” não existe em espanhol, e o movimento pede *a*."
+        }
+      ]
+    },
+    {
+      "id": "ep-meu-dia-me-acuesto",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Nunca me deito antes das onze.** (use *acostarse*; comece por *Nunca*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O pronome vem antes do verbo, e o *o* da raiz se abre.",
+        "“Das onze” são duas palavras em espanhol, *de las*, antes da hora."
+      ],
+      "solution": "***Nunca me acuesto antes de las once.*** Pronome antes do verbo, *o → ue*, e nada se junta: *de las once*. Também se pode dizer *No me acuesto nunca antes de las once*.",
+      "answers": [
+        "Nunca me acuesto antes de las once",
+        "Nunca me acuesto antes de las 11",
+        "No me acuesto nunca antes de las once",
+        "Yo nunca me acuesto antes de las once"
+      ],
+      "feedback": [
+        {
+          "match": "Nunca me acosto antes de las once",
+          "message": "Quase: o *o* se abre em *ue*: *me acuesto*."
+        },
+        {
+          "match": "Nunca me acuesto antes das once",
+          "message": "Quase: o espanhol não junta *de* e *las*: *antes de las once*."
+        },
+        {
+          "match": "Nunca me acuesto antes de las onze",
+          "message": "Quase: só a ortografia: *once*, com *c*."
+        },
+        {
+          "match": "Nunca me deito antes de las once",
+          "message": "Quase: “deitar-se” é *acostarse*: *me acuesto*."
+        }
+      ]
+    }
+  ]
+}

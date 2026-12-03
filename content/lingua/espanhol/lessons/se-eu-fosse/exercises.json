@@ -1,0 +1,532 @@
+{
+  "lesson": "se-eu-fosse",
+  "exercises": [
+    {
+      "id": "ep-se-eu-fosse-acento",
+      "type": "choice",
+      "prompt": "Qual destas formas quer dizer “falasse”?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Vem de *hablaron*: tire *-ron* e ponha *-ra*.",
+        "Esta forma não tem acento. Com acento no fim, é o futuro."
+      ],
+      "solution": "***Hablara*** é “falasse”, e *hablase* diz o mesmo. *Hablará* é “falará”, *hablaría* é “falaria”, e “falara” se diz *había hablado*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*hablará*",
+          "correct": false,
+          "feedback": "Quase: só o acento muda. *Hablará* é “falará”."
+        },
+        {
+          "id": "b",
+          "label": "*hablara*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Hablaron → hablara*."
+        },
+        {
+          "id": "c",
+          "label": "*hablaría*",
+          "correct": false,
+          "feedback": "Ainda não: é o condicional, “falaria”."
+        },
+        {
+          "id": "d",
+          "label": "*había hablado*",
+          "correct": false,
+          "feedback": "Ainda não: é “tinha falado”, “falara”. Parece, mas é outro trabalho."
+        }
+      ]
+    },
+    {
+      "id": "ep-se-eu-fosse-tuviera",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Escreva a forma de *tener*, uma palavra só: *Si yo ___ más tiempo, leería más.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Comece pela forma de *ellos* do pretérito: *tuvieron*.",
+        "Tire *-ron* e ponha *-ra* (ou *-se*)."
+      ],
+      "solution": "*Si yo* ***tuviera*** *más tiempo, leería más.* *Tuvieron → tuviera*. *Tuviese* também está certo.",
+      "answers": [
+        "tuviera",
+        "tuviese"
+      ],
+      "feedback": [
+        {
+          "match": "tivesse",
+          "message": "Quase: é a forma do português. Em espanhol, parta de *tuvieron*."
+        },
+        {
+          "match": "tendría",
+          "message": "Quase: depois de *si*, o condicional não entra. Ele fica na outra parte: *leería*."
+        },
+        {
+          "match": "tuvera",
+          "message": "Quase: falta o *i* de *tuvieron*."
+        },
+        {
+          "match": "tenga",
+          "message": "Quase: depois de *si*, o presente do subjuntivo não entra. Use a forma de *tuvieron*."
+        }
+      ]
+    },
+    {
+      "id": "ep-se-eu-fosse-tiver",
+      "type": "choice",
+      "prompt": "Traduza: **Se eu tiver fome, como uma maçã.** (é bem possível)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Tiver” é possível; “tivesse” é imaginado.",
+        "Para o possível, o espanhol põe o presente depois de *si*."
+      ],
+      "solution": "***Si tengo hambre, como una manzana.*** Para o que é possível, *si* + presente do indicativo. *Si tuviera* seria “se eu tivesse”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Si tuviera hambre, como una manzana.*",
+          "correct": false,
+          "feedback": "Quase: *tuviera* é “tivesse”, e pede *comería* na outra parte."
+        },
+        {
+          "id": "b",
+          "label": "*Si tuviere hambre, como una manzana.*",
+          "correct": false,
+          "feedback": "Ainda não: é uma forma antiga, que hoje quase só se lê em leis."
+        },
+        {
+          "id": "c",
+          "label": "*Si tenga hambre, como una manzana.*",
+          "correct": false,
+          "feedback": "Quase: é possível, sim, mas depois de *si* vem o indicativo."
+        },
+        {
+          "id": "d",
+          "label": "*Si tengo hambre, como una manzana.*",
+          "correct": true,
+          "feedback": "Isso mesmo! O possível vai no presente."
+        }
+      ]
+    },
+    {
+      "id": "ep-se-eu-fosse-pudiera",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza, com *poder* e *viajar*: **Se eu pudesse, viajaria mais.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Pudieron* dá a primeira forma.",
+        "Na outra parte, o condicional: infinitivo + *-ía*."
+      ],
+      "solution": "***Si pudiera, viajaría más.*** *Si* + *-ra* e, na outra parte, o condicional, com acento no *í*.",
+      "answers": [
+        "Si pudiera, viajaría más",
+        "Si pudiera viajaría más",
+        "Si yo pudiera, viajaría más",
+        "Si yo pudiera viajaría más",
+        "Si pudiese, viajaría más",
+        "Si pudiese viajaría más",
+        "Si yo pudiese, viajaría más",
+        "Si yo pudiese viajaría más",
+        "Viajaría más si pudiera",
+        "Viajaría más si pudiese",
+        "Yo viajaría más si pudiera",
+        "Yo viajaría más si pudiese",
+        "Viajaría más, si pudiera",
+        "Si pudiera, yo viajaría más"
+      ],
+      "feedback": [
+        {
+          "match": "Si podría, viajaría más",
+          "message": "Quase: o condicional fica só na outra parte. Depois de *si*, *pudiera*."
+        },
+        {
+          "match": "Si pudiera, viajara más",
+          "message": "Quase: a primeira parte está perfeita. Na outra, o condicional: *viajaría*."
+        },
+        {
+          "match": "Si podera, viajaría más",
+          "message": "Quase: a raiz vem de *pudieron*, com *u* e *ie*."
+        },
+        {
+          "match": "Se pudiera, viajaría más",
+          "message": "Quase: o “se” de condição é *si*, com *i*."
+        }
+      ]
+    },
+    {
+      "id": "ep-se-eu-fosse-hubiera",
+      "type": "choice",
+      "prompt": "Complete: *Si lo ___ sabido, habría venido antes.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Em português, o auxiliar é “tivesse”. Em espanhol, não é *tener*.",
+        "Depois de *si*, nada de condicional."
+      ],
+      "solution": "*Si lo* ***hubiera*** *sabido, habría venido antes.* O auxiliar é *haber*: *hubieron → hubiera*. *Hubiese* também serve.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*hubiera*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Haber*, na forma de *hubieron*."
+        },
+        {
+          "id": "b",
+          "label": "*tuviera*",
+          "correct": false,
+          "feedback": "Quase: o tempo é este, mas o auxiliar é *haber*, e não *tener*."
+        },
+        {
+          "id": "c",
+          "label": "*habría*",
+          "correct": false,
+          "feedback": "Quase: *habría* fica na outra parte da frase. Depois de *si*, *hubiera*."
+        },
+        {
+          "id": "d",
+          "label": "*haya*",
+          "correct": false,
+          "feedback": "Ainda não: depois de *si*, o presente do subjuntivo não entra."
+        }
+      ]
+    },
+    {
+      "id": "ep-se-eu-fosse-como-si",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza, com *hablar* e *ser*: **Ela fala como se fosse a diretora.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Como si* pede sempre a forma em *-ra* ou *-se*.",
+        "*Ser* e *ir* têm a mesma forma: *fueron → fue-*."
+      ],
+      "solution": "***Habla como si fuera la directora.*** *Como si* leva sempre *-ra* ou *-se*: *fuera, fuese*.",
+      "answers": [
+        "Habla como si fuera la directora",
+        "Ella habla como si fuera la directora",
+        "Habla como si fuese la directora",
+        "Ella habla como si fuese la directora",
+        "Habla ella como si fuera la directora",
+        "Está hablando como si fuera la directora"
+      ],
+      "feedback": [
+        {
+          "match": "Habla como si es la directora",
+          "message": "Quase: *como si* pede a forma em *-ra*: *fuera*."
+        },
+        {
+          "match": "Habla como se fuera la directora",
+          "message": "Quase: o verbo está certo. O “se” aqui é *si*."
+        },
+        {
+          "match": "Habla como si sería la directora",
+          "message": "Quase: depois de *si*, o condicional não entra: *fuera*."
+        },
+        {
+          "match": "Habla como si fosse la directora",
+          "message": "Quase: é a forma do português. Em espanhol, *fuera* ou *fuese*."
+        }
+      ]
+    },
+    {
+      "id": "ep-se-eu-fosse-viniera",
+      "type": "choice",
+      "prompt": "Traduza: **Eu queria que ela viesse à reunião.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O primeiro verbo está no passado.",
+        "É de *venir*: *vinieron*. Cuidado com *ver*: *vieron*."
+      ],
+      "solution": "***Quería que ella viniera a la reunión.*** *Venir → vinieron → viniera*. *Viera* é de *ver*, “visse”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Quería que ella viera a la reunión.*",
+          "correct": false,
+          "feedback": "Quase: *viera* é de *ver*, “visse”. Falta a forma de *venir*."
+        },
+        {
+          "id": "b",
+          "label": "*Quería que ella venga a la reunión.*",
+          "correct": false,
+          "feedback": "Quase: *venga* combina com *quiero*. Com *quería*, a forma em *-ra*."
+        },
+        {
+          "id": "c",
+          "label": "*Quería que ella viniera a la reunión.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Quería* pede *viniera*."
+        },
+        {
+          "id": "d",
+          "label": "*Quería ella venir a la reunión.*",
+          "correct": false,
+          "feedback": "Ainda não: assim, é ela quem quer. São duas pessoas: *que* + subjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "ep-se-eu-fosse-gustaria",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Diga a um amigo, com *gustar* e *venir* na forma de *tú*: **Gostaria que viesses. / Eu gostaria que você viesse.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Gostaria” é *me gustaría*, sem *de*.",
+        "Com o primeiro verbo no condicional, o segundo vai para *-ra*."
+      ],
+      "solution": "***Me gustaría que vinieras.*** *Me gusta que vengas → me gustaría que vinieras*. *Vinieses* também está certo.",
+      "answers": [
+        "Me gustaría que vinieras",
+        "Me gustaría que vinieses",
+        "A mí me gustaría que vinieras",
+        "A mí me gustaría que vinieses",
+        "Me gustaría que tú vinieras",
+        "Me gustaría que tú vinieses",
+        "Me gustaría que vinieras tú",
+        "A mí me gustaría que tú vinieras"
+      ],
+      "feedback": [
+        {
+          "match": "Me gustaría que vengas",
+          "message": "Quase: compreende-se, e há lugares onde se ouve. O mais cuidado, depois de *me gustaría*, é a forma em *-ra*."
+        },
+        {
+          "match": "Me gustaría que vieras",
+          "message": "Quase: *vieras* é de *ver*, “visses”. Falta a forma de *venir*."
+        },
+        {
+          "match": "Gustaría que vinieras",
+          "message": "Quase: falta o pronome: *me gustaría*."
+        },
+        {
+          "match": "Me gustaría de que vinieras",
+          "message": "Quase: *gustar* não leva *de*."
+        }
+      ]
+    },
+    {
+      "id": "ep-se-eu-fosse-ojala",
+      "type": "choice",
+      "prompt": "Traduza: **Quem me dera ter um jardim!** (não tenho, e parece difícil)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Ojalá* serve para as duas coisas: o possível e o difícil.",
+        "Quanto mais longe da realidade, mais o verbo vai para trás no tempo."
+      ],
+      "solution": "***¡Ojalá tuviera un jardín!*** Também *¡Quién tuviera un jardín!* Com *ojalá tenga*, seria “tomara que eu tenha”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*¡Ojalá tengo un jardín!*",
+          "correct": false,
+          "feedback": "Ainda não: *ojalá* pede sempre o subjuntivo."
+        },
+        {
+          "id": "b",
+          "label": "*¡Ojalá tuviera un jardín!*",
+          "correct": true,
+          "feedback": "Isso mesmo! Para o que está longe, a forma em *-ra*."
+        },
+        {
+          "id": "c",
+          "label": "*¡Ojalá tenga un jardín!*",
+          "correct": false,
+          "feedback": "Quase: é “tomara que eu tenha”, como coisa possível."
+        },
+        {
+          "id": "d",
+          "label": "*¡Ojalá tendría un jardín!*",
+          "correct": false,
+          "feedback": "Quase: a ideia é essa, mas *ojalá* não leva o condicional."
+        }
+      ]
+    },
+    {
+      "id": "ep-se-eu-fosse-por-si",
+      "type": "choice",
+      "prompt": "Complete: *Llévate un paraguas, por si ___.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "É “para o caso de chover”.",
+        "*Por si* contém *si*: pense no que vem depois de *si*."
+      ],
+      "solution": "*Llévate un paraguas, por si* ***llueve.*** Depois de *por si*, o presente do indicativo. *Por si lloviera* também existe, se a chuva parece menos provável.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*llueva*",
+          "correct": false,
+          "feedback": "Quase: depois de *si*, e de *por si*, não vem o presente do subjuntivo."
+        },
+        {
+          "id": "b",
+          "label": "*llover*",
+          "correct": false,
+          "feedback": "Ainda não: “chover” é aqui uma forma do português. Em espanhol, um verbo conjugado."
+        },
+        {
+          "id": "c",
+          "label": "*lloverá*",
+          "correct": false,
+          "feedback": "Quase: fala do futuro, sim, mas depois de *por si* o verbo vai no presente."
+        },
+        {
+          "id": "d",
+          "label": "*llueve*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Por si* + indicativo."
+        }
+      ]
+    },
+    {
+      "id": "ep-se-eu-fosse-sabido",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza, com *saber*, *lo* e *llamar*: **Se eu tivesse sabido, teria ligado / telefonado.** (sem dizer para quem)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Depois de *si*: *lo* + *hubiera* + particípio.",
+        "Na outra parte: *habría* (ou *hubiera*) + particípio de *llamar*."
+      ],
+      "solution": "***Si lo hubiera sabido, habría llamado.*** Ou *hubiera llamado*. O auxiliar é *haber*, e *lo* vem antes dele. *De haberlo sabido, habría llamado* também é bom.",
+      "answers": [
+        "Si lo hubiera sabido, habría llamado",
+        "Si lo hubiera sabido habría llamado",
+        "Si lo hubiera sabido, hubiera llamado",
+        "Si lo hubiera sabido hubiera llamado",
+        "Si lo hubiese sabido, habría llamado",
+        "Si lo hubiese sabido habría llamado",
+        "Si lo hubiese sabido, hubiera llamado",
+        "Si lo hubiese sabido hubiera llamado",
+        "Si lo hubiese sabido, hubiese llamado",
+        "Si lo hubiera sabido, hubiese llamado",
+        "Si yo lo hubiera sabido, habría llamado",
+        "Si yo lo hubiera sabido habría llamado",
+        "Si yo lo hubiera sabido, hubiera llamado",
+        "Si yo lo hubiese sabido, habría llamado",
+        "Si lo hubiera sabido, yo habría llamado",
+        "Habría llamado si lo hubiera sabido",
+        "Habría llamado si lo hubiese sabido",
+        "Hubiera llamado si lo hubiera sabido",
+        "Hubiera llamado si lo hubiese sabido",
+        "Yo habría llamado si lo hubiera sabido",
+        "De haberlo sabido, habría llamado",
+        "De haberlo sabido habría llamado",
+        "De haberlo sabido, hubiera llamado",
+        "De haberlo sabido hubiera llamado"
+      ],
+      "feedback": [
+        {
+          "match": "Si lo tuviera sabido, tendría llamado",
+          "message": "Quase: a ordem está certa. O auxiliar é *haber* nas duas partes: *hubiera, habría*."
+        },
+        {
+          "match": "Si hubiera sabido, habría llamado",
+          "message": "Muito perto! Os dois tempos estão certos. Falta só o *lo* que a frase pede."
+        },
+        {
+          "match": "Si lo habría sabido, habría llamado",
+          "message": "Quase: depois de *si*, o condicional não entra: *hubiera*."
+        },
+        {
+          "match": "Si lo supiera, llamaría",
+          "message": "Quase: assim é “se eu soubesse, ligaria”, agora. Para o passado: *hubiera sabido*."
+        }
+      ]
+    },
+    {
+      "id": "ep-se-eu-fosse-mixto",
+      "type": "choice",
+      "prompt": "Complete: *Si aquel día no hubiera llovido, hoy yo no ___ panadero.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O passado muda o presente: olhe a palavra *hoy*.",
+        "“Hoje eu não **seria** padeiro.”"
+      ],
+      "solution": "*…hoy yo no* ***sería*** *panadero.* Frase misturada: o que não foi (*hubiera llovido*) e o que hoje não seria (*sería*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*seré*",
+          "correct": false,
+          "feedback": "Ainda não: o futuro diz o que vai ser. Aqui só se imagina."
+        },
+        {
+          "id": "b",
+          "label": "*sea*",
+          "correct": false,
+          "feedback": "Ainda não: falta o condicional, o “seria”."
+        },
+        {
+          "id": "c",
+          "label": "*sería*",
+          "correct": true,
+          "feedback": "Isso mesmo! Um passado que não foi, e um presente que seria outro."
+        },
+        {
+          "id": "d",
+          "label": "*fui*",
+          "correct": false,
+          "feedback": "Ainda não: *fui* conta um fato. Aqui se imagina: “seria”."
+        }
+      ]
+    },
+    {
+      "id": "ep-se-eu-fosse-pidio",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza, com o pretérito de *pedir* e com *esperar*: **Ele me pediu para eu esperar. / Ele pediu-me que esperasse.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Quem pede é um, quem espera é outro: é preciso *que*.",
+        "O pedido já passou: *esperaron → espera-* + *-ra*."
+      ],
+      "solution": "***Me pidió que esperara.*** Duas pessoas, e o primeiro verbo no passado: *que* + *-ra* (ou *esperase*). O espanhol não tem o infinitivo pessoal.",
+      "answers": [
+        "Me pidió que esperara",
+        "Me pidió que esperase",
+        "Él me pidió que esperara",
+        "Él me pidió que esperase",
+        "Me pidió él que esperara",
+        "Me pidió que yo esperara",
+        "Me pidió que yo esperase",
+        "Me ha pedido que esperara",
+        "A mí me pidió que esperara"
+      ],
+      "feedback": [
+        {
+          "match": "Me pidió para esperar",
+          "message": "Quase: assim, parece que quem queria esperar era ele. Use *que* + subjuntivo."
+        },
+        {
+          "match": "Me pidió para yo esperar",
+          "message": "Quase: é o infinitivo pessoal do português. Em espanhol, *que esperara*."
+        },
+        {
+          "match": "Me pidió que espere",
+          "message": "Quase: o primeiro verbo está no passado; o segundo vai para *-ra*: *esperara*."
+        },
+        {
+          "match": "Me pedió que esperara",
+          "message": "Quase: o segundo verbo está perfeito. O pretérito de *pedir*, com *él*, é *pidió*."
+        }
+      ]
+    }
+  ]
+}

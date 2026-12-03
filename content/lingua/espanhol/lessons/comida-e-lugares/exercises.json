@@ -1,0 +1,487 @@
+{
+  "lesson": "comida-e-lugares",
+  "exercises": [
+    {
+      "id": "ep-comida-e-lugares-me-gusta",
+      "type": "choice",
+      "prompt": "Traduza: **Gosto de café.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Em espanhol, o café é o sujeito: ele me agrada.",
+        "Não há *de*, e o café leva artigo."
+      ],
+      "solution": "***Me gusta el café.*** Literalmente, “o café me agrada”. Não há *de*, e o artigo aparece mesmo quando se fala do café em geral.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Yo gusto de café.*",
+          "correct": false,
+          "feedback": "Quase: é a frase portuguesa. Em espanhol, o sujeito é o café: *me gusta*."
+        },
+        {
+          "id": "b",
+          "label": "*Me gusta de café.*",
+          "correct": false,
+          "feedback": "Quase: *me gusta* está certo. Agora troque o *de* pelo artigo: *el café*."
+        },
+        {
+          "id": "c",
+          "label": "*Me gusto el café.*",
+          "correct": false,
+          "feedback": "Ainda não: o verbo combina com o café (ele), não com “eu”: *gusta*."
+        },
+        {
+          "id": "d",
+          "label": "*Me gusta el café.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Sem *de* e com artigo."
+        }
+      ]
+    },
+    {
+      "id": "ep-comida-e-lugares-naranjas",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Gosto de laranjas.** (use *gustar*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "As laranjas são várias: o verbo vai para o plural.",
+        "*Me* + *gustan* + artigo + *naranjas*."
+      ],
+      "solution": "***Me gustan las naranjas.*** O verbo combina com *las naranjas*, que é plural, e o artigo não pode faltar.",
+      "answers": [
+        "Me gustan las naranjas",
+        "A mí me gustan las naranjas",
+        "Las naranjas me gustan"
+      ],
+      "feedback": [
+        {
+          "match": "Me gusta las naranjas",
+          "message": "Quase: as laranjas são várias, e o verbo combina com elas: *Me gustan*."
+        },
+        {
+          "match": "Me gustan naranjas",
+          "message": "Quase: falta o artigo: *las naranjas*."
+        },
+        {
+          "match": "Me gustan de naranjas",
+          "message": "Quase: troque o *de* pelo artigo: *Me gustan las naranjas*."
+        },
+        {
+          "match": "Gusto de naranjas",
+          "message": "Ainda não: em espanhol, as laranjas são o sujeito: *Me gustan las naranjas*."
+        }
+      ]
+    },
+    {
+      "id": "ep-comida-e-lugares-hay",
+      "type": "choice",
+      "prompt": "Complete: *Perdón, ¿___ una farmacia cerca de aquí?*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A pergunta é se existe alguma. Alguém é dono dela?",
+        "Antes de *un* ou *una*, para “tem” ou “há”, usa-se uma palavra que nunca muda."
+      ],
+      "solution": "***¿Hay*** *una farmacia cerca de aquí?* *Hay* diz que algo existe, no singular e no plural: *hay una, hay dos*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*tiene*",
+          "correct": false,
+          "feedback": "Ainda não: *tener* precisa de um dono. Para “tem” no sentido de “existe”, use *hay*."
+        },
+        {
+          "id": "b",
+          "label": "*hay*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Hay* + *una farmacia*."
+        },
+        {
+          "id": "c",
+          "label": "*está*",
+          "correct": false,
+          "feedback": "Quase: *está* diz onde fica uma coisa já conhecida: *¿Dónde está la farmacia?* Com *una*, use *hay*."
+        },
+        {
+          "id": "d",
+          "label": "*ha*",
+          "correct": false,
+          "feedback": "Quase: “há” dá essa ideia, mas a forma tem um *y*: *hay*."
+        }
+      ]
+    },
+    {
+      "id": "ep-comida-e-lugares-donde",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Pergunte em espanhol: **Onde fica a igreja?** (use *estar* ou *quedar*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "É uma igreja já conhecida: não é *hay*.",
+        "*¿Dónde* + *está* + artigo + *iglesia?*"
+      ],
+      "solution": "***¿Dónde está la iglesia?*** Em muitos países da América também se diz *¿Dónde queda la iglesia?* Numa pergunta, *dónde* leva acento.",
+      "answers": [
+        "¿Dónde está la iglesia?",
+        "¿Dónde queda la iglesia?",
+        "Perdón, ¿dónde está la iglesia?",
+        "Perdón, dónde está la iglesia?",
+        "Perdón, ¿dónde queda la iglesia?",
+        "Perdón, dónde queda la iglesia?",
+        "¿En dónde está la iglesia?",
+        "¿En dónde queda la iglesia?",
+        "¿La iglesia dónde está?",
+        "¿La iglesia dónde queda?"
+      ],
+      "feedback": [
+        {
+          "match": "¿Dónde fica la iglesia?",
+          "message": "Quase: o verbo “ficar” não existe em espanhol. Use *está* ou *queda*."
+        },
+        {
+          "match": "¿Dónde hay la iglesia?",
+          "message": "Quase: *hay* não combina com *la*. Para uma coisa conhecida, use *está*."
+        },
+        {
+          "match": "¿Dónde es la iglesia?",
+          "message": "Quase: para o lugar de um edifício, o espanhol usa *estar*: *¿Dónde está la iglesia?*"
+        },
+        {
+          "match": "¿Onde está la iglesia?",
+          "message": "Quase: “onde” é *dónde*, com *d*."
+        }
+      ]
+    },
+    {
+      "id": "ep-comida-e-lugares-vaso",
+      "type": "choice",
+      "prompt": "Num café em Assunção, você quer **um copo de água**: *¿Me da ___ de agua?*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "As palavras fazem uma roda: copo, taça, xícara / chávena.",
+        "A palavra certa parece um lugar para flores."
+      ],
+      "solution": "***un vaso***: o *vaso* é o copo, a *copa* é a taça e a *taza* é a xícara / chávena. O vaso de flores é *el florero* ou *el jarrón*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*un vaso*",
+          "correct": true,
+          "feedback": "Isso mesmo! O *vaso* é o copo."
+        },
+        {
+          "id": "b",
+          "label": "*un copo*",
+          "correct": false,
+          "feedback": "Ainda não: em espanhol, *copo* é outra coisa, por exemplo *un copo de nieve*, um floco de neve."
+        },
+        {
+          "id": "c",
+          "label": "*una taza*",
+          "correct": false,
+          "feedback": "Quase: a *taza* é a xícara / chávena, boa para o chá ou o café."
+        },
+        {
+          "id": "d",
+          "label": "*una copa*",
+          "correct": false,
+          "feedback": "Quase: a *copa* é a taça, o copo com pé."
+        }
+      ]
+    },
+    {
+      "id": "ep-comida-e-lugares-pedro",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **O Pedro gosta muito de peixe.** (o peixe no prato; use *gustar*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Antes do nome da pessoa vem *a*, e o pronome fica: *A Pedro le…*",
+        "O peixe no prato é *el pescado*; com um verbo, “muito” é *mucho*."
+      ],
+      "solution": "***A Pedro le gusta mucho el pescado.*** A pessoa vem com *a*, o pronome *le* continua na frase, e o peixe é o sujeito, com artigo.",
+      "answers": [
+        "A Pedro le gusta mucho el pescado",
+        "A Pedro le gusta el pescado mucho",
+        "A Pedro el pescado le gusta mucho",
+        "Le gusta mucho el pescado a Pedro",
+        "El pescado le gusta mucho a Pedro"
+      ],
+      "feedback": [
+        {
+          "match": "Pedro gusta mucho de pescado",
+          "message": "Ainda não: em espanhol, o peixe é o sujeito: *A Pedro le gusta mucho el pescado*."
+        },
+        {
+          "match": "Pedro le gusta mucho el pescado",
+          "message": "Quase: falta o *a* antes do nome da pessoa: *A Pedro*."
+        },
+        {
+          "match": "A Pedro gusta mucho el pescado",
+          "message": "Quase: o pronome fica, mesmo com o nome: *A Pedro le gusta*."
+        },
+        {
+          "match": "A Pedro le gusta mucho el pez",
+          "message": "Quase: *el pez* é o peixe vivo. No prato, é *el pescado*."
+        }
+      ]
+    },
+    {
+      "id": "ep-comida-e-lugares-en-el",
+      "type": "choice",
+      "prompt": "Ao telefone: **Estou no mercado.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Separe “no” em duas palavras.",
+        "O espanhol só junta *al* e *del*."
+      ],
+      "solution": "***Estoy en el mercado.*** “No” é “em + o”, e o espanhol deixa as duas palavras separadas: *en el, en la, en un, en este*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Estoy no mercado.*",
+          "correct": false,
+          "feedback": "Ainda não: quem ouve entende *no* como “não”. Separe: *en el*."
+        },
+        {
+          "id": "b",
+          "label": "*Estoy en mercado.*",
+          "correct": false,
+          "feedback": "Quase: falta o artigo: *en el mercado*."
+        },
+        {
+          "id": "c",
+          "label": "*Estoy en el mercado.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *En* e *el*, cada um no seu lugar."
+        },
+        {
+          "id": "d",
+          "label": "*Estoy al mercado.*",
+          "correct": false,
+          "feedback": "Ainda não: *al* é para o movimento: *Voy al mercado*. Para quem já está, *en el*."
+        }
+      ]
+    },
+    {
+      "id": "ep-comida-e-lugares-agua",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **A água está fria.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Agua* começa por um *a* forte: qual artigo ela leva no singular?",
+        "O artigo muda, mas a palavra continua feminina: *fría*."
+      ],
+      "solution": "***El agua está fría.*** *Agua* é feminina, por isso *fría*. O artigo *el* só evita o encontro de dois *a*. No plural: *las aguas frías*.",
+      "answers": [
+        "El agua está fría",
+        "Está fría el agua"
+      ],
+      "feedback": [
+        {
+          "match": "La agua está fría",
+          "message": "Quase: antes de um *a* forte, o artigo singular é *el*: *El agua está fría*."
+        },
+        {
+          "match": "El agua está frío",
+          "message": "Quase: o artigo está certo, mas a palavra é feminina: *fría*."
+        },
+        {
+          "match": "El agua es fría",
+          "message": "Quase: é como ela está agora, então *está*."
+        }
+      ]
+    },
+    {
+      "id": "ep-comida-e-lugares-mucha-hambre",
+      "type": "choice",
+      "prompt": "Complete: *¿Comemos? Tengo ___ hambre.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Hambre* é um nome: *muy* não vem antes de nomes.",
+        "*El hambre* leva *el*, mas é uma palavra feminina."
+      ],
+      "solution": "***mucha*** *hambre*. Antes de um nome, usa-se *mucho, mucha, muchos, muchas*. *Hambre* é feminina, como “fome”, apesar do artigo *el*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*muy*",
+          "correct": false,
+          "feedback": "Ainda não: *muy* vem antes de adjetivo ou advérbio (*muy rico*). *Hambre* é um nome."
+        },
+        {
+          "id": "b",
+          "label": "*mucho*",
+          "correct": false,
+          "feedback": "Quase: é mesmo da família de *mucho*, mas *hambre* é feminina."
+        },
+        {
+          "id": "c",
+          "label": "*mucha*",
+          "correct": true,
+          "feedback": "Isso mesmo! *El hambre*, mas *mucha hambre*."
+        }
+      ]
+    },
+    {
+      "id": "ep-comida-e-lugares-muy-buena",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Elogie a comida em espanhol: **A sopa está muito boa.** (use *bueno* na forma certa)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Antes de um adjetivo, “muito” é a palavra curta.",
+        "*Bueno*, no feminino, abre o ditongo também."
+      ],
+      "solution": "***La sopa está muy buena.*** *Muy* antes de adjetivo; *mucho* com verbo ou com nome. Também se diz *La sopa está muy rica*.",
+      "answers": [
+        "La sopa está muy buena",
+        "Está muy buena la sopa",
+        "La sopa está muy rica",
+        "Está muy rica la sopa"
+      ],
+      "feedback": [
+        {
+          "match": "La sopa está mucho buena",
+          "message": "Quase: antes de um adjetivo, use *muy*: *muy buena*."
+        },
+        {
+          "match": "La sopa está mucha buena",
+          "message": "Quase: antes de um adjetivo, use *muy*, que não muda: *muy buena*."
+        },
+        {
+          "match": "La sopa está muy boa",
+          "message": "Quase: “boa” é *buena*."
+        },
+        {
+          "match": "La sopa está muy bona",
+          "message": "Quase: o *o* se abre em *ue*: *buena*."
+        }
+      ]
+    },
+    {
+      "id": "ep-comida-e-lugares-derecho",
+      "type": "choice",
+      "prompt": "Em Bogotá, você pergunta o caminho e ouve: *Siga derecho dos calles.* O que você faz?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Olhe para a última letra de *derecho*.",
+        "Na Espanha, a mesma pessoa diria *todo recto*."
+      ],
+      "solution": "**Segue em frente por duas ruas.** *Derecho*, com *o*, é “em frente”; *a la derecha*, com *a*, é “à direita”. Na Espanha se diz mais *todo recto*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vira à direita na segunda rua",
+          "correct": false,
+          "feedback": "Ainda não: isso seria *a la derecha*, com *a* no fim."
+        },
+        {
+          "id": "b",
+          "label": "Segue em frente por duas ruas",
+          "correct": true,
+          "feedback": "Isso mesmo! *Derecho* é “em frente”."
+        },
+        {
+          "id": "c",
+          "label": "Vira à esquerda na segunda rua",
+          "correct": false,
+          "feedback": "Ainda não: “à esquerda” é *a la izquierda*."
+        }
+      ]
+    },
+    {
+      "id": "ep-comida-e-lugares-postre",
+      "type": "choice",
+      "prompt": "Você quer fruta no fim da refeição: *De ___, quisiera fruta, por favor.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*La sobremesa* não se come em espanhol.",
+        "A palavra lembra “postergar”, deixar para depois."
+      ],
+      "solution": "***postre***: o doce ou a fruta do fim é *el postre*. *La sobremesa* é o tempo de conversa à mesa depois de comer.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*postre*",
+          "correct": true,
+          "feedback": "Isso mesmo! *De postre*, “de sobremesa”."
+        },
+        {
+          "id": "b",
+          "label": "*sobremesa*",
+          "correct": false,
+          "feedback": "Ainda não: em espanhol, *la sobremesa* é a conversa depois da refeição."
+        },
+        {
+          "id": "c",
+          "label": "*cena*",
+          "correct": false,
+          "feedback": "Ainda não: *la cena* é o jantar inteiro."
+        },
+        {
+          "id": "d",
+          "label": "*propina*",
+          "correct": false,
+          "feedback": "Ainda não: *la propina* é a gorjeta."
+        }
+      ]
+    },
+    {
+      "id": "ep-comida-e-lugares-quisiera",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Peça em espanhol: **Queria um suco / sumo de laranja, por favor.** (comece por *Quisiera*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“Suco / sumo” tem dois nomes: um na Espanha, outro na América. Os dois valem.",
+        "A fruta começa por *n* em espanhol."
+      ],
+      "solution": "***Quisiera un jugo de naranja, por favor.*** Na Espanha se diz *un zumo de naranja*; na América, *un jugo de naranja*.",
+      "answers": [
+        "Quisiera un jugo de naranja, por favor",
+        "Quisiera un jugo de naranja por favor",
+        "Quisiera un zumo de naranja, por favor",
+        "Quisiera un zumo de naranja por favor",
+        "Quisiera un jugo de naranja",
+        "Quisiera un zumo de naranja",
+        "Yo quisiera un jugo de naranja, por favor",
+        "Yo quisiera un zumo de naranja, por favor",
+        "Quisiera un jugo de china, por favor",
+        "Quisiera un jugo de china"
+      ],
+      "feedback": [
+        {
+          "match": "Quisiera un suco de naranja, por favor",
+          "message": "Quase: “suco / sumo” é *jugo* na América e *zumo* na Espanha."
+        },
+        {
+          "match": "Quisiera un sumo de naranja, por favor",
+          "message": "Quase: escreve-se com *z*: *zumo*. Na América, *jugo*."
+        },
+        {
+          "match": "Quisiera un jugo de laranja, por favor",
+          "message": "Quase: a fruta é *naranja*, com *n*."
+        },
+        {
+          "match": "Quisiera uno jugo de naranja, por favor",
+          "message": "Quase: antes de um nome masculino, *uno* vira *un*."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "lesson": "escrever-com-precisao",
+  "exercises": [
+    {
+      "id": "ep-escrever-com-precisao-monosilabos",
+      "type": "choice",
+      "prompt": "Qual destas listas está bem escrita em espanhol?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Conte as sílabas de cada palavra.",
+        "Uma sílaba só não leva acento, salvo os gêmeos como *tú* e *tu*."
+      ],
+      "solution": "***tres, mes, fe, veintitrés***. As três primeiras têm uma sílaba só. *Veintitrés* tem três, com a força na última e *-s* final: leva acento.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*trés, més, fé, veintitrés*",
+          "correct": false,
+          "feedback": "Quase: *veintitrés* está certa. As outras têm uma sílaba só e vão sem acento."
+        },
+        {
+          "id": "b",
+          "label": "*tres, mes, fe, veintitres*",
+          "correct": false,
+          "feedback": "Quase: as três primeiras, sim. *Veintitrés* tem três sílabas e acaba em *-s*."
+        },
+        {
+          "id": "c",
+          "label": "*tres, mês, fé, veintitrés*",
+          "correct": false,
+          "feedback": "Ainda não: o espanhol não tem o circunflexo, e *fe* vai sem acento."
+        },
+        {
+          "id": "d",
+          "label": "*tres, mes, fe, veintitrés*",
+          "correct": true,
+          "feedback": "Isso mesmo! Uma sílaba, sem acento; três, com ele."
+        }
+      ]
+    },
+    {
+      "id": "ep-escrever-com-precisao-a-ver",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Complete, para **Vamos ver se o Raúl pode vir**: *___ si Raúl puede venir.* (duas palavras)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "É o verbo *ver*, e não o verbo *haber*.",
+        "Antes do infinitivo vai uma preposição de uma letra."
+      ],
+      "solution": "***A ver*** *si Raúl puede venir.* Soa igual a *haber*, mas é *a* + *ver*. *Haber* é o auxiliar e o “haver”: *Va a haber fiesta*.",
+      "answers": [
+        "A ver",
+        "A ver si Raúl puede venir",
+        "Vamos a ver",
+        "Vamos a ver si Raúl puede venir"
+      ],
+      "feedback": [
+        {
+          "match": "Haber",
+          "message": "Quase: soa igual, mas *haber* é “haver, ter”. “Vamos ver” é *A ver*."
+        },
+        {
+          "match": "Haver",
+          "message": "Quase: aqui é o verbo *ver*, com a preposição *a*: *A ver*."
+        },
+        {
+          "match": "Vamos ver",
+          "message": "Quase: depois de *vamos* vai um *a*: *Vamos a ver*. Em duas palavras, *A ver*."
+        }
+      ]
+    },
+    {
+      "id": "ep-escrever-com-precisao-me-alegro",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Fico contente que tenhas vindo. / Fico feliz que você tenha vindo.** (com *tú*; comece com *Me alegro*; use *venir* com *haber*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Faça a prova: *me alegro de eso*.",
+        "“Tenha vindo”: *haya* / *hayas* + *venido*."
+      ],
+      "solution": "***Me alegro de que hayas venido.*** A prova é *me alegro de eso*: o *de* fica. Sem *de*, existe *Me alegra que hayas venido*, onde a vinda é o sujeito.",
+      "answers": [
+        "Me alegro de que hayas venido",
+        "Yo me alegro de que hayas venido",
+        "Me alegro de que tú hayas venido",
+        "Me alegro mucho de que hayas venido"
+      ],
+      "feedback": [
+        {
+          "match": "Me alegro que hayas venido",
+          "message": "Quase: é o queísmo, muito ouvido. A prova de *eso* pede o *de*: *Me alegro de que hayas venido*."
+        },
+        {
+          "match": "Me alegro de que tengas venido",
+          "message": "Quase: o *de* está no lugar. O auxiliar é *haber*: *hayas venido*."
+        },
+        {
+          "match": "Me alegro de que has venido",
+          "message": "Quase: depois de um sentimento, o subjuntivo: *hayas venido*."
+        },
+        {
+          "match": "Me alegra que hayas venido",
+          "message": "Quase: é uma boa frase, mas aqui pedimos *Me alegro*, que leva *de*."
+        }
+      ]
+    },
+    {
+      "id": "ep-escrever-com-precisao-ui",
+      "type": "choice",
+      "prompt": "*La ___ fue un molino, ___ en 1890.* (“ruína”, “construído”) Como se escrevem em espanhol?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Para a ortografia espanhola, *ui* é sempre ditongo.",
+        "Sem hiato, aplica-se a regra geral: força na penúltima, vogal final."
+      ],
+      "solution": "***ruina, construido***. O grupo *ui* conta como uma sílaba, e as duas palavras seguem a regra geral, sem acento. Em português, “ruína” e “construído” levam.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*ruina, construido*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Ui* é ditongo, e o acento português fica em casa."
+        },
+        {
+          "id": "b",
+          "label": "*ruína, construído*",
+          "correct": false,
+          "feedback": "Quase: assim é em português. Em espanhol, *ui* não leva acento por hiato."
+        },
+        {
+          "id": "c",
+          "label": "*ruina, construído*",
+          "correct": false,
+          "feedback": "Quase: a primeira está certa, e a segunda segue a mesma regra."
+        },
+        {
+          "id": "d",
+          "label": "*rúina, construido*",
+          "correct": false,
+          "feedback": "Quase: a segunda está certa. *Ruina* vai sem acento."
+        }
+      ]
+    },
+    {
+      "id": "ep-escrever-com-precisao-habia-dudas",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol escrito: **Havia muitas dúvidas. / Tinha muitas dúvidas.** (o verbo *haber*, no imperfeito, sem dizer de quem)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Haber* impessoal não concorda com nada.",
+        "Singular, mesmo com muitas dúvidas."
+      ],
+      "solution": "***Había muchas dudas.*** *Haber* sem sujeito fica no singular. *Habían* ouve-se em muitos lugares, mas a escrita cuidada o evita.",
+      "answers": [
+        "Había muchas dudas",
+        "Muchas dudas había",
+        "Había bastantes dudas",
+        "Había un montón de dudas",
+        "Había muchísimas dudas"
+      ],
+      "feedback": [
+        {
+          "match": "Habían muchas dudas",
+          "message": "Quase: ouve-se muito. Na escrita cuidada, *haber* fica no singular: *Había*."
+        },
+        {
+          "match": "Tenía muchas dudas",
+          "message": "Quase: *tenía* diz que alguém as tinha. Para “havia”, *había*."
+        },
+        {
+          "match": "Había muchas dúvidas",
+          "message": "Quase: “dúvidas” são *dudas*."
+        },
+        {
+          "match": "Hubo muchas dudas",
+          "message": "Quase: é uma boa frase, mas no outro passado. O imperfeito é *había*."
+        }
+      ]
+    },
+    {
+      "id": "ep-escrever-com-precisao-mente",
+      "type": "choice",
+      "prompt": "Qual frase tem todos os acentos no lugar?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Tire o *-mente* e olhe para o adjetivo.",
+        "*Fácil* e *último* têm acento; *lento*, não."
+      ],
+      "solution": "*Últimamente camino lentamente y me canso fácilmente.* Os advérbios em *-mente* guardam o acento do adjetivo, se ele o tem.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Ultimamente camino lentamente y me canso facilmente.*",
+          "correct": false,
+          "feedback": "Quase: assim seria em português. Em espanhol, *última* e *fácil* guardam o seu acento."
+        },
+        {
+          "id": "b",
+          "label": "*Últimamente camino lentamente y me canso fácilmente.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Último* e *fácil* têm acento; *lento*, não."
+        },
+        {
+          "id": "c",
+          "label": "*Últimamente camino léntamente y me canso fácilmente.*",
+          "correct": false,
+          "feedback": "Quase: *lento* não tem acento, e por isso *lentamente* também não."
+        },
+        {
+          "id": "d",
+          "label": "*Ultimaménte camino lentaménte y me canso facilménte.*",
+          "correct": false,
+          "feedback": "Ainda não: *-mente* tem força, mas nunca se escreve com acento."
+        }
+      ]
+    },
+    {
+      "id": "ep-escrever-com-precisao-hormiga",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Passe pelas correspondências, com o artigo: **a formiga**.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "O *f* inicial do português vira muitas vezes outra letra, que não se ouve.",
+        "Como *hacer, harina, hijo*."
+      ],
+      "solution": "***la hormiga***. O *f-* do latim ficou em português e virou um *h* mudo em espanhol: “fazer, farinha, filho” e *hacer, harina, hijo*.",
+      "answers": [
+        "la hormiga",
+        "una hormiga"
+      ],
+      "feedback": [
+        {
+          "match": "la formiga",
+          "message": "Quase: aqui o *f* virou *h*: *la hormiga*."
+        },
+        {
+          "match": "la ormiga",
+          "message": "Quase: o *h* não se ouve, mas escreve-se: *la hormiga*."
+        },
+        {
+          "match": "hormiga",
+          "message": "Quase: só falta o artigo: *la hormiga*."
+        },
+        {
+          "match": "la hormija",
+          "message": "Quase: o *g* de “formiga” não muda: *la hormiga*."
+        }
+      ]
+    },
+    {
+      "id": "ep-escrever-com-precisao-coma",
+      "type": "choice",
+      "prompt": "Qual frase está bem pontuada?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O vocativo vai entre vírgulas.",
+        "Entre o sujeito, por comprido que seja, e o verbo não há vírgula."
+      ],
+      "solution": "*Elvira, los vecinos que firmaron la carta vendrán el martes.* A vírgula separa o vocativo *Elvira*. Entre *la carta* e *vendrán*, nenhuma.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Elvira los vecinos que firmaron la carta, vendrán el martes.*",
+          "correct": false,
+          "feedback": "Ainda não: falta a vírgula do vocativo e sobra a outra."
+        },
+        {
+          "id": "b",
+          "label": "*Elvira, los vecinos que firmaron la carta, vendrán el martes.*",
+          "correct": false,
+          "feedback": "Quase: o vocativo está bem. A segunda vírgula separa o sujeito do verbo."
+        },
+        {
+          "id": "c",
+          "label": "*Elvira, los vecinos que firmaron la carta vendrán el martes.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Uma vírgula só, depois de *Elvira*."
+        },
+        {
+          "id": "d",
+          "label": "*Elvira los vecinos que firmaron la carta vendrán el martes.*",
+          "correct": false,
+          "feedback": "Quase: o sujeito e o verbo estão juntos. Falta a vírgula depois de *Elvira*."
+        }
+      ]
+    },
+    {
+      "id": "ep-escrever-com-precisao-gerundio",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Reescreva sem o gerúndio, com *y* e o pretérito: *Luis se cayó, rompiéndose el brazo.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Primeiro caiu; depois, o braço. O gerúndio não serve para o que vem depois.",
+        "*Romperse*, no pretérito: *se rompió*."
+      ],
+      "solution": "***Luis se cayó y se rompió el brazo.*** O gerúndio espanhol acompanha ou vem antes. Para o que vem depois, um verbo conjugado.",
+      "answers": [
+        "Luis se cayó y se rompió el brazo",
+        "Se cayó y se rompió el brazo",
+        "Luis cayó y se rompió el brazo",
+        "Se cayó Luis y se rompió el brazo",
+        "Luis se cayó, y se rompió el brazo",
+        "Luis se cayó y se rompió un brazo",
+        "Él se cayó y se rompió el brazo",
+        "Luis se cayó y se quebró el brazo",
+        "Luis se cayó y se partió el brazo"
+      ],
+      "feedback": [
+        {
+          "match": "Luis se cayó y rompió su brazo",
+          "message": "Quase: o corpo vai com *se* e artigo: *se rompió el brazo*."
+        },
+        {
+          "match": "Luis se cayó y rompió el brazo",
+          "message": "Quase: falta o *se*, que diz de quem é o braço: *se rompió el brazo*."
+        },
+        {
+          "match": "Luis se cayó y se rompía el brazo",
+          "message": "Quase: é uma ação que se fecha: *se rompió*."
+        },
+        {
+          "match": "Luis se cayó y quebró el brazo",
+          "message": "Quase: falta o *se*: *se quebró el brazo*."
+        }
+      ]
+    },
+    {
+      "id": "ep-escrever-com-precisao-gemelos",
+      "type": "choice",
+      "prompt": "Em qual frase todos os “gêmeos” (*mi/mí, ti, te/té, aun/aún*) estão bem escritos?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Ti* não tem gêmeo.",
+        "*Aún*, com acento, pode trocar-se por *todavía*."
+      ],
+      "solution": "*A mí me falta el té, y a ti aún te falta el pan.* *Mí* (mim) e *té* (chá) com acento; *ti* sem ele; *aún* vale por *todavía*; *te* é o pronome.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*A mi me falta el té, y a tí aún te falta el pan.*",
+          "correct": false,
+          "feedback": "Quase: “mim” é *mí*, e *ti* não leva acento."
+        },
+        {
+          "id": "b",
+          "label": "*A mí me falta el té, y a ti aún te falta el pan.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Cinco gêmeos, e todos no lugar."
+        },
+        {
+          "id": "c",
+          "label": "*A mí me falta el te, y a ti aún té falta el pan.*",
+          "correct": false,
+          "feedback": "Quase: o chá é *té*, e o pronome, *te*. Estão trocados."
+        },
+        {
+          "id": "d",
+          "label": "*A mí me falta el té, y a ti aun te falta el pan.*",
+          "correct": false,
+          "feedback": "Quase: aqui é “ainda”, *todavía*: *aún*, com acento."
+        }
+      ]
+    },
+    {
+      "id": "ep-escrever-com-precisao-pregunta",
+      "type": "choice",
+      "prompt": "Você quer escrever: **Se vieres / vier amanhã, trazes-me / me traz o livro?** Qual versão está bem?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A pergunta não começa no *si*.",
+        "Depois de *si*, o presente do indicativo."
+      ],
+      "solution": "*Si vienes mañana,* ***¿me traes el libro?*** O sinal abre onde a pergunta começa. A condição fica fora dela.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Si vienes mañana, me traes el libro?*",
+          "correct": false,
+          "feedback": "Quase: falta o sinal que abre a pergunta: *¿me traes*."
+        },
+        {
+          "id": "b",
+          "label": "*¿Si vienes mañana, me traes el libro?*",
+          "correct": false,
+          "feedback": "Quase: a pergunta só começa em *me traes*. A condição vem antes do sinal."
+        },
+        {
+          "id": "c",
+          "label": "*Si vengas mañana, ¿me traes el libro?*",
+          "correct": false,
+          "feedback": "Quase: os sinais estão bem. Depois deste *si*, o presente do indicativo: *vienes*."
+        },
+        {
+          "id": "d",
+          "label": "*Si vienes mañana, ¿me traes el libro?*",
+          "correct": true,
+          "feedback": "Isso mesmo! Vírgula, sinal, pergunta."
+        }
+      ]
+    },
+    {
+      "id": "ep-escrever-com-precisao-si-no",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Se não chover, iremos a pé.** (*llover*; “ir” no futuro)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Depois de *si*, o presente, e não o futuro do subjuntivo.",
+        "*Si* e *no* vão separados. “Pé” tem uma sílaba só."
+      ],
+      "solution": "***Si no llueve, iremos a pie.*** *Si no*, em duas palavras, é a condição; *sino* é “mas sim”. *Pie*, uma sílaba só, não leva acento.",
+      "answers": [
+        "Si no llueve, iremos a pie",
+        "Si no llueve iremos a pie",
+        "Si no llueve, nosotros iremos a pie",
+        "Si no llueve, vamos a ir a pie",
+        "Si no llueve vamos a ir a pie",
+        "Iremos a pie si no llueve",
+        "Iremos a pie, si no llueve",
+        "Vamos a ir a pie si no llueve",
+        "Si no llueve, iremos andando",
+        "Si no llueve, iremos caminando",
+        "Iremos andando si no llueve",
+        "Iremos caminando si no llueve"
+      ],
+      "feedback": [
+        {
+          "match": "Sino llueve, iremos a pie",
+          "message": "Quase: *sino* é “mas sim”. A condição são duas palavras: *Si no*."
+        },
+        {
+          "match": "Si no llover, iremos a pie",
+          "message": "Quase: depois de *si*, o presente: *llueve*."
+        },
+        {
+          "match": "Si no llueva, iremos a pie",
+          "message": "Quase: depois deste *si* não vai o subjuntivo presente: *llueve*."
+        },
+        {
+          "match": "Si no lluever, iremos a pie",
+          "message": "Quase: o futuro do subjuntivo fica no português: *Si no llueve*."
+        }
+      ]
+    },
+    {
+      "id": "ep-escrever-com-precisao-porque",
+      "type": "choice",
+      "prompt": "Complete: *No entiendo el ___ de su silencio, ni sé ___ se fue.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Com artigo, é um nome: “a razão”.",
+        "A segunda é uma pergunta escondida."
+      ],
+      "solution": "*El* ***porqué*** *de su silencio… ni sé* ***por qué*** *se fue.* Com artigo, uma palavra com acento. Na pergunta, mesmo indireta, duas palavras com acento.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*porqué, por qué*",
+          "correct": true,
+          "feedback": "Isso mesmo! Um nome e uma pergunta escondida."
+        },
+        {
+          "id": "b",
+          "label": "*por qué, porque*",
+          "correct": false,
+          "feedback": "Quase: com artigo, *el porqué*; e “porque” responde, não pergunta."
+        },
+        {
+          "id": "c",
+          "label": "*porque, por que*",
+          "correct": false,
+          "feedback": "Ainda não: as duas pedem acento aqui."
+        },
+        {
+          "id": "d",
+          "label": "*porqué, porque*",
+          "correct": false,
+          "feedback": "Quase: a primeira está certa. Na segunda cabe “por que razão”: *por qué*."
+        }
+      ]
+    }
+  ]
+}

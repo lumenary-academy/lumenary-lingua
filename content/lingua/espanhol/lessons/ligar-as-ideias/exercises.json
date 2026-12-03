@@ -1,0 +1,498 @@
+{
+  "lesson": "ligar-as-ideias",
+  "exercises": [
+    {
+      "id": "ep-ligar-as-ideias-sino",
+      "type": "choice",
+      "prompt": "Complete, para **Não é minha irmã, mas sim minha prima**: *No es mi hermana, ___ mi prima.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "A segunda parte corrige a primeira.",
+        "Depois não vem verbo: uma palavra só."
+      ],
+      "solution": "*No es mi hermana,* ***sino*** *mi prima.* O “mas sim”, que corrige, é *sino*. *Pero* acrescenta um limite.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*pero*",
+          "correct": false,
+          "feedback": "Quase: *pero* acrescenta. Para corrigir, “mas sim”, use *sino*."
+        },
+        {
+          "id": "b",
+          "label": "*sino*",
+          "correct": true,
+          "feedback": "Isso mesmo! “Não isto, mas sim aquilo”: *sino*."
+        },
+        {
+          "id": "c",
+          "label": "*sino que*",
+          "correct": false,
+          "feedback": "Quase: *sino que* pede um verbo conjugado depois. Aqui vem só *mi prima*."
+        },
+        {
+          "id": "d",
+          "label": "*más*",
+          "correct": false,
+          "feedback": "Ainda não: *más*, com acento, é “mais”."
+        }
+      ]
+    },
+    {
+      "id": "ep-ligar-as-ideias-padre-e-hijo",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Escreva em espanhol: **pai e filho**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "O *h* de *hijo* é mudo: a palavra começa pelo som /i/.",
+        "Antes do som /i/, *y* muda."
+      ],
+      "solution": "***padre e hijo***. Antes de uma palavra que começa pelo som /i/, *y* vira *e*.",
+      "answers": [
+        "padre e hijo",
+        "papá e hijo",
+        "un padre e hijo",
+        "el padre e hijo"
+      ],
+      "feedback": [
+        {
+          "match": "padre y hijo",
+          "message": "Quase: antes do som /i/ de *hijo*, *y* vira *e*."
+        },
+        {
+          "match": "el padre y el hijo",
+          "message": "Assim também se diz, porque *el* fica entre *y* e *hijo*. Agora sem artigos: *y* tem de mudar."
+        },
+        {
+          "match": "pai e hijo",
+          "message": "Quase: a ligação está certa. “Pai” é *padre*."
+        },
+        {
+          "match": "padre e filho",
+          "message": "Quase: a ligação está certa. “Filho” é *hijo*."
+        }
+      ]
+    },
+    {
+      "id": "ep-ligar-as-ideias-todavia",
+      "type": "choice",
+      "prompt": "Traduza: **O plano é bom; todavia, é caro.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Todavía*, com acento, é “ainda”.",
+        "“Todavia” é o mesmo que “no entanto”."
+      ],
+      "solution": "***El plan es bueno; sin embargo, es caro.*** Também *no obstante* ou *pero*. *Todavía* é “ainda”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*El plan es bueno; todavía, es caro.*",
+          "correct": false,
+          "feedback": "Quase: parece “todavia”, mas *todavía* é “ainda”."
+        },
+        {
+          "id": "b",
+          "label": "*El plan es bueno; entretanto, es caro.*",
+          "correct": false,
+          "feedback": "Ainda não: em espanhol, *entretanto* é “enquanto isso”."
+        },
+        {
+          "id": "c",
+          "label": "*El plan es bueno; así que es caro.*",
+          "correct": false,
+          "feedback": "Ainda não: *así que* tira uma conclusão, “por isso”."
+        },
+        {
+          "id": "d",
+          "label": "*El plan es bueno; sin embargo, es caro.*",
+          "correct": true,
+          "feedback": "Isso mesmo! “Todavia” é *sin embargo*."
+        }
+      ]
+    },
+    {
+      "id": "ep-ligar-as-ideias-sino-que",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Complete, para **Não telefonou / Não ligou, mas escreveu uma carta**: *No llamó, ___ escribió una carta.* (escreva só o que falta)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A segunda parte corrige a primeira.",
+        "Depois vem um verbo conjugado, *escribió*: faltam duas palavras."
+      ],
+      "solution": "*No llamó,* ***sino que*** *escribió una carta.* Antes de um verbo conjugado, *sino* leva *que*.",
+      "answers": [
+        "sino que",
+        "No llamó, sino que escribió una carta",
+        "No llamó sino que escribió una carta"
+      ],
+      "feedback": [
+        {
+          "match": "sino",
+          "message": "Quase: antes de um verbo conjugado, *sino que*."
+        },
+        {
+          "match": "pero",
+          "message": "Quase: uma coisa toma o lugar da outra. Para corrigir, *sino que*."
+        },
+        {
+          "match": "mas",
+          "message": "Quase: *mas* é só literário e não corrige. Aqui é *sino que*."
+        },
+        {
+          "match": "si no que",
+          "message": "Quase: aqui *sino* é uma palavra só."
+        }
+      ]
+    },
+    {
+      "id": "ep-ligar-as-ideias-aunque-llueva",
+      "type": "choice",
+      "prompt": "Traduza: **Mesmo que chova amanhã, iremos ao parque.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ainda não se sabe se vai chover.",
+        "*Aunque* + subjuntivo é a hipótese."
+      ],
+      "solution": "***Aunque llueva mañana, iremos al parque.*** “Mesmo que”, uma hipótese, é *aunque* + subjuntivo. *Aunque llueve* informa que chove mesmo.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Mismo que llueva mañana, iremos al parque.*",
+          "correct": false,
+          "feedback": "Quase: o verbo está certo. Mas “mesmo que” é *aunque*."
+        },
+        {
+          "id": "b",
+          "label": "*Aunque llueve mañana, iremos al parque.*",
+          "correct": false,
+          "feedback": "Quase: *llueve* informa um fato. Para uma hipótese, *llueva*."
+        },
+        {
+          "id": "c",
+          "label": "*Aunque llueva mañana, iremos al parque.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Aunque* + subjuntivo."
+        },
+        {
+          "id": "d",
+          "label": "*Aunque llover mañana, iremos al parque.*",
+          "correct": false,
+          "feedback": "Ainda não: depois de *aunque*, o verbo é conjugado: *llueva*."
+        }
+      ]
+    },
+    {
+      "id": "ep-ligar-as-ideias-como-llovia",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Como chovia, ficamos / ficámos em casa.** (use *llover* e *quedarse*, com *nosotros*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A causa no começo leva *como*, sem acento.",
+        "*Llover* no imperfeito, com acento; *nos quedamos*."
+      ],
+      "solution": "***Como llovía, nos quedamos en casa.*** A causa que vem no começo leva *como*, igual ao português.",
+      "answers": [
+        "Como llovía, nos quedamos en casa",
+        "Como llovía nos quedamos en casa",
+        "Como llovía, nosotros nos quedamos en casa",
+        "Como llovía, nosotras nos quedamos en casa",
+        "Como estaba lloviendo, nos quedamos en casa",
+        "Como estaba lloviendo nos quedamos en casa",
+        "Como llovía, nos hemos quedado en casa",
+        "Nos quedamos en casa porque llovía"
+      ],
+      "feedback": [
+        {
+          "match": "Cómo llovía, nos quedamos en casa",
+          "message": "Quase: *cómo* com acento pergunta. A causa é *como*, sem acento."
+        },
+        {
+          "match": "Como llovía, quedamos en casa",
+          "message": "Quase: falta o pronome: *nos quedamos*."
+        },
+        {
+          "match": "Como llovía, quedámonos en casa",
+          "message": "Quase: o pronome vem antes do verbo: *nos quedamos*."
+        },
+        {
+          "match": "Porque llovía, nos quedamos en casa",
+          "message": "Quase: no começo da frase, a causa pede *como*."
+        }
+      ]
+    },
+    {
+      "id": "ep-ligar-as-ideias-en-cuanto",
+      "type": "choice",
+      "prompt": "Traduza: **Assim que ele chegar, jantamos.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Así que* parece “assim que”, mas é “por isso”.",
+        "Ainda não aconteceu: subjuntivo."
+      ],
+      "solution": "***En cuanto llegue, cenamos.*** “Assim que” é *en cuanto*, e o que ainda vai acontecer fica no subjuntivo.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*En cuanto llegue, cenamos.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *En cuanto* + subjuntivo."
+        },
+        {
+          "id": "b",
+          "label": "*Así que llega, cenamos.*",
+          "correct": false,
+          "feedback": "Quase: hoje, *así que* é “por isso”. “Assim que” é *en cuanto*."
+        },
+        {
+          "id": "c",
+          "label": "*Mientras llegue, cenamos.*",
+          "correct": false,
+          "feedback": "Ainda não: *mientras* é “enquanto”."
+        },
+        {
+          "id": "d",
+          "label": "*En cuanto llegar, cenamos.*",
+          "correct": false,
+          "feedback": "Quase: *en cuanto* está certo. O verbo é conjugado: *llegue*."
+        }
+      ]
+    },
+    {
+      "id": "ep-ligar-as-ideias-por-que",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Não sei por que ele não veio. / Não sei porque é que ele não veio.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "É uma pergunta indireta: duas palavras, e uma delas com acento.",
+        "“Veio” é *vino*."
+      ],
+      "solution": "***No sé por qué no vino.*** Na pergunta, mesmo indireta, *por qué* são duas palavras, com acento. *Porque* é a resposta.",
+      "answers": [
+        "No sé por qué no vino",
+        "No sé por qué él no vino",
+        "No sé por qué no vino él",
+        "Yo no sé por qué no vino",
+        "Yo no sé por qué él no vino",
+        "No sé por qué no ha venido",
+        "No sé por qué él no ha venido",
+        "Yo no sé por qué no ha venido"
+      ],
+      "feedback": [
+        {
+          "match": "No sé porque no vino",
+          "message": "Quase: *porque* é a resposta. Na pergunta, mesmo indireta, *por qué*."
+        },
+        {
+          "match": "No sé porqué no vino",
+          "message": "Quase: *porqué*, numa palavra, é um nome, “a razão”. Aqui são duas: *por qué*."
+        },
+        {
+          "match": "No sé por que no vino",
+          "message": "Quase: só falta o acento de *qué*."
+        },
+        {
+          "match": "No sé por qué es que no vino",
+          "message": "Quase: o “é que” não faz falta. Diga *No sé por qué no vino*."
+        }
+      ]
+    },
+    {
+      "id": "ep-ligar-as-ideias-en-cambio",
+      "type": "choice",
+      "prompt": "Traduza: **Eu vivo no campo; já o meu irmão prefere a cidade.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Este “já” não fala de tempo: ele compara.",
+        "Em português, também se diria “em contrapartida”."
+      ],
+      "solution": "***Yo vivo en el campo; en cambio, mi hermano prefiere la ciudad.*** O “já” que compara é *en cambio*. *Ya* fala de tempo.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Yo vivo en el campo; ya mi hermano prefiere la ciudad.*",
+          "correct": false,
+          "feedback": "Quase: *ya* fala de tempo. Para comparar, *en cambio*."
+        },
+        {
+          "id": "b",
+          "label": "*Yo vivo en el campo; en cuanto, mi hermano prefiere la ciudad.*",
+          "correct": false,
+          "feedback": "Ainda não: *en cuanto* é “assim que”."
+        },
+        {
+          "id": "c",
+          "label": "*Yo vivo en el campo; en cambio, mi hermano prefiere la ciudad.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *En cambio* põe os dois lado a lado."
+        },
+        {
+          "id": "d",
+          "label": "*Yo vivo en el campo; encima, mi hermano prefiere la ciudad.*",
+          "correct": false,
+          "feedback": "Ainda não: *encima* é “ainda por cima”."
+        }
+      ]
+    },
+    {
+      "id": "ep-ligar-as-ideias-siete-u-ocho",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Escreva por extenso, em espanhol: **sete ou oito**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Ocho* começa pelo som /o/.",
+        "Antes do som /o/, *o* muda de vogal."
+      ],
+      "solution": "***siete u ocho***. Antes de uma palavra que começa pelo som /o/, *o* vira *u*.",
+      "answers": [
+        "siete u ocho",
+        "o siete u ocho"
+      ],
+      "feedback": [
+        {
+          "match": "siete o ocho",
+          "message": "Quase: antes do som /o/ de *ocho*, *o* vira *u*."
+        },
+        {
+          "match": "siete ou ocho",
+          "message": "Quase: “ou” é *o* em espanhol e, antes do som /o/, *u*."
+        },
+        {
+          "match": "sete u ocho",
+          "message": "Quase: a ligação está certa. Só falta o ditongo de *siete*."
+        }
+      ]
+    },
+    {
+      "id": "ep-ligar-as-ideias-alias",
+      "type": "choice",
+      "prompt": "Traduza: **Conheço bem a Teresa; aliás, é a minha melhor amiga.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Este “aliás” não corrige: reforça o que foi dito.",
+        "Pense em “e digo mais”."
+      ],
+      "solution": "***Conozco bien a Teresa; es más, es mi mejor amiga.*** O “aliás” que reforça é *es más* ou *de hecho*. O que corrige é *mejor dicho*; o que muda de assunto, *por cierto*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Conozco bien a Teresa; alias, es mi mejor amiga.*",
+          "correct": false,
+          "feedback": "Ainda não: *alias*, em espanhol, apresenta uma alcunha / um apelido."
+        },
+        {
+          "id": "b",
+          "label": "*Conozco bien a Teresa; es más, es mi mejor amiga.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Es más* reforça, como “e digo mais”."
+        },
+        {
+          "id": "c",
+          "label": "*Conozco bien a Teresa; mejor dicho, es mi mejor amiga.*",
+          "correct": false,
+          "feedback": "Quase: *mejor dicho* corrige o que foi dito. Aqui nada está errado: reforça-se."
+        },
+        {
+          "id": "d",
+          "label": "*Conozco bien a Teresa; sin embargo, es mi mejor amiga.*",
+          "correct": false,
+          "feedback": "Ainda não: *sin embargo* opõe, como “no entanto”."
+        }
+      ]
+    },
+    {
+      "id": "ep-ligar-as-ideias-aunque-estoy",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Uma mulher informa que está cansada, mas vai. Traduza, com *aunque* e o indicativo: **Embora esteja cansada, vou.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“Embora” pede subjuntivo, mas aqui *aunque* conta um fato.",
+        "Presente do indicativo de *estar* e de *ir*, com *yo*."
+      ],
+      "solution": "***Aunque estoy cansada, voy.*** Para um fato que se informa, *aunque* leva o indicativo, mesmo se “embora” leva o subjuntivo.",
+      "answers": [
+        "Aunque estoy cansada, voy",
+        "Aunque estoy cansada voy",
+        "Aunque estoy cansada, yo voy",
+        "Aunque yo estoy cansada, voy",
+        "Voy, aunque estoy cansada",
+        "Voy aunque estoy cansada",
+        "Aunque estoy cansada, voy a ir",
+        "Aunque estoy cansada, iré"
+      ],
+      "feedback": [
+        {
+          "match": "Aunque esté cansada, voy",
+          "message": "Quase: com *esté*, seria “mesmo que esteja cansada”. Para informar o fato, *estoy*."
+        },
+        {
+          "match": "Embora estoy cansada, voy",
+          "message": "Quase: o verbo está certo. “Embora” é *aunque*."
+        },
+        {
+          "match": "Aunque soy cansada, voy",
+          "message": "Quase: cansada é um estado: *estoy*."
+        },
+        {
+          "match": "Aún que estoy cansada, voy",
+          "message": "Quase: *aunque* é uma palavra só, sem acento."
+        }
+      ]
+    },
+    {
+      "id": "ep-ligar-as-ideias-si-no",
+      "type": "choice",
+      "prompt": "Complete, para **Leva um casaco; senão, vais ter frio / vai passar frio**: *Lleva un abrigo; ___, vas a tener frío.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "É “se não levares / se você não levar”.",
+        "Duas palavras, sem acento."
+      ],
+      "solution": "*Lleva un abrigo;* ***si no***, *vas a tener frío.* “Senão”, no sentido de “caso contrário”, são duas palavras: *si no*. Também *de lo contrario*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*sino*",
+          "correct": false,
+          "feedback": "Quase: numa palavra só, *sino* é “mas sim”."
+        },
+        {
+          "id": "b",
+          "label": "*sí no*",
+          "correct": false,
+          "feedback": "Quase: com acento, *sí* é “sim”."
+        },
+        {
+          "id": "c",
+          "label": "*se no*",
+          "correct": false,
+          "feedback": "Quase: o “se” da condição é *si*."
+        },
+        {
+          "id": "d",
+          "label": "*si no*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Si no*: “se não”, “caso contrário”."
+        }
+      ]
+    }
+  ]
+}
