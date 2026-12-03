@@ -463,6 +463,38 @@
           "feedback": "Ainda não: o balcão é *el mostrador*, e o escritório é *la oficina*."
         }
       ]
+    },
+    {
+      "id": "ep-descrever-e-comparar-preco-mexico",
+      "type": "choice",
+      "prompt": "Num mercado do México, a etiqueta diz *$12.50*. Quanto é?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "No México, o ponto separa os centavos.",
+        "*$* é o peso."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "Doze pesos e cinquenta centavos",
+          "correct": true,
+          "feedback": "Isso mesmo! O ponto mexicano faz o papel da nossa vírgula."
+        },
+        {
+          "id": "b",
+          "label": "Mil duzentos e cinquenta pesos",
+          "correct": false,
+          "feedback": "Ainda não: o ponto separa os centavos, e não os milhares."
+        },
+        {
+          "id": "c",
+          "label": "Doze dólares e cinquenta",
+          "correct": false,
+          "feedback": "Quase: no México, *$* é o peso."
+        }
+      ],
+      "solution": "São **doze pesos e cinquenta centavos**. O México usa o ponto onde a Espanha, a Argentina e a Colômbia usam a vírgula."
     }
   ]
 }

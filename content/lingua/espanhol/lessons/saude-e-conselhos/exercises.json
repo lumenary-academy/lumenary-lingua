@@ -490,6 +490,33 @@
           "feedback": "Quase: é *vosotros*, mas conta o que eles fazem. Para a ordem, *-d* no fim."
         }
       ]
+    },
+    {
+      "id": "ep-saude-e-conselhos-necesito",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Você está doente num hotel em Quito. Diga ao recepcionista / rececionista: **Preciso de um médico.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O verbo é *necesitar*, sem *de*.",
+        "*un médico*"
+      ],
+      "answers": [
+        "Necesito un médico",
+        "Necesito una médica",
+        "Necesito un doctor",
+        "Necesito una doctora",
+        "Necesito un médico, por favor",
+        "Necesito un médico por favor"
+      ],
+      "feedback": [
+        {
+          "match": "Necesito de un médico",
+          "message": "Quase: *necesitar* não leva *de*."
+        }
+      ],
+      "solution": "**Necesito un médico.** *Necesitar* não leva *de*, ao contrário de “precisar de”."
     }
   ]
 }

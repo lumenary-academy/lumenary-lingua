@@ -427,6 +427,31 @@
           "feedback": "ليس بعد: المصدر يُستعمل للأمر في اللافتات والوصفات. للكلام مع الطفل: *Sois sage !*"
         }
       ]
+    },
+    {
+      "id": "fa-muqarana-wa-amr-besoin-medecin",
+      "type": "text",
+      "lang": "fr",
+      "prompt": "أنت مريض في فندق في ليون. قل لموظف الاستقبال: **أحتاج إلى طبيب.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "العبارة هي *avoir besoin de*.",
+        "*de* مع *un* تصير *d'un*."
+      ],
+      "answers": [
+        "J'ai besoin d'un médecin",
+        "J'ai besoin d'un docteur",
+        "J'ai besoin d'un médecin, s'il vous plaît",
+        "J'ai besoin d'un médecin s'il vous plaît"
+      ],
+      "feedback": [
+        {
+          "match": "J'ai besoin un médecin",
+          "message": "قريب: لا بدّ من *de*: *J'ai besoin d'un médecin.*"
+        }
+      ],
+      "solution": "**J'ai besoin d'un médecin.** العبارة *avoir besoin de*: «يحتاج إلى». وفي حالة طوارئ حقيقية اتصل بالرقم المحلّي."
     }
   ]
 }

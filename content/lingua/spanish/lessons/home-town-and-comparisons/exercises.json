@@ -362,6 +362,38 @@
         }
       ],
       "solution": "**por**: *Gracias por tu ayuda.* *Por* expresses the cause or reason, and gratitude always takes it: *gracias por todo, gracias por venir*."
+    },
+    {
+      "id": "formats-mexico-date",
+      "type": "choice",
+      "prompt": "A ticket from Mexico City says *03/12/26*. Which day is it for?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Day first.",
+        "*el tres de diciembre*"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "3 December 2026",
+          "correct": true,
+          "feedback": "Yes: day, month, year."
+        },
+        {
+          "id": "b",
+          "label": "12 March 2026",
+          "correct": false,
+          "feedback": "Almost: in Spanish the day comes first."
+        },
+        {
+          "id": "c",
+          "label": "26 December 2003",
+          "correct": false,
+          "feedback": "Not yet: the last figure is the year."
+        }
+      ],
+      "solution": "**3 December 2026**. All over the Spanish-speaking world dates in figures go day, month, year."
     }
   ]
 }

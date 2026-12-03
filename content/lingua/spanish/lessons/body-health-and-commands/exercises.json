@@ -351,6 +351,33 @@
         }
       ],
       "solution": "**No te preocupes.** Negative *tú* command: from *preocupo* → *preocup-* + *-es*, with the pronoun *te* before the verb. To *usted*: *No se preocupe*."
+    },
+    {
+      "id": "help-i-need-a-doctor",
+      "type": "text",
+      "lang": "es",
+      "prompt": "You feel very ill in a hotel in Quito. Tell the receptionist: **I need a doctor.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The verb is *necesitar*.",
+        "*un médico* or *una doctora*"
+      ],
+      "answers": [
+        "Necesito un médico",
+        "Necesito una médica",
+        "Necesito un doctor",
+        "Necesito una doctora",
+        "Necesito un médico, por favor",
+        "Necesito un médico por favor"
+      ],
+      "feedback": [
+        {
+          "match": "Necesito médico",
+          "message": "Almost: say *un médico*."
+        }
+      ],
+      "solution": "**Necesito un médico.** *Un doctor* or *una doctora* is fine too. In a real emergency, call the local number."
     }
   ]
 }

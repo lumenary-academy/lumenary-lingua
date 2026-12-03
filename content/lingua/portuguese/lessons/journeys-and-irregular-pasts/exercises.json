@@ -509,6 +509,38 @@
         }
       ],
       "solution": "**Like *ss*.** The *x* of *trouxe* rhymes the verb with *disse*: *trouxe* (BR roughly \"TRO-see\", PT \"TROSS\"), never with a *ks* or *sh* sound."
+    },
+    {
+      "id": "pten-formats-date",
+      "type": "choice",
+      "prompt": "A bus ticket from Lisbon says *03/12/26*. Which day is it for?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Day first.",
+        "*três de dezembro*"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "3 December 2026",
+          "correct": true,
+          "feedback": "Yes: day, month, year."
+        },
+        {
+          "id": "b",
+          "label": "12 March 2026",
+          "correct": false,
+          "feedback": "Almost: in Portuguese the day comes first."
+        },
+        {
+          "id": "c",
+          "label": "26 December 2003",
+          "correct": false,
+          "feedback": "Not yet: the last figure is the year."
+        }
+      ],
+      "solution": "**3 December 2026**. Dates in figures go day, month, year in all the Portuguese-speaking countries of this lesson."
     }
   ]
 }
