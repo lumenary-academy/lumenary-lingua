@@ -1,0 +1,498 @@
+{
+  "lesson": "a-arte-da-oratoria",
+  "exercises": [
+    {
+      "id": "ep-a-arte-da-oratoria-he-dicho",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Feche um discurso solene com a fórmula que corresponde a **Tenho dito.** (duas palavras)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "O auxiliar dos tempos compostos não é *tener*.",
+        "*Haber*, com “eu”, mais o particípio de *decir*."
+      ],
+      "solution": "***He dicho.*** O auxiliar é *haber*, e o particípio de *decir* é *dicho*. Na maioria das ocasiões, *Muchas gracias* basta.",
+      "answers": [
+        "He dicho",
+        "Yo he dicho"
+      ],
+      "feedback": [
+        {
+          "match": "Tengo dicho",
+          "message": "Quase: o particípio está certo. O auxiliar é *haber*: *He dicho*."
+        },
+        {
+          "match": "He decido",
+          "message": "Quase: o particípio de *decir* é irregular: *dicho*."
+        },
+        {
+          "match": "Ya dije",
+          "message": "Quase: diz que já falou, mas a fórmula é *He dicho*."
+        }
+      ]
+    },
+    {
+      "id": "ep-a-arte-da-oratoria-apertura",
+      "type": "choice",
+      "prompt": "Você abre um ato formal em Bogotá. Qual saudação escolhe?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Nesta fórmula não há possessivos.",
+        "A saudação da noite vai no plural, e o público da América é *ustedes*."
+      ],
+      "solution": "***Señoras y señores, muy buenas noches.*** Sem *mis*, com as mulheres primeiro e a saudação no plural.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Mis señoras y mis señores, muy buenas noches.*",
+          "correct": false,
+          "feedback": "Quase: “minhas senhoras” perde o possessivo em espanhol."
+        },
+        {
+          "id": "b",
+          "label": "*Señoras y señores, muy buena noche.*",
+          "correct": false,
+          "feedback": "Quase: em grande parte da América ouve-se *buen día*, mas para abrir um ato o seguro é *buenas noches*."
+        },
+        {
+          "id": "c",
+          "label": "*Buenas noches a todos vosotros, señores.*",
+          "correct": false,
+          "feedback": "Ainda não: em Bogotá, o público é *ustedes*, e faltam as senhoras."
+        },
+        {
+          "id": "d",
+          "label": "*Señoras y señores, muy buenas noches.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Simples, cortês e de toda parte."
+        }
+      ]
+    },
+    {
+      "id": "ep-a-arte-da-oratoria-agradezco",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol, falando a um público de *ustedes*: **Agradeço-lhes a presença. / Agradeço a presença de vocês.** (use *agradecer*, “eu”, e *presencia*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "A pessoa vai em *les*; a coisa agradecida, sem preposição.",
+        "“Eu agradeço”: um verbo em *-cer*, como *conozco*."
+      ],
+      "solution": "***Les agradezco su presencia.*** *Agradecer* leva a coisa sem preposição. Só *gracias* pede *por*: *gracias por su presencia*.",
+      "answers": [
+        "Les agradezco su presencia",
+        "Yo les agradezco su presencia",
+        "Les agradezco la presencia",
+        "Agradezco su presencia",
+        "Yo agradezco su presencia",
+        "Les agradezco mucho su presencia",
+        "A todos les agradezco su presencia",
+        "Les agradezco a todos su presencia",
+        "Les agradezco su presencia a todos",
+        "Les agradezco a ustedes su presencia",
+        "Agradezco la presencia de ustedes",
+        "Les agradezco la presencia de ustedes",
+        "Agradezco la presencia de todos ustedes"
+      ],
+      "feedback": [
+        {
+          "match": "Agradezco por su presencia",
+          "message": "Quase: com *agradecer*, a coisa vai sem preposição: *Agradezco su presencia*."
+        },
+        {
+          "match": "Les agradezco por su presencia",
+          "message": "Quase: ouve-se em alguns países, mas a norma dispensa o *por*: *Les agradezco su presencia*."
+        },
+        {
+          "match": "Os agradezco su presencia",
+          "message": "Quase: *os* é de *vosotros*, e *su*, de *ustedes*. Com *ustedes*: *Les agradezco su presencia*."
+        },
+        {
+          "match": "Les agradeço su presencia",
+          "message": "Quase: em espanhol, *agradezco*, com *zc*."
+        }
+      ]
+    },
+    {
+      "id": "ep-a-arte-da-oratoria-quiasmo",
+      "type": "choice",
+      "prompt": "*No trajimos a la gente a los libros: llevamos los libros a la gente.* Que figura domina a frase?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Dê uma letra a cada ideia: *gente* é A; *libros*, B.",
+        "A ordem é A-B na primeira metade e B-A na segunda."
+      ],
+      "solution": "É um **quiasmo**: *gente, libros; libros, gente*. As duas metades olham-se ao espelho. Há também um contraste, mas é a ordem cruzada que fica no ouvido.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Anáfora",
+          "correct": false,
+          "feedback": "Ainda não: a anáfora repete o **começo** de várias frases."
+        },
+        {
+          "id": "b",
+          "label": "Quiasmo",
+          "correct": true,
+          "feedback": "Isso mesmo! A-B, B-A."
+        },
+        {
+          "id": "c",
+          "label": "Gradação",
+          "correct": false,
+          "feedback": "Ainda não: a gradação sobe degrau a degrau, e aqui há só um cruzamento."
+        },
+        {
+          "id": "d",
+          "label": "Reticência",
+          "correct": false,
+          "feedback": "Ainda não: a reticência cala alguma coisa; esta frase diz tudo."
+        }
+      ]
+    },
+    {
+      "id": "ep-a-arte-da-oratoria-brindis",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Proponho um brinde aos noivos.** (use *proponer* e *brindis*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Proponer* faz como *poner*: *pongo*.",
+        "Brinda-se *por* alguém."
+      ],
+      "solution": "***Propongo un brindis por los novios.*** *Brindis* tem *s* também no singular, e o “a” do português é *por*.",
+      "answers": [
+        "Propongo un brindis por los novios",
+        "Yo propongo un brindis por los novios",
+        "Quiero proponer un brindis por los novios",
+        "Les propongo un brindis por los novios",
+        "Os propongo un brindis por los novios",
+        "Propongo que brindemos por los novios",
+        "Propongo brindar por los novios"
+      ],
+      "feedback": [
+        {
+          "match": "Propongo un brindis a los novios",
+          "message": "Quase: entende-se, mas o mais usado é *por*: *un brindis por los novios*."
+        },
+        {
+          "match": "Propongo un brinde a los novios",
+          "message": "Quase: a palavra é *brindis*, com *s*, e a preposição, *por*."
+        },
+        {
+          "match": "Propongo un brinde por los novios",
+          "message": "Quase: só falta mudar a palavra: *un brindis*."
+        },
+        {
+          "match": "Propono un brindis por los novios",
+          "message": "Quase: *proponer* faz como *poner*: *propongo*."
+        }
+      ]
+    },
+    {
+      "id": "ep-a-arte-da-oratoria-sin-mezcla",
+      "type": "choice",
+      "prompt": "Em Sevilha, um pai fala na festa de casamento da filha, entre amigos. Qual frase **não mistura** os tratamentos?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Os* e *vuestro* vão juntos; *les* e *su*, também.",
+        "O verbo do subjuntivo tem de combinar: *hayáis* ou *hayan*."
+      ],
+      "solution": "***Os agradezco que hayáis venido y os doy las gracias por vuestro cariño.*** Tudo em *vosotros*: *os, hayáis, vuestro*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Os agradezco que hayáis venido y os doy las gracias por vuestro cariño.*",
+          "correct": true,
+          "feedback": "Isso mesmo! *Os, hayáis, vuestro*: uma voz só."
+        },
+        {
+          "id": "b",
+          "label": "*Os agradezco que hayan venido y os doy las gracias por su cariño.*",
+          "correct": false,
+          "feedback": "Quase: *os* é de *vosotros*; *hayan* e *su*, de *ustedes*."
+        },
+        {
+          "id": "c",
+          "label": "*Les agradezco que hayáis venido y les doy las gracias por vuestro cariño.*",
+          "correct": false,
+          "feedback": "Quase: *les* é de *ustedes*; *hayáis* e *vuestro*, de *vosotros*."
+        },
+        {
+          "id": "d",
+          "label": "*Les agradezco que hayan venido y os doy las gracias por su cariño.*",
+          "correct": false,
+          "feedback": "Quase: só *os* destoa. Com *ustedes*, seria *les doy*."
+        }
+      ]
+    },
+    {
+      "id": "ep-a-arte-da-oratoria-por-haber-venido",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza para o espanhol: **Obrigado por terem vindo.** (comece com *Gracias por*; duas palavras depois, com *haber*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O infinitivo espanhol não muda com a pessoa.",
+        "“Ter vindo”: *haber* + o particípio de *venir*."
+      ],
+      "solution": "***Gracias por haber venido.*** O infinitivo pessoal “terem vindo” perde a terminação. A pessoa percebe-se pela situação.",
+      "answers": [
+        "Gracias por haber venido",
+        "Muchas gracias por haber venido",
+        "Gracias a todos por haber venido",
+        "Gracias por haber venido todos",
+        "Gracias por haber venido ustedes"
+      ],
+      "feedback": [
+        {
+          "match": "Gracias por haberen venido",
+          "message": "Quase: o infinitivo não leva terminação de pessoa: *haber venido*."
+        },
+        {
+          "match": "Gracias por tener venido",
+          "message": "Quase: o auxiliar é *haber*: *por haber venido*."
+        },
+        {
+          "match": "Gracias por hayan venido",
+          "message": "Quase: depois de *por*, o infinitivo: *haber venido*. Com *que*: *Les agradezco que hayan venido*."
+        },
+        {
+          "match": "Gracias por venir",
+          "message": "Quase: é uma boa frase. Aqui pedimos “ter vindo”, com *haber*: *por haber venido*."
+        }
+      ]
+    },
+    {
+      "id": "ep-a-arte-da-oratoria-logos",
+      "type": "choice",
+      "prompt": "Uma vizinha pede um semáforo à câmara municipal / à prefeitura: *El año pasado cruzaron por ahí, cada mañana, cerca de trescientos niños.* Em que apoio ela se sustenta?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ela fala de si, conta uma cena ou dá um dado?",
+        "*Ethos* é quem fala; *pathos*, o que se sente; *logos*, a razão."
+      ],
+      "solution": "No ***logos***: um número, uma frequência, um lugar. As crianças poderiam dar *pathos*, mas aqui só são contadas.",
+      "options": [
+        {
+          "id": "a",
+          "label": "No *ethos*: ela mostra por que confiar nela.",
+          "correct": false,
+          "feedback": "Ainda não: ela não fala de si."
+        },
+        {
+          "id": "b",
+          "label": "No *pathos*: ela quer comover.",
+          "correct": false,
+          "feedback": "Quase: há crianças, mas são um número. Para comover, bastaria uma, com nome."
+        },
+        {
+          "id": "c",
+          "label": "No *logos*: ela dá um dado.",
+          "correct": true,
+          "feedback": "Isso mesmo! Um número claro vale um argumento."
+        }
+      ]
+    },
+    {
+      "id": "ep-a-arte-da-oratoria-sino",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Traduza a antítese: **Não celebramos um fim, mas um começo.** (use *celebrar, final* e *comienzo*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Depois de um “não” que corrige, “mas” não é *pero*.",
+        "*Sino*, com vírgula antes."
+      ],
+      "solution": "***No celebramos un final, sino un comienzo.*** O primeiro é negado e o segundo o substitui: é o lugar de *sino*.",
+      "answers": [
+        "No celebramos un final, sino un comienzo",
+        "No celebramos un final sino un comienzo",
+        "Nosotros no celebramos un final, sino un comienzo",
+        "No celebramos un fin, sino un comienzo",
+        "No celebramos un fin sino un comienzo",
+        "No celebramos el final, sino el comienzo",
+        "No celebramos el fin, sino el comienzo",
+        "No celebramos un final, sino un principio",
+        "No celebramos un final, sino un inicio",
+        "No estamos celebrando un final, sino un comienzo"
+      ],
+      "feedback": [
+        {
+          "match": "No celebramos un final, pero un comienzo",
+          "message": "Quase: *pero* acrescenta. Para corrigir um *no*, *sino*."
+        },
+        {
+          "match": "No celebramos un final, mas un comienzo",
+          "message": "Quase: aqui “mas” é *sino*."
+        },
+        {
+          "match": "No celebramos un final, sino que un comienzo",
+          "message": "Quase: *sino que* pede um verbo conjugado. Diante de um nome, só *sino*."
+        },
+        {
+          "match": "No celebramos un final, pero sí un comienzo",
+          "message": "Quase: serve para “mas sim” em outro tom. Na antítese, *sino un comienzo*."
+        }
+      ]
+    },
+    {
+      "id": "ep-a-arte-da-oratoria-pesame",
+      "type": "choice",
+      "prompt": "Um colega de trabalho, que você trata por *tú*, perdeu a avó. O que você diz?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Pêsames”, em espanhol, está no singular.",
+        "Entre amigos há uma fórmula com *sentimiento*."
+      ],
+      "solution": "***Te acompaño en el sentimiento.*** É uma fórmula fixa, entre pessoas que se conhecem. Também *Lo siento mucho* ou, mais formal, *Mi más sentido pésame*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Mis pésames.*",
+          "correct": false,
+          "feedback": "Quase: a palavra vai no singular: *Mi más sentido pésame*."
+        },
+        {
+          "id": "b",
+          "label": "*Enhorabuena.*",
+          "correct": false,
+          "feedback": "Ainda não: *enhorabuena* são os parabéns."
+        },
+        {
+          "id": "c",
+          "label": "*Te acompaño en el sentimiento.*",
+          "correct": true,
+          "feedback": "Isso mesmo! Breve, e com um abraço."
+        },
+        {
+          "id": "d",
+          "label": "*Mis sentimientos.*",
+          "correct": false,
+          "feedback": "Quase: é a fórmula portuguesa “os meus sentimentos”. Em espanhol, *Te acompaño en el sentimiento*."
+        }
+      ]
+    },
+    {
+      "id": "ep-a-arte-da-oratoria-que-no-falte",
+      "type": "text",
+      "lang": "es",
+      "prompt": "Complete o desejo com o verbo *faltar*: *Que nunca les ___ luz.* (uma palavra)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Que* + desejo pede o presente do subjuntivo.",
+        "O sujeito é *luz*, no singular."
+      ],
+      "solution": "*Que nunca les* ***falte*** *luz.* O desejo pede o subjuntivo, e o verbo concorda com *luz*. É a anáfora que fecha muitos brindes.",
+      "answers": [
+        "falte",
+        "Que nunca les falte luz"
+      ],
+      "feedback": [
+        {
+          "match": "falta",
+          "message": "Quase: *falta* constata. O desejo pede o subjuntivo: *falte*."
+        },
+        {
+          "match": "falten",
+          "message": "Quase: o modo está certo. O sujeito é *luz*, uma só: *falte*."
+        },
+        {
+          "match": "faltes",
+          "message": "Quase: quem falta é a luz, e não “tu”: *falte*."
+        },
+        {
+          "match": "faltará",
+          "message": "Quase: o futuro prevê. Para desejar, o subjuntivo: *falte*."
+        }
+      ]
+    },
+    {
+      "id": "ep-a-arte-da-oratoria-veniamos",
+      "type": "choice",
+      "prompt": "*Veníamos con hambre. Veníamos con sueño. Veníamos.* Por que a oradora corta a terceira frase?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "O público espera outro *con*.",
+        "O que fica, quando se tira o resto?"
+      ],
+      "solution": "A anáfora promete um terceiro *con…*, e a frase cortada deixa só o essencial: **vinham, apesar de tudo**. A surpresa é o argumento.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Porque se esqueceu do fim da frase.",
+          "correct": false,
+          "feedback": "Ainda não: o corte é escolhido, e o ponto final o mostra."
+        },
+        {
+          "id": "b",
+          "label": "Porque, sem complemento, fica só o que importa: vinham, apesar de tudo.",
+          "correct": true,
+          "feedback": "Isso mesmo! A frase nua diz o que nenhum adjetivo diria."
+        },
+        {
+          "id": "c",
+          "label": "Porque *venir* não aceita três complementos seguidos.",
+          "correct": false,
+          "feedback": "Ainda não: a gramática aceitaria quantos quisesse."
+        },
+        {
+          "id": "d",
+          "label": "Porque quer mudar de assunto.",
+          "correct": false,
+          "feedback": "Ainda não: ela insiste no mesmo assunto, e com mais força."
+        }
+      ]
+    },
+    {
+      "id": "ep-a-arte-da-oratoria-presidente",
+      "type": "choice",
+      "prompt": "Como soa *presidente* na voz de um orador de língua espanhola?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "O *s* espanhol entre vogais é sempre o de “sal”.",
+        "A última vogal ouve-se, e é um *e*."
+      ],
+      "solution": "/pɾesiˈdente/: *s* surdo, quatro sílabas inteiras, *-te* com *t* e *e*. O *n* não deixa o *e* nasal.",
+      "options": [
+        {
+          "id": "a",
+          "label": "/pɾeziˈdentʃi/",
+          "correct": false,
+          "feedback": "Quase: assim soa em boa parte do Brasil. Em espanhol, *s* de “sal” e *-te* com *e*."
+        },
+        {
+          "id": "b",
+          "label": "/pɾziˈdent/",
+          "correct": false,
+          "feedback": "Quase: assim pode soar em Lisboa, com pressa. Em espanhol, nenhuma vogal se perde."
+        },
+        {
+          "id": "c",
+          "label": "/pɾesiˈdente/",
+          "correct": true,
+          "feedback": "Isso mesmo! Quatro vogais, e as quatro chegam à última fila."
+        },
+        {
+          "id": "d",
+          "label": "/pɾesiˈðẽti/",
+          "correct": false,
+          "feedback": "Quase: o *s* está certo, mas o *e* não vai ao nariz, e o último não é *i*."
+        }
+      ]
+    }
+  ]
+}
