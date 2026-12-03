@@ -7,7 +7,7 @@ import { acceptedForms, answerKey, meaningKey, type VocabEntry } from "../../scr
 import { unifiedCourse, type UnifiedWord, type VocabularyIndex } from "../../scripts/vocab-build.mjs";
 import { courses } from "@/lib/site";
 import type { VocabTotals } from "@/lib/achievements";
-import { NP_LISTS, npIndex, npSetFile, npSetPath } from "@/lib/names-places";
+import { NAME_LISTS, npIndex, npSetFile, npSetPath } from "@/lib/names-places";
 import type { LessonWordsFile, LevelWord, VocabSetFile } from "@/lib/vocab-round";
 import { PACKS_ORIGIN, type Pack, type PackManifest } from "@/lib/word-packs";
 
@@ -209,14 +209,14 @@ export function packManifest(): PackManifest {
           l.sets.map((s) => JSON.stringify(setFile(c.path, l.id, s.n))),
         );
   for (const c of courses.getCourses())
-    for (const list of NP_LISTS) {
-      const sets = npIndex(c.path)?.lists[list]?.sets ?? [];
+    for (const [pack, lists] of [["places", ["places"]], ["names", NAME_LISTS]] as const) {
+      const sets = lists.flatMap((list) => (npIndex(c.path)?.lists[list]?.sets ?? []).map((s) => [list, s.n] as const));
       if (!sets.length) continue;
       add(
         c.path,
-        list,
-        sets.map((s) => npSetPath(c.path, list, s.n)),
-        sets.map((s) => JSON.stringify(npSetFile(c.path, list, s.n))),
+        pack,
+        sets.map(([list, n]) => npSetPath(c.path, list, n)),
+        sets.map(([list, n]) => JSON.stringify(npSetFile(c.path, list, n))),
       );
     }
   return { version: 1, origin: PACKS_ORIGIN, packs };

@@ -5,7 +5,7 @@ import { languageName } from "@lumenary/core/i18n";
 import { PageHeader } from "@lumenary/core/ui";
 import { VocabListsOpen } from "@/components/VocabListsOpen";
 import { VocabPractice, type NamesPlacesInfo, type SetInfo, type VocabLessonInfo, type VocabLevelInfo, type WordNotes } from "@/components/VocabPractice";
-import { NP_LISTS, npIndex, npSetName } from "@/lib/names-places";
+import { NAME_LISTS, nameSource, noNames, npIndex, npSetName, npSetPath, npSetWords } from "@/lib/names-places";
 import { courses, href, i18n } from "@/lib/site";
 import { formatters, hasPack, lessonCount, lessonWords, setName, vocabIndex, vocabSummary } from "@/lib/vocab";
 
@@ -107,10 +107,24 @@ export default async function VocabularyPage({ params }: Params) {
   };
   const tables = Object.fromEntries(index.levels.map((l) => [l.id, <SetTable key={l.id} level={l} link={(n) => `/vocabulary/${c.path}/words/${setName(l.id, n)}/`} labels={setLabels} />]));
   const npi = npIndex(c.path);
+  const learn = c.course.learn ?? "";
+  const nameLists = NAME_LISTS.filter((id) => npi?.lists[id]?.count);
+  const noList = noNames(learn);
   const np: NamesPlacesInfo = {
-    lists: NP_LISTS.filter((id) => npi?.lists[id]?.count).map((id) => ({ id, title: t(`vocab.np.${id}`), note: t(`vocab.np.${id}Note`, { language: learnName }), count: npi!.lists[id].count, sets: npi!.lists[id].sets })),
+    ...(npi?.lists.places.count ? { places: { count: npi.lists.places.count, sets: npi.lists.places.sets, table: <SetTable level={npi.lists.places} link={(n) => `/vocabulary/${c.path}/names-places/${npSetName("places", n)}/`} labels={setLabels} /> } } : {}),
+    names: {
+      lists: nameLists.map((id) => {
+        const s = nameSource(learn, id)!;
+        return { id, title: t(`vocab.np.${id}`), about: `${t("vocab.np.namesCount", { n: num(npi!.lists[id].count) })} ${t(`vocab.np.about.${s.about}`)}`, source: t("vocab.np.source", { source: `${s.publisher}, ${s.title}` }), url: s.url, licence: t("vocab.np.licence", { licence: s.licence }), licenceUrl: s.licenceUrl, credit: s.credit, href: `/vocabulary/${c.path}/names-places/${npSetName(id, 1)}/` };
+      }),
+      count: nameLists.reduce((sum, id) => sum + npi!.lists[id].count, 0),
+      files: nameLists.flatMap((id) => npi!.lists[id].sets.map((s) => npSetPath(c.path, id, s.n))),
+      // Read asks what each name is, so it needs two different answers at least
+      practice: new Set(nameLists.flatMap((id) => npi!.lists[id].sets.flatMap((s) => npSetWords(c.path, id, s.n).map((w) => w.m)))).size > 1,
+      ...(noList ? { none: t(`vocab.np.none.${noList}`) } : {}),
+      ...(locale === "en" && nameLists.length && !["en", "zh"].includes(learn) ? { equivalents: t("vocab.np.equivalents") } : {}),
+    },
     ...(npi?.coverage ? { coverage: t("vocab.np.coverage", { core: pct(npi.coverage.core), with: pct(npi.coverage.withNamesPlaces) }) } : {}),
-    tables: Object.fromEntries(NP_LISTS.filter((id) => npi?.lists[id]?.count).map((id) => [id, <SetTable key={id} level={npi!.lists[id]} link={(n) => `/vocabulary/${c.path}/names-places/${npSetName(id, n)}/`} labels={setLabels} />])),
   };
   return (
     <i18n.Messages locale={locale} ns={["vocab", "lingua.say", "exercise", "common"]}>

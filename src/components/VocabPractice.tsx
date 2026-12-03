@@ -35,12 +35,23 @@ export interface VocabLessonInfo {
   count: number;
 }
 
-/** Names and places (src/lib/names-places.ts): two lists, each in sets of 100. */
+/** Names and places (src/lib/names-places.ts): the places, in sets of 100, and people's names, from official lists. */
 export interface NamesPlacesInfo {
-  lists: { id: "places" | "names"; title: string; note: string; count: number; sets: SetInfo[] }[];
+  places?: { count: number; sets: SetInfo[]; table: React.ReactNode };
+  names: {
+    /** Men's names, women's names and surnames, each with its source, all formatted on the server. */
+    lists: { id: "men" | "women" | "surnames"; title: string; about: string; source: string; url: string; licence: string; licenceUrl: string; credit: string; href: string }[];
+    count: number;
+    /** The lists' files: Read asks names from all of them, so its answers differ. */
+    files: string[];
+    practice: boolean;
+    /** The lists this language has none of. */
+    none?: string;
+    /** Where the English equivalents (≈) come from. */
+    equivalents?: string;
+  };
   /** How much of everyday text the words cover with and without these names and places, formatted on the server. */
   coverage?: string;
-  tables: Record<string, React.ReactNode>;
 }
 /** What the words amount to, formatted on the server. */
 export interface WordNotes {
@@ -55,6 +66,8 @@ interface Scope {
   level: string;
   /** One set: the file to load (its words are the round's, and Read's other meanings). */
   file?: string;
+  /** Several files, as one set (people's names). */
+  files?: string[];
   /** In the apps, a set of a level without a word pack: its place among the level's words, which the apps carry. */
   slice?: { from: number; count: number };
   /** The words these lessons teach: one lesson, or all of the level's. Read's other meanings come from all of the level's. */
@@ -95,8 +108,9 @@ function loadFile<T>(url: string, pack: boolean): Promise<T> {
 
 /** The words of a round, and the words Read's other meanings come from. */
 async function loadScope(course: string, scope: Scope): Promise<{ words: LevelWord[]; pool: LevelWord[] }> {
-  if (scope.file) {
-    const { words } = await loadFile<VocabSetFile>(scope.file, inApp());
+  if (scope.file || scope.files) {
+    const sets = await Promise.all((scope.files ?? [scope.file!]).map((f) => loadFile<VocabSetFile>(f, inApp())));
+    const words = sets.flatMap((s) => s.words);
     return { words, pool: words };
   }
   const all = (await loadFile<LessonWordsFile>(`/vocabulary/${course}/lessons.json`, false)).words;
@@ -142,7 +156,7 @@ export function VocabPractice({
   const [ready, setReady] = useState(false);
   const [lesson, setLesson] = useState<VocabLessonInfo | null>(null);
   const [round, setRound] = useState<{ scope: Scope; mode: Mode; key: number } | null>(null);
-  // the words chosen at each level ("set:1", "lessons", "lesson:<slug>"), and the set at each list of names and places
+  // the words chosen at each level ("set:1", "lessons", "lesson:<slug>"), and the set of places
   const [chosen, setChosen] = useState<Record<string, string>>({});
   const [sets, setSets] = useState<Record<string, number>>({});
   // in the apps: the word packs the app knows (its bundled /vocabulary/packs.json), by "<course>/<level>"
@@ -173,6 +187,8 @@ export function VocabPractice({
     setRound({ scope, mode, key: Date.now() });
     requestAnimationFrame(() => panel.current?.scrollIntoView({ block: "start" }));
   };
+
+  const placeSet = np?.places && (np.places.sets.find((x) => x.n === (sets.places ?? 1)) ?? np.places.sets[0]);
 
   const lessonScope = (l: VocabLessonInfo, focus: string): Scope => ({
     level: l.level,
@@ -330,7 +346,7 @@ export function VocabPractice({
           })}
         </ol>
       </section>
-      {np && np.lists.length > 0 && (
+      {np && (np.places || np.names.lists.length > 0) && (
         <section aria-labelledby="names-places" className="space-y-6 border-t border-line pt-10">
           <div>
             <h2 id="names-places" className="text-3xl font-semibold text-ink">
@@ -338,43 +354,75 @@ export function VocabPractice({
             </h2>
             <p className="mt-2 max-w-2xl text-ink-2">{t("vocab.np.lead", { language: learnName })}</p>
             {np.coverage && <p className="mt-2 max-w-2xl text-ink-2">{np.coverage}</p>}
-            <p className="mt-2 max-w-2xl text-sm text-ink-2">{t("vocab.np.credit")}</p>
+            <p className="mt-2 max-w-2xl text-ink-2">{t("vocab.np.credit")}</p>
           </div>
           <ol className="space-y-6">
-            {np.lists.map((l) => {
-              const n = sets[l.id] ?? 1;
-              const set = l.sets.find((x) => x.n === n) ?? l.sets[0]!;
-              const file = `/vocabulary/${course}/names-places/${l.id}-${String(set.n).padStart(3, "0")}.json`;
-              return (
-                <li key={l.id}>
-                  <section id={`np-${l.id}`} className="card scroll-mt-24 p-5" aria-labelledby={`np-${l.id}-title`}>
-                    <h3 id={`np-${l.id}-title`} tabIndex={-1} className="text-2xl font-semibold text-ink outline-none">
-                      {l.title}
-                    </h3>
-                    <p className="mt-1 text-sm text-muted">
-                      {t("vocab.words", { n: n2(l.count) })}. {l.note}
+            {np.places && (
+              <li>
+                <section id="np-places" className="card scroll-mt-24 p-5" aria-labelledby="np-places-title">
+                  <h3 id="np-places-title" tabIndex={-1} className="text-2xl font-semibold text-ink outline-none">
+                    {t("vocab.np.places")}
+                  </h3>
+                  <p className="mt-1 text-sm text-muted">
+                    {t("vocab.words", { n: n2(np.places.count) })}. {t("vocab.np.placesNote", { language: learnName })}
+                  </p>
+                  {ready && app && packList.places && <PackControls pack={packList.places} onChange={(state) => setPackStates((prev) => ({ ...prev, places: state }))} />}
+                  {ready && (!app || packStates.places === "ready") && (
+                    <div className="mt-4">
+                      <label className="block text-sm font-semibold text-ink-2" htmlFor="np-places-set">
+                        {t("vocab.core.set")}
+                      </label>
+                      <select id="np-places-set" className="input mt-1 w-full max-w-md" value={placeSet!.n} onChange={(e) => setSets({ ...sets, places: Number(e.target.value) })}>
+                        {np.places.sets.map((x) => (
+                          <option key={x.n} value={x.n}>
+                            {t("vocab.core.setOption", { n: String(x.n), first: x.first, last: x.last })}
+                          </option>
+                        ))}
+                      </select>
+                      {buttons({ level: "places", file: `/vocabulary/${course}/names-places/places-${String(placeSet!.n).padStart(3, "0")}.json`, focus: "np-places-title", title: `${t("vocab.np.places")} · ${t("vocab.np.set", { n: String(placeSet!.n) })}` }, placeSet!.count)}
+                    </div>
+                  )}
+                  {!app && np.places.table}
+                </section>
+              </li>
+            )}
+            <li>
+              <section id="np-names" className="card scroll-mt-24 p-5" aria-labelledby="np-names-title">
+                <h3 id="np-names-title" tabIndex={-1} className="text-2xl font-semibold text-ink outline-none">
+                  {t("vocab.np.names")}
+                </h3>
+                {np.names.lists.length > 0 && <p className="mt-1 text-ink-2">{t("vocab.np.namesNote")}</p>}
+                {np.names.none && <p className="mt-2 text-ink-2">{np.names.none}</p>}
+                {ready && app && np.names.practice && packList.names && <PackControls pack={packList.names} onChange={(state) => setPackStates((prev) => ({ ...prev, names: state }))} />}
+                {ready && np.names.practice && (!app || packStates.names === "ready") && buttons({ level: "names", files: np.names.files, focus: "np-names-title", readOnly: true, title: t("vocab.np.names") }, np.names.count)}
+                {np.names.lists.map((l) => (
+                  <div key={l.id} className="mt-5 border-t border-line pt-4" data-names={l.id}>
+                    <h4 className="text-lg font-semibold text-ink">
+                      {!app ? (
+                        <a className="link" href={l.href}>
+                          {l.title}
+                        </a>
+                      ) : (
+                        l.title
+                      )}
+                    </h4>
+                    <p className="mt-1 text-ink-2">{l.about}</p>
+                    <p className="mt-1 break-words text-ink-2">
+                      <a className="link" href={l.url} rel="noopener">
+                        {l.source}
+                      </a>
+                      <br />
+                      <a className="link" href={l.licenceUrl} rel="noopener">
+                        {l.licence}
+                      </a>
+                      <br />
+                      <span dir="auto">{l.credit}</span>
                     </p>
-                    {ready && app && packList[l.id] && <PackControls pack={packList[l.id]!} onChange={(state) => setPackStates((prev) => ({ ...prev, [l.id]: state }))} />}
-                    {ready && (!app || packStates[l.id] === "ready") && (
-                      <div className="mt-4">
-                        <label className="block text-sm font-semibold text-ink-2" htmlFor={`np-${l.id}-set`}>
-                          {t("vocab.core.set")}
-                        </label>
-                        <select id={`np-${l.id}-set`} className="input mt-1 w-full max-w-md" value={set.n} onChange={(e) => setSets({ ...sets, [l.id]: Number(e.target.value) })}>
-                          {l.sets.map((x) => (
-                            <option key={x.n} value={x.n}>
-                              {t("vocab.core.setOption", { n: String(x.n), first: x.first, last: x.last })}
-                            </option>
-                          ))}
-                        </select>
-                        {buttons({ level: l.id, file, focus: `np-${l.id}-title`, readOnly: l.id === "names", title: `${l.title} · ${t("vocab.np.set", { n: String(set.n) })}` }, set.count)}
-                      </div>
-                    )}
-                    {!app && np.tables[l.id]}
-                  </section>
-                </li>
-              );
-            })}
+                  </div>
+                ))}
+                {np.names.equivalents && <p className="mt-5 border-t border-line pt-4 text-ink-2">{np.names.equivalents}</p>}
+              </section>
+            </li>
           </ol>
         </section>
       )}

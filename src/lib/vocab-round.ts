@@ -30,6 +30,8 @@ export interface LevelWord {
   a?: string[];
   /** The word as its progress record names it, when that is not `w`: a place or a person's name, "place:Alemania". */
   k?: string;
+  /** How many people have it, in the official list it comes from (a person's name). */
+  n?: number;
 }
 
 /** One set of a level (or of names and places). */
