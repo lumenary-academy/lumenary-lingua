@@ -418,6 +418,36 @@
       "solution": "**أَلْفُ فَرَنْكٍ** (*alfu farank*). De même مِئَةُ فَرَنْكٍ (*miʾatu farank*), cent francs."
     },
     {
+      "id": "af-compter-adresse",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Demandez à un homme : **Quelle est ton adresse ?** En arabe (voyelles facultatives) ou en translittération.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’adresse : عُنْوَان *ʿunwān*.",
+        "Ajoutez *-ka*, « ton », après *-u*."
+      ],
+      "answers": [
+        "مَا عُنْوَانُكَ",
+        "ما عنوانك",
+        "mā ʿunwānuka",
+        "ma 'unwanuka",
+        "ma unwanuka",
+        "maa 'unwaanuka",
+        "maa unwaanuka",
+        "ma 'ounwanouka",
+        "ma ounwanouka",
+        "maa 'ounwaanouka",
+        "maa ounwaanouka",
+        "ma ʿunwanuka"
+      ],
+      "feedback": [
+        { "match": "ما رقمك", "message": "Presque : رقم *raqm* est un numéro. L’adresse est عنوان." }
+      ],
+      "solution": "**مَا عُنْوَانُكَ؟** (*Mā ʿunwānuka ?*) À une femme : *ʿunwānuki*. C’est le même مَا que dans مَا اسْمُكَ؟"
+    },
+    {
       "id": "af-compter-meilleures-dattes",
       "type": "choice",
       "prompt": "Que veut dire هُوَ أَحْسَنُ تَمْرٍ فِي السُّوقِ (*huwa aḥsanu tamrin fī s-sūq*) ?",

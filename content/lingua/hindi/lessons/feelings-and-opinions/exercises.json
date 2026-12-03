@@ -276,6 +276,27 @@
       "solution": "**आई**: मुझे हँसी आई. In feeling sentences the feeling is the subject, so the verb follows its gender: मुझे हँसी आई (f), मुझे ग़ुस्सा आया (m), whoever is speaking."
     },
     {
+      "id": "hn-feel-message",
+      "type": "text",
+      "lang": "hi",
+      "prompt": "A friend writes *mujhe bahut khushi hui*. Type it in Devanagari.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Four words: to me, much, happiness, happened.",
+        "ख़ुशी has a dot under ख़, though many people leave it out."
+      ],
+      "answers": [
+        "मुझे बहुत ख़ुशी हुई",
+        "मुझे बहुत खुशी हुई"
+      ],
+      "feedback": [
+        { "match": "मुझे बहुत ख़ुशी हुआ", "message": "Almost: ख़ुशी is feminine, so हुई." },
+        { "match": "मुझे बहुत खुशी हुआ", "message": "Almost: ख़ुशी is feminine, so हुई." }
+      ],
+      "solution": "**मुझे बहुत ख़ुशी हुई।** (I was very happy.) The feeling is the subject, and the person is in the dative: मुझे."
+    },
+    {
       "id": "hn-opin-rai-question",
       "type": "choice",
       "prompt": "A colleague asks you आपकी क्या राय है? What does she want?",

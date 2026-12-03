@@ -370,6 +370,24 @@
       "solution": "**这儿不可以拍照。** *Zhèr bù kěyǐ pāizhào.* 不能 also works for rules. On real signs you will often see the formal 禁止拍照 *jìnzhǐ pāizhào* (photography prohibited). Taiwan and southern speakers tend to say 这里 rather than 这儿."
     },
     {
+      "id": "ce-plans-address-order",
+      "type": "choice",
+      "prompt": "Which is the usual order of a Chinese address written in characters?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Think of how Chinese writes a date: year, month, day.",
+        "It goes from big to small."
+      ],
+      "options": [
+        { "id": "a", "label": "city, district, road, number, room", "correct": true, "feedback": "Yes: 北京市海淀区知春路12号 …, from big to small." },
+        { "id": "b", "label": "room, number, road, district, city", "correct": false, "feedback": "Not yet: that is the order in Latin letters, as in English." },
+        { "id": "c", "label": "road, number, city, district, room", "correct": false, "feedback": "Not yet: the city comes first, then smaller and smaller places." },
+        { "id": "d", "label": "any order, with commas", "correct": false, "feedback": "Not yet: the order is fixed, and characters need no commas." }
+      ],
+      "solution": "**City, district, road, number, room.** Chinese puts the biggest unit first in addresses, dates and names: province, city, street, house; year, month, day; surname, given name."
+    },
+    {
       "id": "ce-plans-cant-drive",
       "type": "text",
       "lang": "en",
