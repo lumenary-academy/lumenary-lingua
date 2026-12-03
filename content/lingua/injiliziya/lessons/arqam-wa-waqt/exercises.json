@@ -236,6 +236,37 @@
         { "match": "five pound", "message": "قريب: قد تسمع *five pound* في الحديث العامي في بعض أنحاء بريطانيا، لكن الصيغة المعتادة *five pounds*." },
         { "match": "pound five", "message": "قريب: يُقرأ العدد أولًا والاسم مجموعًا: *five pounds*." }
       ]
+    },
+    {
+      "id": "ij-unwan-raqm",
+      "type": "choice",
+      "prompt": "كيف يُكتب بالإنجليزية «ميل لين، رقم 12»؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "رقم البيت يأتي أولًا."
+      ],
+      "solution": "***12 Mill Lane***: الرقم قبل اسم الشارع، بلا فاصلة.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*12 Mill Lane*",
+          "correct": true,
+          "feedback": "أحسنت! الرقم ثم الشارع."
+        },
+        {
+          "id": "b",
+          "label": "*Mill Lane, 12*",
+          "correct": false,
+          "feedback": "ليس بعد: الرقم في الإنجليزية قبل الشارع."
+        },
+        {
+          "id": "c",
+          "label": "*Lane Mill 12*",
+          "correct": false,
+          "feedback": "ليس بعد: *Lane* بعد الاسم، والرقم في الأول."
+        }
+      ]
     }
   ]
 }
