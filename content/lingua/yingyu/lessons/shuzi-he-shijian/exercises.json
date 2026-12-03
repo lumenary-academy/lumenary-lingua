@@ -233,6 +233,37 @@
         { "id": "b", "label": "中国说的二楼", "correct": true, "feedback": "对！英国的 *first floor* 在 *ground floor* 上面一层。" },
         { "id": "c", "label": "地下一层", "correct": false, "feedback": "还差一点：地下一层叫 *the basement*。" }
       ]
+    },
+    {
+      "id": "yy-dizhi-shunxu",
+      "type": "choice",
+      "prompt": "写一个寄到英国的信封，哪一行放在最前面？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "英语地址从小到大。"
+      ],
+      "solution": "**收信人的名字。** 英语地址从小到大：人名、门牌号和街道、城市、邮编、国家。",
+      "options": [
+        {
+          "id": "a",
+          "label": "*UNITED KINGDOM*",
+          "correct": false,
+          "feedback": "还差一点：国家放在最后一行。中文才从大到小。"
+        },
+        {
+          "id": "b",
+          "label": "*Ms Ada Okoro*",
+          "correct": true,
+          "feedback": "对！先写人名。"
+        },
+        {
+          "id": "c",
+          "label": "*LEEDS*",
+          "correct": false,
+          "feedback": "还差一点：城市在街道后面。"
+        }
+      ]
     }
   ]
 }

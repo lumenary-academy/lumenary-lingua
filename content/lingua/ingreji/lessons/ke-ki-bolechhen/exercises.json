@@ -251,6 +251,31 @@
         { "id": "c", "label": "She reminded me to lock the door.", "correct": true, "feedback": "ঠিক! *remind* + মানুষ + *to*।" },
         { "id": "d", "label": "We discussed about the plan.", "correct": false, "feedback": "প্রায়: *discuss*-এর পরে *about* লাগে না: *discussed the plan*।" }
       ]
+    },
+    {
+      "id": "ib-ukti-btw",
+      "type": "text",
+      "lang": "en",
+      "prompt": "পুরো শব্দ লিখুন: *BTW, I'm in Leeds.* → *______, I'm in Leeds.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "B, T, W তিনটি শব্দের প্রথম অক্ষর।",
+        "মানে “ভালো কথা”।"
+      ],
+      "solution": "**By the way**: *By the way, I'm in Leeds.* (ভালো কথা, আমি লিডসে আছি।)",
+      "answers": [
+        "By the way",
+        "By the way, I'm in Leeds",
+        "By the way, I am in Leeds",
+        "by the way I'm in Leeds"
+      ],
+      "feedback": [
+        {
+          "match": "between",
+          "message": "এখনো না: *between* একটি শব্দ। B, T, W তিনটি শব্দের প্রথম অক্ষর।"
+        }
+      ]
     }
   ]
 }

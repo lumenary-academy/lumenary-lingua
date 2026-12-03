@@ -259,6 +259,33 @@
         { "id": "c", "label": "Her language is Bengali.", "correct": false, "feedback": "এখনো না: এটি ঠিক। *Bengali* ভাষার নাম, বড় হাতের *B* দিয়ে।" },
         { "id": "d", "label": "She's from Siliguri, in India.", "correct": false, "feedback": "এখনো না: এটি ঠিক। আগে শহর, পরে দেশ।" }
       ]
+    },
+    {
+      "id": "ib-apni-ke-call",
+      "type": "text",
+      "lang": "en",
+      "prompt": "একটি শব্দ লিখুন (= আপনাকে কী বলে ডাকব?): *What should I ______ you?*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Everyone ______s me Khoka*-তেও এই শব্দ।"
+      ],
+      "solution": "**call**: *What should I call you?*",
+      "answers": [
+        "call",
+        "What should I call you",
+        "What should I call you?"
+      ],
+      "feedback": [
+        {
+          "match": "name",
+          "message": "প্রায়: *name* মানে নাম। এখানে ক্রিয়াটি *call*।"
+        },
+        {
+          "match": "say",
+          "message": "প্রায়: *say* মানে বলা। কাউকে ডাকা হলো *call*।"
+        }
+      ]
     }
   ]
 }

@@ -253,6 +253,37 @@
         { "match": "fourth thousand taka", "message": "প্রায়: *fourth* মানে “চতুর্থ”। গোনার সংখ্যা *four*।" },
         { "match": "for thousand taka", "message": "প্রায়: বানান *four*। *for* মানে “জন্য”।" }
       ]
+    },
+    {
+      "id": "ib-sonkhya-postcode",
+      "type": "choice",
+      "prompt": "স্কটল্যান্ডের (ব্রিটেন) এক বন্ধুকে চিঠি পাঠাচ্ছেন। ঠিকানার শেষের কোডটিকে সেখানে কী বলে?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*ZIP code* আমেরিকার শব্দ।"
+      ],
+      "solution": "**postcode**: এতে অক্ষর ও অঙ্ক দুই-ই থাকে, বসে শহরের পরে।",
+      "options": [
+        {
+          "id": "a",
+          "label": "*postcode*",
+          "correct": true,
+          "feedback": "চমৎকার! ব্রিটেনে *postcode*।"
+        },
+        {
+          "id": "b",
+          "label": "*ZIP code*",
+          "correct": false,
+          "feedback": "এখনো না: *ZIP code* বলে আমেরিকায়।"
+        },
+        {
+          "id": "c",
+          "label": "*PIN code*",
+          "correct": false,
+          "feedback": "এখনো না: ঠিকানার *PIN code* বলে ভারতে।"
+        }
+      ]
     }
   ]
 }

@@ -479,6 +479,37 @@
           "feedback": "Quase: os dois primeiros estão bons, mas a hora pede *at*."
         }
       ]
+    },
+    {
+      "id": "ip-numeros-horas-e-datas-endereco",
+      "type": "choice",
+      "prompt": "Como se escreve em inglês “Mill Lane, 12”?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "O número vem antes da rua."
+      ],
+      "solution": "***12 Mill Lane***: o número vem antes, e sem vírgula.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Mill Lane, 12*",
+          "correct": false,
+          "feedback": "Ainda não: é assim em português. Em inglês o número vem antes."
+        },
+        {
+          "id": "b",
+          "label": "*12 Mill Lane*",
+          "correct": true,
+          "feedback": "Isso! Número, nome e tipo de rua."
+        },
+        {
+          "id": "c",
+          "label": "*Lane Mill 12*",
+          "correct": false,
+          "feedback": "Ainda não: *Lane* vem depois do nome, e o número, antes de tudo."
+        }
+      ]
     }
   ]
 }

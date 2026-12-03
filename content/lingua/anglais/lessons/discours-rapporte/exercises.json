@@ -466,6 +466,31 @@
           "feedback": "Pas encore : *say* ne prend pas la personne. *She told me she lives in Lomé*."
         }
       ]
+    },
+    {
+      "id": "an-discours-rapporte-btw",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Écrivez les mots en entier : *BTW, I'm in Leeds.* → *______, I'm in Leeds.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "B, T et W sont les initiales de trois mots.",
+        "Cela veut dire « au fait »."
+      ],
+      "solution": "***By the way*** : « au fait ». *By the way, I'm in Leeds.*",
+      "answers": [
+        "By the way",
+        "By the way, I'm in Leeds",
+        "By the way, I am in Leeds",
+        "by the way I'm in Leeds"
+      ],
+      "feedback": [
+        {
+          "match": "au fait",
+          "message": "Presque : c’est le sens. Écrivez-le en anglais, en trois mots."
+        }
+      ]
     }
   ]
 }
