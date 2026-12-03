@@ -423,6 +423,38 @@
           "message": "Umekaribia: baada ya *shouldn't* hakuna *to*."
         }
       ]
+    },
+    {
+      "id": "ki-uwezo-na-ushauri-ambulance",
+      "type": "choice",
+      "prompt": "Mjini London rafiki yako ameanguka na hawezi kusimama. Unapiga namba ya dharura, unaulizwa: *Which service do you need?* Unajibu nini?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Rafiki yako anahitaji matibabu.",
+        "Taja huduma, kisha *please*."
+      ],
+      "solution": "***Ambulance, please.*** Kisha sema uko wapi na nini kimetokea.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Ambulance, please.*",
+          "correct": true,
+          "feedback": "Sahihi! Kisha sema uko wapi."
+        },
+        {
+          "id": "b",
+          "label": "*Fire brigade, please.*",
+          "correct": false,
+          "feedback": "Bado kidogo: *fire brigade* ni zimamoto."
+        },
+        {
+          "id": "c",
+          "label": "*I hear pain.*",
+          "correct": false,
+          "feedback": "Bado kidogo: maumivu *we feel*, na sasa unahitaji gari la wagonjwa."
+        }
+      ]
     }
   ]
 }

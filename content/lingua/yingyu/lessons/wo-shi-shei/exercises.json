@@ -216,6 +216,33 @@
         { "id": "b", "label": "下降 ↘", "correct": true, "feedback": "对！特殊疑问句通常用降调。" },
         { "id": "c", "label": "看 *from* 这个词的声调", "correct": false, "feedback": "还差一点：英语单词没有固定的声调，语调属于整个句子。" }
       ]
+    },
+    {
+      "id": "yy-what-should-i-call",
+      "type": "text",
+      "lang": "en",
+      "prompt": "填一个词（= 我该怎么称呼你？）：*What should I ______ you?*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Everyone ______s me Xiaoyu* 里也是这个词。"
+      ],
+      "solution": "**call** → *What should I call you?*",
+      "answers": [
+        "call",
+        "What should I call you",
+        "What should I call you?"
+      ],
+      "feedback": [
+        {
+          "match": "name",
+          "message": "差不多了：*name* 是“名字”，这里的动词是 *call*。"
+        },
+        {
+          "match": "say",
+          "message": "差不多了：*say* 是“说”。称呼一个人用 *call*。"
+        }
+      ]
     }
   ]
 }

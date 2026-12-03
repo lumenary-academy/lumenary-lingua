@@ -292,6 +292,38 @@
         { "id": "e", "label": "Could you help me, please?", "correct": true, "feedback": "हाँ: विनम्र अनुरोध, सवाल के रूप में।" },
         { "id": "f", "label": "Do you can speak English?", "correct": false, "feedback": "अभी नहीं: modal क्रिया सवाल ख़ुद बनाती है: *Can you speak English?*" }
       ]
+    },
+    {
+      "id": "ag-sn-ambulance-please",
+      "type": "choice",
+      "prompt": "लंदन में आपका दोस्त गिर गया है और उठ नहीं पा रहा। आप आपात नंबर पर फ़ोन करते हैं। पूछा जाता है: *Which service do you need?* आप क्या कहेंगे?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "दोस्त को इलाज चाहिए।",
+        "सेवा का नाम, फिर *please*।"
+      ],
+      "solution": "**Ambulance, please.** फिर बताइए कि आप कहाँ हैं और क्या हुआ।",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Ambulance, please.*",
+          "correct": true,
+          "feedback": "बिल्कुल सही! फिर अपनी जगह बताइए।"
+        },
+        {
+          "id": "b",
+          "label": "*Fire brigade, please.*",
+          "correct": false,
+          "feedback": "अभी नहीं: *fire brigade* दमकल है।"
+        },
+        {
+          "id": "c",
+          "label": "*I'm fine, thanks.*",
+          "correct": false,
+          "feedback": "अभी नहीं: यह *How are you?* का जवाब है। सेवा का नाम बताइए।"
+        }
+      ]
     }
   ]
 }

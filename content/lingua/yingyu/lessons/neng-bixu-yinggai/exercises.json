@@ -295,6 +295,38 @@
         { "match": "Do I have to going now", "message": "还差一点：*have to* 后面用原形：*Do I have to go now?*" },
         { "match": "Have I to go now", "message": "差不多了：这种说法很老派了。今天说 *Do I have to go now?*" }
       ]
+    },
+    {
+      "id": "yy-ambulance-please",
+      "type": "choice",
+      "prompt": "在伦敦，你的朋友摔倒了，站不起来。你打了紧急电话，对方问：*Which service do you need?* 你怎么回答？",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "朋友需要医疗帮助。",
+        "先说需要的服务，再加 *please*。"
+      ],
+      "solution": "**Ambulance, please.** 然后说你在哪里、出了什么事。",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Ambulance, please.*",
+          "correct": true,
+          "feedback": "对！接着说你在哪里。"
+        },
+        {
+          "id": "b",
+          "label": "*Fire brigade, please.*",
+          "correct": false,
+          "feedback": "还差一点：*fire brigade* 是消防队。"
+        },
+        {
+          "id": "c",
+          "label": "*I want to eat medicine.*",
+          "correct": false,
+          "feedback": "还差一点：吃药是 *take medicine*，而且现在需要的是救护车。"
+        }
+      ]
     }
   ]
 }

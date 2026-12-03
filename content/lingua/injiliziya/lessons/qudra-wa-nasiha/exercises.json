@@ -236,6 +236,38 @@
         { "id": "b", "label": "الموظفون غير موجودين الآن", "correct": false, "feedback": "ليس بعد: *only* تعني «فقط»: الباب للموظفين وحدهم." },
         { "id": "c", "label": "مكتب توظيف", "correct": false, "feedback": "ليس بعد: *staff* هم الموظفون الذين يعملون هنا، و*only* فقط." }
       ]
+    },
+    {
+      "id": "ij-isaf-min-fadlik",
+      "type": "choice",
+      "prompt": "في لندن سقط صديقك ولا يستطيع الوقوف. اتصلت برقم الطوارئ فسُئلت: *Which service do you need?* بمَ تجيب؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "صديقك يحتاج إلى علاج.",
+        "اسم الخدمة، ثم *please*."
+      ],
+      "solution": "**Ambulance, please.** ثم قل أين أنت وماذا حدث.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Fire brigade, please.*",
+          "correct": false,
+          "feedback": "ليس بعد: *fire brigade* رجال الإطفاء."
+        },
+        {
+          "id": "b",
+          "label": "*I'm fine, thanks.*",
+          "correct": false,
+          "feedback": "ليس بعد: هذا جواب *How are you?* اذكر الخدمة التي تحتاج إليها."
+        },
+        {
+          "id": "c",
+          "label": "*Ambulance, please.*",
+          "correct": true,
+          "feedback": "أحسنت! ثم قل أين أنت."
+        }
+      ]
     }
   ]
 }

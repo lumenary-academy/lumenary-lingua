@@ -236,6 +236,37 @@
         { "match": "five pound", "message": "قريب: قد تسمع *five pound* في الحديث العامي في بعض أنحاء بريطانيا، لكن الصيغة المعتادة *five pounds*." },
         { "match": "pound five", "message": "قريب: يُقرأ العدد أولًا والاسم مجموعًا: *five pounds*." }
       ]
+    },
+    {
+      "id": "ij-unwan-postcode",
+      "type": "choice",
+      "prompt": "ترسل رسالة إلى صديقة في اسكتلندا (بريطانيا). ماذا يسمّى هناك الرمز الذي في آخر العنوان؟",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*ZIP code* تسمية أمريكية."
+      ],
+      "solution": "**postcode**: فيه حروف وأرقام، ويُكتب بعد المدينة.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*postcode*",
+          "correct": true,
+          "feedback": "أحسنت! في بريطانيا *postcode*."
+        },
+        {
+          "id": "b",
+          "label": "*ZIP code*",
+          "correct": false,
+          "feedback": "ليس بعد: *ZIP code* تسمية الولايات المتحدة."
+        },
+        {
+          "id": "c",
+          "label": "*PIN code*",
+          "correct": false,
+          "feedback": "ليس بعد: *PIN code* تسمية الهند لرمز البريد."
+        }
+      ]
     }
   ]
 }

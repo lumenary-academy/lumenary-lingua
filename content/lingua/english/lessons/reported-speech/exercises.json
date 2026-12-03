@@ -220,6 +220,31 @@
         { "match": "the last day", "message": "Not yet: *the last day* means the final day. Use *the day before* or *the previous day*." },
         { "match": "the next day", "message": "Not yet: *the next day* replaces *tomorrow*. For *yesterday*, use *the day before*." }
       ]
+    },
+    {
+      "id": "texted-btw-words",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Write the short form in full words: *BTW, I'm in Leeds.* → *______, I'm in Leeds.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "B, T and W are the first letters of three words.",
+        "The last word is *way*."
+      ],
+      "solution": "**By the way**: *By the way, I'm in Leeds.* We use it to add a new piece of information.",
+      "answers": [
+        "By the way",
+        "By the way, I'm in Leeds",
+        "By the way, I am in Leeds",
+        "by the way I'm in Leeds"
+      ],
+      "feedback": [
+        {
+          "match": "between",
+          "message": "Not yet: *between* is one word. B, T and W are the first letters of three words."
+        }
+      ]
     }
   ]
 }

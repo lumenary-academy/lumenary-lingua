@@ -466,6 +466,38 @@
           "feedback": "Pas encore : le sous-sol se dit *the basement*."
         }
       ]
+    },
+    {
+      "id": "an-manger-et-se-reperer-secours",
+      "type": "choice",
+      "prompt": "À Londres, vous appelez les urgences : votre ami est tombé et ne peut pas se relever. On vous demande : *Which service do you need?* Que répondez-vous ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Votre ami a besoin de soins.",
+        "Le service, puis *please*."
+      ],
+      "solution": "***Ambulance, please.*** Dites ensuite où vous êtes et ce qui s’est passé.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Ambulance, please.*",
+          "correct": true,
+          "feedback": "Exactement ! Puis l’endroit où vous êtes."
+        },
+        {
+          "id": "b",
+          "label": "*Fire brigade, please.*",
+          "correct": false,
+          "feedback": "Pas encore : *fire brigade*, ce sont les pompiers."
+        },
+        {
+          "id": "c",
+          "label": "*A physicist, please.*",
+          "correct": false,
+          "feedback": "Pas encore : *physicist* est un physicien !"
+        }
+      ]
     }
   ]
 }

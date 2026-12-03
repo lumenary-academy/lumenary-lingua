@@ -292,6 +292,37 @@
         { "id": "d", "label": "twenty-five thousand rupees", "correct": false, "feedback": "अभी नहीं: यह 25,000 है, यानी असली रक़म का दसवाँ हिस्सा।" },
         { "id": "e", "label": "two and a half million rupees", "correct": false, "feedback": "अभी नहीं: *two and a half million* = 2,500,000 = 25 लाख, यानी दस गुना ज़्यादा।" }
       ]
+    },
+    {
+      "id": "ag-pata-postcode",
+      "type": "choice",
+      "prompt": "आप स्कॉटलैंड (ब्रिटेन) में रहने वाली दोस्त को चिट्ठी भेज रहे हैं। वहाँ “पिन कोड” को क्या कहते हैं?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*ZIP code* अमेरिका का शब्द है।"
+      ],
+      "solution": "**postcode**: इसमें अक्षर और अंक दोनों होते हैं, और यह शहर के बाद आता है।",
+      "options": [
+        {
+          "id": "a",
+          "label": "*ZIP code*",
+          "correct": false,
+          "feedback": "अभी नहीं: *ZIP code* अमेरिका में कहते हैं।"
+        },
+        {
+          "id": "b",
+          "label": "*PIN code*",
+          "correct": false,
+          "feedback": "अभी नहीं: *PIN code* भारत में कहते हैं।"
+        },
+        {
+          "id": "c",
+          "label": "*postcode*",
+          "correct": true,
+          "feedback": "बिल्कुल सही! ब्रिटेन में *postcode*।"
+        }
+      ]
     }
   ]
 }

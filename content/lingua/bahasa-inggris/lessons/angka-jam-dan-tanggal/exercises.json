@@ -639,6 +639,37 @@
           "feedback": "Belum tepat: *next* berarti “berikutnya”."
         }
       ]
+    },
+    {
+      "id": "bi-angka-jam-dan-tanggal-alamat",
+      "type": "choice",
+      "prompt": "Bagaimana menulis “Jalan Mill Nomor 12” dalam bahasa Inggris, kalau nama jalannya *Mill Lane*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Nomor rumah di depan."
+      ],
+      "solution": "***12 Mill Lane***: nomor, lalu nama jalan, tanpa “No.”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Mill Lane No. 12*",
+          "correct": false,
+          "feedback": "Belum tepat: itu susunan Indonesia. Dalam bahasa Inggris nomornya di depan."
+        },
+        {
+          "id": "b",
+          "label": "*Lane Mill 12*",
+          "correct": false,
+          "feedback": "Belum tepat: *Lane* di belakang nama, dan nomornya di depan."
+        },
+        {
+          "id": "c",
+          "label": "*12 Mill Lane*",
+          "correct": true,
+          "feedback": "Tepat! Nomor, lalu nama jalan."
+        }
+      ]
     }
   ]
 }
