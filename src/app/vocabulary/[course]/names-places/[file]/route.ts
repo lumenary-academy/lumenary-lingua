@@ -10,6 +10,6 @@ export function generateStaticParams() {
 
 export async function GET(_request: Request, { params }: { params: Promise<{ course: string; file: string }> }) {
   const { course, file } = await params;
-  const m = /^(places|names)-(\d{3})\.json$/.exec(file);
+  const m = /^(places|men|women|surnames)-(\d{3})\.json$/.exec(file);
   return m ? Response.json(npSetFile(course, m[1] as NpList, Number(m[2]))) : new Response(null, { status: 404 });
 }
