@@ -252,6 +252,72 @@
         { "id": "c", "label": "Agartala, where I grew up, has changed a lot.", "correct": true, "feedback": "ঠিক! নামের পরে বাড়তি খবর, দুই পাশে কমা।" },
         { "id": "d", "label": "My bicycle, that is red, was stolen.", "correct": false, "feedback": "প্রায়: কমার পরে *that* নয়, *which*।" }
       ]
+    },
+    {
+      "id": "ib-relative-hymn-church",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ইংরেজিতে লিখুন (শুধু এই অংশটুকু): **যে ধর্মগীত মানুষ গির্জায় গায়** (*a hymn* দিয়ে শুরু করুন)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "আগে বিশেষ্য *a hymn*, পরে খণ্ডবাক্য।",
+        "খণ্ডবাক্যে *people sing in church*। *it* লাগে না।"
+      ],
+      "solution": "**a hymn that people sing in church**। *that* বাদও দেওয়া যায়: *a hymn people sing in church*; *which*-ও ঠিক। *hymn*-এর *n* উচ্চারিত হয় না।",
+      "answers": [
+        "a hymn that people sing in church",
+        "a hymn people sing in church",
+        "a hymn which people sing in church",
+        "a hymn that people sing in the church",
+        "a hymn people sing in the church",
+        "a hymn which people sing in the church"
+      ],
+      "feedback": [
+        {
+          "match": "a hymn that people sing it in church",
+          "message": "প্রায়: *that* নিজেই গানটির জায়গায় আছে, *it* বাদ দিন।"
+        },
+        {
+          "match": "a him that people sing in church",
+          "message": "প্রায়: শুনতে এক, কিন্তু ধর্মগীতের বানান *hymn*।"
+        },
+        {
+          "match": "a hymn who people sing in church",
+          "message": "প্রায়: গান মানুষ নয়: *that* বা *which*।"
+        }
+      ]
+    },
+    {
+      "id": "ib-relative-father-priest",
+      "type": "choice",
+      "prompt": "“যে ফাদার বিয়ে পড়িয়েছেন, তিনি আমার কাকা / চাচা।” ইংরেজিতে কোনটি?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "এখানে “ফাদার” মানে পুরোহিত, বাবা নয়।"
+      ],
+      "solution": "***The priest who led the wedding is my uncle.*** *The father* মানে বাবা; পুরোহিত হলো *a priest*। সম্বোধনে *Father* বসে নামের আগে।",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The father who led the wedding is my uncle.*",
+          "correct": false,
+          "feedback": "এখনো না: *the father* মানে “বাবা”। পুরোহিত হলো *the priest*।"
+        },
+        {
+          "id": "b",
+          "label": "*The priest who led the wedding is my uncle.*",
+          "correct": true,
+          "feedback": "একদম ঠিক! পুরোহিত = *the priest*।"
+        },
+        {
+          "id": "c",
+          "label": "*The godfather who led the wedding is my uncle.*",
+          "correct": false,
+          "feedback": "এখনো না: *godfather* মানে ধর্মপিতা।"
+        }
+      ]
     }
   ]
 }

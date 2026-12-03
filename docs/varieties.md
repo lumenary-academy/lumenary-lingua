@@ -126,7 +126,7 @@ In the order of Lingua's languages by speakers. Each starts with a verdict: how 
 | Variety | CLDR | Countries | Population | Format | Taught in | Size | Lessons mentioning it now |
 |---|---|---|---:|---|---|---|---:|
 | US English | `en` | US | 328.3 M | already taught |  |  | 34/36 |
-| Indian English | `en` | IN | 267.7 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 23/36 |
+| Indian English | `en` | IN | 267.7 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 24/36 |
 | Pakistani English | `en` | PK | 126.2 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 1/36 |
 | Nigerian English | `en` | NG | 125.5 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 20/36 |
 | Philippine English | `en` | PH | 75.7 M | add-on unit | all English courses (en, es, zh, hi, ar, fr, sw; planned pt, bn, ru, id) | 6 lessons in each course | 3/36 |

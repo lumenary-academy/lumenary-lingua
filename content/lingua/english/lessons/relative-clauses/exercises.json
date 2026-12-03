@@ -230,6 +230,69 @@
         { "id": "c", "label": "what", "correct": false, "feedback": "Not yet: *what* can't refer back to an idea after a comma. Use *which*." },
         { "id": "d", "label": "who", "correct": false, "feedback": "Not yet: the teachers weren't surprised by a person but by an event. Use *which*." }
       ]
+    },
+    {
+      "id": "church-song-word",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complete the sentence with one word from the table: **A ______ is a song that people sing in church.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It is a song of praise. The word has four letters.",
+        "It starts with h, and you don't say its last letter."
+      ],
+      "solution": "**hymn** → *A hymn is a song that people sing in church.* It is said /hɪm/, like *him*: the *n* is silent. A *carol* is a song for Christmas.",
+      "answers": [
+        "hymn",
+        "A hymn is a song that people sing in church"
+      ],
+      "feedback": [
+        {
+          "match": "him",
+          "message": "Almost: it sounds like *him*, but it is written *hymn*."
+        },
+        {
+          "match": "carol",
+          "message": "Close: a *carol* is sung at Christmas. The word for any song of praise in church is *hymn*."
+        },
+        {
+          "match": "psalm",
+          "message": "Close: a *psalm* is a song or prayer from one book of the Bible. The word for any song of praise in church is *hymn*."
+        }
+      ]
+    },
+    {
+      "id": "church-main-service-names",
+      "type": "choice",
+      "prompt": "Nino and her friend Paul go to different churches. Nino, who is Orthodox, says *the Divine Liturgy*. Paul, who is Catholic, usually says…",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Both words name the main service of their church.",
+        "It is a short word, with a capital letter."
+      ],
+      "solution": "**Mass.** Catholics usually call their main service *Mass*. Orthodox Christians say *the Divine Liturgy*, and so do many Eastern Catholics. Many Protestants say *the service*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mass",
+          "correct": true,
+          "feedback": "Yes! *Mass* is the usual Catholic word."
+        },
+        {
+          "id": "b",
+          "label": "Badarak",
+          "correct": false,
+          "feedback": "Not yet: *Badarak* is the word of the Armenian Church."
+        },
+        {
+          "id": "c",
+          "label": "Holy Qurbana",
+          "correct": false,
+          "feedback": "Not yet: *Holy Qurbana* is used in Syriac and Malankara churches."
+        }
+      ]
     }
   ]
 }

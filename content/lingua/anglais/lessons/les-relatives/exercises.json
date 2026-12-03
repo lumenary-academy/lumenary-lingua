@@ -455,6 +455,69 @@
           "message": "Pas encore : dites *including two girls*."
         }
       ]
+    },
+    {
+      "id": "an-les-relatives-godmother",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Complétez avec un seul mot (= la marraine) : *A ______ is a woman who makes promises at a child's baptism.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le mot est composé de *god* et d’un mot de la famille.",
+        "Le parrain est *godfather*."
+      ],
+      "solution": "***godmother*** : *A godmother is a woman who makes promises at a child's baptism.* Remarquez la relative : *a woman **who** makes…*",
+      "answers": [
+        "godmother",
+        "A godmother is a woman who makes promises at a child's baptism",
+        "A godmother is a woman who makes promises at a child’s baptism"
+      ],
+      "feedback": [
+        {
+          "match": "godfather",
+          "message": "Presque : c’est le parrain. La phrase dit *a woman*."
+        },
+        {
+          "match": "god mother",
+          "message": "Presque : en un seul mot, *godmother*."
+        },
+        {
+          "match": "marraine",
+          "message": "Presque : c’est le mot français. En anglais, *godmother*."
+        }
+      ]
+    },
+    {
+      "id": "an-les-relatives-wedding-marriage",
+      "type": "choice",
+      "prompt": "« Nous sommes invités à leur mariage samedi. » Complétez : *We're invited to their ______ on Saturday.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Parle-t-on de la fête ou de la vie à deux ?"
+      ],
+      "solution": "***wedding*** : la cérémonie et la fête. *Marriage* désigne plutôt l’union, la vie à deux : *a long and happy marriage*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*wedding*",
+          "correct": true,
+          "feedback": "Exactement ! La cérémonie, c’est *wedding*."
+        },
+        {
+          "id": "b",
+          "label": "*marriage*",
+          "correct": false,
+          "feedback": "Pas encore : *marriage* désigne l’union, la vie à deux. Pour la cérémonie : *wedding*."
+        },
+        {
+          "id": "c",
+          "label": "*christening*",
+          "correct": false,
+          "feedback": "Pas encore : *christening* est le baptême d’un bébé."
+        }
+      ]
     }
   ]
 }

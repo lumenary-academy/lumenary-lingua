@@ -414,6 +414,39 @@
           "feedback": "ليس بعد: هذه فاصلة منقوطة عربية، وليست فاصلة إنجليزية."
         }
       ]
+    },
+    {
+      "id": "ij-november-oscar-uniform",
+      "type": "text",
+      "lang": "en",
+      "prompt": "على الهاتف يتهجّى أحدهم اسمه: *November, Oscar, Uniform, Romeo*. ما اسمه؟ (اكتبه بالحروف اللاتينية)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "خذ الحرف الأول من كل كلمة.",
+        "N, O, …"
+      ],
+      "solution": "**Nour**: **N**ovember, **O**scar, **U**niform, **R**omeo. كل كلمة تقوم مقام حرفها الأول.",
+      "answers": [
+        "Nour",
+        "N O U R",
+        "N, O, U, R",
+        "N-O-U-R"
+      ],
+      "feedback": [
+        {
+          "match": "نور",
+          "message": "قريب: الاسم صحيح، فاكتبه الآن بالحروف اللاتينية."
+        },
+        {
+          "match": "Noor",
+          "message": "قريب: الكلمة الثالثة *Uniform*، أي الحرف U."
+        },
+        {
+          "match": "November Oscar Uniform Romeo",
+          "message": "قريب: هذه كلمات التهجئة. اكتب الحرف الأول من كل كلمة فقط."
+        }
+      ]
     }
   ]
 }
