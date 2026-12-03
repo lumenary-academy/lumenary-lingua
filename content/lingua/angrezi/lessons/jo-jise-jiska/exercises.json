@@ -270,6 +270,72 @@
         { "id": "e", "label": "She's the friend I was talking to.", "correct": true, "feedback": "हाँ: रोज़ की अंग्रेज़ी, प्रीपोज़िशन अंत में, relative शब्द के बिना।" },
         { "id": "f", "label": "Is this the tailor which made your kurta?", "correct": false, "feedback": "अभी नहीं: दर्ज़ी एक व्यक्ति है: *the tailor who made your kurta*।" }
       ]
+    },
+    {
+      "id": "ag-jj-hymn-church",
+      "type": "text",
+      "lang": "en",
+      "prompt": "अंग्रेज़ी में लिखिए (सिर्फ़ यह टुकड़ा): **एक भजन जो लोग चर्च में गाते हैं** (*a hymn* से शुरू कीजिए)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "पहले संज्ञा *a hymn*, फिर relative clause।",
+        "*people sing in church* जोड़िए। *it* की ज़रूरत नहीं।"
+      ],
+      "solution": "**a hymn that people sing in church**. *that* को छोड़ भी सकते हैं: *a hymn people sing in church*; *which* भी सही है। *hymn* का *n* बोला नहीं जाता।",
+      "answers": [
+        "a hymn that people sing in church",
+        "a hymn people sing in church",
+        "a hymn which people sing in church",
+        "a hymn that people sing in the church",
+        "a hymn people sing in the church",
+        "a hymn which people sing in the church"
+      ],
+      "feedback": [
+        {
+          "match": "a hymn that people sing it in church",
+          "message": "लगभग: *that* ही गीत की जगह है, *it* हटा दीजिए।"
+        },
+        {
+          "match": "a him that people sing in church",
+          "message": "लगभग: सुनने में एक जैसा है, पर भजन की स्पेलिंग *hymn* है।"
+        },
+        {
+          "match": "a hymn who people sing in church",
+          "message": "लगभग: भजन व्यक्ति नहीं है: *that* या *which*।"
+        }
+      ]
+    },
+    {
+      "id": "ag-jj-qurbana",
+      "type": "choice",
+      "prompt": "थॉमस केरल के मलंकरा ऑर्थोडॉक्स चर्च के हैं। अपनी मुख्य उपासना को वे अंग्रेज़ी में आम तौर पर क्या कहेंगे?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "ऊपर की तालिका में “मुख्य उपासना” वाली पंक्ति देखिए।"
+      ],
+      "solution": "***Holy Qurbana***. मलंकरा और सीरियाई चर्चों का यही शब्द है।",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Holy Qurbana*",
+          "correct": true,
+          "feedback": "बिल्कुल सही! मलंकरा और सीरियाई चर्चों में *Holy Qurbana*।"
+        },
+        {
+          "id": "b",
+          "label": "*Badarak*",
+          "correct": false,
+          "feedback": "अभी नहीं: *Badarak* आर्मेनियाई चर्च का शब्द है।"
+        },
+        {
+          "id": "c",
+          "label": "*Mass*",
+          "correct": false,
+          "feedback": "अभी नहीं: *Mass* ज़्यादातर कैथोलिक कहते हैं।"
+        }
+      ]
     }
   ]
 }

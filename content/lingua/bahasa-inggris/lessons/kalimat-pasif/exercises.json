@@ -448,6 +448,68 @@
           "message": "Hampir: sesudah *had* + benda langsung bentuk ketiga, tanpa *was*."
         }
       ]
+    },
+    {
+      "id": "bi-kalimat-pasif-natal-dirayakan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Natal dirayakan pada bulan Desember.** (*Christmas … in December*, dua kata; *celebrate*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ini kebiasaan setiap tahun, jadi *be* dalam bentuk kini.",
+        "*Christmas* tunggal."
+      ],
+      "solution": "***is celebrated***: *Christmas is celebrated in December.*",
+      "answers": [
+        "is celebrated",
+        "Christmas is celebrated in December"
+      ],
+      "feedback": [
+        {
+          "match": "celebrated",
+          "message": "Hampir: *be* masih kurang."
+        },
+        {
+          "match": "are celebrated",
+          "message": "Hampir: *Christmas* tunggal walaupun berakhir dengan s, jadi *is*."
+        },
+        {
+          "match": "is celebrating",
+          "message": "Hampir: itu berarti Natal sedang merayakan sesuatu. Untuk “dirayakan” dipakai bentuk ketiga."
+        }
+      ]
+    },
+    {
+      "id": "bi-kalimat-pasif-pastor-priest",
+      "type": "choice",
+      "prompt": "“Mereka dinikahkan oleh seorang pastor Katolik.” Lengkapi: *They were married by a Catholic ______.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "“Pastor” dalam bahasa Indonesia tidak selalu sama dengan *pastor* dalam bahasa Inggris."
+      ],
+      "solution": "***priest***. Imam Katolik adalah *a priest*; *a pastor* biasanya pendeta Protestan.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*priest*",
+          "correct": true,
+          "feedback": "Tepat! Imam Katolik adalah *a priest*."
+        },
+        {
+          "id": "b",
+          "label": "*monk*",
+          "correct": false,
+          "feedback": "Belum tepat: *monk* adalah rahib, yang hidup dalam biara."
+        },
+        {
+          "id": "c",
+          "label": "*minister*",
+          "correct": false,
+          "feedback": "Belum tepat: *minister* adalah pendeta, sebutan di banyak gereja Protestan."
+        }
+      ]
     }
   ]
 }

@@ -390,6 +390,38 @@
           "message": "Пока нет: это сегодняшняя фраза. Попробуйте со старым «ты», *thou*."
         }
       ]
+    },
+    {
+      "id": "ar-klassicheskaya-literatura-fiat-lux",
+      "type": "choice",
+      "prompt": "*And God said: Be light made. And light was made.* (Бытие 1:3, Дуэ-Реймсская Библия). Что выдаёт перевод с латыни?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Сравните с *Let there be light: and there was light.*",
+        "По-латыни *fiat lux*, а *fiat* — «да будет сделано»."
+      ],
+      "solution": "**Глагол *make***. Латинское *fiat* — пассив от «делать», и переводчики его сохранили. Тиндейл и переводчики 1611 года работали с еврейским текстом: *let there be light*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Глагол *make*, как в *fiat lux*",
+          "correct": true,
+          "feedback": "Верно! *Fiat* — «да будет сделано»."
+        },
+        {
+          "id": "b",
+          "label": "Слово *light*",
+          "correct": false,
+          "feedback": "Пока нет: *light* есть во всех четырёх переводах. Посмотрите на глагол."
+        },
+        {
+          "id": "c",
+          "label": "*And* в начале",
+          "correct": false,
+          "feedback": "Пока нет: Библия 1611 года, переведённая с еврейского, тоже начинается с *And*. Посмотрите на глагол."
+        }
+      ]
     }
   ]
 }

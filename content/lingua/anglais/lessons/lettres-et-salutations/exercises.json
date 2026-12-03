@@ -534,6 +534,35 @@
           "feedback": "Pas encore : *at* désigne le signe @, l’arobase."
         }
       ]
+    },
+    {
+      "id": "an-lettres-et-salutations-golf-juliett",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Au téléphone, quelqu’un épelle son prénom : *Juliett, Uniform, Lima, Echo, Sierra*. Comment s’appelle-t-il ?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Gardez la première lettre de chaque mot.",
+        "J, U, …"
+      ],
+      "solution": "**Jules** : **J**uliett, **U**niform, **L**ima, **E**cho, **S**ierra. Chaque mot représente sa première lettre.",
+      "answers": [
+        "Jules",
+        "J U L E S",
+        "J, U, L, E, S",
+        "J-U-L-E-S"
+      ],
+      "feedback": [
+        {
+          "match": "Gules",
+          "message": "Presque : *Juliett* commence par un J, pas par un G."
+        },
+        {
+          "match": "Juliett Uniform Lima Echo Sierra",
+          "message": "Presque : ce sont les mots du code. Écrivez seulement la première lettre de chacun."
+        }
+      ]
     }
   ]
 }

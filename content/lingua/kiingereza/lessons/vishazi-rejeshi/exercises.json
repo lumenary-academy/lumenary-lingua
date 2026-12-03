@@ -511,6 +511,69 @@
           "message": "Bado: *who* ni kwa watu. Kwa wakati: *when*."
         }
       ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-wimbo-kanisani",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tafsiri kirai hiki: **wimbo ambao watu huuimba kanisani** (anza na *a song*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*-u-* katika *huuimba* ni yambwa (wimbo). Kiingereza hakiirudii.",
+        "a song + that + people + sing + …"
+      ],
+      "solution": "**a song that people sing in church**. Unaweza kuacha *that*, au kutumia *which*: *a song people sing in church*. Hakuna *it* ya ziada.",
+      "answers": [
+        "a song that people sing in church",
+        "a song people sing in church",
+        "a song which people sing in church",
+        "a song that people sing in the church",
+        "a song people sing in the church",
+        "a song which people sing in the church"
+      ],
+      "feedback": [
+        {
+          "match": "a song that people sing it in church",
+          "message": "Umekaribia: *it* inatokana na *-u-* ya *huuimba*. Iondoe: *a song that people sing in church*."
+        },
+        {
+          "match": "a song who people sing in church",
+          "message": "Umekaribia: wimbo si mtu. Tumia *that* au *which*, au acha kiwakilishi."
+        }
+      ]
+    },
+    {
+      "id": "ki-vishazi-rejeshi-mchungaji-kondoo",
+      "type": "choice",
+      "prompt": "Tafsiri: **Mchungaji aliyepoteza kondoo mmoja.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Huyu anachunga kondoo, si kanisa.",
+        "Moja ya maneno haya linaanza kama *sheep*."
+      ],
+      "solution": "***a shepherd who lost one sheep***. Mchungaji wa kondoo ni *a shepherd*; wa kanisa ni *a pastor*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*a shepherd who lost one sheep*",
+          "correct": true,
+          "feedback": "Sahihi! *Shepherd* ni mchungaji wa kondoo."
+        },
+        {
+          "id": "b",
+          "label": "*a pastor who lost one sheep*",
+          "correct": false,
+          "feedback": "Umekaribia: *pastor* ni mchungaji wa kanisa. Wa kondoo ni *shepherd*."
+        },
+        {
+          "id": "c",
+          "label": "*a bishop who lost one sheep*",
+          "correct": false,
+          "feedback": "Bado kidogo: *bishop* ni askofu. Wa kondoo ni *shepherd*."
+        }
+      ]
     }
   ]
 }

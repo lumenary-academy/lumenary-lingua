@@ -215,6 +215,35 @@
         { "id": "c", "label": "three", "correct": false, "feedback": "Todavía no: *three* lleva /θ/, la sorda." },
         { "id": "d", "label": "thanks", "correct": false, "feedback": "Todavía no: *thanks* lleva /θ/, la sorda." }
       ]
+    },
+    {
+      "id": "deletreo-india-vega",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Por teléfono, una mujer deletrea su apellido: *Victor, Echo, Golf, Alfa*. ¿Cómo se apellida?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Quédate con la primera letra de cada palabra.",
+        "V, E, …"
+      ],
+      "solution": "**Vega**: **V**ictor, **E**cho, **G**olf, **A**lfa. Cada palabra representa su primera letra.",
+      "answers": [
+        "Vega",
+        "V E G A",
+        "V, E, G, A",
+        "V-E-G-A"
+      ],
+      "feedback": [
+        {
+          "match": "Victor Echo Golf Alfa",
+          "message": "Casi: esas son las palabras en clave. Escribe solo la primera letra de cada una."
+        },
+        {
+          "match": "Beja",
+          "message": "Casi: *Victor* empieza por V y *Golf* por G."
+        }
+      ]
     }
   ]
 }

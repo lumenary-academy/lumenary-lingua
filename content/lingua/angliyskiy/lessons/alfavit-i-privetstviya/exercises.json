@@ -414,6 +414,39 @@
           "message": "Пока нет: *Here you are* говорит тот, кто даёт кофе, а вы просите."
         }
       ]
+    },
+    {
+      "id": "ar-alfavit-i-privetstviya-victor-echo",
+      "type": "text",
+      "lang": "en",
+      "prompt": "По телефону диктуют имя: *Victor, Echo, Romeo, Alfa*. Какое это имя? Напишите латиницей.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Возьмите первую букву каждого слова.",
+        "V, E, …"
+      ],
+      "solution": "**Vera**: **V**ictor, **E**cho, **R**omeo, **A**lfa. Каждое слово стоит вместо своей первой буквы.",
+      "answers": [
+        "Vera",
+        "V E R A",
+        "V, E, R, A",
+        "V-E-R-A"
+      ],
+      "feedback": [
+        {
+          "match": "Bera",
+          "message": "Почти: *Victor* начинается с V."
+        },
+        {
+          "match": "Вера",
+          "message": "Почти: верно, но напишите латинскими буквами."
+        },
+        {
+          "match": "Victor Echo Romeo Alfa",
+          "message": "Почти: это слова-подсказки. Напишите только первую букву каждого."
+        }
+      ]
     }
   ]
 }
