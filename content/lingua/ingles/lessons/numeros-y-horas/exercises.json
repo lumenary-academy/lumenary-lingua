@@ -235,6 +235,37 @@
         { "match": "Today is Wenesday", "message": "Casi: se escribe *Wednesday*, con una d muda." },
         { "match": "Is Wednesday", "message": "Casi: falta el sujeto: *Today is Wednesday* o *It's Wednesday*." }
       ]
+    },
+    {
+      "id": "direccion-numero-calle",
+      "type": "choice",
+      "prompt": "¿Cómo se escribe en inglés «calle Mill Lane, 12»?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "El número va delante de la calle."
+      ],
+      "solution": "**12 Mill Lane**. El número va delante y *Lane* (callejón, camino) va detrás del nombre. No hace falta *street*: *Lane* ya lo dice.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*12 Mill Lane*",
+          "correct": true,
+          "feedback": "¡Sí! Número, nombre y tipo de calle."
+        },
+        {
+          "id": "b",
+          "label": "*Mill Lane, 12*",
+          "correct": false,
+          "feedback": "Todavía no: así lo escribimos en español. En inglés el número va delante."
+        },
+        {
+          "id": "c",
+          "label": "*Street Mill Lane 12*",
+          "correct": false,
+          "feedback": "Todavía no: *Lane* ya es el tipo de calle, y el número va delante."
+        }
+      ]
     }
   ]
 }
