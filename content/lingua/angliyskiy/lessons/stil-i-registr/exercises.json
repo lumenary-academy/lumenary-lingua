@@ -1,0 +1,390 @@
+{
+  "lesson": "stil-i-registr",
+  "exercises": [
+    {
+      "id": "ar-stil-i-registr-kupit",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Замените простым словом: *We **purchased** some bread.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "О хлебе говорят просто.",
+        "Прошедшее от *buy*."
+      ],
+      "solution": "***bought.*** *Purchase* уместно в договоре, а хлеб просто покупают: *buy, bought*.",
+      "answers": [
+        "bought",
+        "got"
+      ],
+      "feedback": [
+        {
+          "match": "buy",
+          "message": "Почти: нужно прошедшее: *bought*."
+        },
+        {
+          "match": "buyed",
+          "message": "Почти: глагол неправильный: *bought*."
+        }
+      ]
+    },
+    {
+      "id": "ar-stil-i-registr-drug",
+      "type": "choice",
+      "prompt": "Вы пишете сестре, что опоздаете. Что естественнее?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Сестра — близкий человек.",
+        "Одна из фраз подойдёт скорее министру."
+      ],
+      "solution": "***Running late, sorry! Back by nine.*** С близкими подлежащее можно опустить.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I regret to inform you that I shall be delayed.*",
+          "correct": false,
+          "feedback": "Пока нет: так пишут незнакомым, а сестра испугается."
+        },
+        {
+          "id": "b",
+          "label": "*Running late, sorry! Back by nine.*",
+          "correct": true,
+          "feedback": "Верно: коротко и тепло."
+        },
+        {
+          "id": "c",
+          "label": "*Dear Sister! I want to inform about my being late.*",
+          "correct": false,
+          "feedback": "Пока нет: это русское официальное письмо английскими словами."
+        }
+      ]
+    },
+    {
+      "id": "ar-stil-i-registr-sloy",
+      "type": "choice",
+      "prompt": "Какое слово в тройке *ask — question — interrogate* значит «допрашивать»?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Чем правее слово, тем оно строже.",
+        "Оно пришло прямо из латыни."
+      ],
+      "solution": "***interrogate.*** Латинское слово здесь самое строгое: так говорят о допросе. *Question* — расспрашивать, *ask* — просто спросить.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*ask*",
+          "correct": false,
+          "feedback": "Пока нет: это просто «спросить»."
+        },
+        {
+          "id": "b",
+          "label": "*question*",
+          "correct": false,
+          "feedback": "Почти: «расспрашивать» — строго, но ещё не допрос."
+        },
+        {
+          "id": "c",
+          "label": "*interrogate*",
+          "correct": true,
+          "feedback": "Верно: допрашивать."
+        }
+      ]
+    },
+    {
+      "id": "ar-stil-i-registr-wondering",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Сделайте просьбу мягче, начните с *I was wondering if*: *Help me.* Используйте *you could*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "После *if* — подлежащее, потом *could*.",
+        "*I was wondering if you could…*"
+      ],
+      "solution": "***I was wondering if you could help me.*** Прошедшее время отодвигает просьбу и делает её мягче.",
+      "answers": [
+        "I was wondering if you could help me",
+        "I was wondering if you could help me, please",
+        "I was wondering if you could help me please"
+      ],
+      "feedback": [
+        {
+          "match": "I was wondering if could you help me",
+          "message": "Почти: после *if* порядок обычный: *you could*."
+        },
+        {
+          "match": "I was wondering if you help me",
+          "message": "Почти: не хватает *could*."
+        },
+        {
+          "match": "I wonder if you could help me",
+          "message": "Почти: тоже мягко, но задание просит *I was wondering*."
+        }
+      ]
+    },
+    {
+      "id": "ar-stil-i-registr-smes",
+      "type": "choice",
+      "prompt": "В какой фразе тон **смешался**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Найдите слово из другого мира.",
+        "Строгое начало и дворовое слово рядом."
+      ],
+      "solution": "***I hereby inform you, guys, that the meeting is cancelled.*** *Hereby inform* и *guys* не живут вместе.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Hi all, the meeting's off. Sorry!*",
+          "correct": false,
+          "feedback": "Пока нет: здесь всё разговорное и дружное."
+        },
+        {
+          "id": "b",
+          "label": "*The meeting has been cancelled. We apologise.*",
+          "correct": false,
+          "feedback": "Пока нет: здесь всё ровно и официально."
+        },
+        {
+          "id": "c",
+          "label": "*I'm afraid we've had to cancel the meeting.*",
+          "correct": false,
+          "feedback": "Пока нет: это ровный нейтральный тон."
+        },
+        {
+          "id": "d",
+          "label": "*I hereby inform you, guys, that the meeting is cancelled.*",
+          "correct": true,
+          "feedback": "Отлично: два наряда сразу."
+        }
+      ]
+    },
+    {
+      "id": "ar-stil-i-registr-plain",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Скажите просто, начните с *If*: ***In the event of rain**, we stay at home.* Глагол *rain*. (Напишите только часть с *if*.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Три слова: *If*, подлежащее, глагол.",
+        "Подлежащее погоды — *it*, и глагол с *-s*."
+      ],
+      "solution": "***If it rains.*** Три коротких слова вместо пяти тяжёлых. После *if* о будущем стоит настоящее время.",
+      "answers": [
+        "If it rains",
+        "If it's raining",
+        "If it is raining"
+      ],
+      "feedback": [
+        {
+          "match": "If it will rain",
+          "message": "Почти: после *if* о будущем стоит настоящее."
+        },
+        {
+          "match": "If rains",
+          "message": "Почти: не хватает подлежащего *it*."
+        },
+        {
+          "match": "If it rain",
+          "message": "Почти: с *it* нужен *-s*."
+        }
+      ]
+    },
+    {
+      "id": "ar-stil-i-registr-obrashchenie",
+      "type": "choice",
+      "prompt": "Вы пишете в школу и не знаете, кто прочитает письмо. Как начать?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Имени и фамилии нет.",
+        "Нужно обращение «к любому»."
+      ],
+      "solution": "***Dear Sir or Madam,*** Так начинают письмо, когда имя неизвестно. После обращения стоит запятая.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Dear School!*",
+          "correct": false,
+          "feedback": "Почти: к зданию не обращаются, и восклицательный знак не нужен."
+        },
+        {
+          "id": "b",
+          "label": "*Hi guys,*",
+          "correct": false,
+          "feedback": "Пока нет: слишком по-домашнему."
+        },
+        {
+          "id": "c",
+          "label": "*Dear Sir or Madam,*",
+          "correct": true,
+          "feedback": "Верно: имя неизвестно, тон вежливый."
+        },
+        {
+          "id": "d",
+          "label": "*Respected administration,*",
+          "correct": false,
+          "feedback": "Пока нет: это перевод с русского, по-английски так не пишут."
+        }
+      ]
+    },
+    {
+      "id": "ar-stil-i-registr-sozhaleyu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вежливо начните плохую новость двумя словами: *I'm ___ we're closed.* Одно слово, буквально «боюсь».",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Это не страх, а сожаление.",
+        "*afr…*"
+      ],
+      "solution": "***afraid.*** *I'm afraid* смягчает плохую новость, как наше «к сожалению».",
+      "answers": [
+        "afraid"
+      ],
+      "feedback": [
+        {
+          "match": "sorry",
+          "message": "Почти: тоже мягко, но буквально «боюсь» — другое слово."
+        },
+        {
+          "match": "scared",
+          "message": "Пока нет: *scared* — по-настоящему испуганный."
+        }
+      ]
+    },
+    {
+      "id": "ar-stil-i-registr-grad",
+      "type": "choice",
+      "prompt": "«Град» рядом с «город» похоже на…",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Одно слово обычное, другое высокое и книжное.",
+        "Ищите английскую пару с тем же чувством."
+      ],
+      "solution": "***ascend* рядом с *rise*.** Смысл один, но первое звучит выше.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*ascend* рядом с *rise*",
+          "correct": true,
+          "feedback": "Верно: книжное слово рядом с домашним."
+        },
+        {
+          "id": "b",
+          "label": "*cow* рядом с *beef*",
+          "correct": false,
+          "feedback": "Почти: слои разные, но здесь разный и смысл: животное и мясо."
+        },
+        {
+          "id": "c",
+          "label": "*lift* рядом с *elevator*",
+          "correct": false,
+          "feedback": "Пока нет: это разные страны, а не разные стили."
+        }
+      ]
+    },
+    {
+      "id": "ar-stil-i-registr-sufficient",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Замените одним простым словом: *We have **sufficient** time.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«Достаточно».",
+        "Слово с немыми *gh*: читается /ɪˈnʌf/."
+      ],
+      "solution": "***enough.*** *Sufficient* — для отчёта, *enough* — для жизни.",
+      "answers": [
+        "enough",
+        "plenty of"
+      ],
+      "feedback": [
+        {
+          "match": "many",
+          "message": "Пока нет: *time* не считают, и смысл другой."
+        },
+        {
+          "match": "much",
+          "message": "Почти: это «много», а нужно «достаточно»."
+        }
+      ]
+    },
+    {
+      "id": "ar-stil-i-registr-ms",
+      "type": "choice",
+      "prompt": "Доктор Грейс Менса пишет вам: *Please call me Grace.* Как начать следующее письмо?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Она предложила перейти ближе.",
+        "После её слов титул прозвучал бы холодно."
+      ],
+      "solution": "***Dear Grace,*** Это английское «давайте на ты», и предложение лучше принять.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Dear Dr Mensah,*",
+          "correct": false,
+          "feedback": "Почти: вежливо, но теперь звучит холодно."
+        },
+        {
+          "id": "b",
+          "label": "*Dear Dr Grace,*",
+          "correct": false,
+          "feedback": "Пока нет: титул ставят с фамилией."
+        },
+        {
+          "id": "c",
+          "label": "*Grace!*",
+          "correct": false,
+          "feedback": "Почти: имя верное, но без *Dear* или *Hello* резко."
+        },
+        {
+          "id": "d",
+          "label": "*Dear Grace,*",
+          "correct": true,
+          "feedback": "Отлично: вы приняли её предложение."
+        }
+      ]
+    },
+    {
+      "id": "ar-stil-i-registr-otkryt",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Уберите лишнее, три слова: *to **carry out the opening of** the door* → *to …*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Верните глагол.",
+        "Глагол «открыть»."
+      ],
+      "solution": "***open the door.*** Глагол вместо цепочки существительных делает фразу короче и яснее.",
+      "answers": [
+        "open the door",
+        "to open the door"
+      ],
+      "feedback": [
+        {
+          "match": "opening the door",
+          "message": "Почти: после *to* стоит начальная форма *open*."
+        },
+        {
+          "match": "make the door open",
+          "message": "Почти: так длиннее. Хватит глагола *open*."
+        },
+        {
+          "match": "do open the door",
+          "message": "Почти: *do* здесь лишнее."
+        }
+      ]
+    }
+  ]
+}

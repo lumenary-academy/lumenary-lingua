@@ -1,0 +1,395 @@
+{
+  "lesson": "klassicheskaya-literatura",
+  "exercises": [
+    {
+      "id": "ar-klassicheskaya-literatura-wherefore",
+      "type": "choice",
+      "prompt": "О чём спрашивает героиня словом *wherefore*?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Слово похоже на *where*, но это ловушка.",
+        "Ответ начинался бы с «потому что»."
+      ],
+      "solution": "**О причине.** *Wherefore* значит «почему, зачем». «Где» было бы *where*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "О месте: где?",
+          "correct": false,
+          "feedback": "Пока нет: так кажется из-за *where*. Но *wherefore* спрашивает о другом."
+        },
+        {
+          "id": "b",
+          "label": "О времени: когда?",
+          "correct": false,
+          "feedback": "Пока нет: «когда» — это *when*."
+        },
+        {
+          "id": "c",
+          "label": "О причине: почему?",
+          "correct": true,
+          "feedback": "Верно: *wherefore* — «почему»."
+        },
+        {
+          "id": "d",
+          "label": "О человеке: кто?",
+          "correct": false,
+          "feedback": "Пока нет: «кто» — это *who*."
+        }
+      ]
+    },
+    {
+      "id": "ar-klassicheskaya-literatura-ne-znayu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Перепишите на современный английский, коротко: *I know not.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Сегодня глаголу в отрицании нужен помощник.",
+        "Помощник — *do*, и он сливается с *not*."
+      ],
+      "solution": "***I don't know.*** Раньше *not* стояло после глагола, как в этой фразе. Сегодня нужно *do*.",
+      "answers": [
+        "I don't know",
+        "I do not know"
+      ],
+      "feedback": [
+        {
+          "match": "I not know",
+          "message": "Почти: порядок другой, но помощника ещё нет: *I **do** not know*."
+        },
+        {
+          "match": "I know nothing",
+          "message": "Почти: это «я ничего не знаю». Нужно просто «не знаю»."
+        },
+        {
+          "match": "I no know",
+          "message": "Почти: отрицание строится с *do not*."
+        }
+      ]
+    },
+    {
+      "id": "ar-klassicheskaya-literatura-ty-ili-vy",
+      "type": "choice",
+      "prompt": "Мать говорит ребёнку в пьесе: *Thou art tired.* Почему *thou*, а не *you*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Вспомните, кому говорили *thou*.",
+        "Это слово близкое или далёкое?"
+      ],
+      "solution": "**Потому что ребёнок ей близкий.** *Thou* было как наше «ты». Торжественным оно стало позже.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Потому что она с ним на «ты».",
+          "correct": true,
+          "feedback": "Верно: *thou* говорили близким."
+        },
+        {
+          "id": "b",
+          "label": "Потому что она очень вежлива.",
+          "correct": false,
+          "feedback": "Пока нет: вежливым было как раз *you*."
+        },
+        {
+          "id": "c",
+          "label": "Потому что детей несколько.",
+          "correct": false,
+          "feedback": "Пока нет: *thou* — об одном человеке."
+        },
+        {
+          "id": "d",
+          "label": "Потому что она сердится.",
+          "correct": false,
+          "feedback": "Пока нет: злости в самом слове *thou* нет."
+        }
+      ]
+    },
+    {
+      "id": "ar-klassicheskaya-literatura-speaketh",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Замените старую форму современной, одним словом: *He **speaketh** softly.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Окончание *-eth* — это третье лицо.",
+        "Сегодня там стоит *-s*."
+      ],
+      "solution": "***speaks.*** *He speaketh* сегодня — *He speaks*: вместо *-eth* в третьем лице стоит *-s*.",
+      "answers": [
+        "speaks"
+      ],
+      "feedback": [
+        {
+          "match": "speak",
+          "message": "Почти: с *he* глагол кончается на *-s*."
+        },
+        {
+          "match": "spoke",
+          "message": "Почти: *-eth* — настоящее время, а не прошедшее."
+        },
+        {
+          "match": "is speaking",
+          "message": "Почти: время похожее, но *-eth* соответствует простому *-s*."
+        }
+      ]
+    },
+    {
+      "id": "ar-klassicheskaya-literatura-epokha",
+      "type": "choice",
+      "prompt": "*Whither goest thou, and what sayest thou?* К какому времени это подходит лучше всего?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Посмотрите на *thou* и *-est*, но слова вам понятны.",
+        "До 1150 года вы не узнали бы почти ничего."
+      ],
+      "solution": "**Early Modern English, 1500–1700.** Слова узнаются, но есть *thou*, *-est* и вопросы без *do*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Old English, до 1150 года",
+          "correct": false,
+          "feedback": "Пока нет: такой текст вы бы почти не поняли."
+        },
+        {
+          "id": "b",
+          "label": "Early Modern English, 1500–1700",
+          "correct": true,
+          "feedback": "Верно: *thou*, *-est* и вопрос без *do*."
+        },
+        {
+          "id": "c",
+          "label": "Английский XX века",
+          "correct": false,
+          "feedback": "Пока нет: в обычной прозе XX века вопрос строят с *do*."
+        }
+      ]
+    },
+    {
+      "id": "ar-klassicheskaya-literatura-where-going",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Перепишите на современный английский: *Where goest thou?* Используйте *going*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Thou* сегодня — *you*.",
+        "Действие идёт сейчас: *are* и форма на *-ing*."
+      ],
+      "solution": "***Where are you going?*** *Goest* — форма для *thou*. Сегодня об идущем сейчас действии спрашивают с *-ing*.",
+      "answers": [
+        "Where are you going",
+        "Where're you going",
+        "Where are you going to"
+      ],
+      "feedback": [
+        {
+          "match": "Where you going",
+          "message": "Почти: не хватает глагола: *Where **are** you going?*"
+        },
+        {
+          "match": "Where do you go",
+          "message": "Почти: это «куда вы обычно ходите». Здесь действие сейчас."
+        },
+        {
+          "match": "Where are you go",
+          "message": "Почти: нужна форма на *-ing*."
+        }
+      ]
+    },
+    {
+      "id": "ar-klassicheskaya-literatura-ironiya",
+      "type": "choice",
+      "prompt": "Почему первая фраза *Pride and Prejudice* смешная?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Сравните тон начала и смысл конца.",
+        "Начало обещает научный закон."
+      ],
+      "solution": "**Торжественное начало ведёт к бытовой мысли.** Фраза обещает великую истину, а говорит то, о чём судачат соседи.",
+      "options": [
+        {
+          "id": "a",
+          "label": "В ней есть игра слов.",
+          "correct": false,
+          "feedback": "Пока нет: слова употреблены в обычных значениях."
+        },
+        {
+          "id": "b",
+          "label": "В ней ошибка в грамматике.",
+          "correct": false,
+          "feedback": "Пока нет: так тогда писали."
+        },
+        {
+          "id": "c",
+          "label": "В ней шутит сам герой.",
+          "correct": false,
+          "feedback": "Пока нет: это говорит рассказчик, и всерьёз на вид."
+        },
+        {
+          "id": "d",
+          "label": "Торжественное начало ведёт к бытовой мысли.",
+          "correct": true,
+          "feedback": "Отлично: разница тона и рождает иронию."
+        }
+      ]
+    },
+    {
+      "id": "ar-klassicheskaya-literatura-in-want-of",
+      "type": "text",
+      "lang": "en",
+      "prompt": "*He is in **want** of advice.* Замените *want* современным словом из четырёх букв с тем же смыслом.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "В старых книгах *want* — не «хотеть».",
+        "Слово значит «нужда» и начинается с *n*."
+      ],
+      "solution": "***need.*** *In want of* значит «нуждается в», сегодня *in need of*.",
+      "answers": [
+        "need"
+      ],
+      "feedback": [
+        {
+          "match": "wish",
+          "message": "Почти: *wish* — желание. Здесь человеку чего-то не хватает."
+        },
+        {
+          "match": "lack",
+          "message": "Почти: смысл близкий, но скажите «нуждаться»: слово на *n*."
+        }
+      ]
+    },
+    {
+      "id": "ar-klassicheskaya-literatura-govorili",
+      "type": "choice",
+      "prompt": "В переводе Гарнетт «Говорили, что…» стало *It was said that…* Почему?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "У русского глагола нет подлежащего. Может ли так быть по-английски?",
+        "Кто говорил, неважно."
+      ],
+      "solution": "**По-английски нужно подлежащее, а кто говорил, неважно.** Пассивный залог с *it* решает обе задачи.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Потому что так короче.",
+          "correct": false,
+          "feedback": "Пока нет: английская фраза даже длиннее."
+        },
+        {
+          "id": "b",
+          "label": "По-английски нужно подлежащее, а кто говорил, неважно.",
+          "correct": true,
+          "feedback": "Верно: пассив с *it* занимает место подлежащего."
+        },
+        {
+          "id": "c",
+          "label": "Потому что *people said* сказать нельзя.",
+          "correct": false,
+          "feedback": "Почти: *People said* тоже возможно, но звучит проще и конкретнее."
+        }
+      ]
+    },
+    {
+      "id": "ar-klassicheskaya-literatura-v-podlinnike",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, начиная с *I read*: **Я читаю Чехова в подлиннике.** (*Chekhov*, *original*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«В подлиннике» — три слова по-английски.",
+        "Перед *original* нужен артикль."
+      ],
+      "solution": "***I read Chekhov in the original.*** С *original* нужно *the*, а с *translation* артикля нет: *in translation*.",
+      "answers": [
+        "I read Chekhov in the original",
+        "I read Chekhov in the original Russian"
+      ],
+      "feedback": [
+        {
+          "match": "I read Chekhov in original",
+          "message": "Почти: не хватает артикля: *in **the** original*."
+        },
+        {
+          "match": "I read the Chekhov in the original",
+          "message": "Почти: перед именем автора артикль не нужен."
+        },
+        {
+          "match": "I read Chekhov in an original",
+          "message": "Почти: подлинник один, поэтому *the*."
+        }
+      ]
+    },
+    {
+      "id": "ar-klassicheskaya-literatura-ritm",
+      "type": "choice",
+      "prompt": "Сколько ударных слогов в строке *I took the early train to see the sea*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Прочитайте вслух и постучите на сильных слогах.",
+        "Это размер, который любил Шекспир."
+      ],
+      "solution": "**Пять.** i TOOK the EAR-ly TRAIN to SEE the SEA. Это пятистопный ямб.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Четыре",
+          "correct": false,
+          "feedback": "Почти: четыре удара в ямбе «Онегина». Постучите ещё раз."
+        },
+        {
+          "id": "b",
+          "label": "Десять",
+          "correct": false,
+          "feedback": "Пока нет: десять — это все слоги, а сильный каждый второй."
+        },
+        {
+          "id": "c",
+          "label": "Пять",
+          "correct": true,
+          "feedback": "Верно: пять сильных слогов, через один."
+        }
+      ]
+    },
+    {
+      "id": "ar-klassicheskaya-literatura-thou-art",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите старой формой, с *thou*: **Ты мой друг.** (Друг — *friend*.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Форма *be* для *thou* особая.",
+        "*Are* было бы с *you*, а с *thou* — *art*."
+      ],
+      "solution": "***Thou art my friend.*** С *thou* глагол *be* — *art*. Сегодня: *You are my friend*.",
+      "answers": [
+        "Thou art my friend"
+      ],
+      "feedback": [
+        {
+          "match": "Thou are my friend",
+          "message": "Почти: с *thou* говорили не *are*, а *art*."
+        },
+        {
+          "match": "Thou is my friend",
+          "message": "Почти: для *thou* была особая форма, *art*."
+        },
+        {
+          "match": "You are my friend",
+          "message": "Пока нет: это сегодняшняя фраза. Попробуйте со старым «ты», *thou*."
+        }
+      ]
+    }
+  ]
+}

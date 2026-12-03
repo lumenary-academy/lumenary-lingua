@@ -1,0 +1,468 @@
+{
+  "lesson": "kosvennaya-rech",
+  "exercises": [
+    {
+      "id": "ar-kosvennaya-rech-tell",
+      "type": "choice",
+      "prompt": "*Anna ___ us that the bakery was closed.* (Анна **сказала нам**, что пекарня закрыта.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Сразу после пропуска стоит человек: *us*.",
+        "Какой глагол любит человека рядом?"
+      ],
+      "solution": "***told***: сразу после *tell* стоит человек. После *say* понадобилось бы *to us*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*told*",
+          "correct": true,
+          "feedback": "Верно: *told us*."
+        },
+        {
+          "id": "b",
+          "label": "*said*",
+          "correct": false,
+          "feedback": "Почти: после *said* человек стоит только с *to*."
+        },
+        {
+          "id": "c",
+          "label": "*spoke*",
+          "correct": false,
+          "feedback": "Пока нет: *speak* не вводит пересказ."
+        },
+        {
+          "id": "d",
+          "label": "*talked*",
+          "correct": false,
+          "feedback": "Пока нет: *talk* — «разговаривать»."
+        }
+      ]
+    },
+    {
+      "id": "ar-kosvennaya-rech-kholodno",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Максим сказал: *I'm cold.* Перескажите, начиная с *Maxim said*: **Максим сказал, что ему холодно.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "После *said* глагол делает шаг назад.",
+        "*I'm* становится *he was*."
+      ],
+      "solution": "***Maxim said he was cold.*** *Am* сдвинулось в *was*, *I* стало *he*. *That* можно добавить.",
+      "answers": [
+        "Maxim said he was cold",
+        "Maxim said that he was cold"
+      ],
+      "feedback": [
+        {
+          "match": "Maxim said he is cold",
+          "message": "Почти: так можно сказать, если ему холодно и сейчас. Здесь сделайте шаг назад: *was*."
+        },
+        {
+          "match": "Maxim said, that he was cold",
+          "message": "Почти: запятая перед *that* по-английски не нужна."
+        },
+        {
+          "match": "Maxim said he had cold",
+          "message": "Почти: «холодно» — с *be*: *he was cold*."
+        },
+        {
+          "match": "Maxim said I was cold",
+          "message": "Почти: холодно Максиму, а не вам: *he*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kosvennaya-rech-pozvonit",
+      "type": "choice",
+      "prompt": "**Гульнара сказала, что позвонит в субботу.** Разговор был давно. Что выбрать?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Она сказала: *I'll call on Saturday.*",
+        "*Will* делает шаг назад."
+      ],
+      "solution": "***Gulnara said she would call on Saturday.*** *Will* после *said* становится *would*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Gulnara said she calls on Saturday.*",
+          "correct": false,
+          "feedback": "Пока нет: это «звонит по субботам», а речь о будущем звонке."
+        },
+        {
+          "id": "b",
+          "label": "*Gulnara said she had called on Saturday.*",
+          "correct": false,
+          "feedback": "Почти: это «сказала, что звонила»."
+        },
+        {
+          "id": "c",
+          "label": "*Gulnara said she would call on Saturday.*",
+          "correct": true,
+          "feedback": "Верно: *will* стало *would*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kosvennaya-rech-gde-rabotaet",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, начиная с *They asked*: **Они спросили, где работает Катя.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Порядок слов обычный, без *do* и *did*.",
+        "*Works* делает шаг назад: *worked*."
+      ],
+      "solution": "***They asked where Katya worked.*** Сначала подлежащее, потом глагол; перестановки и *did* нет.",
+      "answers": [
+        "They asked where Katya worked",
+        "They asked where Katya works",
+        "They asked me where Katya worked",
+        "They asked us where Katya worked",
+        "They asked me where Katya works",
+        "They asked us where Katya works"
+      ],
+      "feedback": [
+        {
+          "match": "They asked where did Katya work",
+          "message": "Почти: в косвенном вопросе нет *did*: *where Katya worked*."
+        },
+        {
+          "match": "They asked where does Katya work",
+          "message": "Почти: в косвенном вопросе нет *does*."
+        },
+        {
+          "match": "They asked where worked Katya",
+          "message": "Почти: подлежащее стоит перед глаголом."
+        },
+        {
+          "match": "They asked, where Katya worked",
+          "message": "Почти: запятая здесь не нужна."
+        }
+      ]
+    },
+    {
+      "id": "ar-kosvennaya-rech-muzey",
+      "type": "choice",
+      "prompt": "Вы вежливо спрашиваете прохожего, **где музей**. Какая фраза построена правильно?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Перестановка нужна только в первой части.",
+        "Во второй — обычный порядок: подлежащее, потом *is*."
+      ],
+      "solution": "***Could you tell me where the museum is?*** Вопрос уже задан словами *Could you*, дальше порядок обычный.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Could you tell me where is the museum?*",
+          "correct": false,
+          "feedback": "Почти: вторая перестановка лишняя: *the museum is*."
+        },
+        {
+          "id": "b",
+          "label": "*Could you tell me where the museum is?*",
+          "correct": true,
+          "feedback": "Отлично: одна перестановка, в начале."
+        },
+        {
+          "id": "c",
+          "label": "*Could you say me where the museum is?*",
+          "correct": false,
+          "feedback": "Почти: порядок верный, но человек сразу после глагола — это *tell*."
+        },
+        {
+          "id": "d",
+          "label": "*You could tell me where does the museum is?*",
+          "correct": false,
+          "feedback": "Пока нет: в первой части нужна перестановка, а *does* не нужно."
+        }
+      ]
+    },
+    {
+      "id": "ar-kosvennaya-rech-li",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Врач спросил Тимура: *Are you tired?* Перескажите одной фразой, начиная с *The doctor asked Timur if*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "После *if* — обычный порядок слов.",
+        "*You* становится *he*, *are* — *was*."
+      ],
+      "solution": "***The doctor asked Timur if he was tired.*** «Ли» — *if*, дальше подлежащее *he* и сдвиг *are → was*.",
+      "answers": [
+        "The doctor asked Timur if he was tired"
+      ],
+      "feedback": [
+        {
+          "match": "The doctor asked Timur if was he tired",
+          "message": "Почти: после *if* порядок обычный: *he was*."
+        },
+        {
+          "match": "The doctor asked Timur if he is tired",
+          "message": "Почти: после *asked* сделайте шаг назад: *was*."
+        },
+        {
+          "match": "The doctor asked Timur if you are tired",
+          "message": "Почти: вопрос был о Тимуре: *he*, и шаг назад: *was*."
+        },
+        {
+          "match": "The doctor asked Timur if are you tired",
+          "message": "Почти: порядок обычный, и речь о Тимуре: *he was*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kosvennaya-rech-chtoby",
+      "type": "choice",
+      "prompt": "**Соседка попросила, чтобы мы закрыли калитку.** Что выбрать?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Чтобы» здесь не переводят словом *that*.",
+        "Формула: *ask* + человек + *to* + глагол."
+      ],
+      "solution": "***Our neighbour asked us to close the gate.*** Просьба — *ask* + человек + *to*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Our neighbour asked that we closed the gate.*",
+          "correct": false,
+          "feedback": "Почти: вместо «чтобы» — человек и *to*."
+        },
+        {
+          "id": "b",
+          "label": "*Our neighbour asked us close the gate.*",
+          "correct": false,
+          "feedback": "Почти: не хватает *to*."
+        },
+        {
+          "id": "c",
+          "label": "*Our neighbour said us to close the gate.*",
+          "correct": false,
+          "feedback": "Пока нет: после *said* человек сразу не стоит, а просьба — это *ask*."
+        },
+        {
+          "id": "d",
+          "label": "*Our neighbour asked us to close the gate.*",
+          "correct": true,
+          "feedback": "Верно: *asked us to close*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kosvennaya-rech-ne-zabud",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте два слова: *Mum told Sonya ___ forget her scarf.* (Мама велела Соне **не** забыть шарф.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Don't* здесь не нужно.",
+        "*Not* стоит перед *to*."
+      ],
+      "solution": "***not to***: *told Sonya not to forget*. В пересказе просьбы *not* стоит перед *to*.",
+      "answers": [
+        "not to"
+      ],
+      "feedback": [
+        {
+          "match": "to not",
+          "message": "Почти: слова верные, но обычный порядок — *not to*."
+        },
+        {
+          "match": "don't",
+          "message": "Почти: *don't* — в прямой речи. В пересказе нужны два слова."
+        },
+        {
+          "match": "to don't",
+          "message": "Почти: вместо *don't* — просто *not*, и оно стоит раньше."
+        }
+      ]
+    },
+    {
+      "id": "ar-kosvennaya-rech-obyasnite",
+      "type": "choice",
+      "prompt": "Как попросить: **Объясните мне эту задачу, пожалуйста**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "После *explain* сначала вещь, а не человек.",
+        "Человек стоит с *to*."
+      ],
+      "solution": "***Could you explain this problem to me, please?*** После *explain* — вещь, а потом *to me*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Could you explain me this problem, please?*",
+          "correct": false,
+          "feedback": "Почти: человек сразу после *explain* не стоит."
+        },
+        {
+          "id": "b",
+          "label": "*Could you explain to this problem me, please?*",
+          "correct": false,
+          "feedback": "Почти: *to* нужно перед человеком: *to me*."
+        },
+        {
+          "id": "c",
+          "label": "*Could you explain this problem to me, please?*",
+          "correct": true,
+          "feedback": "Верно: вещь, потом *to me*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kosvennaya-rech-predlozhila",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте глагол *walk* в нужной форме (одно слово): *Vera suggested ___ along the river.* (Вера **предложила погулять** вдоль реки.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "После *suggest* нет *to*.",
+        "Нужна форма на *-ing*."
+      ],
+      "solution": "***walking***: после *suggest* глагол стоит в форме на *-ing* (её называют герундием).",
+      "answers": [
+        "walking"
+      ],
+      "feedback": [
+        {
+          "match": "to walk",
+          "message": "Почти: после *suggest* нет *to*. Нужна форма на *-ing*."
+        },
+        {
+          "match": "walk",
+          "message": "Почти: добавьте *-ing*."
+        },
+        {
+          "match": "us to walk",
+          "message": "Почти: *suggest* не берёт человека и *to*. Одно слово на *-ing*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kosvennaya-rech-nakanune",
+      "type": "choice",
+      "prompt": "В мае Денис сказал: *I saw a fox yesterday.* Сейчас июль. Как пересказать?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Saw* делает шаг назад.",
+        "«Вчера» от того дня — уже не *yesterday*."
+      ],
+      "solution": "***Denis said he had seen a fox the day before.*** *Saw* становится *had seen*, *yesterday* — *the day before*, «накануне».",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Denis said he had seen a fox the day before.*",
+          "correct": true,
+          "feedback": "Отлично: и глагол, и слово времени сдвинуты."
+        },
+        {
+          "id": "b",
+          "label": "*Denis said he had seen a fox yesterday.*",
+          "correct": false,
+          "feedback": "Почти: сейчас июль, и *yesterday* значило бы вчера, в июле."
+        },
+        {
+          "id": "c",
+          "label": "*Denis said he sees a fox the day before.*",
+          "correct": false,
+          "feedback": "Пока нет: *saw* сдвигается назад: *had seen*."
+        },
+        {
+          "id": "d",
+          "label": "*Denis said he would see a fox the next day.*",
+          "correct": false,
+          "feedback": "Пока нет: это «сказал, что увидит на следующий день»."
+        }
+      ]
+    },
+    {
+      "id": "ar-kosvennaya-rech-obeshchal",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с глаголами *promise* и *write*: **Рустам обещал написать нам.** (Рустам — *Rustam*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "После *promise* — *to* и глагол, или целая фраза с *would*.",
+        "«Написать нам» — *write to us*."
+      ],
+      "solution": "***Rustam promised to write to us.*** После *promise* — *to* и глагол. Можно и *Rustam promised he would write to us*.",
+      "answers": [
+        "Rustam promised to write to us",
+        "Rustam promised to write us",
+        "Rustam promised he would write to us",
+        "Rustam promised that he would write to us",
+        "Rustam promised he'd write to us",
+        "Rustam promised that he'd write to us",
+        "Rustam promised us that he would write to us",
+        "Rustam promised us he would write"
+      ],
+      "feedback": [
+        {
+          "match": "Rustam promised he will write to us",
+          "message": "Почти: после *promised* сделайте шаг назад: *would*."
+        },
+        {
+          "match": "Rustam promised write to us",
+          "message": "Почти: не хватает *to* перед *write*."
+        },
+        {
+          "match": "Rustam promised writing to us",
+          "message": "Почти: после *promise* — не *-ing*, а *to* и глагол."
+        },
+        {
+          "match": "Rustam promises to write to us",
+          "message": "Почти: «обещал» — прошедшее: *promised*."
+        }
+      ]
+    },
+    {
+      "id": "ar-kosvennaya-rech-bolela",
+      "type": "choice",
+      "prompt": "Что значит *Olga said she had been ill*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Had been* смотрит ещё дальше назад, чем *said*.",
+        "«Болеет» в пересказе было бы *was ill*."
+      ],
+      "solution": "**Ольга сказала, что болела.** *Had been* — болела ещё до разговора. «Сказала, что болеет» — *said she was ill*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ольга сказала, что болеет.",
+          "correct": false,
+          "feedback": "Почти: это было бы *said she was ill*."
+        },
+        {
+          "id": "b",
+          "label": "Ольга сказала, что заболеет.",
+          "correct": false,
+          "feedback": "Пока нет: будущее в пересказе — *would be ill*."
+        },
+        {
+          "id": "c",
+          "label": "Ольге сказали, что она больна.",
+          "correct": false,
+          "feedback": "Пока нет: «Ольге сказали» — *Olga was told*."
+        },
+        {
+          "id": "d",
+          "label": "Ольга сказала, что болела раньше.",
+          "correct": true,
+          "feedback": "Отлично: *had been* — до разговора."
+        }
+      ]
+    }
+  ]
+}

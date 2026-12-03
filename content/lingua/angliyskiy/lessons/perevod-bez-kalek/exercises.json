@@ -1,0 +1,402 @@
+{
+  "lesson": "perevod-bez-kalek",
+  "exercises": [
+    {
+      "id": "ar-perevod-bez-kalek-ne-spitsya",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с *can't*: **Мне не спится.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Кому не спится? Он и будет подлежащим.",
+        "*I can't…*"
+      ],
+      "solution": "***I can't sleep.*** «Мне» стало *I*, а безличность передало *can't*.",
+      "answers": [
+        "I can't sleep",
+        "I cannot sleep",
+        "I can not sleep",
+        "I can't get to sleep"
+      ],
+      "feedback": [
+        {
+          "match": "To me not sleeps",
+          "message": "Пока нет: это русская фраза по частям. Начните с *I*."
+        },
+        {
+          "match": "I don't sleep",
+          "message": "Почти: это «я не сплю вообще». Не получается — *can't*."
+        }
+      ]
+    },
+    {
+      "id": "ar-perevod-bez-kalek-nazyvaetsya",
+      "type": "choice",
+      "prompt": "Как спросить: **Как это называется по-английски?**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "По-русски «как», а по-английски?",
+        "*What … called?*"
+      ],
+      "solution": "***What is this called in English?*** Русское «как» здесь — *what*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*How is this called in English?*",
+          "correct": false,
+          "feedback": "Почти: русское «как» подсказывает *how*, но нужен *what*."
+        },
+        {
+          "id": "b",
+          "label": "*What is this called in English?*",
+          "correct": true,
+          "feedback": "Верно: *what* и *called*."
+        },
+        {
+          "id": "c",
+          "label": "*What calls this in English?*",
+          "correct": false,
+          "feedback": "Пока нет: так выходит, что это кого-то зовёт."
+        }
+      ]
+    },
+    {
+      "id": "ar-perevod-bez-kalek-ved",
+      "type": "choice",
+      "prompt": "Как передать «ведь»: **Вы ведь живёте в Риге?**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Отдельного слова не нужно.",
+        "Поможет хвостик в конце."
+      ],
+      "solution": "***You live in Riga, don't you?*** Хвостик просит согласиться, как наше «ведь».",
+      "options": [
+        {
+          "id": "a",
+          "label": "*You after all live in Riga?*",
+          "correct": false,
+          "feedback": "Почти: *after all* — другое «ведь», для довода. Здесь нужен хвостик."
+        },
+        {
+          "id": "b",
+          "label": "*You live indeed in Riga?*",
+          "correct": false,
+          "feedback": "Пока нет: так не говорят, и порядок странный."
+        },
+        {
+          "id": "c",
+          "label": "*You live in Riga, don't you?*",
+          "correct": true,
+          "feedback": "Отлично: хвостик с голосом вниз."
+        },
+        {
+          "id": "d",
+          "label": "*Do you live ved in Riga?*",
+          "correct": false,
+          "feedback": "Пока нет: такого слова в английском нет."
+        }
+      ]
+    },
+    {
+      "id": "ar-perevod-bez-kalek-ya-zhe-govorila",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Готовая фраза из четырёх слов, начните с *I told*: **Я же говорила!**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Последнее слово — «так».",
+        "*I told you …*"
+      ],
+      "solution": "***I told you so!*** Целиком заменяет «Я же говорил!», «Я же говорила!».",
+      "answers": [
+        "I told you so"
+      ],
+      "feedback": [
+        {
+          "match": "I told you that",
+          "message": "Почти: последнее слово — «так»."
+        },
+        {
+          "match": "I said you so",
+          "message": "Почти: человеку «сказать» — *tell*: *I told you*."
+        },
+        {
+          "match": "I told you",
+          "message": "Почти: так тоже говорят, но нужны четыре слова."
+        }
+      ]
+    },
+    {
+      "id": "ar-perevod-bez-kalek-zachitatsya",
+      "type": "choice",
+      "prompt": "**Нина зачиталась и пропустила остановку.** Какой перевод живой?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Приставка «за-» рассказывает, что Нина забыла обо всём.",
+        "Ищите «потерялась в книге»."
+      ],
+      "solution": "***Nina got so lost in her book that she missed her stop.*** Приставку передали словами *got lost in*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Nina read and missed her stop.*",
+          "correct": false,
+          "feedback": "Почти: факт верный, но «за-» потерялось."
+        },
+        {
+          "id": "b",
+          "label": "*Nina got so lost in her book that she missed her stop.*",
+          "correct": true,
+          "feedback": "Верно: увлечённость передана."
+        },
+        {
+          "id": "c",
+          "label": "*Nina overread herself and missed the stop.*",
+          "correct": false,
+          "feedback": "Пока нет: такого глагола нет."
+        },
+        {
+          "id": "d",
+          "label": "*Nina began to read and missed a bus stop.*",
+          "correct": false,
+          "feedback": "Почти: «за-» здесь не «начала», а «увлеклась»."
+        }
+      ]
+    },
+    {
+      "id": "ar-perevod-bez-kalek-khochetsya",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с *feel like*: **Хочется супа.** (Начните с *I*, суп — *some soup*.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "После *feel like* сразу предмет.",
+        "*I feel like…*"
+      ],
+      "solution": "***I feel like some soup.*** *Feel like* — «хочется», и хозяин у фразы есть: *I*.",
+      "answers": [
+        "I feel like some soup",
+        "I feel like having some soup",
+        "I feel like eating some soup"
+      ],
+      "feedback": [
+        {
+          "match": "I feel like a soup",
+          "message": "Почти: задание просит *some soup*: суп не считают."
+        },
+        {
+          "match": "I want some soup",
+          "message": "Почти: смысл близкий, но нужен *feel like*."
+        },
+        {
+          "match": "It feels like some soup",
+          "message": "Пока нет: это «на ощупь похоже на суп»."
+        }
+      ]
+    },
+    {
+      "id": "ar-perevod-bez-kalek-toska",
+      "type": "choice",
+      "prompt": "Арман в Торонто вспоминает горы: **тоска по дому**. Что точнее?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Речь о доме, а не о скуке.",
+        "Слово составное."
+      ],
+      "solution": "***He's homesick.*** О тоске по дому говорят *homesick* или *longing for home*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*He's bored.*",
+          "correct": false,
+          "feedback": "Почти: это тоска-скука."
+        },
+        {
+          "id": "b",
+          "label": "*He's dull.*",
+          "correct": false,
+          "feedback": "Пока нет: это «он скучный»."
+        },
+        {
+          "id": "c",
+          "label": "*He's angry at home.*",
+          "correct": false,
+          "feedback": "Пока нет: никто не сердится."
+        },
+        {
+          "id": "d",
+          "label": "*He's homesick.*",
+          "correct": true,
+          "feedback": "Верно: скучает по дому."
+        }
+      ]
+    },
+    {
+      "id": "ar-perevod-bez-kalek-zaydu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "«Зайти по дороге, ненадолго» — глагол *drop* и частица. Вставьте: *I'll ___ ___ tomorrow.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Частица — «в, внутрь».",
+        "*drop i…*"
+      ],
+      "solution": "***drop in.*** *Drop in* — зайти ненадолго, без особого приглашения. Говорят и *drop by*.",
+      "answers": [
+        "drop in",
+        "drop by",
+        "drop round",
+        "drop around"
+      ],
+      "feedback": [
+        {
+          "match": "drop on",
+          "message": "Почти: частица другая: *in* или *by*."
+        },
+        {
+          "match": "drop to",
+          "message": "Почти: нужна частица *in* или *by*."
+        },
+        {
+          "match": "go in",
+          "message": "Почти: это «войти». Задание просит *drop*."
+        }
+      ]
+    },
+    {
+      "id": "ar-perevod-bez-kalek-chayku",
+      "type": "choice",
+      "prompt": "Бабушка говорит: **Чайку?** Где тепло уменьшительного слова сохранилось?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Размер чашки не важен.",
+        "Тепло ушло в слово рядом."
+      ],
+      "solution": "***How about a nice cup of tea?*** *Nice* и мягкий вопрос заменяют суффикс.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*A little tea?*",
+          "correct": false,
+          "feedback": "Почти: получилось «немного чая», а речь не о количестве."
+        },
+        {
+          "id": "b",
+          "label": "*Small tea?*",
+          "correct": false,
+          "feedback": "Пока нет: так выйдет маленький чай."
+        },
+        {
+          "id": "c",
+          "label": "*How about a nice cup of tea?*",
+          "correct": true,
+          "feedback": "Отлично: тепло на месте."
+        },
+        {
+          "id": "d",
+          "label": "*Do you require tea?*",
+          "correct": false,
+          "feedback": "Пока нет: *require* — слово из документа."
+        }
+      ]
+    },
+    {
+      "id": "ar-perevod-bez-kalek-kleylo",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Замените одним глаголом: *Let's **go on foot**.* → *Let's ___.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«Пешком» уже внутри глагола.",
+        "Четыре буквы, *l* молчит."
+      ],
+      "solution": "***walk.*** *Walk* значит «идти пешком», добавлять ничего не нужно.",
+      "answers": [
+        "walk"
+      ],
+      "feedback": [
+        {
+          "match": "go",
+          "message": "Почти: *go* не говорит, что пешком."
+        },
+        {
+          "match": "walking",
+          "message": "Почти: после *let's* нужна начальная форма."
+        }
+      ]
+    },
+    {
+      "id": "ar-perevod-bez-kalek-do-eat",
+      "type": "choice",
+      "prompt": "Что в английском тексте передало «уж» из «Ты уж поешь»?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*Do eat properly.*",
+        "Обычно в просьбе *do* нет."
+      ],
+      "solution": "***Do* с ударением.** Оно делает просьбу настойчивой и тёплой.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Do* с ударением",
+          "correct": true,
+          "feedback": "Верно: *Do eat!* — «Ты уж поешь!»"
+        },
+        {
+          "id": "b",
+          "label": "Слово *already*",
+          "correct": false,
+          "feedback": "Почти: словарь даёт «уж — уже», но смысл здесь другой."
+        },
+        {
+          "id": "c",
+          "label": "Слово *properly*",
+          "correct": false,
+          "feedback": "Почти: это «как следует», а «уж» — раньше."
+        }
+      ]
+    },
+    {
+      "id": "ar-perevod-bez-kalek-ponyatno",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переставьте в английский порядок: *It became **to me clear**.* → *It became …* (Три слова.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Сначала прилагательное.",
+        "«Мне» уходит в конец: *to me*."
+      ],
+      "solution": "***clear to me.*** После *became* сразу стоит прилагательное. Ещё проще — *I understood*.",
+      "answers": [
+        "clear to me",
+        "It became clear to me"
+      ],
+      "feedback": [
+        {
+          "match": "to me clear",
+          "message": "Пока нет: это русский порядок."
+        },
+        {
+          "match": "clear for me",
+          "message": "Почти: здесь *to me*."
+        },
+        {
+          "match": "me clear",
+          "message": "Пока нет: не хватает *to*, и порядок другой."
+        }
+      ]
+    }
+  ]
+}

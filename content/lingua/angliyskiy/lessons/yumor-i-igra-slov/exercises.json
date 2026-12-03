@@ -1,0 +1,376 @@
+{
+  "lesson": "yumor-i-igra-slov",
+  "exercises": [
+    {
+      "id": "ar-yumor-i-igra-slov-knock",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вам говорят: *Knock, knock.* Что вы отвечаете?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Это вопрос, и он всегда один и тот же.",
+        "«Кто там?»"
+      ],
+      "solution": "***Who's there?*** Вторая реплика игры всегда такая. Следующая ваша — имя и *who*.",
+      "answers": [
+        "Who's there",
+        "Who is there"
+      ],
+      "feedback": [
+        {
+          "match": "Who there",
+          "message": "Почти: не хватает *is*: *Who's there?*"
+        },
+        {
+          "match": "Who is it",
+          "message": "Почти: так спрашивают в жизни, а в игре говорят *Who's there?*"
+        },
+        {
+          "match": "Come in",
+          "message": "Пока нет: так игра сразу кончится. Нужен вопрос."
+        }
+      ]
+    },
+    {
+      "id": "ar-yumor-i-igra-slov-not-bad",
+      "type": "choice",
+      "prompt": "Шотландский учитель прочитал ваше сочинение и говорит: *Not bad at all.* Что он думает?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Он сдержан, а слова *at all* усиливают.",
+        "Это преуменьшение."
+      ],
+      "solution": "**Сочинение очень хорошее.** *Not bad at all* от сдержанного человека — высокая похвала.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Сочинение слабое, но не ужасное.",
+          "correct": false,
+          "feedback": "Почти: так слышит русское ухо. На деле это похвала."
+        },
+        {
+          "id": "b",
+          "label": "Он его не дочитал.",
+          "correct": false,
+          "feedback": "Пока нет: об этом он ничего не говорит."
+        },
+        {
+          "id": "c",
+          "label": "Сочинение очень хорошее.",
+          "correct": true,
+          "feedback": "Верно: преуменьшение, которое хвалит."
+        }
+      ]
+    },
+    {
+      "id": "ar-yumor-i-igra-slov-pun",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Как одним коротким словом называется игра слов? (Три буквы.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Слово начинается с *p*.",
+        "*No ___ intended.*"
+      ],
+      "solution": "***pun.*** Так называют игру слов, построенную на звуке или на двух значениях. Можно и длиннее: *a play on words*.",
+      "answers": [
+        "pun",
+        "a pun"
+      ],
+      "feedback": [
+        {
+          "match": "joke",
+          "message": "Почти: *joke* — любая шутка. Нужно слово именно об игре слов."
+        },
+        {
+          "match": "game",
+          "message": "Пока нет: *game* — игра с правилами."
+        }
+      ]
+    },
+    {
+      "id": "ar-yumor-i-igra-slov-suit",
+      "type": "choice",
+      "prompt": "*The tailor's advice didn't suit me.* На чём стоит шутка?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Чем занимается портной?",
+        "Одно слово здесь и вещь, и глагол."
+      ],
+      "solution": "**На двух значениях слова *suit*.** Это костюм и глагол «подходить».",
+      "options": [
+        {
+          "id": "a",
+          "label": "На двух значениях *suit*: костюм и «подходить».",
+          "correct": true,
+          "feedback": "Верно: портной, костюм и неподходящий совет."
+        },
+        {
+          "id": "b",
+          "label": "На том, что *tailor* звучит как *tail*.",
+          "correct": false,
+          "feedback": "Пока нет: звуки похожи, но смешно не это."
+        },
+        {
+          "id": "c",
+          "label": "На ошибке в грамматике.",
+          "correct": false,
+          "feedback": "Пока нет: грамматика верная."
+        }
+      ]
+    },
+    {
+      "id": "ar-yumor-i-igra-slov-ne-ponyal",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Скажите коротко и разговорно, с глаголом *get*: **Я не понимаю шутку.** (*I don't … it.*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Глагол *get* здесь значит «понять».",
+        "Всего четыре слова вместе с *it*."
+      ],
+      "solution": "***I don't get it.*** *Get* о шутке значит «понять, в чём соль».",
+      "answers": [
+        "I don't get it",
+        "I do not get it",
+        "I don't get the joke",
+        "I do not get the joke"
+      ],
+      "feedback": [
+        {
+          "match": "I don't get",
+          "message": "Почти: нужно ещё *it*."
+        },
+        {
+          "match": "I didn't get it",
+          "message": "Почти: это о прошлом, а задание о настоящем."
+        }
+      ]
+    },
+    {
+      "id": "ar-yumor-i-igra-slov-bored",
+      "type": "choice",
+      "prompt": "Почему шутка *I'm bored. — Hello, Bored, I'm Dad.* не переводится на русский?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Как по-русски говорят о скуке?",
+        "В английской фразе *I'm* подходит и к чувству, и к имени."
+      ],
+      "solution": "**По-русски говорят «мне скучно», а имя так не называют.** По-английски *I'm* годится и для чувства, и для имени.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Потому что русские папы не шутят.",
+          "correct": false,
+          "feedback": "Пока нет: дело в грамматике, а не в папах."
+        },
+        {
+          "id": "b",
+          "label": "По-русски «мне скучно» не похоже на «я — такой-то».",
+          "correct": true,
+          "feedback": "Отлично: шутка держится на *I'm*."
+        },
+        {
+          "id": "c",
+          "label": "Потому что нет слова «скука».",
+          "correct": false,
+          "feedback": "Пока нет: слово есть, но фраза строится иначе."
+        }
+      ]
+    },
+    {
+      "id": "ar-yumor-i-igra-slov-tail",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Мышь говорит *a long tale*, а Алиса слышит то же по звуку слово. Напишите его: «хвост».",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Звучит как *tale*.",
+        "Пишется с *ai*."
+      ],
+      "solution": "***tail.*** *Tale* (рассказ) и *tail* (хвост) звучат одинаково: /teɪl/.",
+      "answers": [
+        "tail",
+        "a tail"
+      ],
+      "feedback": [
+        {
+          "match": "tale",
+          "message": "Почти: это «рассказ». Нужен хвост."
+        },
+        {
+          "match": "tall",
+          "message": "Пока нет: *tall* — высокий."
+        }
+      ]
+    },
+    {
+      "id": "ar-yumor-i-igra-slov-ironiya",
+      "type": "choice",
+      "prompt": "Гроза, ветер. Соседка смотрит в окно и ровным голосом говорит: *What a glorious day.* Что это?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Слова и погода не совпадают.",
+        "Голос ровный, лицо серьёзное."
+      ],
+      "solution": "**Ирония.** Говорят обратное тому, что видят, и не улыбаются.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ирония",
+          "correct": true,
+          "feedback": "Верно: слова обратны тому, что за окном."
+        },
+        {
+          "id": "b",
+          "label": "Преуменьшение",
+          "correct": false,
+          "feedback": "Почти: преуменьшение сказало бы *a bit windy*."
+        },
+        {
+          "id": "c",
+          "label": "Загадка",
+          "correct": false,
+          "feedback": "Пока нет: вопроса здесь нет."
+        }
+      ]
+    },
+    {
+      "id": "ar-yumor-i-igra-slov-another",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Расшифруйте шутку *Anna other cup of tea*: какое одно слово спрятано в *Anna other*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Произнесите быстро и слитно.",
+        "«Ещё один, ещё одна»."
+      ],
+      "solution": "***another.*** *Anna other* на слух почти *another*: «Ещё чашку чая, пожалуйста!»",
+      "answers": [
+        "another"
+      ],
+      "feedback": [
+        {
+          "match": "an other",
+          "message": "Почти: пишется в одно слово."
+        },
+        {
+          "match": "other",
+          "message": "Почти: не хватает начала: в нём спряталась Анна."
+        }
+      ]
+    },
+    {
+      "id": "ar-yumor-i-igra-slov-old-train",
+      "type": "choice",
+      "prompt": "Что значит *The young water the garden the old planted*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*The young* и *the old* — это люди.",
+        "*Water* здесь глагол."
+      ],
+      "solution": "**Молодые поливают сад, который посадили старики.** *Water* — «поливать», а «который» пропущено.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Молодая вода в саду старого растения.",
+          "correct": false,
+          "feedback": "Пока нет: *water* здесь не «вода», а действие."
+        },
+        {
+          "id": "b",
+          "label": "Старики поливают молодой сад.",
+          "correct": false,
+          "feedback": "Почти: глагол найден, а роли перепутаны."
+        },
+        {
+          "id": "c",
+          "label": "Молодые поливают сад, который посадили старики.",
+          "correct": true,
+          "feedback": "Отлично: вы прошли по дорожке до конца."
+        },
+        {
+          "id": "d",
+          "label": "Молодые и старые пьют воду в саду.",
+          "correct": false,
+          "feedback": "Пока нет: никто не пьёт."
+        }
+      ]
+    },
+    {
+      "id": "ar-yumor-i-igra-slov-ser-ezno",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Одним словом: шутит **с совершенно серьёзным лицом** (*d…*).",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Слово составное: «мёртвое» и «сковорода».",
+        "*dead* + *pan*"
+      ],
+      "solution": "***deadpan.*** *Deadpan humour* — шутить, не меняя выражения лица.",
+      "answers": [
+        "deadpan",
+        "dead-pan"
+      ],
+      "feedback": [
+        {
+          "match": "straight",
+          "message": "Почти: *keep a straight face* — близко, но нужно одно слово на *d*."
+        },
+        {
+          "match": "dead",
+          "message": "Почти: это только половина слова."
+        }
+      ]
+    },
+    {
+      "id": "ar-yumor-i-igra-slov-perevod",
+      "type": "choice",
+      "prompt": "Вы пересказываете коллеге русский каламбур, и он не переводится. Что лучше сказать?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Слово в слово не поможет.",
+        "Можно честно сказать, что это игра слов."
+      ],
+      "solution": "***It's a play on words; it doesn't translate.*** Это честно и понятно, и разговор идёт дальше.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Перевести слово в слово и подождать смеха.",
+          "correct": false,
+          "feedback": "Пока нет: смеха не будет, будет пауза."
+        },
+        {
+          "id": "b",
+          "label": "*It's a play on words; it doesn't translate.*",
+          "correct": true,
+          "feedback": "Верно: так говорят и сами англоязычные."
+        },
+        {
+          "id": "c",
+          "label": "*You don't understand Russian humour.*",
+          "correct": false,
+          "feedback": "Пока нет: это звучит как упрёк."
+        },
+        {
+          "id": "d",
+          "label": "*It's a game of words.*",
+          "correct": false,
+          "feedback": "Почти: мысль верная, но «игра слов» — *a play on words*."
+        }
+      ]
+    }
+  ]
+}

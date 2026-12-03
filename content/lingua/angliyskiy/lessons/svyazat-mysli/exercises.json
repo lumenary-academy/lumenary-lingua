@@ -1,0 +1,470 @@
+{
+  "lesson": "svyazat-mysli",
+  "exercises": [
+    {
+      "id": "ar-svyazat-mysli-hotya",
+      "type": "choice",
+      "prompt": "**Хотя автобус опоздал, мы успели на концерт.** Какая фраза построена правильно?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Сосчитайте связки: их должна быть одна.",
+        "После *despite* не бывает подлежащего с глаголом."
+      ],
+      "solution": "***Although the bus was late, we got to the concert on time.*** «Хотя… но» превращается в одну связку, а после *although* стоит целое предложение.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Although the bus was late, but we got to the concert on time.*",
+          "correct": false,
+          "feedback": "Почти: здесь две связки сразу. Оставьте одну: *although* или *but*."
+        },
+        {
+          "id": "b",
+          "label": "*Despite the bus was late, we got to the concert on time.*",
+          "correct": false,
+          "feedback": "Пока нет: после *despite* нужна вещь или *-ing*, а здесь целое предложение."
+        },
+        {
+          "id": "c",
+          "label": "*Although the bus was late, we got to the concert on time.*",
+          "correct": true,
+          "feedback": "Верно: одна связка и запятая в середине."
+        }
+      ]
+    },
+    {
+      "id": "ar-svyazat-mysli-nesmotrya",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте **одно** слово: *___ the noise, the baby slept all night.* (**Несмотря на** шум, малыш проспал всю ночь.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "После пропуска стоит вещь, *the noise*.",
+        "Это слово из второй семьи, без *of*."
+      ],
+      "solution": "***Despite***: после него вещь, *the noise*, и никакого *of*. Тремя словами было бы *In spite of*.",
+      "answers": [
+        "Despite",
+        "Notwithstanding"
+      ],
+      "feedback": [
+        {
+          "match": "Although",
+          "message": "Пока нет: после *although* нужны подлежащее и глагол, а здесь только *the noise*."
+        },
+        {
+          "match": "Despite of",
+          "message": "Почти: *of* лишнее, оно бывает только в *in spite of*."
+        },
+        {
+          "match": "In spite of",
+          "message": "Почти: смысл верный, но здесь нужно одно слово."
+        }
+      ]
+    },
+    {
+      "id": "ar-svyazat-mysli-znaki",
+      "type": "choice",
+      "prompt": "В какой фразе знаки стоят правильно?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*However* — не союз: перед ним заканчивается целое предложение.",
+        "После *however* в начале мысли тоже нужен знак."
+      ],
+      "solution": "***The path was steep; however, the view was worth it.*** Перед *however* — точка или точка с запятой, после него — запятая.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The path was steep; however, the view was worth it.*",
+          "correct": true,
+          "feedback": "Отлично: точка с запятой до *however*, запятая после."
+        },
+        {
+          "id": "b",
+          "label": "*The path was steep, however the view was worth it.*",
+          "correct": false,
+          "feedback": "Почти: так ставят знаки у русского «однако». Английскому нужна точка или точка с запятой."
+        },
+        {
+          "id": "c",
+          "label": "*The path was steep however, the view was worth it.*",
+          "correct": false,
+          "feedback": "Пока нет: первое предложение надо закончить до *however*."
+        },
+        {
+          "id": "d",
+          "label": "*The path was steep. However the view was worth it.*",
+          "correct": false,
+          "feedback": "Почти: точка верная, но после *However* нужна запятая, иначе читается «как бы ни»."
+        }
+      ]
+    },
+    {
+      "id": "ar-svyazat-mysli-iz-za",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите: **Мы остались дома из-за жары.** (начните с *We stayed at home*; жара — *the heat*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "После связки будет вещь, *the heat*.",
+        "*Because* одного мало, нужен ещё предлог."
+      ],
+      "solution": "***We stayed at home because of the heat.*** *Because* + предложение, *because of* + вещь. Официальнее — *due to the heat*.",
+      "answers": [
+        "We stayed at home because of the heat",
+        "We stayed at home due to the heat",
+        "We stayed at home owing to the heat",
+        "We stayed at home on account of the heat",
+        "We stayed home because of the heat",
+        "We stayed home due to the heat"
+      ],
+      "feedback": [
+        {
+          "match": "We stayed at home because the heat",
+          "message": "Почти: перед вещью нужно *because of*."
+        },
+        {
+          "match": "We stayed at home because of heat",
+          "message": "Почти: речь об этой жаре, нужен *the*."
+        },
+        {
+          "match": "We stayed at home thanks to the heat",
+          "message": "Пока нет: *thanks to* — «благодаря», о хорошей причине."
+        },
+        {
+          "match": "We stayed at home from the heat",
+          "message": "Пока нет: «из-за» — это *because of*."
+        }
+      ]
+    },
+    {
+      "id": "ar-svyazat-mysli-chtoby",
+      "type": "choice",
+      "prompt": "**Айгуль говорила громче, чтобы бабушка её слышала.** *Aigul spoke louder ___ .*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Слышит не Айгуль, а другой человек: одного *to* мало.",
+        "После *so that* обычно стоит *could* или *would*."
+      ],
+      "solution": "***so that her grandmother could hear her***. Если «чтобы» говорит о другом человеке, берут *so that* и *could*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*that her grandmother heard her*",
+          "correct": false,
+          "feedback": "Почти: слово за словом по-русски, но одного *that* для цели мало."
+        },
+        {
+          "id": "b",
+          "label": "*for her grandmother heard her*",
+          "correct": false,
+          "feedback": "Пока нет: после такого *for* цель не строится."
+        },
+        {
+          "id": "c",
+          "label": "*to her grandmother hear her*",
+          "correct": false,
+          "feedback": "Пока нет: после *to* сразу стоит глагол, а человек другой."
+        },
+        {
+          "id": "d",
+          "label": "*so that her grandmother could hear her*",
+          "correct": true,
+          "feedback": "Верно: *so that* и *could*."
+        }
+      ]
+    },
+    {
+      "id": "ar-svyazat-mysli-zato",
+      "type": "choice",
+      "prompt": "Как лучше передать «зато»? **Дорога длинная, зато красивая.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Зато» утешает: есть минус, но есть и плюс.",
+        "Ищите «но по крайней мере»."
+      ],
+      "solution": "***The road is long, but at least it's beautiful.*** «Зато» = «но есть и хорошее», по-английски *but at least* или просто *but*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The road is long, because it's beautiful.*",
+          "correct": false,
+          "feedback": "Пока нет: получилась причина, «потому что красивая»."
+        },
+        {
+          "id": "b",
+          "label": "*The road is long, but at least it's beautiful.*",
+          "correct": true,
+          "feedback": "Да: минус, а за ним утешение."
+        },
+        {
+          "id": "c",
+          "label": "*The road is long, on the contrary, it's beautiful.*",
+          "correct": false,
+          "feedback": "Пока нет: *on the contrary* спорит с мыслью, а здесь спора нет."
+        },
+        {
+          "id": "d",
+          "label": "*The road is long, for that it's beautiful.*",
+          "correct": false,
+          "feedback": "Почти: вы перевели «за-то» по частям, но так по-английски не говорят."
+        }
+      ]
+    },
+    {
+      "id": "ar-svyazat-mysli-tak-chto",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте одно слово: *It was ___ a good story that nobody moved.* (Это была **такая** хорошая история, что никто не шевелился.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Дальше стоит существительное с артиклем: *a … story*.",
+        "Не *so*: оно стоит прямо перед прилагательным."
+      ],
+      "solution": "***such***: перед существительным — *such a good story*. Без существительного было бы *so*: *The story was so good that…*",
+      "answers": [
+        "such"
+      ],
+      "feedback": [
+        {
+          "match": "so",
+          "message": "Почти: *so good*, но *such a good story*."
+        },
+        {
+          "match": "very",
+          "message": "Пока нет: *very* не ведёт за собой «что». Нужно слово «такая»."
+        },
+        {
+          "match": "that",
+          "message": "Пока нет: нужно слово «такая», которое стоит перед *a*."
+        }
+      ]
+    },
+    {
+      "id": "ar-svyazat-mysli-vsyo-taki",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте два слова (второе — *all*): *We thought Oleg was busy, but he came ___ ___ .* (…но он **всё-таки** пришёл.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Вышло не так, как мы думали.",
+        "Это не *at all*: то значит «вообще»."
+      ],
+      "solution": "***after all***: в конце фразы оно значит «всё-таки, вопреки ожиданию».",
+      "answers": [
+        "after all"
+      ],
+      "feedback": [
+        {
+          "match": "in the end",
+          "message": "Почти: это «в конце концов», и слов три. Нужны два, второе — *all*."
+        },
+        {
+          "match": "at all",
+          "message": "Пока нет: *at all* — «вообще», с отрицанием."
+        },
+        {
+          "match": "all the same",
+          "message": "Почти: близко, но слов три. Нужны два."
+        },
+        {
+          "match": "at last",
+          "message": "Пока нет: *at last* — «наконец-то», а здесь «всё-таки»."
+        }
+      ]
+    },
+    {
+      "id": "ar-svyazat-mysli-naoborot",
+      "type": "choice",
+      "prompt": "Одна соседка спрашивает: *Were the children tired after the trip?* Другая отвечает: *___ . They played until bedtime.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Второй собеседник не взвешивает, а спорит с мыслью.",
+        "Нужно «наоборот, ничуть»."
+      ],
+      "solution": "***On the contrary***: оно отвергает сказанное. *On the other hand* добавляет вторую сторону, а *the other way round* меняет местами.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*On the other hand*",
+          "correct": false,
+          "feedback": "Почти: это вторая чаша весов, а здесь спор с мыслью."
+        },
+        {
+          "id": "b",
+          "label": "*The other way round*",
+          "correct": false,
+          "feedback": "Пока нет: так говорят, когда две вещи меняются местами."
+        },
+        {
+          "id": "c",
+          "label": "*On the contrary*",
+          "correct": true,
+          "feedback": "Отлично: «наоборот, совсем нет»."
+        },
+        {
+          "id": "d",
+          "label": "*In other words*",
+          "correct": false,
+          "feedback": "Пока нет: это «другими словами»."
+        }
+      ]
+    },
+    {
+      "id": "ar-svyazat-mysli-voobshche",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите: **Илья вообще не пьёт кофе.** (*Ilya*, *present simple*, «вообще» — двумя словами в конце)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«Вообще» с отрицанием — не *in general*.",
+        "Отрицание с *doesn't*, а два слова в конце — *at* и…"
+      ],
+      "solution": "***Ilya doesn't drink coffee at all.*** «Вообще не» = *not … at all*. *Generally* значило бы «как правило».",
+      "answers": [
+        "Ilya doesn't drink coffee at all",
+        "Ilya does not drink coffee at all",
+        "Ilya doesn't drink any coffee at all",
+        "Ilya does not drink any coffee at all"
+      ],
+      "feedback": [
+        {
+          "match": "Ilya generally doesn't drink coffee",
+          "message": "Почти: так вышло «обычно не пьёт», а по-русски «совсем»."
+        },
+        {
+          "match": "Ilya doesn't drink coffee in general",
+          "message": "Почти: *in general* — «как правило». Нужно *at all*."
+        },
+        {
+          "match": "Ilya doesn't drink coffee after all",
+          "message": "Почти: *after all* — «всё-таки». Нужны другие два слова."
+        },
+        {
+          "match": "Ilya at all doesn't drink coffee",
+          "message": "Почти: слова верные, но их место в конце."
+        }
+      ]
+    },
+    {
+      "id": "ar-svyazat-mysli-printsip",
+      "type": "choice",
+      "prompt": "Коллега пишет: *I agree with your plan in principle.* Как это понять?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Это не русское словечко «в принципе» для связи слов.",
+        "Подумайте о паре *in principle — in practice*."
+      ],
+      "solution": "**Сама мысль нравится, но в подробностях могут быть сомнения.** *In principle* значит «в теории, в целом», и собеседник ждёт следующего «но».",
+      "options": [
+        {
+          "id": "a",
+          "label": "План совсем не нравится, но отказать неудобно.",
+          "correct": false,
+          "feedback": "Пока нет: согласие здесь есть, хотя и общее."
+        },
+        {
+          "id": "b",
+          "label": "Согласие полное, можно начинать сегодня.",
+          "correct": false,
+          "feedback": "Почти: согласие есть, но «в целом». О подробностях ещё поговорят."
+        },
+        {
+          "id": "c",
+          "label": "Коллега готов согласиться, но только за деньги.",
+          "correct": false,
+          "feedback": "Пока нет: о деньгах здесь ни слова."
+        },
+        {
+          "id": "d",
+          "label": "Сама мысль нравится, но в подробностях могут быть сомнения.",
+          "correct": true,
+          "feedback": "Верно: «в целом да, а дальше посмотрим»."
+        }
+      ]
+    },
+    {
+      "id": "ar-svyazat-mysli-soedinit",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Соедините в одну фразу, начиная с *Although*, ничего больше не меняя: *The shop is tiny. It sells everything.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "После *Although* идёт первая фраза целиком.",
+        "В середине запятая, и никакого *but*."
+      ],
+      "solution": "***Although the shop is tiny, it sells everything.*** Одна связка в начале и запятая в середине.",
+      "answers": [
+        "Although the shop is tiny, it sells everything",
+        "Although the shop's tiny, it sells everything",
+        "Although it is tiny, the shop sells everything",
+        "Although it's tiny, the shop sells everything",
+        "Although tiny, the shop sells everything"
+      ],
+      "feedback": [
+        {
+          "match": "Although the shop is tiny, but it sells everything",
+          "message": "Почти: *but* лишнее, связка уже есть."
+        },
+        {
+          "match": "Although the shop is tiny it sells everything",
+          "message": "Почти: слова верные, не хватает запятой в середине."
+        },
+        {
+          "match": "Although the shop is tiny, however it sells everything",
+          "message": "Почти: *however* лишнее, связка уже есть."
+        }
+      ]
+    },
+    {
+      "id": "ar-svyazat-mysli-such",
+      "type": "choice",
+      "prompt": "*Some readers want longer hours; others want a quieter room. ___ are easy to understand, but we have only one room.* Чем лучше подхватить сказанное?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Нужно слово, которое соберёт обе просьбы в одну мысль.",
+        "Глагол *are*: подлежащее во множественном числе."
+      ],
+      "solution": "***Such requests***: *such* показывает назад, а *requests* даёт сказанному имя. Это и есть сцепление.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Such requests*",
+          "correct": true,
+          "feedback": "Отлично: обе просьбы названы одним словом."
+        },
+        {
+          "id": "b",
+          "label": "*The latter*",
+          "correct": false,
+          "feedback": "Почти: это «второе из двух», а речь об обеих просьбах."
+        },
+        {
+          "id": "c",
+          "label": "*This*",
+          "correct": false,
+          "feedback": "Почти: *this* не дружит с *are*, и неясно, что именно «это»."
+        },
+        {
+          "id": "d",
+          "label": "*That's why*",
+          "correct": false,
+          "feedback": "Пока нет: это «вот почему», а во фразе нет подлежащего."
+        }
+      ]
+    }
+  ]
+}

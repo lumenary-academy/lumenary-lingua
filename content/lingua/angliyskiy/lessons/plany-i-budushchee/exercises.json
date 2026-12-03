@@ -1,0 +1,427 @@
+{
+  "lesson": "plany-i-budushchee",
+  "exercises": [
+    {
+      "id": "ar-plany-i-budushchee-wont",
+      "type": "choice",
+      "prompt": "Как коротко сказать **«Они не забудут»**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Отрицание от *will* — особая форма.",
+        "Она звучит с «оу»: /wəʊnt/."
+      ],
+      "solution": "***They won't forget.*** *Won't* — это *will not*. После него глагол стоит без *to*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*They don't will forget.*",
+          "correct": false,
+          "feedback": "Пока нет: *will* не нуждается в *do*. Отрицание — *won't*."
+        },
+        {
+          "id": "b",
+          "label": "*They won't to forget.*",
+          "correct": false,
+          "feedback": "Почти: уберите *to* после *won't*."
+        },
+        {
+          "id": "c",
+          "label": "*They want forget.*",
+          "correct": false,
+          "feedback": "Пока нет: *want* — «хотеть». «Не будут» — *won't*."
+        },
+        {
+          "id": "d",
+          "label": "*They won't forget.*",
+          "correct": true,
+          "feedback": "Верно: *won't* и глагол в начальной форме."
+        }
+      ]
+    },
+    {
+      "id": "ar-plany-i-budushchee-otkroyu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "В дверь стучат. Вы решаете сразу: **Я открою дверь.** (*open the door*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Решение в ту же секунду — *will*.",
+        "Коротко: *I'll*."
+      ],
+      "solution": "***I'll open the door.*** Решение принято прямо сейчас, поэтому *will*, в речи почти всегда *I'll*.",
+      "answers": [
+        "I'll open the door",
+        "I will open the door"
+      ],
+      "feedback": [
+        {
+          "match": "I open the door",
+          "message": "Почти: это настоящее, «я открываю». Решение — *I**'ll** open*."
+        },
+        {
+          "match": "I'm going to open the door",
+          "message": "Почти: *going to* — план, задуманный раньше. Вы решили сейчас: *I'll open*."
+        },
+        {
+          "match": "I will to open the door",
+          "message": "Почти: после *will* нет *to*."
+        }
+      ]
+    },
+    {
+      "id": "ar-plany-i-budushchee-vstrecha",
+      "type": "choice",
+      "prompt": "Рустам записан к стоматологу (*the dentist*) на вторник, время назначено. Что он скажет другу?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Есть договорённость и день.",
+        "Для договорённостей берут форму *am* и *-ing*."
+      ],
+      "solution": "***I'm seeing the dentist on Tuesday.*** Время назначено, это договорённость. Значит, *present continuous*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I see the dentist on Tuesday.*",
+          "correct": false,
+          "feedback": "Пока нет: простое настоящее — для расписаний поездов и фильмов. О своей встрече говорят с *-ing*."
+        },
+        {
+          "id": "b",
+          "label": "*I'm seeing the dentist on Tuesday.*",
+          "correct": true,
+          "feedback": "Верно: встреча назначена, поэтому *I'm seeing*."
+        },
+        {
+          "id": "c",
+          "label": "*I saw the dentist on Tuesday.*",
+          "correct": false,
+          "feedback": "Пока нет: это уже прошло."
+        }
+      ]
+    },
+    {
+      "id": "ar-plany-i-budushchee-zakryt",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Предложите, начиная с *Shall*: **Закрыть дверь?** (*close the door*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "По-английски нужно сказать, кто закроет.",
+        "Порядок: *Shall I* и начальная форма."
+      ],
+      "solution": "***Shall I close the door?*** Русский инфинитив «закрыть?» по-английски получает подлежащее *I*.",
+      "answers": [
+        "Shall I close the door",
+        "Shall I close the door for you"
+      ],
+      "feedback": [
+        {
+          "match": "Shall close the door",
+          "message": "Почти: не хватает подлежащего: *Shall **I** close*."
+        },
+        {
+          "match": "Shall I to close the door",
+          "message": "Почти: после *shall I* нет *to*."
+        },
+        {
+          "match": "Shall we close the door",
+          "message": "Почти: *we* — «закроем вместе?». Вы предлагаете сделать это сами: *Shall I*."
+        }
+      ]
+    },
+    {
+      "id": "ar-plany-i-budushchee-kogda",
+      "type": "choice",
+      "prompt": "*When Katya ___, we'll have lunch.* (Когда Катя **приедет**, мы пообедаем.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Это не вопрос «когда?», а придаточное с *when*.",
+        "После *when* о будущем стоит настоящее, и у *Katya* есть *-s*."
+      ],
+      "solution": "***arrives.*** После *when* о будущем говорят в настоящем времени. *Will* уже стоит в главной части: *we'll have lunch*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*arrives*",
+          "correct": true,
+          "feedback": "Верно: настоящее время после *when*."
+        },
+        {
+          "id": "b",
+          "label": "*will arrive*",
+          "correct": false,
+          "feedback": "Почти: так подсказывает русское «приедет», но после *when* нет *will*."
+        },
+        {
+          "id": "c",
+          "label": "*arrive*",
+          "correct": false,
+          "feedback": "Почти: время верное, но с *Katya* нужно *-s*."
+        },
+        {
+          "id": "d",
+          "label": "*is going to arrive*",
+          "correct": false,
+          "feedback": "Пока нет: в придаточном с *when* хватает простого настоящего."
+        }
+      ]
+    },
+    {
+      "id": "ar-plany-i-budushchee-cherez",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с глаголом *start*: **Концерт начинается через десять минут.** (Концерт — *the concert*, это расписание.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Расписание — простое настоящее, с *-s*.",
+        "«Через» — короткое слово *in*."
+      ],
+      "solution": "***The concert starts in ten minutes.*** Расписание — простое настоящее, а срок от этой минуты — *in*.",
+      "answers": [
+        "The concert starts in ten minutes",
+        "The concert starts in 10 minutes",
+        "The concert will start in ten minutes",
+        "The concert will start in 10 minutes",
+        "The concert is starting in ten minutes",
+        "The concert is starting in 10 minutes"
+      ],
+      "feedback": [
+        {
+          "match": "The concert starts after ten minutes",
+          "message": "Почти: срок от этой минуты — *in ten minutes*."
+        },
+        {
+          "match": "The concert starts through ten minutes",
+          "message": "Почти: *through* — «сквозь». «Через десять минут» — *in ten minutes*."
+        },
+        {
+          "match": "The concert start in ten minutes",
+          "message": "Почти: концерт — это *it*, поэтому *starts*."
+        }
+      ]
+    },
+    {
+      "id": "ar-plany-i-budushchee-ne-dumayu",
+      "type": "choice",
+      "prompt": "Как естественнее всего сказать: **Думаю, он не опоздает**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Куда по-английски любит переезжать *not*?",
+        "Отрицание одно, и стоит оно у *think*."
+      ],
+      "solution": "***I don't think he'll be late.*** Отрицание переходит к *think*: «не думаю, что он опоздает».",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I think not he'll be late.*",
+          "correct": false,
+          "feedback": "Пока нет: *not* не стоит отдельно между двумя частями."
+        },
+        {
+          "id": "b",
+          "label": "*I don't think he won't be late.*",
+          "correct": false,
+          "feedback": "Пока нет: отрицаний два, и смысл вышел обратный."
+        },
+        {
+          "id": "c",
+          "label": "*I don't think he'll be late.*",
+          "correct": true,
+          "feedback": "Отлично: одно отрицание, у *think*."
+        }
+      ]
+    },
+    {
+      "id": "ar-plany-i-budushchee-upadet",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Чашка стоит на самом краю. Скажите с *going to*, начиная с *It's*: **Она сейчас упадёт!** (упасть — *fall*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Мы видим, что сейчас случится: *going to*.",
+        "Чашка — это *it*."
+      ],
+      "solution": "***It's going to fall!*** То, что уже видно, — *going to*. Чашка по-русски «она», а по-английски *it*.",
+      "answers": [
+        "It's going to fall",
+        "It is going to fall",
+        "It's going to fall now",
+        "It's going to fall down"
+      ],
+      "feedback": [
+        {
+          "match": "She's going to fall",
+          "message": "Почти: чашка — вещь, поэтому *it*."
+        },
+        {
+          "match": "It's going fall",
+          "message": "Почти: не хватает *to*: *going **to** fall*."
+        },
+        {
+          "match": "It's going to falling",
+          "message": "Почти: после *to* — начальная форма *fall*."
+        },
+        {
+          "match": "It's falling",
+          "message": "Почти: это значит, что она уже падает. Пока только *going to fall*."
+        }
+      ]
+    },
+    {
+      "id": "ar-plany-i-budushchee-gosti",
+      "type": "choice",
+      "prompt": "Семья накрывает на стол. *We're ___ guests this evening.* (Вечером мы **ждём гостей**.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Семья не стоит у окна, а знает, что гости придут.",
+        "Один из глаголов требует *for*, которого здесь нет."
+      ],
+      "solution": "***expecting.*** *Expect* — «знать, что придут». *Wait* говорит о самом ожидании и требует *for*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*waiting*",
+          "correct": false,
+          "feedback": "Почти: у *wait* обязателен *for*, а здесь его нет."
+        },
+        {
+          "id": "b",
+          "label": "*expecting*",
+          "correct": true,
+          "feedback": "Верно: гостей ждут, занимаясь своими делами."
+        },
+        {
+          "id": "c",
+          "label": "*hoping*",
+          "correct": false,
+          "feedback": "Пока нет: *hope* — «надеяться», и перед предметом тоже нужно *for*."
+        },
+        {
+          "id": "d",
+          "label": "*looking forward*",
+          "correct": false,
+          "feedback": "Почти: смысл близкий, но не хватает *to*: *looking forward to*."
+        }
+      ]
+    },
+    {
+      "id": "ar-plany-i-budushchee-davayte",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Предложите, начиная с *Let's*: **Давайте подождём автобус.** (автобус — *the bus*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "После *let's* глагол без *to*.",
+        "У *wait* есть верный спутник — предлог *for*."
+      ],
+      "solution": "***Let's wait for the bus.*** *Let's* и начальная форма, а между *wait* и автобусом — *for*.",
+      "answers": [
+        "Let's wait for the bus",
+        "Let us wait for the bus"
+      ],
+      "feedback": [
+        {
+          "match": "Let's wait the bus",
+          "message": "Почти: не хватает *for*: *wait **for** the bus*."
+        },
+        {
+          "match": "Let's to wait for the bus",
+          "message": "Почти: после *let's* нет *to*."
+        },
+        {
+          "match": "Let's waiting for the bus",
+          "message": "Почти: после *let's* — начальная форма *wait*."
+        }
+      ]
+    },
+    {
+      "id": "ar-plany-i-budushchee-k-subbote",
+      "type": "choice",
+      "prompt": "*I need the book ___ Saturday.* (Книга нужна мне **к субботе**, не позже.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Это крайний срок, а не время, которое длится.",
+        "«Не позже чем» — одно слово из двух букв."
+      ],
+      "solution": "***by.*** Крайний срок («к субботе, не позже») — *by*. *Until Saturday* значило бы, что книга нужна всё время до субботы, а потом нет.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*until*",
+          "correct": false,
+          "feedback": "Почти: *until* — «всё время до». Крайний срок — *by*."
+        },
+        {
+          "id": "b",
+          "label": "*in*",
+          "correct": false,
+          "feedback": "Пока нет: с днями недели *in* не ставят."
+        },
+        {
+          "id": "c",
+          "label": "*to*",
+          "correct": false,
+          "feedback": "Пока нет: русское «к» здесь не *to*."
+        },
+        {
+          "id": "d",
+          "label": "*by*",
+          "correct": true,
+          "feedback": "Отлично: *by* — крайний срок."
+        }
+      ]
+    },
+    {
+      "id": "ar-plany-i-budushchee-kak-tolko",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с *As soon as* в начале и с глаголами *arrive* и *write*: **Как только мы приедем, мы вам напишем.** (напишем вам — *write to you*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "После *as soon as* стоит настоящее время.",
+        "*Will* остаётся во второй половине: *we'll*."
+      ],
+      "solution": "***As soon as we arrive, we'll write to you.*** После *as soon as* — настоящее, а в главной части — *will*.",
+      "answers": [
+        "As soon as we arrive, we'll write to you",
+        "As soon as we arrive we'll write to you",
+        "As soon as we arrive, we will write to you",
+        "As soon as we arrive we will write to you",
+        "As soon as we arrive, we'll write you",
+        "As soon as we arrive we'll write you",
+        "As soon as we arrive, we will write you",
+        "As soon as we arrive we will write you"
+      ],
+      "feedback": [
+        {
+          "match": "As soon as we will arrive, we will write to you",
+          "message": "Почти: после *as soon as* нет *will*: *as soon as we **arrive***."
+        },
+        {
+          "match": "As soon as we'll arrive, we'll write to you",
+          "message": "Почти: после *as soon as* нет *will*: *as soon as we **arrive***."
+        },
+        {
+          "match": "As soon as we arrive, we write to you",
+          "message": "Почти: в главной части нужно будущее: *we**'ll** write*."
+        },
+        {
+          "match": "As soon as we arrived, we'll write to you",
+          "message": "Почти: речь о будущем, поэтому *arrive*."
+        }
+      ]
+    }
+  ]
+}

@@ -36,6 +36,7 @@ const START: Record<string, string> = {
   japanese: "Learn Japanese",
   portuguese: "Learn Portuguese",
   russian: "Learn Russian",
+  angliyskiy: "Учить английский",
   yingyu: "学英语",
 };
 
