@@ -323,8 +323,7 @@ def write_course(course, ci, lang, items, people, labels, names_l, freq, voc, ke
             tl = label(labels, ref, teach)
             country = names_t.get(iso) if iso else None
             m = F[kind].format(name=tl, country=country) if tl and (country or kind in ("river", "mountain")) else None
-            if kind in ("river", "mountain") and iso and country and tl:
-                m = F[kind].format(name=tl, country=country) + f" ({country})"
+            # A river or a range names no country: Wikidata gives one of several, and the Dnieper is not only Russia's.
         if not m:
             continue
         groups[g][0] += 1
@@ -399,6 +398,8 @@ def check() -> list[str]:
                 for w in ws:
                     if not w.get("w") or not w.get("m"):
                         errs.append(f"{course} {name}: incomplete {w}")
+                    elif w["k"] in ("river", "mountain") and not w["m"].endswith(FRAMES[idx["teach"]][w["k"]].split("{name}")[1]):
+                        errs.append(f"{course} {name}: {w['w']} says more than that it is a {w['k']}")
                     if w["w"] in seen:
                         errs.append(f"{course} {name}: {w['w']} twice")
                     seen.add(w["w"])
