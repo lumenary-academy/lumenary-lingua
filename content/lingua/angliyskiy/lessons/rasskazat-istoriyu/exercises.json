@@ -1,0 +1,453 @@
+{
+  "lesson": "rasskazat-istoriyu",
+  "exercises": [
+    {
+      "id": "ar-rasskazat-istoriyu-tsepochka",
+      "type": "choice",
+      "prompt": "Как рассказать по шагам: **Рустам снял пальто, сел и заказал чай**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Три шага идут один за другим.",
+        "Назад мы не возвращаемся, значит, *had* не нужно."
+      ],
+      "solution": "***Rustam took off his coat, sat down and ordered tea.*** Цепочка шагов — *past simple*, подлежащее хватит назвать один раз.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Rustam had taken off his coat, had sat down and had ordered tea.*",
+          "correct": false,
+          "feedback": "Почти: совершенный вид сам по себе не требует *had*. Это просто шаги."
+        },
+        {
+          "id": "b",
+          "label": "*Rustam took off his coat, sat down and ordered tea.*",
+          "correct": true,
+          "feedback": "Верно: три шага, три глагола в *past simple*."
+        },
+        {
+          "id": "c",
+          "label": "*Rustam was taking off his coat, was sitting down and was ordering tea.*",
+          "correct": false,
+          "feedback": "Пока нет: форма с *-ing* рисует фон, а здесь шаги."
+        }
+      ]
+    },
+    {
+      "id": "ar-rasskazat-istoriyu-bank",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте глагол *close* в нужной форме (два слова): *We ran to the bank, but it ___ .* (Мы побежали в банк, но он **уже закрылся**.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Банк закрылся раньше, чем мы прибежали.",
+        "Нужно *had* и третья форма: *closed*."
+      ],
+      "solution": "***had closed***: банк закрылся ещё до того, как мы прибежали. Это слой «назад», поэтому *had* и третья форма.",
+      "answers": [
+        "had closed",
+        "had already closed",
+        "it had closed"
+      ],
+      "feedback": [
+        {
+          "match": "closed",
+          "message": "Почти: так выходит, что банк закрылся у нас на глазах. Нужны два слова, с *had*."
+        },
+        {
+          "match": "has closed",
+          "message": "Почти: рассказ идёт в прошлом, поэтому *had*, а не *has*."
+        },
+        {
+          "match": "was closing",
+          "message": "Пока нет: это «как раз закрывался». А он уже закрылся."
+        }
+      ]
+    },
+    {
+      "id": "ar-rasskazat-istoriyu-kontsert",
+      "type": "choice",
+      "prompt": "**Когда мы вошли в зал, хор уже пел.** (Мы застали пение.) Что выбрать?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Пение шло как раз в эту минуту: это фон.",
+        "Фон — *was* или *were* и *-ing*."
+      ],
+      "solution": "***When we came in, the choir was already singing.*** Пение шло в тот момент, это фон. *Had sung* значило бы, что хор уже закончил.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*When we came in, the choir had sung.*",
+          "correct": false,
+          "feedback": "Пока нет: так хор уже закончил петь, и мы опоздали."
+        },
+        {
+          "id": "b",
+          "label": "*When we came in, the choir sang.*",
+          "correct": false,
+          "feedback": "Почти: так выходит, что хор запел в ответ на наш приход."
+        },
+        {
+          "id": "c",
+          "label": "*When we were coming in, the choir sings.*",
+          "correct": false,
+          "feedback": "Пока нет: рассказ о прошлом, настоящее *sings* сюда не подходит."
+        },
+        {
+          "id": "d",
+          "label": "*When we came in, the choir was already singing.*",
+          "correct": true,
+          "feedback": "Верно: пение — фон, *was singing*."
+        }
+      ]
+    },
+    {
+      "id": "ar-rasskazat-istoriyu-posle-etogo",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте два слова: *We visited the museum. ___, we walked to the river.* (**После этого** мы пошли к реке.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Одно слово *after* здесь не работает.",
+        "Добавьте к *after* слово «то»."
+      ],
+      "solution": "***After that***: после *after* обязательно говорят, после чего. «После этого» в рассказе — *after that*.",
+      "answers": [
+        "After that",
+        "After this"
+      ],
+      "feedback": [
+        {
+          "match": "After",
+          "message": "Почти: после *after* нужно сказать, после чего. Два слова."
+        },
+        {
+          "match": "Then",
+          "message": "Почти: по смыслу подходит, но задание просит два слова с *after*."
+        },
+        {
+          "match": "After then",
+          "message": "Почти: первое слово верное, а второе — «то»: *that*."
+        }
+      ]
+    },
+    {
+      "id": "ar-rasskazat-istoriyu-v-itoge",
+      "type": "choice",
+      "prompt": "*First we wanted a cat, then a dog. ___ we bought a goldfish.* (**В итоге** купили золотую рыбку.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Это итог после долгих перемен.",
+        "*At the end* требует продолжения: в конце чего?"
+      ],
+      "solution": "***In the end.*** «В итоге, в конце концов» — *in the end*. *At the end* значит «в конце» чего-то: книги, улицы, урока.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*At the end*",
+          "correct": false,
+          "feedback": "Почти: *at the end* — «в конце» чего-то. Итог — другое выражение."
+        },
+        {
+          "id": "b",
+          "label": "*At first*",
+          "correct": false,
+          "feedback": "Пока нет: это «сначала»."
+        },
+        {
+          "id": "c",
+          "label": "*In the end*",
+          "correct": true,
+          "feedback": "Верно: итог после перемен."
+        },
+        {
+          "id": "d",
+          "label": "*By the time*",
+          "correct": false,
+          "feedback": "Пока нет: это «к тому времени как», после него нужна целая часть фразы."
+        }
+      ]
+    },
+    {
+      "id": "ar-rasskazat-istoriyu-zhdali",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте глагол *wait* (три слова): *When the doctor came, they ___ for an hour.* (Когда пришёл врач, они **ждали уже час**.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ждать начали раньше и ещё ждали.",
+        "*Have been waiting* сдвиньте в прошлое."
+      ],
+      "solution": "***had been waiting***: «ждут уже час» — *have been waiting*, а в рассказе о прошлом *have* становится *had*.",
+      "answers": [
+        "had been waiting",
+        "they had been waiting",
+        "they'd been waiting"
+      ],
+      "feedback": [
+        {
+          "match": "were waiting",
+          "message": "Почти: *were waiting* — просто фон. «Уже час» требует *had been waiting*."
+        },
+        {
+          "match": "waited already",
+          "message": "Пока нет: это русский порядок. Нужно *had been* и *-ing*."
+        },
+        {
+          "match": "have been waiting",
+          "message": "Почти: рассказ в прошлом, поэтому *had*."
+        }
+      ]
+    },
+    {
+      "id": "ar-rasskazat-istoriyu-vpervye",
+      "type": "choice",
+      "prompt": "*It was the first time Timur ___ an elephant.* (Тимур **впервые увидел** слона.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "После *It was the first time* английский смотрит назад.",
+        "Вся жизнь до этого момента — *had* и третья форма."
+      ],
+      "solution": "***had seen.*** После *It was the first time* стоит *past perfect*: за всё время до этого слона он не видел.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*had seen*",
+          "correct": true,
+          "feedback": "Отлично: *It was the first time… had seen*."
+        },
+        {
+          "id": "b",
+          "label": "*was seeing*",
+          "correct": false,
+          "feedback": "Пока нет: *see* в этом смысле не бывает фоном."
+        },
+        {
+          "id": "c",
+          "label": "*has seen*",
+          "correct": false,
+          "feedback": "Почти: *has seen* подошло бы после *It **is** the first time*."
+        },
+        {
+          "id": "d",
+          "label": "*had saw*",
+          "correct": false,
+          "feedback": "Почти: после *had* нужна третья форма, а *saw* — вторая."
+        }
+      ]
+    },
+    {
+      "id": "ar-rasskazat-istoriyu-nikogda",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Рассказ идёт в прошлом. Переведите с *never* и глаголом *eat*: **Денис никогда раньше не ел манго.** (манго — *a mango*, раньше — *before* в конце)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Речь обо всём времени до рассказа: *had*.",
+        "*Never* стоит после *had*, и второго отрицания нет."
+      ],
+      "solution": "***Denis had never eaten a mango before.*** *Had* и третья форма *eaten*, а между ними *never*.",
+      "answers": [
+        "Denis had never eaten a mango before",
+        "Denis had never eaten mango before",
+        "Denis had never eaten mangoes before",
+        "Denis had never eaten mangos before",
+        "Denis had never eaten a mango"
+      ],
+      "feedback": [
+        {
+          "match": "Denis has never eaten a mango before",
+          "message": "Почти: рассказ идёт в прошлом, поэтому *had*."
+        },
+        {
+          "match": "Denis never ate a mango before",
+          "message": "Почти: в рассказе о прошлом взгляд назад — это *had never eaten*."
+        },
+        {
+          "match": "Denis hadn't never eaten a mango before",
+          "message": "Почти: отрицание одно: *had never*."
+        },
+        {
+          "match": "Denis had never ate a mango before",
+          "message": "Почти: третья форма от *eat* — *eaten*."
+        }
+      ]
+    },
+    {
+      "id": "ar-rasskazat-istoriyu-do-etogo",
+      "type": "choice",
+      "prompt": "*Arman came back to Almaty on Monday. His brother had left two days ___ .* (Брат уехал **за два дня до этого**.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Отсчёт идёт не от сегодня, а от понедельника в рассказе.",
+        "*Ago* считают только от сегодня."
+      ],
+      "solution": "***before***: *two days before* — «за два дня до этого». *Two days ago* значило бы «два дня назад» от сегодняшнего дня.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*ago*",
+          "correct": false,
+          "feedback": "Почти: *ago* отсчитывают от сегодня, а здесь — от понедельника."
+        },
+        {
+          "id": "b",
+          "label": "*later*",
+          "correct": false,
+          "feedback": "Пока нет: это «через два дня», в другую сторону."
+        },
+        {
+          "id": "c",
+          "label": "*before*",
+          "correct": true,
+          "feedback": "Верно: *two days before*, «за два дня до этого»."
+        },
+        {
+          "id": "d",
+          "label": "*back ago*",
+          "correct": false,
+          "feedback": "Пока нет: так не говорят, и отсчёт здесь не от сегодня."
+        }
+      ]
+    },
+    {
+      "id": "ar-rasskazat-istoriyu-nazavtra",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте три слова с *next*: *___ the sun came out.* (**На следующий день** выглянуло солнце.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Русское «на» здесь не переводят.",
+        "Нужен артикль: день определённый."
+      ],
+      "solution": "***The next day***: предлога нет, а артикль есть, потому что день определённый, следующий за тем, о котором речь.",
+      "answers": [
+        "The next day",
+        "On the next day"
+      ],
+      "feedback": [
+        {
+          "match": "Next day",
+          "message": "Почти: нужен артикль: *the next day*."
+        },
+        {
+          "match": "On next day",
+          "message": "Почти: без *on*, зато с артиклем."
+        },
+        {
+          "match": "The following day",
+          "message": "Почти: так тоже говорят, но задание просит *next*."
+        }
+      ]
+    },
+    {
+      "id": "ar-rasskazat-istoriyu-istoriya",
+      "type": "choice",
+      "prompt": "Дедушка Марка рассказал за столом **смешную историю** о своей корове. Что он рассказал?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Это рассказ, а не школьный предмет.",
+        "Одно из слов значит «прошлое народа, наука»."
+      ],
+      "solution": "***a funny story.*** История-рассказ — *story*. *History* — прошлое или наука о нём.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*a funny story*",
+          "correct": true,
+          "feedback": "Верно: *story* — рассказ."
+        },
+        {
+          "id": "b",
+          "label": "*a funny history*",
+          "correct": false,
+          "feedback": "Почти: *history* — это прошлое и наука о нём."
+        },
+        {
+          "id": "c",
+          "label": "*a funny tool*",
+          "correct": false,
+          "feedback": "Пока нет: *tool* — рабочий инструмент."
+        }
+      ]
+    },
+    {
+      "id": "ar-rasskazat-istoriyu-priz",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Замените *has won* (два слова), чтобы фраза стала правильной: *Everyone was talking about Nina because she **has won** a prize.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Рассказ идёт в прошлом: *was talking*.",
+        "Приз она получила ещё раньше."
+      ],
+      "solution": "***had won***: все говорили о Нине в прошлом, а приз она выиграла ещё раньше. Поэтому *had*.",
+      "answers": [
+        "had won"
+      ],
+      "feedback": [
+        {
+          "match": "won",
+          "message": "Почти: так бывает в разговоре, но нужны два слова, с *had*."
+        },
+        {
+          "match": "had win",
+          "message": "Почти: после *had* третья форма: *won*."
+        },
+        {
+          "match": "was winning",
+          "message": "Пока нет: она уже выиграла приз, это не фон."
+        }
+      ]
+    },
+    {
+      "id": "ar-rasskazat-istoriyu-uchitel",
+      "type": "choice",
+      "prompt": "*When the visitors arrived, the children stood up.* Что здесь произошло?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Оба глагола в *past simple*: это шаги.",
+        "Сначала один шаг, потом другой."
+      ],
+      "solution": "**Гости пришли, и дети встали.** Два глагола в *past simple* — два шага подряд. «Уже встали» было бы *had stood up*, «как раз вставали» — *were standing up*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Гости пришли, когда дети уже встали.",
+          "correct": false,
+          "feedback": "Почти: «уже встали» — это *had stood up*."
+        },
+        {
+          "id": "b",
+          "label": "Гости пришли, когда дети как раз вставали.",
+          "correct": false,
+          "feedback": "Почти: «как раз вставали» — это *were standing up*."
+        },
+        {
+          "id": "c",
+          "label": "Дети стояли всё время, пока шли гости.",
+          "correct": false,
+          "feedback": "Пока нет: *stood up* — «встали», один шаг."
+        },
+        {
+          "id": "d",
+          "label": "Гости пришли, и тогда дети встали.",
+          "correct": true,
+          "feedback": "Отлично: один шаг, потом другой."
+        }
+      ]
+    }
+  ]
+}

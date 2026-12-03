@@ -91,8 +91,11 @@ describe("the locales", () => {
     expect(courseFor(all, "en", "fr")?.path).toBe("anglais");
     expect(courseFor(all, "en", "pt")?.path).toBe("ingles-pt");
     expect(courseFor(all, "es", "pt")?.path).toBe("espanhol");
-    // The first course taught in Bengali: English.
+    // The first course taught in Bengali: English; and in Indonesian: English.
     expect(courseFor(all, "en", "bn")?.path).toBe("ingreji");
+    expect(courseFor(all, "en", "id")?.path).toBe("bahasa-inggris");
+    // The first course taught in Russian: English.
+    expect(courseFor(all, "en", "ru")?.path).toBe("angliyskiy");
     expect(PAIRS.filter((p) => p.via.includes("fr")).map((p) => p.learn)).toEqual(["en", "ar"]);
     expect(PAIRS.filter((p) => p.via.includes("pt")).map((p) => p.learn)).toEqual(["en", "es"]);
   });

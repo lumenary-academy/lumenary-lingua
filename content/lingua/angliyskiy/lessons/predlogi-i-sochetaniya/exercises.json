@@ -1,0 +1,430 @@
+{
+  "lesson": "predlogi-i-sochetaniya",
+  "exercises": [
+    {
+      "id": "ar-predlogi-i-sochetaniya-zavisit",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте один предлог: *The price depends ___ the size.* (Цена зависит **от** размера.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Это не *from*.",
+        "Тот же предлог, что в *on the table*."
+      ],
+      "solution": "***on***: *The price depends on the size*. Глагол *depend* всегда дружит с *on*.",
+      "answers": [
+        "on",
+        "upon"
+      ],
+      "feedback": [
+        {
+          "match": "from",
+          "message": "Почти: так подсказывает русское «от», но *depend* берёт *on*."
+        },
+        {
+          "match": "of",
+          "message": "Пока нет: *depend* берёт другой предлог, *on*."
+        },
+        {
+          "match": "depends on",
+          "message": "Почти: нужен только предлог, *on*."
+        }
+      ]
+    },
+    {
+      "id": "ar-predlogi-i-sochetaniya-otvetit",
+      "type": "choice",
+      "prompt": "Как сказать: **Пожалуйста, ответьте на её письмо**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "По-русски «на» есть. А по-английски?",
+        "Глагол *answer* сразу берёт дополнение."
+      ],
+      "solution": "***Please answer her letter.*** После глагола *answer* предлога нет. А вот с существительным: *the answer **to** her letter*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Please answer on her letter.*",
+          "correct": false,
+          "feedback": "Почти: «на» здесь не переводится."
+        },
+        {
+          "id": "b",
+          "label": "*Please answer to her letter.*",
+          "correct": false,
+          "feedback": "Почти: *to* нужно после существительного *answer*, а здесь глагол."
+        },
+        {
+          "id": "c",
+          "label": "*Please answer for her letter.*",
+          "correct": false,
+          "feedback": "Пока нет: *answer for* — «отвечать за что-то»."
+        },
+        {
+          "id": "d",
+          "label": "*Please answer her letter.*",
+          "correct": true,
+          "feedback": "Верно: глагол *answer* обходится без предлога."
+        }
+      ]
+    },
+    {
+      "id": "ar-predlogi-i-sochetaniya-zhdem-tetyu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с глаголом *wait*, в *present continuous*: **Мы ждём Соню.** (*Sonya*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "По-русски предлога нет, а по-английски он нужен.",
+        "*We're waiting…*"
+      ],
+      "solution": "***We're waiting for Sonya.*** *Wait* берёт *for*, если сказано, кого или что мы ждём.",
+      "answers": [
+        "We're waiting for Sonya",
+        "We are waiting for Sonya"
+      ],
+      "feedback": [
+        {
+          "match": "We're waiting Sonya",
+          "message": "Почти: не хватает предлога *for*."
+        },
+        {
+          "match": "We are waiting Sonya",
+          "message": "Почти: не хватает предлога *for*."
+        },
+        {
+          "match": "We wait for Sonya",
+          "message": "Почти: действие идёт сейчас: *We're waiting for…*"
+        },
+        {
+          "match": "We're waiting on Sonya",
+          "message": "Почти: так говорят в некоторых местах, но здесь нужен общий вариант, *for*."
+        }
+      ]
+    },
+    {
+      "id": "ar-predlogi-i-sochetaniya-zamuzhem",
+      "type": "choice",
+      "prompt": "*Leyla is married ___ a music teacher.* (Лейла замужем **за** учителем музыки.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ни «за», ни «с» здесь не переводятся дословно.",
+        "Тот же предлог, что в *similar…* и *listen…*"
+      ],
+      "solution": "***to***: *married to a music teacher*. После глагола *marry* предлога нет совсем: *She married a music teacher*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*with*",
+          "correct": false,
+          "feedback": "Почти: так хочется сказать, но *married* берёт *to*."
+        },
+        {
+          "id": "b",
+          "label": "*to*",
+          "correct": true,
+          "feedback": "Верно: *married to*."
+        },
+        {
+          "id": "c",
+          "label": "*for*",
+          "correct": false,
+          "feedback": "Пока нет: «за» здесь не *for*."
+        },
+        {
+          "id": "d",
+          "label": "*on*",
+          "correct": false,
+          "feedback": "Пока нет: «женат на» — тоже не *on*."
+        }
+      ]
+    },
+    {
+      "id": "ar-predlogi-i-sochetaniya-reshenie",
+      "type": "choice",
+      "prompt": "*We have to ___ a decision before Friday.* (Нам надо **принять** решение до пятницы.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Решения раньше не было, мы его создаём.",
+        "«Принять» здесь — не *accept* и не *do*."
+      ],
+      "solution": "***make***: *make a decision*. «Принимать» в каждом сочетании своё: *take medicine, accept an invitation, make a decision*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*do*",
+          "correct": false,
+          "feedback": "Почти: *do* — о делах и занятиях, а решение *make*."
+        },
+        {
+          "id": "b",
+          "label": "*accept*",
+          "correct": false,
+          "feedback": "Почти: *accept a decision* — согласиться с чужим решением."
+        },
+        {
+          "id": "c",
+          "label": "*make*",
+          "correct": true,
+          "feedback": "Отлично: *make a decision*."
+        },
+        {
+          "id": "d",
+          "label": "*get*",
+          "correct": false,
+          "feedback": "Пока нет: *get* — «получить, стать»."
+        }
+      ]
+    },
+    {
+      "id": "ar-predlogi-i-sochetaniya-dozhd",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте прилагательное: *There was ___ rain all night.* (Всю ночь шёл **сильный** дождь.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Дождь по-английски не «сильный», а «тяжёлый».",
+        "Слово начинается на *h*."
+      ],
+      "solution": "***heavy***: *heavy rain*. *Strong* говорят о ветре и чае: *a strong wind, strong tea*.",
+      "answers": [
+        "heavy",
+        "very heavy"
+      ],
+      "feedback": [
+        {
+          "match": "strong",
+          "message": "Почти: *strong* — о ветре и чае. Дождь — *heavy*."
+        },
+        {
+          "match": "big",
+          "message": "Почти: смысл ясен, но говорят *heavy rain*."
+        },
+        {
+          "match": "hard",
+          "message": "Почти: говорят *it's raining hard*, но дождь — *heavy*."
+        }
+      ]
+    },
+    {
+      "id": "ar-predlogi-i-sochetaniya-odolzhi",
+      "type": "choice",
+      "prompt": "У вас нет ручки, у коллеги их две. Что вы скажете?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Кто даёт, а кто берёт?",
+        "Подлежащее *you* — значит, «дать на время»."
+      ],
+      "solution": "***Could you lend me a pen?*** *Lend* — дать на время, *borrow* — взять на время: *Could I borrow a pen?*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Could you lend me a pen?*",
+          "correct": true,
+          "feedback": "Верно: *lend* — дать на время."
+        },
+        {
+          "id": "b",
+          "label": "*Could you borrow me a pen?*",
+          "correct": false,
+          "feedback": "Почти: *borrow* — «взять на время», а коллега даёт."
+        },
+        {
+          "id": "c",
+          "label": "*Could I lend a pen from you?*",
+          "correct": false,
+          "feedback": "Почти: для *I* нужно *borrow*: *Could I borrow a pen?*"
+        }
+      ]
+    },
+    {
+      "id": "ar-predlogi-i-sochetaniya-napominaet",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с глаголом *remind*: **Этот город напоминает мне Ригу.** (Начните с *This city*; *Riga*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Сначала «мне», потом предлог и «Ригу».",
+        "После *this city* глагол с *-s*."
+      ],
+      "solution": "***This city reminds me of Riga.*** *Remind somebody of something*: сначала кому, потом *of* и что.",
+      "answers": [
+        "This city reminds me of Riga",
+        "This town reminds me of Riga"
+      ],
+      "feedback": [
+        {
+          "match": "This city reminds me Riga",
+          "message": "Почти: не хватает предлога *of*."
+        },
+        {
+          "match": "This city remembers me Riga",
+          "message": "Почти: *remember* — помнить самому. Напоминать — *remind*."
+        },
+        {
+          "match": "This city reminds me about Riga",
+          "message": "Почти: *remind about* — «напомнить о деле». О сходстве говорят *of*."
+        },
+        {
+          "match": "This city remind me of Riga",
+          "message": "Почти: после *this city* нужен глагол с *-s*."
+        }
+      ]
+    },
+    {
+      "id": "ar-predlogi-i-sochetaniya-obyasnite",
+      "type": "choice",
+      "prompt": "Какая фраза построена правильно?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "После *explain* сначала говорят, **что** объяснить.",
+        "«Мне» требует предлога."
+      ],
+      "solution": "***Can you explain this word to me?*** Сначала дополнение, потом *to me*. *Explain me* не говорят.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Can you explain me this word?*",
+          "correct": false,
+          "feedback": "Почти: так устроено *tell me*, а после *explain* нужно *to me*."
+        },
+        {
+          "id": "b",
+          "label": "*Can you explain this word to me?*",
+          "correct": true,
+          "feedback": "Отлично: что, потом *to* кому."
+        },
+        {
+          "id": "c",
+          "label": "*Can you explain this word for to me?*",
+          "correct": false,
+          "feedback": "Почти: лишнее *for*."
+        },
+        {
+          "id": "d",
+          "label": "*Can you explain about this word me?*",
+          "correct": false,
+          "feedback": "Пока нет: *about* не нужно, а *me* без *to* не стоит."
+        }
+      ]
+    },
+    {
+      "id": "ar-predlogi-i-sochetaniya-boyatsya",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с прилагательным *afraid*: **Дети боятся темноты.** (Начните с *The children*; темнота — *the dark*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Вместо глагола «боятся» — *are* и прилагательное.",
+        "У *afraid* предлог *of*."
+      ],
+      "solution": "***The children are afraid of the dark.*** *Be afraid of*: глагол *be*, прилагательное и предлог.",
+      "answers": [
+        "The children are afraid of the dark",
+        "The kids are afraid of the dark",
+        "Children are afraid of the dark"
+      ],
+      "feedback": [
+        {
+          "match": "The children afraid of the dark",
+          "message": "Почти: *afraid* — прилагательное, нужен глагол *are*."
+        },
+        {
+          "match": "The children are afraid from the dark",
+          "message": "Почти: у *afraid* предлог *of*."
+        },
+        {
+          "match": "The children are afraid the dark",
+          "message": "Почти: не хватает предлога *of*."
+        },
+        {
+          "match": "The children are afraid of dark",
+          "message": "Почти: говорят *the dark*, с артиклем."
+        }
+      ]
+    },
+    {
+      "id": "ar-predlogi-i-sochetaniya-lishniy",
+      "type": "choice",
+      "prompt": "В какой фразе предлог **лишний**?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Вспомните глаголы, которые по-английски берут дополнение сразу.",
+        "Один из них — «обсуждать»."
+      ],
+      "solution": "***We discussed about the film for an hour.*** *Discuss* обходится без предлога: *We discussed the film*. С *about* говорят *talk about the film*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*They took part in the concert.*",
+          "correct": false,
+          "feedback": "Пока нет: *take part in* — всё на месте."
+        },
+        {
+          "id": "b",
+          "label": "*What happened to your hand?*",
+          "correct": false,
+          "feedback": "Пока нет: *happen to* — всё на месте."
+        },
+        {
+          "id": "c",
+          "label": "*Don't laugh at his hat.*",
+          "correct": false,
+          "feedback": "Пока нет: *laugh at* — всё на месте."
+        },
+        {
+          "id": "d",
+          "label": "*We discussed about the film for an hour.*",
+          "correct": true,
+          "feedback": "Верно: после *discuss* предлога нет."
+        }
+      ]
+    },
+    {
+      "id": "ar-predlogi-i-sochetaniya-skuchaet",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с глаголом *miss*, в *present simple*: **Марк скучает по дому.** (*home*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«По» не переводится.",
+        "Марк — *he*, а после *ss* окончание *-es*."
+      ],
+      "solution": "***Mark misses home.*** *Miss* в значении «скучать» берёт дополнение сразу, без предлога.",
+      "answers": [
+        "Mark misses home",
+        "Mark misses his home"
+      ],
+      "feedback": [
+        {
+          "match": "Mark misses for home",
+          "message": "Почти: после *miss* предлога нет."
+        },
+        {
+          "match": "Mark misses by home",
+          "message": "Почти: «по» не переводится: *misses home*."
+        },
+        {
+          "match": "Mark misses about home",
+          "message": "Почти: после *miss* предлога нет."
+        },
+        {
+          "match": "Mark miss home",
+          "message": "Почти: Марк — *he*, нужно *misses*."
+        }
+      ]
+    }
+  ]
+}

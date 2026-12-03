@@ -1,0 +1,453 @@
+{
+  "lesson": "kalimat-pasif",
+  "exercises": [
+    {
+      "id": "bi-kalimat-pasif-kopi-ditanam",
+      "type": "choice",
+      "prompt": "“Kopi ditanam di pegunungan ini.” Lengkapi: *Coffee ___ in these mountains.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Ini kebiasaan, jadi *be* dalam bentuk kini.",
+        "*grow, grew, …*"
+      ],
+      "solution": "***is grown***. *Coffee* tunggal, jadi *is*, lalu bentuk ketiga *grown*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*is growing*",
+          "correct": false,
+          "feedback": "Hampir: itu berarti kopinya sedang tumbuh. Untuk “ditanam” dipakai bentuk ketiga."
+        },
+        {
+          "id": "b",
+          "label": "*grown*",
+          "correct": false,
+          "feedback": "Hampir: *be* masih kurang."
+        },
+        {
+          "id": "c",
+          "label": "*is grown*",
+          "correct": true,
+          "feedback": "Tepat! *Is* + bentuk ketiga."
+        },
+        {
+          "id": "d",
+          "label": "*is grew*",
+          "correct": false,
+          "feedback": "Hampir: *grew* bentuk kedua. Yang dipakai bentuk ketiga, *grown*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kalimat-pasif-dompet",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Dompet saya dicuri.** (*My wallet …*, dua kata lagi; *steal*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Peristiwa yang sudah lewat: *was*.",
+        "*steal, stole, …*"
+      ],
+      "solution": "***was stolen***: *My wallet was stolen.* Dalam percakapan *got stolen* juga dipakai.",
+      "answers": [
+        "was stolen",
+        "got stolen",
+        "My wallet was stolen",
+        "My wallet got stolen"
+      ],
+      "feedback": [
+        {
+          "match": "stolen",
+          "message": "Hampir: peristiwanya sudah lewat, jadi *was stolen*."
+        },
+        {
+          "match": "is stolen",
+          "message": "Hampir: peristiwanya sudah lewat, jadi *was stolen*."
+        },
+        {
+          "match": "was stole",
+          "message": "Hampir: bentuk ketiganya *stolen*."
+        },
+        {
+          "match": "was stealed",
+          "message": "Hampir: bentuk ketiganya *stolen*."
+        },
+        {
+          "match": "was stealing",
+          "message": "Belum tepat: itu berarti dompetnya sedang mencuri!"
+        }
+      ]
+    },
+    {
+      "id": "bi-kalimat-pasif-lahir",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Saya lahir di Medan.** (lima kata)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Dalam bahasa Inggris, “lahir” selalu pasif.",
+        "*I was …*"
+      ],
+      "solution": "***I was born in Medan.*** Bahasa Inggris memakai *be born*.",
+      "answers": [
+        "I was born in Medan"
+      ],
+      "feedback": [
+        {
+          "match": "I born in Medan",
+          "message": "Hampir: *was* masih kurang."
+        },
+        {
+          "match": "I am born in Medan",
+          "message": "Hampir: kelahiran sudah lewat, jadi *was*."
+        },
+        {
+          "match": "I'm born in Medan",
+          "message": "Hampir: kelahiran sudah lewat, jadi *was*."
+        },
+        {
+          "match": "I was born at Medan",
+          "message": "Hampir: ungkapannya *I was born in Medan*."
+        },
+        {
+          "match": "I was birth in Medan",
+          "message": "Hampir: ungkapannya *I was born in Medan*."
+        },
+        {
+          "match": "I was borned in Medan",
+          "message": "Hampir: bentuknya *born*, tanpa *-ed*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kalimat-pasif-sudah-saya-baca",
+      "type": "choice",
+      "prompt": "“Surat itu **sudah saya baca**.” Terjemahan mana yang paling wajar?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Siapa pelakunya?",
+        "Kalau pelakunya “saya”, aktif atau pasif?"
+      ],
+      "solution": "***I've read that letter.*** Pelakunya disebut dan ia pokok pembicaraan, jadi bahasa Inggris memakai aktif. Objeknya kembali ke belakang verba.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*That letter has been read by me.*",
+          "correct": false,
+          "feedback": "Hampir: tata bahasanya benar, tetapi kaku untuk percakapan."
+        },
+        {
+          "id": "b",
+          "label": "*I've read that letter.*",
+          "correct": true,
+          "feedback": "Benar sekali! Aktif, dan objek di belakang."
+        },
+        {
+          "id": "c",
+          "label": "*That letter I already read it.*",
+          "correct": false,
+          "feedback": "Belum tepat: urutan Indonesianya masih terbawa."
+        }
+      ]
+    },
+    {
+      "id": "bi-kalimat-pasif-sedang-dibangun",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Sebuah sekolah baru sedang dibangun.** (*A new school …*, tiga kata; *build*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Sedang” + pasif: *is being* + bentuk ketiga.",
+        "*build, built, built*."
+      ],
+      "solution": "***is being built***: *A new school is being built.* *Being* menandai “sedang”.",
+      "answers": [
+        "is being built",
+        "A new school is being built"
+      ],
+      "feedback": [
+        {
+          "match": "is built",
+          "message": "Hampir: itu berarti “dibangun” pada umumnya. Untuk “sedang”, tambahkan *being*."
+        },
+        {
+          "match": "is building",
+          "message": "Belum tepat: itu berarti sekolahnya yang membangun."
+        },
+        {
+          "match": "being built",
+          "message": "Hampir: susunannya *is being built*."
+        },
+        {
+          "match": "is been built",
+          "message": "Hampir: susunannya *is being built*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kalimat-pasif-diminta",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Saya diminta menunggu.** (lima kata; *ask*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*I was …*",
+        "Sesudah *asked*, verba memakai *to*."
+      ],
+      "solution": "***I was asked to wait.*** Orangnya menjadi subjek, lalu *to* + verba.",
+      "answers": [
+        "I was asked to wait"
+      ],
+      "feedback": [
+        {
+          "match": "I was asked wait",
+          "message": "Hampir: sesudah *asked* diperlukan *to wait*."
+        },
+        {
+          "match": "I was asked waiting",
+          "message": "Hampir: sesudah *asked* diperlukan *to wait*."
+        },
+        {
+          "match": "I asked to wait",
+          "message": "Belum tepat: itu berarti “saya minta izin untuk menunggu”. Untuk “diminta”: *was asked*."
+        },
+        {
+          "match": "I am asked to wait",
+          "message": "Hampir: peristiwanya sudah lewat, jadi *was*."
+        },
+        {
+          "match": "I'm asked to wait",
+          "message": "Hampir: peristiwanya sudah lewat, jadi *was*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kalimat-pasif-potong-rambut",
+      "type": "choice",
+      "prompt": "Dewi pergi ke salon. Penata rambut memotong rambutnya. Kalimat mana yang tepat?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Siapa yang memegang gunting?",
+        "*have* + benda + bentuk ketiga."
+      ],
+      "solution": "***Dewi had her hair cut.*** Untuk jasa orang lain dipakai *have something done*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Dewi cut her hair.*",
+          "correct": false,
+          "feedback": "Hampir: itu berarti Dewi memotongnya sendiri."
+        },
+        {
+          "id": "b",
+          "label": "*Dewi had cut her hair.*",
+          "correct": false,
+          "feedback": "Belum tepat: urutan ini berarti Dewi sudah memotongnya sendiri."
+        },
+        {
+          "id": "c",
+          "label": "*Dewi was cut her hair.*",
+          "correct": false,
+          "feedback": "Belum tepat: subjeknya bukan rambut, jadi pasif biasa tidak cocok."
+        },
+        {
+          "id": "d",
+          "label": "*Dewi had her hair cut.*",
+          "correct": true,
+          "feedback": "Tepat! Orang lain yang memotong."
+        }
+      ]
+    },
+    {
+      "id": "bi-kalimat-pasif-ter-tidur",
+      "type": "choice",
+      "prompt": "“Saya **tertidur** di bus.” Pilih yang tepat.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "“Ter-” di sini bukan pasif.",
+        "*fall asleep, fell asleep*."
+      ],
+      "solution": "***I fell asleep on the bus.*** *Fall asleep* verba aktif.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I was slept on the bus.*",
+          "correct": false,
+          "feedback": "Belum tepat: *sleep* tidak punya pasif seperti ini."
+        },
+        {
+          "id": "b",
+          "label": "*I fell asleep on the bus.*",
+          "correct": true,
+          "feedback": "Betul! *Fall asleep* = tertidur."
+        },
+        {
+          "id": "c",
+          "label": "*I was fallen asleep on the bus.*",
+          "correct": false,
+          "feedback": "Belum tepat: “tertidur” bukan pasif dalam bahasa Inggris."
+        }
+      ]
+    },
+    {
+      "id": "bi-kalimat-pasif-dengan-pisau",
+      "type": "choice",
+      "prompt": "Lengkapi: *The coconut was opened ___ a big knife ___ my uncle.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Satu alat, satu pelaku.",
+        "Alat: *with*. Pelaku: …"
+      ],
+      "solution": "***with … by***. Alat memakai *with*, pelaku memakai *by*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*with … by*",
+          "correct": true,
+          "feedback": "Bagus! Alat *with*, pelaku *by*."
+        },
+        {
+          "id": "b",
+          "label": "*by … with*",
+          "correct": false,
+          "feedback": "Belum tepat: terbalik. Pisau adalah alat, paman adalah pelaku."
+        },
+        {
+          "id": "c",
+          "label": "*with … with*",
+          "correct": false,
+          "feedback": "Hampir: alatnya benar, tetapi pelaku memakai *by*."
+        },
+        {
+          "id": "d",
+          "label": "*from … by*",
+          "correct": false,
+          "feedback": "Hampir: pelakunya benar, tetapi alat memakai *with*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kalimat-pasif-harus-ditandatangani",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Formulir ini harus ditandatangani hari ini.** (*This form must …*, tiga kata; *sign*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Sesudah *must* dipakai bentuk dasar dari *be*.",
+        "*must be* + bentuk ketiga + *today*."
+      ],
+      "solution": "***be signed today***: *This form must be signed today.* Sesudah kata bantu modal, *be* tidak berubah.",
+      "answers": [
+        "be signed today",
+        "This form must be signed today"
+      ],
+      "feedback": [
+        {
+          "match": "is signed today",
+          "message": "Hampir: sesudah *must* dipakai *be* dalam bentuk dasar: *be signed*."
+        },
+        {
+          "match": "signed today",
+          "message": "Hampir: sesudah *must* dipakai *be* dalam bentuk dasar: *be signed*."
+        },
+        {
+          "match": "to be signed today",
+          "message": "Hampir: sesudah *must* dipakai *be* dalam bentuk dasar: *be signed*."
+        },
+        {
+          "match": "be sign today",
+          "message": "Hampir: pasif memakai bentuk ketiga: *signed*."
+        },
+        {
+          "match": "be signing today",
+          "message": "Hampir: pasif memakai bentuk ketiga: *signed*."
+        }
+      ]
+    },
+    {
+      "id": "bi-kalimat-pasif-tolong-ditutup",
+      "type": "choice",
+      "prompt": "Ibu berkata: “Pintunya **ditutup**, ya.” Terjemahan mana yang wajar?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Ini permintaan, bukan laporan.",
+        "Permintaan Inggris memakai kalimat perintah dengan *please*."
+      ],
+      "solution": "***Close the door, please.*** “Di-” di sini membuat permintaan lebih halus. Dalam bahasa Inggris, kehalusannya datang dari *please*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The door is closed, yes.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu laporan bahwa pintunya tertutup."
+        },
+        {
+          "id": "b",
+          "label": "*The door was closed, please.*",
+          "correct": false,
+          "feedback": "Belum tepat: pasif lampau tidak bisa menjadi permintaan."
+        },
+        {
+          "id": "c",
+          "label": "*Close the door, please.*",
+          "correct": true,
+          "feedback": "Tepat! Perintah + *please*."
+        },
+        {
+          "id": "d",
+          "label": "*Please be closed the door.*",
+          "correct": false,
+          "feedback": "Belum tepat: susunan ini tidak ada dalam bahasa Inggris."
+        }
+      ]
+    },
+    {
+      "id": "bi-kalimat-pasif-diperbaiki",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan dengan *have*: **Kami memperbaiki atap (memakai jasa tukang).** Kala lampau: *We had ___ ___ ___.* (tiga kata; *repair*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*have* + benda + bentuk ketiga.",
+        "Benda: *the roof*."
+      ],
+      "solution": "***the roof repaired***: *We had the roof repaired.* Bendanya di antara *had* dan bentuk ketiga.",
+      "answers": [
+        "the roof repaired",
+        "our roof repaired",
+        "the roof fixed",
+        "our roof fixed"
+      ],
+      "feedback": [
+        {
+          "match": "repaired the roof",
+          "message": "Hampir: urutan itu berarti kami sendiri yang memperbaiki. Bendanya dulu: *the roof repaired*."
+        },
+        {
+          "match": "the roof repair",
+          "message": "Hampir: pakailah bentuk ketiga: *repaired*."
+        },
+        {
+          "match": "the roof repairing",
+          "message": "Hampir: pakailah bentuk ketiga: *repaired*."
+        },
+        {
+          "match": "the roof was repaired",
+          "message": "Hampir: sesudah *had* + benda langsung bentuk ketiga, tanpa *was*."
+        }
+      ]
+    }
+  ]
+}

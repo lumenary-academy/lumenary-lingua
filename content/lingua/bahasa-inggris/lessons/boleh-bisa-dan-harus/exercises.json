@@ -1,0 +1,550 @@
+{
+  "lesson": "boleh-bisa-dan-harus",
+  "exercises": [
+    {
+      "id": "bi-boleh-bisa-dan-harus-museum-gratis",
+      "type": "choice",
+      "prompt": "Museum ini gratis. “Anda **tidak usah** membeli tiket.” Pilih terjemahannya.",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Apakah membeli tiket dilarang, atau hanya tidak perlu?",
+        "“Tidak usah” berarti Anda bebas memilih."
+      ],
+      "solution": "***You don't have to buy a ticket.*** *Don't have to* = tidak usah. *Mustn't* berarti dilarang.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*You mustn't buy a ticket.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu berarti membeli tiket dilarang."
+        },
+        {
+          "id": "b",
+          "label": "*You don't have to buy a ticket.*",
+          "correct": true,
+          "feedback": "Tepat! *Don't have to* = tidak usah."
+        },
+        {
+          "id": "c",
+          "label": "*You haven't to buy a ticket.*",
+          "correct": false,
+          "feedback": "Hampir: bentuk negatif *have to* memakai *don't*."
+        },
+        {
+          "id": "d",
+          "label": "*You can't buy a ticket.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu berarti Anda tidak bisa atau tidak boleh membelinya."
+        }
+      ]
+    },
+    {
+      "id": "bi-boleh-bisa-dan-harus-bisa-berenang",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Dia (perempuan) bisa berenang.** (tiga kata)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Can* tidak mendapat *-s*, siapa pun subjeknya.",
+        "Sesudah *can* langsung verba."
+      ],
+      "solution": "***She can swim.*** Tanpa *-s* dan tanpa *to*.",
+      "answers": [
+        "She can swim"
+      ],
+      "feedback": [
+        {
+          "match": "She cans swim",
+          "message": "Hampir: sesudah *she* pun, *can* dan verbanya tidak mendapat *-s*."
+        },
+        {
+          "match": "She can swims",
+          "message": "Hampir: sesudah *she* pun, *can* dan verbanya tidak mendapat *-s*."
+        },
+        {
+          "match": "She can to swim",
+          "message": "Hampir: sesudah *can* tidak ada *to*."
+        },
+        {
+          "match": "He can swim",
+          "message": "Hampir: di sini “dia” perempuan, jadi *she*."
+        }
+      ]
+    },
+    {
+      "id": "bi-boleh-bisa-dan-harus-mau-teh",
+      "type": "choice",
+      "prompt": "Priya bertanya: *Would you like some tea?* Anda ingin menjawab “**Boleh**.”",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Anda memberi izin, atau menerima tawaran?",
+        "Jawaban bakunya dua kata."
+      ],
+      "solution": "***Yes, please.*** “Boleh” di sini berarti menerima tawaran, bukan memberi izin.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*You may.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu berarti Anda memberi izin kepada Priya."
+        },
+        {
+          "id": "b",
+          "label": "*I'm allowed.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu berarti ada yang mengizinkan Anda."
+        },
+        {
+          "id": "c",
+          "label": "*You can.*",
+          "correct": false,
+          "feedback": "Belum tepat: itu juga memberi izin atau menyatakan kemampuan."
+        },
+        {
+          "id": "d",
+          "label": "*Yes, please.*",
+          "correct": true,
+          "feedback": "Betul! Begitulah cara menerima tawaran."
+        }
+      ]
+    },
+    {
+      "id": "bi-boleh-bisa-dan-harus-jangan-memotret",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Di sebuah pameran: “Anda **tidak boleh** memotret di sini.” Lengkapi: *You ___ take photos here.* (satu atau dua kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ini larangan.",
+        "Ada beberapa jawaban: dengan *must* atau dengan *can*."
+      ],
+      "solution": "***mustn't***, *can't*, atau (resmi) *may not*: *You mustn't take photos here.* Ketiganya menyatakan larangan.",
+      "answers": [
+        "mustn't",
+        "must not",
+        "can't",
+        "cannot",
+        "can not",
+        "may not",
+        "You mustn't take photos here",
+        "You must not take photos here",
+        "You can't take photos here",
+        "You cannot take photos here",
+        "You can not take photos here",
+        "are not allowed to",
+        "aren't allowed to"
+      ],
+      "feedback": [
+        {
+          "match": "don't have to",
+          "message": "Belum tepat: itu berarti “tidak usah”. Di sini memotret dilarang."
+        },
+        {
+          "match": "needn't",
+          "message": "Belum tepat: itu berarti “tidak usah”. Di sini memotret dilarang."
+        },
+        {
+          "match": "don't need to",
+          "message": "Belum tepat: itu berarti “tidak usah”. Di sini memotret dilarang."
+        },
+        {
+          "match": "don't must",
+          "message": "Hampir: kata *not* menempel di belakang kata bantu, tanpa *do*."
+        },
+        {
+          "match": "not must",
+          "message": "Hampir: kata *not* menempel di belakang kata bantu, tanpa *do*."
+        },
+        {
+          "match": "not can",
+          "message": "Hampir: kata *not* menempel di belakang kata bantu, tanpa *do*."
+        },
+        {
+          "match": "don't can",
+          "message": "Hampir: kata *not* menempel di belakang kata bantu, tanpa *do*."
+        },
+        {
+          "match": "mustn't to",
+          "message": "Hampir: sesudah kata bantu modal tidak ada *to*."
+        },
+        {
+          "match": "can't to",
+          "message": "Hampir: sesudah kata bantu modal tidak ada *to*."
+        }
+      ]
+    },
+    {
+      "id": "bi-boleh-bisa-dan-harus-harus-menunggu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: “Kemarin saya **harus** menunggu satu jam.” Lengkapi: *Yesterday I ___ wait for an hour.* (dua kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Must* tidak punya bentuk lampau untuk keharusan.",
+        "Pakailah bentuk lampau dari *have to*."
+      ],
+      "solution": "***had to***: *Yesterday I had to wait for an hour.* Untuk masa lalu selalu *had to*.",
+      "answers": [
+        "had to",
+        "Yesterday I had to wait for an hour"
+      ],
+      "feedback": [
+        {
+          "match": "must",
+          "message": "Hampir: *must* tidak dipakai untuk keharusan yang sudah lewat. Cari bentuk lampau dari *have to*."
+        },
+        {
+          "match": "must to",
+          "message": "Hampir: *must* tidak dipakai untuk keharusan yang sudah lewat. Cari bentuk lampau dari *have to*."
+        },
+        {
+          "match": "have to",
+          "message": "Hampir: ini terjadi kemarin, jadi pakailah bentuk lampau dari *have*."
+        },
+        {
+          "match": "should",
+          "message": "Belum tepat: itu saran atau penyesalan, bukan keharusan."
+        },
+        {
+          "match": "should have",
+          "message": "Belum tepat: itu saran atau penyesalan, bukan keharusan."
+        }
+      ]
+    },
+    {
+      "id": "bi-boleh-bisa-dan-harus-surel-atasan",
+      "type": "choice",
+      "prompt": "Anda menulis kepada atasan. Kalimat mana yang paling cocok untuk “Tolong kirimkan jadwalnya, Bu”?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Cari permintaan yang berbentuk pertanyaan.",
+        "*Must* dan kalimat perintah terdengar seperti perintah dari atas."
+      ],
+      "solution": "***Could you send me the schedule, please?*** Bentuknya pertanyaan, artinya permintaan yang sopan.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Could you send me the schedule, please?*",
+          "correct": true,
+          "feedback": "Tepat! Sopan kepada siapa pun."
+        },
+        {
+          "id": "b",
+          "label": "*You must send me the schedule, please.*",
+          "correct": false,
+          "feedback": "Belum tepat: *You must* terdengar seperti perintah, walaupun ada *please*."
+        },
+        {
+          "id": "c",
+          "label": "*Could you to send me the schedule, please?*",
+          "correct": false,
+          "feedback": "Hampir: susunannya sopan, tetapi sesudah *could you* tidak ada *to*."
+        },
+        {
+          "id": "d",
+          "label": "*I ask you the schedule, please.*",
+          "correct": false,
+          "feedback": "Belum tepat: “minta” dalam permintaan langsung tidak memakai *I ask*."
+        }
+      ]
+    },
+    {
+      "id": "bi-boleh-bisa-dan-harus-minta-kertas",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Di toko: “Minta kantong kertas, ya.” Lengkapi: *Could I ___ a paper bag, please?* (satu kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Bukan *ask*.",
+        "Verbanya sama dengan “punya”."
+      ],
+      "solution": "***have***: *Could I have a paper bag, please?* *Get* juga dipakai dalam percakapan.",
+      "answers": [
+        "have",
+        "get",
+        "Could I have a paper bag, please",
+        "Could I have a paper bag please"
+      ],
+      "feedback": [
+        {
+          "match": "ask",
+          "message": "Hampir: maksudnya bisa ditebak, tetapi yang lazim adalah verba yang berarti “punya”."
+        },
+        {
+          "match": "ask for",
+          "message": "Hampir: maksudnya bisa ditebak, tetapi yang lazim adalah verba yang berarti “punya”."
+        },
+        {
+          "match": "request",
+          "message": "Hampir: maksudnya bisa ditebak, tetapi yang lazim adalah verba yang berarti “punya”."
+        },
+        {
+          "match": "to have",
+          "message": "Hampir: sesudah *could I* langsung bentuk dasar, tanpa *to*."
+        },
+        {
+          "match": "to get",
+          "message": "Hampir: sesudah *could I* langsung bentuk dasar, tanpa *to*."
+        },
+        {
+          "match": "has",
+          "message": "Hampir: sesudah *could I* langsung bentuk dasar, tanpa *to*."
+        },
+        {
+          "match": "having",
+          "message": "Hampir: sesudah *could I* langsung bentuk dasar, tanpa *to*."
+        },
+        {
+          "match": "borrow",
+          "message": "Belum tepat: kantong itu tidak akan dikembalikan, jadi bukan pinjaman."
+        },
+        {
+          "match": "lend",
+          "message": "Belum tepat: kantong itu tidak akan dikembalikan, jadi bukan pinjaman."
+        }
+      ]
+    },
+    {
+      "id": "bi-boleh-bisa-dan-harus-siti-bangun",
+      "type": "text",
+      "lang": "en",
+      "prompt": "“Siti **harus** bangun pukul lima setiap hari.” Lengkapi dengan *have*: *Siti ___ get up at five every day.* (dua kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Have to* berubah seperti verba biasa.",
+        "Subjeknya *she*."
+      ],
+      "solution": "***has to***: *Siti has to get up at five every day.* *Have to* bukan kata bantu modal, jadi bentuknya mengikuti subjek.",
+      "answers": [
+        "has to",
+        "Siti has to get up at five every day"
+      ],
+      "feedback": [
+        {
+          "match": "have to",
+          "message": "Hampir: Siti orang ketiga tunggal, jadi *have* berubah."
+        },
+        {
+          "match": "must",
+          "message": "Hampir: *must* (tanpa *to*) benar artinya, tetapi di sini Anda diminta memakai *have*."
+        },
+        {
+          "match": "must to",
+          "message": "Hampir: *must* (tanpa *to*) benar artinya, tetapi di sini Anda diminta memakai *have*."
+        },
+        {
+          "match": "haves to",
+          "message": "Hampir: bentuknya *has*, lalu *to*, tanpa *is*."
+        },
+        {
+          "match": "is have to",
+          "message": "Hampir: bentuknya *has*, lalu *to*, tanpa *is*."
+        },
+        {
+          "match": "has",
+          "message": "Hampir: bentuknya *has*, lalu *to*, tanpa *is*."
+        }
+      ]
+    },
+    {
+      "id": "bi-boleh-bisa-dan-harus-batuk",
+      "type": "choice",
+      "prompt": "Bayu sudah tiga minggu batuk. Saran mana yang benar susunannya?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Should* adalah kata bantu modal.",
+        "Sesudahnya bentuk dasar, tanpa *to*."
+      ],
+      "solution": "***You should see a doctor.*** Sesudah *should* langsung verba bentuk dasar. Bahasa Inggris memakai *see a doctor* untuk “ke dokter”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*You should to see a doctor.*",
+          "correct": false,
+          "feedback": "Hampir: buang *to*."
+        },
+        {
+          "id": "b",
+          "label": "*You should seeing a doctor.*",
+          "correct": false,
+          "feedback": "Hampir: verbanya bentuk dasar, bukan *-ing*."
+        },
+        {
+          "id": "c",
+          "label": "*You should see a doctor.*",
+          "correct": true,
+          "feedback": "Bagus! *Should* + bentuk dasar."
+        },
+        {
+          "id": "d",
+          "label": "*You are should see a doctor.*",
+          "correct": false,
+          "feedback": "Hampir: *should* tidak memerlukan *are*."
+        }
+      ]
+    },
+    {
+      "id": "bi-boleh-bisa-dan-harus-bayar-sekarang",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Apakah saya harus membayar sekarang?** (*Do I …*, enam kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Have to* membentuk pertanyaan dengan *do*.",
+        "*Do I have …*"
+      ],
+      "solution": "***Do I have to pay now?*** *Have to* memakai *do* dalam pertanyaan. *Do I need to pay now?* juga benar.",
+      "answers": [
+        "Do I have to pay now",
+        "Do I need to pay now"
+      ],
+      "feedback": [
+        {
+          "match": "Do I must pay now",
+          "message": "Hampir: *must* tidak bisa memakai *do*. Sesudah *Do I*, pakailah *have to*."
+        },
+        {
+          "match": "Do I must to pay now",
+          "message": "Hampir: *must* tidak bisa memakai *do*. Sesudah *Do I*, pakailah *have to*."
+        },
+        {
+          "match": "Do I have pay now",
+          "message": "Hampir: *to* masih kurang."
+        },
+        {
+          "match": "Do I need pay now",
+          "message": "Hampir: *to* masih kurang."
+        },
+        {
+          "match": "Do I had to pay now",
+          "message": "Hampir: *now* berarti kini, jadi *have*."
+        }
+      ]
+    },
+    {
+      "id": "bi-boleh-bisa-dan-harus-pintu-macet",
+      "type": "choice",
+      "prompt": "“Pintunya macet, tetapi **akhirnya saya bisa** membukanya.” Pilih yang tepat: *The door was stuck, but in the end I …*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Ini satu keberhasilan pada masa lalu.",
+        "*Could* untuk kemampuan umum; untuk satu keberhasilan ada bentuk lain."
+      ],
+      "solution": "***was able to open it***. Untuk satu keberhasilan pada masa lalu dipakai *was able to* atau *managed to*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*could opened it.*",
+          "correct": false,
+          "feedback": "Belum tepat: sesudah *could* dipakai bentuk dasar, lagi pula *could* bukan untuk satu keberhasilan."
+        },
+        {
+          "id": "b",
+          "label": "*could open it.*",
+          "correct": false,
+          "feedback": "Hampir: *could* dipakai untuk kemampuan umum dulu, bukan untuk satu keberhasilan."
+        },
+        {
+          "id": "c",
+          "label": "*can open it.*",
+          "correct": false,
+          "feedback": "Hampir: kejadiannya sudah lewat."
+        },
+        {
+          "id": "d",
+          "label": "*was able to open it.*",
+          "correct": true,
+          "feedback": "Benar sekali! Satu keberhasilan: *was able to*."
+        }
+      ]
+    },
+    {
+      "id": "bi-boleh-bisa-dan-harus-mau-dibantu",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Tawarkan bantuan: **Mau saya bantu?** Mulailah dengan *Shall*. (empat kata)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Siapa yang akan membantu? Dialah subjeknya.",
+        "*Shall I* + verba + “Anda”."
+      ],
+      "solution": "***Shall I help you?*** *Shall I…?* adalah tawaran: “Mau saya…?”",
+      "answers": [
+        "Shall I help you"
+      ],
+      "feedback": [
+        {
+          "match": "Shall you help me",
+          "message": "Belum tepat: Andalah yang membantu, jadi *I* menjadi subjek dan *you* objek."
+        },
+        {
+          "match": "Shall I help me",
+          "message": "Belum tepat: Andalah yang membantu, jadi *I* menjadi subjek dan *you* objek."
+        },
+        {
+          "match": "Shall I to help you",
+          "message": "Hampir: sesudah *shall I* tidak ada *to*."
+        },
+        {
+          "match": "Shall I helping you",
+          "message": "Hampir: verbanya bentuk dasar, *help*."
+        },
+        {
+          "match": "Shall I helped you",
+          "message": "Hampir: verbanya bentuk dasar, *help*."
+        }
+      ]
+    },
+    {
+      "id": "bi-boleh-bisa-dan-harus-buka-jendela",
+      "type": "choice",
+      "prompt": "Anda ingin membuka jendela di ruang rapat. Pertanyaan mana yang benar **dan** sopan? (pilih semua)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Periksa dulu susunannya: apakah ada *to* atau *am* yang berlebih?",
+        "Dua di antaranya benar."
+      ],
+      "solution": "***Could I open the window?*** dan ***Do you mind if I open the window?*** Untuk pertanyaan kedua, jawaban *No, not at all* berarti Anda boleh membukanya.",
+      "multiple": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "*Could I open the window?*",
+          "correct": true,
+          "feedback": "Tepat! Sopan dan sederhana."
+        },
+        {
+          "id": "b",
+          "label": "*May I to open the window?*",
+          "correct": false,
+          "feedback": "Hampir: *May I* sopan, tetapi sesudahnya tidak ada *to*."
+        },
+        {
+          "id": "c",
+          "label": "*Do you mind if I open the window?*",
+          "correct": true,
+          "feedback": "Tepat! “Keberatan kalau…?”"
+        },
+        {
+          "id": "d",
+          "label": "*Am I can open the window?*",
+          "correct": false,
+          "feedback": "Belum tepat: *can* tidak memerlukan *am*. Cukup *Can I…?*"
+        }
+      ]
+    }
+  ]
+}

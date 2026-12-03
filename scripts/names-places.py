@@ -46,7 +46,7 @@ SET_SIZE = 100
 GLOSS_SHIP = 0.95
 LABEL_LANGS = ["en", "es", "fr", "de", "pt", "ru", "ar", "hi", "zh-hans", "zh", "ja", "sw"]
 # Labels fetched after the rest, each language in a file of its own, so the first files stay as recorded (--fetch-labels).
-LATER_LABELS = ["bn"]
+LATER_LABELS = ["bn", "id"]
 CLDR_LOCALE = {"zh": "zh-Hans"}
 
 QUERIES = {
@@ -80,6 +80,9 @@ FRAMES = {
     "zh": {"capital": "{name}：{country}首都", "city": "{name}：{country}城市", "region": "{name}：{country}地区", "river": "{name}：河流", "mountain": "{name}：山或山脉", "woman": "女子名", "man": "男子名", "unisex": "男女通用名", "surname": "姓氏", "equiv": "{gloss}（≈ {name}）", "from": "{gloss}，源自 {name}"},
     "bn": {"capital": "{name}: রাজধানী ({country})", "city": "{name}: শহর ({country})", "region": "{name}: অঞ্চল ({country})", "river": "{name}: নদী", "mountain": "{name}: পর্বত বা পর্বতমালা", "woman": "মহিলার নাম", "man": "পুরুষের নাম", "unisex": "পুরুষ বা মহিলার নাম", "surname": "পদবি", "equiv": "{gloss} (≈ {name})", "from": "{gloss}, {name} থেকে"},
     "sw": {"capital": "{name}: mji mkuu wa {country}", "city": "{name}: mji wa {country}", "region": "{name}: eneo la {country}", "river": "{name}: mto", "mountain": "{name}: mlima au safu ya milima", "woman": "jina la mwanamke", "man": "jina la mwanamume", "unisex": "jina la mwanamume au mwanamke", "surname": "jina la ukoo", "equiv": "{gloss} (≈ {name})", "from": "{gloss}, kutoka {name}"},
+    "id": {"capital": "{name}: ibu kota {country}", "city": "{name}: kota di {country}", "region": "{name}: wilayah di {country}", "river": "{name}: sungai", "mountain": "{name}: gunung atau pegunungan", "woman": "nama perempuan", "man": "nama laki-laki", "unisex": "nama perempuan atau laki-laki", "surname": "nama keluarga", "equiv": "{gloss} (≈ {name})", "from": "{gloss}, dari {name}"},
+    # The country in brackets, in the nominative: a Russian country name after "столица" would need its genitive.
+    "ru": {"capital": "{name}: столица ({country})", "city": "{name}: город ({country})", "region": "{name}: регион ({country})", "river": "{name}: река", "mountain": "{name}: гора или горная цепь", "woman": "женское имя", "man": "мужское имя", "unisex": "мужское или женское имя", "surname": "фамилия", "equiv": "{gloss} (≈ {name})", "from": "{gloss}, от {name}"},
     # The country in brackets: in Portuguese most countries take an article (capital do Brasil, da França, de Angola).
     "pt": {"capital": "{name}: capital ({country})", "city": "{name}: cidade ({country})", "region": "{name}: região ({country})", "river": "{name}: rio", "mountain": "{name}: montanha ou cordilheira", "woman": "nome de mulher", "man": "nome de homem", "unisex": "nome de homem ou de mulher", "surname": "sobrenome / apelido (de família)", "equiv": "{gloss} (≈ {name})", "from": "{gloss}, de {name}"},
 }

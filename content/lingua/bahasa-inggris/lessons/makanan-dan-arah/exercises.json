@@ -1,0 +1,530 @@
+{
+  "lesson": "makanan-dan-arah",
+  "exercises": [
+    {
+      "id": "bi-makanan-dan-arah-ada-danau",
+      "type": "choice",
+      "prompt": "Mana terjemahan yang tepat untuk **Di kota saya ada danau**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Apakah ada pemilik, atau danau itu hanya “terdapat” di sana?",
+        "Satu danau: *there is* atau *there are*?"
+      ],
+      "solution": "***There is a lake in my city.*** “Ada” di sini berarti “terdapat”, dan danaunya satu. Maka *there is*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*In my city have a lake.*",
+          "correct": false,
+          "feedback": "Belum tepat: *have* memerlukan pemilik di depannya, misalnya *my city has*."
+        },
+        {
+          "id": "b",
+          "label": "*There are a lake in my city.*",
+          "correct": false,
+          "feedback": "Hampir: danaunya hanya satu, jadi *there is*."
+        },
+        {
+          "id": "c",
+          "label": "*There is a lake in my city.*",
+          "correct": true,
+          "feedback": "Tepat! *There is* untuk satu benda yang terdapat di suatu tempat."
+        },
+        {
+          "id": "d",
+          "label": "*In my city is have a lake.*",
+          "correct": false,
+          "feedback": "Belum tepat: *is* dan *have* tidak dipakai bersama seperti ini."
+        }
+      ]
+    },
+    {
+      "id": "bi-makanan-dan-arah-gula",
+      "type": "choice",
+      "prompt": "Lengkapi: *How ___ sugar do you want?*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Bisakah gula dihitung satu, dua, tiga?",
+        "*Many* untuk benda terhitung. Untuk yang tak terhitung…?"
+      ],
+      "solution": "***much***. Gula tak terhitung, jadi *How much sugar*. Yang terhitung memakai *many*: *How many eggs?*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*much*",
+          "correct": true,
+          "feedback": "Betul! Gula tak terhitung."
+        },
+        {
+          "id": "b",
+          "label": "*many*",
+          "correct": false,
+          "feedback": "Belum tepat: *many* dipakai dengan benda jamak, misalnya *eggs*."
+        },
+        {
+          "id": "c",
+          "label": "*a lot*",
+          "correct": false,
+          "feedback": "Belum tepat: setelah *how* hanya *much* atau *many*."
+        }
+      ]
+    },
+    {
+      "id": "bi-makanan-dan-arah-dua-pasar",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi dengan satu kata: *There ___ three markets in this town.*",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Pasarnya satu atau lebih?",
+        "*Is* untuk satu, dan untuk lebih dari satu…?"
+      ],
+      "solution": "***are***. *Three markets* itu jamak, jadi *there are*.",
+      "answers": [
+        "are"
+      ],
+      "feedback": [
+        {
+          "match": "is",
+          "message": "Hampir: pasarnya tiga, jadi bentuk jamaknya yang dipakai."
+        },
+        {
+          "match": "have",
+          "message": "Belum tepat: setelah *there*, kata kerjanya adalah bentuk *be*."
+        },
+        {
+          "match": "has",
+          "message": "Belum tepat: setelah *there*, kata kerjanya adalah bentuk *be*."
+        },
+        {
+          "match": "be",
+          "message": "Hampir: *be* harus berubah menurut bendanya: *is* atau *are*."
+        }
+      ]
+    },
+    {
+      "id": "bi-makanan-dan-arah-ada-bank",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Ada bank di dekat sini?** (mulailah dengan *Is*, enam kata)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Untuk bertanya, *there* dan *is* bertukar tempat.",
+        "“Di dekat sini” adalah *near here*. Jangan lupa *a*."
+      ],
+      "solution": "***Is there a bank near here?*** *Is* pindah ke depan, dan *bank* memerlukan *a* karena belum disebut sebelumnya.",
+      "answers": [
+        "Is there a bank near here",
+        "Is there a bank around here",
+        "Is there a bank nearby"
+      ],
+      "feedback": [
+        {
+          "match": "Is there bank near here",
+          "message": "Hampir: *bank* itu tunggal dan terhitung, jadi perlu *a*."
+        },
+        {
+          "match": "Is there a bank in near here",
+          "message": "Hampir: *near* sudah berarti “di dekat”, tanpa *in* atau *at*."
+        },
+        {
+          "match": "Is there a bank at near here",
+          "message": "Hampir: *near* sudah berarti “di dekat”, tanpa *in* atau *at*."
+        },
+        {
+          "match": "There is a bank near here",
+          "message": "Hampir: itu pernyataan. Untuk bertanya, *is* di depan."
+        },
+        {
+          "match": "Is there any bank near here",
+          "message": "Hampir: untuk satu benda, yang lazim adalah *a bank*."
+        }
+      ]
+    },
+    {
+      "id": "bi-makanan-dan-arah-memesan-ikan",
+      "type": "choice",
+      "prompt": "Anda memesan di restoran. Mana yang paling sopan?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Want* bisa terdengar seperti menuntut.",
+        "Cari bentuk pendek dari *I would like*."
+      ],
+      "solution": "***I'd like the grilled fish, please.*** *I'd like* adalah “Saya mau” yang sopan. *Please* melengkapinya.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I want the grilled fish.*",
+          "correct": false,
+          "feedback": "Hampir: tata bahasanya benar, tetapi terdengar agak menuntut."
+        },
+        {
+          "id": "b",
+          "label": "*I'd like the grilled fish, please.*",
+          "correct": true,
+          "feedback": "Benar sekali! Sopan dan lazim."
+        },
+        {
+          "id": "c",
+          "label": "*I like the grilled fish, please.*",
+          "correct": false,
+          "feedback": "Belum tepat: *I like* berarti “saya suka”, bukan “saya mau”."
+        },
+        {
+          "id": "d",
+          "label": "*I ask the grilled fish, please.*",
+          "correct": false,
+          "feedback": "Belum tepat: “minta” saat memesan tidak diterjemahkan dengan *ask*."
+        }
+      ]
+    },
+    {
+      "id": "bi-makanan-dan-arah-secangkir-kopi",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Pesanlah secangkir kopi. Terjemahkan: **Saya mau secangkir kopi.** (mulailah dengan *I'd*, enam kata; *please* boleh ditambahkan)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Pola yang sopan: *I'd like…*",
+        "“Secangkir teh” adalah *a cup of tea*."
+      ],
+      "solution": "***I'd like a cup of coffee.*** Kopi dihitung dengan cangkirnya: *a cup of*. Dengan *please* di akhir, kalimatnya lebih hangat.",
+      "answers": [
+        "I'd like a cup of coffee",
+        "I would like a cup of coffee",
+        "I'd like a cup of coffee, please",
+        "I would like a cup of coffee, please",
+        "I'd like a cup of coffee please",
+        "I would like a cup of coffee please"
+      ],
+      "feedback": [
+        {
+          "match": "I'd like a cup coffee",
+          "message": "Hampir: di antara *cup* dan *coffee* perlu *of*."
+        },
+        {
+          "match": "I'd like a cup coffee, please",
+          "message": "Hampir: di antara *cup* dan *coffee* perlu *of*."
+        },
+        {
+          "match": "I'd like cup of coffee",
+          "message": "Hampir: “se-” pada “secangkir” di sini menjadi *a … of*."
+        },
+        {
+          "match": "I'd like one cup coffee",
+          "message": "Hampir: “se-” pada “secangkir” di sini menjadi *a … of*."
+        },
+        {
+          "match": "I'd want a cup of coffee",
+          "message": "Belum tepat: ungkapannya *I'd like*."
+        },
+        {
+          "match": "I'd to like a cup of coffee",
+          "message": "Belum tepat: ungkapannya *I'd like*."
+        },
+        {
+          "match": "I like a cup of coffee",
+          "message": "Hampir: tanpa *'d*, artinya “saya suka”."
+        }
+      ]
+    },
+    {
+      "id": "bi-makanan-dan-arah-pulang-sekarang",
+      "type": "choice",
+      "prompt": "Mana terjemahan yang tepat untuk **Saya mau pulang sekarang**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Home* di sini sudah berarti “ke rumah”.",
+        "Setelah *want* perlu *to* sebelum kata kerja."
+      ],
+      "solution": "***I want to go home now.*** Ada *to* setelah *want*, tetapi tidak ada *to* di depan *home*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I want go to home now.*",
+          "correct": false,
+          "feedback": "Belum tepat: *to* hilang setelah *want*, dan muncul di depan *home*."
+        },
+        {
+          "id": "b",
+          "label": "*I want to go to home now.*",
+          "correct": false,
+          "feedback": "Hampir: *go home* tidak memakai *to*."
+        },
+        {
+          "id": "c",
+          "label": "*I want go home now.*",
+          "correct": false,
+          "feedback": "Hampir: setelah *want* perlu *to*."
+        },
+        {
+          "id": "d",
+          "label": "*I want to go home now.*",
+          "correct": true,
+          "feedback": "Bagus! *To* sekali saja, setelah *want*."
+        }
+      ]
+    },
+    {
+      "id": "bi-makanan-dan-arah-a-lalu-the",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi dengan *a* atau *the*: *There is ___ restaurant near my office. ___ restaurant is always full.* (tulis kedua kata, dipisahkan koma)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Pada kalimat pertama, pendengar belum tahu restoran mana.",
+        "Kalimat kedua seperti “Restoran**nya**”."
+      ],
+      "solution": "***a, the***. Sebutan pertama memakai *a*; sebutan kedua, untuk restoran yang sama, memakai *the*, seperti “restorannya”.",
+      "answers": [
+        "a, the",
+        "a the",
+        "a; the",
+        "a,the",
+        "a and the"
+      ],
+      "feedback": [
+        {
+          "match": "the, a",
+          "message": "Hampir: urutannya terbalik. Yang baru disebut memakai *a*."
+        },
+        {
+          "match": "the a",
+          "message": "Hampir: urutannya terbalik. Yang baru disebut memakai *a*."
+        },
+        {
+          "match": "a, a",
+          "message": "Hampir: pada kalimat kedua, pendengar sudah tahu restoran mana."
+        },
+        {
+          "match": "a a",
+          "message": "Hampir: pada kalimat kedua, pendengar sudah tahu restoran mana."
+        },
+        {
+          "match": "the, the",
+          "message": "Hampir: pada kalimat pertama, restoran itu belum dikenal."
+        },
+        {
+          "match": "the the",
+          "message": "Hampir: pada kalimat pertama, restoran itu belum dikenal."
+        }
+      ]
+    },
+    {
+      "id": "bi-makanan-dan-arah-halte",
+      "type": "choice",
+      "prompt": "Lengkapi: *Siti is ___ the bus stop, and her bag is ___ the chair.*",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Halte dilihat sebagai satu titik di peta.",
+        "Kursi punya permukaan, dan tas ada di atasnya."
+      ],
+      "solution": "***at, on***. Halte adalah titik (*at*); kursi adalah permukaan (*on*). Dalam bahasa Indonesia keduanya “di”.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*in, on*",
+          "correct": false,
+          "feedback": "Hampir: halte dilihat sebagai titik, bukan ruang tertutup."
+        },
+        {
+          "id": "b",
+          "label": "*at, on*",
+          "correct": true,
+          "feedback": "Tepat! Titik: *at*. Permukaan: *on*."
+        },
+        {
+          "id": "c",
+          "label": "*at, in*",
+          "correct": false,
+          "feedback": "Hampir: *in the chair* dipakai untuk orang di kursi yang empuk; untuk tas di atas kursi, *on*."
+        },
+        {
+          "id": "d",
+          "label": "*to, on*",
+          "correct": false,
+          "feedback": "Belum tepat: *to* berarti “ke”, padahal Siti sudah di sana."
+        }
+      ]
+    },
+    {
+      "id": "bi-makanan-dan-arah-belok-kanan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Belok kanan di bank itu.** (mulailah dengan *Turn*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“Belok kiri” adalah *turn left*, tanpa *to*.",
+        "Bank di sini adalah titik tempat Anda berbelok: *in*, *on*, atau *at*?"
+      ],
+      "solution": "***Turn right at the bank.*** Titik tempat Anda berbelok memakai *at*. *Turn right* tidak memerlukan *to*.",
+      "answers": [
+        "Turn right at the bank",
+        "Turn right at that bank",
+        "Turn to the right at the bank",
+        "Turn to the right at that bank"
+      ],
+      "feedback": [
+        {
+          "match": "Turn right in the bank",
+          "message": "Hampir: untuk titik di jalan, pakailah *at*."
+        },
+        {
+          "match": "Turn right on the bank",
+          "message": "Hampir: untuk titik di jalan, pakailah *at*."
+        },
+        {
+          "match": "Turn to right at the bank",
+          "message": "Hampir: cukup *turn right*, tanpa *to*."
+        },
+        {
+          "match": "Turn right at bank",
+          "message": "Hampir: *bank* memerlukan *the* atau *that*."
+        },
+        {
+          "match": "Turn left at the bank",
+          "message": "Hampir: *left* berarti “kiri”."
+        }
+      ]
+    },
+    {
+      "id": "bi-makanan-dan-arah-sedikit-air",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Terjemahkan: **Tidak banyak air di botol itu.** (mulailah dengan *There*; “tidak ada banyak air”)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Air terhitung atau tak terhitung?",
+        "*There isn't* + *much* atau *many*?"
+      ],
+      "solution": "***There isn't much water in that bottle.*** Air tak terhitung, jadi *isn't* dan *much*. Air berada di dalam ruang botol: *in*.",
+      "answers": [
+        "There isn't much water in that bottle",
+        "There is not much water in that bottle",
+        "There's not much water in that bottle",
+        "There isn't much water in the bottle",
+        "There is not much water in the bottle",
+        "There's not much water in the bottle",
+        "There isn't a lot of water in that bottle",
+        "There is not a lot of water in that bottle",
+        "There's not a lot of water in that bottle",
+        "There isn't a lot of water in the bottle",
+        "There is not a lot of water in the bottle",
+        "There's not a lot of water in the bottle",
+        "There isn't lots of water in the bottle",
+        "There is not lots of water in the bottle",
+        "There's not lots of water in the bottle"
+      ],
+      "feedback": [
+        {
+          "match": "There isn't many water in that bottle",
+          "message": "Hampir: air tak terhitung, jadi *much*."
+        },
+        {
+          "match": "There isn't many water in the bottle",
+          "message": "Hampir: air tak terhitung, jadi *much*."
+        },
+        {
+          "match": "There aren't much water in that bottle",
+          "message": "Hampir: benda tak terhitung memakai *isn't*."
+        },
+        {
+          "match": "There aren't much water in the bottle",
+          "message": "Hampir: benda tak terhitung memakai *isn't*."
+        },
+        {
+          "match": "There isn't much water on that bottle",
+          "message": "Hampir: airnya di dalam botol tertentu, jadi *in that bottle* atau *in the bottle*."
+        },
+        {
+          "match": "There isn't much water at that bottle",
+          "message": "Hampir: airnya di dalam botol tertentu, jadi *in that bottle* atau *in the bottle*."
+        },
+        {
+          "match": "There isn't much water in bottle",
+          "message": "Hampir: airnya di dalam botol tertentu, jadi *in that bottle* atau *in the bottle*."
+        }
+      ]
+    },
+    {
+      "id": "bi-makanan-dan-arah-tiba",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Lengkapi dengan satu kata: *They arrive ___ Jakarta at nine in the evening.*",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "“Tiba di” tidak memakai *to*.",
+        "Jakarta adalah kota: *in* atau *at*?"
+      ],
+      "solution": "***in***. *Arrive in* dipakai untuk kota dan negara; *arrive at* untuk titik seperti bandara atau stasiun. *To* tidak dipakai setelah *arrive*.",
+      "answers": [
+        "in"
+      ],
+      "feedback": [
+        {
+          "match": "to",
+          "message": "Belum tepat: *arrive* tidak memakai *to*. Kata Indonesianya pun “tiba **di**”."
+        },
+        {
+          "match": "at",
+          "message": "Hampir: *arrive at* dipakai untuk stasiun atau bandara. Untuk kota, ada kata lain."
+        },
+        {
+          "match": "on",
+          "message": "Belum tepat: kota dilihat sebagai ruang, bukan permukaan."
+        }
+      ]
+    },
+    {
+      "id": "bi-makanan-dan-arah-kalimat-benar",
+      "type": "choice",
+      "prompt": "Mana saja kalimat yang benar? (lebih dari satu)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Periksa *some* dan *any*, lalu *much* dan *many*.",
+        "Untuk meminta sesuatu, *some* boleh dipakai dalam pertanyaan."
+      ],
+      "solution": "***Can I have some bread?*** dan ***There aren't any eggs.*** *Bread* tak terhitung, tetapi *some* cocok untuk kedua kelompok. Kalimat ingkar memakai *any*.",
+      "multiple": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "*Can I have some bread?*",
+          "correct": true,
+          "feedback": "Ya! Untuk meminta, *some* lazim dipakai."
+        },
+        {
+          "id": "b",
+          "label": "*Can I have two breads?*",
+          "correct": false,
+          "feedback": "Belum tepat: *bread* tak terhitung. Katakan *two pieces of bread*."
+        },
+        {
+          "id": "c",
+          "label": "*There aren't any eggs.*",
+          "correct": true,
+          "feedback": "Ya! *Any* dalam kalimat ingkar, dengan *eggs* yang jamak."
+        },
+        {
+          "id": "d",
+          "label": "*There is any milk in the kitchen.*",
+          "correct": false,
+          "feedback": "Belum tepat: dalam kalimat positif, pakailah *some*."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "lesson": "eda-i-gorod",
+  "exercises": [
+    {
+      "id": "ar-eda-i-gorod-ozero",
+      "type": "choice",
+      "prompt": "Как сказать: **В нашем парке есть озеро**? (Озеро — *lake*.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Озеро ни у кого «в руках»: оно просто есть в этом месте.",
+        "Английская фраза начинается с *there*, а место стоит в конце."
+      ],
+      "solution": "***There's a lake in our park.*** Что-то существует где-то, поэтому нужно *there is*. Место переходит в конец фразы.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*In our park has a lake.*",
+          "correct": false,
+          "feedback": "Пока нет: у *has* должен быть хозяин, а перед глаголом здесь стоит место."
+        },
+        {
+          "id": "b",
+          "label": "*In our park is lake.*",
+          "correct": false,
+          "feedback": "Пока нет: это русский порядок слов. И перед *lake* нужен артикль."
+        },
+        {
+          "id": "c",
+          "label": "*There's a lake in our park.*",
+          "correct": true,
+          "feedback": "Верно: *there's*, потом предмет, потом место."
+        },
+        {
+          "id": "d",
+          "label": "*There are a lake in our park.*",
+          "correct": false,
+          "feedback": "Почти: озеро одно, поэтому *there is*, коротко *there's*."
+        }
+      ]
+    },
+    {
+      "id": "ar-eda-i-gorod-apelsin",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, начиная с *There*: **В сумке есть апельсин.** (В сумке — *in the bag*, апельсин — *orange*.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Апельсин один, значит глагол *is*.",
+        "Слово *orange* начинается с гласного звука: нужен *an*."
+      ],
+      "solution": "***There's an orange in the bag.*** Один предмет — *there is*, а перед гласным звуком *a* превращается в *an*.",
+      "answers": [
+        "There's an orange in the bag",
+        "There is an orange in the bag"
+      ],
+      "feedback": [
+        {
+          "match": "There's a orange in the bag",
+          "message": "Почти: перед гласным звуком говорят *an*: *an orange*."
+        },
+        {
+          "match": "There is a orange in the bag",
+          "message": "Почти: перед гласным звуком говорят *an*: *an orange*."
+        },
+        {
+          "match": "There's orange in the bag",
+          "message": "Почти: апельсин считают, поэтому перед ним нужно *an*."
+        },
+        {
+          "match": "There is orange in the bag",
+          "message": "Почти: апельсин считают, поэтому перед ним нужно *an*."
+        }
+      ]
+    },
+    {
+      "id": "ar-eda-i-gorod-skolko-deneg",
+      "type": "choice",
+      "prompt": "*How ___ money do you need?* (Сколько денег вам нужно?) Чего не хватает?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "По-русски «деньги» во множественном числе, а по-английски?",
+        "*Money* не считают: нельзя сказать *one money, two moneys*."
+      ],
+      "solution": "***much.*** *Money* — неисчисляемое, а с такими словами «сколько» — *how much*. *How many* было бы с монетами: *How many coins?*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*much*",
+          "correct": true,
+          "feedback": "Верно: *money* по-английски не считают."
+        },
+        {
+          "id": "b",
+          "label": "*many*",
+          "correct": false,
+          "feedback": "Пока нет: *many* говорят о том, что считают штуками."
+        },
+        {
+          "id": "c",
+          "label": "*a lot of*",
+          "correct": false,
+          "feedback": "Пока нет: после *how* ставят *much* или *many*."
+        }
+      ]
+    },
+    {
+      "id": "ar-eda-i-gorod-mozhno-vody",
+      "type": "text",
+      "lang": "en",
+      "prompt": "В кафе вежливо попросите: **Можно воды, пожалуйста?** Используйте *Could I have* и *some*.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Воды» в родительном падеже — сколько-то воды: *some water*.",
+        "Подлежащее обязательно: *Could **I** have…*"
+      ],
+      "solution": "***Could I have some water, please?*** Русское «можно» обходится без подлежащего, а по-английски спрашивают от себя: *Could I*.",
+      "answers": [
+        "Could I have some water, please",
+        "Could I have some water please",
+        "Could I please have some water",
+        "Please could I have some water",
+        "Please, could I have some water",
+        "Could I have some water"
+      ],
+      "feedback": [
+        {
+          "match": "Could have some water, please",
+          "message": "Почти: не хватает подлежащего: *Could **I** have…*"
+        },
+        {
+          "match": "Could I have any water, please",
+          "message": "Почти: в просьбе и в предложении говорят *some*."
+        },
+        {
+          "match": "I want some water, please",
+          "message": "Почти: смысл понятен, но звучит резко. Начните с *Could I have*."
+        }
+      ]
+    },
+    {
+      "id": "ar-eda-i-gorod-sovet",
+      "type": "choice",
+      "prompt": "Лейла просит совета. Какая фраза звучит по-английски хорошо?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "По-русски советы считают, а по-английски?",
+        "Слово *advice* не бывает ни с *an*, ни с *-s*."
+      ],
+      "solution": "***Can you give me some advice?*** *Advice* — неисчисляемое. «Один совет» — *a piece of advice*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Can you give me an advice?*",
+          "correct": false,
+          "feedback": "Почти: *advice* не считают, поэтому *an* лишнее."
+        },
+        {
+          "id": "b",
+          "label": "*Can you give me advices?*",
+          "correct": false,
+          "feedback": "Пока нет: у *advice* нет множественного числа."
+        },
+        {
+          "id": "c",
+          "label": "*Can you give me two advice?*",
+          "correct": false,
+          "feedback": "Пока нет: с числом нужно *two pieces of advice*."
+        },
+        {
+          "id": "d",
+          "label": "*Can you give me some advice?*",
+          "correct": true,
+          "feedback": "Отлично: *some* подходит к словам, которые не считают."
+        }
+      ]
+    },
+    {
+      "id": "ar-eda-i-gorod-net-sakhara",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Скажите по-английски, начиная с *There*: **Сахара нет.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Сахар не считают, значит глагол *is*.",
+        "Два пути: *There isn't any…* или *There's no…*"
+      ],
+      "solution": "***There isn't any sugar.*** Или *There's no sugar*. Отрицание одно: или *not* с *any*, или *no*.",
+      "answers": [
+        "There isn't any sugar",
+        "There is not any sugar",
+        "There's not any sugar",
+        "There's no sugar",
+        "There is no sugar"
+      ],
+      "feedback": [
+        {
+          "match": "There isn't no sugar",
+          "message": "Почти: отрицание нужно одно: *There **isn't any** sugar* или *There**'s no** sugar*."
+        },
+        {
+          "match": "There aren't any sugar",
+          "message": "Почти: сахар не считают, поэтому глагол *is*: *There isn't any sugar*."
+        },
+        {
+          "match": "There isn't sugar",
+          "message": "Почти: добавьте *any*: *There isn't **any** sugar*."
+        }
+      ]
+    },
+    {
+      "id": "ar-eda-i-gorod-tot-samyy",
+      "type": "choice",
+      "prompt": "*There's a hotel and a school near the bridge. ___ hotel is very small.* Что нужно перед *hotel*?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Гостиницу уже назвали в первой фразе?",
+        "Теперь речь о той самой гостинице."
+      ],
+      "solution": "***The.*** В первой фразе гостиница новая (*a hotel*), во второй мы уже знаем, о какой речь (*the hotel*).",
+      "options": [
+        {
+          "id": "a",
+          "label": "*A*",
+          "correct": false,
+          "feedback": "Пока нет: *a* вводит новый предмет, а эту гостиницу уже назвали."
+        },
+        {
+          "id": "b",
+          "label": "*The*",
+          "correct": true,
+          "feedback": "Верно: это та самая гостиница у моста."
+        },
+        {
+          "id": "c",
+          "label": "ничего не нужно",
+          "correct": false,
+          "feedback": "Пока нет: исчисляемое слово в единственном числе не стоит без артикля."
+        }
+      ]
+    },
+    {
+      "id": "ar-eda-i-gorod-kukhnya",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите: **Арман на кухне.** (Арман — *Arman*.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "По-русски «на», а по-английски кухня — это пространство, внутри которого находятся.",
+        "Не забудьте глагол и *the*."
+      ],
+      "solution": "***Arman is in the kitchen.*** Комната — это пространство, поэтому *in*. А глагол *is* по-русски не виден, но по-английски нужен.",
+      "answers": [
+        "Arman is in the kitchen",
+        "Arman's in the kitchen"
+      ],
+      "feedback": [
+        {
+          "match": "Arman is on the kitchen",
+          "message": "Почти: «на кухне» — *in the kitchen*. *On* значило бы «на поверхности»."
+        },
+        {
+          "match": "Arman in the kitchen",
+          "message": "Почти: не хватает глагола: *Arman **is** in the kitchen*."
+        },
+        {
+          "match": "Arman is at the kitchen",
+          "message": "Почти: внутри комнаты говорят *in*: *in the kitchen*."
+        },
+        {
+          "match": "Arman is in kitchen",
+          "message": "Почти: не хватает артикля: *in **the** kitchen*."
+        }
+      ]
+    },
+    {
+      "id": "ar-eda-i-gorod-etazh",
+      "type": "choice",
+      "prompt": "Вы вошли в гостиницу в Лондоне с улицы, и вам говорят: *Your room is on the first floor.* Что делать?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Как в Великобритании называют этаж на уровне улицы?",
+        "Нижний этаж там — *the ground floor*."
+      ],
+      "solution": "**Подняться на один этаж.** В Великобритании нижний этаж — *the ground floor*, а *the first floor* — следующий, по-нашему второй.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Подняться на один этаж",
+          "correct": true,
+          "feedback": "Верно: британский *first floor* — это наш второй этаж."
+        },
+        {
+          "id": "b",
+          "label": "Искать номер здесь же, на этом этаже",
+          "correct": false,
+          "feedback": "Пока нет: так было бы в США. Британцы называют нижний этаж *the ground floor*."
+        },
+        {
+          "id": "c",
+          "label": "Подняться на два этажа",
+          "correct": false,
+          "feedback": "Пока нет: двумя этажами выше будет *the second floor*."
+        },
+        {
+          "id": "d",
+          "label": "Спуститься на один этаж",
+          "correct": false,
+          "feedback": "Пока нет: первый этаж не бывает под землёй."
+        }
+      ]
+    },
+    {
+      "id": "ar-eda-i-gorod-kak-proyti",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Спросите прохожего, начиная с *How do I*: **Как пройти к рынку?** (Рынок — *market*, в городе он один.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Нужен глагол «добраться»: *get to*.",
+        "Рынок один, все знают какой: *the*."
+      ],
+      "solution": "***How do I get to the market?*** *Get to* — «добраться до». Рынок один, поэтому *the*.",
+      "answers": [
+        "How do I get to the market",
+        "How do I get to the market, please",
+        "How do I get to the market please"
+      ],
+      "feedback": [
+        {
+          "match": "How do I get to market",
+          "message": "Почти: рынок в городе один, значит *the*: *to **the** market*."
+        },
+        {
+          "match": "How do I get to a market",
+          "message": "Почти: так спрашивают о любом рынке. Здесь он один: *the market*."
+        },
+        {
+          "match": "How do I go to the market",
+          "message": "Почти: вас поймут, но дорогу спрашивают глаголом *get*."
+        },
+        {
+          "match": "How do I get the market",
+          "message": "Почти: не хватает *to*: *get **to** the market*."
+        }
+      ]
+    },
+    {
+      "id": "ar-eda-i-gorod-voobshche",
+      "type": "choice",
+      "prompt": "Как сказать о кошках и рыбе **вообще**: «Кошки любят рыбу»?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Речь обо всех кошках мира и о рыбе как еде.",
+        "Когда говорят вообще, *the* не ставят."
+      ],
+      "solution": "***Cats like fish.*** Речь о кошках и рыбе вообще: множественное число и неисчисляемое слово остаются без артикля.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The cats like the fish.*",
+          "correct": false,
+          "feedback": "Пока нет: так говорят о знакомых кошках и о той рыбе, что лежит в миске."
+        },
+        {
+          "id": "b",
+          "label": "*Cat like fish.*",
+          "correct": false,
+          "feedback": "Пока нет: исчисляемое *cat* не стоит в одиночку. Вообще — это множественное число."
+        },
+        {
+          "id": "c",
+          "label": "*Cats like a fish.*",
+          "correct": false,
+          "feedback": "Почти: *a fish* — одна какая-то рыба. Рыба как еда — просто *fish*."
+        },
+        {
+          "id": "d",
+          "label": "*Cats like fish.*",
+          "correct": true,
+          "feedback": "Отлично: оба слова без артикля, речь обо всех."
+        }
+      ]
+    },
+    {
+      "id": "ar-eda-i-gorod-skolko-yablok",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Спросите по-английски, используя *there*: **Сколько яблок в холодильнике?** (Холодильник — *fridge*.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Яблоки считают: *how many*.",
+        "В вопросе глагол стоит перед *there*: *are there*."
+      ],
+      "solution": "***How many apples are there in the fridge?*** Яблоки считают, поэтому *how many*; их много, поэтому *are*; в вопросе *are* идёт перед *there*.",
+      "answers": [
+        "How many apples are there in the fridge",
+        "How many apples are there in our fridge"
+      ],
+      "feedback": [
+        {
+          "match": "How much apples are there in the fridge",
+          "message": "Почти: яблоки считают, поэтому *how **many***."
+        },
+        {
+          "match": "How many apples there are in the fridge",
+          "message": "Почти: в вопросе глагол идёт вперёд: *How many apples **are there**…?*"
+        },
+        {
+          "match": "How many apples is there in the fridge",
+          "message": "Почти: яблок несколько, поэтому *are*."
+        },
+        {
+          "match": "How many apples are in the fridge",
+          "message": "Почти: так тоже говорят, но здесь нужно слово *there*: *are there*."
+        }
+      ]
+    }
+  ]
+}

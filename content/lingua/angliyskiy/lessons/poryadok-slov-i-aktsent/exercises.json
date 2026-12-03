@@ -1,0 +1,464 @@
+{
+  "lesson": "poryadok-slov-i-aktsent",
+  "exercises": [
+    {
+      "id": "ar-poryadok-slov-i-aktsent-kto",
+      "type": "choice",
+      "prompt": "Спросили: «Кто нарисовал эту картину?» Ответ: **Картину нарисовал Рустам.** Что передаёт смысл?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Новое здесь — Рустам.",
+        "Первое слово в английской фразе — тот, кто действует. Или нужна фраза с *it*."
+      ],
+      "solution": "***It was Rustam who painted the picture.*** Фраза с *it* выделяет имя. Голосом было бы *RUSTAM painted it*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The picture painted Rustam.*",
+          "correct": false,
+          "feedback": "Пока нет: получилось «картина нарисовала Рустама»."
+        },
+        {
+          "id": "b",
+          "label": "*It was Rustam who painted the picture.*",
+          "correct": true,
+          "feedback": "Верно: имя выделено, остальное уже известно."
+        },
+        {
+          "id": "c",
+          "label": "*Rustam painted the PICTURE.*",
+          "correct": false,
+          "feedback": "Почти: слова верные, но голос выделил картину, а спросили об авторе."
+        },
+        {
+          "id": "d",
+          "label": "*Was Rustam who painted the picture.*",
+          "correct": false,
+          "feedback": "Почти: не хватает *It* в начале."
+        }
+      ]
+    },
+    {
+      "id": "ar-poryadok-slov-i-aktsent-imenno",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, начиная с *It was*, с глаголом *find*: **Именно Соня нашла ключ.** (*Sonya*, *the key*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "После имени нужно *who* (или *that*).",
+        "*Find — found — found*."
+      ],
+      "solution": "***It was Sonya who found the key.*** *It was* + главное + *who* + остальное. Запятых нет.",
+      "answers": [
+        "It was Sonya who found the key",
+        "It was Sonya that found the key"
+      ],
+      "feedback": [
+        {
+          "match": "It was Sonya found the key",
+          "message": "Почти: после имени нужно *who*."
+        },
+        {
+          "match": "It was Sonya, who found the key",
+          "message": "Почти: слова верные, но запятая здесь не нужна."
+        },
+        {
+          "match": "It was Sonya which found the key",
+          "message": "Почти: о человеке — *who*."
+        },
+        {
+          "match": "It was Sonya who finded the key",
+          "message": "Почти: глагол неправильный: *find — found*."
+        }
+      ]
+    },
+    {
+      "id": "ar-poryadok-slov-i-aktsent-chto-nuzhno",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, начиная с *What we*, с глаголом *need*: **Что нам нужно, так это карта.** (*a map*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "После *What* порядок прямой, без *do*.",
+        "Русское «так это» — просто *is*."
+      ],
+      "solution": "***What we need is a map.*** «Так это» отдельно не переводят, запятой нет.",
+      "answers": [
+        "What we need is a map"
+      ],
+      "feedback": [
+        {
+          "match": "What we need, is a map",
+          "message": "Почти: слова верные, запятая лишняя."
+        },
+        {
+          "match": "What we need it is a map",
+          "message": "Почти: *it* лишнее, подлежащее уже есть: *What we need*."
+        },
+        {
+          "match": "What do we need is a map",
+          "message": "Почти: это не вопрос, *do* не нужно."
+        },
+        {
+          "match": "What we need is map",
+          "message": "Почти: карта — исчисляемое слово, нужен артикль."
+        }
+      ]
+    },
+    {
+      "id": "ar-poryadok-slov-i-aktsent-golos",
+      "type": "choice",
+      "prompt": "Прочитайте вслух: *Katya didn't bake the BREAD.* О чём говорит ударение?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Сильное слово — то, что отрицают или противопоставляют.",
+        "Продолжите: *she baked the…*"
+      ],
+      "solution": "**Катя испекла не хлеб, а что-то другое** (или это просто спокойная фраза: ударение на последнем слове обычно). Если не Катя, сильным было бы *KATYA*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Хлеб испекла не Катя, а кто-то ещё.",
+          "correct": false,
+          "feedback": "Пока нет: тогда голос выделил бы *KATYA*."
+        },
+        {
+          "id": "b",
+          "label": "Катя хлеб не испекла, а купила.",
+          "correct": false,
+          "feedback": "Почти: тогда сильным было бы *BAKE*."
+        },
+        {
+          "id": "c",
+          "label": "Катя испекла не хлеб, а, скажем, пирог.",
+          "correct": true,
+          "feedback": "Верно: противопоставлено последнее слово."
+        }
+      ]
+    },
+    {
+      "id": "ar-poryadok-slov-i-aktsent-there",
+      "type": "choice",
+      "prompt": "**В конверте лежал старый билет.** (О конверте уже говорили, билет — новость.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Новую вещь английский обычно не ставит в самое начало.",
+        "Какое слово занимает место подлежащего?"
+      ],
+      "solution": "***There was an old ticket in the envelope.*** *There was* позволяет поставить новое ближе к концу.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*There was an old ticket in the envelope.*",
+          "correct": true,
+          "feedback": "Отлично: *there was* готовит место для новости."
+        },
+        {
+          "id": "b",
+          "label": "*In the envelope old ticket lay.*",
+          "correct": false,
+          "feedback": "Пока нет: нет артикля, а порядок слов не английский."
+        },
+        {
+          "id": "c",
+          "label": "*The old ticket was in an envelope.*",
+          "correct": false,
+          "feedback": "Почти: артикли говорят обратное — билет известен, конверт новый."
+        },
+        {
+          "id": "d",
+          "label": "*It was an old ticket in the envelope.*",
+          "correct": false,
+          "feedback": "Почти: для «есть, лежит» нужно *there*, а не *it*."
+        }
+      ]
+    },
+    {
+      "id": "ar-poryadok-slov-i-aktsent-mne",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите в пассиве с глаголом *give*, начиная с *I*: **Мне дали ключ.** (*a key*, *past simple*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Фраза о том, кому дали, поэтому подлежащее — *I*.",
+        "Пассив: *was* и третья форма *give*."
+      ],
+      "solution": "***I was given a key.*** Русское «мне» по-английски становится подлежащим *I*.",
+      "answers": [
+        "I was given a key",
+        "I was given the key"
+      ],
+      "feedback": [
+        {
+          "match": "I was gave a key",
+          "message": "Почти: после *was* нужна третья форма: *given*."
+        },
+        {
+          "match": "I gave a key",
+          "message": "Пока нет: вышло, что ключ даёте вы. Нужен пассив."
+        },
+        {
+          "match": "I was given key",
+          "message": "Почти: нужен артикль перед *key*."
+        },
+        {
+          "match": "I got a key",
+          "message": "Почти: смысл близкий, но задание просит пассив с *give*."
+        }
+      ]
+    },
+    {
+      "id": "ar-poryadok-slov-i-aktsent-never",
+      "type": "choice",
+      "prompt": "Какая фраза построена правильно? **Никогда ещё зал не был так полон.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Never* стоит первым. Что дальше?",
+        "Порядок как в вопросе: вспомогательный глагол впереди."
+      ],
+      "solution": "***Never has the hall been so full.*** После *never* в начале вспомогательный глагол *has* встаёт перед подлежащим.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Never the hall has been so full.*",
+          "correct": false,
+          "feedback": "Почти: после *never* в начале нужен порядок вопроса."
+        },
+        {
+          "id": "b",
+          "label": "*Never hasn't the hall been so full.*",
+          "correct": false,
+          "feedback": "Почти: перестановка есть, но двух отрицаний не нужно."
+        },
+        {
+          "id": "c",
+          "label": "*Never been has the hall so full.*",
+          "correct": false,
+          "feedback": "Пока нет: вперёд идёт только *has*, *been* остаётся на месте."
+        },
+        {
+          "id": "d",
+          "label": "*Never has the hall been so full.*",
+          "correct": true,
+          "feedback": "Верно: *has* перед подлежащим."
+        }
+      ]
+    },
+    {
+      "id": "ar-poryadok-slov-i-aktsent-not-once",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте два слова: *Not once ___ ___ late.* (Он **ни разу не опоздал**: подлежащее *he*, глагол *be* в прошедшем.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Порядок как в вопросе: *… he late?*",
+        "*He* и прошедшее от *be*."
+      ],
+      "solution": "***was he***: *Not once was he late*. После *not once* глагол *be* встаёт перед подлежащим.",
+      "answers": [
+        "was he"
+      ],
+      "feedback": [
+        {
+          "match": "he was",
+          "message": "Почти: после *not once* нужен порядок вопроса."
+        },
+        {
+          "match": "wasn't he",
+          "message": "Почти: отрицание уже есть в *not once*."
+        },
+        {
+          "match": "did he",
+          "message": "Почти: с *be* вспомогательный *did* не нужен."
+        }
+      ]
+    },
+    {
+      "id": "ar-poryadok-slov-i-aktsent-znay-my",
+      "type": "choice",
+      "prompt": "**Знай мы о пробке, мы поехали бы на поезде.** Как это сказать без *if*?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Речь о прошлом: *If we had known…*",
+        "Уберите *if* и поставьте *had* вперёд."
+      ],
+      "solution": "***Had we known about the traffic jam, we would have taken the train.*** Без *if* вперёд выходит *had*, остальное не меняется.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Know we about the traffic jam, we would take the train.*",
+          "correct": false,
+          "feedback": "Пока нет: «знай» по-английски повелительной формой не передать."
+        },
+        {
+          "id": "b",
+          "label": "*Had known we about the traffic jam, we would have taken the train.*",
+          "correct": false,
+          "feedback": "Почти: вперёд идёт только *had*, а *known* остаётся после *we*."
+        },
+        {
+          "id": "c",
+          "label": "*Had we known about the traffic jam, we would have taken the train.*",
+          "correct": true,
+          "feedback": "Отлично: *had* вместо *if*."
+        },
+        {
+          "id": "d",
+          "label": "*Would we have known about the traffic jam, we took the train.*",
+          "correct": false,
+          "feedback": "Пока нет: *would* условие не начинает. Нужно *had*."
+        }
+      ]
+    },
+    {
+      "id": "ar-poryadok-slov-i-aktsent-do",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте одно слово с нажимом: *You think Lena never reads, but she ___ read every night.* (…**да читает** она, каждый вечер!)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Это возражение в настоящем времени.",
+        "Вспомогательный глагол для *she*."
+      ],
+      "solution": "***does***: *she DOES read*. Возражение — *do, does, did* с ударением, а глагол без *-s*.",
+      "answers": [
+        "does"
+      ],
+      "feedback": [
+        {
+          "match": "do",
+          "message": "Почти: для *she* нужна форма с *-es*."
+        },
+        {
+          "match": "did",
+          "message": "Почти: речь о настоящем, «читает»."
+        },
+        {
+          "match": "really",
+          "message": "Почти: смысл близкий, но тогда было бы *reads*. Нужен вспомогательный глагол."
+        },
+        {
+          "match": "is",
+          "message": "Пока нет: после *is* было бы *reading*."
+        }
+      ]
+    },
+    {
+      "id": "ar-poryadok-slov-i-aktsent-tolko-v",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте одно слово: *It wasn't ___ Friday that the parcel arrived.* (Посылка пришла **только** в пятницу.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Буквально: «не было до пятницы, что…»",
+        "Это слово значит «до (какого-то времени)», а не *only*."
+      ],
+      "solution": "***until***: *It wasn't until Friday that…* — «только в пятницу, раньше нет».",
+      "answers": [
+        "until",
+        "till"
+      ],
+      "feedback": [
+        {
+          "match": "only",
+          "message": "Почти: смысл такой, но в этой фразе стоит *until*."
+        },
+        {
+          "match": "on",
+          "message": "Почти: вышло бы «это было не в пятницу», смысл обратный."
+        },
+        {
+          "match": "before",
+          "message": "Почти: близко, но устойчивая фраза — *not until*."
+        }
+      ]
+    },
+    {
+      "id": "ar-poryadok-slov-i-aktsent-tverdyy",
+      "type": "choice",
+      "prompt": "Где слова стоят на своих местах? **Олег хорошо играет на скрипке.**",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Между глаголом и дополнением ничего не ставят.",
+        "Куда уходит *well*?"
+      ],
+      "solution": "***Oleg plays the violin well.*** Сначала глагол и дополнение, потом *well*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Oleg plays well the violin.*",
+          "correct": false,
+          "feedback": "Почти: *well* разлучило глагол и дополнение."
+        },
+        {
+          "id": "b",
+          "label": "*Oleg well plays the violin.*",
+          "correct": false,
+          "feedback": "Почти: так стоят слова по-русски. По-английски *well* — в конце."
+        },
+        {
+          "id": "c",
+          "label": "*The violin plays Oleg well.*",
+          "correct": false,
+          "feedback": "Пока нет: получилось, что скрипка играет на Олеге."
+        },
+        {
+          "id": "d",
+          "label": "*Oleg plays the violin well.*",
+          "correct": true,
+          "feedback": "Верно: глагол, дополнение, *well*."
+        }
+      ]
+    },
+    {
+      "id": "ar-poryadok-slov-i-aktsent-mesto",
+      "type": "choice",
+      "prompt": "Какая фраза подойдёт для начала рассказа? **У реки стоял старый дом.**",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Место впереди, глагол места перед подлежащим.",
+        "Никакого *did* здесь не нужно."
+      ],
+      "solution": "***By the river stood an old house.*** С глаголами места порядок как по-русски: место — глагол — подлежащее.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*By the river stood an old house.*",
+          "correct": true,
+          "feedback": "Отлично: так и начинают рассказы."
+        },
+        {
+          "id": "b",
+          "label": "*By the river did an old house stand.*",
+          "correct": false,
+          "feedback": "Почти: *did* нужно после отрицания впереди, а не после места."
+        },
+        {
+          "id": "c",
+          "label": "*Stood an old house by the river.*",
+          "correct": false,
+          "feedback": "Пока нет: с глагола английская фраза не начинается. Вперёд выходит место."
+        },
+        {
+          "id": "d",
+          "label": "*By the river it stood an old house.*",
+          "correct": false,
+          "feedback": "Почти: *it* лишнее, подлежащее уже есть: *an old house*."
+        }
+      ]
+    }
+  ]
+}

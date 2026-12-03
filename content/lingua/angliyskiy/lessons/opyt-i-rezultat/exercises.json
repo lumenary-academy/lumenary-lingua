@@ -1,0 +1,430 @@
+{
+  "lesson": "opyt-i-rezultat",
+  "exercises": [
+    {
+      "id": "ar-opyt-i-rezultat-prichastie",
+      "type": "choice",
+      "prompt": "*Vera has ___ a letter to her aunt.* (Вера **написала** письмо тёте.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "После *has* нужна третья форма, причастие.",
+        "Формы глагола: *write — wrote — …*"
+      ],
+      "solution": "***written.*** *Has* требует причастия: *write — wrote — written*. *Wrote* — это прошедшее, без *has*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*wrote*",
+          "correct": false,
+          "feedback": "Почти: *wrote* — прошедшее время, оно обходится без *has*."
+        },
+        {
+          "id": "b",
+          "label": "*write*",
+          "correct": false,
+          "feedback": "Пока нет: после *has* нужна третья форма."
+        },
+        {
+          "id": "c",
+          "label": "*writing*",
+          "correct": false,
+          "feedback": "Пока нет: форма на *-ing* здесь не подходит."
+        },
+        {
+          "id": "d",
+          "label": "*written*",
+          "correct": true,
+          "feedback": "Верно: *has written*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opyt-i-rezultat-zabyli",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вы стоите на вокзале без билетов. Скажите с глаголом *forget*, в *present perfect*: **Мы забыли билеты!** (билеты — *the tickets*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Результат виден сейчас: билетов нет.",
+        "*Forget — forgot — forgotten*."
+      ],
+      "solution": "***We've forgotten the tickets!*** Время не названо, важен результат: билетов нет. *We've* — это *we have*.",
+      "answers": [
+        "We've forgotten the tickets",
+        "We have forgotten the tickets",
+        "We've forgotten our tickets",
+        "We have forgotten our tickets"
+      ],
+      "feedback": [
+        {
+          "match": "We forgot the tickets",
+          "message": "Почти: так тоже говорят, особенно в США, но здесь нужен *present perfect*: *We've forgotten*."
+        },
+        {
+          "match": "We have forgot the tickets",
+          "message": "Почти: причастие здесь — *forgotten*."
+        },
+        {
+          "match": "We've forget the tickets",
+          "message": "Почти: после *have* нужна третья форма: *forgotten*."
+        },
+        {
+          "match": "We forgotten the tickets",
+          "message": "Почти: не хватает *have*: *We**'ve** forgotten*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opyt-i-rezultat-v-proshlom-godu",
+      "type": "choice",
+      "prompt": "Как сказать: **В прошлом году Рустам купил дом**?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Время названо: *last year*.",
+        "Названное время — это точка."
+      ],
+      "solution": "***Rustam bought a house last year.*** Время названо и закончилось, поэтому *past simple*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Rustam has bought a house last year.*",
+          "correct": false,
+          "feedback": "Почти: с *last year* мост не нужен, время названо."
+        },
+        {
+          "id": "b",
+          "label": "*Rustam bought a house last year.*",
+          "correct": true,
+          "feedback": "Верно: время названо, это точка."
+        },
+        {
+          "id": "c",
+          "label": "*Rustam was buy a house last year.*",
+          "correct": false,
+          "feedback": "Пока нет: *was* здесь лишнее."
+        }
+      ]
+    },
+    {
+      "id": "ar-opyt-i-rezultat-byvali",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Спросите, начиная с *Have you*: **Вы когда-нибудь были в Канаде?** (*Canada*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Когда-нибудь» — *ever*, между *you* и причастием.",
+        "«Быть в» об опыте — *been to*."
+      ],
+      "solution": "***Have you ever been to Canada?*** Вопрос об опыте: *ever*, причастие *been* и предлог *to*.",
+      "answers": [
+        "Have you ever been to Canada",
+        "Have you ever been to Canada before"
+      ],
+      "feedback": [
+        {
+          "match": "Have you ever been in Canada",
+          "message": "Почти: о поездках и опыте говорят *been **to***."
+        },
+        {
+          "match": "Have you been to Canada",
+          "message": "Почти: добавьте «когда-нибудь», *ever*."
+        },
+        {
+          "match": "Have you ever gone to Canada",
+          "message": "Почти: о тех, кто побывал и вернулся, говорят *been*."
+        },
+        {
+          "match": "Have you ever was in Canada",
+          "message": "Пока нет: после *have* нужно причастие *been*, и дальше *to*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opyt-i-rezultat-rabotaet",
+      "type": "choice",
+      "prompt": "*Gulnara ___ in this hospital for ten years.* (Гульнара **работает** в этой больнице десять лет.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Началось десять лет назад и продолжается.",
+        "По-русски настоящее, а по-английски — мост."
+      ],
+      "solution": "***has worked.*** Действие началось раньше и длится до сих пор. *Works* с *for ten years* не соединяется.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*has worked*",
+          "correct": true,
+          "feedback": "Верно: мост от прошлого к сегодняшнему дню."
+        },
+        {
+          "id": "b",
+          "label": "*works*",
+          "correct": false,
+          "feedback": "Почти: так подсказывает русское «работает», но со сроком *for ten years* нужен *present perfect*."
+        },
+        {
+          "id": "c",
+          "label": "*is working*",
+          "correct": false,
+          "feedback": "Пока нет: *is working* — только «сейчас», без срока."
+        },
+        {
+          "id": "d",
+          "label": "*have worked*",
+          "correct": false,
+          "feedback": "Почти: Гульнара — это *she*, поэтому *has*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opyt-i-rezultat-eshche-ne",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с *finish* и *yet*, в *present perfect*: **Они ещё не закончили.**",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Отрицание стоит у *have*.",
+        "*Yet* уходит в конец."
+      ],
+      "solution": "***They haven't finished yet.*** «Ещё не» — это *haven't* и *yet*, обычно в самом конце. В официальном стиле бывает и *haven't yet finished*.",
+      "answers": [
+        "They haven't finished yet",
+        "They have not finished yet",
+        "They've not finished yet",
+        "They haven't yet finished",
+        "They have not yet finished"
+      ],
+      "feedback": [
+        {
+          "match": "They didn't finish yet",
+          "message": "Почти: так скажут в США, но здесь нужен *present perfect*."
+        },
+        {
+          "match": "They haven't finished already",
+          "message": "Почти: «ещё не» — *not … yet*, а не *already*."
+        },
+        {
+          "match": "They haven't finish yet",
+          "message": "Почти: нужно причастие *finished*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opyt-i-rezultat-for-since",
+      "type": "choice",
+      "prompt": "*We've known Father Andrew ___ 2015.* (Мы знаем отца Андрея **с 2015 года**.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "2015 год — это срок или начало?",
+        "Начало вводит слово, которое похоже на «с тех пор»."
+      ],
+      "solution": "***since.*** 2015 год — начало, точка отсчёта. Срок был бы с *for*: *for many years*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*for*",
+          "correct": false,
+          "feedback": "Почти: *for* вводит срок, а 2015 год — начало."
+        },
+        {
+          "id": "b",
+          "label": "*from*",
+          "correct": false,
+          "feedback": "Пока нет: для того, что длится до сих пор, нужно другое «с»."
+        },
+        {
+          "id": "c",
+          "label": "*since*",
+          "correct": true,
+          "feedback": "Верно: *since* вводит начало."
+        },
+        {
+          "id": "d",
+          "label": "*in*",
+          "correct": false,
+          "feedback": "Пока нет: *in 2015* — точка в прошлом, а знакомство продолжается."
+        }
+      ]
+    },
+    {
+      "id": "ar-opyt-i-rezultat-tolko-chto",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с *just* и *leave*, в *present perfect*: **Автобус только что ушёл.** (*the bus*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Автобус — *it*, значит *has*.",
+        "*Just* стоит между *has* и причастием *left*."
+      ],
+      "solution": "***The bus has just left.*** *Just* — «только что», место у него между *has* и причастием.",
+      "answers": [
+        "The bus has just left"
+      ],
+      "feedback": [
+        {
+          "match": "The bus just left",
+          "message": "Почти: так часто говорят в США. Здесь нужен *present perfect*: *has just left*."
+        },
+        {
+          "match": "The bus has left just",
+          "message": "Почти: *just* стоит перед причастием: *has just left*."
+        },
+        {
+          "match": "The bus have just left",
+          "message": "Почти: автобус один: *has*."
+        },
+        {
+          "match": "The bus has just leaved",
+          "message": "Почти: глагол неправильный: *leave — left — left*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opyt-i-rezultat-been-gone",
+      "type": "choice",
+      "prompt": "Вы зовёте Дениса к телефону, а он в отъезде: **уехал в Ташкент и ещё не вернулся**. Что вы скажете?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Вернулся он или ещё там?",
+        "Одна форма говорит «побывал», другая — «уехал»."
+      ],
+      "solution": "***He's gone to Tashkent.*** *Gone* — уехал и сейчас там. *Been* значило бы, что он побывал и вернулся.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*He's been to Tashkent.*",
+          "correct": false,
+          "feedback": "Почти: так говорят о том, кто съездил и вернулся."
+        },
+        {
+          "id": "b",
+          "label": "*He's gone to Tashkent.*",
+          "correct": true,
+          "feedback": "Верно: уехал, и сейчас его нет."
+        },
+        {
+          "id": "c",
+          "label": "*He's went to Tashkent.*",
+          "correct": false,
+          "feedback": "Почти: после *has* нужна третья форма: *gone*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opyt-i-rezultat-kak-davno",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Спросите, начиная с *How long*, с глаголом *know*: **Как давно вы знаете Ольгу?** (*Olga*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Вы знаете её и сейчас: нужен *present perfect*.",
+        "*Know — knew — known*."
+      ],
+      "solution": "***How long have you known Olga?*** Знакомство длится до сих пор, поэтому *have you known*, хотя по-русски стоит «знаете».",
+      "answers": [
+        "How long have you known Olga",
+        "How long have you known Olga for"
+      ],
+      "feedback": [
+        {
+          "match": "How long do you know Olga",
+          "message": "Почти: так подсказывает русское «знаете», но по-английски нужен мост: *have you known*."
+        },
+        {
+          "match": "How long you have known Olga",
+          "message": "Почти: в вопросе *have* идёт перед *you*."
+        },
+        {
+          "match": "How long did you know Olga",
+          "message": "Почти: так спрашивают, если знакомство уже кончилось."
+        },
+        {
+          "match": "How long have you knew Olga",
+          "message": "Почти: третья форма — *known*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opyt-i-rezultat-davno",
+      "type": "choice",
+      "prompt": "Какая фраза значит: **«Они давно переехали»** (это было много лет назад)?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«Давно» здесь — когда или сколько времени?",
+        "Если «когда», нужны *ago* и *past simple*."
+      ],
+      "solution": "***They moved a long time ago.*** Здесь «давно» отвечает на вопрос «когда?». Это точка в прошлом: *past simple* и *ago*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*They have moved for a long time.*",
+          "correct": false,
+          "feedback": "Пока нет: *for a long time* — «долго», а переезд не длится до сих пор."
+        },
+        {
+          "id": "b",
+          "label": "*They have moved a long time ago.*",
+          "correct": false,
+          "feedback": "Почти: с *ago* время названо, нужен *past simple*."
+        },
+        {
+          "id": "c",
+          "label": "*They move since a long time.*",
+          "correct": false,
+          "feedback": "Пока нет: *since* вводит начало, а «давно» здесь — «много лет назад»."
+        },
+        {
+          "id": "d",
+          "label": "*They moved a long time ago.*",
+          "correct": true,
+          "feedback": "Отлично: точка в прошлом и *ago*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opyt-i-rezultat-s-ponedelnika",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с глаголом *see*, начиная с *We haven't*: **Мы не видели Катю с понедельника.** (*Katya*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "*See — saw — seen*.",
+        "Понедельник — начало, значит *since*."
+      ],
+      "solution": "***We haven't seen Katya since Monday.*** С понедельника до сегодняшнего дня — мост. Начало вводит *since*.",
+      "answers": [
+        "We haven't seen Katya since Monday"
+      ],
+      "feedback": [
+        {
+          "match": "We haven't seen Katya from Monday",
+          "message": "Почти: «с понедельника» до сих пор — *since Monday*."
+        },
+        {
+          "match": "We haven't seen Katya for Monday",
+          "message": "Почти: *for* вводит срок, а понедельник — начало: *since*."
+        },
+        {
+          "match": "We haven't saw Katya since Monday",
+          "message": "Почти: после *haven't* нужно причастие *seen*."
+        },
+        {
+          "match": "We haven't see Katya since Monday",
+          "message": "Почти: после *haven't* нужно причастие *seen*."
+        }
+      ]
+    }
+  ]
+}

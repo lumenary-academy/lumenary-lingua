@@ -1,0 +1,429 @@
+{
+  "lesson": "opisyvat-i-sravnivat",
+  "exercises": [
+    {
+      "id": "ar-opisyvat-i-sravnivat-molozhe",
+      "type": "choice",
+      "prompt": "Как сказать: **Лейла моложе Тимура**? (молодая — *young*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Слово *young* короткое, в один слог.",
+        "Русский родительный падеж «Тимура» по-английски — слово «чем»."
+      ],
+      "solution": "***Leyla is younger than Timur.*** Короткое слово берёт *-er*, а «чем» — *than*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Leyla is younger Timur.*",
+          "correct": false,
+          "feedback": "Почти: не хватает слова «чем». По-английски падежа нет."
+        },
+        {
+          "id": "b",
+          "label": "*Leyla is more young as Timur.*",
+          "correct": false,
+          "feedback": "Пока нет: *young* короткое, ему хватает *-er*, а «чем» — *than*."
+        },
+        {
+          "id": "c",
+          "label": "*Leyla is younger than Timur.*",
+          "correct": true,
+          "feedback": "Верно: *-er* и *than*."
+        },
+        {
+          "id": "d",
+          "label": "*Leyla is the youngest Timur.*",
+          "correct": false,
+          "feedback": "Пока нет: *the youngest* — «самая молодая»."
+        }
+      ]
+    },
+    {
+      "id": "ar-opisyvat-i-sravnivat-sumka",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите: **Эта сумка тяжелее.** (сумка — *bag*, тяжёлый — *heavy*)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "*Heavy* кончается на *-y*: такие слова берут *-er*.",
+        "Буква *y* превращается в *i*."
+      ],
+      "solution": "***This bag is heavier.*** *Heavy* ведёт себя как короткое слово: *heavy — heavier*.",
+      "answers": [
+        "This bag is heavier",
+        "This bag's heavier"
+      ],
+      "feedback": [
+        {
+          "match": "This bag is heavyer",
+          "message": "Почти: *y* после согласной превращается в *i*: *heavier*."
+        },
+        {
+          "match": "This bag is more heavy",
+          "message": "Почти: слова на *-y* обычно берут *-er*: *heavier*."
+        },
+        {
+          "match": "This bag heavier",
+          "message": "Почти: не хватает глагола: *This bag **is** heavier*."
+        },
+        {
+          "match": "This bag is more heavier",
+          "message": "Почти: *more* и *-er* вместе не ставят: *heavier*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opisyvat-i-sravnivat-skuchno",
+      "type": "choice",
+      "prompt": "Урок длинный, и Арману **скучно**. Что он скажет?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Арман говорит о своём чувстве.",
+        "Чувство — *-ed*, а его причина — *-ing*."
+      ],
+      "solution": "***I'm bored.*** О чувстве говорят с *-ed*. *The lesson is boring*, а *I'm bored*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I'm bored.*",
+          "correct": true,
+          "feedback": "Верно: это его чувство."
+        },
+        {
+          "id": "b",
+          "label": "*I'm boring.*",
+          "correct": false,
+          "feedback": "Почти: так Арман сказал бы, что с ним самим скучно."
+        },
+        {
+          "id": "c",
+          "label": "*To me is boring.*",
+          "correct": false,
+          "feedback": "Пока нет: это русское «мне» слово в слово. Начните с *I'm*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opisyvat-i-sravnivat-pakhnet",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите со словами *smell* и *good*: **Кофе хорошо пахнет.** (Речь о том кофе, что на столе: *the coffee*.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "После *smell* стоит прилагательное.",
+        "Кофе — это *it*, значит у глагола *-s*."
+      ],
+      "solution": "***The coffee smells good.*** По-русски наречие «хорошо», а по-английски после *smell* — прилагательное *good*.",
+      "answers": [
+        "The coffee smells good",
+        "The coffee smells very good"
+      ],
+      "feedback": [
+        {
+          "match": "The coffee smells well",
+          "message": "Почти: после *smell* — прилагательное *good*, а не наречие."
+        },
+        {
+          "match": "The coffee smell good",
+          "message": "Почти: кофе — это *it*, поэтому *smells*."
+        },
+        {
+          "match": "The coffee is smelling good",
+          "message": "Почти: запах — состояние, *-ing* не нужно: *smells*."
+        },
+        {
+          "match": "The coffee good smells",
+          "message": "Почти: сначала глагол, потом *good*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opisyvat-i-sravnivat-kakoy-on",
+      "type": "choice",
+      "prompt": "У Давида новый сосед. Вы хотите узнать о его **характере**: «Какой он?» Что спросить?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Вопрос о характере начинается с *What*.",
+        "*Like* здесь — не «любить», а «похож»."
+      ],
+      "solution": "***What is he like?*** Это вопрос «какой он?». *How is he?* спрашивает о здоровье, а *What does he like?* — о вкусах.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*How is he?*",
+          "correct": false,
+          "feedback": "Почти: так спрашивают о здоровье и делах."
+        },
+        {
+          "id": "b",
+          "label": "*What does he like?*",
+          "correct": false,
+          "feedback": "Пока нет: это «Что он любит?»."
+        },
+        {
+          "id": "c",
+          "label": "*How is he like?*",
+          "correct": false,
+          "feedback": "Почти: с *like* вопрос начинается с *What*."
+        },
+        {
+          "id": "d",
+          "label": "*What is he like?*",
+          "correct": true,
+          "feedback": "Верно: это вопрос о характере."
+        }
+      ]
+    },
+    {
+      "id": "ar-opisyvat-i-sravnivat-samyy-dlinnyy",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите, начиная с *It's*: **Это самый длинный мост в стране.** (*long*, *bridge*, *the country*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Самый» от короткого слова — *-est*, и впереди *the*.",
+        "«В стране» — *in*."
+      ],
+      "solution": "***It's the longest bridge in the country.*** *Long* — короткое слово, поэтому *the longest*, а место вводит *in*.",
+      "answers": [
+        "It's the longest bridge in the country",
+        "It is the longest bridge in the country"
+      ],
+      "feedback": [
+        {
+          "match": "It's longest bridge in the country",
+          "message": "Почти: перед «самым» нужно *the*."
+        },
+        {
+          "match": "It's the most long bridge in the country",
+          "message": "Почти: *long* короткое: *the longest*."
+        },
+        {
+          "match": "It's the longest bridge of the country",
+          "message": "Почти: «в стране» после «самого» — *in the country*."
+        },
+        {
+          "match": "It's the longer bridge in the country",
+          "message": "Почти: *longer* — «длиннее». Самый — *the longest*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opisyvat-i-sravnivat-ochen-lyubit",
+      "type": "choice",
+      "prompt": "Как сказать: **Соня очень любит зиму**?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Может ли *very* стоять перед глаголом?",
+        "*Very much* уходит в конец."
+      ],
+      "solution": "***Sonya likes winter very much.*** *Very* не стоит перед глаголом: говорят *very much* в конце или *really* перед глаголом.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Sonya very likes winter.*",
+          "correct": false,
+          "feedback": "Пока нет: перед глаголом *very* не бывает. Можно *really likes*."
+        },
+        {
+          "id": "b",
+          "label": "*Sonya likes winter very much.*",
+          "correct": true,
+          "feedback": "Отлично: *very much* в конце."
+        },
+        {
+          "id": "c",
+          "label": "*Sonya likes very much winter.*",
+          "correct": false,
+          "feedback": "Почти: глагол и дополнение не разлучают: *likes winter very much*."
+        },
+        {
+          "id": "d",
+          "label": "*Sonya is very like winter.*",
+          "correct": false,
+          "feedback": "Пока нет: здесь *like* превратилось в «похожа на зиму»."
+        }
+      ]
+    },
+    {
+      "id": "ar-opisyvat-i-sravnivat-dostatochno",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите со словами *warm* и *enough*: **Вода достаточно тёплая.** (*the water*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Где стоит *enough* рядом с прилагательным?",
+        "После него, а не перед ним."
+      ],
+      "solution": "***The water is warm enough.*** С прилагательным *enough* идёт после: *warm enough*. С существительным — перед: *enough water*.",
+      "answers": [
+        "The water is warm enough",
+        "The water's warm enough"
+      ],
+      "feedback": [
+        {
+          "match": "The water is enough warm",
+          "message": "Почти: *enough* стоит после прилагательного: *warm enough*."
+        },
+        {
+          "match": "Water is warm enough",
+          "message": "Почти: речь об этой воде, нужно *the water*."
+        },
+        {
+          "match": "The water warm enough",
+          "message": "Почти: не хватает *is*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opisyvat-i-sravnivat-kak-uchitel",
+      "type": "choice",
+      "prompt": "*Gulnara works ___ a teacher in Tashkent.* (Гульнара работает учительницей.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Гульнара похожа на учительницу или она и есть учительница?",
+        "Роль и профессия — *as*."
+      ],
+      "solution": "***as.*** Она на самом деле учительница, это её роль. *Like a teacher* значило бы «как будто учительница».",
+      "options": [
+        {
+          "id": "a",
+          "label": "*like*",
+          "correct": false,
+          "feedback": "Почти: *like* — «похоже на», а она и есть учительница."
+        },
+        {
+          "id": "b",
+          "label": "*how*",
+          "correct": false,
+          "feedback": "Пока нет: *how* — вопрос «каким образом»."
+        },
+        {
+          "id": "c",
+          "label": "*as*",
+          "correct": true,
+          "feedback": "Верно: *as* — в роли кого-то."
+        },
+        {
+          "id": "d",
+          "label": "*than*",
+          "correct": false,
+          "feedback": "Пока нет: *than* — «чем» в сравнении."
+        }
+      ]
+    },
+    {
+      "id": "ar-opisyvat-i-sravnivat-takoy-zhe",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с *as … as*: **Рига такая же красивая, как Вильнюс.** (*Riga*, *beautiful*, *Vilnius*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Прилагательное стоит между двумя *as* и не меняется.",
+        "Не забудьте *is*."
+      ],
+      "solution": "***Riga is as beautiful as Vilnius.*** Оба *as* обнимают прилагательное в обычной форме.",
+      "answers": [
+        "Riga is as beautiful as Vilnius",
+        "Riga's as beautiful as Vilnius",
+        "Riga is just as beautiful as Vilnius",
+        "Riga is as beautiful as Vilnius is"
+      ],
+      "feedback": [
+        {
+          "match": "Riga is so beautiful as Vilnius",
+          "message": "Почти: «такой же … как» — два *as*: *as beautiful as*."
+        },
+        {
+          "match": "Riga is as beautiful like Vilnius",
+          "message": "Почти: второе «как» здесь тоже *as*."
+        },
+        {
+          "match": "Riga is as more beautiful as Vilnius",
+          "message": "Почти: между *as* прилагательное не меняется: *as beautiful as*."
+        },
+        {
+          "match": "Riga is the same beautiful as Vilnius",
+          "message": "Почти: перед прилагательным нужно *as*, а не *the same*."
+        }
+      ]
+    },
+    {
+      "id": "ar-opisyvat-i-sravnivat-gorazdo",
+      "type": "choice",
+      "prompt": "*This room is ___ than that one.* (Эта комната **гораздо лучше** той.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "«Лучше» — особая форма от *good*.",
+        "«Гораздо» перед сравнением — *much*."
+      ],
+      "solution": "***much better.*** *Better* уже значит «лучше», *more* к нему не добавляют. «Гораздо» — *much*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*more better*",
+          "correct": false,
+          "feedback": "Почти: *better* уже сравнение, *more* лишнее."
+        },
+        {
+          "id": "b",
+          "label": "*much better*",
+          "correct": true,
+          "feedback": "Отлично: *much* усиливает сравнение."
+        },
+        {
+          "id": "c",
+          "label": "*very better*",
+          "correct": false,
+          "feedback": "Пока нет: *very* не ставят перед сравнением."
+        }
+      ]
+    },
+    {
+      "id": "ar-opisyvat-i-sravnivat-ne-takoy",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите с *isn't as … as*: **Автобус не такой быстрый, как поезд.** (*the bus*, *fast*, *the train*)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Прилагательное остаётся в обычной форме.",
+        "Порядок: *isn't as*, прилагательное, *as*."
+      ],
+      "solution": "***The bus isn't as fast as the train.*** «Не такой, как» — *not as … as*. То же самое другими словами: *The train is faster than the bus*.",
+      "answers": [
+        "The bus isn't as fast as the train",
+        "The bus is not as fast as the train"
+      ],
+      "feedback": [
+        {
+          "match": "The bus isn't as faster as the train",
+          "message": "Почти: между *as* прилагательное не меняется: *fast*."
+        },
+        {
+          "match": "The bus isn't as fast than the train",
+          "message": "Почти: второе слово — тоже *as*."
+        },
+        {
+          "match": "The bus isn't so fast as the train",
+          "message": "Почти: так тоже говорят, но в этом упражнении нужно *as … as*."
+        },
+        {
+          "match": "The bus isn't faster than the train",
+          "message": "Почти: смысл близкий, но здесь нужно *as … as*."
+        }
+      ]
+    }
+  ]
+}

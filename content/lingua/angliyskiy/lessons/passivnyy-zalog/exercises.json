@@ -1,0 +1,467 @@
+{
+  "lesson": "passivnyy-zalog",
+  "exercises": [
+    {
+      "id": "ar-passivnyy-zalog-most",
+      "type": "choice",
+      "prompt": "**Этот мост построили в 1912 году.** Как это сказать?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Мост не строил сам, строили его.",
+        "Прошедшее: *was* и третья форма."
+      ],
+      "solution": "***This bridge was built in 1912.*** Кто строил, неважно, поэтому пассив: *was* и *built*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*This bridge built in 1912.*",
+          "correct": false,
+          "feedback": "Почти: не хватает *was*. Иначе мост сам что-то строил."
+        },
+        {
+          "id": "b",
+          "label": "*This bridge was built in 1912.*",
+          "correct": true,
+          "feedback": "Верно: *was* и третья форма."
+        },
+        {
+          "id": "c",
+          "label": "*This bridge has built in 1912.*",
+          "correct": false,
+          "feedback": "Пока нет: это «мост построил», и с годом нужно простое прошедшее."
+        },
+        {
+          "id": "d",
+          "label": "*Built this bridge in 1912.*",
+          "correct": false,
+          "feedback": "Пока нет: английский глагол не стоит без подлежащего."
+        }
+      ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-pisma",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте глагол *deliver* (два слова): *Newspapers ___ every morning.* (Газеты **доставляют** каждое утро.)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Газеты сами ничего не доставляют: нужен пассив.",
+        "Настоящее, множественное число: *are* и третья форма."
+      ],
+      "solution": "***are delivered***: обычное дело в настоящем, поэтому *are* и третья форма.",
+      "answers": [
+        "are delivered"
+      ],
+      "feedback": [
+        {
+          "match": "deliver",
+          "message": "Почти: так выходит, что доставляют сами газеты. Нужны два слова."
+        },
+        {
+          "match": "is delivered",
+          "message": "Почти: *newspapers* — множественное число, нужно *are*."
+        },
+        {
+          "match": "are delivering",
+          "message": "Пока нет: это «газеты сейчас доставляют что-то сами». Нужна третья форма."
+        },
+        {
+          "match": "are deliver",
+          "message": "Почти: после *are* — третья форма, с *-ed*."
+        }
+      ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-chashka",
+      "type": "choice",
+      "prompt": "**Гостям дали по чашке чая.** С чего начать английскую фразу?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "Дательный падеж по-английски может стать подлежащим.",
+        "Подлежащее — *The guests*, а потом *were* и третья форма."
+      ],
+      "solution": "***The guests were given a cup of tea.*** «Гостям» стало подлежащим, глагол — в пассиве.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*To the guests gave a cup of tea.*",
+          "correct": false,
+          "feedback": "Пока нет: здесь нет подлежащего."
+        },
+        {
+          "id": "b",
+          "label": "*The guests gave a cup of tea.*",
+          "correct": false,
+          "feedback": "Пока нет: так чай дали сами гости."
+        },
+        {
+          "id": "c",
+          "label": "*The guests were given a cup of tea.*",
+          "correct": true,
+          "feedback": "Верно: гости получили чай."
+        }
+      ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-nazyvaetsya",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Спросите в пассиве, начиная с *What*: **Как называется эта улица?** (эта улица — *this street*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Называться» — *be called*.",
+        "В вопросе *is* стоит перед подлежащим, а *called* — в конце."
+      ],
+      "solution": "***What is this street called?*** Русское «как» здесь — *what*, «называется» — *is called*.",
+      "answers": [
+        "What is this street called",
+        "What's this street called"
+      ],
+      "feedback": [
+        {
+          "match": "How is this street called",
+          "message": "Почти: по-английски здесь не *how*, а *what*."
+        },
+        {
+          "match": "What this street is called",
+          "message": "Почти: в вопросе *is* стоит перед *this street*."
+        },
+        {
+          "match": "What does this street called",
+          "message": "Почти: в пассиве нужен не *does*, а *is*."
+        },
+        {
+          "match": "What is called this street",
+          "message": "Почти: *called* стоит в конце."
+        }
+      ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-lozhka",
+      "type": "choice",
+      "prompt": "*The soup is eaten ___ a wooden spoon.* (Суп едят деревянной **ложкой**.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Ложка — деятель или инструмент?",
+        "«Кем?» — *by*, «чем?» — другое слово."
+      ],
+      "solution": "***with***: ложка — инструмент, «чем?». *By* назвало бы того, кто ест.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*by*",
+          "correct": false,
+          "feedback": "Почти: *by* — «кем?», а ложка — инструмент."
+        },
+        {
+          "id": "b",
+          "label": "*of*",
+          "correct": false,
+          "feedback": "Пока нет: *of* — о материале: *made of wood*."
+        },
+        {
+          "id": "c",
+          "label": "ничего",
+          "correct": false,
+          "feedback": "Пока нет: русский творительный падеж здесь передаёт предлог."
+        },
+        {
+          "id": "d",
+          "label": "*with*",
+          "correct": true,
+          "feedback": "Верно: инструмент — с *with*."
+        }
+      ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-skazali",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Переведите в пассиве с *tell* и *come back*, начиная с *We*: **Нам сказали вернуться завтра.** (завтра — *tomorrow*)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "«Нам» становится подлежащим.",
+        "Прошедшее: *were told*, а дальше *to*."
+      ],
+      "solution": "***We were told to come back tomorrow.*** «Нам сказали» — *we were told*, а что сделать — с *to*.",
+      "answers": [
+        "We were told to come back tomorrow"
+      ],
+      "feedback": [
+        {
+          "match": "We told to come back tomorrow",
+          "message": "Почти: не хватает *were*. Иначе это говорили мы сами."
+        },
+        {
+          "match": "We was told to come back tomorrow",
+          "message": "Почти: с *we* — *were*."
+        },
+        {
+          "match": "We were said to come back tomorrow",
+          "message": "Почти: человеку сообщают с *tell*: *were told*."
+        },
+        {
+          "match": "We were told come back tomorrow",
+          "message": "Почти: не хватает *to*."
+        }
+      ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-strizhka",
+      "type": "choice",
+      "prompt": "Рустам был в парикмахерской. Что он скажет другу?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Стриг не сам Рустам.",
+        "Формула: *have* + вещь + третья форма."
+      ],
+      "solution": "***I had my hair cut.*** Дело сделал другой человек: *have* + вещь + третья форма.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*I had my hair cut.*",
+          "correct": true,
+          "feedback": "Отлично: подстриг парикмахер."
+        },
+        {
+          "id": "b",
+          "label": "*I cut my hair.*",
+          "correct": false,
+          "feedback": "Почти: так Рустам подстригся сам."
+        },
+        {
+          "id": "c",
+          "label": "*I had cut my hair.*",
+          "correct": false,
+          "feedback": "Почти: слова те же, но порядок даёт *past perfect*: подстригся сам."
+        },
+        {
+          "id": "d",
+          "label": "*I was cut.*",
+          "correct": false,
+          "feedback": "Пока нет: это «меня порезали»."
+        }
+      ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-stroitsya",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте глагол *paint* (три слова): *Be careful, the stairs ___ .* (Осторожно, лестницу **сейчас красят**.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Действие идёт сейчас, и оно в пассиве.",
+        "*Stairs* — множественное: *are*, потом *being*, потом третья форма."
+      ],
+      "solution": "***are being painted***: сейчас идёт — *are being* и третья форма. *Stairs* по-английски множественное число.",
+      "answers": [
+        "are being painted"
+      ],
+      "feedback": [
+        {
+          "match": "are painted",
+          "message": "Почти: это «окрашена» или «красят обычно». Сейчас — с *being*."
+        },
+        {
+          "match": "is being painted",
+          "message": "Почти: *stairs* — множественное число, нужно *are*."
+        },
+        {
+          "match": "are painting",
+          "message": "Пока нет: так лестница сама что-то красит."
+        },
+        {
+          "match": "have been painted",
+          "message": "Почти: это «уже покрасили». А её красят сейчас."
+        }
+      ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-okno",
+      "type": "choice",
+      "prompt": "Подул ветер, и **окно открылось**. Как это сказать?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Никто окно не открывал: оно открылось само.",
+        "Не каждое «-ся» — пассив."
+      ],
+      "solution": "***The window opened.*** Окно открылось само, поэтому простое *opened*, без *-self* и без пассива.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*The window opened itself.*",
+          "correct": false,
+          "feedback": "Почти: «-ся» здесь не переводят."
+        },
+        {
+          "id": "b",
+          "label": "*The window was opened.*",
+          "correct": false,
+          "feedback": "Почти: так его кто-то открыл."
+        },
+        {
+          "id": "c",
+          "label": "*The window opened.*",
+          "correct": true,
+          "feedback": "Верно: само по себе, без «-ся»."
+        },
+        {
+          "id": "d",
+          "label": "*Opened the window.*",
+          "correct": false,
+          "feedback": "Пока нет: подлежащее стоит перед глаголом."
+        }
+      ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-prodany",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте глагол *sell* (три слова, результат к этой минуте): *I'm sorry, all the tickets ___ .* (Все билеты **уже проданы**.)",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Результат к этой минуте — *present perfect*.",
+        "*Have*, потом *been*, потом третья форма от *sell*."
+      ],
+      "solution": "***have been sold***: результат сейчас — *have been* и третья форма *sold*.",
+      "answers": [
+        "have been sold"
+      ],
+      "feedback": [
+        {
+          "match": "have sold",
+          "message": "Почти: так билеты сами что-то продали. Не хватает *been*."
+        },
+        {
+          "match": "has been sold",
+          "message": "Почти: *tickets* — множественное число, нужно *have*."
+        },
+        {
+          "match": "are sold",
+          "message": "Почти: это возможно, но задание просит три слова и результат."
+        },
+        {
+          "match": "have been selled",
+          "message": "Почти: третья форма от *sell* — *sold*."
+        }
+      ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-govoryat",
+      "type": "choice",
+      "prompt": "**Говорят, что это озеро очень глубокое.** Какая фраза построена правильно?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Глагол без подлежащего не стоит.",
+        "Можно начать с *The lake* и взять *is said to*."
+      ],
+      "solution": "***The lake is said to be very deep.*** «Говорят» — *is said*, а дальше *to be*. Можно и проще: *People say the lake is very deep.*",
+      "options": [
+        {
+          "id": "a",
+          "label": "*Say that the lake is very deep.*",
+          "correct": false,
+          "feedback": "Пока нет: без подлежащего это просьба: «Скажите, что…»."
+        },
+        {
+          "id": "b",
+          "label": "*The lake says to be very deep.*",
+          "correct": false,
+          "feedback": "Пока нет: так говорит само озеро."
+        },
+        {
+          "id": "c",
+          "label": "*It says that the lake is said very deep.*",
+          "correct": false,
+          "feedback": "Пока нет: здесь лишнее *it says*, и после *said* не хватает *to be*."
+        },
+        {
+          "id": "d",
+          "label": "*The lake is said to be very deep.*",
+          "correct": true,
+          "feedback": "Отлично: *is said to be* — «говорят, что оно»."
+        }
+      ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-chasy",
+      "type": "text",
+      "lang": "en",
+      "prompt": "Вставьте одно слово: *Leyla ___ her watch repaired at the market.* (Лейле **починили** часы на рынке.)",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Чинил мастер, а не Лейла.",
+        "Формула *have* + вещь + третья форма, время прошедшее."
+      ],
+      "solution": "***had***: *had her watch repaired* — починил мастер. В разговоре подойдёт и *got*.",
+      "answers": [
+        "had",
+        "got"
+      ],
+      "feedback": [
+        {
+          "match": "has",
+          "message": "Почти: дело уже сделано, поставьте прошедшее."
+        },
+        {
+          "match": "was",
+          "message": "Почти: *her watch* стоит после глагола, поэтому нужно *have* в прошедшем."
+        },
+        {
+          "match": "made",
+          "message": "Пока нет: в этой формуле стоит *have* или *get*."
+        }
+      ]
+    },
+    {
+      "id": "ar-passivnyy-zalog-pirog",
+      "type": "choice",
+      "prompt": "**Этот пирог испекла бабушка.** (Речь о пироге.) Что передаёт смысл?",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Слово перед глаголом по-английски — деятель.",
+        "Пирог в начале фразы, значит, глагол в пассиве."
+      ],
+      "solution": "***This pie was baked by Grandma.*** Русский вынес пирог вперёд порядком слов, английский — пассивом.",
+      "options": [
+        {
+          "id": "a",
+          "label": "*This pie was baked by Grandma.*",
+          "correct": true,
+          "feedback": "Отлично: пирог впереди, а бабушка — с *by*."
+        },
+        {
+          "id": "b",
+          "label": "*This pie baked Grandma.*",
+          "correct": false,
+          "feedback": "Пока нет: так пирог испёк бабушку!"
+        },
+        {
+          "id": "c",
+          "label": "*Grandma was baked by this pie.*",
+          "correct": false,
+          "feedback": "Пока нет: роли поменялись."
+        },
+        {
+          "id": "d",
+          "label": "*This pie was baked with Grandma.*",
+          "correct": false,
+          "feedback": "Почти: деятеля вводит *by*, а *with* — инструмент или «вместе с»."
+        }
+      ]
+    }
+  ]
+}
