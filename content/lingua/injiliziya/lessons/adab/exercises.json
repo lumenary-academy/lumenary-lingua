@@ -227,6 +227,38 @@
         {"match": "here", "message": "ليس بعد: *ere* بلا *h*، ومعناها زمني: «قبل» = *before*."},
         {"match": "after", "message": "ليس بعد: العكس تمامًا. *ere* = *before*."}
       ]
+    },
+    {
+      "id": "ij-be-light-made",
+      "type": "choice",
+      "prompt": "*And God said: Be light made. And light was made.* (التكوين 1:3، دواي-ريمس). ما الدليل على أن هذه الترجمة تتبع اللاتينية؟",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "قارنها بـ *Let there be light: and there was light.*",
+        "في اللاتينية *fiat lux*، و*fiat* تعني «ليُصنَع»."
+      ],
+      "solution": "**الفعل *make***. *fiat* مبني للمجهول من «صنع»، وقد أبقاه المترجمون. أما تندل ومترجمو 1611 فعملوا عن العبرية: *let there be light*.",
+      "options": [
+        {
+          "id": "a",
+          "label": "كلمة *light*",
+          "correct": false,
+          "feedback": "ليس بعد: *light* في الترجمات الأربع كلها. انظر إلى الفعل."
+        },
+        {
+          "id": "b",
+          "label": "الفعل *make*، كما في *fiat lux*",
+          "correct": true,
+          "feedback": "أحسنت! *fiat* تعني «ليُصنَع»."
+        },
+        {
+          "id": "c",
+          "label": "*And* في أول الجملة",
+          "correct": false,
+          "feedback": "ليس بعد: ترجمة 1611، وهي عن العبرية، تبدأ أيضًا بـ *And*. انظر إلى الفعل."
+        }
+      ]
     }
   ]
 }
