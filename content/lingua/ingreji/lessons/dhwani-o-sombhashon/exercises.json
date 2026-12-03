@@ -228,6 +228,39 @@
         { "match": "I am good, thanks", "message": "প্রায়: কথায় এটিও খুব চলে। এখানে *fine* দিয়ে লিখুন।" },
         { "match": "I'm good, thanks", "message": "প্রায়: কথায় এটিও খুব চলে। এখানে *fine* দিয়ে লিখুন।" }
       ]
+    },
+    {
+      "id": "ib-tango-romeo-banan",
+      "type": "text",
+      "lang": "en",
+      "prompt": "ফোনে কেউ নিজের নামের বানান বলছেন: *Tango, Romeo, India, Sierra, Hotel, Alfa*. তাঁর নাম কী? (ইংরেজি অক্ষরে লিখুন)",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "প্রতিটি শব্দের প্রথম অক্ষর নিন।",
+        "T, R, …"
+      ],
+      "solution": "**Trisha**: **T**ango, **R**omeo, **I**ndia, **S**ierra, **H**otel, **A**lfa। প্রতিটি শব্দ তার প্রথম অক্ষরের জায়গায় বসেছে।",
+      "answers": [
+        "Trisha",
+        "T R I S H A",
+        "T, R, I, S, H, A",
+        "T-R-I-S-H-A"
+      ],
+      "feedback": [
+        {
+          "match": "তৃষা",
+          "message": "প্রায়: নাম ঠিক, এবার ইংরেজি অক্ষরে লিখুন।"
+        },
+        {
+          "match": "Tresha",
+          "message": "প্রায়: *India* মানে I অক্ষরটি।"
+        },
+        {
+          "match": "Tango Romeo India Sierra Hotel Alfa",
+          "message": "প্রায়: এগুলো সংকেতের শব্দ। শুধু প্রথম অক্ষরগুলো লিখুন।"
+        }
+      ]
     }
   ]
 }
