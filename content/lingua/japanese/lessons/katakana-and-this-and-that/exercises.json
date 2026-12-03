@@ -157,6 +157,26 @@
       "solution": "**ティ** *ti*: テ *te* plus a small ィ. Modern katakana builds several sounds for foreign words this way: ディ *di*, ファ *fa*, フェ *fe*, ウェ *we*, シェ *she*, チェ *che*."
     },
     {
+      "id": "ja-kata-spell-ken",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "On a crackling radio you hear the name of a café: みかさのミ、るすいのル、クラブのク. What is it called? Type it in katakana.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Each word is followed by の and the kana that counts.",
+        "Take only the three kana: ミ, ル and …"
+      ],
+      "answers": [
+        "ミルク"
+      ],
+      "feedback": [
+        { "match": "みるく", "message": "Right sounds. It is a loanword, so write it in katakana: ミルク." },
+        { "match": "みるすく", "message": "Almost: take only the kana after the の in each phrase: ミ, ル, ク." }
+      ],
+      "solution": "**ミルク** *miruku* (milk). In the spelling table each kana has a word: みかさのミ, るすいのル, クラブのク. Only the last kana of each phrase belongs to the name."
+    },
+    {
       "id": "ja-kata-sore",
       "type": "choice",
       "prompt": "Your friend is holding a small box, and you want to ask what it is. Which word do you use for *that*?",

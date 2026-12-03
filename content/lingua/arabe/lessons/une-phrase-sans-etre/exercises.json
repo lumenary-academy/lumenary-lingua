@@ -319,6 +319,24 @@
       "solution": "**كِتَابٌ صَغِيرٌ** (*kitābun ṣaghīr*). En français, « petit » passe devant ; en arabe, jamais."
     },
     {
+      "id": "af-phrase-epeler",
+      "type": "choice",
+      "prompt": "Au téléphone, on vous épelle un nom : سِين، أَلِف، مِيم، يَاء (*sīn, alif, mīm, yāʾ*). Lequel ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Écrivez les quatre lettres de droite à gauche : س ا م ي.",
+        "L’alif donne un *ā* long, le yāʾ final un *ī* long."
+      ],
+      "options": [
+        { "id": "a", "label": "سَامِي (*Sāmī*)", "correct": true, "feedback": "Oui : س ا م ي." },
+        { "id": "b", "label": "سَمِير (*Samīr*)", "correct": false, "feedback": "Pas encore : *Samīr* n’a pas d’alif et finit par rāʾ." },
+        { "id": "c", "label": "سَالِم (*Sālim*)", "correct": false, "feedback": "Pas encore : *Sālim* a un lām : سِين، أَلِف، لَام، مِيم." },
+        { "id": "d", "label": "سَلْمَى (*Salmā*)", "correct": false, "feedback": "Pas encore : *Salmā* a un lām et finit par un alif maqṣūra." }
+      ],
+      "solution": "**سَامِي** (*Sāmī*). On épelle les lettres écrites. Ici, les deux voyelles longues sont des lettres : alif et yāʾ."
+    },
+    {
       "id": "af-phrase-groupe",
       "type": "choice",
       "prompt": "Vous parlez à Awa et à Nour, deux femmes. Quel pronom employez-vous pour « vous » ?",

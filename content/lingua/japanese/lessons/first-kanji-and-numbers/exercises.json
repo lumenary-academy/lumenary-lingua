@@ -20,6 +20,50 @@
       "solution": "**五** (ご, *go*) is five. Only one, two and three show their number as strokes (一, 二, 三); from four on, each number has a shape of its own: 四 五 六 七 八 九 十."
     },
     {
+      "id": "ja-num-type-zu",
+      "type": "choice",
+      "prompt": "On a rōmaji keyboard, how do you type the kana づ, as in つづく (to continue)?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "It sounds like ず, so the keyboard needs another way to tell them apart.",
+        "づ is つ with dots, from the *t* row; with dots, that row starts with *d*."
+      ],
+      "options": [
+        { "id": "a", "label": "`du`", "correct": true, "feedback": "Yes: だ is `da`, ぢ `di`, づ `du`." },
+        { "id": "b", "label": "`zu`", "correct": false, "feedback": "Not yet: `zu` gives ず, which sounds the same but is another kana." },
+        { "id": "c", "label": "`tsu`", "correct": false, "feedback": "Not yet: `tsu` gives つ, without the dots." },
+        { "id": "d", "label": "`xtu`", "correct": false, "feedback": "Not yet: `xtu` gives the small っ." }
+      ],
+      "solution": "**du.** The row だ, ぢ, づ, で, ど is typed `da`, `di`, `du`, `de`, `do`. つづく is `tuduku` or `tsuduku`."
+    },
+    {
+      "id": "ja-num-type-konnichiwa",
+      "type": "text",
+      "lang": "en",
+      "prompt": "On a rōmaji keyboard, what do you type to get こんにちは? Type the letters.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "ん before に needs `nn` of its own, and then comes `ni`.",
+        "The last kana is は, so type it as it is written, not as it sounds."
+      ],
+      "answers": [
+        "konnnichiha",
+        "konnnitiha",
+        "kon'nichiha",
+        "kon'nitiha",
+        "koxnnichiha",
+        "koxnnitiha"
+      ],
+      "feedback": [
+        { "match": "konnichiwa", "message": "Almost: that is how it sounds. The keyboard needs `nn` for ん plus `ni` for に (three n's), and `ha` for は." },
+        { "match": "konnichiha", "message": "Almost: with two n's, many keyboards read `nn` as ん and leave い: こんいちは. Type three." },
+        { "match": "konnnichiwa", "message": "Almost: the three n's are right. The last kana is written は, so type `ha`." }
+      ],
+      "solution": "**konnnichiha.** `ko` + `nn` (ん) + `ni` (に) + `chi` (ち, or `ti`) + `ha` (は). An apostrophe works for ん too: `kon'nichiha`."
+    },
+    {
       "id": "ja-num-800",
       "type": "choice",
       "prompt": "How is 八百 (800) read?",

@@ -157,6 +157,54 @@
       "solution": "**Each variety has its own standard.** Learn the one you need first, and recognise the others."
     },
     {
+      "id": "ce-world-jidujiao",
+      "type": "choice",
+      "prompt": "A hospital form asks for 宗教 (religion) and lists 佛教、天主教、基督教 … as separate choices. What does 基督教 mean on this form?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The word has a wide meaning and a narrow one.",
+        "天主教, the Catholic Church, is already a choice of its own."
+      ],
+      "options": [
+        { "id": "a", "label": "Protestant Christianity", "correct": true, "feedback": "Yes: beside 天主教, the word has its narrow, everyday meaning." },
+        { "id": "b", "label": "All of Christianity", "correct": false, "feedback": "Not here: that wide meaning exists, mostly in books, but the form already lists 天主教 separately." },
+        { "id": "c", "label": "The Orthodox Church", "correct": false, "feedback": "Not yet: that is 东正教 *Dōngzhèngjiào*." },
+        { "id": "d", "label": "The Catholic Church", "correct": false, "feedback": "Not yet: that is 天主教 *Tiānzhǔjiào*." }
+      ],
+      "solution": "**Protestant Christianity.** In everyday use 基督教 is set beside 天主教 (Catholic) and 东正教 (Orthodox). In books it can also mean Christianity as a whole; the unambiguous words are 新教 for Protestantism and 基督宗教 for all of it."
+    },
+    {
+      "id": "ce-world-ruowang",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "A Protestant friend calls the fourth Gospel 约翰福音. What is it called in a Catholic Chinese Bible? Type characters or pinyin.",
+      "difficulty": "stretch",
+      "mode": "H",
+      "hints": [
+        "Only the name changes; 福音 *fúyīn* (gospel) stays.",
+        "The Catholic form of *John* starts with 若 *Ruò*."
+      ],
+      "answers": [
+        "若望福音",
+        "ruòwàng fúyīn",
+        "ruò wàng fú yīn",
+        "ruòwàngfúyīn",
+        "ruo4wang4 fu2yin1",
+        "ruo4 wang4 fu2 yin1",
+        "ruo4wang4fu2yin1",
+        "若望",
+        "ruòwàng",
+        "ruò wàng",
+        "ruo4wang4",
+        "ruo4 wang4"
+      ],
+      "feedback": [
+        { "match": "约安福音", "message": "Almost: 约安 is the form in Orthodox books. Catholics write 若望." }
+      ],
+      "solution": "**若望福音** *Ruòwàng fúyīn*. 约翰 is the Protestant form of *John*, 若望 the Catholic one and 约安 the Orthodox one."
+    },
+    {
       "id": "ce-world-guoyu",
       "type": "text",
       "lang": "zh-CN",

@@ -128,6 +128,79 @@
       "solution": "**nihao.** You type the pinyin without tones; the keyboard offers characters and you pick the right ones, usually the first suggestion. That's why recognising characters matters, even if you seldom write by hand."
     },
     {
+      "id": "ce-chars-type-v",
+      "type": "choice",
+      "prompt": "You want to type 女儿 *nǚ'ér* (daughter) on a pinyin keyboard. What do you type?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "The letter *ü* is not on the keyboard, so another letter stands for it.",
+        "That letter is not used in pinyin for anything else."
+      ],
+      "options": [
+        { "id": "a", "label": "nuer", "correct": false, "feedback": "Not yet: *nu* is the sound of 奴 *nú*, with a plain *u*. Here you need *ü*." },
+        { "id": "b", "label": "nver", "correct": true, "feedback": "Yes: v stands for *ü*, so *nǚ* is nv." },
+        { "id": "c", "label": "nü3er2", "correct": false, "feedback": "Not yet: you don't type tone marks or tone numbers, and *ü* is typed another way." },
+        { "id": "d", "label": "nwer", "correct": false, "feedback": "Not yet: look for the letter that pinyin never uses." }
+      ],
+      "solution": "**nver.** The keyboard has no *ü*, so v stands for it: nv for 女, lv for 绿. After *j, q, x* and *y*, pinyin writes a plain *u*, and you type u: 去 is qu."
+    },
+    {
+      "id": "ce-chars-type-xian",
+      "type": "choice",
+      "prompt": "You type `xian` to write the city 西安, but the list shows 先 and 现. What helps?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Xī'ān* has two syllables: *xī* and *ān*.",
+        "Pinyin itself shows where the second syllable starts."
+      ],
+      "options": [
+        { "id": "a", "label": "Type the tones: xi1an1", "correct": false, "feedback": "Not yet: pinyin keyboards don't need tones. Show where one syllable ends instead." },
+        { "id": "b", "label": "Type xi'an", "correct": true, "feedback": "Yes: the apostrophe keeps the two syllables apart." },
+        { "id": "c", "label": "Type XIAN in capitals", "correct": false, "feedback": "Not yet: capitals don't separate syllables." },
+        { "id": "d", "label": "Nothing: 西安 can only be written by hand", "correct": false, "feedback": "Not yet: every common place name can be typed." }
+      ],
+      "solution": "**xi'an.** Without the apostrophe, *xian* can be read as one syllable: 先, 现, 线. With it, the keyboard reads *xi* + *an* and offers 西安."
+    },
+    {
+      "id": "ce-chars-mu-zi",
+      "type": "text",
+      "lang": "zh-CN",
+      "prompt": "On the phone someone says: 我姓……木子 *mù zǐ* …… The line breaks up. Which surname is it? Type the character or its pinyin.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Put the two parts together, one above the other: 木 (tree) over 子 (child).",
+        "It is one of the most common Chinese surnames."
+      ],
+      "answers": [
+        "李",
+        "lǐ",
+        "li3",
+        "木子李",
+        "mù zǐ lǐ",
+        "mùzǐlǐ",
+        "mu4 zi3 li3",
+        "mu4zi3li3",
+        "姓李",
+        "xìng lǐ",
+        "xìnglǐ",
+        "xing4 li3",
+        "xing4li3",
+        "我姓李",
+        "wǒ xìng lǐ",
+        "wǒxìnglǐ",
+        "wo3 xing4 li3",
+        "wo3xing4li3"
+      ],
+      "feedback": [
+        { "match": "林", "message": "Almost: 林 is 双木林, \"two trees\". Here the second part is 子." },
+        { "match": "张", "message": "Not yet: 张 is 弓长张, \"bow\" and \"long\"." }
+      ],
+      "solution": "**李** *Lǐ*. 木子李 names the two parts of 李, so nobody writes another *lǐ* by mistake. In the same way, 弓长张 is 张 and 立早章 is 章."
+    },
+    {
       "id": "ce-chars-ming",
       "type": "choice",
       "prompt": "明 (*míng*) is the sun 日 beside the moon 月. What does it mean?",
