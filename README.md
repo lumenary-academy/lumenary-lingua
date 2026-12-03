@@ -31,7 +31,7 @@ Lumenary Lingua is the language division of [Lumenary Academy](https://lumenary.
 | Espanhol, ensinado em português, Spanish taught in Portuguese (`content/lingua/espanhol/`) | Portuguese | A1 to C2, 36 lessons | `/pt/espanhol/` |
 | Bahasa Inggris, diajarkan dalam bahasa Indonesia, English taught in Indonesian (`content/lingua/bahasa-inggris/`) | Indonesian | A1 to C2, 36 lessons | `/id/bahasa-inggris/` |
 
-Each course follows the six levels of the Common European Framework of Reference for Languages, six lessons per level. English, taught in English, is the one course taught in the language it teaches: it is for people who already read a little English, or who want to learn English through English. Its A1 and A2 lessons explain everything in very plain English (short sentences, the most common words, many examples), and the explanations grow richer level by level. Every lesson was drafted with AI assistance and is awaiting review by a human teacher of the language, as the site says on every course page. More language pairs are planned; the front page lists them.
+Each course follows the six levels of the Common European Framework of Reference for Languages, six lessons per level. English, taught in English, is the one course taught in the language it teaches: it is for people who already read a little English, or who want to learn English through English. Its A1 and A2 lessons explain everything in very plain English (short sentences, the most common words, many examples), and the explanations grow richer level by level. Every lesson was drafted with AI assistance and is awaiting review by a human teacher of the language, as the site says on every course page.
 
 ## Running it locally
 
