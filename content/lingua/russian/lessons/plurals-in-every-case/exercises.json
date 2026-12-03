@@ -271,6 +271,44 @@
         { "match": "наши новые соседями", "message": "Almost: the possessive and the adjective agree with the noun: на́шими но́выми сосе́дями." }
       ],
       "solution": "**на́шими но́выми сосе́дями.** In the plural instrumental every gender behaves alike: possessives and adjectives end like на́шими and но́выми, nouns like кни́гами or сосе́дями."
+    },
+    {
+      "id": "ru-plcase-messa-or-liturgiya",
+      "type": "choice",
+      "prompt": "Three neighbours say where they are going on Sunday: Ма́рта *на ме́ссу*, И́ра *на литурги́ю*, Андре́й *на богослуже́ние в дом моли́твы*. What do the words tell you?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Each is a Sunday service; the word depends on the church.",
+        "*Ме́сса* is the Catholic word, and *дом моли́твы* is what Baptists, among others, call their building."
+      ],
+      "options": [
+        { "id": "a", "label": "Marta goes to a Catholic service, Ira to an Orthodox one, and Andrey to a Protestant one, perhaps Baptist.", "correct": true, "feedback": "Yes. Each word is the ordinary one in its own church, while *богослуже́ние* can be said of any of them." },
+        { "id": "b", "label": "Marta is Orthodox and Ira is Catholic.", "correct": false, "feedback": "Almost: it is the other way round. *Ме́сса* is Catholic, *литурги́я* Orthodox." },
+        { "id": "c", "label": "All three are going to the same service.", "correct": false, "feedback": "Not yet: the words differ by church." },
+        { "id": "d", "label": "Only Ira is going to church.", "correct": false, "feedback": "Not yet: all three are going to a Christian service. They use the words of three different churches." }
+      ],
+      "solution": "*Ме́сса* is the Catholic word and *литурги́я* the Orthodox one. *Богослуже́ние* is any church service, and *дом моли́твы* (or *моли́твенный дом*) is said by Baptists and some others."
+    },
+    {
+      "id": "ru-plcase-many-churches",
+      "type": "text",
+      "lang": "ru",
+      "prompt": "Write in Russian: **many churches** (*мно́го* + genitive plural of це́рковь).",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "*Це́рковь* is feminine and ends in a soft sign, like *дверь*.",
+        "The fleeting о of *це́рковь* drops: церк-, then -ей."
+      ],
+      "answers": [
+        "много церквей"
+      ],
+      "feedback": [
+        { "match": "много церквов", "message": "Almost: feminine nouns in -ь take -ей, not -ов: церкве́й." },
+        { "match": "много церковей", "message": "Almost: the fleeting о drops: церкве́й." }
+      ],
+      "solution": "**мно́го церкве́й**. *Це́рковь* loses its fleeting *о* (*це́ркви, церкве́й*), and takes **-ей**, as feminine nouns in -ь do."
     }
   ]
 }
