@@ -458,6 +458,38 @@
         }
       ],
       "solution": "**C'est pire qu'avant.** *Pire* is the usual comparative of *mauvais* for things getting worse (*plus mauvais* also exists). *Que* elides before a vowel: *qu'avant, qu'elle, qu'à Lyon*."
+    },
+    {
+      "id": "fen-formats-quebec-date",
+      "type": "choice",
+      "prompt": "A letter from Montréal is dated *2026-12-03*. Which day is that?",
+      "difficulty": "warm-up",
+      "mode": "H",
+      "hints": [
+        "In Québec, figures go from the biggest unit to the smallest.",
+        "Year, month, day."
+      ],
+      "options": [
+        {
+          "id": "a",
+          "label": "3 December 2026",
+          "correct": true,
+          "feedback": "Yes: year, month, day."
+        },
+        {
+          "id": "b",
+          "label": "12 March 2026",
+          "correct": false,
+          "feedback": "Almost: after the year comes the month, 12, then the day, 3."
+        },
+        {
+          "id": "c",
+          "label": "2 March 2026",
+          "correct": false,
+          "feedback": "Not yet: the last figure is the day, and the middle one the month."
+        }
+      ],
+      "solution": "**3 December 2026**. In Québec, dates in figures go year-month-day; in France, 03/12/2026 is the same day. In words, *le 3 décembre 2026* is clear everywhere."
     }
   ]
 }
