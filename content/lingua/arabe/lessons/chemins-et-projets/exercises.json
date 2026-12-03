@@ -409,6 +409,44 @@
       "solution": "**خُذُوا الْقِطَارَ!** (*Khudhū l-qiṭār!*) خُذْ n’a pas de voyelle d’appui."
     },
     {
+      "id": "af-chemins-arabizi-chouf",
+      "type": "text",
+      "lang": "ar",
+      "prompt": "Un message d’Alger commence par *chouf* (regarde). Écrivez ce mot en lettres arabes.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "L’orthographe est française : *ch* est une seule lettre, *ou* aussi.",
+        "Trois lettres : ش, puis و, puis ف."
+      ],
+      "answers": [
+        "شوف"
+      ],
+      "feedback": [
+        { "match": "سوف", "message": "Presque : *ch* est ش, avec trois points. سوف est le *sawfa* du futur !" },
+        { "match": "شف", "message": "Presque : *ou* est long, il s’écrit avec و." }
+      ],
+      "solution": "**شوف.** Au Maghreb, l’arabizi suit l’orthographe française : *ch* pour ش, *ou* pour و. Au Caire ou à Beyrouth, on taperait plutôt *shoof* ou *shuf*."
+    },
+    {
+      "id": "af-chemins-arabizi-neuf",
+      "type": "choice",
+      "prompt": "Un message de Casablanca dit *f l9ahwa* (au café). Quelle lettre note le **9** ?",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "Le café se dit *qahwa* en arabe standard.",
+        "Au Caire, la même lettre est souvent tapée 2, car on l’y prononce comme une hamza."
+      ],
+      "options": [
+        { "id": "a", "label": "ق", "correct": true, "feedback": "Oui : 9ahwa est قَهْوَة. Au Maghreb, 9 note ق." },
+        { "id": "b", "label": "ص", "correct": false, "feedback": "Pas ici. Dans bien d’autres pays, 9 note ص, comme dans *9aba7* (صباح, matin)." },
+        { "id": "c", "label": "ح", "correct": false, "feedback": "Pas encore : ح s’écrit 7." },
+        { "id": "d", "label": "غ", "correct": false, "feedback": "Pas encore : غ s’écrit le plus souvent *gh*." }
+      ],
+      "solution": "**ق.** Au Maroc, en Algérie et en Tunisie, 9 note le plus souvent ق. Ailleurs, c’est souvent ص. Comme il n’y a pas d’orthographe officielle, c’est le reste du mot qui décide."
+    },
+    {
       "id": "af-chemins-itineraire",
       "type": "choice",
       "prompt": "اِذْهَبْ مُبَاشَرَةً، ثُمَّ خُذِ الشَّارِعَ الثَّانِيَ عَلَى الْيَسَارِ (*Idhhab mubāsharatan, thumma khudhi sh-shāriʿa th-thāniya ʿalā l-yasār*). Que faut-il faire ?",
