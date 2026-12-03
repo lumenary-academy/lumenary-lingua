@@ -302,6 +302,34 @@
       "solution": "**六時におきて、シャワーをあびます。** *Rokuji ni okite, shawā o abimasu.* The te-form links actions in order; only the last verb carries the tense and the politeness."
     },
     {
+      "id": "ja-te-ambulance",
+      "type": "text",
+      "lang": "ja",
+      "prompt": "Ask a passer-by: **Please call an ambulance.** (救急車, きゅうきゅうしゃ) Type kana, kanji or romaji.",
+      "difficulty": "core",
+      "mode": "H",
+      "hints": [
+        "\"To call\" is よぶ; its te-form is よんで.",
+        "Ambulance + を + te-form + ください."
+      ],
+      "answers": [
+        "救急車を呼んでください",
+        "救急車をよんでください",
+        "きゅうきゅうしゃをよんでください",
+        "きゅうきゅうしゃを呼んでください",
+        "kyūkyūsha o yonde kudasai",
+        "kyūkyūsha wo yonde kudasai",
+        "kyûkyûsha o yonde kudasai",
+        "kyûkyûsha wo yonde kudasai",
+        "kyuukyuusha o yonde kudasai",
+        "kyuukyuusha wo yonde kudasai"
+      ],
+      "feedback": [
+        { "match": "救急車をよむでください", "message": "Almost: よぶ makes よんで." }
+      ],
+      "solution": "**救急車を呼んでください。** *Kyūkyūsha o yonde kudasai.* よぶ → よんで, as よむ → よんで. In danger, たすけて！ alone is enough."
+    },
+    {
       "id": "ja-te-kara",
       "type": "choice",
       "prompt": "Which sentence means **I'll eat after I wash my hands**? (あらう *arau* = to wash)",

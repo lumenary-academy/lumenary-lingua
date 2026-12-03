@@ -163,7 +163,7 @@ In the order of Lingua's languages by speakers. Each starts with a verdict: how 
 | Hokkien / Min Nan (incl. Taiwanese) | `nan`, `nan_Hant` | all | 40.7 M | full course | en, zh | 24 lessons (A1–B2) | 7/36 |
 | Hakka | `hak`, `hak_Hant` | all | 35.4 M | full course | zh, en | 24 lessons (A1–B2) | 2/36 |
 | Taiwan Mandarin (Guoyu: Traditional characters, zhuyin, vocabulary) | `zh_Hant` | TW | 22.4 M | add-on unit | en | 6 lessons in each course | 30/36 |
-| Singapore and Malaysian Mandarin (Huayu) | `zh` | SG, MY | 9.6 M | add-on unit | en | 6 lessons in each course | 16/36 |
+| Singapore and Malaysian Mandarin (Huayu) | `zh` | SG, MY | 9.6 M | add-on unit | en | 6 lessons in each course | 18/36 |
 <!-- /varieties:zh -->
 
 - **Taiwan Mandarin unit:** Traditional characters throughout, zhuyin, the neutral tone and retroflex sounds as Taiwan says them, everyday words (*捷運*, *機車*), and how to address people.
@@ -217,12 +217,12 @@ In the order of Lingua's languages by speakers. Each starts with a verdict: how 
 | Egyptian Arabic | `arz` | all | 71.2 M | full course | en | 36 lessons (A1–C2) | 24/36 |
 | Gulf / Peninsular Arabic | `ar` | SA, AE, KW, QA, BH, OM | 54.3 M | full course | en | 24 lessons (A1–B2) | 18/36 |
 | Levantine Arabic | `apc` | all | 43.7 M | full course | en, fr | 36 lessons (A1–C2) | 27/36 |
-| Algerian Arabic (Darja) | `arq` | all | 39.0 M | full course | fr, en | 24 lessons (A1–B2), sharing a Maghrebi core with Moroccan | 10/36 |
-| Moroccan Arabic (Darija) | `ary` | all | 32.5 M | full course | fr, en | 24 lessons (A1–B2) | 18/36 |
+| Algerian Arabic (Darja) | `arq` | all | 39.0 M | full course | fr, en | 24 lessons (A1–B2), sharing a Maghrebi core with Moroccan | 12/36 |
+| Moroccan Arabic (Darija) | `ary` | all | 32.5 M | full course | fr, en | 24 lessons (A1–B2) | 19/36 |
 | Sudanese Arabic | `apd` | all | 30.8 M | full course | en | 24 lessons (A1–B2) | 3/36 |
-| Iraqi Arabic | `ar` | IQ | 28.6 M | full course | en | 24 lessons (A1–B2) | 15/36 |
+| Iraqi Arabic | `ar` | IQ | 28.6 M | full course | en | 24 lessons (A1–B2) | 16/36 |
 | Yemeni Arabic | `ar` | YE | 23.8 M | full course | en | 24 lessons (A1–B2) | 3/36 |
-| Tunisian Arabic | `aeb` | all | 10.8 M | full course | fr, en | 24 lessons (A1–B2) | 10/36 |
+| Tunisian Arabic | `aeb` | all | 10.8 M | full course | fr, en | 24 lessons (A1–B2) | 12/36 |
 | Hassaniya Arabic | `mey`, `mey_Latn` | all | 9.3 M | full course | fr, ar | 24 lessons (A1–B2) | 1/36 |
 <!-- /varieties:ar -->
 
