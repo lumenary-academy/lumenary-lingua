@@ -125,10 +125,18 @@ export interface PickerOptions {
 }
 
 /**
+ * The language the first menu starts on for a reader's language, where the order by number of
+ * speakers would start on one few of them come to learn: the owner's choice of 2 December 2026
+ * (Spanish for a reader of English, not Chinese). It only chooses what is shown first; the menus
+ * themselves keep their order.
+ */
+export const START_LEARN: Readonly<Record<string, string>> = { en: "es" };
+
+/**
  * The picker's two menus, in the groups' order, by number of speakers, and the language the first one
- * starts on: the first, in that order, that is taught in the reader's language, with a course if one
- * is (Chinese for a reader of English, English for a reader of Spanish), else planned to be (English
- * for a reader of Portuguese); never their own language unless nothing else is.
+ * starts on: START_LEARN's for the reader's language, when a course teaches it in that language; else
+ * the first, in that order, that is taught in the reader's language, with a course if one is (English
+ * for a reader of Spanish), else planned to be; never their own language unless nothing else is.
  */
 export function pickerMenus(groups: LearnGroup[], o: PickerOptions): { languages: PickerLanguage[]; initial: string } {
   const coming = (tag: string) => o.t("lingua.picker.comingOption", { language: o.name(tag) });
@@ -159,6 +167,7 @@ export function pickerMenus(groups: LearnGroup[], o: PickerOptions): { languages
   const home = baseLanguage(o.locale);
   const others = groups.filter((g) => g.learn !== home);
   const initial =
+    others.find((g) => g.learn === START_LEARN[home] && g.through.some((t) => t.via === home && t.course)) ??
     others.find((g) => g.through.some((t) => t.via === home && t.course)) ??
     others.find((g) => g.through.some((t) => t.via === home)) ??
     groups.find((g) => g.through.some((t) => t.course)) ??
